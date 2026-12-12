@@ -401,6 +401,8 @@ def host_of(u):
 
 # school names that land in a "person" column ("Ackerman Elementary School", "Rocketship Discovery Prep")
 NOT_PERSON = re.compile(r"\b(school|academy|elementary|prep|institute|program|campus|charter|district|sch|jr-sr|k-?12|department|departments)\b|^select |contact$", re.I)
+# website text the crawler can mistake for a name ("Reader's Choice Award Winner", "Homeless Liason", "Equity Committee")
+NOT_PERSON_WEB = re.compile(r"\b(liaison|liason|liasion|award|winner|choice|committees?|counselor'?s?|bookings?|event|details|page|newsletters?|members|stakeholder|parental|homeless)\b", re.I)
 _NICK = None
 
 
@@ -479,7 +481,7 @@ def cmd_export(a):
             # re-check with the current filters so old crawls benefit from fixes
             name, title = fix_split_name(name, clean_title(title))
             role = classify(title)
-        if not role or (source != "state" and not looks_like_name(name)) or NOT_PERSON.search(name) \
+        if not role or (source != "state" and (not looks_like_name(name) or NOT_PERSON_WEB.search(name))) or NOT_PERSON.search(name) \
                 or re.sub(r"\W+", "", name.lower()) == re.sub(r"\W+", "", (oname or "").lower()):
             dropped += 1
             continue
