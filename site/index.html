@@ -26,7 +26,10 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .panel h1{font-size:clamp(28px,4vw,40px)}
 .sub{color:var(--mute);font-size:14px}
 input,select{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
-input:focus,select:focus,button:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+input:focus,select:focus,button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 5px var(--blue)}
+.sopt.on{box-shadow:inset 4px 0 0 var(--blue)}
+h1[tabindex="-1"]:focus{outline:none}
 .filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .crumbs{display:flex;gap:6px;flex-wrap:wrap;font-size:14px;align-items:center}
 .crumbs button{border:0;background:none;color:var(--blue);font:500 14px Inter,sans-serif;padding:2px 0;cursor:pointer;text-decoration:underline}
@@ -192,6 +195,8 @@ header .logo{color:var(--ink);text-decoration:none}
 .tile.tnone{border-style:dashed;color:var(--mute);font-size:14.5px;justify-content:center;align-items:flex-start}
 @media(max-width:900px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.tiles{grid-template-columns:minmax(0,1fr);padding-left:0}.stx b{font-size:17px}}.offbox{flex:1 1 300px}
+.oract{display:flex;align-items:center;gap:14px;white-space:nowrap}.oract .nor{color:var(--mute);font-size:14px}
+@media(max-width:600px){.oract{flex-direction:column;align-items:flex-end;gap:6px}}
 .fixopts{display:grid;gap:8px}.fixopt{display:flex;align-items:center;gap:12px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-weight:500}.fixopt:hover{border-color:var(--mute)}.fixopt:has(input:checked){border-color:var(--blue);background:color-mix(in srgb,var(--blue) 6%,var(--bg));box-shadow:inset 0 0 0 1px var(--blue)}.fixopt input{accent-color:var(--blue);margin:0;width:18px;height:18px;flex:none;padding:0}.fixopt span{flex:1;text-align:left}
 .maptip{position:absolute;z-index:6;pointer-events:none;transform:translate(-50%,calc(-100% - 12px));background:var(--ink);color:var(--bg);font:600 12.5px/1.2 Inter,sans-serif;padding:5px 9px;border-radius:7px;white-space:nowrap;box-shadow:0 2px 8px rgb(0 0 0/.18)}
 .ccard{left:12px;top:12px;width:min(340px,calc(100% - 24px));max-height:calc(100% - 24px);display:flex;flex-direction:column;padding:14px 6px 6px 14px}
@@ -1591,7 +1596,19 @@ function buildSearch(O,P){
   tokens.forEach((t,i)=>{if(t.length<2||!/^[a-z]+$/.test(t))return;for(const c of new Set(doubleMetaphone(t)))if(c.length>=2)(ph.get(c)||ph.set(c,[]).get(c)).push(i)});
   const nick=new Map(),link=(a,b)=>(nick.get(a)||nick.set(a,new Set()).get(a)).add(b);
   O.nick.forEach(([c,...ns])=>ns.forEach(n=>{link(c,n);link(n,c)}));
-  Object.assign(SE,{docs,tokId,tokens,post,ofs,sorted,byLen,ph,nick});
+  Object.assign(SE,{docs,tokId,tokens,post,ofs,sorted,byLen,ph,nick,add});
+  searchAdded();
+}
+// approved additions aren't in the search files yet: index them here so anyone can find them
+function searchAdded(){
+  if(!SE.add)return;let n=0;
+  ADDED.forEach(r=>{if(r._sx||typeof r.name!=="string"||!info(r.fips))return;r._sx=true;
+    const nm=r.name.slice(0,80),i=SE.docs.length,role=Number.isInteger(r.role)&&r.role>=0&&r.role<=4?r.role:2;
+    r._doc={id:i,t:"p",name:nm,role,fips:r.fips,added:r.id,org:r._a?(r._a.school||r._a.d).name:""};SE.docs.push(r._doc);
+    const nt=toks(nm);nt.forEach((t,j)=>{const isNew=!SE.tokId.has(t);SE.add(t,i,j===nt.length-1&&j>0?1:0);if(isNew){n++;(SE.byLen[t.length]||(SE.byLen[t.length]=[])).push(SE.tokId.get(t))}});
+  });
+  if(n){const T=SE.tokens;SE.sorted=T.map((_,i)=>i).sort((a,b)=>T[a]<T[b]?-1:T[a]>T[b]?1:0)}
+  SE.cache=null;
 }
 function lowerBound(t){let lo=0,hi=SE.sorted.length;while(lo<hi){const m=(lo+hi)>>1;if(SE.tokens[SE.sorted[m]]<t)lo=m+1;else hi=m}return lo}
 // edit distance with swaps (Damerau, optimal string alignment); returns k+1 once it's sure the distance is over k
@@ -1626,10 +1643,11 @@ function stateFromWords(w,abbrOk){
   if(!STATE_NAMES){STATE_NAMES=new Map();Object.keys(stateById).forEach(f=>{const i=info(f);if(!i)return;STATE_NAMES.set(normS(stateById[f].properties.name),f);STATE_NAMES.set("@"+i.st.toLowerCase(),f)})}
   return STATE_NAMES.get(w)||(abbrOk&&w.length===2?STATE_NAMES.get("@"+w):null)||null;
 }
-function smartSearch(q){
-  const key=q+"|"+S.state;if(SE.cache&&SE.cache.key===key)return SE.cache.none?null:SE.cache;
-  let terms=toks(q),res=null,inState=null;
-  for(const n of [3,2,1]){if(terms.length<n)continue;const f=stateFromWords(terms.slice(-n).join(" "),n===1&&terms.length>1);if(f){inState=f;terms=terms.slice(0,-n);break}}
+function smartSearch(q,noAbbr){
+  const key=q+"|"+S.state+(noAbbr?"|n":"");if(SE.cache&&SE.cache.key===key)return SE.cache.none?null:SE.cache;
+  let terms=toks(q),res=null,inState=null,byAbbr=false;
+  while(terms.length>2&&/^(principal|assistant|asst|vice|superintendent|supt|dr|mr|mrs|ms|miss|director|head|dean)$/.test(terms[0]))terms=terms.slice(1);   // "Principal Tara Dewitte"
+  for(const n of [3,2,1]){if(terms.length<n)continue;const f=stateFromWords(terms.slice(-n).join(" "),n===1&&terms.length>1&&!noAbbr);if(f){inState=f;byAbbr=n===1&&terms[terms.length-1].length===2;terms=terms.slice(0,-n);break}}
   if(inState&&!terms.length){
     SE.cache={key,terms:[],people:[],places:[],stateOnly:{t:"st",fips:inState,name:stateById[inState].properties.name},peopleTop:0,placesTop:0};return SE.cache;
   }
@@ -1657,6 +1675,7 @@ function smartSearch(q){
     const top=[people[0],places[0]].filter(Boolean).sort((a,b)=>b.s-a.s)[0];
     res={inState,terms,peopleTop:people[0]?.s||0,placesTop:places[0]?.s||0,people:people.slice(0,300).map(x=>x.d),places:places.slice(0,300).map(x=>x.d),morePeople:people.length>300,morePlaces:places.length>300,fuzzy:!!top&&top.fz};
   }
+  if((!res||!res.people.length&&!res.places.length)&&byAbbr){const r2=smartSearch(q,true);if(r2&&(r2.people.length||r2.places.length)){SE.cache={...r2,key};return SE.cache}}   // "la" may be "La Joya", not Louisiana
   if((!res||!res.people.length&&!res.places.length)&&terms.length>=3&&!SE.retry){   // "Julie Fahey Colorado Springs": try without the town
     SE.retry=true;let r2=null;try{for(let k=terms.length-1;k>=2&&!r2;k--){const t=smartSearch(terms.slice(0,k).join(" ")+(inState?" "+stateById[inState].properties.name:""));if(t&&(t.people.length||t.places.length))r2=t}}finally{SE.retry=false}
     if(r2){SE.cache={...r2,key};return SE.cache}}
@@ -1664,7 +1683,7 @@ function smartSearch(q){
   return res&&SE.cache;
 }
 const abbrOf=f=>info(f)?.st||"";
-function docSub(d){return d.t==="p"?`${ROLES[d.role]} · ${d.org}, ${abbrOf(d.fips)}`:`${d.kind?"District":"School"} · ${d.city?d.city+", ":""}${abbrOf(d.fips)}`}
+function docSub(d){return d.t==="p"?`${ROLES[d.role]} · ${d.org?d.org+", ":""}${abbrOf(d.fips)}`:`${d.kind?"District":"School"} · ${d.city?d.city+", ":""}${abbrOf(d.fips)}`}
 function markName(name,terms,fuzzy){
   if(fuzzy)return esc(name);
   return name.split(/(\s+)/).map(w=>{const n=normS(w);return n&&terms.some(t=>n.startsWith(t))?`<mark>${esc(w)}</mark>`:esc(w)}).join("");
@@ -1672,6 +1691,7 @@ function markName(name,terms,fuzzy){
 function scopeOk(d){
   if(S.state&&d.fips!==S.state)return false;
   if(!S.county&&!S.district)return true;
+  if(d.added){const a=ADDED.find(x=>x.id===d.added)?._a;return!!a&&(!S.county||(a.school?a.school.co===S.county:a.d.cos.has(S.county)))&&(!S.district||a.d.name===S.district)}
   const o=off[d.fips];if(!o)return false;
   if(d.t==="o"){if(d.kind===0)return inScope(schools[o.s0+d.idx]);const x=districts[o.d0+d.idx];return(!S.district||x.name===S.district)&&(!S.county||x.cos.has(S.county))}
   const a=admins[o.a0+d.ai];return(!S.county||(a.school?a.school.co===S.county:a.d.cos.has(S.county)))&&(!S.district||a.d.name===S.district);
@@ -1733,6 +1753,7 @@ const titleName=t=>t.replace(/\b([a-z])/g,c=>c.toUpperCase());
 function openDoc(d){
   hideSugg();$("q").blur();
   if(d.t==="st"){$("q").value="";S.q="";render(false);location.hash="#"+info(d.fips).st;return}
+  if(d.added){const fin=()=>{injectAdded(d.fips);const r=ADDED.find(x=>x.id===d.added);$("q").value="";S.q="";render(false);if(r&&r._a)location.hash=personHref(r._a)};loaded[d.fips]?fin():loadState(d.fips).then(fin);return}
   const go=()=>{const o=off[d.fips];if(!o)return;
     $("q").value="";S.q="";clearTimeout(tm);clearTimeout(ts);render(false);   // a pick ends the search
     location.hash=d.t==="p"?personHref(admins[o.a0+d.ai]):d.kind===0?schoolHref(schools[o.s0+d.idx]):distHref(districts[o.d0+d.idx]);};
@@ -1746,7 +1767,7 @@ function matches(){
   return schools.filter(s=>isFinite(s.x)&&inScope(s)&&(!q.length||q.every(w=>s.text.includes(w))));
 }
 function matchPeople(){
-  if(smartOn()){const r=smartSearch(S.q);return r?r.people.filter(d=>off[d.fips]&&scopeOk(d)).map(d=>admins[off[d.fips].a0+d.ai]):[]}
+  if(smartOn()){const r=smartSearch(S.q);return r?r.people.filter(d=>off[d.fips]&&scopeOk(d)).map(d=>d.added?ADDED.find(x=>x.id===d.added)?._a:admins[off[d.fips].a0+d.ai]).filter(Boolean):[]}
   const q=S.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
   if(!q.length)return[];
   return admins.filter(a=>q.every(w=>a.text.includes(w))&&(!S.state||a.d.fips===S.state)&&(!S.county||(a.school?a.school.co===S.county:a.d.cos.has(S.county)))&&(!S.district||a.d.name===S.district));
@@ -1992,7 +2013,7 @@ const MOD=[
   ["hold","details about health, family or private life",/\b(pregnan\w*|divorc\w*|cancer|rehab|mental(ly)? ill\w*|bipolar|depress(ed|ion)|anxiety|medicat\w*|diagnos\w*|disorder|his wife|her husband|their (wife|husband|spouse)|girlfriend|boyfriend|dating|religio\w*|church|mosque|synagogue|immigra\w*|fat|obese|ugly)\b/i],
   ["hold","threatening or violent language",/\b(kill(ed|ing)?|shoot\w*|guns?|bomb\w*|stab\w*|beat (him|her|them) up|hurt (him|her|them)|watch (your|his|her) back|should die|hope (he|she|they) dies?)\b/i],
   ["hold","slurs or hateful language",/\b(n[i1!]gg\w*|f[a@]gg?\w*|r[e3]tard\w*|tr[a@]nn(y|ies)|sp[i1]c|ch[i1]nk|k[i1]ke|wetback|dyke)\b/i],
-  ["hold","profanity",/\b(f+u+c+k+\w*|sh[i1]t+\w*|bitch\w*|asshole\w*|bastard|cunt\w*|dick(head)?|piss(ed)? off|wtf|stfu|douche\w*|moron|idiot)\b/i],
+  ["hold","profanity",/\b(f+u+c+k+\w*|f[- ]?(word|bomb)s?|swore|swear(s|ing)? at|cuss(ed|es|ing)?|sh[i1]t+\w*|bitch\w*|asshole\w*|bastard|cunt\w*|dick(head)?|piss(ed)? off|wtf|stfu|douche\w*|moron|idiot)\b/i],
   ["hold","something you didn't see yourself",/\b(i heard|heard that|rumou?rs?|people (say|said)|supposedly|allegedly|word is)\b/i],
 ];
 function moderate(tx,a){
@@ -2296,11 +2317,12 @@ function pickPlace(ctx){
 // approved additions are public; read them once and fold them into every state as it loads
 // the same person under a nickname, a short form or a one-letter slip ("Mike"/"Michael", "Eull"/"Euell", "Giuer"/"Guier")
 function samePerson(x,y){
-  const p=s=>normS(s).split(" ").filter(w=>w.length>1&&!/^(jr|sr|ii|iii|iv|dr|mr|mrs|ms|miss)$/.test(w));
+  const p=s=>{s=String(s||"");if(s.includes(","))s=s.split(",").slice(1).join(" ")+" "+s.split(",")[0];return normS(s).split(" ").filter(w=>w.length>1&&!/^(jr|sr|ii|iii|iv|dr|mr|mrs|ms|miss)$/.test(w))};
   const a=p(x),b=p(y);if(a.length<2||b.length<2)return false;
   const f1=a[0],l1=a[a.length-1],f2=b[0],l2=b[b.length-1],nk=SE.nick||new Map();
   if(!(f1===f2||nk.get(f1)?.has(f2)||(Math.min(f1.length,f2.length)>=3&&(f1.startsWith(f2)||f2.startsWith(f1)))))return false;
   if(l1===l2)return true;
+  if((a.length>2||b.length>2)&&(a.slice(1).includes(l2)||b.slice(1).includes(l1)))return true;   // "Berry-Ramirez" and "Berry"
   if(Math.min(l1.length,l2.length)<4||Math.abs(l1.length-l2.length)>1)return false;
   let i=0;while(i<Math.min(l1.length,l2.length)&&l1[i]===l2[i])i++;
   if(l1.slice(i+1)===l2.slice(i+1)||l1.slice(i+1)===l2.slice(i)||l1.slice(i)===l2.slice(i+1))return true;
@@ -2329,7 +2351,7 @@ function injectMine(fips){
 async function loadAdded(){
   try{const snap=await RT.db.collection("added").get();
     ADDED=snap.docs.map(x=>({id:x.id,...x.data()})).filter(r=>typeof r.fips==="string"&&typeof r.lid==="string");
-    Object.keys(loaded).forEach(injectAdded);refreshAll();
+    Object.keys(loaded).forEach(injectAdded);searchAdded();refreshAll();
   }catch(e){console.error(e)}
 }
 function injectAdded(fips){
@@ -2343,7 +2365,7 @@ function injectAdded(fips){
     const role=Number.isInteger(r.role)&&r.role>=0&&r.role<=4?r.role:2;
     const a={i:admins.length,name,title:typeof r.title==="string"?r.title.slice(0,80):ROLES[role],role,school:s&&isFinite(s.x)?s:null,d,src:3,url:"",host:"",date:typeof r.at==="string"?r.at.slice(0,10):"",abbr:info(fips).st};
     a.text=`${name} ${a.title} ${ROLES[role]} ${s?s.name:""} ${d.name}`.toLowerCase();
-    (a.school?a.school.people:d.people).push(a);admins.push(a);
+    (a.school?a.school.people:d.people).push(a);admins.push(a);r._a=a;if(r._doc)r._doc.org=(a.school||d).name;
   });
 }
 function refreshAll(){render(false);if(S.detail)showDetail(S.detail);renderDistrictPage();renderSchoolPage();renderPersonPage()}
@@ -2454,7 +2476,7 @@ function openPersonPage(fips,key){
 }
 function leaderRow(a,here){
   const ps=personStats([a]);
-  return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a>${a===here?` <span class="pill">This profile</span>`:""}${a.pend?` <span class="pill pend">Pending review</span>`:""}<div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div style="text-align:right;white-space:nowrap">${ps.n?`<a class="rsum" href="${esc(personHref(a))}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></a>`:`<button class="linkbtn" data-rate="${a.i}">Rate</button>`}</div></div>`;
+  return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a>${a===here?` <span class="pill">This profile</span>`:""}${a.pend?` <span class="pill pend">Pending review</span>`:""}<div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div class="oract">${ps.n?`<a class="rsum" href="${esc(personHref(a))}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></a>`:`<span class="nor">No ratings yet</span>`}<button class="btn go" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate now"}</button></div></div>`;
 }
 function renderSchoolPage(){
   if(!SP||$("vSchool").hidden)return;
@@ -2681,7 +2703,21 @@ function route(){
   const sf=/^[A-Za-z]{2}$/.test(h)&&Object.keys(stateById).find(f=>info(f)?.st===h.toUpperCase());
   if(sf&&S.state!==sf)setState(sf);
 }
-window.addEventListener("hashchange",route);
+window.addEventListener("hashchange",()=>{route();if($("vHome").hidden)focusTop()});
+// keyboard and screen-reader users land on the new page's heading, not on nothing
+function focusTop(){let n=0;const v=[...document.querySelectorAll("main > section, [id^=v]")].find(x=>x.id&&/^v[A-Z]/.test(x.id)&&!x.hidden);
+  const tick=()=>{const h=v&&v.querySelector("h1");if(h){h.tabIndex=-1;h.focus({preventScroll:true})}if((!h||!h.isConnected)&&n++<60)requestAnimationFrame(tick)};tick();
+  [400,1200].forEach(t=>setTimeout(()=>{if(document.activeElement===document.body){n=59;tick()}},t))}   // the page may re-render once its ratings arrive
+// a closed form hands focus back to what opened it, or to the page heading
+{const show=HTMLDialogElement.prototype.showModal;HTMLDialogElement.prototype.showModal=function(){if(!this.open)this._from=document.activeElement;return show.call(this)}}
+document.addEventListener("close",e=>{const d=e.target;if(!(d instanceof HTMLDialogElement))return;const f=d._from;d._from=null;
+  setTimeout(()=>{if(document.activeElement&&document.activeElement!==document.body)return;
+    const ed=document.querySelector("#vPerson:not([hidden]) [data-rate]");
+    if(f&&f.isConnected&&f.offsetParent)f.focus();else if(ed)ed.focus();else focusTop()},60)},true);
+// the form's footer bar mustn't cover the field that has focus
+document.addEventListener("focusin",e=>{const d=e.target.closest&&e.target.closest("dialog.sheet");if(!d)return;const ft=d.querySelector(".sfoot");if(!ft)return;
+  const r=e.target.getBoundingClientRect(),fr=ft.getBoundingClientRect(),hd=d.querySelector(".shd")?.getBoundingClientRect();
+  if(r.bottom>fr.top-8||(hd&&r.top<hd.bottom+8))e.target.scrollIntoView({block:"center"})});
 function openDistrictPage(fips,lid){
   if(!info(fips)){$("distPage").innerHTML=`<p class="sub">We couldn't find that district.</p>`;return}
   $("distPage").innerHTML=`<p class="sub">Loading…</p>`;
@@ -2730,7 +2766,7 @@ function renderDistrictPage(){
     <div class="eyebrow">${sups.length>1?"Superintendents":"Superintendent"}</div>
     ${sups.length?sups.map(supCard).join(`<hr class="dhr">`):`<p class="sub" style="margin-top:8px">We haven't found the superintendent yet. <button class="linkbtn" data-add-d="${districts.indexOf(d)}" data-add-role="0">Add the superintendent</button></p>`}
     ${office.length?`<hr class="dhr"><div class="eyebrow">District office</div>
-    <div class="offgrid">${office.map(a=>{const ps=personStats([a]);return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a><div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div style="text-align:right;white-space:nowrap">${ps.n?`<button class="rsum" data-prof="${a.i}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></button>`:`<button class="linkbtn" data-rate="${a.i}">Rate</button>`}</div></div>`}).join("")}</div>`:""}
+    <div class="offgrid">${office.map(a=>{const ps=personStats([a]);return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a><div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div class="oract">${ps.n?`<button class="rsum" data-prof="${a.i}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></button>`:`<span class="nor">No ratings yet</span>`}<button class="btn go" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate now"}</button></div></div>`}).join("")}</div>`:""}
     <p style="margin:14px 0 0"><button class="linkbtn" data-add-d="${districts.indexOf(d)}">+ Add someone at the district office</button></p>
   </section>
   <section class="dsec" id="dschools" aria-labelledby="schh">
@@ -2745,7 +2781,7 @@ function renderDistrictPage(){
           :`<div class="tile tnone"><span>Principal not listed yet</span><button class="btn" data-add-s="${s.i}" data-add-role="2">+ Add the principal</button></div>`}</div>
       </div>`}).join("")}
     </div>
-    ${loose.length?`<div class="box loose"><b>Principals we haven't matched to a school yet</b><div class="offgrid">${loose.map(a=>{const ps=personStats([a]);return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a><div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div style="text-align:right;white-space:nowrap">${ps.n?`<button class="rsum" data-prof="${a.i}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></button>`:`<button class="linkbtn" data-rate="${a.i}">Rate</button>`}</div></div>`}).join("")}</div></div>`:""}
+    ${loose.length?`<div class="box loose"><b>Principals we haven't matched to a school yet</b><div class="offgrid">${loose.map(a=>{const ps=personStats([a]);return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a><div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div class="oract">${ps.n?`<button class="rsum" data-prof="${a.i}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></button>`:`<span class="nor">No ratings yet</span>`}<button class="btn go" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate now"}</button></div></div>`}).join("")}</div></div>`:""}
     ${rows.length>shown.length?`<p class="sub" style="margin-top:10px">Showing ${shown.length} of ${rows.length} schools · <button class="linkbtn" data-more>Show all</button></p>`:""}`:`<p class="sub">No schools on file for this district.</p>`}
   </section>
 `;

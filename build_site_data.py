@@ -72,6 +72,15 @@ def expand_school(n):
     return " ".join(n.split())
 
 
+ROLE_LABEL = {"superintendent": "Superintendent", "principal": "Principal", "assistant_principal": "Assistant Principal",
+              "supervisor": "Supervisor", "central_office": "District Office"}
+def clean_title(t, role):
+    """Website headings crawled as titles ("Meet Our Principal", "From the Superintendent", "Welcome to the 2026-27 school year! I am...")."""
+    if re.match(r"(meet|welcome|message from|from|contact|about|a note from|letter from)\b", t, re.I) or len(t) > 70:
+        return ROLE_LABEL.get(role, t)
+    return t
+
+
 def fix_chars(t):
     t = re.sub(r"(?<=[a-z])�(?=[a-z])", "ñ", t or "")
     return " ".join(t.replace("�", " ").split())
@@ -115,7 +124,8 @@ for st in sorted(schools):
         if leaid not in dix:
             d = districts[st].get(leaid, {})
             dix[leaid] = len(dist)
-            dist.append([leaid, tc(d.get("name", "")) if st != "NJ" else d.get("name", ""), d.get("website", "")])
+            nm = tc(d.get("name", "")) if st != "NJ" else d.get("name", "")
+            dist.append([leaid, re.sub(r"\s*\(\d+\)\s*$", "", nm), d.get("website", "")])   # Arizona appends its state code: "Nogales Unified District (4457)"
         return dix[leaid]
 
     out_s, six, by_zip, later = [], {}, collections.defaultdict(list), []
@@ -157,7 +167,7 @@ for st in sorted(schools):
         u = a["sourceUrl"]
         if u not in uix:
             uix[u] = len(urls); urls.append(u)
-        out_a.append([fix_chars(a["name"]), fix_chars(a["title"]), ROLE[a["role"]], six.get(a.get("schoolId") or "", -1),
+        out_a.append([fix_chars(a["name"]), clean_title(fix_chars(a["title"]), a["role"]), ROLE[a["role"]], six.get(a.get("schoolId") or "", -1),
                       d_index(a["districtId"]), SOURCE.get(a["source"], 1), uix[u], a["scrapedAt"]])
 
     # tidy district-level people: one-school districts' staff belong to that school; a scraped principal
