@@ -9,6 +9,8 @@ Problems:
   ambiguous_head   2+ people with the same plain head title (Superintendent / Principal / Director)
                    from one state file for one organization, and nothing to tell which is real
   duplicate_spelling  same organization, same last name, first names one letter apart (Eric / Erich)
+  unconfirmed      from a state list that spot checks found out of date (CONFIRM_ONLY): shown only once the
+                   school's or district's own website, read by the crawler, names the same person
 For ambiguous_head, a person is kept (not flagged) when the organization's own website, read by the
 crawler, also lists that person with a head title. The others in that group are flagged.
 """
@@ -21,6 +23,7 @@ PLACE = re.compile(r"\b(school|schools|elementary|elem|middle|high|secondary|aca
 HEADS = {"superintendent": re.compile(r"^(superintendent|supt\.?|superintendent of schools|director|executive director|"
                                        r"chief administrator|administrator|head of school)$", re.I),
          "principal": re.compile(r"^(principal|head of school|director|building principal)$", re.I)}
+CONFIRM_ONLY = ("https://app3.doe.k12.ga.us/",)      # Georgia: 3 of 8 spot-checked principals had moved on (Dec 2026)
 HEAD_WORD = re.compile(r"superintendent|principal|head of school|executive director|chief executive|ceo\b", re.I)
 
 
@@ -77,6 +80,11 @@ def audit(con):
                 if x["name"].lower() not in confirmed:
                     flags[x["id"]] = "ambiguous_head"
 
+        web = {(last(x["name"]), (x["name"] or " ")[0].lower()) for x in lst if x["source"] != "state"}
+        for x in lst:
+            if x["source"] == "state" and (x["source_url"] or "").startswith(CONFIRM_ONLY) and x["id"] not in flags \
+                    and (last(x["name"]), (x["name"] or " ")[0].lower()) not in web:
+                flags[x["id"]] = "unconfirmed"
         live = [x for x in lst if x["id"] not in flags]
         for i, a in enumerate(live):
             for b in live[i + 1:]:
