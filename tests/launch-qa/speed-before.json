@@ -1,0 +1,74 @@
+{
+ "compressed | desktop | Wi-Fi (40 Mbps)": {
+  "page shows (search box)": 0.2,
+  "US map drawn": 0.4,
+  "MB so far": 0.62,
+  "search: first results after tapping box": 1.8,
+  "search MB": 2.58,
+  "open California": "not in search",
+  "total MB": 3.2
+ },
+ "compressed | phone | Wi-Fi (40 Mbps)": {
+  "page shows (search box)": 0.6,
+  "US map drawn": 0.9,
+  "MB so far": 0.62,
+  "search: first results after tapping box": 4.7,
+  "search MB": 2.58,
+  "open California": "not in search",
+  "total MB": 3.2
+ },
+ "compressed | phone | Fast 4G (9 Mbps)": {
+  "page shows (search box)": 0.7,
+  "US map drawn": 1.2,
+  "MB so far": 0.62,
+  "search: first results after tapping box": 6.4,
+  "search MB": 2.58,
+  "open California": "not in search",
+  "total MB": 3.2
+ },
+ "compressed | phone | Slow 4G (1.6 Mbps)": {
+  "page shows (search box)": 0.4,
+  "US map drawn": 2.4,
+  "MB so far": 0.62,
+  "search: first results after tapping box": 17.4,
+  "search MB": 2.58,
+  "open California": "not in search",
+  "total MB": 3.2
+ },
+ "uncompressed | desktop | Wi-Fi (40 Mbps)": {
+  "page shows (search box)": 0.2,
+  "US map drawn": 0.5,
+  "MB so far": 1.35,
+  "search: first results after tapping box": 3.1,
+  "search MB": 9.8,
+  "open California": "not in search",
+  "total MB": 11.15
+ },
+ "uncompressed | phone | Wi-Fi (40 Mbps)": {
+  "page shows (search box)": 0.4,
+  "US map drawn": 0.9,
+  "MB so far": 1.35,
+  "search: first results after tapping box": 5.9,
+  "search MB": 9.8,
+  "open California": "not in search",
+  "total MB": 11.15
+ },
+ "uncompressed | phone | Fast 4G (9 Mbps)": {
+  "page shows (search box)": 0.4,
+  "US map drawn": 1.5,
+  "MB so far": 1.35,
+  "search: first results after tapping box": 12.7,
+  "search MB": 9.8,
+  "open California": "not in search",
+  "total MB": 11.15
+ },
+ "uncompressed | phone | Slow 4G (1.6 Mbps)": {
+  "page shows (search box)": 0.6,
+  "US map drawn": 6.1,
+  "MB so far": 1.35,
+  "search: first results after tapping box": 53.1,
+  "search MB": 9.8,
+  "open California": "not in search",
+  "total MB": 11.15
+ }
+}

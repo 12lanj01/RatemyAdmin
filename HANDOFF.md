@@ -56,7 +56,7 @@ The **saving half depends on the Claude artifact runtime** (`window.claude.use("
 3. **Server-side checks:** move the comment check (`moderate()` in index.html) into a Cloud Function so it can't be skipped, and add rate limits (one rating per person per administrator is already enforced by id).
 4. **Email:** send claim codes automatically (a Function plus an email service such as Postmark or Resend) instead of the owner emailing them.
 5. **Daily moderator:** run it as a scheduled Function calling the Claude API (same instructions), or keep it as a Claude scheduled task with database access.
-6. **Real page addresses** for search engines (`/nj/paramus/dennis-montone` instead of `#p/...`), and split the ~10 MB search files by state.
+6. **Real page addresses** for search engines (`/nj/paramus/dennis-montone` instead of `#p/...`), and split the ~10 MB search files by state. Launch QA (`tests/launch-qa/`) measured first search at 15 s on slow 4G with compression and about 51 s without, mostly from these files; the page now preloads them after the map draws, but splitting is the real fix. Also confirm the host compresses JSON (gzip/brotli).
 7. **Legal before launch:** form the LLC; fill the yellow placeholders on Terms and Privacy (`[Company name, LLC]`, `[state]`, legal email, mailing address); register a DMCA agent; lawyer review (Section 230, defamation, state privacy law); domain, Stripe/Buy Me a Coffee, GitHub billing and the API key in the LLC's name.
 The GitHub data jobs (crawl, states, supervisors) don't change: they already run outside Claude.
 

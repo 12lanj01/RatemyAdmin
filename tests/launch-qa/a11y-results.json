@@ -1,0 +1,174 @@
+[
+ {
+  "size": "desktop",
+  "scheme": "light",
+  "view": "home",
+  "overflowPx": 0,
+  "wide": [],
+  "tinyTargets": 6,
+  "tinyExamples": [
+   "About 39x21",
+   "Content Guidelines 126x21",
+   "For administrators 120x21",
+   "Contact us 72x21",
+   "Terms of Use 89x21",
+   "Privacy Policy 93x21"
+  ],
+  "axe": [],
+  "shot": "/home/claude/qa/a11y/desktop-light-home.png",
+  "pageErrors": []
+ },
+ {
+  "size": "desktop",
+  "scheme": "light",
+  "view": "rate form (dialog)",
+  "overflowPx": 0,
+  "wide": [],
+  "tinyTargets": 9,
+  "tinyExamples": [
+   "Allendale Public School Dist 220x19",
+   "Suggest a correction 125x23",
+   "About 39x21",
+   "Content Guidelines 126x21",
+   "For administrators 120x21",
+   "Contact us 72x21"
+  ],
+  "axe": [],
+  "shot": "/home/claude/qa/a11y/desktop-light-rate_form_dialog_.png",
+  "pageErrors": []
+ },
+ {
+  "size": "desktop",
+  "scheme": "dark",
+  "view": "home",
+  "overflowPx": 0,
+  "wide": [],
+  "tinyTargets": 6,
+  "tinyExamples": [
+   "About 39x21",
+   "Content Guidelines 126x21",
+   "For administrators 120x21",
+   "Contact us 72x21",
+   "Terms of Use 89x21",
+   "Privacy Policy 93x21"
+  ],
+  "axe": [],
+  "shot": "/home/claude/qa/a11y/desktop-dark-home.png",
+  "pageErrors": []
+ },
+ {
+  "size": "desktop",
+  "scheme": "dark",
+  "view": "rate form (dialog)",
+  "overflowPx": 0,
+  "wide": [],
+  "tinyTargets": 9,
+  "tinyExamples": [
+   "Allendale Public School Dist 220x19",
+   "Suggest a correction 125x23",
+   "About 39x21",
+   "Content Guidelines 126x21",
+   "For administrators 120x21",
+   "Contact us 72x21"
+  ],
+  "axe": [],
+  "shot": "/home/claude/qa/a11y/desktop-dark-rate_form_dialog_.png",
+  "pageErrors": []
+ },
+ {
+  "size": "iPhone 13",
+  "scheme": "light",
+  "view": "home",
+  "overflowPx": 0,
+  "wide": [],
+  "tinyTargets": 0,
+  "tinyExamples": [],
+  "axe": [],
+  "shot": "/home/claude/qa/a11y/iPhone_13-light-home.png",
+  "pageErrors": []
+ },
+ {
+  "size": "iPhone 13",
+  "scheme": "light",
+  "view": "rate form (dialog)",
+  "overflowPx": 0,
+  "wide": [
+   "ol (542px)",
+   "li (409px)",
+   "span.tsep (409px)",
+   "svg (409px)"
+  ],
+  "tinyTargets": 2,
+  "tinyExamples": [
+   "Suggest a correction 125x23",
+   "Guidelines 65x16"
+  ],
+  "axe": [],
+  "shot": "/home/claude/qa/a11y/iPhone_13-light-rate_form_dialog_.png",
+  "pageErrors": []
+ },
+ {
+  "size": "iPhone 13",
+  "scheme": "dark",
+  "view": "home",
+  "overflowPx": 0,
+  "wide": [],
+  "tinyTargets": 0,
+  "tinyExamples": [],
+  "axe": [],
+  "shot": "/home/claude/qa/a11y/iPhone_13-dark-home.png",
+  "pageErrors": []
+ },
+ {
+  "size": "iPhone 13",
+  "scheme": "dark",
+  "view": "rate form (dialog)",
+  "overflowPx": 0,
+  "wide": [
+   "ol (542px)",
+   "li (409px)",
+   "span.tsep (409px)",
+   "svg (409px)"
+  ],
+  "tinyTargets": 2,
+  "tinyExamples": [
+   "Suggest a correction 125x23",
+   "Guidelines 65x16"
+  ],
+  "axe": [],
+  "shot": "/home/claude/qa/a11y/iPhone_13-dark-rate_form_dialog_.png",
+  "pageErrors": []
+ },
+ {
+  "size": "small Android 360",
+  "scheme": "light",
+  "view": "home",
+  "overflowPx": 0,
+  "wide": [],
+  "tinyTargets": 0,
+  "tinyExamples": [],
+  "axe": [],
+  "shot": "/home/claude/qa/a11y/small_Android_360-light-home.png",
+  "pageErrors": []
+ },
+ {
+  "size": "small Android 360",
+  "scheme": "light",
+  "view": "rate form (dialog)",
+  "overflowPx": 0,
+  "wide": [
+   "ol (542px)",
+   "li (409px)",
+   "a.hop (387px)",
+   "span.tl (374px)"
+  ],
+  "tinyTargets": 2,
+  "tinyExamples": [
+   "Suggest a correction 125x23",
+   "Guidelines 65x16"
+  ],
+  "axe": [],
+  "shot": "/home/claude/qa/a11y/small_Android_360-light-rate_form_dialog_.png",
+  "pageErrors": []
+ }
+]

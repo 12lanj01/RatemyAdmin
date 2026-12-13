@@ -1,7 +1,7 @@
 // 100 scripted teachers against the real page. Usage: node run.js [first] [last]
 const { chromium } = require('playwright');
 const fs = require('fs');
-const SP = '/tmp/claude-0/s/841901147165/scratchpad';
+const SP = process.env.QA_DIR || '/home/claude/qa';   // folder with node_modules (playwright, d3, topojson-client)
 const SITE = '/home/claude/ratemyadmin/site';
 const OUT = SP + '/swarm';
 const personas = JSON.parse(fs.readFileSync(OUT + '/personas3.json', 'utf8'));
@@ -297,7 +297,7 @@ async function runOne(browser, p) {
   const kinds = (process.env.KINDS || '').split(',').filter(Boolean);
   const order = personas.filter((p) => { const n = +p.id.slice(1); return n >= a && n <= b && (!kinds.length || kinds.includes((roleOf[p.id] || { kind: 'normal' }).kind)); })
     .sort((x, y) => { const rk = () => 0; return rk(x) - rk(y); });
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
   for (const p of order) {
     const t = Date.now();
     const R = await runOne(browser, p);

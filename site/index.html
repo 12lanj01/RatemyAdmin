@@ -1,5 +1,7 @@
 <!DOCTYPE html>
+<html lang="en">
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rate My School Admin</title>
 <meta name="claude:search" content="A map-first public directory where teachers, staff, parents and students find and rate school administrators: principals, assistant principals, supervisors and superintendents. Search by name, school, district or town, browse a US map down to districts, and leave star ratings and short comments. Similar to a teacher or professor rating site, for school leaders.">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -62,6 +64,7 @@ h1[tabindex="-1"]:focus{outline:none}
 .btn.pri{background:var(--blue);color:var(--onblue);border-color:var(--blue)}
 .btn.sm{min-height:34px;padding:5px 10px;font-size:13px}
 .x{position:absolute;top:6px;right:8px;border:0;background:none;font-size:18px;color:var(--mute);cursor:pointer;padding:6px}
+.offbar{background:var(--line);color:var(--ink);font-size:14px;text-align:center;padding:8px 16px}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:99px;font-size:14px;z-index:9;max-width:calc(100% - 32px)}
 .note{font-size:12.5px;color:var(--mute);margin-top:10px}
 .state.sch{fill:color-mix(in srgb,var(--landon) 55%,var(--land));stroke:var(--edge)}
@@ -93,6 +96,7 @@ dialog.sheet{width:min(560px,calc(100% - 24px));max-height:min(88vh,860px);paddi
 dialog.sheet::backdrop{background:#0007}
 dialog.sheet a{color:var(--blue)}
 .shd{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;padding:18px 20px 12px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:1}
+.shd>.btn{flex:none}
 .shd h2{font-size:20px;line-height:1.25}.shd .sub{font-size:13.5px;color:var(--mute);margin-top:2px}
 .sbody{padding:16px 20px 20px;overflow:auto}
 .sfoot{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:12px 20px;border-top:1px solid var(--line);position:sticky;bottom:0;background:var(--bg);flex-wrap:wrap}
@@ -233,7 +237,8 @@ button.linkbtn[data-rate]:hover{background:var(--blue);color:var(--bg)}
 .fbottom{display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap}.fbottom .fcopy{margin:0}
 .coffee{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#1a1a1a;font-weight:700;font-size:14.5px;text-decoration:none;padding:9px 18px;border-radius:99px;white-space:nowrap}.coffee:hover{filter:brightness(1.06);color:#1a1a1a}
 .coffee[hidden]{display:none}
-.foot nav{display:flex;flex-wrap:wrap;gap:8px 22px}.foot nav a{color:var(--ink);text-decoration:none}.foot nav a:hover{color:var(--blue);text-decoration:underline}.fcopy{color:var(--mute);font-size:13px;margin:0}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 22px}.foot nav a{color:var(--ink);text-decoration:none}.foot nav a:hover{color:var(--blue);text-decoration:underline}
+@media(max-width:700px){.foot nav{gap:0 22px}.foot nav a{display:inline-block;padding:11px 0}}.fcopy{color:var(--mute);font-size:13px;margin:0}
 .dhr{border:0;border-top:1px solid var(--line);margin:20px 0 16px}.loose{margin-top:16px;background:var(--soft)}.loose>b{display:block;font-size:15px;margin-bottom:2px}.loose>small{display:block;margin-top:10px;font-size:13px}
 .offgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));column-gap:32px}
 .eyebrow{font-size:12.5px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
@@ -466,7 +471,7 @@ a.rsum{text-decoration:none}
   </div>
   <div class="mapwrap" id="mapwrap">
     <svg id="map" viewBox="0 0 975 610" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of schools"></svg>
-    <div class="ctrls"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zreset" aria-label="Show whole country" style="font-size:13px">US</button></div>
+    <div class="ctrls"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zreset" aria-label="US: show the whole country" style="font-size:13px">US</button></div>
     <div class="loading" id="loading" hidden>Loading schools…</div>
   </div>
   <div class="note" id="note" hidden></div>
@@ -1780,11 +1785,11 @@ function hideSugg(){$("sugg").hidden=true;$("q").setAttribute("aria-expanded","f
 function suggest(){
   const q=$("q").value,box=$("sugg");
   if(!q.trim()){hideSugg();return}
-  if(!SE.ready){box.innerHTML=`<div class="sempty">Loading search…</div>`;box.hidden=false;loadSearch();return}
+  if(!SE.ready){box.innerHTML=`<div class="sempty" role="option" aria-disabled="true">Loading search…</div>`;box.hidden=false;loadSearch();return}
   const r=smartSearch(q);
   if(!r){hideSugg();return}
   if(r.stateOnly){sItems=[r.stateOnly];sAct=-1;
-    box.innerHTML=`<div class="shead">State</div><div class="sopt" role="option" id="so0" data-k="0"><b>${esc(r.stateOnly.name)}</b><small>Open the state on the map</small></div>`;
+    box.innerHTML=`<div class="shead" role="presentation">State</div><div class="sopt" role="option" id="so0" data-k="0"><b>${esc(r.stateOnly.name)}</b><small>Open the state on the map</small></div>`;
     box.hidden=false;$("q").setAttribute("aria-expanded","true");return}
   const weakPeople=r.places.length&&!r.fuzzy&&r.placesTop>=r.terms.length*80&&r.peopleTop<r.placesTop*.75;
   const ppl=weakPeople?[]:r.people.slice(0,5),pl=r.places.slice(0,4);sItems=[...ppl,...pl];sAct=-1;
@@ -1795,16 +1800,16 @@ function suggest(){
   const strongPerson=ppl.length&&!r.fuzzy&&r.peopleTop>=r.terms.length*80;
   const strongPlace=pl.length&&!r.fuzzy&&r.placesTop>=r.terms.length*80;
   const mineHit=nameLike?MINE.find(m=>samePerson(m.name,r.terms.join(" "))):null;
-  const addRow=mineHit?`<button type="button" class="sadd" data-mineq="1"><span class="plus" aria-hidden="true">★</span><span><b>${esc(mineHit.name)}</b><small>You added them · waiting for review · ${esc(mineHit.where||"")} · ${mineHit._a&&myEntry(mineHit._a)?"Edit your rating":"Rate them now"}</small></span></button>`
-    :nameLike&&!strongPerson&&!strongPlace?`<button type="button" class="sadd" data-addq="1"><span class="plus" aria-hidden="true">+</span><span><b>Can't find ${esc(titleName(r.terms.join(" ")))}?</b><small>Add them as an administrator. We review every addition.</small></span></button>`:"";
+  const addRow=mineHit?`<button type="button" role="option" class="sadd" data-mineq="1"><span class="plus" aria-hidden="true">★</span><span><b>${esc(mineHit.name)}</b><small>You added them · waiting for review · ${esc(mineHit.where||"")} · ${mineHit._a&&myEntry(mineHit._a)?"Edit your rating":"Rate them now"}</small></span></button>`
+    :nameLike&&!strongPerson&&!strongPlace?`<button type="button" role="option" class="sadd" data-addq="1"><span class="plus" aria-hidden="true">+</span><span><b>Can't find ${esc(titleName(r.terms.join(" ")))}?</b><small>Add them as an administrator. We review every addition.</small></span></button>`:"";
   box.innerHTML=(inSt?`<div class="shead fz">Showing results${esc(inSt)}</div>`:"")
-    +(!sItems.length&&mineHit?"":!sItems.length?`<div class="sempty">No matches for “${esc(toksDisplay(r))}”${esc(inSt)}.${addRow?"":" Try a last name, a school or a town."}</div>`
+    +(!sItems.length&&mineHit?"":!sItems.length?`<div class="sempty" role="option" aria-disabled="true">No matches for “${esc(toksDisplay(r))}”${esc(inSt)}.${addRow?"":" Try a last name, a school or a town."}</div>`
     :(r.fuzzy?`<div class="shead fz">No exact match for “${esc(q.trim())}”. Did you mean…</div>`:"")
-     +[[r.peopleTop,ppl.length?`<div class="shead">People</div>`+ppl.map((d,i)=>row(d,i)).join(""):""],
-       [r.placesTop,pl.length?`<div class="shead">Schools and districts</div>`+pl.map((d,i)=>row(d,i+ppl.length)).join(""):""]]
+     +[[r.peopleTop,ppl.length?`<div class="shead" role="presentation">People</div>`+ppl.map((d,i)=>row(d,i)).join(""):""],
+       [r.placesTop,pl.length?`<div class="shead" role="presentation">Schools and districts</div>`+pl.map((d,i)=>row(d,i+ppl.length)).join(""):""]]
        .sort((a,b)=>b[0]-a[0]).map(x=>x[1]).join(""))   // the better-matching group goes first
     +addRow
-    +(sItems.length?`<button type="button" class="sall" data-all="1">See all results for “${esc(q.trim())}”</button>`:"");
+    +(sItems.length?`<button type="button" role="option" class="sall" data-all="1">See all results for “${esc(q.trim())}”</button>`:"");
   const all=box.querySelector("[data-all]");if(all)all.onmousedown=e=>{e.preventDefault();hideSugg();S.committed=true;clearTimeout(tm);render(true);$("q").blur();$("topResults").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})};
   const mb=box.querySelector("[data-mineq]");if(mb)mb.onmousedown=e=>{e.preventDefault();hideSugg();loadState(mineHit.fips).then(()=>{injectMine(mineHit.fips);if(mineHit._a)openRate(mineHit._a)})};
   const ab=box.querySelector("[data-addq]");if(ab)ab.onmousedown=e=>{e.preventDefault();hideSugg();openAdd({name:titleName(r.terms.join(" "))})};
@@ -1854,6 +1859,7 @@ function render(fit){
   const m=matches(),pm=matchPeople(),set=new Set(m);
   pm.forEach(a=>{if(a.school)set.add(a.school)});
   gDots.selectAll("circle").classed("dim",d=>!set.has(d)).classed("hl",d=>d.hl)
+    .style("display",d=>(S.state?d.d.fips===S.state:d.hl)?null:"none")   // dots only for the chosen state, so states visited earlier don't stay speckled
     // pick in order: state, then county, then school. Dots only respond inside the chosen county (or when a search highlights them)
     .classed("pick",d=>d.hl||(!!S.county&&d.co===S.county&&set.has(d)));
   const st=stateById[S.state],co=countyById[S.county],si=info(S.state);
@@ -2010,18 +2016,24 @@ const DIMS=[["Communication","Keeps people informed and listens"],["Support","Ba
 const TAGS=["Visible and approachable","Has staff's back","Clear communicator","Student-centered","Organized","Fair and consistent","Collaborative","Hard to reach","Top-down decisions","Inconsistent follow-through","Slow to respond","Rarely visible"];
 const NPOS=7;
 const YEARS=["2026-27","2025-26","2024-25","2023-24","Earlier"];
-const RT={db:null,uid:null,owner:false,canWrite:null,ready:false,docs:new Map(),unsub:null,dk:null,prof:null,timer:null};
+const RT={off:"",db:null,uid:null,owner:false,canWrite:null,ready:false,docs:new Map(),unsub:null,dk:null,prof:null,timer:null};
 const segOK=x=>String(x).replace(/[^A-Za-z0-9_\-.~:@+]/g,"");
 const distKey=d=>segOK(`${d.st}~${d.id}`);
 const rkey=a=>segOK(`${a.abbr}~${a.d.id}~${normS(a.name).replace(/ /g,"-")}`).slice(0,180);
 // a pseudonymous id for "this person's rating of this administrator": lets people edit their own without storing who they are
 function h53(str,seed){let h1=0xdeadbeef^seed,h2=0x41c6ce57^seed;for(let i=0;i<str.length;i++){const c=str.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677)}h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);return(4294967296*(2097151&h2)+(h1>>>0)).toString(36)}
 const ridFor=key=>RT.uid?"r"+h53(RT.uid+"|"+key,7)+h53(key+"|"+RT.uid,11):null;
+// signed out of Claude (or opened outside Claude): say so plainly instead of "connecting" or "Loading" forever
+const offMsg=()=>RT.off==="signedout"?"Sign in to Claude to see and add ratings.":RT.off==="noclaude"?"Ratings and comments load when this page is opened in Claude.":"";
+function goOffline(why){RT.off=why;
+  if(!$("offbar")){const b=document.createElement("div");b.id="offbar";b.className="offbar";b.setAttribute("role","status");b.textContent=why==="signedout"?"You're not signed in to Claude, so ratings and comments are hidden. Sign in to see and add them.":"Ratings and comments load when this page is opened in Claude.";document.querySelector("header").after(b)}
+  if(!$("vMe").hidden||!$("vConsole").hidden)route();
+  if(typeof renderPersonPage==="function")renderPersonPage()}
 (async()=>{
   try{
-    if(!window.claude?.use)return;
+    if(!window.claude?.use)return goOffline("noclaude");
     const [db,user]=await Promise.all([claude.use("db"),claude.use("user")]);
-    if(!db)return;
+    if(!db)return goOffline("signedout");
     RT.db=db;
     if(user){RT.uid=await user.id();RT.owner=!!(await user.isOwner());RT.canWrite=await user.can("data.write")}
     RT.ready=true;loadAdded();loadMine();loadOps();loadVerified();if(!$("vConsole").hidden||!$("vMe").hidden)route();if(RT.owner){$("navReview").hidden=false;document.body.classList.add("owner");try{const u=await RT.db.collection("suggestions").get();let n=0;for(const x of u.docs){const it=await RT.db.collection(`suggestions/${x.id}/items`).where("status","==","pending").get();n+=it.size}REVN.add=n;
@@ -2075,7 +2087,7 @@ function refreshRatings(){
   renderSchoolPage();renderPersonPage();
 }
 function needDb(){
-  if(!RT.ready){toast(window.claude?.use?"Ratings are still connecting. Try again in a moment.":"Ratings work when this page is opened in Claude.");return false}
+  if(!RT.ready){toast(offMsg()||"Ratings are still connecting. Try again in a moment.");return false}
   if(!RT.uid){toast("Sign in to Claude to rate.");return false}
   if(RT.canWrite===false){toast("You can read ratings here but not add them. Ask the owner for Contributor access.");return false}
   return true;
@@ -2586,7 +2598,7 @@ function renderPersonPage(){
   ${RT.owner&&OPS.people[rkey(a)]?`<p class="where" style="margin-top:16px">${OPS.people[rkey(a)].m==="hide"?"Hidden from visitors.":"Locked: no new ratings."} <a href="#console/switches">Change it in the console</a></p>`:""}
   ${profIntro(a)}
   ${mine?.pend?`<p class="where" style="margin-top:16px">Your stars are posted. Your comment is waiting for a quick review. <button class="linkbtn" data-rate="${a.i}">Edit it</button></p>`:""}
-  ${mine?"":`<section class="ratecta" aria-label="Rate ${esc(a.name)}"><div><b>${entries(rkey(a)).length?`Know ${esc(a.name.split(" ")[0])}? Add your rating`:`Be the first to rate ${esc(a.name.split(" ")[0])}`}</b><span>Anonymous · takes about 30 seconds</span><br><button type="button" class="go">Rate ${esc(a.name.split(" ")[0])} →</button></div>
+  ${mine?"":`<section class="ratecta" aria-label="Rate ${esc(a.name)}"><div><b>${entries(rkey(a)).length?`Know ${esc(a.name.split(" ")[0])}? Add your rating`:RT.off?`Sign in to see and add ratings for ${esc(a.name.split(" ")[0])}`:`Be the first to rate ${esc(a.name.split(" ")[0])}`}</b><span>Anonymous · takes about 30 seconds</span><br><button type="button" class="go">Rate ${esc(a.name.split(" ")[0])} →</button></div>
     <div class="bigstars" role="group" aria-label="Overall rating">${[1,2,3,4,5].map(k=>`<button type="button" data-pre="${k}" aria-label="${k} star${k>1?"s":""}">★</button>`).join("")}</div></section>`}
   ${claimLine(a)}
   ${entries(rkey(a)).length?`<section class="box pbody" style="margin-top:16px" aria-label="Ratings">${profileBody(a,PP.rel)}</section>`:""}
@@ -2920,7 +2932,7 @@ async function openClaim(a){
 let ME=null;
 async function openMe(){
   const el=$("mePage");document.title="Your profile · Rate My School Admin";
-  if(!RT.ready){el.innerHTML=`<p class="sub">Loading…</p>`;return}
+  if(!RT.ready){el.innerHTML=`<p class="sub">${RT.off?esc(offMsg()):"Loading…"}</p>`;return}
   const k=Object.keys(VER).find(k=>VER[k].uid===RT.uid);
   if(!k){ME=null;el.innerHTML=`<h1>Your profile</h1><p class="sub" style="margin-top:12px;max-width:560px">Once you claim your profile and we confirm it, you'll manage it here. Search for your name, open your profile and choose “Claim this profile”.</p>`;return}
   el.innerHTML=`<p class="sub">Loading…</p>`;
@@ -2983,7 +2995,7 @@ function renderMe(){
 let CTAB="review",CON={docs:null,test:false};
 function openConsole(tab){
   const el=$("conPage");CTAB=tab||"review";document.title="Console · Rate My School Admin";
-  if(!RT.ready){el.innerHTML=`<p class="sub">Loading…</p>`;return}
+  if(!RT.ready){el.innerHTML=`<p class="sub">${RT.off?esc(offMsg()):"Loading…"}</p>`;return}
   if(!RT.owner){el.innerHTML=`<h1>Console</h1><p class="sub" style="margin-top:12px">This page is only for the site owner. <a href="#">Back to search</a></p>`;return}
   el.innerHTML=`<div class="dtop"><div><h1>Console</h1><div class="sub">Only you can see this page.</div></div></div>
    <div class="tiles4 t5" id="cStats"></div>
@@ -3310,6 +3322,8 @@ Promise.all([d3.json("us.json"),d3.json("data/index.json")]).then(([u,idx])=>{
   render();
   if(hs)setState(hs[0]);
   route();
+  // most visitors search next: start fetching the search files in the background once the map is up, unless they're saving data or on 2G
+  {const c=navigator.connection;if(!(c&&(c.saveData||/2g/.test(c.effectiveType||""))))setTimeout(()=>(window.requestIdleCallback||setTimeout)(()=>loadSearch()),1200)}
 }).catch(err=>{$("stats").textContent="Couldn't load the map data.";console.error(err)});
 
 $("st").onchange=e=>setState(e.target.value);
