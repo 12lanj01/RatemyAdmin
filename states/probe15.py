@@ -11,10 +11,8 @@ OUT = Path("probe"); OUT.mkdir(exist_ok=True)
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36 RateMyAdminBot/0.1 (+https://github.com/12lanj01/RatemyAdmin)")
 PAGES = [
+    ("WI", "https://apps6.dpi.wi.gov/SchDirPublic/contacts"),
     ("WI", "https://apps6.dpi.wi.gov/SchDirPublic/schools"),
-    ("WI", "https://apps6.dpi.wi.gov/SchDirPublic/districts"),
-    ("MO", "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?Reportid=ee8cf509-bf32-455e-b49e-c366a23b37db"),
-    ("MO", "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=152b1d45-e617-4184-acf3-82b9287ae2b4"),
 ]
 CLICK = re.compile(r"export|download|excel|csv|xlsx|spreadsheet", re.I)
 
@@ -23,6 +21,13 @@ def show_file(path):
     data = Path(path).read_bytes()
     print(f"    file {path} {len(data)} bytes, starts {data[:8]!r}")
     rows = []
+    if data[:4] == b"%PDF":
+        import subprocess
+        txt = subprocess.run(["pdftotext", "-layout", "-l", "3", str(path), "-"], capture_output=True, text=True).stdout
+        print("    PDF text (first pages):")
+        for line in txt.splitlines()[:70]:
+            print("      " + line[:200])
+        return
     try:
         if data[:2] == b"PK":
             import openpyxl

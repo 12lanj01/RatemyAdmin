@@ -382,16 +382,15 @@ def ga(ids):
     lea_cache = {}
     for r in rows:
         dist, school = r.get("District") or "", r.get("School") or ""
-        title = " ".join((r.get("Principal Title") or "").split()).title() or "Principal"
-        role = classify(title)
-        if role not in ("principal", "assistant_principal"):
-            role = "principal" if re.search(r"\b(director|head|administrator|leader)\b", title, re.I) else None
+        t = " ".join((r.get("Principal Title") or "").split())     # usually a salutation (Mr., Dr.)
+        title = t.title() if classify(t) in ("principal", "assistant_principal") or re.search(r"(?i)interim|acting|co-", t) else "Principal"
+        role = "principal" if title == "Principal" else classify(title) or "principal"
         if dist not in lea_cache:
             lea_cache[dist] = ids.named("GA", "L", dist) or ids.named("GA", "L", re.sub(r"(?i)\b(public )?schools?$", "", dist).strip())
         lea = lea_cache[dist]
         org = ids.named("GA", "S", school, r.get("School City"), lea[1:] if lea else None) if lea else None
         org = org or ids.named("GA", "S", school, r.get("School City"))
-        yield org, person(r.get("Principal Name")), title, role
+        yield org, person(r.get("Principal Name"), r.get("Principal Last Name")), title, role
 ga.url = GA_CSV
 
 ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga}
