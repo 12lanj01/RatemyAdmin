@@ -46,7 +46,10 @@ def groups(cols, kind=None):
             pre_title = " ".join(re.sub(r"([a-z])([A-Z])", r"\1 \2", pre).replace("_", " ").split()).title()
             if re.search(r"counsel|nurs|business|board|secretary|clerk|test|food|transport|coordinator|contact|homeless|title", pre, re.I):
                 continue
-            word = pre_title if classify(pre_title) else next((t for w, t in ROLE_WORDS if w and re.search(rf"\b{w}|{w}", f, re.I)), "")
+            if classify(pre_title) or re.search(r"director|officer|official|manager|supervisor|specialist|dean|head\b", pre_title, re.I):
+                word = pre_title             # the column says the job: "Special Education Director First Name"
+            else:
+                word = next((t for w, t in ROLE_WORDS if w and re.search(rf"\b{w}|{w}", f, re.I)), "")
             out.append((f, l, None, word))
             used.update((f, l))
     if out:
@@ -59,6 +62,8 @@ def groups(cols, kind=None):
                        avoid=r"first|last|middle|school name|district name|building name|org|entity|county|city|site|lea|facility|corporation|division|agency|sau|email|phone")
             full = full or col([c for c in cols if c not in used], [rf"^{word}s?$"])
         if full:
+            if not word and out:
+                break                        # "NAME" next to "ADMINISTRATOR" is the school's name
             out.append((None, None, full, title))
             used.add(full)
             if not word:
@@ -67,6 +72,19 @@ def groups(cols, kind=None):
 
 
 GENERIC = {"Administrator", "Director", "Chief administrator", ""}
+_ONE = None
+
+
+def one_school_districts():
+    """District ids with exactly one school (most charters): their leader can stand for the school."""
+    global _ONE
+    if _ONE is None:
+        import sqlite3
+        from pathlib import Path
+        db = Path(__file__).resolve().parent.parent / "rma.sqlite"
+        con = sqlite3.connect(db)
+        _ONE = {r[0] for r in con.execute("select district_id from orgs where kind='school' group by district_id having count(*)=1")}
+    return _ONE
 
 
 def auto(ids, st, rows, default=None, kind=None, show=True):
@@ -75,7 +93,7 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
         print(f"  {st}: no rows"); return
     cols = list(rows[0])
     gs = groups(cols, kind)
-    c_title = col(cols, [r"title|position|pos\.|role|job|assignment"], avoid=r"name|first|last|salutation|begin|expire|date|org|linked|phone|contact|email|title (i|1)\b|number")
+    c_title = col(cols, [r"^(pos\.?|position) ?name$"]) or col(cols, [r"title|position|pos\.|role|job|assignment"], avoid=r"name|first|last|salutation|begin|expire|date|org|linked|phone|contact|email|title (i|1)\b|number")
     c_nces_s = col(cols, [r"nces"], avoid=r"dist|lea|agency|corp")
     c_nces_d = col(cols, [r"nces"], avoid=r"school|sch\b|building|site")
     c_sch = col(cols, [r"branch"]) or col(cols, [r"school|building|site|campus|bldg|attendance center|entity|location", r"number|code|\bid\b|\bno\b|num|#"], avoid=r"nces|aun|district|lea|isd|county|agreement|type|chartering|phone|first|last|name|zip")
@@ -143,6 +161,8 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
                       (ids.named(st, "L", r.get(c_dname), r.get(c_city) if c_city else None) if c_dname else None)
                 if org and school_level and kind == "school" and role not in ("principal", "assistant_principal"):
                     pass
+            if org and org[0] == "L" and school_level and org[1:] not in one_school_districts():
+                continue                     # school not found: don't list a principal under the whole district
             if not role and not default and org and not c_title:
                 sname, dname = (r.get(c_sname) or "") if c_sname else "", (r.get(c_dname) or "") if c_dname else ""
                 if org[0] == "L" and sname and Ids.norm(sname) != Ids.norm(dname):

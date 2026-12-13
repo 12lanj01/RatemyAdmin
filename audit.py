@@ -40,7 +40,8 @@ def one_apart(a, b):
 
 def audit(con):
     con.row_factory = sqlite3.Row
-    orgs = {r["id"]: r for r in con.execute("select id, kind, name, state from orgs")}
+    orgs = {r["id"]: r for r in con.execute("select id, kind, name, state, district_id from orgs")}
+    one_school = {r[0] for r in con.execute("select district_id from orgs where kind='school' group by district_id having count(*)=1")}
     rows = con.execute("select id, org_id, name, title, role, source, source_url from admins").fetchall()
     by_org = collections.defaultdict(list)
     for r in rows:
@@ -54,7 +55,8 @@ def audit(con):
         nm = r["name"] or ""
         if PLACE.search(nm) or len(nm.split()) < 2 or re.search(r"\d", nm):
             flags[r["id"]] = "not_a_person"
-        elif o["kind"] == "district" and r["role"] in ("principal", "assistant_principal") and r["source"] == "state":
+        elif o["kind"] == "district" and r["role"] in ("principal", "assistant_principal") and r["source"] == "state" \
+                and o["district_id"] not in one_school:      # one-school districts: export places them on the school
             flags[r["id"]] = "principal_at_district"
 
     for oid, lst in by_org.items():

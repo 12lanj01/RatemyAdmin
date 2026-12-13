@@ -20,12 +20,34 @@ def coverage(con, st):
     return {k: con.execute(q, (st, k)).fetchone() for k in ("school", "district")}
 
 
+sys.path.insert(0, str(ROOT))
+import audit  # noqa: E402
+
+
+def flags_by_state(db):
+    f, orgs, rows = audit.audit(sqlite3.connect(db))
+    out = {}
+    for i, reason in f.items():
+        st = orgs[rows[i]["org_id"]]["state"]
+        out.setdefault(st, {}).setdefault(reason, 0)
+        out[st][reason] += 1
+    return out
+
+
 tmp = Path(tempfile.mkdtemp()) / "rma.sqlite"
 shutil.copy(ROOT / "rma.sqlite", tmp)
 before = {st: coverage(sqlite3.connect(tmp), st) for st in states}
+flags_before = flags_by_state(tmp)
 report = adapters.load([k for k in adapters.ADAPTERS if k[:2] in states], db=tmp)
 con = sqlite3.connect(tmp)
+flags_after = flags_by_state(tmp)
 for st in states:
+    print(f"\n===== AUDIT {st}: flagged before {flags_before.get(st, {})}  after {flags_after.get(st, {})}")
+    for r in con.execute("""select o.name, a.name, a.title, a.role from admins a join orgs o on o.id=a.org_id where o.state=? and a.source='state'
+                            and (o.name like 'Eagle Butte%' or o.name like 'Avon%' or o.name like 'Prague%' or o.name like 'Anderson County%'
+                                 or o.name like 'Rock Creek%' or o.name like 'Shelburne%' or o.name like 'David City%' or o.name like 'Albuquerque%')
+                            order by o.name""", (st,)):
+        print("   watch:", " | ".join(str(x) for x in r))
     after = coverage(con, st)
     print(f"\n===== DRY RUN {st}: {report}")
     for k in ("school", "district"):
