@@ -402,7 +402,7 @@ def host_of(u):
 # school names that land in a "person" column ("Ackerman Elementary School", "Rocketship Discovery Prep")
 NOT_PERSON = re.compile(r"\b(school|academy|elementary|prep|institute|program|campus|charter|district|sch|jr-sr|k-?12|department|departments)\b|^select |contact$", re.I)
 # website text the crawler can mistake for a name ("Reader's Choice Award Winner", "Homeless Liason", "Equity Committee")
-NOT_PERSON_WEB = re.compile(r"\b(liaison|liason|liasion|award|winner|choice|committees?|counselor'?s?|bookings?|event|details|page|newsletters?|members|stakeholder|parental|homeless)\b", re.I)
+NOT_PERSON_WEB = re.compile(r"\b(liaison|liason|liasion|award|winner|choice|committees?|counselor'?s?|bookings?|event|details|page|newsletters?|members|stakeholder|parental|homeless|requirements?|graduation|calendars?|handbooks?|registration|enrollment|policies|policy|forms|menus?|information|resources|schedules?|directory|announcements?|transcripts?|athletics|curriculum|department)\b", re.I)
 _NICK = None
 
 
