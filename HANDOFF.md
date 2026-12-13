@@ -21,10 +21,10 @@ A map-first public site where teachers, staff, parents, students and community m
 
 ## Moving everything to another Claude account
 Artifacts, scheduled tasks and chats can't be shared outside the account's organization, so they are recreated, not moved. Nothing is lost because the source of truth is this repo.
-1. **Back up the database first.** In the prototype: Console › Switches › Backup › "Download a backup". That JSON file holds every rating, comment, addition, claim, message, reply and setting, as a flat `{"collection/doc": data}` map. Commit it to the repo as `backup/db-YYYY-MM-DD.json` (or keep it somewhere private: it contains visitors' contact-form emails).
+1. **Optional safety copy.** In the prototype: Console › Switches › Backup › "Download a backup". As of Dec 12, 2026 the prototype's database holds only test data (three rounds of fake testers, all tagged `test: true`) plus one test rating on Russell Davis. The one real approved addition (Dena Jaminet, Sanford Elementary, CO) is now in the repo's data files. So the new account can **start with an empty database**; no restore is needed.
 2. **In the new account:** start a Claude Code session with this GitHub repo connected (Claude Code on the web, or the desktop app). Ask Claude to read `HANDOFF.md`.
 3. **Republish the site:** publish `site/index.html` as a new artifact with `root: site`, every file under `site/data`, `site/geo` and `site/us.json`, and the capabilities below. The new artifact gets a new link and an empty database.
-4. **Restore the data:** have Claude write the backup's documents into the new artifact's database (ArtifactData batch writes, 50 at a time). Notes: ratings are tied to each rater's id in the old account, so old raters can't edit them in the new one; test data is tagged `test: true` and can be skipped.
+4. **Only if real data exists by then:** restore it from a backup file by writing its documents into the new artifact's database (ArtifactData batch writes, 50 at a time), skipping anything tagged `test: true`.
 5. **Recreate the daily moderator** as a scheduled task from `moderator/DAILY_MODERATOR.md`, with the new artifact's URL.
 6. **Design canvases:** create a new Design artifact and publish the files from `design/…/` to it (keep `canvas.json`).
 7. Turn off the old scheduled task in the work account once the new one runs.
