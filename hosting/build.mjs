@@ -1,9 +1,9 @@
 // Builds the Firebase Hosting copy of the site into public/ and the access rules into build/.
-//   node build.mjs            (needs Python 3 for the search pieces)
+//   node build.mjs            (Node only)
 // OWNER_UID: the owner's Firebase sign-in id, from the environment or a git-ignored .owner file next to this one.
 // Without it the rules let nobody act as owner (safe default for a first deploy).
 import { build } from "esbuild";
-import { execFileSync } from "node:child_process";
+import { buildChunks } from "./search_chunks.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -18,7 +18,7 @@ fs.mkdirSync(pub, { recursive: true });
 fs.cpSync(site, pub, { recursive: true, filter: (src) => !/search-(people|places)\.json$/.test(src) });
 
 // search in small pieces instead of the two ~10 MB files
-execFileSync("python3", [path.join(repo, "build_search_chunks.py"), path.join(site, "data"), path.join(pub, "data", "search")], { stdio: "inherit" });
+buildChunks(path.join(site, "data"), path.join(pub, "data", "search"));
 
 // the Firebase stand-in for the Claude runtime, loaded before the page's own script
 await build({ entryPoints: [path.join(here, "src", "adapter.js")], bundle: true, minify: true, format: "iife", target: "es2020", outfile: path.join(pub, "fb", "fb.js"), logLevel: "warning" });

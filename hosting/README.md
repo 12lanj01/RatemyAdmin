@@ -7,7 +7,7 @@ calls with Firebase. The same `site/` still publishes as the Claude artifact.
 
 What the build does (`npm run build`):
 - copies `site/` into `public/`, minus the two ~10 MB search files;
-- splits search into ~230 small pieces plus a word list (`build_search_chunks.py`); typing loads only the pieces it needs
+- splits search into ~230 small pieces plus a word list (`search_chunks.mjs`); typing loads only the pieces it needs
   (a typical search fetches 100–250 KB compressed instead of about 2.6 MB);
 - bundles the adapter into `public/fb/fb.js` and adds it before the page's script;
 - marks every page `noindex` and adds a `robots.txt` that blocks crawlers (test address);

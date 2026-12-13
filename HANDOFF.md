@@ -49,7 +49,7 @@ Capabilities for the artifact (pass on the first publish):
 
 ## Firebase test build (Dec 13, 2026)
 `hosting/` holds the Firebase version: a stand-in for the Claude runtime (`hosting/src/adapter.js`), Firestore access rules,
-search split into small pieces (`build_search_chunks.py`), and the Hosting config. It deploys to a hidden test address
+search split into small pieces (`hosting/search_chunks.mjs`), and the Hosting config. It deploys to a hidden test address
 (`<project-id>.web.app`, noindex). Setup steps and known gaps: `hosting/README.md`. Items 1, 2 and the search split in 6 below
 are done there; 3–5 and real page addresses are still open. The domain is not pointed at it.
 
