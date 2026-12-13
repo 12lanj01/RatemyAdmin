@@ -75,6 +75,11 @@ async def main(a):
 
         t0 = time.time()
         await asyncio.gather(*(one(*t) for t in todo))
+        retry = [t for t in todo if t[0] not in found]
+        if retry and why.get("TimeoutError"):                     # slow pages: one more try, two at a time
+            print(f"Idaho: retrying {len(retry)} pages", flush=True)
+            sem, why["TimeoutError"] = asyncio.Semaphore(2), 0
+            await asyncio.gather(*(one(*t) for t in retry))
         await br.close()
     print(f"Idaho: websites found for {len(found)} of {len(todo)} in {time.time() - t0:.0f}s; outcomes {why}")
     for oid, (href, name) in list(found.items())[:25]:
