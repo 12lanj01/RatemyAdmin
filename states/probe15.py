@@ -11,8 +11,7 @@ OUT = Path("probe"); OUT.mkdir(exist_ok=True)
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36 RateMyAdminBot/0.1 (+https://github.com/12lanj01/RatemyAdmin)")
 PAGES = [
-    ("WI", "https://apps6.dpi.wi.gov/SchDirPublic/contacts"),
-    ("WI", "https://apps6.dpi.wi.gov/SchDirPublic/schools"),
+    ("WI", "https://apps6.dpi.wi.gov/SchDirPublic/contacts/statewide-downloads"),
 ]
 CLICK = re.compile(r"export|download|excel|csv|xlsx|spreadsheet", re.I)
 
@@ -35,11 +34,19 @@ def show_file(path):
             rows = [[("" if c is None else str(c)) for c in r] for r in ws.iter_rows(values_only=True, max_row=8)]
         else:
             text = data.decode("utf-8-sig", errors="replace")
-            rows = list(csv.reader(io.StringIO(text)))[:8]
+            rows = list(csv.reader(io.StringIO(text)))
     except Exception as e:
         print("    could not read:", e)
-    for r in rows:
+    for r in rows[:8]:
         print("     ", r[:30])
+    if len(rows) > 2:
+        import collections
+        head = rows[0]
+        print(f"    {len(rows) - 1} data rows")
+        for i, h in enumerate(head):
+            vals = collections.Counter(r[i] for r in rows[1:] if i < len(r))
+            if len(vals) <= 80 or re.search(r"title|position|role|type|contact", h, re.I):
+                print(f"    [{h}] {len(vals)} distinct:", vals.most_common(40))
 
 
 def visit(ctx, st, url, n):

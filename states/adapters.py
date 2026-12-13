@@ -379,6 +379,8 @@ def ga(ids):
     data = get(GA_CSV).content
     rows = table(data, find="Principal Name")
     print(f"  GA: {len(rows)} rows, columns {list(rows[0])[:12] if rows else []}")
+    for r in rows[:4]:
+        print("   ", {k: v for k, v in r.items() if v})
     lea_cache = {}
     for r in rows:
         dist, school = r.get("District") or "", r.get("School") or ""
