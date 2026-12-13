@@ -3054,7 +3054,9 @@ async function conSwitches(){
     <div id="opStates"></div></section>
   <section class="csec"><h2>One person</h2><p class="sub">For a legal request or a mix-up. Lock stops new ratings. Hide takes the profile down.</p>
     <input class="tin" id="opPq" placeholder="Find a person by name" aria-label="Find a person by name" style="margin:10px 0"><div id="opPres"></div><div id="opPeople"></div></section>
-  <section class="csec"><h2>Recent changes</h2><div id="opLog"></div></section>`;
+  <section class="csec"><h2>Recent changes</h2><div id="opLog"></div></section>
+  <section class="csec"><h2>Backup</h2><p class="sub">Everything people have saved on the site (ratings, comments, additions, claims, messages, replies and these settings) in one file. Keep a copy before big changes or a move.</p>
+    <div class="btns"><button type="button" class="btn pri" data-backup>Download a backup</button></div><span class="fine" id="bkMsg" aria-live="polite"></span></section>`;
   const drawLog=()=>{$("opLog").innerHTML=OPSN.log?.length?`<ul class="oplog">${OPSN.log.slice().reverse().slice(0,15).map(x=>`<li><span>${esc(String(x.at||"").slice(0,16).replace("T"," "))}</span>${esc(String(x.t||""))}</li>`).join("")}</ul>`:`<p class="sub">No changes yet.</p>`};
   el.querySelectorAll("[data-sw]").forEach(x=>x.onchange=async()=>{const k=x.dataset.sw,t=SW.find(s=>s[0]===k)[1];x.disabled=true;
     try{await setOps({[k]:x.checked},`${t}: ${x.checked?"on":"off"}`);conSwitches()}catch(e){toast(writeErr(e));x.disabled=false}});
@@ -3084,6 +3086,21 @@ async function conSwitches(){
       await loadState(d.fips);const a=admins[off[d.fips].a0+d.ai];if(!a)return;
       try{await setOps({people:{[rkey(a)]:{m,n:a.name,f:d.fips,at:new Date().toISOString()}}},`${a.name}: ${m==="hide"?"hidden":"locked"}`);$("opPq").value="";box.innerHTML="";drawPeople();drawLog()}catch(e){toast(writeErr(e))}})},250)};
   drawPeople();drawLog();
+  el.querySelector("[data-backup]").onclick=async e=>{const b=e.currentTarget;b.disabled=true;$("bkMsg").textContent="Gathering…";
+    try{const json=await backupAll(),dl=await window.claude?.use?.("downloads");
+      if(!dl){$("bkMsg").textContent="Downloads aren't available in this view. Open the site in a browser on a computer.";b.disabled=false;return}
+      await dl.save({filename:`rate-my-school-admin-backup-${today()}.json`,data:json});$("bkMsg").textContent="Saved.";
+    }catch(err){console.error(err);$("bkMsg").textContent=err?.code==="declined"?"Not saved.":"Couldn't make the backup: "+(err?.message||err)}
+    b.disabled=false};
+}
+// every document the site keeps, as one flat {"collection/doc": data} map (the same shape the test tools use)
+async function backupAll(){
+  const out={},put=(path,snap)=>snap.docs.forEach(d=>{out[`${path}/${d.id}`]=d.data()});
+  for(const c of ["ratings","added","verified","ops","opsnotes","claims","claimcodes","profiles"]){try{put(c,await RT.db.collection(c).get())}catch(e){console.error(c,e)}}
+  for(const c of ["held","suggestions","contact","replies"]){
+    try{const top=await RT.db.collection(c).get();put(c,top);
+      for(const u of top.docs){try{put(`${c}/${u.id}/items`,await RT.db.collection(`${c}/${u.id}/items`).get())}catch(e){console.error(c,u.id,e)}}}catch(e){console.error(c,e)}}
+  return JSON.stringify({exportedAt:new Date().toISOString(),site:"Rate My School Admin",docs:out},null,1);
 }
 async function conClaims(){
   const el=$("cBody");el.innerHTML=`<p class="sub">Loading…</p>`;
