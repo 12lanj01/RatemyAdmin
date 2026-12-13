@@ -1,0 +1,108 @@
+"""Quality audit of rma.sqlite. Finds listings that are probably wrong and says why.
+
+    python audit.py            # print counts by problem and state, write out/audit.csv
+    python audit.py --ids      # also print the ids rma.py export will hide (used by export)
+
+Problems:
+  not_a_person     the "name" is a school/district/place, not a person
+  principal_at_district  a principal (or AP) attached to a district instead of a school
+  ambiguous_head   2+ people with the same plain head title (Superintendent / Principal / Director)
+                   from one state file for one organization, and nothing to tell which is real
+  duplicate_spelling  same organization, same last name, first names one letter apart (Eric / Erich)
+For ambiguous_head, a person is kept (not flagged) when the organization's own website, read by the
+crawler, also lists that person with a head title. The others in that group are flagged.
+"""
+import collections, csv, os, re, sqlite3, sys
+
+DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "rma.sqlite")
+PLACE = re.compile(r"\b(school|schools|elementary|elem|middle|high|secondary|academy|district|center|centre|campus|"
+                   r"county|charter|learning|institute|program|preparatory|prep|primary|intermediate|junior|"
+                   r"montessori|virtual|online|public|usd|isd|cusd|no\.)\b", re.I)
+HEADS = {"superintendent": re.compile(r"^(superintendent|supt\.?|superintendent of schools|director|executive director|"
+                                       r"chief administrator|administrator|head of school)$", re.I),
+         "principal": re.compile(r"^(principal|head of school|director|building principal)$", re.I)}
+HEAD_WORD = re.compile(r"superintendent|principal|head of school|executive director|chief executive|ceo\b", re.I)
+
+
+def last(n):
+    p = n.split()
+    return p[-1].lower() if p else ""
+
+
+def one_apart(a, b):
+    if a == b or abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    s, l = sorted((a, b), key=len)
+    return any(l[:i] + l[i + 1:] == s for i in range(len(l)))
+
+
+def audit(con):
+    con.row_factory = sqlite3.Row
+    orgs = {r["id"]: r for r in con.execute("select id, kind, name, state from orgs")}
+    rows = con.execute("select id, org_id, name, title, role, source, source_url from admins").fetchall()
+    by_org = collections.defaultdict(list)
+    for r in rows:
+        by_org[r["org_id"]].append(r)
+    flags = {}                                     # admin id -> reason
+
+    for r in rows:
+        o = orgs.get(r["org_id"])
+        if not o:
+            continue
+        nm = r["name"] or ""
+        if PLACE.search(nm) or len(nm.split()) < 2 or re.search(r"\d", nm):
+            flags[r["id"]] = "not_a_person"
+        elif o["kind"] == "district" and r["role"] in ("principal", "assistant_principal") and r["source"] == "state":
+            flags[r["id"]] = "principal_at_district"
+
+    for oid, lst in by_org.items():
+        o = orgs.get(oid)
+        if not o:
+            continue
+        crawled_heads = {x["name"].lower() for x in lst if x["source"] != "state" and HEAD_WORD.search(x["title"] or "")}
+        groups = collections.defaultdict(list)
+        for x in lst:
+            if x["source"] == "state" and x["id"] not in flags and x["role"] in HEADS and HEADS[x["role"]].match((x["title"] or "").strip()):
+                groups[(x["role"], x["source_url"])].append(x)
+        for g in groups.values():
+            names = {x["name"].lower() for x in g}
+            if len(names) < 2:
+                continue
+            confirmed = names & crawled_heads
+            for x in g:
+                if x["name"].lower() not in confirmed:
+                    flags[x["id"]] = "ambiguous_head"
+
+        live = [x for x in lst if x["id"] not in flags]
+        for i, a in enumerate(live):
+            for b in live[i + 1:]:
+                if a["name"] != b["name"] and last(a["name"]) == last(b["name"]) and \
+                        one_apart(a["name"].split()[0].lower(), b["name"].split()[0].lower()):
+                    worse = b if a["source"] == "state" and b["source"] != "state" else (a if len(a["name"]) < len(b["name"]) else b)
+                    flags.setdefault(worse["id"], "duplicate_spelling")
+    return flags, orgs, {r["id"]: r for r in rows}
+
+
+def main():
+    con = sqlite3.connect(DB)
+    flags, orgs, rows = audit(con)
+    by = collections.Counter((reason, orgs[rows[i]["org_id"]]["state"]) for i, reason in flags.items())
+    total = collections.Counter(flags.values())
+    print(f"{len(rows)} listings, {len(flags)} flagged")
+    for reason, n in total.most_common():
+        top = sorted(((st, c) for (rs, st), c in by.items() if rs == reason), key=lambda t: -t[1])[:12]
+        print(f"  {reason}: {n}   " + ", ".join(f"{st} {c}" for st, c in top))
+    os.makedirs("out", exist_ok=True)
+    with open("out/audit.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["reason", "state", "org", "org_name", "name", "title", "role", "source_url"])
+        for i, reason in sorted(flags.items(), key=lambda t: (t[1], orgs[rows[t[0]]["org_id"]]["state"])):
+            r = rows[i]; o = orgs[r["org_id"]]
+            w.writerow([reason, o["state"], o["id"], o["name"], r["name"], r["title"], r["role"], r["source_url"]])
+    print("wrote out/audit.csv")
+
+
+if __name__ == "__main__":
+    main()

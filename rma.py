@@ -464,12 +464,23 @@ def cmd_export(a):
         schools_in[did_].append((oid_, n_))
     rows = con.execute("""select a.name,a.title,a.role,a.email_domain,a.source_url,a.found_at,
                                  o.kind,o.name,o.district_id,o.district,o.city,o.state,o.website,
-                                 coalesce(a.source,'scrape'),o.id
+                                 coalesce(a.source,'scrape'),o.id,a.id
                           from admins a join orgs o on o.id=a.org_id
                           order by coalesce(a.source,'scrape')='state'""").fetchall()   # state rows last, so they win
     best, domains, dropped = {}, defaultdict(set), 0
     official_supt = defaultdict(set)
-    for name, title, role, dom, src, ts, kind, oname, did, district, city, st, web, source, oid in rows:
+    # listings the quality audit says are probably wrong (see audit.py) never reach the site,
+    # and an ambiguous state list doesn't get to overrule what a district's own site says
+    import audit
+    flagged = audit.audit(sqlite3.connect(DB))[0]
+    reasons = defaultdict(int)
+    for i in flagged:
+        reasons[flagged[i]] += 1
+    print("held back by the audit:", dict(reasons))
+    for name, title, role, dom, src, ts, kind, oname, did, district, city, st, web, source, oid, aid in rows:
+        if aid in flagged:
+            dropped += 1
+            continue
         if name.isupper() or name.islower():
             name = fix_case(name)
         if source == "state":
