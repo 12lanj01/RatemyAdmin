@@ -318,7 +318,52 @@ def ri(ids):
                 yield org, person(who), title, role, url
 ri.url = RI_DIR
 
-ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri}
+SC_ARC = "https://services5.arcgis.com/tMDU4iABlmKqkZWJ/arcgis/rest/services/SC_SchoolDirectory_view/FeatureServer"
+SC_SCHOOLS, SC_DISTRICTS = 18, 20      # layer ids: every school with its principal; every district with its superintendent
+
+
+def arcgis_rows(url, layer, fields):
+    """All records of a public ArcGIS layer, a page at a time."""
+    out, offset = [], 0
+    with httpx.Client(headers={"User-Agent": UA}, follow_redirects=True, timeout=120) as c:
+        while True:
+            r = c.get(f"{url}/{layer}/query", params={"where": "1=1", "outFields": fields, "returnGeometry": "false",
+                                                      "orderByFields": "OBJECTID", "resultOffset": offset,
+                                                      "resultRecordCount": 1000, "f": "json"})
+            r.raise_for_status()
+            d = r.json()
+            if "error" in d:
+                raise RuntimeError(d["error"])
+            page = [f["attributes"] for f in d.get("features", [])]
+            out += page
+            if not page or not d.get("exceededTransferLimit"):
+                return out
+            offset += len(page)
+
+
+def interim(raw):
+    """'Interim - Mr. John Roe' -> ('Mr. John Roe', 'Interim ')."""
+    m = re.match(r"^\s*\(?(acting|interim)\)?\s*[-:,]?\s*(.*)$", raw or "", re.I)
+    return (m.group(2), m.group(1).title() + " ") if m else (raw, "")
+
+
+def sc(ids):
+    """SC Department of Education school directory (its public ArcGIS service): principal of every school
+    (PrinFullName, keyed by the 7-digit state school id) and superintendent of every district."""
+    schools = arcgis_rows(SC_ARC, SC_SCHOOLS, "SID,SchoolName,PrinFullName,District_Name")
+    print(f"  SC: {len(schools)} school rows ({len({s['SID'] for s in schools})} distinct ids)")
+    for s in schools:
+        raw, pre = interim(s.get("PrinFullName"))
+        yield (ids.state("SC", "S", s.get("SID")) or ids.named("SC", "S", s.get("SchoolName"))), person(raw), pre + "Principal", "principal"
+    districts = arcgis_rows(SC_ARC, SC_DISTRICTS, "DistrictID,SD_Name,District_Name,Name")
+    print(f"  SC: {len(districts)} district rows")
+    for d in districts:
+        raw, pre = interim(d.get("Name"))
+        yield (ids.state("SC", "L", str(d.get("DistrictID") or "").zfill(4)) or ids.named("SC", "L", d.get("District_Name"))), \
+            person(raw), pre + "Superintendent", "superintendent"
+sc.url = SC_ARC
+
+ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc}
 
 
 # ---------- load ----------
