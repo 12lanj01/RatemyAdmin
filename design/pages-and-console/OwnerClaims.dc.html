@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Your console: claims and numbers</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Inter+Tight:wght@700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#12463a}a:hover{color:#0a2d25}
+</style>
+</helmet>
+<div style="width: 1200px; height: 1400px; box-sizing: border-box; padding: 40px 56px; background: #ffffff; font-family: Inter, sans-serif; color: #15171c; display: flex; flex-direction: column; gap: 26px">
+<h1 style="margin: 0; font: 800 36px/1.1 'Inter Tight', Inter, sans-serif; letter-spacing: -0.02em">Console</h1>
+<nav aria-label="Console sections" style="display: flex; gap: 6px; border-bottom: 1px solid #e4e6eb">
+<a href="#" style="padding: 10px 16px; font-size: 15px; font-weight: 600; text-decoration: none; color: #5d6370; border-bottom: 3px solid transparent; margin-bottom: -1px">Review (4)</a>
+<a href="#" style="padding: 10px 16px; font-size: 15px; font-weight: 600; text-decoration: none; color: #12463a; border-bottom: 3px solid #12463a; margin-bottom: -1px">Claims (2)</a>
+<a href="#" style="padding: 10px 16px; font-size: 15px; font-weight: 600; text-decoration: none; color: #5d6370; border-bottom: 3px solid transparent; margin-bottom: -1px">Switches</a>
+<a href="#" style="padding: 10px 16px; font-size: 15px; font-weight: 600; text-decoration: none; color: #5d6370; border-bottom: 3px solid transparent; margin-bottom: -1px">Numbers</a>
+</nav>
+<sc-for list="{{claims}}" as="c" hint-placeholder-count="2">
+<div style="border: 1px solid #e4e6eb; border-radius: 14px; padding: 20px 22px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+<span style="display: flex; flex-direction: column; gap: 3px"><b style="font-size: 18px">{{c.n}}</b><span style="font-size: 14.5px; color: #5d6370">{{c.where}}</span><span style="font-size: 14.5px">{{c.email}}</span></span>
+<span style="font-size: 13.5px; color: #5d6370">{{c.when}}</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<sc-for list="{{c.checks}}" as="k" hint-placeholder-count="3">
+<span style="display: flex; align-items: center; gap: 8px; font-size: 14.5px; color: {{k.ink}}; font-weight: 600"><span style="width: 20px; height: 20px; border-radius: 99px; background: {{k.ink}}; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 12px">{{k.mark}}</span>{{k.t}}</span>
+</sc-for>
+</div>
+<div style="display: flex; justify-content: flex-end; gap: 10px; border-top: 1px solid #eef0f3; padding-top: 14px">
+<button type="button" style="border: 1px solid #e4e6eb; background: #ffffff; border-radius: 99px; padding: 10px 18px; font: 600 14.5px Inter, sans-serif">Turn down</button>
+<button type="button" style="border: 1px solid #12463a; color: #12463a; background: #ffffff; border-radius: 99px; padding: 10px 18px; font: 700 14.5px Inter, sans-serif">{{c.second}}</button>
+<button type="button" style="border: 0; background: #12463a; color: #ffffff; border-radius: 99px; padding: 10px 22px; font: 700 14.5px Inter, sans-serif">Approve</button>
+</div>
+</div>
+</sc-for>
+<section style="display: flex; flex-direction: column; gap: 14px; margin-top: 8px">
+<h2 style="margin: 0; font: 800 24px/1.15 'Inter Tight', Inter, sans-serif">Numbers <span style="font: 600 14px Inter, sans-serif; color: #5d6370">(its own tab)</span></h2>
+<div style="border: 1px solid #e4e6eb; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px">
+<b style="font-size: 15px">Ratings, last 14 days</b>
+<div style="display: flex; align-items: flex-end; gap: 8px; height: 120px">
+<sc-for list="{{days}}" as="d" hint-placeholder-count="14"><span style="flex: 1; height: {{d}}; background: #12463a; border-radius: 4px 4px 0 0; display: block"></span></sc-for>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<div style="border: 1px solid #e4e6eb; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px">
+<b style="font-size: 15px">Busiest states this week</b>
+<sc-for list="{{busy}}" as="b" hint-placeholder-count="4"><span style="display: flex; justify-content: space-between; font-size: 14.5px; padding: 6px 0; border-bottom: 1px solid #eef0f3"><span>{{b.n}}</span><b>{{b.v}}</b></span></sc-for>
+</div>
+<div style="border: 1px solid #e4e6eb; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px">
+<b style="font-size: 15px">Health</b>
+<sc-for list="{{health}}" as="h" hint-placeholder-count="4"><span style="display: flex; justify-content: space-between; font-size: 14.5px; padding: 6px 0; border-bottom: 1px solid #eef0f3"><span>{{h.n}}</span><b>{{h.v}}</b></span></sc-for>
+</div>
+</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":1400}}'>
+class Component extends DCLogic {
+renderVals() {
+const ok = (t) => ({ t, ink: '#12463a', mark: '✓' }), warn = (t) => ({ t, ink: '#a1401f', mark: '!' });
+return {
+claims: [
+{ n: 'Dennis Montone', where: 'Principal · Applied Technology High School · Paramus, NJ', email: 'dmontone@bergen.org', when: 'Today, 9:41 AM', second: 'Email the code', checks: [ ok('Email matches the district website, bergen.org'), ok('Name matches the person listed'), ok('Entered the emailed code') ] },
+{ n: 'Sam Patel', where: 'Superintendent · Osage City USD 420, KS', email: 'sampatel1977@gmail.com', when: 'Yesterday', second: 'Ask for a work email', checks: [ warn('Personal email, not the district’s'), ok('Name matches the person listed'), warn('Code not entered yet') ] }
+],
+days: [ '30%', '42%', '38%', '55%', '61%', '48%', '35%', '52%', '70%', '66%', '80%', '74%', '92%', '85%' ],
+busy: [ { n: 'New Jersey', v: '64' }, { n: 'Ohio', v: '41' }, { n: 'Texas', v: '33' }, { n: 'Kansas', v: '19' } ],
+health: [ { n: 'Comments held for review', v: '6%' }, { n: 'Additions waiting', v: '3' }, { n: 'Corrections waiting', v: '5' }, { n: 'Claimed profiles', v: '12' } ]
+};
+}
+}
+</script>
+</body>
+</html>

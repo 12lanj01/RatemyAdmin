@@ -1,0 +1,216 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "ArrowButton.dc.html": {
+      "h": 640,
+      "title": "D \u00b7 Name with arrow button",
+      "w": 1120,
+      "x": 1200,
+      "y": 680
+    },
+    "Artboard-w4tw.dc.html": {
+      "h": 600,
+      "handmade": true,
+      "page": "page-o4iyen",
+      "title": "Artboard 1",
+      "w": 800,
+      "x": 0,
+      "y": 0
+    },
+    "Chip.dc.html": {
+      "h": 560,
+      "title": "B \u00b7 Name chip",
+      "w": 1120,
+      "x": 1200,
+      "y": 0
+    },
+    "Main.dc.html": {
+      "h": 560,
+      "title": "A \u00b7 Underlined link",
+      "w": 1120,
+      "x": 0,
+      "y": 0
+    },
+    "MiniCard.dc.html": {
+      "h": 600,
+      "title": "C \u00b7 Mini profile card",
+      "w": 1120,
+      "x": 0,
+      "y": 680
+    },
+    "LiveHeader.dc.html": {
+      "x": 0,
+      "y": 1440,
+      "w": 1200,
+      "h": 880,
+      "title": "E \u00b7 Live today + header row"
+    },
+    "Blocks.dc.html": {
+      "x": 1280,
+      "y": 1440,
+      "w": 1200,
+      "h": 920,
+      "title": "F \u00b7 Each school its own block"
+    },
+    "SchoolHeading.dc.html": {
+      "x": 0,
+      "y": 2480,
+      "w": 1200,
+      "h": 900,
+      "title": "G \u00b7 School as a heading"
+    },
+    "Zebra.dc.html": {
+      "x": 1280,
+      "y": 2480,
+      "w": 1200,
+      "h": 880,
+      "title": "H \u00b7 Bands and a column divider"
+    },
+    "G2Green.dc.html": {
+      "x": 0,
+      "y": 3500,
+      "w": 1200,
+      "h": 900,
+      "title": "G2 \u00b7 Green school heading"
+    },
+    "G3Grouped.dc.html": {
+      "x": 1280,
+      "y": 3500,
+      "w": 1200,
+      "h": 960,
+      "title": "G3 \u00b7 School and leaders in one panel"
+    },
+    "G4Tiles.dc.html": {
+      "x": 0,
+      "y": 4580,
+      "w": 1200,
+      "h": 1040,
+      "title": "G4 \u00b7 Leader tiles, three across"
+    },
+    "G5Branch.dc.html": {
+      "x": 1280,
+      "y": 4580,
+      "w": 1200,
+      "h": 1080,
+      "title": "G5 \u00b7 Branch lines to leaders"
+    },
+    "R1Pill.dc.html": {
+      "x": 0,
+      "y": 5780,
+      "w": 1200,
+      "h": 960,
+      "title": "R1 \u00b7 School average as a pill by the name"
+    },
+    "R2Stat.dc.html": {
+      "x": 1280,
+      "y": 5780,
+      "w": 1200,
+      "h": 960,
+      "title": "R2 \u00b7 School average as a number on the right"
+    },
+    "ClaimForm.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1200,
+      "h": 940,
+      "title": "CL1 \u00b7 Claim form",
+      "page": "page-admin"
+    },
+    "ClaimedProfile.dc.html": {
+      "x": 1280,
+      "y": 0,
+      "w": 1200,
+      "h": 1100,
+      "title": "CL2 \u00b7 Claimed profile, as visitors see it",
+      "page": "page-admin"
+    },
+    "AdminHome.dc.html": {
+      "x": 2560,
+      "y": 0,
+      "w": 1200,
+      "h": 1320,
+      "title": "CL3 \u00b7 The administrator's own page",
+      "page": "page-admin"
+    },
+    "OwnerSwitches.dc.html": {
+      "x": 0,
+      "y": 1740,
+      "w": 1200,
+      "h": 1400,
+      "title": "OW1 \u00b7 Your console: switches",
+      "page": "page-admin"
+    },
+    "OwnerClaims.dc.html": {
+      "x": 1280,
+      "y": 1740,
+      "w": 1200,
+      "h": 1400,
+      "title": "OW2 \u00b7 Your console: claims and numbers",
+      "page": "page-admin"
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-12T10:20:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {
+    "claimTitle": {
+      "x": 0,
+      "y": -300,
+      "text": "Claiming a profile",
+      "kind": "title1",
+      "maxW": 3760,
+      "page": "page-admin"
+    },
+    "consoleTitle": {
+      "x": 0,
+      "y": 1440,
+      "text": "Your console (only you see it)",
+      "kind": "title1",
+      "maxW": 2480,
+      "page": "page-admin"
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Chip.dc.html",
+    "MiniCard.dc.html",
+    "ArrowButton.dc.html",
+    "Artboard-w4tw.dc.html",
+    "LiveHeader.dc.html",
+    "Blocks.dc.html",
+    "SchoolHeading.dc.html",
+    "Zebra.dc.html",
+    "G2Green.dc.html",
+    "G3Grouped.dc.html",
+    "G4Tiles.dc.html",
+    "G5Branch.dc.html",
+    "R1Pill.dc.html",
+    "R2Stat.dc.html",
+    "ClaimForm.dc.html",
+    "ClaimedProfile.dc.html",
+    "AdminHome.dc.html",
+    "OwnerSwitches.dc.html",
+    "OwnerClaims.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "page-1",
+      "name": "Page 1"
+    },
+    {
+      "id": "page-o4iyen",
+      "name": "Page 2"
+    },
+    {
+      "id": "page-admin",
+      "name": "Claiming and console"
+    }
+  ],
+  "title": "Principal name link options"
+}

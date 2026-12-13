@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>For administrators</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#1f3bd6}a:hover{color:#16299a}
+.navlink{color:#15171c;text-decoration:none;font-size:15px;font-weight:500}
+.navlink:hover{color:#1f3bd6}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #15171c; background: #ffffff; min-height: 100vh">
+
+  <header style="border-bottom: 1px solid #e4e6eb">
+    <div style="max-width: 1120px; margin: 0 auto; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+      <a href="Main.dc.html" style="font-weight: 700; font-size: 19px; color: #15171c; text-decoration: none">Rate My <span style="color: #1f3bd6">School Admin</span></a>
+      <nav aria-label="Main" style="display: flex; align-items: center; gap: 24px; flex-wrap: wrap">
+        <a class="navlink" href="Main.dc.html">Search</a>
+        <a class="navlink" href="District.dc.html">Districts</a>
+        <a class="navlink" href="Administrators.dc.html" aria-current="page" style="color: #1f3bd6">For administrators</a>
+      </nav>
+    </div>
+  </header>
+
+  <section style="background: #f4f5f8; border-bottom: 1px solid #e4e6eb">
+    <div style="max-width: 1120px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+      <div style="flex: 999 1 480px; min-width: 0">
+        <div style="font-size: 14px; font-weight: 600; color: #1f3bd6">For principals, superintendents and district leaders</div>
+        <h1 style="margin: 10px 0 0; font-size: 44px; line-height: 1.12; letter-spacing: -0.02em">Your profile is here. Make sure it's right, and have your say.</h1>
+        <p style="margin: 16px 0 0; font-size: 18px; line-height: 1.55; color: #5d6370; max-width: 600px">We list school leaders from public state directories and school websites. Claim your profile to correct your details, respond to feedback, and see what your community values.</p>
+      </div>
+      <form style="flex: 1 1 340px; min-width: 0; background: #ffffff; border: 1px solid #e4e6eb; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 10px 30px rgba(21,23,28,0.06)">
+        <h2 style="margin: 0; font-size: 20px">Claim your profile</h2>
+        <label for="claim-email" style="font-size: 14px; font-weight: 600">Your school or district email</label>
+        <input id="claim-email" type="email" placeholder="you@yourdistrict.org" style="font: 16px Inter, system-ui, sans-serif; border: 1px solid #d5d8df; border-radius: 10px; padding: 12px 14px; color: #15171c; background: #ffffff">
+        <button type="submit" style="font: 600 16px Inter, system-ui, sans-serif; background: #1f3bd6; color: #ffffff; border: 0; border-radius: 10px; padding: 13px 18px; cursor: pointer">Send me a sign-in link</button>
+        <p style="margin: 0; font-size: 13px; color: #5d6370; line-height: 1.5">We match your email's domain to your district and your name to our listing. Personal addresses go to manual review.</p>
+      </form>
+    </div>
+  </section>
+
+  <section aria-labelledby="steps-h" style="max-width: 1120px; margin: 0 auto; padding: 56px 24px 8px">
+    <h2 id="steps-h" style="margin: 0 0 22px; font-size: 26px">How it works</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+      <div style="border: 1px solid #e4e6eb; border-radius: 14px; padding: 22px">
+        <div style="width: 36px; height: 36px; border-radius: 99px; background: #1f3bd6; color: #ffffff; font-weight: 700; display: flex; align-items: center; justify-content: center">1</div>
+        <h3 style="margin: 14px 0 6px; font-size: 18px">Verify with your work email</h3>
+        <p style="margin: 0; color: #5d6370; font-size: 15px; line-height: 1.5">A one-time link to your district address confirms it's you. No password to remember.</p>
+      </div>
+      <div style="border: 1px solid #e4e6eb; border-radius: 14px; padding: 22px">
+        <div style="width: 36px; height: 36px; border-radius: 99px; background: #1f3bd6; color: #ffffff; font-weight: 700; display: flex; align-items: center; justify-content: center">2</div>
+        <h3 style="margin: 14px 0 6px; font-size: 18px">Check your details</h3>
+        <p style="margin: 0; color: #5d6370; font-size: 15px; line-height: 1.5">Fix your title or school, mark when you started or left, and add a short introduction.</p>
+      </div>
+      <div style="border: 1px solid #e4e6eb; border-radius: 14px; padding: 22px">
+        <div style="width: 36px; height: 36px; border-radius: 99px; background: #1f3bd6; color: #ffffff; font-weight: 700; display: flex; align-items: center; justify-content: center">3</div>
+        <h3 style="margin: 14px 0 6px; font-size: 18px">Respond in public</h3>
+        <p style="margin: 0; color: #5d6370; font-size: 15px; line-height: 1.5">Post one reply under any comment. Your reply shows with a verified badge.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ex-h" style="max-width: 1120px; margin: 0 auto; padding: 48px 24px 8px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+    <div style="flex: 1 1 320px; min-width: 0">
+      <h2 id="ex-h" style="margin: 0; font-size: 26px">A reply, not a takedown</h2>
+      <p style="margin: 12px 0 0; color: #5d6370; font-size: 16px; line-height: 1.55">Visitors see your side right under the comment. Thoughtful replies are often the most-read part of a profile.</p>
+    </div>
+    <div style="flex: 999 1 520px; min-width: 0; border: 1px solid #e4e6eb; border-radius: 14px; padding: 22px">
+      <div style="display: flex; gap: 10px; flex-wrap: wrap; font-size: 13px; color: #5d6370; align-items: center"><span style="color: #b87900; font-size: 15px">★★<span style="color: #c9cdd6">★★★</span></span><span>Parent or guardian</span><span>· 2025-26</span></div>
+      <p style="margin: 8px 0 0; font-size: 16px; line-height: 1.5">Hard to get a reply about my son's schedule change. Took three weeks and two visits.</p>
+      <div style="margin-top: 16px; background: #f4f5f8; border-radius: 12px; padding: 16px 18px">
+        <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 14px"><b>Response from Dana Whitfield</b><span style="font-size: 12px; font-weight: 600; color: #0b7a4b; border: 1px solid #0b7a4b; border-radius: 99px; padding: 1px 8px">Verified principal</span></div>
+        <p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #15171c">Thank you for raising this. Schedule changes now go through a shared form with a five-day reply time, and families can reach our counselor directly at the front office.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="can-h" style="max-width: 1120px; margin: 0 auto; padding: 48px 24px 8px">
+    <h2 id="can-h" style="margin: 0 0 20px; font-size: 26px">What you can and can't do</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+      <div style="border: 1px solid #e4e6eb; border-radius: 14px; padding: 22px">
+        <h3 style="margin: 0 0 12px; font-size: 17px">You can</h3>
+        <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.45">
+          <li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b7a4b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Correct your name, title, school and dates</li>
+          <li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b7a4b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Post one public reply to each comment</li>
+          <li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b7a4b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Flag a comment that breaks our guidelines for review</li>
+          <li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b7a4b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>See your ratings by area and by group, over time</li>
+        </ul>
+      </div>
+      <div style="border: 1px solid #e4e6eb; border-radius: 14px; padding: 22px">
+        <h3 style="margin: 0 0 12px; font-size: 17px">You can't</h3>
+        <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.45">
+          <li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5d6370" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M6 6l12 12M18 6L6 18"></path></svg>Remove honest ratings you disagree with</li>
+          <li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5d6370" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M6 6l12 12M18 6L6 18"></path></svg>See who wrote a rating</li>
+          <li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5d6370" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M6 6l12 12M18 6L6 18"></path></svg>Rate yourself or your own school's leaders</li>
+          <li style="display: flex; gap: 10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5d6370" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M6 6l12 12M18 6L6 18"></path></svg>Pay to change or hide anything</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="fair-h" style="max-width: 1120px; margin: 0 auto; padding: 48px 24px 8px">
+    <h2 id="fair-h" style="margin: 0 0 20px; font-size: 26px">How we keep it fair</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px">
+      <div><div style="font-weight: 600; margin-bottom: 6px">Experiences, not accusations</div><div style="color: #5d6370; font-size: 15px; line-height: 1.5">Questions ask about communication, support and fairness. Claims of crimes or private matters are removed.</div></div>
+      <div><div style="font-weight: 600; margin-bottom: 6px">One rating per person</div><div style="color: #5d6370; font-size: 15px; line-height: 1.5">Raters can edit their own rating, but can't pile on with many.</div></div>
+      <div><div style="font-weight: 600; margin-bottom: 6px">"Early" until 3 ratings</div><div style="color: #5d6370; font-size: 15px; line-height: 1.5">A single review never reads as a verdict.</div></div>
+      <div><div style="font-weight: 600; margin-bottom: 6px">No "worst" lists</div><div style="color: #5d6370; font-size: 15px; line-height: 1.5">We highlight strong leaders and never rank people from the bottom.</div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq-h" style="max-width: 1120px; margin: 0 auto; padding: 48px 24px 64px">
+    <h2 id="faq-h" style="margin: 0 0 12px; font-size: 26px">Questions</h2>
+    <details style="border-bottom: 1px solid #e4e6eb; padding: 16px 0"><summary style="font-weight: 600; font-size: 16px; cursor: pointer">Where does my information come from?</summary><p style="margin: 10px 0 0; color: #5d6370; font-size: 15px; line-height: 1.55">State education department directories, county directories and your school's own website. Each listing shows its source and the date we found it.</p></details>
+    <details style="border-bottom: 1px solid #e4e6eb; padding: 16px 0"><summary style="font-weight: 600; font-size: 16px; cursor: pointer">I've left that school. Can my profile move with me?</summary><p style="margin: 10px 0 0; color: #5d6370; font-size: 15px; line-height: 1.55">Yes. Mark your end date and new role, and past ratings stay attached to the job they were about.</p></details>
+    <details style="border-bottom: 1px solid #e4e6eb; padding: 16px 0"><summary style="font-weight: 600; font-size: 16px; cursor: pointer">What if a comment is false or crosses a line?</summary><p style="margin: 10px 0 0; color: #5d6370; font-size: 15px; line-height: 1.55">Flag it with a short reason. A person reviews every flag, and comments that break the guidelines come down.</p></details>
+    <details style="border-bottom: 1px solid #e4e6eb; padding: 16px 0"><summary style="font-weight: 600; font-size: 16px; cursor: pointer">Can my district see the results?</summary><p style="margin: 10px 0 0; color: #5d6370; font-size: 15px; line-height: 1.55">Ratings are public, like the rest of the site. Your private dashboard is only yours.</p></details>
+  </section>
+
+  <footer style="border-top: 1px solid #e4e6eb; background: #f4f5f8">
+    <div style="max-width: 1120px; margin: 0 auto; padding: 24px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 14px; color: #5d6370">
+      <span>Rate My School Admin · Ratings are the opinions of the people who post them.</span>
+      <nav aria-label="Footer" style="display: flex; gap: 18px; flex-wrap: wrap"><a href="#" style="color: #5d6370">Guidelines</a><a href="#" style="color: #5d6370">Privacy</a><a href="#" style="color: #5d6370">Contact</a></nav>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

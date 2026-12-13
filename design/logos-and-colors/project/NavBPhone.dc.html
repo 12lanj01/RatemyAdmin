@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Switcher bar on a phone</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1f3bd6}a:hover{color:#16299a}
+.row{text-decoration:none;color:#15171c}
+</style>
+</helmet>
+<div style="width: 390px; height: 640px; box-sizing: border-box; background: #ffffff; font-family: Inter, system-ui, sans-serif; color: #15171c; overflow: hidden; position: relative">
+  <header style="border-bottom: 1px solid #e4e6eb; height: 56px; display: flex; align-items: center; justify-content: space-between; padding: 0 16px">
+    <span style="font-weight: 700; font-size: 17px">Rate My <span style="color: #1f3bd6">School Admin</span></span>
+    <span style="font-size: 14px; font-weight: 500">For administrators</span>
+  </header>
+  <div style="background: #f4f5f8; border-bottom: 1px solid #e4e6eb; padding: 8px 16px; display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 52px; box-sizing: border-box">
+    <div style="min-width: 0">
+      <div style="font-size: 12px; color: #5d6370; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Ohio / Maple Valley City Schools</div>
+      <div style="font-size: 15px; font-weight: 600">Oak Street Elementary</div>
+    </div>
+    <span style="flex: none; display: flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600; color: #1f3bd6; border: 1px solid #c9d1f5; background: #ffffff; border-radius: 9px; padding: 9px 12px">Jump to
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+    </span>
+  </div>
+  <div style="padding: 18px 16px; display: flex; flex-direction: column; gap: 12px; opacity: .45">
+    <div style="font-size: 12px; font-weight: 600; color: #5d6370; text-transform: uppercase; letter-spacing: .04em">Principal</div>
+    <div style="font-size: 30px; font-weight: 700; letter-spacing: -0.02em">Dana Whitfield</div>
+  </div>
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; background: #ffffff; border-radius: 18px 18px 0 0; box-shadow: 0 -12px 40px rgba(21,23,28,0.22); padding: 10px 0 18px">
+    <div style="width: 40px; height: 4px; border-radius: 99px; background: #d5d8df; margin: 0 auto 10px"></div>
+    <div style="font-size: 15px; font-weight: 600; padding: 4px 16px 10px">Jump to</div>
+    <a class="row" href="#" style="display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-top: 1px solid #e4e6eb; min-height: 56px; box-sizing: border-box"><span><span style="display: block; font-size: 11px; font-weight: 600; color: #5d6370; text-transform: uppercase; letter-spacing: .05em">School</span><b style="font-weight: 600">Oak Street Elementary</b></span><span style="color: #9aa0ab">›</span></a>
+    <a class="row" href="#" style="display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-top: 1px solid #e4e6eb; min-height: 56px; box-sizing: border-box"><span><span style="display: block; font-size: 11px; font-weight: 600; color: #5d6370; text-transform: uppercase; letter-spacing: .05em">District</span><b style="font-weight: 600">Maple Valley City Schools</b></span><span style="color: #9aa0ab">›</span></a>
+    <a class="row" href="#" style="display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-top: 1px solid #e4e6eb; min-height: 56px; box-sizing: border-box"><span><span style="display: block; font-size: 11px; font-weight: 600; color: #5d6370; text-transform: uppercase; letter-spacing: .05em">State</span><b style="font-weight: 600">Ohio on the map</b></span><span style="color: #9aa0ab">›</span></a>
+    <a class="row" href="#" style="display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-top: 1px solid #e4e6eb; min-height: 56px; box-sizing: border-box"><span><span style="display: block; font-size: 11px; font-weight: 600; color: #5d6370; text-transform: uppercase; letter-spacing: .05em">Nearby</span><b style="font-weight: 600">Other schools in this district</b></span><span style="color: #9aa0ab">›</span></a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":640}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

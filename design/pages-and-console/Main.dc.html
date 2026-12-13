@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Option A: underlined link</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Inter+Tight:wght@700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#12463a}a:hover{color:#0a2d25}
+.pl{color:#12463a;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;text-decoration-color:rgba(18,70,58,.35)}
+.pl:hover{text-decoration-color:#12463a;color:#0a2d25}
+.go:hover{background:#ffc928}
+</style>
+</helmet>
+<div style="width: 1120px; height: 560px; box-sizing: border-box; padding: 48px 56px; background: #ffffff; font-family: Inter, sans-serif; color: #15171c; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font: 800 30px/1.1 'Inter Tight', Inter, sans-serif; letter-spacing: -0.02em">Schools and principals</h2>
+<div style="border: 1px solid #e4e6eb; border-radius: 14px; overflow: hidden">
+<div style="display: grid; grid-template-columns: 38% 34% 16% 12%; background: #f7f3e8; font-size: 12.5px; font-weight: 600; color: #5d6370; text-transform: uppercase; letter-spacing: 0.04em">
+<div style="padding: 13px 20px">School</div><div style="padding: 13px 20px">Principal</div><div style="padding: 13px 20px">Rating</div><div style="padding: 13px 20px"></div>
+</div>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="4">
+<div style="display: grid; grid-template-columns: 38% 34% 16% 12%; align-items: center; border-top: 1px solid #e4e6eb; min-height: 78px">
+<div style="padding: 12px 20px; font-weight: 600; font-size: 15.5px">{{r.school}}</div>
+<div style="padding: 12px 20px"><a class="pl" href="#" style="font-size: 17px; font-weight: 600">{{r.name}} ›</a></div>
+<div style="padding: 12px 20px; font-size: 14px; color: #5d6370">No ratings yet</div>
+<div style="padding: 12px 20px 12px 0; display: flex; justify-content: flex-end"><button class="go" type="button" style="background: #f2b705; color: #1a1a1a; border: 0; border-radius: 99px; padding: 11px 20px; font: 700 15px Inter, sans-serif; cursor: pointer; white-space: nowrap">Rate now</button></div>
+</div>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1120,"height":560}}'>
+class Component extends DCLogic {
+renderVals() {
+return { rows: [
+{ school: 'Carteret High School', name: 'Joanna Joaquin' },
+{ school: 'Carteret Junior High School', name: 'Tara Romero' },
+{ school: 'Carteret Middle School', name: 'Merita Euell' },
+{ school: 'Columbus Elementary School', name: 'Mayling Cardenas' }
+] };
+}
+}
+</script>
+</body>
+</html>

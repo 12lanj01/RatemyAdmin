@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Option D: name with arrow button</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Inter+Tight:wght@700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#12463a}a:hover{color:#0a2d25}
+.nm{text-decoration:none;color:#15171c}
+.nm:hover{color:#12463a}
+.nm:hover .ar{background:#0a2d25}
+.go:hover{background:#ffc928}
+</style>
+</helmet>
+<div style="width: 1120px; height: 640px; box-sizing: border-box; padding: 48px 56px; background: #ffffff; font-family: Inter, sans-serif; color: #15171c; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font: 800 30px/1.1 'Inter Tight', Inter, sans-serif; letter-spacing: -0.02em">Schools and principals</h2>
+<div style="border: 1px solid #e4e6eb; border-radius: 14px; overflow: hidden">
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="4">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 24px; border-bottom: 1px solid #e4e6eb; min-height: 112px; box-sizing: border-box">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 13px; font-weight: 600; color: #5d6370; text-transform: uppercase; letter-spacing: 0.04em">{{r.school}}</span>
+<a class="nm" href="#" style="display: inline-flex; align-items: center; gap: 12px; font: 700 22px/1.2 'Inter Tight', Inter, sans-serif; letter-spacing: -0.01em">{{r.name}}<span class="ar" aria-hidden="true" style="width: 30px; height: 30px; border-radius: 99px; background: #12463a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></span></a>
+<span style="font-size: 14px; color: #5d6370">Principal · No ratings yet</span>
+</div>
+<button class="go" type="button" style="background: #f2b705; color: #1a1a1a; border: 0; border-radius: 99px; padding: 12px 24px; font: 700 15.5px Inter, sans-serif; cursor: pointer; white-space: nowrap">Rate now</button>
+</div>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1120,"height":640}}'>
+class Component extends DCLogic {
+renderVals() {
+return { rows: [
+{ school: 'Carteret High School', name: 'Joanna Joaquin' },
+{ school: 'Carteret Junior High School', name: 'Tara Romero' },
+{ school: 'Carteret Middle School', name: 'Merita Euell' },
+{ school: 'Columbus Elementary School', name: 'Mayling Cardenas' }
+] };
+}
+}
+</script>
+</body>
+</html>

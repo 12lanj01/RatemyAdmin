@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Claimed profile: what visitors see</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Inter+Tight:wght@700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#12463a}a:hover{color:#0a2d25}
+</style>
+</helmet>
+<div style="width: 1200px; height: 1100px; box-sizing: border-box; padding: 48px 56px; background: #ffffff; font-family: Inter, sans-serif; color: #15171c; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
+<h1 style="margin: 0; font: 800 44px/1.1 'Inter Tight', Inter, sans-serif; letter-spacing: -0.02em">Dennis Montone</h1>
+<span style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 99px; background: #e7efec; color: #12463a; font-size: 14px; font-weight: 700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V5z"></path><path d="m9 12 2 2 4-4"></path></svg>Verified principal</span>
+</div>
+<div style="font-size: 16px; color: #5d6370">Principal since 2019 · Applied Technology High School · Paramus, NJ</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; max-width: 760px">
+<b style="font-size: 14px; color: #5d6370; text-transform: uppercase; letter-spacing: .05em">In his words</b>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">My door is open Tuesdays and Thursdays after 3. I read every comment here, and I'll answer the ones I can.</p>
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 24px 28px; border-radius: 18px; background: #12463a; color: #ffffff">
+<span style="display: flex; flex-direction: column; gap: 4px"><b style="font-size: 22px">Rate Dennis</b><span style="font-size: 15px; opacity: .85">Tap a star to start. It takes about 30 seconds.</span></span>
+<span style="font-size: 34px; color: #f2b705; letter-spacing: 4px">★★★★★</span>
+</div>
+<div style="display: flex; align-items: baseline; gap: 12px"><b style="font: 800 40px/1 'Inter Tight', Inter, sans-serif">4.2</b><span style="color: #b87900; font-size: 22px">★★★★<span style="color: #d5d8de">★</span></span><span style="color: #5d6370; font-size: 15px">18 ratings</span></div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<sc-for list="{{ratings}}" as="r" hint-placeholder-count="2">
+<div style="border: 1px solid #e4e6eb; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; gap: 12px; align-items: center; font-size: 14px; color: #5d6370"><span style="color: #b87900; font-size: 17px">{{r.stars}}</span><span>{{r.who}}</span></div>
+<p style="margin: 0; font-size: 16px; line-height: 1.55">{{r.text}}</p>
+<sc-if value="{{r.hasReply}}" hint-placeholder-val="{{ true }}">
+<div style="margin-left: 18px; padding: 14px 16px; border-radius: 12px; background: #f3f7f5; display: flex; flex-direction: column; gap: 6px">
+<span style="display: flex; align-items: center; gap: 8px; font-size: 14px"><b>Reply from Dennis Montone</b><span style="display: inline-flex; align-items: center; gap: 4px; color: #12463a; font-weight: 700; font-size: 13px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V5z"></path><path d="m9 12 2 2 4-4"></path></svg>Verified</span></span>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.55">{{r.reply}}</p>
+</div>
+</sc-if>
+</div>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":1100}}'>
+class Component extends DCLogic {
+renderVals() {
+return { ratings: [
+{ stars: '★★★', who: 'Teacher or staff · 3–5 years · 2025-26', text: 'Big on vision, but schedule changes this fall landed on us with two days of notice.', hasReply: true, reply: 'Fair point. Starting in January, schedule changes go out at least two weeks ahead, and department leads see a draft first.' },
+{ stars: '★★★★★', who: 'Parent or guardian · 2025-26', text: 'He knows every student by name and shows up to everything.', hasReply: false, reply: '' }
+] };
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Profile navigation: switcher bar</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1f3bd6}a:hover{color:#16299a}
+.seg{font:inherit;background:none;border:0;cursor:pointer;color:#15171c}
+.seg:hover{background:#eef1ff}
+.mi{text-decoration:none;color:#15171c}
+.mi:hover{background:#f4f5f8}
+</style>
+</helmet>
+<div style="width: 1280px; height: 560px; box-sizing: border-box; background: #ffffff; font-family: Inter, system-ui, sans-serif; color: #15171c; position: relative">
+  <header style="border-bottom: 1px solid #e4e6eb; height: 62px; display: flex; align-items: center; justify-content: space-between; padding: 0 80px">
+    <span style="font-weight: 700; font-size: 19px">Rate My <span style="color: #1f3bd6">School Admin</span></span>
+    <span style="display: flex; gap: 22px; font-size: 15px; font-weight: 500"><span>Search</span><span>For administrators</span></span>
+  </header>
+  <div style="background: #f4f5f8; border-bottom: 1px solid #e4e6eb; height: 52px; display: flex; align-items: center; padding: 0 72px; gap: 4px; font-size: 15px">
+    <button class="seg" type="button" onClick="{{ openState }}" aria-expanded="{{ stateOpen }}" style="display: flex; align-items: center; gap: 6px; padding: 8px 10px; border-radius: 8px; min-height: 40px">
+      <span style="color: #5d6370">State</span><b style="font-weight: 600">Ohio</b>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5d6370" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+    </button>
+    <span aria-hidden="true" style="color: #c2c6cf">/</span>
+    <button class="seg" type="button" onClick="{{ openDistrict }}" aria-expanded="{{ districtOpen }}" style="display: flex; align-items: center; gap: 6px; padding: 8px 10px; border-radius: 8px; min-height: 40px">
+      <span style="color: #5d6370">District</span><b style="font-weight: 600">Maple Valley City Schools</b>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5d6370" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+    </button>
+    <span aria-hidden="true" style="color: #c2c6cf">/</span>
+    <button class="seg" type="button" onClick="{{ openSchool }}" aria-expanded="{{ schoolOpen }}" style="display: flex; align-items: center; gap: 6px; padding: 8px 10px; border-radius: 8px; min-height: 40px; background: #ffffff; box-shadow: 0 0 0 1px #d5d8df inset">
+      <span style="color: #5d6370">School</span><b style="font-weight: 600">Oak Street Elementary</b>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5d6370" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+    </button>
+  </div>
+
+  <div style="padding: 26px 80px 0; display: flex; flex-direction: column; gap: 20px">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px">
+      <div>
+        <div style="font-size: 12.5px; font-weight: 600; color: #5d6370; text-transform: uppercase; letter-spacing: .04em">Principal</div>
+        <h1 style="margin: 6px 0 0; font-size: 40px; letter-spacing: -0.02em">Dana Whitfield</h1>
+        <p style="margin: 6px 0 0; font-size: 15px; color: #5d6370">Principal · Oak Street Elementary, Maple Valley City Schools, OH</p>
+      </div>
+      <div style="display: flex; gap: 10px">
+        <span style="border: 1px solid #d5d8df; border-radius: 10px; padding: 11px 16px; font-weight: 600; font-size: 15px">Show on map</span>
+        <span style="background: #1f3bd6; color: #ffffff; border-radius: 10px; padding: 12px 18px; font-weight: 600; font-size: 15px">Rate Dana</span>
+      </div>
+    </div>
+    <div style="border: 1px solid #e4e6eb; border-radius: 14px; height: 200px; background: #fafbfc; display: flex; align-items: center; justify-content: center; color: #9aa0ab; font-size: 14px">Ratings and comments</div>
+  </div>
+
+  <sc-if value="{{ stateOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="position: absolute; left: 72px; top: 118px; width: 300px; background: #ffffff; border: 1px solid #e4e6eb; border-radius: 12px; box-shadow: 0 14px 40px rgba(21,23,28,0.16); padding: 8px 0">
+      <a class="mi" href="#" style="display: block; padding: 10px 16px"><b style="font-weight: 600">Ohio on the map</b><div style="font-size: 13px; color: #5d6370">3,485 administrators listed</div></a>
+      <a class="mi" href="#" style="display: block; padding: 10px 16px; border-top: 1px solid #e4e6eb">Search another state</a>
+    </div>
+  </sc-if>
+  <sc-if value="{{ districtOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="position: absolute; left: 196px; top: 118px; width: 360px; background: #ffffff; border: 1px solid #e4e6eb; border-radius: 12px; box-shadow: 0 14px 40px rgba(21,23,28,0.16); padding: 8px 0">
+      <a class="mi" href="#" style="display: block; padding: 10px 16px"><b style="font-weight: 600">Maple Valley City Schools page</b><div style="font-size: 13px; color: #5d6370">14 schools · ★ 3.8 average</div></a>
+      <a class="mi" href="#" style="display: block; padding: 10px 16px; border-top: 1px solid #e4e6eb"><b style="font-weight: 500">Renee Castillo</b><div style="font-size: 13px; color: #5d6370">Superintendent · ★ 3.4</div></a>
+      <a class="mi" href="#" style="display: block; padding: 10px 16px">Other districts in Maple County</a>
+    </div>
+  </sc-if>
+  <sc-if value="{{ schoolOpen }}" hint-placeholder-val="{{ true }}">
+    <div style="position: absolute; left: 540px; top: 118px; width: 380px; background: #ffffff; border: 1px solid #e4e6eb; border-radius: 12px; box-shadow: 0 14px 40px rgba(21,23,28,0.16); padding: 8px 0">
+      <a class="mi" href="#" style="display: block; padding: 10px 16px"><b style="font-weight: 600">Oak Street Elementary page</b><div style="font-size: 13px; color: #5d6370">4 leaders listed</div></a>
+      <div style="font-size: 11.5px; font-weight: 600; color: #5d6370; text-transform: uppercase; letter-spacing: .05em; padding: 10px 16px 4px; border-top: 1px solid #e4e6eb">Other schools in this district</div>
+      <a class="mi" href="#" style="display: flex; justify-content: space-between; padding: 8px 16px"><span>Cedar Ridge Elementary</span><span style="color: #5d6370; font-size: 13px">No ratings</span></a>
+      <a class="mi" href="#" style="display: flex; justify-content: space-between; padding: 8px 16px"><span>Hawthorne Elementary</span><span style="color: #5d6370; font-size: 13px">Early</span></a>
+      <a class="mi" href="#" style="display: flex; justify-content: space-between; padding: 8px 16px"><span>Maple Valley High School</span><span style="font-size: 13px; font-weight: 600"><span style="color: #b87900">★</span> 3.9</span></a>
+      <a class="mi" href="#" style="display: flex; justify-content: space-between; padding: 8px 16px"><span>Riverside Middle School</span><span style="font-size: 13px; font-weight: 600"><span style="color: #b87900">★</span> 3.1</span></a>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":560}}'>
+class Component extends DCLogic {
+constructor(props) { super(props); this.state = { open: 'school' }; }
+renderVals() {
+const o = this.state.open;
+const toggle = (k) => () => this.setState({ open: o === k ? '' : k });
+return {
+stateOpen: o === 'state', districtOpen: o === 'district', schoolOpen: o === 'school',
+openState: toggle('state'), openDistrict: toggle('district'), openSchool: toggle('school')
+};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Your console: switches</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Inter+Tight:wght@700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#12463a}a:hover{color:#0a2d25}
+</style>
+</helmet>
+<div style="width: 1200px; height: 1400px; box-sizing: border-box; padding: 40px 56px; background: #ffffff; font-family: Inter, sans-serif; color: #15171c; display: flex; flex-direction: column; gap: 26px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 20px">
+<h1 style="margin: 0; font: 800 36px/1.1 'Inter Tight', Inter, sans-serif; letter-spacing: -0.02em">Console</h1>
+<span style="font-size: 13.5px; color: #5d6370">Only you can see this page</span>
+</div>
+<nav aria-label="Console sections" style="display: flex; gap: 6px; border-bottom: 1px solid #e4e6eb">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="4">
+<a href="#" style="padding: 10px 16px; font-size: 15px; font-weight: 600; text-decoration: none; color: {{t.ink}}; border-bottom: 3px solid {{t.line}}; margin-bottom: -1px">{{t.t}}</a>
+</sc-for>
+</nav>
+<div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px">
+<sc-for list="{{stats}}" as="s" hint-placeholder-count="5">
+<div style="border: 1px solid #e4e6eb; border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 2px; background: {{s.bg}}"><b style="font: 800 28px/1.1 'Inter Tight', Inter, sans-serif">{{s.n}}</b><span style="font-size: 13.5px; color: #5d6370">{{s.t}}</span></div>
+</sc-for>
+</div>
+<section style="display: flex; flex-direction: column; gap: 4px">
+<h2 style="margin: 0 0 8px; font: 800 24px/1.15 'Inter Tight', Inter, sans-serif">Whole site</h2>
+<sc-for list="{{site}}" as="x" hint-placeholder-count="4">
+<label style="display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 14px 0; border-bottom: 1px solid #eef0f3">
+<span style="display: flex; flex-direction: column; gap: 2px"><b style="font-size: 16px">{{x.t}}</b><span style="font-size: 14px; color: #5d6370">{{x.h}}</span></span>
+<span style="flex: none; display: flex; align-items: center; gap: 10px"><span style="font-size: 14px; font-weight: 600; color: {{x.ink}}">{{x.state}}</span><span style="width: 48px; height: 28px; border-radius: 99px; background: {{x.track}}; position: relative; display: block"><span style="position: absolute; top: 3px; left: {{x.knob}}; width: 22px; height: 22px; border-radius: 99px; background: #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,.3)"></span></span><input type="checkbox" aria-label="{{x.t}}" style="position: absolute; opacity: 0; width: 1px; height: 1px"></span>
+</label>
+</sc-for>
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 14px 0">
+<label for="banner" style="display: flex; flex-direction: column; gap: 2px"><b style="font-size: 16px">Message at the top of every page</b><span style="font-size: 14px; color: #5d6370">Leave empty for none.</span></label>
+<div style="display: flex; gap: 10px"><input id="banner" value="Ohio ratings are paused for a few hours while we fix a data problem." style="flex: 1; font: 15.5px Inter, sans-serif; padding: 11px 14px; border: 1px solid #d5d8de; border-radius: 10px"><button type="button" style="border: 0; background: #12463a; color: #ffffff; border-radius: 99px; padding: 11px 22px; font: 700 14.5px Inter, sans-serif">Show it</button></div>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 4px"><h2 style="margin: 0; font: 800 24px/1.15 'Inter Tight', Inter, sans-serif">States</h2><span style="font-size: 14px; color: #5d6370">Paused: pages stay up, no new ratings or additions. Hidden: gone from the map and search.</span></div>
+<input aria-label="Find a state" placeholder="Find a state" style="width: 220px; font: 15px Inter, sans-serif; padding: 10px 14px; border: 1px solid #d5d8de; border-radius: 10px">
+</div>
+<sc-for list="{{states}}" as="s" hint-placeholder-count="4">
+<div style="display: grid; grid-template-columns: 200px minmax(0, 1fr) auto; align-items: center; gap: 16px; padding: 12px 16px; border: 1px solid {{s.edge}}; border-radius: 12px; background: {{s.bg}}">
+<b style="font-size: 16px">{{s.n}}</b>
+<span style="font-size: 14px; color: #5d6370">{{s.note}}</span>
+<span role="radiogroup" aria-label="{{s.n}}" style="display: flex; border: 1px solid #d5d8de; border-radius: 99px; overflow: hidden">
+<button type="button" style="border: 0; padding: 8px 16px; font: 600 14px Inter, sans-serif; background: {{s.onBg}}; color: {{s.onInk}}">On</button>
+<button type="button" style="border: 0; border-left: 1px solid #d5d8de; padding: 8px 16px; font: 600 14px Inter, sans-serif; background: {{s.pBg}}; color: {{s.pInk}}">Paused</button>
+<button type="button" style="border: 0; border-left: 1px solid #d5d8de; padding: 8px 16px; font: 600 14px Inter, sans-serif; background: {{s.hBg}}; color: {{s.hInk}}">Hidden</button>
+</span>
+</div>
+</sc-for>
+</section>
+<section style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-direction: column; gap: 4px"><h2 style="margin: 0; font: 800 24px/1.15 'Inter Tight', Inter, sans-serif">One person</h2><span style="font-size: 14px; color: #5d6370">For a legal request or a mix-up. Lock stops new ratings. Hide takes the profile down.</span></div>
+<input aria-label="Find a person" placeholder="Find a person by name" style="font: 15px Inter, sans-serif; padding: 11px 14px; border: 1px solid #d5d8de; border-radius: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 16px; border: 1px solid #e4e6eb; border-radius: 12px">
+<span style="display: flex; flex-direction: column; gap: 2px"><b style="font-size: 15.5px">Jordan Reyes · Principal, Lincoln Elementary, KS</b><span style="font-size: 14px; color: #a1401f; font-weight: 600">Hidden since Dec 10 · "Asked by district counsel, checking"</span></span>
+<button type="button" style="flex: none; border: 1px solid #12463a; color: #12463a; background: #ffffff; border-radius: 99px; padding: 9px 18px; font: 700 14px Inter, sans-serif">Restore</button>
+</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":1400}}'>
+class Component extends DCLogic {
+renderVals() {
+const on = { track: '#12463a', knob: '23px', state: 'On', ink: '#12463a' }, off = { track: '#c4c8cf', knob: '3px', state: 'Off', ink: '#5d6370' };
+const st = (n, note, m) => ({ n, note, edge: m === 'on' ? '#e4e6eb' : m === 'p' ? '#e8c46a' : '#e0a48e', bg: m === 'on' ? '#ffffff' : m === 'p' ? '#fdf6e3' : '#fbeee8',
+onBg: m === 'on' ? '#12463a' : '#ffffff', onInk: m === 'on' ? '#ffffff' : '#3d424c', pBg: m === 'p' ? '#8a5a00' : '#ffffff', pInk: m === 'p' ? '#ffffff' : '#3d424c', hBg: m === 'h' ? '#a1401f' : '#ffffff', hInk: m === 'h' ? '#ffffff' : '#3d424c' });
+return {
+tabs: [ { t: 'Review (4)', ink: '#5d6370', line: 'transparent' }, { t: 'Claims (2)', ink: '#5d6370', line: 'transparent' }, { t: 'Switches', ink: '#12463a', line: '#12463a' }, { t: 'Numbers', ink: '#5d6370', line: 'transparent' } ],
+stats: [ { n: '37', t: 'Ratings today', bg: '#ffffff' }, { n: '212', t: 'This week', bg: '#ffffff' }, { n: '4', t: 'Waiting for review', bg: '#fdf6e3' }, { n: '2', t: 'Claims to check', bg: '#fdf6e3' }, { n: '1', t: 'State paused', bg: '#ffffff' } ],
+site: [
+Object.assign({ t: 'New ratings', h: 'Off: every Rate button says ratings are paused.' }, on),
+Object.assign({ t: 'Comments', h: 'Off: people can still leave stars.' }, on),
+Object.assign({ t: 'Adding administrators', h: 'Off: the Add buttons are hidden.' }, on),
+Object.assign({ t: 'Hold every comment for review', h: 'On: nothing posts until you approve it.' }, off)
+],
+states: [ st('Ohio', 'Paused at 2:14 PM · "Duplicate names after the new file"', 'p'), st('New Jersey', '1,204 ratings', 'on'), st('Kansas', '311 ratings', 'on'), st('Wyoming', 'Hidden · "No principals loaded yet"', 'h') ]
+};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Context cards on a phone</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1f3bd6}a:hover{color:#16299a}
+.row{text-decoration:none;color:#15171c}
+</style>
+</helmet>
+<div style="width: 390px; height: 640px; box-sizing: border-box; background: #ffffff; font-family: Inter, system-ui, sans-serif; color: #15171c; overflow: hidden">
+  <header style="border-bottom: 1px solid #e4e6eb; height: 56px; display: flex; align-items: center; justify-content: space-between; padding: 0 16px">
+    <span style="font-weight: 700; font-size: 17px">Rate My <span style="color: #1f3bd6">School Admin</span></span>
+    <span style="font-size: 14px; font-weight: 500">For administrators</span>
+  </header>
+  <div style="padding: 18px 16px; display: flex; flex-direction: column; gap: 14px">
+    <div>
+      <div style="font-size: 12px; font-weight: 600; color: #5d6370; text-transform: uppercase; letter-spacing: .04em">Principal</div>
+      <h1 style="margin: 4px 0 0; font-size: 30px; letter-spacing: -0.02em">Dana Whitfield</h1>
+    </div>
+    <nav aria-label="Where this person works" style="border: 1px solid #e4e6eb; border-radius: 14px; overflow: hidden">
+      <a class="row" href="#" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 14px; min-height: 56px; box-sizing: border-box">
+        <span style="min-width: 0"><span style="display: block; font-size: 11px; font-weight: 600; color: #5d6370; text-transform: uppercase; letter-spacing: .05em">School</span><b style="font-weight: 600">Oak Street Elementary</b><span style="display: block; font-size: 12.5px; color: #5d6370">Grades K–5 · 4 leaders</span></span><span style="color: #9aa0ab; font-size: 18px">›</span>
+      </a>
+      <a class="row" href="#" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 14px; min-height: 56px; box-sizing: border-box; border-top: 1px solid #e4e6eb">
+        <span style="min-width: 0"><span style="display: block; font-size: 11px; font-weight: 600; color: #5d6370; text-transform: uppercase; letter-spacing: .05em">District</span><b style="font-weight: 600">Maple Valley City Schools</b><span style="display: block; font-size: 12.5px; color: #5d6370">14 schools · <span style="color: #b87900">★</span> 3.8 average</span></span><span style="color: #9aa0ab; font-size: 18px">›</span>
+      </a>
+      <a class="row" href="#" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 14px; min-height: 56px; box-sizing: border-box; border-top: 1px solid #e4e6eb">
+        <span style="min-width: 0"><span style="display: block; font-size: 11px; font-weight: 600; color: #5d6370; text-transform: uppercase; letter-spacing: .05em">State</span><b style="font-weight: 600">Ohio</b><span style="display: block; font-size: 12.5px; color: #5d6370">Browse on the map</span></span><span style="color: #9aa0ab; font-size: 18px">›</span>
+      </a>
+    </nav>
+    <div style="display: flex; gap: 8px">
+      <span style="background: #1f3bd6; color: #ffffff; border-radius: 10px; padding: 12px 16px; font-weight: 600; font-size: 15px">Rate Dana</span>
+      <span style="border: 1px solid #d5d8df; border-radius: 10px; padding: 11px 14px; font-weight: 600; font-size: 15px">Show on map</span>
+    </div>
+    <div style="border: 1px solid #e4e6eb; border-radius: 14px; height: 150px; background: #fafbfc; display: flex; align-items: center; justify-content: center; color: #9aa0ab; font-size: 14px">Ratings and comments</div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":640}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

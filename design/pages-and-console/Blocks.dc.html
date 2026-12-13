@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Option F: each school its own block</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Inter+Tight:wght@700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#12463a}a:hover{color:#0a2d25}
+.card:hover{border-color:#12463a;box-shadow:0 6px 16px rgba(0,0,0,.08)}
+.go:hover{background:#ffc928}
+</style>
+</helmet>
+<div style="width: 1200px; height: 920px; box-sizing: border-box; padding: 48px 56px; background: #ffffff; font-family: Inter, sans-serif; color: #15171c; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font: 800 30px/1.1 'Inter Tight', Inter, sans-serif; letter-spacing: -0.02em">Schools and leaders</h2>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: grid; grid-template-columns: 36% 64%; font-size: 12.5px; font-weight: 600; color: #5d6370; text-transform: uppercase; letter-spacing: 0.04em; border-bottom: 2px solid #15171c; margin-bottom: -4px">
+<div style="padding: 0 20px 10px">School</div><div style="padding: 0 20px 10px">Leaders</div>
+</div>
+<sc-for list="{{schools}}" as="s" hint-placeholder-count="3">
+<div style="display: grid; grid-template-columns: 36% 64%; align-items: start; background: #faf8f2; border-radius: 18px">
+<div style="padding: 16px 8px 16px 16px">
+<a class="card" href="#" style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid #e4e6eb; border-radius: 12px; background: #ffffff; text-decoration: none; color: #15171c">
+<span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #f7f3e8; color: #12463a; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"></path><path d="M5 21V10l7-5 7 5v11"></path><path d="M10 21v-5h4v5"></path></svg></span>
+<span style="display: flex; flex-direction: column; gap: 1px; flex: 1"><span style="font-size: 15.5px; font-weight: 700">{{s.name}}</span><span style="font-size: 13px; font-weight: 600; color: #12463a">View school ›</span></span>
+<span style="display: flex; flex: none; padding-left: 6px">
+<sc-for list="{{s.crowd}}" as="c" hint-placeholder-count="3"><span style="width: 34px; height: 34px; margin-left: -6px; border-radius: 99px; border: 2px solid #ffffff; background: #e7efec; color: #12463a; display: flex; align-items: center; justify-content: center; font: 700 11.5px Inter, sans-serif">{{c}}</span></sc-for>
+<sc-if value="{{s.hasMore}}" hint-placeholder-val="{{ true }}"><span style="width: 34px; height: 34px; margin-left: -6px; border-radius: 99px; border: 2px solid #ffffff; background: #12463a; color: #ffffff; display: flex; align-items: center; justify-content: center; font: 700 11.5px Inter, sans-serif">{{s.more}}</span></sc-if>
+</span>
+</a>
+</div>
+<div style="padding: 16px 16px 16px 8px; display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{s.leaders}}" as="l" hint-placeholder-count="2">
+<div class="card" style="display: flex; align-items: center; gap: 16px; padding: 10px 12px 10px 14px; border: 1px solid #e4e6eb; border-radius: 12px; background: #ffffff">
+<a href="#" style="display: flex; align-items: center; gap: 12px; flex: 1; text-decoration: none; color: #15171c">
+<span style="flex: none; width: 42px; height: 42px; border-radius: 99px; background: #e7efec; color: #12463a; display: flex; align-items: center; justify-content: center; font: 700 14px Inter, sans-serif">{{l.i}}</span>
+<span style="display: flex; flex-direction: column; gap: 1px"><span style="font-size: 16.5px; font-weight: 700">{{l.n}}</span><span style="font-size: 13px; color: #5d6370">{{l.r}}</span><span style="font-size: 13px; font-weight: 600; color: #12463a">View profile ›</span></span>
+</a>
+<span style="font-size: 13.5px; color: #5d6370; white-space: nowrap">No ratings yet</span>
+<button class="go" type="button" style="background: #f2b705; color: #1a1a1a; border: 0; border-radius: 99px; padding: 10px 18px; font: 700 14.5px Inter, sans-serif; cursor: pointer; white-space: nowrap">Rate now</button>
+</div>
+</sc-for>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":920}}'>
+class Component extends DCLogic {
+renderVals() {
+return { schools: [
+{ name: 'Arthur M. Judd', crowd: [], hasMore: false, more: '', leaders: [ { n: 'Veronica Glover', r: 'Principal', i: 'VG' } ] },
+{ name: 'Linwood School', crowd: ['JA', 'AR', 'AL'], hasMore: true, more: '+1', leaders: [ { n: 'JD Shorter', r: 'Principal', i: 'JS' }, { n: 'Kristine Schilder', r: 'Assistant Principal', i: 'KS' }, { n: 'Norma Jackson', r: 'Assistant Principal', i: 'NJ' } ] },
+{ name: 'North Brunswick Township High School', crowd: ['SM', 'KF', 'YM'], hasMore: true, more: '+7', leaders: [ { n: 'Michael Kneller', r: 'Principal', i: 'MK' }, { n: 'Radiah Gamble', r: 'Assistant Principal', i: 'RG' } ] }
+] };
+}
+}
+</script>
+</body>
+</html>

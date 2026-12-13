@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>District page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#1f3bd6}a:hover{color:#16299a}
+.navlink{color:#15171c;text-decoration:none;font-size:15px;font-weight:500}
+.navlink:hover{color:#1f3bd6}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;border:1px solid #e4e6eb;border-radius:14px;font-size:15px}
+.t th,.t td{text-align:left;padding:14px 16px;border-bottom:1px solid #e4e6eb;vertical-align:middle}
+.t thead th{background:#f4f5f8;font-size:12.5px;font-weight:600;color:#5d6370;text-transform:uppercase;letter-spacing:.04em}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+.t tbody th{font-weight:600}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #15171c; background: #ffffff; min-height: 100vh">
+
+  <header style="border-bottom: 1px solid #e4e6eb">
+    <div style="max-width: 1120px; margin: 0 auto; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+      <a href="Main.dc.html" style="font-weight: 700; font-size: 19px; color: #15171c; text-decoration: none">Rate My <span style="color: #1f3bd6">School Admin</span></a>
+      <div style="display: flex; align-items: center; gap: 10px; border: 1px solid #e4e6eb; border-radius: 10px; padding: 8px 12px; flex: 0 1 340px; min-width: 200px">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5d6370" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+        <label for="d-q" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search</label>
+        <input id="d-q" type="search" placeholder="Search people, schools, towns" style="flex: 1; min-width: 0; border: 0; outline: none; font: 15px Inter, system-ui, sans-serif; background: transparent; color: #15171c">
+      </div>
+      <nav aria-label="Main" style="display: flex; align-items: center; gap: 22px; flex-wrap: wrap">
+        <a class="navlink" href="#">Map</a>
+        <a class="navlink" href="Administrators.dc.html">For administrators</a>
+      </nav>
+    </div>
+  </header>
+
+  <div style="max-width: 1120px; margin: 0 auto; padding: 28px 24px 56px">
+    <nav aria-label="Breadcrumb" style="font-size: 14px; color: #5d6370; display: flex; gap: 8px; flex-wrap: wrap">
+      <a href="Main.dc.html" style="color: #5d6370">Home</a><span aria-hidden="true">›</span><a href="#" style="color: #5d6370">Ohio</a><span aria-hidden="true">›</span><a href="#" style="color: #5d6370">Maple County</a><span aria-hidden="true">›</span><span style="color: #15171c">Maple Valley City Schools</span>
+    </nav>
+
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-top: 16px">
+      <div>
+        <h1 style="margin: 0; font-size: 40px; letter-spacing: -0.02em; line-height: 1.1">Maple Valley City Schools</h1>
+        <p style="margin: 8px 0 0; color: #5d6370; font-size: 16px">14 schools · Maple Valley, OH · <a href="#">mvcs.example.org</a></p>
+      </div>
+      <div style="display: flex; gap: 10px; flex-wrap: wrap">
+        <a href="#" style="font-weight: 600; text-decoration: none; background: #1f3bd6; color: #ffffff; border-radius: 10px; padding: 12px 18px">Rate someone here</a>
+        <a href="#" style="font-weight: 600; text-decoration: none; color: #15171c; border: 1px solid #d5d8df; border-radius: 10px; padding: 11px 16px">Share</a>
+      </div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 24px">
+      <div style="background: #f4f5f8; border-radius: 12px; padding: 16px 18px"><div style="font-size: 28px; font-weight: 700"><span style="color: #b87900">★</span> 3.8</div><div style="font-size: 13.5px; color: #5d6370; margin-top: 2px">Average across 19 leaders</div></div>
+      <div style="background: #f4f5f8; border-radius: 12px; padding: 16px 18px"><div style="font-size: 28px; font-weight: 700">212</div><div style="font-size: 13.5px; color: #5d6370; margin-top: 2px">Ratings, 64 this school year</div></div>
+      <div style="background: #f4f5f8; border-radius: 12px; padding: 16px 18px"><div style="font-size: 28px; font-weight: 700">72%</div><div style="font-size: 13.5px; color: #5d6370; margin-top: 2px">Would choose their leader again</div></div>
+      <div style="background: #f4f5f8; border-radius: 12px; padding: 16px 18px"><div style="font-size: 28px; font-weight: 700">Support</div><div style="font-size: 13.5px; color: #5d6370; margin-top: 2px">Highest-rated area district-wide</div></div>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; margin-top: 32px; align-items: flex-start">
+      <section aria-labelledby="sup-h" style="flex: 999 1 560px; min-width: 0; border: 1px solid #e4e6eb; border-radius: 14px; padding: 24px">
+        <div style="font-size: 12.5px; font-weight: 600; color: #5d6370; text-transform: uppercase; letter-spacing: .04em">Superintendent</div>
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; margin-top: 8px">
+          <div>
+            <h2 id="sup-h" style="margin: 0; font-size: 26px">Renee Castillo</h2>
+            <p style="margin: 4px 0 0; color: #5d6370; font-size: 14.5px">Since 2021 · Source: Ohio Department of Education</p>
+          </div>
+          <div style="display: flex; gap: 20px; align-items: center">
+            <div><div style="font-size: 34px; font-weight: 700; line-height: 1">3.4</div><div style="font-size: 13px; color: #5d6370; margin-top: 4px">58 ratings</div></div>
+            <div style="border-left: 1px solid #e4e6eb; padding-left: 20px"><div style="font-size: 22px; font-weight: 700">61%</div><div style="font-size: 13px; color: #5d6370">would again</div></div>
+          </div>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px 20px; margin-top: 20px; font-size: 14px">
+          <div><div style="display: flex; justify-content: space-between"><span>Communication</span><b>3.0</b></div><div style="height: 7px; background: #eceef2; border-radius: 99px; margin-top: 5px"><div style="width: 60%; height: 7px; background: #1f3bd6; border-radius: 99px"></div></div></div>
+          <div><div style="display: flex; justify-content: space-between"><span>Support</span><b>3.7</b></div><div style="height: 7px; background: #eceef2; border-radius: 99px; margin-top: 5px"><div style="width: 74%; height: 7px; background: #1f3bd6; border-radius: 99px"></div></div></div>
+          <div><div style="display: flex; justify-content: space-between"><span>Fairness</span><b>3.5</b></div><div style="height: 7px; background: #eceef2; border-radius: 99px; margin-top: 5px"><div style="width: 70%; height: 7px; background: #1f3bd6; border-radius: 99px"></div></div></div>
+          <div><div style="display: flex; justify-content: space-between"><span>School climate</span><b>3.6</b></div><div style="height: 7px; background: #eceef2; border-radius: 99px; margin-top: 5px"><div style="width: 72%; height: 7px; background: #1f3bd6; border-radius: 99px"></div></div></div>
+          <div><div style="display: flex; justify-content: space-between"><span>Follow-through</span><b>3.2</b></div><div style="height: 7px; background: #eceef2; border-radius: 99px; margin-top: 5px"><div style="width: 64%; height: 7px; background: #1f3bd6; border-radius: 99px"></div></div></div>
+        </div>
+        <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 18px; font-size: 13px">
+          <span style="border: 1px solid #e4e6eb; border-radius: 99px; padding: 4px 10px">Organized <b style="color: #5d6370">21</b></span>
+          <span style="border: 1px solid #e4e6eb; border-radius: 99px; padding: 4px 10px">Top-down decisions <b style="color: #5d6370">17</b></span>
+          <span style="border: 1px solid #e4e6eb; border-radius: 99px; padding: 4px 10px">Has staff's back <b style="color: #5d6370">12</b></span>
+        </div>
+        <div style="display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap">
+          <a href="#" style="font-weight: 600; text-decoration: none; color: #15171c; border: 1px solid #d5d8df; border-radius: 10px; padding: 10px 16px">See all 58 ratings</a>
+          <a href="#" style="font-weight: 600; text-decoration: none; background: #1f3bd6; color: #ffffff; border-radius: 10px; padding: 11px 16px">Rate Renee</a>
+        </div>
+      </section>
+
+      <aside aria-labelledby="co-h" style="flex: 1 1 300px; min-width: 0; border: 1px solid #e4e6eb; border-radius: 14px; padding: 24px">
+        <h2 id="co-h" style="margin: 0 0 6px; font-size: 18px">Central office and supervisors</h2>
+        <div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e4e6eb"><div><div style="font-weight: 600">Alan Brooks</div><div style="font-size: 13.5px; color: #5d6370">Assistant Superintendent</div></div><div style="font-weight: 600; white-space: nowrap"><span style="color: #b87900">★</span> 3.9 <span style="color: #5d6370; font-weight: 500; font-size: 13px">(12)</span></div></div>
+        <div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e4e6eb"><div><div style="font-weight: 600">Kim Osei</div><div style="font-size: 13.5px; color: #5d6370">Director of Special Education</div></div><div style="font-weight: 600; white-space: nowrap"><span style="color: #b87900">★</span> 4.2 <span style="color: #5d6370; font-weight: 500; font-size: 13px">(9)</span></div></div>
+        <div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e4e6eb"><div><div style="font-weight: 600">Jordan Lyle</div><div style="font-size: 13.5px; color: #5d6370">Supervisor of Mathematics</div></div><div style="font-size: 13.5px; color: #5d6370; white-space: nowrap">No ratings yet</div></div>
+        <div style="margin-top: 14px; font-size: 14px; color: #5d6370; line-height: 1.5">Know a supervisor we're missing? <a href="#">Suggest someone</a></div>
+      </aside>
+    </div>
+
+    <section aria-labelledby="sch-h" style="margin-top: 36px">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 14px">
+        <h2 id="sch-h" style="margin: 0; font-size: 24px">Schools and principals</h2>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center; font-size: 14px">
+          <label for="lvl" style="color: #5d6370">Level</label>
+          <select id="lvl" style="font: 14px Inter, system-ui, sans-serif; border: 1px solid #d5d8df; border-radius: 9px; padding: 8px 10px; background: #ffffff; color: #15171c"><option>All levels</option><option>Elementary</option><option>Middle</option><option>High</option></select>
+          <label for="srt" style="color: #5d6370">Sort</label>
+          <select id="srt" style="font: 14px Inter, system-ui, sans-serif; border: 1px solid #d5d8df; border-radius: 9px; padding: 8px 10px; background: #ffffff; color: #15171c"><option>School name</option><option>Most ratings</option><option>Highest rated</option></select>
+        </div>
+      </div>
+      <div style="overflow-x: auto">
+        <table class="t" style="min-width: 760px">
+          <thead>
+            <tr><th scope="col" style="width: 28%">School</th><th scope="col" style="width: 22%">Principal</th><th scope="col" style="width: 14%">Rating</th><th scope="col" style="width: 12%">Ratings</th><th scope="col" style="width: 12%">Would again</th><th scope="col" style="width: 12%"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Action</span></th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><div>Cedar Ridge Elementary</div><div style="font-size: 13px; color: #5d6370; font-weight: 400">Elementary · K–5</div></th><td>Tomás Reyes</td><td style="color: #5d6370">No ratings</td><td>0</td><td style="color: #5d6370">–</td><td><a href="#" style="font-weight: 600">Rate</a></td></tr>
+            <tr><th scope="row"><div>Hawthorne Elementary</div><div style="font-size: 13px; color: #5d6370; font-weight: 400">Elementary · K–5</div></th><td>Glen Abernathy</td><td><span style="font-size: 12.5px; font-weight: 600; color: #5d6370; background: #f4f5f8; border-radius: 99px; padding: 3px 9px">Early</span></td><td>2</td><td style="color: #5d6370">–</td><td><a href="#" style="font-weight: 600">Rate</a></td></tr>
+            <tr><th scope="row"><div>Maple Valley High School</div><div style="font-size: 13px; color: #5d6370; font-weight: 400">High · 9–12</div></th><td>Priya Natarajan</td><td><b><span style="color: #b87900">★</span> 3.9</b></td><td>47</td><td>74%</td><td><a href="#" style="font-weight: 600">Rate</a></td></tr>
+            <tr><th scope="row"><div>Oak Street Elementary</div><div style="font-size: 13px; color: #5d6370; font-weight: 400">Elementary · K–5</div></th><td>Dana Whitfield</td><td><b><span style="color: #b87900">★</span> 4.4</b></td><td>31</td><td>90%</td><td><a href="#" style="font-weight: 600">Rate</a></td></tr>
+            <tr><th scope="row"><div>Riverside Middle School</div><div style="font-size: 13px; color: #5d6370; font-weight: 400">Middle · 6–8</div></th><td>Marcus Ellery</td><td><b><span style="color: #b87900">★</span> 3.1</b></td><td>18</td><td>50%</td><td><a href="#" style="font-weight: 600">Rate</a></td></tr>
+            <tr><th scope="row"><div>Westfield Middle School</div><div style="font-size: 13px; color: #5d6370; font-weight: 400">Middle · 6–8</div></th><td style="color: #5d6370">Not listed yet · <a href="#">Suggest</a></td><td style="color: #5d6370">–</td><td>0</td><td style="color: #5d6370">–</td><td><br></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin: 12px 0 0; font-size: 13.5px; color: #5d6370">Showing 6 of 14 schools · <a href="#">Show all</a></p>
+    </section>
+
+    <p style="margin: 36px 0 0; font-size: 13.5px; color: #5d6370; line-height: 1.5; border-top: 1px solid #e4e6eb; padding-top: 18px">Ratings are the opinions of the people who post them. Leaders with fewer than 3 ratings show as Early. Names and titles come from state education directories and school websites; <a href="#">suggest a correction</a>.</p>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1720}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

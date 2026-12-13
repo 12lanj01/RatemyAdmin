@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Claim: the form</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Inter+Tight:wght@700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#12463a}a:hover{color:#0a2d25}
+</style>
+</helmet>
+<div style="width: 1200px; height: 940px; position: relative; overflow: hidden; background: #ffffff; font-family: Inter, sans-serif; color: #15171c">
+<div style="padding: 48px 56px; display: flex; flex-direction: column; gap: 18px">
+<h1 style="margin: 0; font: 800 44px/1.1 'Inter Tight', Inter, sans-serif; letter-spacing: -0.02em">Dennis Montone</h1>
+<div style="font-size: 16px; color: #5d6370">Principal · Applied Technology High School · Paramus, NJ</div>
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 24px 28px; border-radius: 18px; background: #12463a; color: #ffffff">
+<span style="display: flex; flex-direction: column; gap: 4px"><b style="font-size: 22px">Rate Dennis</b><span style="font-size: 15px; opacity: .85">Tap a star to start. It takes about 30 seconds.</span></span>
+<span style="font-size: 34px; color: #f2b705; letter-spacing: 4px">★★★★★</span>
+</div>
+<a href="#" style="align-self: flex-start; font-size: 15px; font-weight: 600">Are you Dennis Montone? Claim this profile ›</a>
+</div>
+<div style="position: absolute; inset: 0; background: rgba(10,14,20,.55)"></div>
+<div role="dialog" aria-label="Claim this profile" style="position: absolute; left: 320px; top: 56px; width: 560px; background: #ffffff; border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,.35); display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 22px 24px 16px; border-bottom: 1px solid #e4e6eb">
+<div style="display: flex; flex-direction: column; gap: 4px"><h2 style="margin: 0; font: 800 24px/1.15 'Inter Tight', Inter, sans-serif">Claim this profile</h2><span style="font-size: 14px; color: #5d6370">Dennis Montone · Principal · Applied Technology High School</span></div>
+<button type="button" style="flex: none; border: 1px solid #e4e6eb; background: #ffffff; border-radius: 10px; padding: 8px 14px; font: 600 14px Inter, sans-serif">Close</button>
+</div>
+<div style="display: flex; gap: 8px; padding: 16px 24px 0">
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="3">
+<span style="flex: 1; display: flex; flex-direction: column; gap: 6px"><span style="height: 5px; border-radius: 99px; background: {{s.bar}}"></span><span style="font-size: 12.5px; font-weight: 600; color: {{s.ink}}">{{s.t}}</span></span>
+</sc-for>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px; padding: 18px 24px 22px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="cfEmail" style="font-size: 14.5px; font-weight: 600">Your school or district email</label>
+<input id="cfEmail" value="dmontone@bergen.org" style="font: 16px Inter, sans-serif; padding: 12px 14px; border: 1.5px solid #12463a; border-radius: 10px">
+<span style="display: flex; align-items: center; gap: 6px; font-size: 13.5px; color: #12463a; font-weight: 600"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>Matches the district website, bergen.org</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="cfRole" style="font-size: 14.5px; font-weight: 600">Your role now</label>
+<select id="cfRole" style="font: 16px Inter, sans-serif; padding: 12px 14px; border: 1px solid #d5d8de; border-radius: 10px; background: #ffffff"><option>Principal</option></select>
+</div>
+<label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; line-height: 1.45"><input type="checkbox" checked style="width: 20px; height: 20px; margin: 1px 0 0; accent-color: #12463a; flex: none">I'm Dennis Montone, and I'll follow the Content Guidelines when I reply.</label>
+<div style="padding: 14px 16px; border-radius: 12px; background: #f7f3e8; font-size: 14px; line-height: 1.5; color: #3d424c">We'll email a 6-digit code to this address. Enter it here and your profile is yours. No password.</div>
+</div>
+<div style="display: flex; justify-content: flex-end; gap: 10px; padding: 16px 24px; border-top: 1px solid #e4e6eb">
+<button type="button" style="border: 1px solid #e4e6eb; background: #ffffff; border-radius: 99px; padding: 12px 20px; font: 600 15px Inter, sans-serif">Cancel</button>
+<button type="button" style="border: 0; background: #12463a; color: #ffffff; border-radius: 99px; padding: 12px 24px; font: 700 15px Inter, sans-serif">Email me a code</button>
+</div>
+</div>
+<div style="position: absolute; left: 320px; top: 700px; width: 560px; background: #ffffff; border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,.35); padding: 22px 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 4px"><b style="font-size: 18px">Then: enter your code</b><span style="font-size: 14px; color: #5d6370">Sent to dmontone@bergen.org · <a href="#">Send again</a></span></div>
+<div style="display: flex; gap: 10px; align-items: center">
+<input aria-label="6-digit code" value="482 913" style="width: 180px; font: 700 22px/1 Inter, sans-serif; letter-spacing: 4px; padding: 12px 14px; border: 1.5px solid #12463a; border-radius: 10px">
+<button type="button" style="border: 0; background: #12463a; color: #ffffff; border-radius: 99px; padding: 14px 24px; font: 700 15px Inter, sans-serif">Confirm</button>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":940}}'>
+class Component extends DCLogic {
+renderVals() {
+return { steps: [
+{ t: '1 · Your work email', bar: '#12463a', ink: '#12463a' },
+{ t: '2 · Enter the code', bar: '#e4e6eb', ink: '#5d6370' },
+{ t: '3 · Your profile is yours', bar: '#e4e6eb', ink: '#5d6370' }
+] };
+}
+}
+</script>
+</body>
+</html>
