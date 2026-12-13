@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rate My School Admin</title>
-<meta name="claude:search" content="A map-first public directory where teachers, staff, parents and students find and rate school administrators: principals, assistant principals, supervisors and superintendents. Search by name, school, district or town, browse a US map down to districts, and leave star ratings and short comments. Similar to a teacher or professor rating site, for school leaders.">
+<meta name="claude:search" content="A map-first public directory where teachers, staff and parents find and rate school administrators: principals, assistant principals, supervisors and superintendents. Search by name, school, district or town, browse a US map down to districts, and leave star ratings and short comments. Similar to a teacher or professor rating site, for school leaders.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M9 5h30a7 7 0 0 1 7 7v17a7 7 0 0 1-7 7H23l-9.5 8.5V36H9a7 7 0 0 1-7-7V12a7 7 0 0 1 7-7z' fill='%2312463a'/%3E%3Cpath transform='translate(12.4 8.6) scale(.97)' d='M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1 6.1 20.3l1.3-6.5L2.5 9.3l6.6-.8z' fill='%23f2b705'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2011,7 +2011,7 @@ function openCard(s){
   render();
 }
 // ---- ratings: stored in the artifact's shared database, one document per administrator ----
-const REL=["Teacher or staff","Former staff","Parent or guardian","Student","Fellow administrator","Community member"];
+const REL=["Teacher or staff","Former staff","Parent or guardian","Former student (18+)","Fellow administrator","Community member"];
 const DIMS=[["Communication","Keeps people informed and listens"],["Support","Backs up staff, students and families"],["Fairness","Makes consistent, fair decisions"],["School climate","Builds a safe, positive school"],["Follow-through","Sets clear direction and delivers"]];
 const TAGS=["Visible and approachable","Has staff's back","Clear communicator","Student-centered","Organized","Fair and consistent","Collaborative","Hard to reach","Top-down decisions","Inconsistent follow-through","Slow to respond","Rarely visible"];
 const NPOS=7;
@@ -2151,6 +2151,7 @@ async function openRate(a,pre){
       <div class="hint">Your own experience with their work. Leave out names of others, private matters and accusations. <a href="#guidelines" target="_blank">Guidelines</a></div>${cur?.pend?`<div class="hint" style="color:var(--blue)">Your last comment is waiting for review. Edit it below and save to send the new version instead.</div>`:""}
       <textarea class="cm" id="cm" maxlength="500">${esc(v.tx)}</textarea><div class="count" id="cmn">${v.tx.length}/500</div></div>
     <div class="q"><label class="lab" for="yr">School year</label><select class="yr" id="yr">${YEARS.map(y=>`<option${y===(v.yr||thisYear())?" selected":""}>${y}</option>`).join("")}</select></div>
+    <label class="q" style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" id="att"${cur?" checked":""}><span>I'm 18 or older, and this rating is based on my own firsthand experience with their work.</span></label>
     <p class="fine">Ratings are anonymous to other visitors and are the opinions of the people who post them. One rating per person; you can edit or delete yours.</p>
   </div>
   <div class="sfoot"><div>${cur?`<button type="button" class="btn sm" data-del>Delete my rating</button>`:""}<span class="err" id="rerr" role="alert"></span></div><button type="submit" class="btn pri">${cur?"Save changes":"Post rating"}</button></div></form>`;
@@ -2176,6 +2177,7 @@ async function openRate(a,pre){
     if(rel===null){$("rerr").textContent="Choose how you know them.";return}
     try{localStorage.setItem("rma-rel",String(rel))}catch(e){}
     if(!o){$("rerr").textContent="Give an overall rating.";return}
+    if(!$("att").checked){$("rerr").textContent="Please confirm you're 18 or older and rating from your own experience.";$("att").focus();return}
     const tx=$("cm").value.trim().slice(0,500),mod=moderate(tx,a);
     if(mod.act==="fix"){$("rerr").textContent=`Please remove ${mod.why.filter(w=>w[0]==="fix").map(w=>w[1]).join(" and ")} from your comment.`;$("cm").focus();return}
     const held=mod.act==="hold"&&tx!==(cur?.tx||"");
@@ -2645,7 +2647,7 @@ const CO=PH("Company name, LLC"),EFF="December 11, 2026";
 const PAGES={
 about:{t:"About",h:`<h1>About Rate My School Admin</h1>
 <p class="lede">School leaders shape the daily life of every teacher, student and family in their building. Yet there's no simple, public place to share what it's actually like to work with them or have them lead your child's school.</p>
-<p>Rate My School Admin is that place. Teachers, staff, parents, students and community members can rate principals, assistant principals, supervisors, superintendents and district leaders on the parts of the job that matter: communication, support, fairness, school climate and follow-through.</p>
+<p>Rate My School Admin is that place. Adult teachers, staff, parents and community members can rate principals, assistant principals, supervisors, superintendents and district leaders on the parts of the job that matter: communication, support, fairness, school climate and follow-through.</p>
 <h2>What we're for</h2>
 <ul><li><b>Honest, useful feedback.</b> Ratings describe people's firsthand experience with a leader's professional work.</li>
 <li><b>Recognizing great leaders.</b> Strong principals and superintendents deserve to be seen. We highlight them and never publish "worst" lists.</li>
@@ -2661,7 +2663,7 @@ about:{t:"About",h:`<h1>About Rate My School Admin</h1>
 guidelines:{t:"Content Guidelines",h:`<h1>Content Guidelines</h1><p class="eff">Last updated ${EFF}</p>
 <p class="lede">Ratings here are about a leader's professional work, told from your own experience. These rules keep it fair for everyone, including the people being rated.</p>
 <h2>Do</h2>
-<ul><li>Rate people you've actually worked with or been served by: as staff, a parent or guardian, a student, a fellow administrator or a community member.</li>
+<ul><li>Rate people you've actually worked with or been served by: as staff, a parent or guardian, a former student who is now an adult, a fellow administrator or a community member. You must be 18 or older to post.</li>
 <li>Describe specific, firsthand experiences with their professional conduct: how they communicate, support people, make decisions and follow through.</li>
 <li>Be honest, including when it's critical. Negative ratings are welcome when they're respectful and about the work.</li></ul>
 <h2>Don't</h2>
@@ -2689,7 +2691,7 @@ guidelines:{t:"Content Guidelines",h:`<h1>Content Guidelines</h1><p class="eff">
 terms:{t:"Terms of Use",h:`<h1>Terms of Use</h1><p class="eff">Effective ${EFF}</p>
 <p>These Terms are an agreement between you and ${CO} ("we," "us"), which operates Rate My School Admin (the "Service"). By using the Service, you agree to these Terms and to our <a href="#privacy">Privacy Policy</a> and <a href="#guidelines">Content Guidelines</a>. If you don't agree, please don't use the Service.</p>
 <h2>1. Who can use the Service</h2>
-<p>You must be at least 13 years old to use the Service. If you're under 18, you need permission from a parent or guardian. You're responsible for the accuracy of anything you tell us and for keeping your account secure.</p>
+<p>You must be at least 18 years old to post ratings, comments, corrections or claims. You're responsible for the accuracy of anything you tell us and for keeping your account secure.</p>
 <h2>2. Your content</h2>
 <p>You're responsible for the ratings, comments, corrections and messages you submit ("Your Content"). You confirm that Your Content reflects your own honest, firsthand experience, follows our Content Guidelines and doesn't violate anyone's rights or any law.</p>
 <p>You keep ownership of Your Content. You give us a worldwide, non-exclusive, royalty-free, perpetual license to host, store, display, reproduce, adapt (for example, to fit a page layout), publish and distribute it in connection with the Service. Ratings are shown without your name.</p>
@@ -2749,7 +2751,7 @@ privacy:{t:"Privacy Policy",h:`<h1>Privacy Policy</h1><p class="eff">Effective $
 <h2>Your choices and rights</h2>
 <p>You can edit or delete your own ratings at any time. Depending on where you live, you may have rights to access, correct, delete or get a copy of your personal information. To make a request, <a href="#contact">contact us</a>. We won't treat you differently for exercising these rights.</p>
 <h2>Children</h2>
-<p>The Service isn't directed to children under 13, and we don't knowingly collect personal information from them. If you believe a child under 13 has given us information, <a href="#contact">contact us</a> and we'll delete it.</p>
+<p>The Service is for adults. It isn't directed to anyone under 18, and we don't knowingly collect personal information from minors. If you believe someone under 18 has given us information, <a href="#contact">contact us</a> and we'll delete it.</p>
 <h2>Security</h2>
 <p>We use reasonable safeguards to protect information, but no method of storage or transmission is completely secure.</p>
 <h2>Changes</h2>
