@@ -354,9 +354,83 @@ a.rsum{text-decoration:none}
 .item small{color:var(--mute);font-size:13px}
 @media(max-width:820px){.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.filters #di{grid-column:1/-1}.topnav{gap:14px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* site message, claiming, verified profiles, the administrator's page, the owner's console */
+.opsbanner{background:var(--gold);color:#1a1a1a;font-weight:600;font-size:14.5px;text-align:center;padding:10px 16px}
+#navMe{font-weight:600;text-decoration:none}
+.topnav a,.topnav button{white-space:nowrap}
+@media(max-width:560px){#navMe,#navReview{font-size:14px}body.owner #navMe{display:none}body:has(#navMe:not([hidden])) header .logo span,body.owner header .logo span{font-size:15px}}
+.lab{font-weight:600;font-size:14.5px;display:block;margin-bottom:6px}
+.tin{width:100%;font:15.5px Inter,sans-serif;padding:11px 13px;border:1px solid var(--edge);border-radius:10px;background:var(--bg);color:var(--ink)}
+.tin.sm{padding:8px 11px;font-size:14px}
+.tin:focus{border-color:var(--blue)}
+.codein{max-width:200px;font:700 22px/1 Inter,sans-serif;letter-spacing:4px}
+.tiny{font-size:12.5px;background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;padding:4px 0}
+.csteps{display:flex;gap:8px;margin:0 0 18px}
+.csteps span{flex:1;display:flex;flex-direction:column;gap:6px;font-size:12.5px;font-weight:600;color:var(--mute)}
+.csteps i{height:5px;border-radius:99px;background:var(--line);display:block}
+.csteps .on{color:var(--blue)}.csteps .on i{background:var(--blue)}
+.dmhint{font-size:13.5px;margin-top:6px;min-height:1em;color:var(--mute)}.dmhint.ok{color:var(--state);font-weight:600}.dmhint.warn{color:var(--star)}
+.ccok{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;line-height:1.45;margin-top:16px}
+.ccok input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--blue);flex:none}
+.claimln{margin:14px 0 0}.claimln a,.claimln .linkbtn{font-size:15px;font-weight:600}
+.vbig{display:inline-flex;align-items:center;gap:5px;margin-left:8px;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--blue) 12%,var(--bg));color:var(--blue);font-size:13px;font-weight:700;white-space:nowrap;vertical-align:1px}
+.vsm{display:inline-flex;align-items:center;gap:4px;color:var(--blue);font-size:12.5px;font-weight:700}
+.pintro{margin-top:18px;max-width:760px}.pintro p{margin:6px 0 0;font-size:16.5px;line-height:1.55}
+.areply{margin:10px 0 4px 16px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--blue) 7%,var(--bg))}
+.areply .arh{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:14px}.areply p{margin:6px 0 0;font-size:15px;line-height:1.55}
+.tiles4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0}
+.tiles4.t5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.tile4{border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.tile4 b{font:800 28px/1.1 "Inter Tight",Inter,sans-serif}.tile4 span{font-size:13.5px;color:var(--mute)}
+.tile4.hot{background:color-mix(in srgb,var(--gold) 14%,var(--bg));border-color:color-mix(in srgb,var(--gold) 50%,var(--line))}
+@media(max-width:700px){.tiles4,.tiles4.t5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.msec{margin-top:30px}.msec h2,.csec h2{font-size:24px;margin-bottom:12px}
+.mrev{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+.mrev .meta{display:flex;gap:8px;flex-wrap:wrap;font-size:13.5px;color:var(--mute)}.mrev>p{margin:8px 0 0;font-size:15.5px;line-height:1.55}
+.mrow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}
+.mrow .tin{flex:1 1 260px;width:auto}
+.mreply{margin-top:12px}.mreply textarea{width:100%}
+.mgrid{display:grid;grid-template-columns:2fr 1fr;gap:14px}@media(max-width:600px){.mgrid{grid-template-columns:1fr}}
+.mepage .count{text-align:right}
+.ctabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:22px;overflow-x:auto}
+.ctabs a{padding:10px 16px;font-size:15px;font-weight:600;text-decoration:none;color:var(--mute);border-bottom:3px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.ctabs a[aria-current]{color:var(--blue);border-bottom-color:var(--blue)}
+.csec{margin-bottom:34px}.csec>.sub{margin:0}
+.tog{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer;position:relative}
+.tog>span:first-child{flex:1;display:flex;flex-direction:column;gap:2px}.tog small{font-size:13.5px;color:var(--mute)}
+.tog .tst{font-size:14px;font-weight:600;color:var(--mute)}
+.tog input{position:absolute;opacity:0;width:48px;height:28px;right:0;margin:0;cursor:pointer}
+.tog i{flex:none;width:48px;height:28px;border-radius:99px;background:var(--edge);position:relative;transition:background .15s}
+.tog i::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:99px;background:#fff;box-shadow:0 1px 3px #0004;transition:left .15s}
+.tog input:checked~i{background:var(--blue)}.tog input:checked~i::after{left:23px}
+.tog input:focus-visible~i{outline:3px solid var(--blue);outline-offset:2px}
+.strow{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) auto;align-items:center;gap:14px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+.strow.m-p{background:color-mix(in srgb,var(--gold) 12%,var(--bg));border-color:color-mix(in srgb,var(--gold) 55%,var(--line))}
+.strow.m-h{background:color-mix(in srgb,var(--bad) 8%,var(--bg));border-color:color-mix(in srgb,var(--bad) 40%,var(--line))}
+.stnote{font-size:13.5px;color:var(--mute)}
+@media(max-width:640px){.strow{grid-template-columns:1fr}}
+.seg{display:inline-flex;border:1px solid var(--edge);border-radius:99px;overflow:hidden}
+.seg button{border:0;background:var(--bg);color:var(--ink);font:600 13.5px Inter,sans-serif;padding:8px 14px;cursor:pointer;min-height:36px}
+.seg button+button{border-left:1px solid var(--edge)}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--onblue)}
+.m-p .seg button[aria-pressed=true]{background:#8a5a00;color:#fff}.m-h .seg button[aria-pressed=true]{background:var(--bad);color:#fff}
+.oplog{list-style:none;margin:0;padding:0;font-size:14px}.oplog li{display:flex;gap:14px;padding:7px 0;border-bottom:1px solid var(--line)}.oplog span{color:var(--mute);white-space:nowrap}
+.ccard{border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px}
+.cchd{display:flex;justify-content:space-between;gap:14px}.cchd>span{display:flex;flex-direction:column;gap:2px}.cchd b{font-size:17px}.cchd small{font-size:14px;color:var(--mute)}
+.cchk{list-style:none;margin:12px 0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:14.5px;font-weight:600}
+.cchk li{display:flex;align-items:center;gap:8px}.cchk i{width:20px;height:20px;border-radius:99px;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;color:#fff;flex:none}
+.cchk .ok{color:var(--state)}.cchk .ok i{background:var(--state)}.cchk .no{color:var(--bad)}.cchk .no i{background:var(--bad)}.cchk .wait{color:var(--mute)}.cchk .wait i{background:var(--edge)}
+.nbox{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:14px}.nbox>b{display:block;margin-bottom:10px}
+.nbars{display:flex;align-items:flex-end;gap:6px;height:140px}
+.nbars span{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px}
+.nbars i{display:block;width:100%;background:var(--blue);border-radius:4px 4px 0 0;min-height:2px}.nbars small{font-size:11px;color:var(--mute)}
+.ngrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:640px){.ngrid{grid-template-columns:1fr}}
+.nrow{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line);font-size:14.5px}
 </style>
 
-<header><div class="wrap"><a class="logo" href="#" aria-label="Rate My School Admin, home"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 5h30a7 7 0 0 1 7 7v17a7 7 0 0 1-7 7H23l-9.5 8.5V36H9a7 7 0 0 1-7-7V12a7 7 0 0 1 7-7z" fill="var(--blue)"/><path transform="translate(12.4 8.6) scale(.97)" d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1 6.1 20.3l1.3-6.5L2.5 9.3l6.6-.8z" fill="#f2b705"/></svg><span>Rate My <b>School Admin</b></span></a><nav class="topnav" aria-label="Main"><button class="linkbtn" id="navReview" hidden>Review</button><a href="#" id="navSearch" hidden><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="vertical-align:-2px;margin-right:5px"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Search</a><a href="#for-administrators" id="navAdmins">For administrators</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="#" aria-label="Rate My School Admin, home"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 5h30a7 7 0 0 1 7 7v17a7 7 0 0 1-7 7H23l-9.5 8.5V36H9a7 7 0 0 1-7-7V12a7 7 0 0 1 7-7z" fill="var(--blue)"/><path transform="translate(12.4 8.6) scale(.97)" d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1 6.1 20.3l1.3-6.5L2.5 9.3l6.6-.8z" fill="#f2b705"/></svg><span>Rate My <b>School Admin</b></span></a><nav class="topnav" aria-label="Main"><a href="#console" id="navReview" hidden>Console</a><a href="#me" id="navMe" hidden>Your profile</a><a href="#" id="navSearch" hidden><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="vertical-align:-2px;margin-right:5px"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Search</a><a href="#for-administrators" id="navAdmins">For administrators</a></nav></div></header>
+<div id="opsBanner" class="opsbanner" role="status" hidden></div>
 
 <main id="vHome">
 <section class="hero" aria-label="Search">
@@ -404,27 +478,25 @@ a.rsum{text-decoration:none}
 <main id="vDistrict" hidden><div class="wrap dpage" id="distPage"></div></main>
 <main id="vSchool" hidden><div class="wrap dpage" id="schoolPage"></div></main>
 <main id="vPerson" hidden><div class="wrap dpage" id="personPage"></div></main>
+<main id="vMe" hidden><div class="wrap dpage mepage" id="mePage"></div></main>
+<main id="vConsole" hidden><div class="wrap dpage conpage" id="conPage"></div></main>
 
 <main id="vAdmins" hidden><div class="wrap apage">
   <section class="ahero">
     <div class="acopy">
       <div class="eyebrow">For principals, superintendents and district leaders</div>
       <h1>Your profile is here. Make sure it's right, and have your say.</h1>
-      <p class="alede">We list school leaders from public state directories, county directories and school websites. Claiming your profile will let you correct your details, reply to feedback, and see what your community values.</p>
+      <p class="alede">We list school leaders from public state directories, county directories and school websites. Claim your profile to correct your details, reply to feedback, and see what your community values.</p>
     </div>
     <form class="claim" id="claimForm" novalidate>
       <h2>Claim your profile</h2>
-      <p class="fine">Claiming opens with the public launch. Leave your details and we'll email you first. Only the site owner sees them.</p>
-      <label for="clName">Your name</label><input id="clName" autocomplete="name" maxlength="80">
-      <label for="clEmail">School or district email</label><input id="clEmail" type="email" autocomplete="email" placeholder="you@yourdistrict.org" maxlength="120">
-      <label for="clWhere">School or district</label><input id="clWhere" maxlength="120">
-      <span class="err" id="clErr" role="alert"></span>
-      <button class="btn pri" type="submit">Notify me when claiming opens</button>
+      <p class="fine" style="font-size:15px">Search for your name, open your profile and choose “Claim this profile”. We confirm it's you with a code sent to your school or district email.</p>
+      <a class="btn pri" href="#" id="clFind" style="justify-content:center;margin-top:8px">Find my profile</a>
     </form>
   </section>
-  <section class="asec"><h2>How it will work</h2>
+  <section class="asec"><h2>How it works</h2>
     <div class="steps">
-      <div class="step"><b>1</b><h3>Verify with your work email</h3><p>A one-time link to your district address confirms it's you. No password to remember.</p></div>
+      <div class="step"><b>1</b><h3>Verify with your work email</h3><p>We email a 6-digit code to your school or district address. No password to remember.</p></div>
       <div class="step"><b>2</b><h3>Check your details</h3><p>Fix your title or school, mark when you started or left, and add a short introduction.</p></div>
       <div class="step"><b>3</b><h3>Reply in public</h3><p>Post one reply under any comment. Your reply shows with a verified badge.</p></div>
     </div>
@@ -471,6 +543,7 @@ a.rsum{text-decoration:none}
 <dialog class="sheet" id="profDlg" aria-labelledby="profTitle"></dialog>
 <dialog class="sheet" id="addDlg" aria-labelledby="addTitle"></dialog>
 <dialog class="sheet" id="revDlg" aria-labelledby="revTitle"></dialog>
+<dialog class="sheet" id="claimDlg" aria-labelledby="claimTitle"></dialog>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script>
@@ -1663,7 +1736,7 @@ function smartSearch(q,noAbbr){
     });
     const whole=terms.join(" "),people=[],places=[];
     for(const [i,v] of acc){
-      const d=SE.docs[i];if(d.t==="p"&&!v.nm)continue;   // a person must match on their own name
+      const d=SE.docs[i];if(d.t==="p"&&!v.nm)continue;if(hiddenDoc(d))continue;   // a person must match on their own name
       if(inState&&d.fips!==inState)continue;
       const dn=toks(d.name).join(" ");
       let s=v.s+(d.fips===S.state?12:0)+(dn===whole?30:0)+(d.t==="o"&&dn.startsWith(terms[0])?8:0)+(d.t==="o"&&d.kind===1?3:0);
@@ -1829,7 +1902,7 @@ function noteFor(id){
 }
 // browsing by place ends a typed search, so results never sit above the map
 function endSearch(){if(!S.q)return;S.q="";$("q").value="";hideSugg()}
-function setState(id,zoomIt=true){endSearch();
+function setState(id,zoomIt=true){if(id&&hiddenState(id)){toast(`${stName(id)} is offline for a little while. Please check back soon.`);id=""}endSearch();
   S.state=id;S.county="";S.district="";closeCard();clearDist();showDetail(null);
   $("st").value=id;
   const cs=id?counties.filter(c=>c.id.slice(0,2)===id).sort((a,b)=>a.properties.name.localeCompare(b.properties.name)):[];
@@ -1946,7 +2019,7 @@ const ridFor=key=>RT.uid?"r"+h53(RT.uid+"|"+key,7)+h53(key+"|"+RT.uid,11):null;
     if(!db)return;
     RT.db=db;
     if(user){RT.uid=await user.id();RT.owner=!!(await user.isOwner());RT.canWrite=await user.can("data.write")}
-    RT.ready=true;loadAdded();loadMine();if(RT.owner){$("navReview").hidden=false;document.body.classList.add("owner");try{const u=await RT.db.collection("suggestions").get();let n=0;for(const x of u.docs){const it=await RT.db.collection(`suggestions/${x.id}/items`).where("status","==","pending").get();n+=it.size}REVN.add=n;
+    RT.ready=true;loadAdded();loadMine();loadOps();loadVerified();if(!$("vConsole").hidden||!$("vMe").hidden)route();if(RT.owner){$("navReview").hidden=false;document.body.classList.add("owner");try{const u=await RT.db.collection("suggestions").get();let n=0;for(const x of u.docs){const it=await RT.db.collection(`suggestions/${x.id}/items`).where("status","==","pending").get();n+=it.size}REVN.add=n;
       const h=await RT.db.collection("held").get();let m=0;for(const x of h.docs){const it=await RT.db.collection(`held/${x.id}/items`).where("status","==","pending").get();m+=it.size}REVN.held=m;revCount()}catch(e){}}
     if(DP&&!$("vDistrict").hidden)watchDistrict(DP.d);
     else if(PP&&!$("vPerson").hidden)watchDistrict(PP.a.d);
@@ -2018,6 +2091,7 @@ const MOD=[
 ];
 function moderate(tx,a){
   const t=String(tx||"").trim(),out={act:"ok",why:[]};if(!t)return out;
+  if(OPS.holdAll)out.why.push(["hold",HOLDALL]);
   if(/[\w.+-]+@[\w-]+\.[\w.]+/.test(t))out.why.push(["fix","an email address"]);
   if(/(\+?1[\s.-]?)?\(?\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}/.test(t))out.why.push(["fix","a phone number"]);
   if(/https?:\/\/|www\.|\b[\w-]+\.(com|org|net|edu|us|io|ly)\b/i.test(t))out.why.push(["fix","a link"]);
@@ -2039,6 +2113,7 @@ function thisYear(){const t=new Date(),y=t.getFullYear()-(t.getMonth()<7?1:0),yr
 async function openRate(a,pre){
   if(!a)return;
   if(!needDb())return;
+  {const g=gateMsg(a);if(g){toast(g);return}}
   const key=rkey(a),dlg=$("rateDlg");
   let cur=myEntry(a);
   if(!cur&&RT.dk!==distKey(a.d)){try{const sn=await RT.db.collection("ratings").doc(key).get();if(sn.exists){RT.docs.set(key,sn.data());cur=myEntry(a)}}catch(e){}}
@@ -2064,6 +2139,7 @@ async function openRate(a,pre){
   <div class="sfoot"><div>${cur?`<button type="button" class="btn sm" data-del>Delete my rating</button>`:""}<span class="err" id="rerr" role="alert"></span></div><button type="submit" class="btn pri">${cur?"Save changes":"Post rating"}</button></div></form>`;
   const form=dlg.querySelector("form");
   const syncStars=()=>form.querySelectorAll(".stars").forEach(g=>{const c=g.querySelector("input:checked");const k=c?+c.value:0;g.querySelectorAll("label").forEach((l,i)=>l.classList.toggle("on",i<k))});
+  if(!OPS.comments){const w=$("cm").closest(".q");if(w)w.hidden=true}
   form.addEventListener("change",e=>{
     if(e.target.name==="rel")$("lenq").textContent=lenQuestion(+e.target.value);
     syncStars();
@@ -2093,7 +2169,7 @@ async function openRate(a,pre){
         await RT.db.doc(`held/${RT.uid}`).set({at});
         await RT.db.doc(`held/${RT.uid}/items/${id}`).set({key:rkey(a),rid:ridFor(rkey(a)),tx,why:mod.why.map(w=>w[1]),name:a.name,where:a.school?a.school.name:a.d.name,st:a.abbr,o,status:"pending",at})}
       const why=held?mod.why.map(w=>w[1]):[],list=why.length>1?why.slice(0,-1).join(", ")+" or "+why[why.length-1]:why[0];
-      dlg.close();toast(held?`Your stars are posted. Your comment will appear after a quick review, because it may include ${list}.`:a.pend?"Saved. Only you can see them and your rating until we approve the addition.":cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d)}
+      dlg.close();toast(held&&why.length===1&&why[0]===HOLDALL?"Your stars are posted. For now, every comment gets a quick review before it appears.":held?`Your stars are posted. Your comment will appear after a quick review, because it may include ${list.replace(", "+HOLDALL,"").replace(" or "+HOLDALL,"")}.`:a.pend?"Saved. Only you can see them and your rating until we approve the addition.":cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d)}
     catch(err){console.error(err);$("rerr").textContent=writeErr(err)}
     finally{btn.disabled=false}
   };
@@ -2128,7 +2204,7 @@ function profileBody(a,rel){
 </div>
    ${st.dims.some(x=>x.avg)?`<div class="sh3">By area</div>`:""}
    <div class="bars"${st.dims.some(x=>x.avg)?"":" hidden"}>${st.dims.map((x,i)=>`<div class="bar"><span>${esc(DIMS[i][0])}</span><i title="${x.n} rating${x.n===1?"":"s"}"><em style="width:${x.avg?x.avg/5*100:0}%"></em></i><b>${x.avg?x.avg.toFixed(1):"–"}</b></div>`).join("")}</div>
-   ${shown.length?`<div class="sh3">Comments</div>${shown.map(v=>`<div class="rev${v.hid?" hid":""}"><div class="meta"><span>${"★".repeat(v.o)}<span style="opacity:.3">${"★".repeat(5-v.o)}</span></span><span>${esc(REL[v.rel])}${v.len!=null?` · ${esc(LEN[v.len].toLowerCase())}`:""}</span>${v.yr?`<span>· ${esc(v.yr)}</span>`:""}${v.at?`<span>· posted ${esc(v.at)}</span>`:""}${v.hid?"<span>· hidden</span>":""}${RT.owner&&v.rp?`<span>· reported ${v.rp}×</span>`:""}</div>${v.tx?`<p>${esc(v.tx)}</p>`:""}
+   ${shown.length?`<div class="sh3">Comments</div>${shown.map(v=>`<div class="rev${v.hid?" hid":""}"><div class="meta"><span>${"★".repeat(v.o)}<span style="opacity:.3">${"★".repeat(5-v.o)}</span></span><span>${esc(REL[v.rel])}${v.len!=null?` · ${esc(LEN[v.len].toLowerCase())}`:""}</span>${v.yr?`<span>· ${esc(v.yr)}</span>`:""}${v.at?`<span>· posted ${esc(v.at)}</span>`:""}${v.hid?"<span>· hidden</span>":""}${RT.owner&&v.rp?`<span>· reported ${v.rp}×</span>`:""}</div>${v.tx?`<p>${esc(v.tx)}</p>${replyHtml(a,v.id)}`:""}
      ${v.id===ridFor(key)?`<span class="fine">Your rating</span>`:RT.owner?`<button class="tiny" data-hide="${esc(v.id)}" data-h="${v.hid?0:1}">${v.hid?"Show again":"Hide"}</button>`:`<button class="tiny" data-report="${esc(v.id)}">Report</button>`}</div>`).join("")}`:""}`}`;
 }
 const RPR=["Personal information","Accusation or rumor","Harassment or hate","Not a real experience","Spam or off-topic","Something else"];
@@ -2237,6 +2313,7 @@ function openAdd(ctx){
   if(!needDb())return;
   if(!ctx.s&&!ctx.d&&!ctx.replaces)return pickPlace(ctx);
   const rep=ctx.replaces||null,s=ctx.s||(rep&&rep.school)||null,d=ctx.d||(s?s.d:rep?rep.d:null);if(!d)return;
+  {const g=addGate(d.fips);if(g){toast(g);return}}
   const here=(s?s.people:d.people).slice().sort((a,b)=>a.name.localeCompare(b.name));
   const roleIdx=rep?Math.max(0,ADD_ROLES.findIndex(r=>r[1]===rep.role)):ctx.role!=null?Math.max(0,ADD_ROLES.findIndex(r=>r[1]===ctx.role)):(s?0:4);
   const dlg=$("addDlg");
@@ -2368,10 +2445,10 @@ function injectAdded(fips){
     (a.school?a.school.people:d.people).push(a);admins.push(a);r._a=a;if(r._doc)r._doc.org=(a.school||d).name;
   });
 }
-function refreshAll(){render(false);if(S.detail)showDetail(S.detail);renderDistrictPage();renderSchoolPage();renderPersonPage()}
+function refreshAll(){render(false);if(S.detail)showDetail(S.detail);renderDistrictPage();renderSchoolPage();renderPersonPage();if(typeof renderMe==="function")renderMe()}
 // the owner's review queue
 const REVN={held:0,rep:0,msg:0,add:0};
-function revCount(){const n=REVN.held+REVN.rep+REVN.msg+REVN.add;$("navReview").textContent=`Review${n?` (${n})`:""}`}
+function revCount(){const n=REVN.held+REVN.rep+REVN.msg+REVN.add;$("navReview").textContent=`Console${n?` (${n})`:""}`;const t=$("ct-review");if(t)t.textContent=`Review${n?` (${n})`:""}`}
 // the owner's review queue: held comments, reported comments, messages, then additions and corrections
 async function openReview(){
   const dlg=$("revDlg");dlg.innerHTML=`<div class="shd"><div><h2 id="revTitle">Review</h2><div class="sub">Only you and editors see this.</div></div><button type="button" class="btn sm" data-x>Close</button></div>
@@ -2446,7 +2523,6 @@ async function loadAdditions(){
     };
   }catch(err){console.error(err);$("revAdd").innerHTML=`<p class="err">Couldn't load the queue.</p>`}
 }
-$("navReview").onclick=openReview;
 $("tresAdd").onclick=()=>{const r=SE.ready&&S.q.trim()?smartSearch(S.q):null,t=r?r.terms.join(" "):"";
   openAdd({name:t&&r.terms.length>=2&&/^[a-z' .-]+$/i.test(t)&&!(r.places.length&&r.placesTop>=r.terms.length*80)?titleName(t):""})};
 
@@ -2462,14 +2538,15 @@ function crumbs(parts){
 }
 const stName=fips=>stateById[fips]?.properties.name||info(fips)?.name||"";
 function notFound(el,what){el.innerHTML=`<p class="sub">We couldn't find that ${what}. It may have changed since the link was made. <a href="#">Back to search</a></p>`}
+function offline(el,fips,what){if(info(fips)&&(hiddenState(fips)||what==="profile"))el.innerHTML=`<p class="sub">This ${hiddenState(fips)?"part of the site":what} isn't available right now. Please check back soon. <a href="#">Back to search</a></p>`;else notFound(el,what==="profile"?"person":what)}
 function openSchoolPage(fips,nces){
-  const el=$("schoolPage");if(!info(fips))return notFound(el,"school");
+  const el=$("schoolPage");if(!info(fips)||hiddenState(fips))return offline(el,fips,"school");
   el.innerHTML=`<p class="sub">Loading…</p>`;
   loadState(fips).then(()=>{const s=schools.find(x=>x.st===fips&&x.id===nces);if(!s)return notFound(el,"school");
     SP={s};PP=null;document.title=`${s.name} · Rate My School Admin`;renderSchoolPage();watchDistrict(s.d)});
 }
 function openPersonPage(fips,key){
-  const el=$("personPage");if(!info(fips))return notFound(el,"person");
+  const el=$("personPage");if(!info(fips)||hiddenState(fips)||hiddenKey(key))return offline(el,fips,"profile");
   el.innerHTML=`<p class="sub">Loading…</p>`;
   loadState(fips).then(()=>{const o=off[fips],a=admins.find(x=>x.d.fips===fips&&rkey(x)===key);if(!a)return notFound(el,"person");
     PP={a,rel:-1};SP=null;document.title=`${a.name} · Rate My School Admin`;renderPersonPage();watchDistrict(a.d)});
@@ -2495,14 +2572,18 @@ function renderSchoolPage(){
 }
 function renderPersonPage(){
   if(!PP||$("vPerson").hidden)return;
+  ensureProf(PP.a);
   const a=PP.a,d=a.d,s=a.school,mine=myEntry(a);
   $("personPage").innerHTML=`${crumbs([["State",stName(d.fips),"#"+a.abbr],["District",d.name,distHref(d)],...(s&&s.name!==d.name?[["School",s.name,schoolHref(s)]]:[]),[ROLES[a.role],a.name,""]])}
   <div class="dtop"><div><h1>${esc(a.name)}</h1>
-    <div class="sub">${esc(a.title||ROLES[a.role])} · ${s?`<a href="${esc(schoolHref(s))}">${esc(s.name)}</a>`:`<a href="${esc(distHref(d))}">${esc(d.name)}</a>`}${goneN(a)>=3?` <span class="pill">May have moved on</span>`:""}${a.pend?` <span class="pill pend">Pending review</span>`:""}</div></div>
+    <div class="sub">${esc(titleOf(a))}${sinceTxt(a)} · ${s?`<a href="${esc(schoolHref(s))}">${esc(s.name)}</a>`:`<a href="${esc(distHref(d))}">${esc(d.name)}</a>`}${goneN(a)>=3?` <span class="pill">May have moved on</span>`:""}${a.pend?` <span class="pill pend">Pending review</span>`:""}${verBadge(a)}</div></div>
     <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn pri" data-rate="${a.i}">${mine?"Edit your rating":"Rate "+esc(a.name.split(" ")[0])}</button></div></div>
+  ${RT.owner&&OPS.people[rkey(a)]?`<p class="where" style="margin-top:16px">${OPS.people[rkey(a)].m==="hide"?"Hidden from visitors.":"Locked: no new ratings."} <a href="#console/switches">Change it in the console</a></p>`:""}
+  ${profIntro(a)}
   ${mine?.pend?`<p class="where" style="margin-top:16px">Your stars are posted. Your comment is waiting for a quick review. <button class="linkbtn" data-rate="${a.i}">Edit it</button></p>`:""}
   ${mine?"":`<section class="ratecta" aria-label="Rate ${esc(a.name)}"><div><b>${entries(rkey(a)).length?`Know ${esc(a.name.split(" ")[0])}? Add your rating`:`Be the first to rate ${esc(a.name.split(" ")[0])}`}</b><span>Anonymous · takes about 30 seconds</span><br><button type="button" class="go">Rate ${esc(a.name.split(" ")[0])} →</button></div>
     <div class="bigstars" role="group" aria-label="Overall rating">${[1,2,3,4,5].map(k=>`<button type="button" data-pre="${k}" aria-label="${k} star${k>1?"s":""}">★</button>`).join("")}</div></section>`}
+  ${claimLine(a)}
   ${entries(rkey(a)).length?`<section class="box pbody" style="margin-top:16px" aria-label="Ratings">${profileBody(a,PP.rel)}</section>`:""}
   <p class="fine" style="margin-top:14px"><button class="linkbtn" data-add-r="${a.i}" style="font-size:inherit;color:var(--mute);font-weight:500">Suggest a correction</button></p>`;
   bindProfile($("personPage"),a,r=>{PP.rel=r;renderPersonPage()});
@@ -2524,6 +2605,7 @@ function showOnMap(d,s){
 ["vSchool","vPerson"].forEach(id=>$(id).addEventListener("click",e=>{
   const t=e.target.closest("button");if(!t)return;
   if(t.dataset.rate)openRate(admins[+t.dataset.rate]);
+  else if(t.dataset.claim)openClaim(admins[+t.dataset.claim]);
   else if("onmap" in t.dataset){if(SP&&id==="vSchool")showOnMap(SP.s.d,SP.s);else if(PP)showOnMap(PP.a.d,PP.a.school)}
 }));
 
@@ -2685,15 +2767,357 @@ function openPage(k){
 }
 document.addEventListener("click",e=>{if(e.target.closest("#navSearch"))setTimeout(()=>{$("q").focus();window.scrollTo(0,0)},80)});
 function showView(id){
-  ["vHome","vDistrict","vSchool","vPerson","vAdmins","vPage"].forEach(v=>$(v).hidden=v!==id);
+  ["vHome","vDistrict","vSchool","vPerson","vMe","vConsole","vAdmins","vPage"].forEach(v=>$(v).hidden=v!==id);
   $("navSearch").hidden=id==="vHome";
   $("navAdmins").toggleAttribute("aria-current",id==="vAdmins");if(id==="vAdmins")$("navAdmins").setAttribute("aria-current","page");
   hideSugg();closeCard();
 }
+// ===== site switches, claiming, verified administrators, and the owner's console =====
+let OPS={ratings:true,comments:true,adds:true,holdAll:false,banner:"",states:{},people:{}},OPSN={states:{},people:{},log:[]};
+let VER={};              // person key -> {uid,fips}: verified administrators
+const PROFC=new Map();   // person key -> {p, replies:{rid:{tx,at,id}}}
+const HOLDALL="a check of every comment, switched on for now";
+const strv=(x,n)=>typeof x==="string"?x.slice(0,n):"";
+const today=()=>new Date().toISOString().slice(0,10);
+const isObj=x=>!!x&&typeof x==="object"&&!Array.isArray(x);
+function applyOps(x){
+  const on=v=>v!==false,clean=o=>{const r={};if(isObj(o))for(const [k,v] of Object.entries(o))if(isObj(v)&&typeof v.m==="string")r[k]=v;return r};
+  OPS={ratings:on(x?.ratings),comments:on(x?.comments),adds:on(x?.adds),holdAll:x?.holdAll===true,banner:strv(x?.banner,200),states:clean(x?.states),people:clean(x?.people)};
+  const bn=$("opsBanner");bn.textContent=OPS.banner;bn.hidden=!OPS.banner;
+  SE.cache=null;pruneHidden();
+  // someone looking at a state that was just hidden goes back home
+  const m=location.hash.match(/^#[dsp]\/(\d\d)\//);if(m&&hiddenState(m[1]))route();
+  refreshAll();renderMe();
+}
+const hiddenState=f=>!RT.owner&&OPS.states[f]?.m==="h";
+const hiddenKey=k=>!RT.owner&&OPS.people[k]?.m==="hide";
+function hiddenDoc(d){
+  if(RT.owner)return false;if(OPS.states[d.fips]?.m==="h")return true;
+  if(d.t!=="p")return false;const n=normS(d.name);
+  return Object.values(OPS.people).some(p=>p.m==="hide"&&p.f===d.fips&&normS(p.n||"")===n);
+}
+function pruneHidden(){
+  if(RT.owner)return;
+  admins.forEach(a=>{if(a.gone||!hiddenKey(rkey(a)))return;a.gone=true;
+    [a.school?a.school.people:null,a.d.people].forEach(l=>{if(l){const i=l.indexOf(a);if(i>=0)l.splice(i,1)}})});
+}
+{const ls=loadState;loadState=function(id){return ls(id).then(r=>{pruneHidden();return r})}}
+function gateMsg(a){
+  if(!OPS.ratings)return"New ratings are paused for a little while. Please check back soon.";
+  if(OPS.states[a.d.fips])return`Ratings in ${stName(a.d.fips)} are paused for a little while. Please check back soon.`;
+  if(OPS.people[rkey(a)])return"Ratings for this person are paused for now.";
+  return"";
+}
+function addGate(fips){
+  if(!OPS.adds)return"Adding administrators is paused for a little while.";
+  if(OPS.states[fips])return`Additions in ${stName(fips)} are paused for a little while.`;
+  return"";
+}
+async function loadOps(){
+  try{const ref=RT.db.doc("ops/site");
+    if(typeof ref.onSnapshot==="function")ref.onSnapshot(s=>applyOps(s.exists?s.data():null),e=>console.error(e));
+    else{const s=await ref.get();applyOps(s.exists?s.data():null)}
+  }catch(e){console.error(e)}
+}
+async function loadVerified(){
+  try{const snap=await RT.db.collection("verified").get(),v={};
+    snap.docs.forEach(x=>{const d=x.data();if(d&&typeof d.uid==="string"&&typeof d.fips==="string")v[x.id]={uid:d.uid,fips:d.fips}});
+    VER=v;$("navMe").hidden=!Object.values(VER).some(x=>x.uid===RT.uid);
+    PROFC.clear();refreshAll();if(!$("vMe").hidden)openMe();
+  }catch(e){console.error(e)}
+}
+// a verified person's own details and replies, fetched once per visit
+function ensureProf(a){
+  const k=rkey(a),v=VER[k];if(!v||PROFC.has(k)||!RT.db)return;
+  PROFC.set(k,{p:null,replies:{}});
+  Promise.all([RT.db.doc(`profiles/${v.uid}`).get(),RT.db.collection(`replies/${v.uid}/items`).where("key","==",k).get()]).then(([p,r])=>{
+    const rep={};r.docs.forEach(x=>{const d=x.data();if(d&&typeof d.rid==="string"&&typeof d.tx==="string"&&d.tx)rep[d.rid]={tx:d.tx.slice(0,600),at:strv(d.at,10),id:x.id}});
+    const pd=p.exists?p.data():null;
+    PROFC.set(k,{p:pd&&pd.key===k?{title:strv(pd.title,80),since:/^\d{4}$/.test(pd.since)?pd.since:"",intro:strv(pd.intro,280),left:pd.left===true}:null,replies:rep});
+    refreshAll();renderMe();
+  }).catch(e=>console.error(e));
+}
+const SHIELD=`<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>`;
+const profOf=a=>PROFC.get(rkey(a))?.p||null;
+const titleOf=a=>profOf(a)?.title||a.title||ROLES[a.role];
+function verBadge(a){return VER[rkey(a)]?` <span class="vbig">${SHIELD}Verified ${esc(ROLES[a.role].toLowerCase())}</span>`:""}
+function sinceTxt(a){const p=profOf(a);return p?.since?` since ${esc(p.since)}`:""}
+function profIntro(a){
+  const p=profOf(a);if(!p)return"";
+  return`${p.left?`<p class="where" style="margin-top:14px">${esc(a.name.split(" ")[0])} says they've left this role.</p>`:""}${p.intro?`<div class="pintro"><div class="eyebrow">In their words</div><p>${esc(p.intro)}</p></div>`:""}`;
+}
+function replyHtml(a,rid){
+  const r=PROFC.get(rkey(a))?.replies?.[rid];if(!r)return"";
+  return`<div class="areply"><div class="arh"><b>Reply from ${esc(a.name)}</b><span class="vsm">${SHIELD}Verified</span></div><p>${esc(r.tx)}</p></div>`;
+}
+function claimLine(a){
+  const k=rkey(a),v=VER[k];
+  if(v&&v.uid===RT.uid)return`<p class="claimln"><a href="#me">This is you. Manage your profile ›</a></p>`;
+  if(v||a.pend)return"";
+  return`<p class="claimln"><button type="button" class="linkbtn" data-claim="${a.i}">Are you ${esc(a.name)}? Claim this profile ›</button></p>`;
+}
+// ---- claiming: work email, then a 6-digit code the owner emails, then the owner approves
+const FREEMAIL=/^(gmail|googlemail|yahoo|ymail|outlook|hotmail|live|msn|icloud|me|mac|aol|comcast|protonmail|proton|gmx|mail|zoho)\./i;
+const hostOf=w=>String(w||"").trim().replace(/^https?:\/\//i,"").replace(/^www\./i,"").split(/[/?#]/)[0].toLowerCase();
+function domainCheck(email,web){
+  const dm=(String(email).split("@")[1]||"").toLowerCase().trim(),h=hostOf(web);
+  if(!dm)return null;if(FREEMAIL.test(dm))return"free";if(!h)return null;
+  return dm===h||dm.endsWith("."+h)||h.endsWith("."+dm)?"match":"other";
+}
+async function openClaim(a){
+  if(!needDb())return;
+  const k=rkey(a),dlg=$("claimDlg");let mine=null;
+  try{const s=await RT.db.doc(`claims/${RT.uid}`).get();if(s.exists){const x=s.data();if(x&&x.kind==="claim"&&x.key===k&&x.status==="pending")mine=x}}catch(e){}
+  const where=a.school?a.school.name:a.d.name,web=a.d.web||"";
+  const steps=n=>`<div class="csteps" aria-label="Step ${n} of 3">${["Your work email","Enter the code","Your profile is yours"].map((t,i)=>`<span class="${i<n?"on":""}"><i></i>${i+1} · ${t}</span>`).join("")}</div>`;
+  const head=`<div class="shd"><div><h2 id="claimTitle">Claim this profile</h2><div class="sub">${esc(a.name)} · ${esc(a.title||ROLES[a.role])} · ${esc(where)}</div></div><button type="button" class="btn sm" data-x aria-label="Close">Close</button></div>`;
+  if(!mine){
+    dlg.innerHTML=`<form method="dialog" novalidate>${head}<div class="sbody">${steps(1)}
+      <label class="lab" for="ccEmail">Your school or district email</label><input id="ccEmail" class="tin" type="email" autocomplete="email" maxlength="120" placeholder="you@${esc(hostOf(web)||"yourdistrict.org")}">
+      <div class="dmhint" id="ccDm" aria-live="polite"></div>
+      <label class="lab" for="ccRole" style="margin-top:14px">Your role now</label><select id="ccRole" class="tin">${ROLES.map((r,i)=>`<option value="${i}"${i===a.role?" selected":""}>${esc(r)}</option>`).join("")}</select>
+      <label class="ccok"><input type="checkbox" id="ccMe"> I'm ${esc(a.name)}, and I'll follow the <a href="#guidelines" target="_blank">Content Guidelines</a> when I reply.</label>
+      <div class="where" style="margin:14px 0 0">We'll email a 6-digit code to this address. Enter it here and the profile is yours. No password.</div>
+      <span class="err" id="ccErr" role="alert"></span></div>
+      <div class="sfoot"><button type="button" class="btn" data-x2>Cancel</button><button class="btn pri" type="submit">Email me a code</button></div></form>`;
+    const em=$("ccEmail"),hint=$("ccDm");
+    em.oninput=()=>{const c=domainCheck(em.value,web);
+      hint.className="dmhint"+(c==="match"?" ok":c?" warn":"");
+      hint.textContent=c==="match"?`✓ Matches the district website, ${hostOf(web)}`:c==="free"?"That looks like a personal address. A school or district address is quicker to confirm.":c==="other"&&hostOf(web)?`The district website is ${hostOf(web)}. A matching address is quicker to confirm.`:""};
+    dlg.querySelector("form").onsubmit=async e=>{e.preventDefault();
+      const email=em.value.trim();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){$("ccErr").textContent="Add your work email address.";em.focus();return}
+      if(!$("ccMe").checked){$("ccErr").textContent="Tick the box to confirm this is you.";return}
+      const b=e.target.querySelector("[type=submit]");b.disabled=true;$("ccErr").textContent="";
+      try{await RT.db.doc(`claims/${RT.uid}`).set({kind:"claim",key:k,name:a.name,title:a.title||ROLES[a.role],role:+$("ccRole").value,fips:a.d.fips,where,st:a.abbr,web:hostOf(web),email:email.slice(0,120),
+          dm:domainCheck(email,web)||"",at:new Date().toISOString(),status:"pending",entered:""});
+        openClaim(a)}catch(err){console.error(err);$("ccErr").textContent=writeErr(err);b.disabled=false}};
+  }else{
+    dlg.innerHTML=`<form method="dialog" novalidate>${head}<div class="sbody">${steps(2)}
+      <p style="margin:0 0 14px">We'll email a 6-digit code to <b>${esc(mine.email)}</b>, usually within a day. Come back here and enter it.</p>
+      <label class="lab" for="ccCode">Your code</label><input id="ccCode" class="tin codein" inputmode="numeric" autocomplete="one-time-code" maxlength="7" value="${esc(mine.entered||"")}">
+      <span class="err" id="ccErr" role="alert"></span>
+      <p class="fine" style="margin:14px 0 0">Wrong address? <button type="button" class="linkbtn" data-restart>Start again</button></p></div>
+      <div class="sfoot"><button type="button" class="btn" data-x2>Close</button><button class="btn pri" type="submit">Confirm</button></div></form>`;
+    dlg.querySelector("[data-restart]").onclick=async()=>{try{await RT.db.doc(`claims/${RT.uid}`).update({status:"withdrawn"});openClaim(a)}catch(err){$("ccErr").textContent=writeErr(err)}};
+    dlg.querySelector("form").onsubmit=async e=>{e.preventDefault();
+      const c=$("ccCode").value.replace(/\D/g,"");
+      if(c.length!==6){$("ccErr").textContent="Enter the 6 digits from the email.";$("ccCode").focus();return}
+      try{await RT.db.doc(`claims/${RT.uid}`).update({entered:c,enteredAt:new Date().toISOString()});dlg.close();
+        toast("Thanks. We'll confirm it, usually within a day. Then this profile is yours.")}catch(err){$("ccErr").textContent=writeErr(err)}};
+  }
+  dlg.querySelector("[data-x]").onclick=()=>dlg.close();dlg.querySelector("[data-x2]").onclick=()=>dlg.close();
+  if(!dlg.open)dlg.showModal();
+}
+// ---- the administrator's own page
+let ME=null;
+async function openMe(){
+  const el=$("mePage");document.title="Your profile · Rate My School Admin";
+  if(!RT.ready){el.innerHTML=`<p class="sub">Loading…</p>`;return}
+  const k=Object.keys(VER).find(k=>VER[k].uid===RT.uid);
+  if(!k){ME=null;el.innerHTML=`<h1>Your profile</h1><p class="sub" style="margin-top:12px;max-width:560px">Once you claim your profile and we confirm it, you'll manage it here. Search for your name, open your profile and choose “Claim this profile”.</p>`;return}
+  el.innerHTML=`<p class="sub">Loading…</p>`;
+  const v=VER[k];await loadState(v.fips);
+  const a=admins.find(x=>x.d.fips===v.fips&&rkey(x)===k);
+  if(!a){ME=null;el.innerHTML=`<h1>Your profile</h1><p class="sub" style="margin-top:12px">We couldn't find your listing. It may have changed. <a href="#contact">Contact us</a></p>`;return}
+  ME={a,open:null};watchDistrict(a.d);PROFC.delete(k);ensureProf(a);renderMe();
+}
+function renderMe(){
+  if(!ME||$("vMe").hidden)return;
+  const a=ME.a,k=rkey(a),pc=PROFC.get(k)||{p:null,replies:{}},p=pc.p||{},reps=pc.replies||{};
+  const all=entries(k).filter(v=>!v.hid),st=stats(all),month=today().slice(0,8)+"01";
+  const said=all.filter(v=>v.tx&&!v.pend).sort((x,y)=>(y.at||"").localeCompare(x.at||""));
+  const waiting=said.filter(v=>!reps[v.id]),answered=said.filter(v=>reps[v.id]);
+  const staff=all.length?Math.round(all.filter(v=>v.rel===0||v.rel===1).length/all.length*100):0;
+  const meta=v=>`<div class="meta"><span class="stars-txt">${"★".repeat(v.o)}<i>${"★".repeat(5-v.o)}</i></span><span>${esc(REL[v.rel])}</span>${v.yr?`<span>· ${esc(v.yr)}</span>`:""}${v.at?`<span>· ${esc(v.at)}</span>`:""}</div>`;
+  const box=(v,r)=>ME.open===v.id?`<div class="mreply"><label class="lab" for="rpTx">Your reply</label><textarea class="cm" id="rpTx" maxlength="600">${esc(r?.tx||"")}</textarea>
+      <div class="mrow"><span class="fine">One reply per comment. It shows under the comment with your verified badge.</span><span class="btns" style="margin:0"><button type="button" class="btn" data-rpcancel>Cancel</button><button type="button" class="btn pri" data-rppost="${esc(v.id)}">Post reply</button></span></div><span class="err" id="rpErr" role="alert"></span></div>`
+    :`<div class="mrow">${r?`<span class="btns" style="margin:0"><button type="button" class="btn sm" data-rpopen="${esc(v.id)}">Edit reply</button><button type="button" class="btn sm" data-rpdel="${esc(v.id)}">Delete reply</button></span>`:`<button type="button" class="btn go sm" data-rpopen="${esc(v.id)}">Reply</button>`}<button type="button" class="tiny" data-report="${esc(v.id)}">Report this comment</button></div>`;
+  const card=v=>`<div class="mrev">${meta(v)}<p>${esc(v.tx)}</p>${reps[v.id]&&ME.open!==v.id?replyHtml(a,v.id):""}${box(v,reps[v.id])}</div>`;
+  $("mePage").innerHTML=`<div class="dtop"><div><h1>Your profile</h1><div class="sub">${esc(a.name)} · ${esc(titleOf(a))} · ${esc(a.school?a.school.name:a.d.name)}, ${esc(a.abbr)}</div></div>
+    <div class="btns" style="margin:0"><a class="btn" href="${esc(personHref(a))}">See your public page</a></div></div>
+  <div class="tiles4">${[[st.n?st.o.toFixed(1):"–",`Overall, ${st.n} rating${st.n===1?"":"s"}`],[all.filter(v=>(v.at||"")>=month).length,"New this month"],[waiting.length,"Waiting for your reply"],[all.length?staff+"%":"–","From teachers and staff"]].map(([n,t])=>`<div class="tile4"><b>${esc(String(n))}</b><span>${esc(t)}</span></div>`).join("")}</div>
+  <section class="msec"><h2>Waiting for your reply</h2>${waiting.length?waiting.map(card).join(""):`<p class="sub">You're all caught up.</p>`}</section>
+  ${answered.length?`<section class="msec"><h2>Your replies</h2>${answered.map(card).join("")}</section>`:""}
+  <section class="msec"><h2>Your details</h2><form id="meForm" novalidate>
+    <div class="mgrid"><div><label class="lab" for="meTitle">Title</label><input class="tin" id="meTitle" maxlength="80" value="${esc(p.title||a.title||ROLES[a.role])}"></div>
+    <div><label class="lab" for="meSince">In this role since</label><input class="tin" id="meSince" inputmode="numeric" maxlength="4" placeholder="2019" value="${esc(p.since||"")}"></div></div>
+    <label class="lab" for="meIntro" style="margin-top:14px">A short note to your community <span style="font-weight:400;color:var(--mute)">(optional)</span></label>
+    <textarea class="cm" id="meIntro" maxlength="280" style="min-height:80px">${esc(p.intro||"")}</textarea><div class="count" id="meN">${(p.intro||"").length}/280</div>
+    <label class="ccok"><input type="checkbox" id="meLeft"${p.left?" checked":""}> I've left this role</label>
+    <span class="err" id="meErr" role="alert"></span>
+    <div class="btns"><button class="btn pri" type="submit">Save</button></div></form>
+    <p class="fine">Wrong school? <a href="#contact">Tell us</a> and we'll fix it.</p></section>
+  ${st.dims.some(x=>x.avg)?`<section class="msec"><h2>By area</h2><div class="bars">${st.dims.map((x,i)=>`<div class="bar"><span>${esc(DIMS[i][0])}</span><i><em style="width:${x.avg?x.avg/5*100:0}%"></em></i><b>${x.avg?x.avg.toFixed(1):"–"}</b></div>`).join("")}</div></section>`:""}`;
+  const el=$("mePage");bindProfile(el,a,()=>{});
+  el.querySelectorAll("[data-rpopen]").forEach(b=>b.onclick=()=>{ME.open=b.dataset.rpopen;renderMe();$("rpTx")?.focus()});
+  el.querySelector("[data-rpcancel]")?.addEventListener("click",()=>{ME.open=null;renderMe()});
+  el.querySelector("[data-rppost]")?.addEventListener("click",async e=>{
+    const rid=e.currentTarget.dataset.rppost,tx=$("rpTx").value.trim().slice(0,600);
+    if(!tx){$("rpErr").textContent="Write your reply first.";return}
+    const mod=moderate(tx,a),why=mod.why.map(w=>w[1]).filter(w=>w!==HOLDALL);
+    if(why.length){$("rpErr").textContent=`Replies can't include ${why.join(" or ")}. Please edit it.`;return}
+    const id="r"+h53(k+"|"+rid,3);
+    try{await RT.db.doc(`replies/${RT.uid}`).set({at:new Date().toISOString()});
+      await RT.db.doc(`replies/${RT.uid}/items/${id}`).set({key:k,rid,tx,at:today()});
+      pc.replies[rid]={tx,at:today(),id};PROFC.set(k,pc);ME.open=null;renderMe();toast("Your reply is posted.")}catch(err){$("rpErr").textContent=writeErr(err)}});
+  el.querySelectorAll("[data-rpdel]").forEach(b=>b.onclick=async()=>{const r=reps[b.dataset.rpdel];if(!r)return;
+    try{await RT.db.doc(`replies/${RT.uid}/items/${r.id}`).delete();delete pc.replies[b.dataset.rpdel];renderMe();toast("Your reply was deleted.")}catch(err){toast(writeErr(err))}});
+  $("meIntro").oninput=()=>$("meN").textContent=$("meIntro").value.length+"/280";
+  $("meForm").onsubmit=async e=>{e.preventDefault();
+    const since=$("meSince").value.trim(),y=+since;
+    if(since&&!(/^\d{4}$/.test(since)&&y>=1960&&y<=new Date().getFullYear())){$("meErr").textContent="Enter the year as four digits, like 2019.";return}
+    const intro=$("meIntro").value.trim().slice(0,280),mod=moderate(intro,a),why=mod.why.map(w=>w[1]).filter(w=>w!==HOLDALL);
+    if(why.length){$("meErr").textContent=`Your note can't include ${why.join(" or ")}.`;return}
+    const rec={key:k,title:$("meTitle").value.trim().slice(0,80),since,intro,left:$("meLeft").checked,at:new Date().toISOString()};
+    try{await RT.db.doc(`profiles/${RT.uid}`).set(rec);pc.p={title:rec.title,since,intro,left:rec.left};PROFC.set(k,pc);$("meErr").textContent="";toast("Saved. Your public page shows it now.")}catch(err){$("meErr").textContent=writeErr(err)}};
+}
+// ---- the owner's console
+let CTAB="review",CON={docs:null,test:false};
+function openConsole(tab){
+  const el=$("conPage");CTAB=tab||"review";document.title="Console · Rate My School Admin";
+  if(!RT.ready){el.innerHTML=`<p class="sub">Loading…</p>`;return}
+  if(!RT.owner){el.innerHTML=`<h1>Console</h1><p class="sub" style="margin-top:12px">This page is only for the site owner. <a href="#">Back to search</a></p>`;return}
+  el.innerHTML=`<div class="dtop"><div><h1>Console</h1><div class="sub">Only you can see this page.</div></div></div>
+   <div class="tiles4 t5" id="cStats"></div>
+   <nav class="ctabs" aria-label="Console sections">${[["review","Review"],["claims","Claims"],["switches","Switches"],["numbers","Numbers"]].map(([id,t])=>`<a id="ct-${id}" href="#console${id==="review"?"":"/"+id}"${id===CTAB?' aria-current="page"':""}>${t}</a>`).join("")}</nav>
+   <div id="cBody"></div>`;
+  conStats();({review:conReview,claims:conClaims,switches:conSwitches,numbers:conNumbers}[CTAB]||conReview)();
+}
+async function ratingDocs(force){
+  if(!CON.docs||force){const s=await RT.db.collection("ratings").get();CON.docs=s.docs.map(x=>({id:x.id,d:x.data()||{}}))}
+  return CON.docs;
+}
+function flatRatings(docs,withTest){
+  const out=[];docs.forEach(({id,d})=>{if(!withTest&&d.test===true)return;if(!isObj(d.r))return;
+    for(const [rid,v] of Object.entries(d.r)){if(!isObj(v)||!num(v.o,1,5))continue;if(!withTest&&v.test===true)continue;out.push({key:id,st:strv(d.st,2),at:strv(v.at,10),tx:typeof v.tx==="string"&&!!v.tx,pend:v.pend===true,hid:v.hid===true})}});
+  return out;
+}
+async function conStats(){
+  const el=$("cStats");if(!el)return;
+  try{const [docs,cl]=await Promise.all([ratingDocs(),RT.db.collection("claims").get()]);
+    const r=flatRatings(docs,false),t=today(),wk=new Date(Date.now()-6*864e5).toISOString().slice(0,10);
+    const claims=cl.docs.map(x=>x.data()).filter(x=>x&&x.kind==="claim"&&x.status==="pending").length;
+    const off=Object.keys(OPS.states).length,waiting=REVN.held+REVN.rep+REVN.msg+REVN.add;
+    el.innerHTML=[[r.filter(x=>x.at===t).length,"Ratings today"],[r.filter(x=>x.at>=wk).length,"This week"],[waiting,"Waiting for review",waiting>0],[claims,"Claims to check",claims>0],[off,off===1?"State paused or hidden":"States paused or hidden",off>0]]
+      .map(([n,l,hot])=>`<div class="tile4${hot?" hot":""}"><b>${n}</b><span>${l}</span></div>`).join("");
+    const ct=$("ct-claims");if(ct)ct.textContent=`Claims${claims?` (${claims})`:""}`;
+  }catch(e){console.error(e);el.innerHTML=""}
+}
+async function conReview(){
+  $("cBody").innerHTML=`<h3 class="rvh">Comments held by the automatic check</h3><div id="revHeld"><p class="sub">Loading…</p></div>
+  <h3 class="rvh">Reported comments</h3><div id="revRep"><p class="sub">Loading…</p></div>
+  <h3 class="rvh">Messages</h3><div id="revMsg"><p class="sub">Loading…</p></div>
+  <h3 class="rvh">Additions and corrections</h3><div id="revAdd"><p class="sub">Loading…</p></div>`;
+  await Promise.all([loadHeld(),loadReported(),loadMessages(),loadAdditions()]);revCount();conStats();
+}
+async function opsLog(t,notes){
+  try{const ref=RT.db.doc("opsnotes/site"),s=await ref.get(),cur=s.exists?s.data()||{}:{};
+    const log=(Array.isArray(cur.log)?cur.log:[]).concat({at:new Date().toISOString(),t}).slice(-40);
+    const rec={states:isObj(cur.states)?{...cur.states}:{},people:isObj(cur.people)?{...cur.people}:{},log};
+    if(notes?.states)Object.assign(rec.states,notes.states);if(notes?.people)Object.assign(rec.people,notes.people);
+    await ref.set(rec);OPSN=rec;
+  }catch(e){console.error(e)}
+}
+async function setOps(patch,logText){
+  const ref=RT.db.doc("ops/site"),s=await ref.get(),cur=s.exists?s.data()||{}:{};
+  const next={...cur,...patch};
+  for(const f of ["states","people"])if(patch[f]){next[f]={...(isObj(cur[f])?cur[f]:{})};for(const [k,v] of Object.entries(patch[f])){if(v)next[f][k]=v;else delete next[f][k]}}
+  await ref.set(next);applyOps(next);if(logText)await opsLog(logText);conStats();
+}
+async function conSwitches(){
+  const el=$("cBody");
+  try{const s=await RT.db.doc("opsnotes/site").get();if(s.exists){const d=s.data()||{};OPSN={states:isObj(d.states)?d.states:{},people:isObj(d.people)?d.people:{},log:Array.isArray(d.log)?d.log:[]}}}catch(e){}
+  const SW=[["ratings","New ratings","Off: every Rate button says ratings are paused."],["comments","Comments","Off: people can still leave stars."],["adds","Adding administrators","Off: the Add buttons say adding is paused."],["holdAll","Hold every comment for review","On: nothing posts until you approve it."]];
+  const fipsList=Object.keys(stateById).filter(f=>info(f)).sort((a,b)=>stName(a).localeCompare(stName(b)));
+  el.innerHTML=`<section class="csec"><h2>Whole site</h2>${SW.map(([k,t,h])=>`<label class="tog"><span><b>${t}</b><small>${h}</small></span><span class="tst">${OPS[k]?"On":"Off"}</span><input type="checkbox" role="switch" data-sw="${k}"${OPS[k]?" checked":""}><i aria-hidden="true"></i></label>`).join("")}
+    <label class="lab" for="opBanner" style="margin-top:18px">Message at the top of every page</label>
+    <div class="mrow" style="margin-top:6px"><input class="tin" id="opBanner" maxlength="200" value="${esc(OPS.banner)}" placeholder="Leave empty for none"><span class="btns" style="margin:0"><button type="button" class="btn pri" data-banner>Show it</button>${OPS.banner?`<button type="button" class="btn" data-banner-clear>Remove</button>`:""}</span></div></section>
+  <section class="csec"><h2>States</h2><p class="sub">Paused: pages stay up, but no new ratings or additions. Hidden: gone from the map and search. You still see everything.</p>
+    <input class="tin" id="opStQ" placeholder="Type a state, like Ohio" aria-label="Find a state" style="max-width:260px;margin:10px 0">
+    <div id="opStates"></div></section>
+  <section class="csec"><h2>One person</h2><p class="sub">For a legal request or a mix-up. Lock stops new ratings. Hide takes the profile down.</p>
+    <input class="tin" id="opPq" placeholder="Find a person by name" aria-label="Find a person by name" style="margin:10px 0"><div id="opPres"></div><div id="opPeople"></div></section>
+  <section class="csec"><h2>Recent changes</h2><div id="opLog"></div></section>`;
+  const drawLog=()=>{$("opLog").innerHTML=OPSN.log?.length?`<ul class="oplog">${OPSN.log.slice().reverse().slice(0,15).map(x=>`<li><span>${esc(String(x.at||"").slice(0,16).replace("T"," "))}</span>${esc(String(x.t||""))}</li>`).join("")}</ul>`:`<p class="sub">No changes yet.</p>`};
+  el.querySelectorAll("[data-sw]").forEach(x=>x.onchange=async()=>{const k=x.dataset.sw,t=SW.find(s=>s[0]===k)[1];x.disabled=true;
+    try{await setOps({[k]:x.checked},`${t}: ${x.checked?"on":"off"}`);conSwitches()}catch(e){toast(writeErr(e));x.disabled=false}});
+  el.querySelector("[data-banner]").onclick=async()=>{const v=$("opBanner").value.trim().slice(0,200);try{await setOps({banner:v},v?`Banner: “${v}”`:"Banner removed");toast(v?"The message is showing.":"The message is removed.");conSwitches()}catch(e){toast(writeErr(e))}};
+  el.querySelector("[data-banner-clear]")?.addEventListener("click",async()=>{try{await setOps({banner:""},"Banner removed");conSwitches()}catch(e){toast(writeErr(e))}});
+  const drawStates=()=>{const q=normS($("opStQ").value);
+    const rows=fipsList.filter(f=>q?normS(stName(f)).includes(q)||info(f).st.toLowerCase()===q:!!OPS.states[f]).sort((a,b)=>(OPS.states[b]?1:0)-(OPS.states[a]?1:0));
+    $("opStates").innerHTML=!rows.length?`<p class="sub">${q?"No state by that name.":"Every state is on. Type a state's name to pause or hide it."}</p>`:rows.map(f=>{const m=OPS.states[f]?.m||"on",note=OPSN.states?.[f]||"";
+      return`<div class="strow m-${m}"><b>${esc(stName(f))}</b><span class="stnote">${m==="on"?"":`<input class="tin sm" data-stnote="${f}" value="${esc(note)}" placeholder="Why? Only you see this" aria-label="Note for ${esc(stName(f))}">`}</span>
+        <span class="seg" role="group" aria-label="${esc(stName(f))}">${[["on","On"],["p","Paused"],["h","Hidden"]].map(([v,t])=>`<button type="button" data-st="${f}" data-m="${v}" aria-pressed="${m===v}">${t}</button>`).join("")}</span></div>`}).join("");
+    $("opStates").querySelectorAll("[data-st]").forEach(b=>b.onclick=async()=>{const f=b.dataset.st,m=b.dataset.m;if((OPS.states[f]?.m||"on")===m)return;
+      try{await setOps({states:{[f]:m==="on"?null:{m,at:new Date().toISOString()}}},`${stName(f)}: ${m==="on"?"on":m==="p"?"paused":"hidden"}`);drawStates();drawLog();
+        if(m!=="on")$("opStates").querySelector(`[data-stnote="${f}"]`)?.focus()}catch(e){toast(writeErr(e))}});
+    $("opStates").querySelectorAll("[data-stnote]").forEach(x=>x.onchange=()=>opsLog(`${stName(x.dataset.stnote)} note: “${x.value.trim()}”`,{states:{[x.dataset.stnote]:x.value.trim().slice(0,200)}}).then(drawLog))};
+  $("opStQ").oninput=drawStates;drawStates();
+  const drawPeople=()=>{const list=Object.entries(OPS.people);
+    $("opPeople").innerHTML=list.length?list.map(([k,p])=>`<div class="strow m-${p.m==="hide"?"h":"p"}"><span><b>${esc(p.n||k)}</b><small class="stnote" style="display:block">${p.m==="hide"?"Hidden":"Locked"} · ${esc(stName(p.f))}${p.at?` · since ${esc(String(p.at).slice(0,10))}`:""}</small></span>
+      <input class="tin sm" data-pnote="${esc(k)}" value="${esc(OPSN.people?.[k]||"")}" placeholder="Why? Only you see this" aria-label="Note for ${esc(p.n||k)}"><button type="button" class="btn sm" data-restore="${esc(k)}">Restore</button></div>`).join(""):`<p class="sub">Nobody is locked or hidden.</p>`;
+    $("opPeople").querySelectorAll("[data-restore]").forEach(b=>b.onclick=async()=>{const k=b.dataset.restore,p=OPS.people[k];try{await setOps({people:{[k]:null}},`${p?.n||k}: restored`);drawPeople();drawLog()}catch(e){toast(writeErr(e))}});
+    $("opPeople").querySelectorAll("[data-pnote]").forEach(x=>x.onchange=()=>opsLog(`${OPS.people[x.dataset.pnote]?.n||"Person"} note: “${x.value.trim()}”`,{people:{[x.dataset.pnote]:x.value.trim().slice(0,200)}}).then(drawLog))};
+  let pq=0;$("opPq").oninput=()=>{clearTimeout(pq);pq=setTimeout(async()=>{const q=$("opPq").value.trim(),box=$("opPres");if(q.length<3){box.innerHTML="";return}
+    await loadSearch();const r=smartSearch(q),ppl=(r?.people||[]).filter(d=>!d.added).slice(0,6);
+    box.innerHTML=ppl.length?ppl.map((d,i)=>`<div class="strow"><span><b>${esc(d.name)}</b><small class="stnote" style="display:block">${esc(docSub(d))}</small></span><span></span><span class="btns" style="margin:0"><button type="button" class="btn sm" data-lock="${i}">Lock</button><button type="button" class="btn sm" data-hidep="${i}">Hide</button></span></div>`).join(""):`<p class="sub">No one by that name.</p>`;
+    box.querySelectorAll("[data-lock],[data-hidep]").forEach(b=>b.onclick=async()=>{const d=ppl[+(b.dataset.lock??b.dataset.hidep)],m=b.dataset.lock!=null?"lock":"hide";
+      await loadState(d.fips);const a=admins[off[d.fips].a0+d.ai];if(!a)return;
+      try{await setOps({people:{[rkey(a)]:{m,n:a.name,f:d.fips,at:new Date().toISOString()}}},`${a.name}: ${m==="hide"?"hidden":"locked"}`);$("opPq").value="";box.innerHTML="";drawPeople();drawLog()}catch(e){toast(writeErr(e))}})},250)};
+  drawPeople();drawLog();
+}
+async function conClaims(){
+  const el=$("cBody");el.innerHTML=`<p class="sub">Loading…</p>`;
+  try{const [cs,codes]=await Promise.all([RT.db.collection("claims").get(),RT.db.collection("claimcodes").get()]);
+    const code={};codes.docs.forEach(x=>{const d=x.data();if(d&&typeof d.code==="string")code[x.id]=d.code});
+    const all=cs.docs.map(x=>({uid:x.id,...(x.data()||{})}));
+    const cl=all.filter(x=>x.kind==="claim"&&x.status==="pending").sort((a,b)=>String(a.at).localeCompare(String(b.at)));
+    const done=all.filter(x=>x.kind==="claim"&&x.status==="approved"),notify=all.filter(x=>x.kind!=="claim"&&x.email);
+    const chk=(ok,t)=>`<li class="${ok===true?"ok":ok===false?"no":"wait"}"><i aria-hidden="true">${ok===true?"✓":ok===false?"!":"…"}</i>${esc(t)}</li>`;
+    const card=(x,i)=>{const c=code[x.uid],taken=VER[x.key]&&VER[x.key].uid!==x.uid;
+      const mail=c?`mailto:${encodeURIComponent(x.email)}?subject=${encodeURIComponent("Your Rate My School Admin code")}&body=${encodeURIComponent(`Hello,\n\nYour code to claim the ${x.name} profile on Rate My School Admin is ${c}.\n\nOpen your profile on the site, choose "Claim this profile" and enter the code.\n\nIf you didn't ask for this, you can ignore this email.`)}`:"";
+      return`<div class="ccard"><div class="cchd"><span><b>${esc(x.name)}</b><small>${esc(ROLES[x.role]||x.title||"")} · ${esc(x.where)}, ${esc(x.st)}</small><small>${esc(x.email)}</small></span><small>${esc(String(x.at||"").slice(0,10))}</small></div>
+        <ul class="cchk">${chk(x.dm==="match"?true:x.dm==="free"||x.dm==="other"?false:null,x.dm==="match"?`Email matches the district website, ${x.web}`:x.dm==="free"?"Personal email, not the district's":x.dm==="other"?`Email doesn't match the district website${x.web?`, ${x.web}`:""}`:"No district website to compare with")}
+          ${taken?chk(false,"Someone else already holds this profile"):""}
+          ${chk(!c?null:x.entered===c?true:x.entered?false:null,!c?"Code not sent yet":x.entered===c?"Entered the emailed code":x.entered?"Entered a code that doesn't match":`Code ${c} made, not entered yet`)}</ul>
+        ${c&&x.entered!==c?`<p class="fine" style="margin:0">Code: <b>${c}</b> · <a href="${mail}" target="_blank" rel="noopener">Open it in your email</a></p>`:""}
+        <div class="btns"><button type="button" class="btn sm" data-cno="${i}">Turn down</button>${x.dm==="free"&&!c?`<a class="btn sm" href="mailto:${encodeURIComponent(x.email)}?subject=${encodeURIComponent("Your Rate My School Admin claim")}&body=${encodeURIComponent("Hello,\n\nThanks for claiming your profile. Could you send the request again from your school or district email address? That's how we confirm it's you.\n")}" target="_blank" rel="noopener">Ask for a work email</a>`:""}<button type="button" class="btn sm" data-ccode="${i}">${c?"New code":"Email the code"}</button><button type="button" class="btn sm pri" data-cok="${i}">Approve</button></div></div>`};
+    el.innerHTML=`${cl.length?cl.map(card).join(""):`<p class="sub">No claims waiting.</p>`}
+      ${done.length?`<h3 class="rvh">Verified (${done.length})</h3>${done.map(x=>`<div class="revitem"><b>${esc(x.name)}</b> <span class="meta">${esc(x.where)}, ${esc(x.st)} · ${esc(x.email)}</span></div>`).join("")}`:""}
+      ${notify.length?`<h3 class="rvh">Asked to hear when claiming opens (${notify.length})</h3>${notify.map(x=>`<div class="revitem"><b>${esc(String(x.name||""))}</b> <span class="meta">${esc(String(x.where||""))} · <a href="mailto:${encodeURIComponent(String(x.email))}">${esc(String(x.email))}</a></span></div>`).join("")}`:""}`;
+    el.onclick=async e=>{const b=e.target.closest("[data-cno],[data-ccode],[data-cok]");if(!b)return;
+      const x=cl[+(b.dataset.cno??b.dataset.ccode??b.dataset.cok)];b.disabled=true;
+      try{
+        if(b.dataset.ccode!=null){const c=String(crypto.getRandomValues(new Uint32Array(1))[0]%1e6).padStart(6,"0");
+          await RT.db.doc(`claimcodes/${x.uid}`).set({code:c,at:new Date().toISOString(),key:x.key});await opsLog(`Code made for ${x.name}`);conClaims();return}
+        if(b.dataset.cok!=null){await RT.db.doc(`verified/${x.key}`).set({uid:x.uid,fips:x.fips,at:new Date().toISOString()});
+          await RT.db.doc(`claims/${x.uid}`).update({status:"approved"});VER[x.key]={uid:x.uid,fips:x.fips};PROFC.delete(x.key);await opsLog(`${x.name}: claim approved`);toast(`${x.name} is verified.`)}
+        else{await RT.db.doc(`claims/${x.uid}`).update({status:"denied"});await opsLog(`${x.name}: claim turned down`)}
+        conClaims();conStats();
+      }catch(err){console.error(err);toast(writeErr(err));b.disabled=false}};
+  }catch(e){console.error(e);el.innerHTML=`<p class="err">Couldn't load claims.</p>`}
+}
+async function conNumbers(){
+  const el=$("cBody");el.innerHTML=`<p class="sub">Loading…</p>`;
+  try{const docs=await ratingDocs(true),r=flatRatings(docs,CON.test);
+    const days=[...Array(14)].map((_,i)=>new Date(Date.now()-(13-i)*864e5).toISOString().slice(0,10)),cnt=days.map(d=>r.filter(x=>x.at===d).length),mx=Math.max(1,...cnt);
+    const by={};r.forEach(x=>{if(x.st)by[x.st]=(by[x.st]||0)+1});const top=Object.entries(by).sort((a,b)=>b[1]-a[1]).slice(0,8);
+    const tx=r.filter(x=>x.tx||x.pend),held=r.filter(x=>x.pend).length;
+    el.innerHTML=`<label class="ccok" style="margin:0 0 16px"><input type="checkbox" id="cTest"${CON.test?" checked":""}> Include test ratings</label>
+    <div class="nbox"><b>Ratings, last 14 days</b><div class="nbars" role="img" aria-label="${esc(days.map((d,i)=>`${d}: ${cnt[i]}`).join(", "))}">${cnt.map((n,i)=>`<span title="${days[i]}: ${n}"><i style="height:${Math.round(n/mx*100)}%"></i><small>${days[i].slice(8)}</small></span>`).join("")}</div></div>
+    <div class="ngrid"><div class="nbox"><b>Busiest states</b>${top.length?top.map(([s,n])=>`<div class="nrow"><span>${esc(s)}</span><b>${n}</b></div>`).join(""):`<p class="sub">No ratings yet.</p>`}</div>
+    <div class="nbox"><b>Health</b>${[["All ratings",r.length],["With a comment",tx.length],["Comments held for review",tx.length?Math.round(held/tx.length*100)+"%":"–"],["Additions and corrections waiting",REVN.add],["Verified administrators",Object.keys(VER).length]].map(([t,n])=>`<div class="nrow"><span>${t}</span><b>${n}</b></div>`).join("")}</div></div>`;
+    $("cTest").onchange=()=>{CON.test=$("cTest").checked;conNumbers()};
+  }catch(e){console.error(e);el.innerHTML=`<p class="err">Couldn't load the numbers.</p>`}
+}
+
 function route(){
   const h=location.hash.slice(1);
   if(h){document.querySelectorAll(".ccard.sheet").forEach(c=>c.remove());document.body.classList.remove("sheeted")}   // the phone sheet lives outside the map
   if(PAGES[h]){showView("vPage");openPage(h);window.scrollTo(0,0);return}
+  if(h==="me"){showView("vMe");window.scrollTo(0,0);openMe();return}
+  const cm=h.match(/^console(?:\/(claims|switches|numbers))?$/);if(cm){showView("vConsole");window.scrollTo(0,0);openConsole(cm[1]||"review");return}
   if(h==="for-administrators"){showView("vAdmins");document.title="For administrators · Rate My School Admin";window.scrollTo(0,0);return}
   const m=h.match(/^([dsp])\/(\d\d)\/(.+)$/);
   if(m){const v={d:"vDistrict",s:"vSchool",p:"vPerson"}[m[1]];showView(v);window.scrollTo(0,0);
@@ -2720,6 +3144,7 @@ document.addEventListener("focusin",e=>{const d=e.target.closest&&e.target.close
   if(r.bottom>fr.top-8||(hd&&r.top<hd.bottom+8))e.target.scrollIntoView({block:"center"})});
 function openDistrictPage(fips,lid){
   if(!info(fips)){$("distPage").innerHTML=`<p class="sub">We couldn't find that district.</p>`;return}
+  if(hiddenState(fips))return offline($("distPage"),fips,"district");
   $("distPage").innerHTML=`<p class="sub">Loading…</p>`;
   loadState(fips).then(()=>{
     const d=districts.find(x=>x.fips===fips&&x.id===lid);
@@ -2790,6 +3215,7 @@ function renderDistrictPage(){
 $("vDistrict").addEventListener("click",e=>{
   const t=e.target.closest("button");if(!t)return;
   if(t.dataset.rate)openRate(admins[+t.dataset.rate]);
+  else if(t.dataset.claim)openClaim(admins[+t.dataset.claim]);
   else if(t.dataset.prof)openProfile(admins[+t.dataset.prof]);
   else if("more" in t.dataset){DP.limit=1e9;renderDistrictPage()}
   else if("jump" in t.dataset)$("dschools").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});
@@ -2798,7 +3224,8 @@ $("vDistrict").addEventListener("click",e=>{
     setTimeout(()=>$("mapwrap").scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"}),50)}
 });
 // administrators: "notify me" requests, readable only by the site owner and editors
-$("claimForm").onsubmit=async e=>{
+$("clFind").onclick=e=>{e.preventDefault();location.hash="";setTimeout(()=>{$("q").focus();$("q").scrollIntoView({block:"center"})},80)};
+$("claimForm").onsubmit=async e=>{if(!$("clName")){e.preventDefault();return}
   e.preventDefault();
   const name=$("clName").value.trim(),email=$("clEmail").value.trim(),where=$("clWhere").value.trim();
   if(!name){$("clErr").textContent="Add your name.";return}
