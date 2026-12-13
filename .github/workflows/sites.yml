@@ -1,0 +1,28 @@
+name: sites
+# Fills in missing Idaho school and district websites from the Idaho Report Card (idaho_sites.py),
+# so the crawler (crawl.yml, every 6 hours) can visit them. Run by hand: Actions -> sites -> Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      dry: {description: "true = print what would be filled, save nothing", default: "true"}
+      limit: {description: "how many pages to read (0 = all)", default: "0"}
+concurrency: {group: crawl, cancel-in-progress: false}   # never write the database at the same time as a crawl
+permissions: {contents: write}
+jobs:
+  sites:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      - name: read websites from the Idaho Report Card
+        run: python idaho_sites.py --districts --limit "${{ inputs.limit }}" ${{ inputs.dry == 'true' && '--dry' || '' }}
+      - name: save results
+        if: ${{ inputs.dry != 'true' }}
+        run: |
+          git config user.name "rma-sites"
+          git config user.email "actions@users.noreply.github.com"
+          bash save_results.sh "Idaho websites from the Idaho Report Card $(date -u +%F)"
