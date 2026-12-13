@@ -370,7 +370,31 @@ def sc(ids):
             person(raw), pre + "Superintendent", "superintendent"
 sc.url = SC_ARC
 
-ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc}
+GA_CSV = "https://app3.doe.k12.ga.us/ows-bin/owa/main_pack_school_addr.main_print_addr_csv"
+
+
+def ga(ids):
+    """GaDOE school address list ("DownLoad School Information"): one row per school with the principal's
+    title and name. No school codes, so schools are matched by name within their district."""
+    data = get(GA_CSV).content
+    rows = table(data, find="Principal Name")
+    print(f"  GA: {len(rows)} rows, columns {list(rows[0])[:12] if rows else []}")
+    lea_cache = {}
+    for r in rows:
+        dist, school = r.get("District") or "", r.get("School") or ""
+        title = " ".join((r.get("Principal Title") or "").split()).title() or "Principal"
+        role = classify(title)
+        if role not in ("principal", "assistant_principal"):
+            role = "principal" if re.search(r"\b(director|head|administrator|leader)\b", title, re.I) else None
+        if dist not in lea_cache:
+            lea_cache[dist] = ids.named("GA", "L", dist) or ids.named("GA", "L", re.sub(r"(?i)\b(public )?schools?$", "", dist).strip())
+        lea = lea_cache[dist]
+        org = ids.named("GA", "S", school, r.get("School City"), lea[1:] if lea else None) if lea else None
+        org = org or ids.named("GA", "S", school, r.get("School City"))
+        yield org, person(r.get("Principal Name")), title, role
+ga.url = GA_CSV
+
+ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga}
 
 
 # ---------- load ----------
