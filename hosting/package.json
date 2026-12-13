@@ -1,0 +1,13 @@
+{
+  "name": "rmsa-hosting",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && firebase emulators:exec --only firestore,auth --project demo-rmsa \"node --test test/*.test.mjs\"",
+    "serve": "node build.mjs && firebase emulators:start --project demo-rmsa",
+    "deploy": "node build.mjs && firebase deploy --only hosting,firestore"
+  },
+  "dependencies": { "firebase": "^13.5.0" },
+  "devDependencies": { "esbuild": "^0.28.2", "firebase-tools": "^15.39.0", "@firebase/rules-unit-testing": "^6.0.0" }
+}

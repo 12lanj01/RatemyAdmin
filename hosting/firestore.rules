@@ -1,0 +1,82 @@
+rules_version = '2';
+// Access rules for Rate My School Admin, ported from the artifact's capability list in HANDOFF.md.
+// The owner id placeholder below is filled in by build.mjs from the OWNER_UID setting at deploy time, so no account id lives in the repo.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isOwner() { return signedIn() && request.auth.uid == '__OWNER_UID__'; }
+    function isSelf(uid) { return signedIn() && request.auth.uid == uid; }
+    function small(maxKeys) { return request.resource.data.keys().size() <= maxKeys; }
+    function str(f, n) { return !(f in request.resource.data) || (request.resource.data[f] is string && request.resource.data[f].size() <= n); }
+
+    // ---- ratings: one document per administrator; each visitor writes only their own entry r.<id>,
+    // where <id> is a hash of their sign-in id and the document id (so readers can't link one person's ratings)
+    function myRid(key) { return 'r' + hashing.sha256(request.auth.uid + '|' + key).toHexString().lower(); }
+    function onlyMine(f, key) {
+      return request.resource.data.get(f, {}).diff(resource == null ? {} : resource.data.get(f, {})).affectedKeys().hasOnly([myRid(key)]);
+    }
+    function entryOk(key) {
+      let n = request.resource.data.get('r', {}).get(myRid(key), null);
+      let o = resource == null ? {} : resource.data.get('r', {}).get(myRid(key), {});
+      return n == null || (n is map
+        && n.diff(o == null ? {} : o).affectedKeys().hasOnly(['o', 'd', 'rel', 'len', 'tx', 'pend', 'yr', 'at'])
+        && n.o is int && n.o >= 1 && n.o <= 5
+        && n.get('tx', '') is string && n.get('tx', '').size() <= 500);
+    }
+    function metaOk() { return str('dk', 200) && str('name', 200) && str('title', 200) && str('where', 300) && str('st', 4); }
+    match /ratings/{key} {
+      allow read: if true;
+      allow create: if isOwner() || (signedIn() && metaOk()
+        && request.resource.data.keys().hasOnly(['dk', 'name', 'title', 'st', 'where', 'r', 'gone'])
+        && onlyMine('r', key) && onlyMine('gone', key) && entryOk(key));
+      allow update: if isOwner() || (signedIn() && metaOk()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['r', 'rp', 'gone', 'name', 'title', 'where', 'st'])
+        && onlyMine('r', key) && onlyMine('rp', key) && onlyMine('gone', key) && entryOk(key));
+      allow delete: if isOwner();
+    }
+
+    // ---- things a visitor sends to the owner: only they and the owner can see them
+    match /held/{uid} {
+      allow read, write: if isOwner() || (isSelf(uid) && request.method != 'delete' && small(3));
+      match /items/{id} { allow read: if isOwner() || isSelf(uid); allow write: if isOwner() || (isSelf(uid) && small(20) && str('tx', 600)); }
+    }
+    match /suggestions/{uid} {
+      allow read, write: if isOwner() || (isSelf(uid) && small(3));
+      match /items/{id} { allow read: if isOwner() || isSelf(uid); allow write: if isOwner() || (isSelf(uid) && small(30) && str('note', 600) && str('name', 200)); }
+    }
+    match /contact/{uid} {
+      allow read, write: if isOwner() || (isSelf(uid) && small(3));
+      match /items/{id} { allow read: if isOwner() || isSelf(uid); allow write: if isOwner() || (isSelf(uid) && small(10) && str('msg', 2000)); }
+    }
+    match /claims/{uid} {
+      allow read: if isOwner() || isSelf(uid);
+      allow write: if isOwner() || (isSelf(uid) && small(20) && str('email', 120)
+        && (resource == null || resource.data.status == 'pending' || request.resource.data.status == 'pending')
+        && request.resource.data.get('status', 'pending') in ['pending', 'withdrawn']);
+    }
+
+    // ---- public lists the owner keeps
+    match /added/{id} { allow read: if true; allow write: if isOwner(); }
+    match /ops/{id} { allow read: if true; allow write: if isOwner(); }
+    match /verified/{key} { allow read: if true; allow write: if isOwner(); }
+    match /opsnotes/{id} { allow read, write: if isOwner(); }
+    match /claimcodes/{id} { allow read, write: if isOwner(); }
+
+    // ---- a verified administrator's own note and replies (only for the profile they were verified for)
+    function verifiedFor(k) { return k is string && exists(/databases/$(database)/documents/verified/$(k))
+      && get(/databases/$(database)/documents/verified/$(k)).data.uid == request.auth.uid; }
+    match /profiles/{uid} {
+      allow read: if true;
+      allow write: if isOwner() || (isSelf(uid) && small(10) && str('intro', 300) && verifiedFor(request.resource.data.key));
+    }
+    match /replies/{uid} {
+      allow read: if true;
+      allow write: if isOwner() || (isSelf(uid) && small(3));
+      match /items/{id} {
+        allow read: if true;
+        allow delete: if isOwner() || isSelf(uid);
+        allow create, update: if isOwner() || (isSelf(uid) && small(10) && str('tx', 600) && verifiedFor(request.resource.data.key));
+      }
+    }
+  }
+}
