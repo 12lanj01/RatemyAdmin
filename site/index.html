@@ -535,7 +535,7 @@ a.rsum{text-decoration:none}
 
 <footer class="foot"><div class="wrap">
   <div class="fbrand"><b>Rate My School Admin</b><span>Honest feedback on school leadership, from the people who work with it.</span></div>
-  <nav aria-label="Footer"><a href="#about">About</a><a href="#guidelines">Content Guidelines</a><a href="#for-administrators">For administrators</a><a href="#contact">Contact us</a><a href="#terms">Terms of Use</a><a href="#privacy">Privacy Policy</a></nav>
+  <nav aria-label="Footer"><a href="#about">About</a><a href="#" id="navDonate" target="_blank" rel="noopener" hidden>Support the site</a><a href="#guidelines">Content Guidelines</a><a href="#for-administrators">For administrators</a><a href="#contact">Contact us</a><a href="#terms">Terms of Use</a><a href="#privacy">Privacy Policy</a></nav>
   <p class="fcopy">© 2026 Rate My School Admin. Ratings are the opinions of the people who post them.</p>
 </div></footer>
 
@@ -2638,7 +2638,8 @@ about:{t:"About",h:`<h1>About Rate My School Admin</h1>
 <h2>Where the names come from</h2>
 <p>Administrator names and job titles come from public sources: state education department directories, county directories and school and district websites. We list people only by their public, professional role. If something is out of date, anyone can <a href="#contact">tell us</a> or use "Suggest a correction" on a profile.</p>
 <h2>For administrators</h2>
-<p>If you lead a school or district, you'll be able to claim your profile, correct your details and reply to feedback. <a href="#for-administrators">Learn more</a>.</p>`},
+<p>If you lead a school or district, you can claim your profile, correct your details and reply to feedback. <a href="#for-administrators">Learn more</a>.</p>
+<div id="donateBox" hidden><h2>No ads, ever</h2><p>The site runs without ads or paid placements. If it helps you, you can chip in toward hosting.</p><p><a class="btn go" id="donateBtn" href="#" target="_blank" rel="noopener">Buy us a coffee</a></p></div>`},
 
 guidelines:{t:"Content Guidelines",h:`<h1>Content Guidelines</h1><p class="eff">Last updated ${EFF}</p>
 <p class="lede">Ratings here are about a leader's professional work, told from your own experience. These rules keep it fair for everyone, including the people being rated.</p>
@@ -2752,7 +2753,7 @@ contact:{t:"Contact us",h:`<h1>Contact us</h1>
 </form>`}
 };
 function openPage(k){
-  const pg=PAGES[k];$("pageBody").innerHTML=pg.h;document.title=`${pg.t} · Rate My School Admin`;
+  const pg=PAGES[k];$("pageBody").innerHTML=pg.h;syncDonate();document.title=`${pg.t} · Rate My School Admin`;
   const f=$("contactForm");if(f)f.onsubmit=async e=>{e.preventDefault();
     const name=$("ctName").value.trim(),email=$("ctEmail").value.trim(),msg=$("ctMsg").value.trim(),topic=$("ctTopic").value;
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){$("ctErr").textContent="Add an email address so we can reply.";return}
@@ -2782,13 +2783,14 @@ const today=()=>new Date().toISOString().slice(0,10);
 const isObj=x=>!!x&&typeof x==="object"&&!Array.isArray(x);
 function applyOps(x){
   const on=v=>v!==false,clean=o=>{const r={};if(isObj(o))for(const [k,v] of Object.entries(o))if(isObj(v)&&typeof v.m==="string")r[k]=v;return r};
-  OPS={ratings:on(x?.ratings),comments:on(x?.comments),adds:on(x?.adds),holdAll:x?.holdAll===true,banner:strv(x?.banner,200),states:clean(x?.states),people:clean(x?.people)};
-  const bn=$("opsBanner");bn.textContent=OPS.banner;bn.hidden=!OPS.banner;
+  OPS={ratings:on(x?.ratings),comments:on(x?.comments),adds:on(x?.adds),holdAll:x?.holdAll===true,banner:strv(x?.banner,200),donate:/^https:\/\/[^\s<>"]+$/.test(x?.donate||"")?x.donate.slice(0,300):"",states:clean(x?.states),people:clean(x?.people)};
+  const bn=$("opsBanner");bn.textContent=OPS.banner;bn.hidden=!OPS.banner;syncDonate();
   SE.cache=null;pruneHidden();
   // someone looking at a state that was just hidden goes back home
   const m=location.hash.match(/^#[dsp]\/(\d\d)\//);if(m&&hiddenState(m[1]))route();
   refreshAll();renderMe();
 }
+function syncDonate(){const u=OPS.donate;[$("navDonate"),$("donateBtn")].forEach(a=>{if(a){a.hidden=!u;if(u)a.href=u}});const b=$("donateBox");if(b)b.hidden=!u}
 const hiddenState=f=>!RT.owner&&OPS.states[f]?.m==="h";
 const hiddenKey=k=>!RT.owner&&OPS.people[k]?.m==="hide";
 function hiddenDoc(d){
@@ -3032,7 +3034,9 @@ async function conSwitches(){
   const fipsList=Object.keys(stateById).filter(f=>info(f)).sort((a,b)=>stName(a).localeCompare(stName(b)));
   el.innerHTML=`<section class="csec"><h2>Whole site</h2>${SW.map(([k,t,h])=>`<label class="tog"><span><b>${t}</b><small>${h}</small></span><span class="tst">${OPS[k]?"On":"Off"}</span><input type="checkbox" role="switch" data-sw="${k}"${OPS[k]?" checked":""}><i aria-hidden="true"></i></label>`).join("")}
     <label class="lab" for="opBanner" style="margin-top:18px">Message at the top of every page</label>
-    <div class="mrow" style="margin-top:6px"><input class="tin" id="opBanner" maxlength="200" value="${esc(OPS.banner)}" placeholder="Leave empty for none"><span class="btns" style="margin:0"><button type="button" class="btn pri" data-banner>Show it</button>${OPS.banner?`<button type="button" class="btn" data-banner-clear>Remove</button>`:""}</span></div></section>
+    <div class="mrow" style="margin-top:6px"><input class="tin" id="opBanner" maxlength="200" value="${esc(OPS.banner)}" placeholder="Leave empty for none"><span class="btns" style="margin:0"><button type="button" class="btn pri" data-banner>Show it</button>${OPS.banner?`<button type="button" class="btn" data-banner-clear>Remove</button>`:""}</span></div>
+    <label class="lab" for="opDonate" style="margin-top:18px">Donation link <span style="font-weight:400;color:var(--mute)">(like your Buy Me a Coffee page; shows “Support the site” in the footer and on About)</span></label>
+    <div class="mrow" style="margin-top:6px"><input class="tin" id="opDonate" maxlength="300" value="${esc(OPS.donate)}" placeholder="https://buymeacoffee.com/yourpage"><span class="btns" style="margin:0"><button type="button" class="btn pri" data-donate>Save</button></span></div></section>
   <section class="csec"><h2>States</h2><p class="sub">Paused: pages stay up, but no new ratings or additions. Hidden: gone from the map and search. You still see everything.</p>
     <input class="tin" id="opStQ" placeholder="Type a state, like Ohio" aria-label="Find a state" style="max-width:260px;margin:10px 0">
     <div id="opStates"></div></section>
@@ -3043,6 +3047,8 @@ async function conSwitches(){
   el.querySelectorAll("[data-sw]").forEach(x=>x.onchange=async()=>{const k=x.dataset.sw,t=SW.find(s=>s[0]===k)[1];x.disabled=true;
     try{await setOps({[k]:x.checked},`${t}: ${x.checked?"on":"off"}`);conSwitches()}catch(e){toast(writeErr(e));x.disabled=false}});
   el.querySelector("[data-banner]").onclick=async()=>{const v=$("opBanner").value.trim().slice(0,200);try{await setOps({banner:v},v?`Banner: “${v}”`:"Banner removed");toast(v?"The message is showing.":"The message is removed.");conSwitches()}catch(e){toast(writeErr(e))}};
+  el.querySelector("[data-donate]").onclick=async()=>{const v=$("opDonate").value.trim();if(v&&!/^https:\/\/[^\s<>"]+$/.test(v)){toast("Use a full link that starts with https://");return}
+    try{await setOps({donate:v},v?"Donation link set":"Donation link removed");toast(v?"The Support link is showing.":"The Support link is hidden.");conSwitches()}catch(e){toast(writeErr(e))}};
   el.querySelector("[data-banner-clear]")?.addEventListener("click",async()=>{try{await setOps({banner:""},"Banner removed");conSwitches()}catch(e){toast(writeErr(e))}});
   const drawStates=()=>{const q=normS($("opStQ").value);
     const rows=fipsList.filter(f=>q?normS(stName(f)).includes(q)||info(f).st.toLowerCase()===q:!!OPS.states[f]).sort((a,b)=>(OPS.states[b]?1:0)-(OPS.states[a]?1:0));
