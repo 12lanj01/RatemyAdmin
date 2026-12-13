@@ -14,7 +14,7 @@ jobs:
         with: {python-version: "3.12"}
       - run: sudo apt-get install -y poppler-utils && pip install -r requirements.txt openpyxl xlrd && python -m playwright install --with-deps chromium
       - run: python states/probe.py ${{ inputs.states }}
-        if: ${{ inputs.states != 'browser' && inputs.states != 'pages' && inputs.states != 'clicks' && inputs.states != 'ny' && inputs.states != 'domains' && inputs.states != 'tm' && inputs.states != 'p8' && inputs.states != 'p9' && inputs.states != 'p10' && inputs.states != 'p11' && inputs.states != 'p12' && inputs.states != 'p13' && !startsWith(inputs.states, 'p12:') }}
+        if: ${{ inputs.states != 'browser' && inputs.states != 'pages' && inputs.states != 'clicks' && inputs.states != 'ny' && inputs.states != 'domains' && inputs.states != 'tm' && inputs.states != 'p8' && inputs.states != 'p9' && inputs.states != 'p10' && inputs.states != 'p11' && inputs.states != 'p12' && inputs.states != 'p13' && inputs.states != 'p14' && !startsWith(inputs.states, 'p12:') }}
       - run: python states/probe3.py
         if: ${{ inputs.states == 'pages' }}
       - run: python states/probe4.py
@@ -40,6 +40,8 @@ jobs:
         env: {STATES: "${{ inputs.states }}"}
       - run: python states/probe13.py SD,TN,KS,PA,OK,NE,TX,NM,VT,MI,IA,NV
         if: ${{ inputs.states == 'p13' }}
+      - run: python states/probe14.py
+        if: ${{ inputs.states == 'p14' }}
       - run: python states/probe2.py
         if: ${{ inputs.states == 'browser' }}
       - uses: actions/upload-artifact@v4
