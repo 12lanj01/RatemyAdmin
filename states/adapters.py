@@ -401,7 +401,60 @@ def ga(ids):
         yield org, person(r.get("Principal Name"), r.get("Principal Last Name")), title, role
 ga.url = GA_CSV
 
-ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga}
+WI_CONTACTS = "https://apps6.dpi.wi.gov/SchDirPublic/contacts"
+
+
+def wi_download():
+    """The WI School Directory is a live app: open Contacts > Statewide Downloads and press 'Download All Contacts'."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as pw:
+        br = pw.chromium.launch()
+        ctx = br.new_context(user_agent=UA, accept_downloads=True)
+        page = ctx.new_page()
+        page.goto(WI_CONTACTS, timeout=120000, wait_until="domcontentloaded")
+        page.wait_for_timeout(5000)
+        page.get_by_text("Statewide Downloads").first.click()
+        page.wait_for_timeout(5000)
+        with page.expect_download(timeout=180000) as dl:
+            page.get_by_text("Download All Contacts").first.click()
+        data = Path(dl.value.path()).read_bytes()
+        br.close()
+        return data
+
+
+def wi(ids):
+    """WI DPI School Directory, all contacts: 'District Administrator' (WI's superintendent), each public school's
+    primary contact when their own title says principal, additional principals and assistant principals."""
+    rows = table(wi_download())
+    print(f"  WI: {len(rows)} contacts")
+    for r in rows:
+        if not re.search(r"public school|independent charter|ics governance", r.get("Organization Type") or "", re.I):
+            continue
+        ctype, local = r.get("Contact Type") or "", " ".join((r.get("Local Title") or "").split())
+        lea, sch = (r.get("LEA Code") or "").strip(), (r.get("School Code") or "").strip()
+        name = person(r.get("Contact Name"))
+        if ctype in ("District Administrator", "Co District Administrator"):
+            title = local if classify(local) == "superintendent" else ("Co-Superintendent" if ctype.startswith("Co") else "Superintendent")
+            yield ids.state("WI", "L", lea), name, title, "superintendent"
+        elif ctype == "Assistant District Administrator":
+            title = local if classify(local) == "superintendent" else "Assistant Superintendent"
+            yield ids.state("WI", "L", lea), name, title, "superintendent"
+        elif ctype in ("Public School Primary Contact", "Add'l Public School Principal", "Assistant Principal"):
+            role = classify(local)
+            if ctype == "Assistant Principal":
+                role, title = "assistant_principal", (local if re.search(r"(?i)principal", local) else "Assistant Principal")
+            elif role in ("principal", "assistant_principal"):
+                title = local
+            elif re.fullmatch(r"(?i)(school )?administrator|director|head of school|school leader|executive director", local):
+                role, title = "principal", local     # charter schools' leaders
+            else:
+                continue                             # a primary contact who isn't the principal (secretary, coordinator)
+            org = (ids.state("WI", "S", f"{lea}{sch}") if lea and sch else None) or (ids.state("WI", "S", sch) if sch else None)
+            if org:
+                yield org, name, title, role
+wi.url = WI_CONTACTS
+
+ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi}
 
 
 # ---------- load ----------
