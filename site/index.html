@@ -3034,7 +3034,7 @@ async function conReview(){
 async function loadModLog(){
   const el=$("revMod");
   try{const s=await RT.db.doc("opsnotes/site").get(),d=s.exists?s.data()||{}:{},log=Array.isArray(d.modlog)?d.modlog.slice().reverse().slice(0,40):[];
-    const lab={published:"Published",declined:"Declined",kept:"Kept up",removed:"Removed",approved:"Approved",left:"Left for you",rejected:"Rejected addition",hidden:"Hid a reply or note",flagged:"Flagged for you",dryrun:"Test item, no action"};
+    const lab={published:"Published",declined:"Declined",kept:"Kept up",removed:"Removed",approved:"Approved",left:"Left for you",rejected:"Rejected addition",hidden:"Hid a reply or note",flagged:"Flagged for you",recused:"Needs a second reviewer",dryrun:"Test item, no action"};
     el.innerHTML=(d.modsummary?`<p class="where" style="margin:0 0 10px">${esc(String(d.modsummary.at||"").slice(0,16).replace("T"," "))} · ${esc(String(d.modsummary.text||""))}</p>`:"")
       +(log.length?log.map(x=>`<div class="revitem"><b>${esc(lab[x.decision]||String(x.decision||""))}</b> · ${esc(String(x.what||""))}<div class="meta">${esc(String(x.at||"").slice(0,16).replace("T"," "))} · ${esc(String(x.who||""))}</div>${x.text?`<p style="margin:6px 0 0;white-space:pre-wrap">${esc(String(x.text).slice(0,300))}</p>`:""}<div class="meta">Why: ${esc(String(x.reason||""))}</div></div>`).join(""):`<p class="sub">No decisions yet. The moderator runs every morning.</p>`);
   }catch(e){console.error(e);el.innerHTML=`<p class="err">Couldn't load the moderator's log.</p>`}
