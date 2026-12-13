@@ -80,7 +80,9 @@ About 99,000 people. Supervisors: 1,836 in about 900 of 18,558 districts (the we
 Scheduled task, 6:40 AM Eastern. Publishes held comments the automatic check flagged by mistake, declines clear violations, keeps/removes reported comments, approves additions only when the source page confirms the person, never decides claims, leaves anything uncertain for the owner. Logs every decision with a reason to `opsnotes/site.modlog` (shown in Console › Review). Doesn't change test data; logs "dryrun" decisions for up to 10 test items per run.
 
 ## Test data on the prototype
-The new prototype (Dec 13, 2026) started empty: no test data and no ratings. The old work-account prototype held three rounds of test data tagged `test: true` and one test rating on Russell Davis; none of it was carried over. If new test runs are done, keep tagging them `test: true` so the moderator skips them.
+**Simulation round r4 (Dec 13, 2026) is in the live database:** about 230 simulated visitors, every document tagged `sim: "r4"` (not `test: true`, so the Daily moderator acts on it). Rule-breaking content is attached only to 8 made-up administrators at real schools. See `tests/sim-r4/README.md` for what's in it, the answer key and how to clean it up. Wipe it before launch.
+
+The new prototype (Dec 13, 2026) otherwise started empty. The old work-account prototype held three rounds of test data tagged `test: true` and one test rating on Russell Davis; none of it was carried over. If new test runs are done, keep tagging them `test: true` so the moderator skips them.
 
 ## Owner's style preferences
 - Simple, as little text as possible; no side boxes, stack vertically; one main action per screen; rating is prominent.
