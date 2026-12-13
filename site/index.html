@@ -1650,37 +1650,62 @@ function niceName(n){if(!n||/[a-z]/.test(n)||!/[A-Z]{3}/.test(n))return n;
 const STOPW=new Set(["dr","mr","mrs","ms","miss","jr","sr","ii","iii","iv","phd","edd","the","of","and"]);
 const normS=s=>String(s??"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/['’`.]/g,"").replace(/[^a-z0-9]+/g," ").trim();
 const toks=s=>normS(s).split(" ").filter(t=>t&&!STOPW.has(t));
-const SE={ready:false,loading:null,cache:null};
-function loadSearch(){
-  if(SE.loading)return SE.loading;
-  return SE.loading=Promise.all([d3.json("data/search-places.json"),d3.json("data/search-people.json")]).then(([O,P])=>{
-    buildSearch(O,P);SE.ready=true;
-    if(document.activeElement===$("q"))suggest();
-    if(S.q.trim())render(true);
-  }).catch(e=>{console.error(e);SE.loading=null});
+const SE={ready:false,loading:null,cache:null,mode:null,base:null,files:new Map(),seen:new Set()};
+// two ways to load search: small pieces as you type (data/search/, on real hosting), or the two national files (fallback)
+function searchFiles(q){   // which pieces the words in q need; null until the word list is in
+  const B=SE.base;if(!B)return null;const need=new Set();
+  const terms=toks(q||"").filter(t=>!B.gen.has(t));
+  terms.forEach((t,ti)=>{if(t.length<2)return;
+    const typing=ti===terms.length-1&&!/\s$/.test(q),best=[...candidates(t,typing,B.voc)].sort((a,b)=>b[1].s-a[1].s);
+    let pre=0,fuzzy=0;for(const [id,c] of best){const f=pieceOf(B.voc.tokens[id]);if(f===undefined||need.has(f))continue;
+      if(c.fz){if(fuzzy>=3)continue;fuzzy++}else if(c.s<90){if(t.length<3||pre>=4)continue;pre++}   // exact words and nicknames always; a few pieces for word starts and typos
+      need.add(f);if(need.size>=12)break}});
+  return [...need];
 }
-function buildSearch(O,P){
-  const docs=[],tokId=new Map(),tokens=[],post=[],ofs={};
-  const add=(t,doc,f)=>{let id=tokId.get(t);if(id===undefined){id=tokens.length;tokId.set(t,id);tokens.push(t);post.push([])}const p=post[id],v=doc*4+f;if(p[p.length-1]!==v)p.push(v)};
-  O.o.forEach(([name,kind,fips,idx,city])=>{
-    const o=ofs[fips]||(ofs[fips]={s:-1,d:-1});if(kind===0&&o.s<0)o.s=docs.length;if(kind===1&&o.d<0)o.d=docs.length;
-    const i=docs.length;docs.push({id:i,t:"o",name,kind,fips,idx,city});
-    toks(name).forEach(t=>add(t,i,0));toks(city).forEach(t=>add(t,i,2));
-  });
-  P.p.forEach(([name,role,fips,si,di,ai])=>{
-    const i=docs.length,o=ofs[fips]||{},org=si>=0?docs[o.s+si]:docs[o.d+di];
-    docs.push({id:i,t:"p",name,role,fips,si,di,ai,org:org?org.name:""});
-    const nt=toks(name);nt.forEach((t,j)=>add(t,i,j===nt.length-1&&j>0?1:0));
-    if(org)toks(org.name).forEach(t=>add(t,i,2));
-  });
-  const sorted=tokens.map((_,i)=>i).sort((a,b)=>tokens[a]<tokens[b]?-1:tokens[a]>tokens[b]?1:0);
-  const byLen=[];tokens.forEach((t,i)=>(byLen[t.length]||(byLen[t.length]=[])).push(i));
-  const ph=new Map();
-  tokens.forEach((t,i)=>{if(t.length<2||!/^[a-z]+$/.test(t))return;for(const c of new Set(doubleMetaphone(t)))if(c.length>=2)(ph.get(c)||ph.set(c,[]).get(c)).push(i)});
-  const nick=new Map(),link=(a,b)=>(nick.get(a)||nick.set(a,new Set()).get(a)).add(b);
-  O.nick.forEach(([c,...ns])=>ns.forEach(n=>{link(c,n);link(n,c)}));
-  Object.assign(SE,{docs,tokId,tokens,post,ofs,sorted,byLen,ph,nick,add});
-  searchAdded();
+function pieceOf(w){const M=SE.base.m;return M[w.slice(0,3)]??M[w.slice(0,2)]??M[w.slice(0,1)]}
+function searchReady(q){if(!SE.ready)return false;if(SE.mode!=="chunks")return true;return(searchFiles(q)||[]).every(f=>SE.files.get(f)?.done)}
+function loadSearch(q){
+  if(q===undefined)q=$("q")?.value||"";
+  const after=()=>{if(document.activeElement===$("q"))suggest();if(S.q.trim())render(true)};
+  if(!SE.loading)SE.loading=d3.json("data/search/base.json").then(B=>{
+    SE.mode="chunks";const voc=vocabIndex(B.v);B.nick.forEach(([c,...ns])=>ns.forEach(n=>{link(voc.nick,c,n);link(voc.nick,n,c)}));
+    SE.base={voc,gen:new Set(B.gen),m:B.m,asOf:B.asOf};initIndex();voc.nick=SE.nick=voc.nick;SE.ready=true;
+  }).catch(()=>Promise.all([d3.json("data/search-places.json"),d3.json("data/search-people.json")]).then(([O,P])=>{
+    SE.mode="full";initIndex();O.nick.forEach(([c,...ns])=>ns.forEach(n=>{link(SE.nick,c,n);link(SE.nick,n,c)}));
+    const ofs={};O.o.forEach(r=>{const o=ofs[r[2]]||(ofs[r[2]]={s:-1,d:-1}),i=SE.docs.length;if(r[1]===0&&o.s<0)o.s=i;if(r[1]===1&&o.d<0)o.d=i;addDoc("o",r)});
+    P.p.forEach(r=>{const o=ofs[r[2]]||{},org=r[3]>=0?SE.docs[o.s+r[3]]:SE.docs[o.d+r[4]];addDoc("p",r,org?org.name:"")});
+    reindex();SE.ready=true;
+  })).catch(e=>{console.error(e);SE.loading=null});
+  return SE.loading.then(()=>{if(SE.mode!=="chunks"||!SE.base)return;
+    const want=(searchFiles(q)||[]).map(f=>{let x=SE.files.get(f);if(!x){x={done:false,p:d3.json(`data/search/${f}.json`).then(C=>{
+      C.o.forEach(r=>addDoc("o",r));C.p.forEach(r=>addDoc("p",r,r[6]||""));reindex();x.done=true}).catch(e=>{console.error(e);SE.files.delete(f)})};SE.files.set(f,x)}return x.p});
+    return Promise.all(want);
+  }).then(after);
+}
+const link=(m,a,b)=>(m.get(a)||m.set(a,new Set()).get(a)).add(b);
+function vocabIndex(words){   // the lookup tables candidates() reads, for any list of words
+  const tokId=new Map(),byLen=[],ph=new Map();
+  words.forEach((t,i)=>{tokId.set(t,i);(byLen[t.length]||(byLen[t.length]=[])).push(i);
+    if(t.length>=2&&/^[a-z]+$/.test(t))for(const c of new Set(doubleMetaphone(t)))if(c.length>=2)(ph.get(c)||ph.set(c,[]).get(c)).push(i)});
+  return{tokId,tokens:words,sorted:words.map((_,i)=>i).sort((a,b)=>words[a]<words[b]?-1:words[a]>words[b]?1:0),byLen,ph,nick:new Map()};
+}
+function initIndex(){
+  const docs=[],tokId=new Map(),tokens=[],post=[],byLen=[],ph=new Map();let fresh=[];
+  const add=(t,doc,f)=>{let id=tokId.get(t);if(id===undefined){id=tokens.length;tokId.set(t,id);tokens.push(t);post.push([]);fresh.push(id)}const p=post[id],v=doc*4+f;if(p[p.length-1]!==v)p.push(v)};
+  Object.assign(SE,{docs,tokId,tokens,post,byLen,ph,sorted:[],nick:SE.nick||new Map(),add,takeFresh:()=>{const f=fresh;fresh=[];return f}});
+}
+function addDoc(t,r,org){
+  const k=t==="o"?`o${r[2]}.${r[1]}.${r[3]}`:`p${r[2]}.${r[5]}`;if(SE.seen.has(k))return;SE.seen.add(k);const i=SE.docs.length;
+  if(t==="o"){const [name,kind,fips,idx,city]=r;SE.docs.push({id:i,t:"o",name,kind,fips,idx,city});toks(name).forEach(x=>SE.add(x,i,0));toks(city).forEach(x=>SE.add(x,i,2));return}
+  const [name,role,fips,si,di,ai]=r;SE.docs.push({id:i,t:"p",name,role,fips,si,di,ai,org});
+  const nt=toks(name);nt.forEach((x,j)=>SE.add(x,i,j===nt.length-1&&j>0?1:0));if(org)toks(org).forEach(x=>SE.add(x,i,2));
+}
+function reindex(){   // fold newly added words into the sorted, by-length and sound-alike tables
+  const T=SE.tokens,f=SE.takeFresh();
+  f.forEach(i=>{const t=T[i];(SE.byLen[t.length]||(SE.byLen[t.length]=[])).push(i);
+    if(t.length>=2&&/^[a-z]+$/.test(t))for(const c of new Set(doubleMetaphone(t)))if(c.length>=2)(SE.ph.get(c)||SE.ph.set(c,[]).get(c)).push(i)});
+  if(f.length)SE.sorted=T.map((_,i)=>i).sort((a,b)=>T[a]<T[b]?-1:T[a]>T[b]?1:0);
+  SE.cache=null;searchAdded();
 }
 // approved additions aren't in the search files yet: index them here so anyone can find them
 function searchAdded(){
@@ -1688,12 +1713,12 @@ function searchAdded(){
   ADDED.forEach(r=>{if(r._sx||typeof r.name!=="string"||!info(r.fips))return;r._sx=true;
     const nm=r.name.slice(0,80),i=SE.docs.length,role=Number.isInteger(r.role)&&r.role>=0&&r.role<=4?r.role:2;
     r._doc={id:i,t:"p",name:nm,role,fips:r.fips,added:r.id,org:r._a?(r._a.school||r._a.d).name:""};SE.docs.push(r._doc);
-    const nt=toks(nm);nt.forEach((t,j)=>{const isNew=!SE.tokId.has(t);SE.add(t,i,j===nt.length-1&&j>0?1:0);if(isNew){n++;(SE.byLen[t.length]||(SE.byLen[t.length]=[])).push(SE.tokId.get(t))}});
+    const nt=toks(nm);nt.forEach((t,j)=>{SE.add(t,i,j===nt.length-1&&j>0?1:0);n++});
   });
-  if(n){const T=SE.tokens;SE.sorted=T.map((_,i)=>i).sort((a,b)=>T[a]<T[b]?-1:T[a]>T[b]?1:0)}
+  if(n){const f=SE.takeFresh(),T=SE.tokens;f.forEach(i=>(SE.byLen[T[i].length]||(SE.byLen[T[i].length]=[])).push(i));if(f.length)SE.sorted=T.map((_,i)=>i).sort((a,b)=>T[a]<T[b]?-1:T[a]>T[b]?1:0)}
   SE.cache=null;
 }
-function lowerBound(t){let lo=0,hi=SE.sorted.length;while(lo<hi){const m=(lo+hi)>>1;if(SE.tokens[SE.sorted[m]]<t)lo=m+1;else hi=m}return lo}
+function lowerBound(t,src=SE){let lo=0,hi=src.sorted.length;while(lo<hi){const m=(lo+hi)>>1;if(src.tokens[src.sorted[m]]<t)lo=m+1;else hi=m}return lo}
 // edit distance with swaps (Damerau, optimal string alignment); returns k+1 once it's sure the distance is over k
 function editDist(a,b,k){
   const n=a.length,m=b.length;if(Math.abs(n-m)>k)return k+1;
@@ -1706,16 +1731,16 @@ function editDist(a,b,k){
   return p[m];
 }
 // every index word that could stand for one typed word, with how good a match it is
-function candidates(t,typing){
+function candidates(t,typing,src=SE){
   const out=new Map(),put=(id,s,fz)=>{const c=out.get(id);if(!c||c.s<s)out.set(id,{s,fz})};
-  const {tokId,tokens,sorted,byLen,ph,nick}=SE,L=t.length;
+  const {tokId,tokens,sorted,byLen,ph,nick}=src,L=t.length;
   const ex=tokId.get(t);if(ex!==undefined)put(ex,100,false);
   for(const n of nick.get(t)||[]){const id=tokId.get(n);if(id!==undefined)put(id,90,false)}
-  if(typing||L>=2)for(let i=lowerBound(t),n=0;i<sorted.length&&n<3000;i++,n++){const w=tokens[sorted[i]];if(!w.startsWith(t))break;put(sorted[i],82-Math.min(8,(w.length-L)/2),false)}
+  if(typing||L>=2)for(let i=lowerBound(t,src),n=0;i<sorted.length&&n<3000;i++,n++){const w=tokens[sorted[i]];if(!w.startsWith(t))break;put(sorted[i],82-Math.min(8,(w.length-L)/2),false)}
   const k=L>=8?2:L>=4?1:0;   // typo allowance by word length, as Algolia does by default
   if(k){
     for(let len=L-k;len<=L+k;len++)for(const id of byLen[len]||[]){const d=editDist(t,tokens[id],k);if(d<=k&&d>0)put(id,72-8*d,true)}
-    if(typing)for(let i=lowerBound(t[0]);i<sorted.length;i++){const w=tokens[sorted[i]];if(w[0]!==t[0])break;if(w.length>L&&editDist(t,w.slice(0,L),1)<=1)put(sorted[i],58,true)}
+    if(typing)for(let i=lowerBound(t[0],src);i<sorted.length;i++){const w=tokens[sorted[i]];if(w[0]!==t[0])break;if(w.length>L&&editDist(t,w.slice(0,L),1)<=1)put(sorted[i],58,true)}
   }
   if(L>=3&&/^[a-z]+$/.test(t))for(const c of new Set(doubleMetaphone(t)))if(c.length>=2)for(const id of ph.get(c)||[])put(id,tokens[id][0]===t[0]?54:50,true);   // sounds alike: weakest signal
   return out;
@@ -1785,7 +1810,7 @@ function hideSugg(){$("sugg").hidden=true;$("q").setAttribute("aria-expanded","f
 function suggest(){
   const q=$("q").value,box=$("sugg");
   if(!q.trim()){hideSugg();return}
-  if(!SE.ready){box.innerHTML=`<div class="sempty" role="option" aria-disabled="true">Loading search…</div>`;box.hidden=false;loadSearch();return}
+  if(!searchReady(q)){box.innerHTML=`<div class="sempty" role="option" aria-disabled="true">Loading search…</div>`;box.hidden=false;loadSearch(q);return}
   const r=smartSearch(q);
   if(!r){hideSugg();return}
   if(r.stateOnly){sItems=[r.stateOnly];sAct=-1;
@@ -1843,7 +1868,7 @@ function openDoc(d){
   loaded[d.fips]?go():loadState(d.fips).then(go);
 }
 function inScope(s){return(!S.state||s.st===S.state)&&(!S.county||s.co===S.county)&&(!S.district||s.d.name===S.district)}
-const smartOn=()=>SE.ready&&!!S.q.trim();
+const smartOn=()=>!!S.q.trim()&&searchReady(S.q);
 function matches(){
   if(smartOn()){const r=smartSearch(S.q);return r?r.places.filter(d=>d.t==="o"&&d.kind===0&&off[d.fips]&&scopeOk(d)).map(d=>schools[off[d.fips].s0+d.idx]).filter(s=>isFinite(s.x)):[]}
   const q=S.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -2022,13 +2047,13 @@ const distKey=d=>segOK(`${d.st}~${d.id}`);
 const rkey=a=>segOK(`${a.abbr}~${a.d.id}~${normS(a.name).replace(/ /g,"-")}`).slice(0,180);
 // a pseudonymous id for "this person's rating of this administrator": lets people edit their own without storing who they are
 function h53(str,seed){let h1=0xdeadbeef^seed,h2=0x41c6ce57^seed;for(let i=0;i<str.length;i++){const c=str.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677)}h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);return(4294967296*(2097151&h2)+(h1>>>0)).toString(36)}
-const ridFor=key=>RT.uid?"r"+h53(RT.uid+"|"+key,7)+h53(key+"|"+RT.uid,11):null;
+const ridFor=key=>!RT.uid?null:window.RMSA_FB?RMSA_FB.rid(RT.uid,key):"r"+h53(RT.uid+"|"+key,7)+h53(key+"|"+RT.uid,11);   // on Firebase the access rules recompute it, so it is a SHA-256
 // signed out of Claude (or opened outside Claude): say so plainly instead of "connecting" or "Loading" forever
-const offMsg=()=>RT.off==="signedout"?"Sign in to Claude to see and add ratings.":RT.off==="noclaude"?"Ratings and comments load when this page is opened in Claude.":"";
+const offMsg=()=>window.RMSA_FB&&RT.off?"Ratings and comments couldn't load. Check your connection and refresh.":RT.off==="signedout"?"Sign in to Claude to see and add ratings.":RT.off==="noclaude"?"Ratings and comments load when this page is opened in Claude.":"";
 function goOffline(why){RT.off=why;
-  if(!$("offbar")){const b=document.createElement("div");b.id="offbar";b.className="offbar";b.setAttribute("role","status");b.textContent=why==="signedout"?"You're not signed in to Claude, so ratings and comments are hidden. Sign in to see and add them.":"Ratings and comments load when this page is opened in Claude.";document.querySelector("header").after(b)}
+  if(!$("offbar")){const b=document.createElement("div");b.id="offbar";b.className="offbar";b.setAttribute("role","status");b.textContent=window.RMSA_FB?"Ratings and comments couldn't load. Check your connection and refresh the page.":why==="signedout"?"You're not signed in to Claude, so ratings and comments are hidden. Sign in to see and add them.":"Ratings and comments load when this page is opened in Claude.";document.querySelector("header").after(b)}
   if(!$("vMe").hidden||!$("vConsole").hidden)route();
-  if(typeof renderPersonPage==="function")renderPersonPage()}
+  try{if(typeof renderPersonPage==="function")renderPersonPage()}catch(e){}}   // can run before the page has finished setting up
 (async()=>{
   try{
     if(!window.claude?.use)return goOffline("noclaude");
@@ -2088,7 +2113,7 @@ function refreshRatings(){
 }
 function needDb(){
   if(!RT.ready){toast(offMsg()||"Ratings are still connecting. Try again in a moment.");return false}
-  if(!RT.uid){toast("Sign in to Claude to rate.");return false}
+  if(!RT.uid){toast(window.RMSA_FB?"Couldn't connect. Refresh the page and try again.":"Sign in to Claude to rate.");return false}
   if(RT.canWrite===false){toast("You can read ratings here but not add them. Ask the owner for Contributor access.");return false}
   return true;
 }
@@ -2398,7 +2423,7 @@ function pickPlace(ctx){
   <div class="sbody"><div class="fld"><label for="pkQ">School or district</label><input id="pkQ" autocomplete="off" placeholder="e.g. Alpine Elementary, or Mesquite ISD"><div class="hint">Add a town or state to narrow it, like "Lincoln Elementary NJ".</div></div><div id="pkList" role="listbox" aria-label="Matching schools and districts"></div></div></form>`;
   dlg.querySelector("[data-x]").onclick=()=>dlg.close();
   let t;const run=()=>{
-    const q=$("pkQ").value;if(!SE.ready){$("pkList").innerHTML=`<p class="sub">Loading…</p>`;loadSearch().then(run);return}
+    const q=$("pkQ").value;if(!searchReady(q)){$("pkList").innerHTML=`<p class="sub">Loading…</p>`;loadSearch(q).then(run);return}
     const r=q.trim()?smartSearch(q):null,pl=r?r.places.slice(0,8):[];
     $("pkList").innerHTML=!q.trim()?"":pl.length?pl.map((d,i)=>`<button type="button" class="sopt pk" data-i="${i}" style="width:100%;text-align:left;border:0;background:none;font:inherit;color:inherit"><b>${esc(d.name)}</b><small>${esc(docSub(d))}</small></button>`).join(""):`<p class="sub">No school or district matches yet.</p>`;
     $("pkList").querySelectorAll(".pk").forEach(b=>b.onclick=()=>{const d=pl[+b.dataset.i];
@@ -2542,7 +2567,7 @@ async function loadAdditions(){
     };
   }catch(err){console.error(err);$("revAdd").innerHTML=`<p class="err">Couldn't load the queue.</p>`}
 }
-$("tresAdd").onclick=()=>{const r=SE.ready&&S.q.trim()?smartSearch(S.q):null,t=r?r.terms.join(" "):"";
+$("tresAdd").onclick=()=>{const r=S.q.trim()&&searchReady(S.q)?smartSearch(S.q):null,t=r?r.terms.join(" "):"";
   openAdd({name:t&&r.terms.length>=2&&/^[a-z' .-]+$/i.test(t)&&!(r.places.length&&r.placesTop>=r.terms.length*80)?titleName(t):""})};
 
 const schoolHref=s=>`#s/${s.st}/${encodeURIComponent(s.id)}`;
@@ -2777,7 +2802,7 @@ function openPage(k){
     const name=$("ctName").value.trim(),email=$("ctEmail").value.trim(),msg=$("ctMsg").value.trim(),topic=$("ctTopic").value;
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){$("ctErr").textContent="Add an email address so we can reply.";return}
     if(msg.length<5){$("ctErr").textContent="Add a short message.";return}
-    if(!RT.ready||!RT.uid){$("ctErr").textContent=window.claude?.use?"Sign in to Claude to send this.":"This form works when the page is opened in Claude.";return}
+    if(!RT.ready||!RT.uid){$("ctErr").textContent=window.RMSA_FB?"Couldn't connect. Refresh the page and try again.":window.claude?.use?"Sign in to Claude to send this.":"This form works when the page is opened in Claude.";return}
     $("ctErr").textContent="";const b=f.querySelector("button");b.disabled=true;
     try{const at=new Date().toISOString(),id="m"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
       await RT.db.doc(`contact/${RT.uid}`).set({at});
@@ -3096,7 +3121,7 @@ async function conSwitches(){
     $("opPeople").querySelectorAll("[data-restore]").forEach(b=>b.onclick=async()=>{const k=b.dataset.restore,p=OPS.people[k];try{await setOps({people:{[k]:null}},`${p?.n||k}: restored`);drawPeople();drawLog()}catch(e){toast(writeErr(e))}});
     $("opPeople").querySelectorAll("[data-pnote]").forEach(x=>x.onchange=()=>opsLog(`${OPS.people[x.dataset.pnote]?.n||"Person"} note: “${x.value.trim()}”`,{people:{[x.dataset.pnote]:x.value.trim().slice(0,200)}}).then(drawLog))};
   let pq=0;$("opPq").oninput=()=>{clearTimeout(pq);pq=setTimeout(async()=>{const q=$("opPq").value.trim(),box=$("opPres");if(q.length<3){box.innerHTML="";return}
-    await loadSearch();const r=smartSearch(q),ppl=(r?.people||[]).filter(d=>!d.added).slice(0,6);
+    await loadSearch(q);const r=smartSearch(q),ppl=(r?.people||[]).filter(d=>!d.added).slice(0,6);
     box.innerHTML=ppl.length?ppl.map((d,i)=>`<div class="strow"><span><b>${esc(d.name)}</b><small class="stnote" style="display:block">${esc(docSub(d))}</small></span><span></span><span class="btns" style="margin:0"><button type="button" class="btn sm" data-lock="${i}">Lock</button><button type="button" class="btn sm" data-hidep="${i}">Hide</button></span></div>`).join(""):`<p class="sub">No one by that name.</p>`;
     box.querySelectorAll("[data-lock],[data-hidep]").forEach(b=>b.onclick=async()=>{const d=ppl[+(b.dataset.lock??b.dataset.hidep)],m=b.dataset.lock!=null?"lock":"hide";
       await loadState(d.fips);const a=admins[off[d.fips].a0+d.ai];if(!a)return;
@@ -3281,7 +3306,7 @@ $("claimForm").onsubmit=async e=>{if(!$("clName")){e.preventDefault();return}
   const name=$("clName").value.trim(),email=$("clEmail").value.trim(),where=$("clWhere").value.trim();
   if(!name){$("clErr").textContent="Add your name.";return}
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){$("clErr").textContent="Add a valid email address.";return}
-  if(!RT.ready||!RT.uid){$("clErr").textContent=window.claude?.use?"Sign in to Claude to send this.":"This form works when the page is opened in Claude.";return}
+  if(!RT.ready||!RT.uid){$("clErr").textContent=window.RMSA_FB?"Couldn't connect. Refresh the page and try again.":window.claude?.use?"Sign in to Claude to send this.":"This form works when the page is opened in Claude.";return}
   $("clErr").textContent="";const b=e.target.querySelector("button");b.disabled=true;
   try{await RT.db.doc(`claims/${RT.uid}`).set({name:name.slice(0,80),email:email.slice(0,120),where:where.slice(0,120),at:new Date().toISOString()});
     e.target.innerHTML=`<h2>Thanks, ${esc(name.split(" ")[0])}.</h2><p class="sub">We'll email ${esc(email)} when claiming opens.</p>`}
@@ -3332,8 +3357,8 @@ $("st").onchange=e=>setState(e.target.value);
 $("co").onchange=e=>e.target.value?setCounty(e.target.value):setState(S.state);
 $("di").onchange=e=>setDistrict(e.target.value);
 let tm,ts;
-$("q").oninput=e=>{S.q=e.target.value;S.committed=false;closeCard();loadSearch();clearTimeout(ts);ts=setTimeout(suggest,90);clearTimeout(tm);tm=setTimeout(()=>render(true),350)};
-$("q").onfocus=()=>{loadSearch();if($("q").value.trim())suggest()};
+$("q").oninput=e=>{S.q=e.target.value;S.committed=false;closeCard();clearTimeout(SE.lt);SE.lt=setTimeout(()=>loadSearch(S.q),120);clearTimeout(ts);ts=setTimeout(suggest,90);clearTimeout(tm);tm=setTimeout(()=>render(true),350)};
+$("q").onfocus=()=>{loadSearch($("q").value);if($("q").value.trim())suggest()};
 $("q").onblur=()=>setTimeout(hideSugg,150);
 $("q").onkeydown=e=>{
   if(e.key==="ArrowDown"){e.preventDefault();if($("sugg").hidden)suggest();else moveSugg(1)}

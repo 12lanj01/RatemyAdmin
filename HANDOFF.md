@@ -47,6 +47,18 @@ Capabilities for the artifact (pass on the first publish):
  "user":{},"downloads":true}
 ```
 
+## Firebase test build (Dec 13, 2026)
+`hosting/` holds the Firebase version: a stand-in for the Claude runtime (`hosting/src/adapter.js`), Firestore access rules,
+search split into small pieces (`hosting/search_chunks.mjs`), and the Hosting config. It deploys to a hidden test address
+(`<project-id>.web.app`, noindex). Setup steps and known gaps: `hosting/README.md`. Items 1, 2 and the search split in 6 below
+are done there; 3–5 and real page addresses are still open. The domain is not pointed at it.
+
+Status on Dec 13, 2026:
+- **Live test site:** https://rmsa-test-4821.web.app (Firebase project `rmsa-test-4821`, owned by the site's own Google account; Spark plan; noindex). The owner signs in at `#signin` with that account; `#console` then works.
+- **Deploys** run from the dashboard PC: `Documents\Claude\Rate My Admin\rmsa\…\hosting`, `npm run deploy` (the Firebase CLI is already signed in there, and the git-ignored `.owner` file holds the owner's id). Any computer works with `npx firebase login` as the site account.
+- **Daily moderator (Firebase):** scheduled task "Daily moderator (Firebase test site)", 6:07 AM Eastern, in the first personal Claude account's "Rate My Admin" project. It follows `moderator/DAILY_MODERATOR_FIREBASE.md` and reaches Firestore with `moderator/fsdb.mjs`, using a key for a `moderator` service account (role Cloud Datastore User) stored as `FIREBASE_SA_JSON` in that project's cloud environment. The old "Daily moderator" (Claude artifact) task is switched off. Scheduled tasks don't move between Claude accounts: in another account, recreate it from that file and add the key to that account's environment.
+- **Before real launch:** server-side comment check (needs Blaze), stronger one-rating-per-person, fold `added`/`verified` reads into one document, launch on a fresh Firebase project so pilot data stays behind, and a tighter home for the moderator's key.
+
 ## Will it work on real hosting? (what changes)
 The **browsing half works anywhere today**: map, search, district/school/person pages are a static page plus JSON files, so any static host (Cloudflare Pages, Netlify, Vercel, Firebase Hosting) serves them as is.
 

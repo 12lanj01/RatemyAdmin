@@ -1,0 +1,24 @@
+{
+  "hosting": {
+    "public": "public",
+    "cleanUrls": true,
+    "ignore": ["firebase.json", "**/.*"],
+    "headers": [
+      { "source": "**", "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" } ] },
+      { "source": "/data/**", "headers": [ { "key": "Cache-Control", "value": "public, max-age=3600" } ] },
+      { "source": "/geo/**", "headers": [ { "key": "Cache-Control", "value": "public, max-age=86400" } ] },
+      { "source": "/fb/**", "headers": [ { "key": "Cache-Control", "value": "public, max-age=300" } ] }
+    ]
+  },
+  "firestore": { "rules": "build/firestore.rules", "indexes": "firestore.indexes.json" },
+  "emulators": {
+    "auth": { "port": 9099 },
+    "firestore": { "port": 8080 },
+    "hosting": { "port": 5000 },
+    "ui": { "enabled": false },
+    "singleProjectMode": true
+  }
+}
