@@ -27,7 +27,7 @@ Nothing about the Firebase project is stored in the repo: the page reads its set
    The location can't be changed later.
 5. **Project settings** → *Your apps* → add a **Web app** (the `</>` icon), nickname "site", tick
    *Also set up Firebase Hosting*. Skip the code it shows; the site reads it automatically.
-6. **On your computer** (Node 20+ and Python 3), from this `hosting/` folder:
+6. **On your computer** (Node 20+), from this `hosting/` folder:
    ```
    npm install
    npx firebase login          # sign in with the NEW account
