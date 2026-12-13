@@ -197,7 +197,7 @@ header .logo{color:var(--ink);text-decoration:none}
 .tile.tnone{border-style:dashed;color:var(--mute);font-size:14.5px;justify-content:center;align-items:flex-start}
 @media(max-width:900px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.tiles{grid-template-columns:minmax(0,1fr);padding-left:0}.stx b{font-size:17px}}.offbox{flex:1 1 300px}
-.oract{display:flex;align-items:center;gap:14px;white-space:nowrap}.oract .nor{color:var(--mute);font-size:14px}
+.oract{display:flex;align-items:center;gap:14px;white-space:nowrap;flex:none}.oract>*{flex:none}.offrow>div:first-child{flex:1}.oract .nor{color:var(--mute);font-size:14px}
 @media(max-width:600px){.oract{flex-direction:column;align-items:flex-end;gap:6px}}
 .fixopts{display:grid;gap:8px}.fixopt{display:flex;align-items:center;gap:12px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-weight:500}.fixopt:hover{border-color:var(--mute)}.fixopt:has(input:checked){border-color:var(--blue);background:color-mix(in srgb,var(--blue) 6%,var(--bg));box-shadow:inset 0 0 0 1px var(--blue)}.fixopt input{accent-color:var(--blue);margin:0;width:18px;height:18px;flex:none;padding:0}.fixopt span{flex:1;text-align:left}
 .maptip{position:absolute;z-index:6;pointer-events:none;transform:translate(-50%,calc(-100% - 12px));background:var(--ink);color:var(--bg);font:600 12.5px/1.2 Inter,sans-serif;padding:5px 9px;border-radius:7px;white-space:nowrap;box-shadow:0 2px 8px rgb(0 0 0/.18)}
@@ -235,7 +235,7 @@ button.linkbtn[data-rate]:hover{background:var(--blue);color:var(--bg)}
 .coffee[hidden]{display:none}
 .foot nav{display:flex;flex-wrap:wrap;gap:8px 22px}.foot nav a{color:var(--ink);text-decoration:none}.foot nav a:hover{color:var(--blue);text-decoration:underline}.fcopy{color:var(--mute);font-size:13px;margin:0}
 .dhr{border:0;border-top:1px solid var(--line);margin:20px 0 16px}.loose{margin-top:16px;background:var(--soft)}.loose>b{display:block;font-size:15px;margin-bottom:2px}.loose>small{display:block;margin-top:10px;font-size:13px}
-.offgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));column-gap:32px}
+.offgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));column-gap:32px}
 .eyebrow{font-size:12.5px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
 .suphead{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start;margin-top:6px}
 .suphead h2{font-size:24px}
