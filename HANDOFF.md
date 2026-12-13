@@ -1,4 +1,4 @@
-# Rate My School Admin: handoff (December 12, 2026)
+# Rate My School Admin: handoff (updated December 13, 2026)
 
 Start any new chat by pointing Claude at this repo and this file. It covers what exists, where it lives, how it works, how to move it to another Claude account, and what has to change before real hosting.
 
@@ -6,7 +6,7 @@ Start any new chat by pointing Claude at this repo and this file. It covers what
 A map-first public site where teachers, staff, parents, students and community members rate school administrators: principals, assistant principals, supervisors, superintendents and district office staff. The owner bought **ratemyschooladmin.com** (Porkbun). It isn't publicly hosted yet; it runs as a Claude artifact prototype.
 
 ## Where things live
-- **This repo** (github.com/lancasterj1-ai/RatemyAdmin, private, owned by the owner's personal GitHub account). Everything durable is here:
+- **This repo** (github.com/12lanj01/RatemyAdmin, owned by the owner's personal GitHub account; moved from github.com/lancasterj1-ai/RatemyAdmin in Dec 2026). Everything durable is here:
   - `site/index.html`: the whole site in one page. `site/data/*.json` (per state, `index.json`, `search-people.json`, `search-places.json`), `site/geo/*.json` (district outlines), `site/us.json`.
   - `rma.py` crawler and exporter, `rma.sqlite` its database, `out/admins.json` the export. `roles.py` turns job titles into roles.
   - `build_site_data.py` builds `site/data`; `build_search.py` builds the search files.
@@ -15,11 +15,14 @@ A map-first public site where teachers, staff, parents, students and community m
   - `moderator/DAILY_MODERATOR.md`: the daily moderator's full instructions.
   - `design/pages-and-console/` and `design/logos-and-colors/`: copies of both design canvases (`.dc.html` files plus `canvas.json`).
   - `tests/`: the Playwright test tools (mock runtime, 100-tester runner, claim/console/backup tests). Paths at the top of each file point at the old scratchpad; change `SP` before using.
-- **Live prototype (Claude artifact, work account):** https://claude.ai/artifact/GPJU1GKrdVrpf236f2jzCJ
-- **Design canvases (work account):** pages and console https://claude.ai/artifact/2druj59X1WuT4QWSy1zM3i ; logos and colors https://claude.ai/artifact/L3yUVLHcC4VdSjAHim8s2o
-- **Scheduled task (work account):** "Daily moderator", 6:40 AM Eastern.
+- **Live prototype (Claude artifact, personal account, since Dec 13, 2026):** https://claude.ai/artifact/FVVt5nAkpnYmqmxFnUoZ2x (slug `755a90af-cf6e-4adc-b084-db8ed5b702f1`). Started with an empty database; capabilities below are declared.
+- **Design canvases (personal account):** pages and console https://claude.ai/artifact/XiELPHLiqk2Y423nWgLRWB ; logos and colors https://claude.ai/artifact/A31386KaNwJtqrXGXTp7Hk
+- **Scheduled task (personal account):** "Daily moderator", every day at 6:40 AM Eastern (id `trig_01GRyard3qdiJhGgxzw1ee9E`, Sonnet), pointed at the new artifact. Its prompt is `moderator/DAILY_MODERATOR.md`.
+- **Old copies (work account, retired):** prototype https://claude.ai/artifact/GPJU1GKrdVrpf236f2jzCJ ; canvases https://claude.ai/artifact/2druj59X1WuT4QWSy1zM3i and https://claude.ai/artifact/L3yUVLHcC4VdSjAHim8s2o ; its "Daily moderator" task should be turned off in the work account.
 
 ## Moving everything to another Claude account
+Done once on Dec 13, 2026 (work account → personal account): steps 3, 5 and 6 below were carried out, with an empty database. Step 7 (turn off the work account's old task) is still the owner's to do. The steps stay here for any future move.
+
 Artifacts, scheduled tasks and chats can't be shared outside the account's organization, so they are recreated, not moved. Nothing is lost because the source of truth is this repo.
 1. **Optional safety copy.** In the prototype: Console › Switches › Backup › "Download a backup". As of Dec 12, 2026 the prototype's database holds only test data (three rounds of fake testers, all tagged `test: true`) plus one test rating on Russell Davis. The one real approved addition (Dena Jaminet, Sanford Elementary, CO) is now in the repo's data files. So the new account can **start with an empty database**; no restore is needed.
 2. **In the new account:** start a Claude Code session with this GitHub repo connected (Claude Code on the web, or the desktop app). Ask Claude to read `HANDOFF.md`.
@@ -77,7 +80,7 @@ About 99,000 people. Supervisors: 1,836 in about 900 of 18,558 districts (the we
 Scheduled task, 6:40 AM Eastern. Publishes held comments the automatic check flagged by mistake, declines clear violations, keeps/removes reported comments, approves additions only when the source page confirms the person, never decides claims, leaves anything uncertain for the owner. Logs every decision with a reason to `opsnotes/site.modlog` (shown in Console › Review). Doesn't change test data; logs "dryrun" decisions for up to 10 test items per run.
 
 ## Test data on the prototype
-All test documents and entries are tagged `test: true` (rounds 1–3). Keep them until the owner says "clear the test data"; then also remove anything the owner approved from them (for example `added/amxkb6lodyap9z`). Never touch `ratings/NJ~3401470~russell-davis` (a real rating).
+The new prototype (Dec 13, 2026) started empty: no test data and no ratings. The old work-account prototype held three rounds of test data tagged `test: true` and one test rating on Russell Davis; none of it was carried over. If new test runs are done, keep tagging them `test: true` so the moderator skips them.
 
 ## Owner's style preferences
 - Simple, as little text as possible; no side boxes, stack vertically; one main action per screen; rating is prominent.
@@ -86,6 +89,8 @@ All test documents and entries are tagged `test: true` (rounds 1–3). Keep them
 - Mock up first (in the design canvas) before building anything visual.
 
 ## Working notes
-- Local clone: `/home/claude/ratemyadmin` (in the old session). Publishing: Artifact publish `file_path site/index.html`, `root site`, `files` for changed data files; the tool refuses to overwrite files it hasn't read in the session, so read them first.
+- Local clone: `/home/claude/ratemyadmin`. Publishing: with the built-in Artifact tool, publish `file_path site/index.html`, `root site`, `files` for changed data files (the tool refuses to overwrite files it hasn't read in the session, so read them first). With the claude-artifacts tools, use `publish_files` with slug `755a90af-cf6e-4adc-b084-db8ed5b702f1`, the live `base_version`, and each file's `as` path relative to `site/` (`index.html`, `data/NJ.json`, …). The database is read and written with `db_list`/`db_get`/`db_query`/`db_write` on the same slug.
+- `site/index.html` now starts with `<!DOCTYPE html>` and has a `claude:search` description tag after `<title>` (added Dec 13, 2026 for the new publish).
+- The canvases' copies in `design/` carry the original titles in `canvas.json`; the new artifacts are titled "Rate My School Admin: pages and console" and "Rate My School Admin: logos and colors".
 - Push with `git fetch && git rebase origin/main && git push`; `save_results.sh` merges `rma.sqlite` when a workflow pushed first. `rma.sqlite` is ~71 MB (GitHub warns over 50 MB; consider Git LFS).
 - Workflows share the `crawl` concurrency group, except `geo`.
