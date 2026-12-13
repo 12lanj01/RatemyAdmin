@@ -18,7 +18,7 @@ We never edit comments. A comment is published as written or not at all; the sta
 
 ## Before you start: the duplicate checker
 Get the site's listings so you can tell whether a suggested person is already on the site:
-`git clone --depth 1 --branch claude/project-thread-rfg1bm --filter=blob:none --sparse https://github.com/12lanj01/RatemyAdmin /tmp/rmsa && git -C /tmp/rmsa sparse-checkout set --no-cone /moderator/`
+`git clone --depth 1 --filter=blob:none --sparse https://github.com/12lanj01/RatemyAdmin /tmp/rmsa && git -C /tmp/rmsa sparse-checkout set --no-cone /moderator/`
 This clone also gives you fsdb.mjs; clone first, before any database step. Then `python3 /tmp/rmsa/moderator/roster.py '<JSON list of {st, lid, nces, name, title}>'` lists everyone already shown in each district and flags likely duplicates (nicknames, typos, "Last, First", middle initials). Run it once for all pending additions together. If the clone fails, stop (you have no database tool) and say so. If only the checker fails, approve and reject no additions this run: leave them all and say so in the log.
 
 ## The owner's own district (recusal)
