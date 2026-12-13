@@ -1,0 +1,801 @@
+{
+ "state": "OH",
+ "districts": [
+  {
+   "id": "3901397",
+   "name": "Cleveland College Preparatory School",
+   "status": "found",
+   "pages": [
+    "http://clevelandcollegeprep.org/",
+    "https://clevelandcollegeprep.org/about/team"
+   ],
+   "people": [
+    {
+     "name": "Aria Ramsey",
+     "title": "Title I Director of Family Engagement & Student Culture",
+     "where": "Cleveland College Preparatory School",
+     "source": "https://clevelandcollegeprep.org/about/team",
+     "confidence": "high"
+    }
+   ],
+   "note": "Charter school; 'Our team' page lists 5 staff. Ramsey's title is a Title I student-services director; borderline fit."
+  },
+  {
+   "id": "3904374",
+   "name": "Chillicothe City",
+   "status": "none_listed",
+   "pages": [
+    "http://www.chillicothe.k12.oh.us/",
+    "https://www.chillicothe.k12.oh.us/page/central-office",
+    "https://www.chillicothe.k12.oh.us/page/special-education",
+    "https://www.chillicothe.k12.oh.us/page/gifted-services-and-talent-development"
+   ],
+   "people": [],
+   "note": "Central Office, Special Education and Gifted pages show no names (only district address/phone); names may be in images or widgets not readable."
+  },
+  {
+   "id": "3904511",
+   "name": "Wilmington City",
+   "status": "unreachable",
+   "pages": [
+    "http://www.wilmingtoncityschools.com",
+    "http://www.wilmingtoncityschools.com/"
+   ],
+   "people": [],
+   "note": "robots.txt could not be read (site error/timeout); page not fetched on two tries."
+  },
+  {
+   "id": "3904883",
+   "name": "East Muskingum Local",
+   "status": "found",
+   "pages": [
+    "https://www.eastmschools.org/",
+    "https://www.eastmschools.org/administration",
+    "https://www.eastmschools.org/district-office-staff",
+    "https://www.eastmschools.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Anne Troendly",
+     "title": "Director of Instructional Services",
+     "where": "district",
+     "source": "https://www.eastmschools.org/district-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike House",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.eastmschools.org/district-office-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": "Homepage redirects to eastmschools.org. District Office Staff page is the source. Troendly also listed as Director of Food Service. Excluded Kim Van Wey 'Director of Technology' (not clearly instructional) and non-instructional roles."
+  },
+  {
+   "id": "3904912",
+   "name": "Eastern Local School District",
+   "status": "found",
+   "pages": [
+    "http://www.ep.k12.oh.us",
+    "https://www.ep.k12.oh.us/o/elsd/page/staff",
+    "https://www.ep.k12.oh.us/staff",
+    "https://www.ep.k12.oh.us/staff?page_no=2",
+    "https://www.ep.k12.oh.us/staff?page_no=3"
+   ],
+   "people": [
+    {
+     "name": "Lance Allen",
+     "title": "Programs Director",
+     "where": "district",
+     "source": "https://www.ep.k12.oh.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Rob Day",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.ep.k12.oh.us/staff?page_no=3",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiffany Diddle",
+     "title": "Special Education Coordinator/School Psychologist",
+     "where": "district",
+     "source": "https://www.ep.k12.oh.us/staff?page_no=3",
+     "confidence": "high"
+    }
+   ],
+   "note": "Paginated staff directory (8 pages, alphabetical); only pages 1-3 checked, so more may exist on pages 4-8. Allen listed under Administrative Office; Day under Athletics; Diddle under Special Services."
+  },
+  {
+   "id": "3901520",
+   "name": "Hope Learning Academy of Toledo",
+   "status": "none_listed",
+   "pages": [
+    "http://hopelearningacademy.org/",
+    "https://hopelearningacademy.org/contact-us"
+   ],
+   "people": [],
+   "note": "Small charter site; no staff/leadership page, contact page names no one."
+  },
+  {
+   "id": "3901339",
+   "name": "L. Hollingworth School for Talented and Gifted",
+   "status": "found",
+   "pages": [
+    "http://www.hollingworthschool.com/",
+    "https://www.hollingworthschool.com/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Rachel Gerwin",
+     "title": "College & Career Readiness Coordinator/IT",
+     "where": "L. Hollingworth School for Talented and Gifted",
+     "source": "https://www.hollingworthschool.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "CiAira Jackson",
+     "title": "School Counselor & Family Community Engagement Coordinator/SEL",
+     "where": "L. Hollingworth School for Talented and Gifted",
+     "source": "https://www.hollingworthschool.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Mills",
+     "title": "Special Education & Ancillary Services Coordinator",
+     "where": "L. Hollingworth School for Talented and Gifted",
+     "source": "https://www.hollingworthschool.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shelby Pompora",
+     "title": "4th Grade Math & Science/Athletic Director",
+     "where": "L. Hollingworth School for Talented and Gifted",
+     "source": "https://www.hollingworthschool.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Aly Simon",
+     "title": "Pre Kindergarten Director",
+     "where": "L. Hollingworth School for Talented and Gifted",
+     "source": "https://www.hollingworthschool.com/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": "Single-school charter; full staff directory. Excluded Brianna Jobin '5/6 Grade ELA & Resident Mentor Coordinator' (teacher-mentoring, borderline), marketing/enrollment coordinator, HR, dean, head of school."
+  },
+  {
+   "id": "3904836",
+   "name": "South Range Local",
+   "status": "found",
+   "pages": [
+    "http://www.southrange.k12.oh.us/",
+    "https://www.southrange.k12.oh.us/departments",
+    "https://sites.google.com/southrange.org/studentservices",
+    "https://www.southrange.k12.oh.us/departments/grants-and-federal-programs"
+   ],
+   "people": [
+    {
+     "name": "Carmen DiFrangia, M.Ed.",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://sites.google.com/southrange.org/studentservices",
+     "confidence": "high"
+    }
+   ],
+   "note": "Student Services is a linked Google Site (special education & 504). Excluded Steve Matos 'Grants Coordinator' (grants/federal programs, not clearly instructional)."
+  },
+  {
+   "id": "3904469",
+   "name": "Reading Community City",
+   "status": "found",
+   "pages": [
+    "http://www.readingschools.org/",
+    "https://www.readingschools.org/apps/pages/index.jsp?uREC_ID=3397708&type=d",
+    "https://www.readingschools.org/apps/pages/index.jsp?uREC_ID=1570260&type=d&pREC_ID=1698905",
+    "https://www.readingschools.org/apps/pages/index.jsp?uREC_ID=2255010&type=d&pREC_ID=2204205",
+    "https://www.readingschools.org/apps/pages/index.jsp?uREC_ID=3397708&type=d&pREC_ID=2382726"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Johnson",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.readingschools.org/apps/pages/index.jsp?uREC_ID=1570260&type=d&pREC_ID=1698905",
+     "confidence": "high"
+    }
+   ],
+   "note": "Curriculum page is led by the Assistant Superintendent (Mark Edwards, excluded). Central Office page shows no names."
+  },
+  {
+   "id": "3904923",
+   "name": "Streetsboro City",
+   "status": "none_listed",
+   "pages": [
+    "http://www.streetsboroschools.com/",
+    "https://www.scsrockets.org/",
+    "https://www.scsrockets.org/page/leadership-team",
+    "https://www.scsrockets.org/page/student-services",
+    "https://www.scsrockets.org/page/academics",
+    "https://www.scsrockets.org/page/district-contact-information"
+   ],
+   "people": [],
+   "note": "Redirects to scsrockets.org. Leadership Team page exists but its names did not appear in the fetched text (likely rendered by script); could have supervisors that a browser would show."
+  },
+  {
+   "id": "3906968",
+   "name": "East Guernsey Local",
+   "status": "unreachable",
+   "pages": [
+    "http://www.eguernsey.k12.oh.us",
+    "https://www.eguernsey.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "robots.txt could not be read (site error/timeout) on http and https."
+  },
+  {
+   "id": "3900130",
+   "name": "Alliance Academy of Cincinnati",
+   "status": "none_listed",
+   "pages": [
+    "http://www.allianceacademycommunityschool.org",
+    "https://www.nhaschools.com/schools/alliance-academy-of-cincinnati",
+    "https://www.nhaschools.com/schools/alliance-academy-of-cincinnati/leadership"
+   ],
+   "people": [],
+   "note": "Homepage redirects to National Heritage Academies site. Leadership team is principal plus three deans (incl. 'Dean of Intervention'); no director/coordinator/supervisor titles."
+  },
+  {
+   "id": "3904609",
+   "name": "Edgewood City School District",
+   "status": "found",
+   "pages": [
+    "http://www.edgewoodschools.com/",
+    "https://www.edgewoodschools.com/departments",
+    "https://www.edgewoodschools.com/curriculum",
+    "https://www.edgewoodschools.com/special-services",
+    "https://www.edgewoodschools.com/gifted-education"
+   ],
+   "people": [
+    {
+     "name": "Alesia Beckett",
+     "title": "DIRECTOR OF Curriculum",
+     "where": "district",
+     "source": "https://www.edgewoodschools.com/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Josh Stapleton",
+     "title": "Coordinator of Gifted and Learning",
+     "where": "district",
+     "source": "https://www.edgewoodschools.com/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Lindsay White",
+     "title": "DIRECTOR OF SPECIAL SERVICES",
+     "where": "district",
+     "source": "https://www.edgewoodschools.com/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": "Names appear on individual department pages, not the Departments index. Stapleton also listed as 'District Test Coordinator'. Capitalization copied as shown."
+  },
+  {
+   "id": "3900551",
+   "name": "Springfield Preparatory and Fitness Academy",
+   "status": "none_listed",
+   "pages": [
+    "http://www.performanceacademies.com/ohio-schools/springfield",
+    "https://performanceacademies.com/springfield-preparatory-and-fitness-academy/contact/",
+    "https://performanceacademies.com/about-us/"
+   ],
+   "people": [],
+   "note": "Performance Academies network school. Only principal, superintendent (Jessica Hursey) and network Chief of Staff named."
+  },
+  {
+   "id": "3901475",
+   "name": "SunBridge Schools",
+   "status": "none_listed",
+   "pages": [
+    "http://www.performanceacademies.com",
+    "https://performanceacademies.com/sunbridge-performance-academy/",
+    "https://performanceacademies.com/sunbridge-performance-academy/contact/"
+   ],
+   "people": [],
+   "note": "Web field is the Performance Academies network homepage; followed link to SunBridge Performance Academy. Only principal, office manager and an 'Academic Coach' (Jennifer McPhillips, not a director/coordinator title) named."
+  },
+  {
+   "id": "3904933",
+   "name": "Jennings Local",
+   "status": "none_listed",
+   "pages": [
+    "http://www.jenningslocal.org/",
+    "https://www.jenningslocal.org/central-office",
+    "https://www.jenningslocal.org/directory",
+    "https://www.jenningslocal.org/faculty-and-staff",
+    "https://www.jenningslocal.org/departments",
+    "https://www.jenningslocal.org/athletics"
+   ],
+   "people": [],
+   "note": "Central Office, Directory and Faculty & Staff pages exist but show no names in fetched text (directory likely loaded by script)."
+  },
+  {
+   "id": "3904701",
+   "name": "Hilliard City",
+   "status": "found",
+   "pages": [
+    "http://www.hilliardschools.org/",
+    "https://hilliardschools.org/departments/curriculum-instruction/",
+    "https://hilliardschools.org/departments/special-education/",
+    "https://hilliardschools.org/departments/el-services/",
+    "https://hilliardschools.org/departments/",
+    "https://hilliardschools.org/departments/professional-capacity/",
+    "https://hilliardschools.org/departments/wellness/"
+   ],
+   "people": [
+    {
+     "name": "Cori Kindl",
+     "title": "Executive Director of Curriculum",
+     "where": "district",
+     "source": "https://hilliardschools.org/departments/curriculum-instruction/",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Dooley",
+     "title": "Director of Secondary Curriculum",
+     "where": "district",
+     "source": "https://hilliardschools.org/departments/curriculum-instruction/",
+     "confidence": "high"
+    },
+    {
+     "name": "Herb Higginbotham",
+     "title": "Director of K-5 Education",
+     "where": "district",
+     "source": "https://hilliardschools.org/departments/curriculum-instruction/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mark Tremayne",
+     "title": "Director of Innovation & Extended Learning",
+     "where": "district",
+     "source": "https://hilliardschools.org/departments/curriculum-instruction/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jacob Grantier",
+     "title": "Director of Measurement, Intervention, and Enrichment",
+     "where": "district",
+     "source": "https://hilliardschools.org/departments/curriculum-instruction/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jamie Lennox",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://hilliardschools.org/departments/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Joyce Brickley",
+     "title": "Director of Professional Capacity",
+     "where": "district",
+     "source": "https://hilliardschools.org/departments/professional-capacity/",
+     "confidence": "high"
+    },
+    {
+     "name": "Molly Walker",
+     "title": "Director of Wellness and Belonging",
+     "where": "district",
+     "source": "https://hilliardschools.org/departments/wellness/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mindy Mordarski",
+     "title": "Wellness Coordinator",
+     "where": "district",
+     "source": "https://hilliardschools.org/departments/wellness/",
+     "confidence": "medium"
+    }
+   ],
+   "note": "Large district; each department page lists its director. Special Ed page mentions 'Secretary to Coordinators' but coordinators are not named. EL Services page names no one. Mordarski is listed under 'Support Staff' of Wellness & Belonging, so whether this is a student program role is a little unclear (stored copy, 7 fetches)."
+  },
+  {
+   "id": "3901365",
+   "name": "Horizon Science Academy Lorain",
+   "status": "found",
+   "pages": [
+    "http://www.horizonlorain.org/",
+    "https://www.horizonlorain.org/apps/pages/index.jsp?uREC_ID=2656965&type=d&pREC_ID=2382439",
+    "https://www.horizonlorain.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Shannon Wiggins",
+     "title": "Director of Student Services for K-12",
+     "where": "Horizon Science Academy Lorain",
+     "source": "https://www.horizonlorain.org/apps/pages/index.jsp?uREC_ID=2656965&type=d&pREC_ID=2382439",
+     "confidence": "high"
+    },
+    {
+     "name": "Latisha Johns",
+     "title": "8-12 504 Coordinator",
+     "where": "Horizon Science Academy Lorain",
+     "source": "https://www.horizonlorain.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Kimani",
+     "title": "ELL Coordinator",
+     "where": "Horizon Science Academy Lorain",
+     "source": "https://www.horizonlorain.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Leah Wolfert",
+     "title": "Testing Coordinator",
+     "where": "Horizon Science Academy Lorain",
+     "source": "https://www.horizonlorain.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mahmut Fesli",
+     "title": "Regional Director of College, Career, and Engagement.",
+     "where": "Horizon Science Academy Lorain",
+     "source": "https://www.horizonlorain.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": "Concept Schools charter. Administrators page plus staff directory. Excluded in-school-suspension coordinators (discipline), Director of Operations, Business Manager. Fesli's title is regional (Concept Schools), trailing period as shown."
+  },
+  {
+   "id": "3904590",
+   "name": "Alexander Local",
+   "status": "none_listed",
+   "pages": [
+    "http://www.alexanderschools.org/",
+    "https://www.alexanderschools.org/o/als/page/staff-links",
+    "https://www.alexanderschools.org/o/als/page/parents"
+   ],
+   "people": [],
+   "note": "Minimal site: nav has only Students/Parents/Staff tool-link pages; no administration or directory page linked."
+  },
+  {
+   "id": "3904487",
+   "name": "Sylvania Schools",
+   "status": "unreachable",
+   "pages": [
+    "http://sylvania.k12.oh.us/",
+    "https://sylvania.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "robots.txt could not be read (site error/timeout) on http and https."
+  },
+  {
+   "id": "3900575",
+   "name": "Mt. Healthy Preparatory and Fitness Academy",
+   "status": "none_listed",
+   "pages": [
+    "http://www.performanceacademies.com/ohio-schools/cincinnati/"
+   ],
+   "people": [],
+   "note": "Web field points to a Performance Academies network page; it links only to network About/Contact/Careers (already checked for sibling schools: only Chief of Staff Bryan White named)."
+  },
+  {
+   "id": "3900178",
+   "name": "Focus Learning Academy of Southeastern Columbus",
+   "status": "found",
+   "pages": [
+    "http://focuslearn.org",
+    "https://focuslearn.org/admin-team/",
+    "https://focuslearn.org/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Natalie Murphy",
+     "title": "Director Academic Development",
+     "where": "district",
+     "source": "https://focuslearn.org/admin-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan Thompson",
+     "title": "CTE Director",
+     "where": "district",
+     "source": "https://focuslearn.org/admin-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alyssa Harmon",
+     "title": "Intervention Director",
+     "where": "district",
+     "source": "https://focuslearn.org/admin-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kati Eberhart",
+     "title": "Media Arts Director",
+     "where": "district",
+     "source": "https://focuslearn.org/admin-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": "Focus Learning Academies network (East/North/West); Admin Team page lists these as '\u2013 All Schools' (recorded as district). Excluded 'Asst Executive Director' (deputy-head role) and the three 'School Directors' (principal-equivalent)."
+  },
+  {
+   "id": "3901502",
+   "name": "Ann Jerkins-Harris Academy of Excellence",
+   "status": "none_listed",
+   "pages": [
+    "http://www.ajhae.org",
+    "https://www.ajhae.org/contact"
+   ],
+   "people": [],
+   "note": "Small charter site; only Contact and Board pages linked, no staff named."
+  },
+  {
+   "id": "3904614",
+   "name": "Ross Local",
+   "status": "found",
+   "pages": [
+    "http://www.rossrams.com/",
+    "https://www.rossrams.com/curriculum",
+    "https://www.rossrams.com/specialservices"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Emily Doblinger",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.rossrams.com/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Becky Morgan",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.rossrams.com/specialservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Tracy Wright",
+     "title": "Title I Coordinator",
+     "where": "district",
+     "source": "https://www.rossrams.com/curriculum",
+     "confidence": "medium"
+    }
+   ],
+   "note": "Wright's listed title is 'Curriculum & Instruction Specialist'; the Title Services section separately calls her 'the Title I Coordinator', hence medium."
+  },
+  {
+   "id": "3904879",
+   "name": "Cardington-Lincoln Local",
+   "status": "found",
+   "pages": [
+    "http://www.cardington.k12.oh.us/",
+    "https://www.cardington.k12.oh.us/leadership",
+    "https://www.cardington.k12.oh.us/departments/curriculum-school-improvement-and-assessment",
+    "https://www.cardington.k12.oh.us/parent-resources/parent-resources/special-education-department"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Zierden",
+     "title": "Director of Curriculum, School Improvement and Assessment",
+     "where": "district",
+     "source": "https://www.cardington.k12.oh.us/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Hill",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.cardington.k12.oh.us/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Kyle Baughn",
+     "title": "Director Athletics and Activities",
+     "where": "district",
+     "source": "https://www.cardington.k12.oh.us/leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": "Leadership page lists all three. Special Education page gives Hill's title as 'Director of Special Education and Preschool'."
+  },
+  {
+   "id": "3904750",
+   "name": "Ridgemont Local",
+   "status": "none_listed",
+   "pages": [
+    "http://www.ridgemont.k12.oh.us/",
+    "https://www.ridgemont.k12.oh.us/directory",
+    "https://www.ridgemont.k12.oh.us/371340_2",
+    "https://www.ridgemont.k12.oh.us/41688_1"
+   ],
+   "people": [],
+   "note": "District Information page lists only superintendent, treasurer and assistants. Staff directory is search-driven (no names in fetched text)."
+  },
+  {
+   "id": "3910042",
+   "name": "Lorain Preparatory High School",
+   "status": "none_listed",
+   "pages": [
+    "http://lorainprephs.org",
+    "https://lorainprephs.org/about/team"
+   ],
+   "people": [],
+   "note": "Charter (same template as Cleveland College Prep); team page lists only principal and regional vice president."
+  },
+  {
+   "id": "3910011",
+   "name": "Washington Court House City",
+   "status": "unreachable",
+   "pages": [
+    "http://www.washingtonch.k12.oh.us/",
+    "https://www.washingtonch.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "Site returned a client error; nothing retrieved."
+  },
+  {
+   "id": "3905094",
+   "name": "Polaris",
+   "status": "none_listed",
+   "pages": [
+    "http://www.polaris.edu",
+    "https://www.polaris.edu/o/pcc/page/district-leadership",
+    "https://www.polaris.edu/page/district-leadership",
+    "https://www.polaris.edu/o/pcc/page/contact-us",
+    "https://www.polaris.edu/o/pcc/page/polaris-campus-programs"
+   ],
+   "people": [],
+   "note": "Career-technical center. District Leadership page exists but names did not appear in fetched text (likely script-rendered); probably has CTE directors a browser would show."
+  },
+  {
+   "id": "3904920",
+   "name": "James A Garfield Local",
+   "status": "none_listed",
+   "pages": [
+    "http://jagschools.org",
+    "https://www.jagschools.org/o/jag-high-school",
+    "https://www.jagschools.org/o/athletics"
+   ],
+   "people": [],
+   "note": "Homepage and school/athletics pages link to no administration, directory or department pages and name no staff."
+  },
+  {
+   "id": "3910029",
+   "name": "Wadsworth City",
+   "status": "found",
+   "pages": [
+    "http://www.wadsworth.k12.oh.us/",
+    "https://www.wadsworthschools.org/",
+    "https://www.wadsworthschools.org/departments/instruction-and-professional-development-1",
+    "https://www.wadsworthschools.org/departments/student-services-1",
+    "https://www.wadsworthschools.org/departments/gifted-services-1",
+    "https://www.wadsworthschools.org/athletics-1"
+   ],
+   "people": [
+    {
+     "name": "Eric Jackson",
+     "title": "Director of Instruction and Professional Development",
+     "where": "district",
+     "source": "https://www.wadsworthschools.org/departments/instruction-and-professional-development-1",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen Rodkey",
+     "title": "Coordinator of Testing, Assessment, and Data",
+     "where": "district",
+     "source": "https://www.wadsworthschools.org/departments/instruction-and-professional-development-1",
+     "confidence": "high"
+    },
+    {
+     "name": "Joyce Walker",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.wadsworthschools.org/departments/student-services-1",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Thomas",
+     "title": "Coordinator of Special Education",
+     "where": "district",
+     "source": "https://www.wadsworthschools.org/departments/student-services-1",
+     "confidence": "high"
+    },
+    {
+     "name": "Sara Kopacko",
+     "title": "Student Well-Being/Mental Health Coordinator",
+     "where": "district",
+     "source": "https://www.wadsworthschools.org/departments/student-services-1",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Ruedisueli",
+     "title": "Preschool Supervisor Overlook",
+     "where": "district",
+     "source": "https://www.wadsworthschools.org/departments/student-services-1",
+     "confidence": "medium"
+    },
+    {
+     "name": "Tim Campbell",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.wadsworthschools.org/athletics-1",
+     "confidence": "high"
+    }
+   ],
+   "note": "Homepage redirects to wadsworthschools.org. Department pages list staff. 'Overlook' in Ruedisueli's title appears to be a building name, so the pairing/placement is a little unclear. Excluded EMIS Coordinator, literacy coaches and technology integration specialists."
+  },
+  {
+   "id": "3900530",
+   "name": "Buckeye On-Line School for Success",
+   "status": "found",
+   "pages": [
+    "http://www.go2boss.com/",
+    "https://buckeyeonlineschool.com/",
+    "https://buckeyeonlineschool.com/faculty-staff/"
+   ],
+   "people": [
+    {
+     "name": "Karen Jones",
+     "title": "Student Services Coordinator",
+     "where": "Buckeye On-Line School for Success",
+     "source": "https://buckeyeonlineschool.com/faculty-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Pryor",
+     "title": "Integrated Support Coordinator",
+     "where": "Buckeye On-Line School for Success",
+     "source": "https://buckeyeonlineschool.com/faculty-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela McGraw",
+     "title": "Director of Special Education",
+     "where": "Buckeye On-Line School for Success",
+     "source": "https://buckeyeonlineschool.com/faculty-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": "Online charter; homepage redirects to buckeyeonlineschool.com. Excluded Frank Leppar 'Director of Technology' (not clearly instructional)."
+  },
+  {
+   "id": "3905017",
+   "name": "Joseph Badger Local",
+   "status": "found",
+   "pages": [
+    "http://www.badgerbraves.org",
+    "https://badgerbraves.org/departments/",
+    "https://badgerbraves.org/staff-directory/",
+    "https://badgerbraves.org/children-with-disabilities/",
+    "https://badgerbraves.org/federal-programs/",
+    "https://badgerbraves.org/athletics/"
+   ],
+   "people": [
+    {
+     "name": "Patrick Carney",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://badgerbraves.org/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": "Small district; the two principals double as 'Compliance Officers' for special ed/federal programs. Staff directory has only 'Technology Coordinator' and 'EMIS Coordinator/Transportation' (excluded)."
+  },
+  {
+   "id": "3904451",
+   "name": "North College Hill City",
+   "status": "none_listed",
+   "pages": [
+    "http://www.northcollegehill.org/"
+   ],
+   "people": [],
+   "note": "Web field is the City of North College Hill government site, not the school district; it does not link to the district site. Needs a corrected URL."
+  }
+ ]
+}

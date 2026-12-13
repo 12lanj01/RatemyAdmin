@@ -15,7 +15,7 @@ ADMINS, OUT = sys.argv[1], Path(sys.argv[2])
 OUT.mkdir(parents=True, exist_ok=True)
 SRC = Path(__file__).resolve().parent / "sources"
 ROLE = {"superintendent": 0, "central_office": 1, "principal": 2, "assistant_principal": 3, "supervisor": 4}
-SOURCE = {"state": 0, "scrape": 1, "county": 2}
+SOURCE = {"state": 0, "scrape": 1, "county": 2, "agent": 1}
 CLOSED = {"Closed", "Inactive", "Future"}
 
 us = json.load(open(SRC / "us.json"))

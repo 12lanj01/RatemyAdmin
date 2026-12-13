@@ -44,7 +44,8 @@ ROLE_LABELS = {
 
 # Supervisors of non-teaching staff aren't school leaders (owner's rule)
 _NONTEACH = (r"food services?|(school )?safety( officer)?|enrollment( specialist)?|student|lunch|recess|playground|"
-             r"family (and |& )?(student |community )?engagement|warehouse|print shop|mail")
+             r"family (and |& )?(student |community )?engagement|warehouse|print shop|mail|custodi\w*|maintenance|"
+             r"buildings?( and | & )grounds|grounds|facilities|transportation|cafeteria|(child )?nutrition|security|payroll|purchasing")
 # only the phrase itself is removed ("Food Services Supervisor", "Supervisor, Food Services"); the rest of the title still counts
 SUP_EXCLUDE = re.compile(r"\b(" + _NONTEACH + r")\s+supervisor\b|\bsupervisor\s*(of|for|,|-|–)\s*(the\s+)?(" + _NONTEACH.replace("|student|", "|") + r")\b", re.I)
 _SUP_RX = dict(_COMPILED)["supervisor"]

@@ -1,0 +1,1077 @@
+{
+ "state": "NJ",
+ "districts": [
+  {
+   "id": "3409090",
+   "name": "Lower Cape May Regional School District",
+   "status": "unreachable",
+   "pages": [
+    "http://www.lcmrschools.com",
+    "https://www.lcmrschools.com/"
+   ],
+   "people": [],
+   "note": "robots.txt could not be read (site did not answer); page not fetched on http or https."
+  },
+  {
+   "id": "3412810",
+   "name": "Pemberton Township School District",
+   "status": "found",
+   "pages": [
+    "http://www.pemberton.k12.nj.us",
+    "https://www.pemberton.k12.nj.us/departments/curriculum/welcome-to-the-curriculum-department/curriculum-staff",
+    "https://www.pemberton.k12.nj.us/departments/special-services/special-services-staff",
+    "https://www.pemberton.k12.nj.us/departments/counseling-services/counseling-staff"
+   ],
+   "people": [
+    {
+     "name": "Ida Smith",
+     "title": "Chief Academic Officer",
+     "where": "district",
+     "source": "https://www.pemberton.k12.nj.us/departments/curriculum/welcome-to-the-curriculum-department/curriculum-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Lauren O'Donnell",
+     "title": "Supervisor, Health & Physical Education/Athletics, K-12",
+     "where": "district",
+     "source": "https://www.pemberton.k12.nj.us/departments/curriculum/welcome-to-the-curriculum-department/curriculum-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Dan Nale",
+     "title": "Supervisor, Math/Science/Technology K-5",
+     "where": "district",
+     "source": "https://www.pemberton.k12.nj.us/departments/curriculum/welcome-to-the-curriculum-department/curriculum-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Deana Chiarella",
+     "title": "Supervisor, Math/Science/Technology 6-12",
+     "where": "district",
+     "source": "https://www.pemberton.k12.nj.us/departments/curriculum/welcome-to-the-curriculum-department/curriculum-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Maureen DiBella",
+     "title": "Supervisor of Humanities K-5",
+     "where": "district",
+     "source": "https://www.pemberton.k12.nj.us/departments/curriculum/welcome-to-the-curriculum-department/curriculum-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Marie Germano",
+     "title": "Supervisor of Humanities 6-12",
+     "where": "district",
+     "source": "https://www.pemberton.k12.nj.us/departments/curriculum/welcome-to-the-curriculum-department/curriculum-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Christine Hale",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.pemberton.k12.nj.us/departments/special-services/special-services-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Gina Crescenzi",
+     "title": "Supervisor of Child Study Teams and Related Services",
+     "where": "district",
+     "source": "https://www.pemberton.k12.nj.us/departments/special-services/special-services-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Kimberly Brucale",
+     "title": "Supervisor of Secondary Programs",
+     "where": "district",
+     "source": "https://www.pemberton.k12.nj.us/departments/special-services/special-services-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily O'Brien",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "https://www.pemberton.k12.nj.us/departments/special-services/special-services-staff",
+     "confidence": "medium"
+    },
+    {
+     "name": "Kimberly Ferlauto",
+     "title": "Director of Counseling & Health Services",
+     "where": "district",
+     "source": "https://www.pemberton.k12.nj.us/departments/counseling-services/counseling-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": "Curriculum Staff and Special Services Staff pages list supervisors by name. Emily O'Brien's title appears in a Location column, so medium."
+  },
+  {
+   "id": "3403510",
+   "name": "Corbin City School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "No website on file (web = http://n/a); nothing fetched."
+  },
+  {
+   "id": "3400730",
+   "name": "Newark Educators Community Charter School",
+   "status": "found",
+   "pages": [
+    "http://www.newarkeducators.org",
+    "https://newarkeducators.org/faculty-staff/"
+   ],
+   "people": [
+    {
+     "name": "Steve Sandor",
+     "title": "Director of Curriculum & Instruction / Student Affairs",
+     "where": "district",
+     "source": "https://newarkeducators.org/faculty-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": "Charter school; Faculty and Staff page lists one instructional director."
+  },
+  {
+   "id": "3411370",
+   "name": "Newfield Boro School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "No website on file (web = http://n/a); nothing fetched."
+  },
+  {
+   "id": "3405670",
+   "name": "Frelinghuysen Township School District",
+   "status": "unreachable",
+   "pages": [
+    "http://WWW.FRELINGHUYSENSCHOOL.ORG",
+    "https://www.frelinghuysenschool.org/"
+   ],
+   "people": [],
+   "note": "Homepage returned empty content on http and https (likely script-rendered); no links to follow."
+  },
+  {
+   "id": "3405250",
+   "name": "Florham Park School District",
+   "status": "found",
+   "pages": [
+    "http://www.fpks.org",
+    "https://www.fpks.org/departments/curriculum",
+    "https://www.fpks.org/departments/special_services/team",
+    "https://www.fpks.org/contacts"
+   ],
+   "people": [
+    {
+     "name": "Brian Silkensen",
+     "title": "Supervisor of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.fpks.org/contacts",
+     "confidence": "high"
+    },
+    {
+     "name": "Monika Mehta",
+     "title": "Supervisor of English Language Arts",
+     "where": "district",
+     "source": "https://www.fpks.org/contacts",
+     "confidence": "high"
+    },
+    {
+     "name": "Alyssa Bellafonte",
+     "title": "Supervisor of Mathematics",
+     "where": "district",
+     "source": "https://www.fpks.org/contacts",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Picciano",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.fpks.org/departments/special_services/team",
+     "confidence": "high"
+    }
+   ],
+   "note": "Contacts page lists the supervisors under the Ridgedale Middle location; titles are district-wide. Contacts page is the best source."
+  },
+  {
+   "id": "3406570",
+   "name": "Hammonton School District",
+   "status": "blocked",
+   "pages": [
+    "http://www.hammontonps.org"
+   ],
+   "people": [],
+   "note": "robots.txt disallows automated fetching."
+  },
+  {
+   "id": "3407290",
+   "name": "Hillside Public School District",
+   "status": "blocked",
+   "pages": [
+    "http://hillsidepsnj.sites.thrillshare.com/"
+   ],
+   "people": [],
+   "note": "robots.txt disallows automated fetching."
+  },
+  {
+   "id": "3415570",
+   "name": "Spring Lake Borough",
+   "status": "found",
+   "pages": [
+    "http://www.slboe.org",
+    "https://www.slboe.org/staff",
+    "https://www.slboe.org/staff?page_no=2",
+    "https://www.slboe.org/staff?page_no=3"
+   ],
+   "people": [
+    {
+     "name": "Kristen Sweeny",
+     "title": "Assistant Principal/Supervisor of Student Services , C&I",
+     "where": "district",
+     "source": "https://www.slboe.org/staff?page_no=3",
+     "confidence": "high"
+    }
+   ],
+   "note": "One-school district; only source is the paged staff directory. Combined assistant principal/supervisor title."
+  },
+  {
+   "id": "3409540",
+   "name": "Mansfield Township Elementary School District",
+   "status": "found",
+   "pages": [
+    "http://www.mansfieldtsd.org",
+    "https://www.mansfieldtsd.org/our-district/home",
+    "https://www.mansfieldtsd.org/departments/special-education",
+    "https://www.mansfieldtsd.org/departments/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Patti-Jo Raiello",
+     "title": "CST Coordinator/School Psychologist",
+     "where": "district",
+     "source": "https://www.mansfieldtsd.org/departments/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": "Superintendent also holds the title Director of Special Services (Diana Mai); left out as a superintendent."
+  },
+  {
+   "id": "3404740",
+   "name": "Englewood Public School District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.epsd.org",
+    "https://www.epsd.org/page/bilingual-esl-world-languages",
+    "https://www.epsd.org/o/epsd/page/gifted-talented-programming"
+   ],
+   "people": [],
+   "note": "Homepage has no administration, departments or staff directory links; linked program pages name no staff."
+  },
+  {
+   "id": "3417460",
+   "name": "West Essex Regional School District",
+   "status": "found",
+   "pages": [
+    "http://www.westex.org",
+    "https://www.westex.org/about/our-leadership-team",
+    "https://www.westex.org/academics/academic-departments",
+    "https://www.westex.org/students/guidance",
+    "https://www.westex.org/students/special-services"
+   ],
+   "people": [
+    {
+     "name": "Gregory Aschoff",
+     "title": "Supervisor of Business & Mathematics",
+     "where": "district",
+     "source": "https://www.westex.org/about/our-leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Dougherty-Drago",
+     "title": "Supervisor of Social Studies & World Languages",
+     "where": "district",
+     "source": "https://www.westex.org/about/our-leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Syrena LoRe",
+     "title": "Supervisor (English, Reading, & Libraries Department)",
+     "where": "district",
+     "source": "https://www.westex.org/academics/academic-departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Swanick",
+     "title": "Supervisor (Fine, Practical, & Performing Arts Department); Interim Supervisor (Science & Environmental Safety Department)",
+     "where": "district",
+     "source": "https://www.westex.org/academics/academic-departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Timothy Walsh",
+     "title": "Supervisor (Health & Physical Education Department)",
+     "where": "district",
+     "source": "https://www.westex.org/academics/academic-departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth McQuaid",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.westex.org/students/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": "Academic Departments page lists a supervisor per department (department name in parentheses). Laura Dougherty-Drago appears as 'Laura Drago' on that page. Leadership page shows only 6 of 17 members, and the guidance page shows 3 of 14 staff, so the guidance director was not seen."
+  },
+  {
+   "id": "3408500",
+   "name": "Lenape Valley Regional High School District",
+   "status": "found",
+   "pages": [
+    "http://www.lvhs.org",
+    "https://www.lvhs.org/staff",
+    "https://www.lvhs.org/o/lenape-valley-hs/page/home-guidance"
+   ],
+   "people": [
+    {
+     "name": "Deirdre Mastandrea",
+     "title": "Child Study Team Supervisor",
+     "where": "district",
+     "source": "https://www.lvhs.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Robert Cline",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.lvhs.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": "Staff directory has 6 pages; only page 1 read."
+  },
+  {
+   "id": "3415120",
+   "name": "South Amboy School District",
+   "status": "found",
+   "pages": [
+    "http://www.sapublicschools.com",
+    "https://www.sapublicschools.com/departments/curriculum-instruction",
+    "https://www.sapublicschools.com/departments/special-services",
+    "https://www.sapublicschools.com/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Meryl Gill",
+     "title": "Interim Director of Special Services",
+     "where": "district",
+     "source": "https://www.sapublicschools.com/departments/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Brittney Torribio",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "https://www.sapublicschools.com/departments/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Thomas Bikowski",
+     "title": "Supervisor",
+     "where": "South Amboy Middle-High",
+     "source": "https://www.sapublicschools.com/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": "Staff directory is paged (only first page of each school seen)."
+  },
+  {
+   "id": "3403330",
+   "name": "Clinton-Glen Gardner School District",
+   "status": "unreachable",
+   "pages": [
+    "http://cpsnj.org"
+   ],
+   "people": [],
+   "note": "robots.txt could not be read; page not fetched."
+  },
+  {
+   "id": "3400765",
+   "name": "Paterson Arts and Science Charter School",
+   "status": "found",
+   "pages": [
+    "http://ilearnschools.org/paterson-arts-science-charter-school/"
+   ],
+   "people": [
+    {
+     "name": "Ms. Wilkins",
+     "title": "Assistant Director of Academics",
+     "where": "Primary (k-2)",
+     "source": "http://ilearnschools.org/paterson-arts-science-charter-school/",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ms. Quintavella",
+     "title": "Assistant Director of Academics",
+     "where": "Elementary (3-5)",
+     "source": "http://ilearnschools.org/paterson-arts-science-charter-school/",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ms. McElhinney",
+     "title": "Assistant Director of Academics",
+     "where": "Middle (6-8)",
+     "source": "http://ilearnschools.org/paterson-arts-science-charter-school/",
+     "confidence": "medium"
+    },
+    {
+     "name": "Mr. Kapit",
+     "title": "Assistant Director of Academics",
+     "where": "High (9-12)",
+     "source": "http://ilearnschools.org/paterson-arts-science-charter-school/",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ms. Parisi",
+     "title": "Assistant Director of Academics",
+     "where": "Silk City primary (K-5)",
+     "source": "http://ilearnschools.org/paterson-arts-science-charter-school/",
+     "confidence": "medium"
+    }
+   ],
+   "note": "Team section gives surnames only (copied as shown), hence medium. 'School Director' (principal-equivalent) left out. No special education page linked."
+  },
+  {
+   "id": "3411220",
+   "name": "New Brunswick School District",
+   "status": "found",
+   "pages": [
+    "http://www.nbpschools.net/",
+    "https://www.nbpschools.net/curriculum/department-of-curriculum-instruction/ci-administrators",
+    "https://www.nbpschools.net/departments/student-support-services/welcome",
+    "https://www.nbpschools.net/curriculum/bilingualesl-education/home",
+    "https://www.nbpschools.net/departments/athletics-department/welcome"
+   ],
+   "people": [
+    {
+     "name": "Dr. Andrea Fonteñez",
+     "title": "Director of Bilingual/ESL Education",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/bilingualesl-education/home",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Vanessa Ming",
+     "title": "Director of School Counseling (K-12)",
+     "where": "district",
+     "source": "https://www.nbpschools.net/departments/student-support-services/welcome",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Parisi",
+     "title": "Director (Early Childhood Education)",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/department-of-curriculum-instruction/ci-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Nadine Sanchez",
+     "title": "Director (Curriculum & Instruction)",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/department-of-curriculum-instruction/ci-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jessica Irwin",
+     "title": "Director (Curriculum & Instruction)",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/department-of-curriculum-instruction/ci-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Vanessa Pellington",
+     "title": "Director (Assessments, Planning & Program Evaluation)",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/department-of-curriculum-instruction/ci-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Shawn Stokes",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.nbpschools.net/departments/student-support-services/welcome",
+     "confidence": "high"
+    },
+    {
+     "name": "Patricia Caballero",
+     "title": "CST Supervisor of Student Support Services",
+     "where": "district",
+     "source": "https://www.nbpschools.net/departments/student-support-services/welcome",
+     "confidence": "high"
+    },
+    {
+     "name": "Ridhima Bajaj",
+     "title": "Supervisor of Student Support Services",
+     "where": "district",
+     "source": "https://www.nbpschools.net/departments/student-support-services/welcome",
+     "confidence": "high"
+    },
+    {
+     "name": "Shwetha Shetty",
+     "title": "Supervisor of Student Support Services",
+     "where": "district",
+     "source": "https://www.nbpschools.net/departments/student-support-services/welcome",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie D'Ambrosia",
+     "title": "Supervisor (Physical Education, Health & Wellness)",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/department-of-curriculum-instruction/ci-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Darla Diaz",
+     "title": "Supervisor (Fine, Visual & Performing Arts)",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/department-of-curriculum-instruction/ci-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Evelina Hadley",
+     "title": "Supervisor of Bilingual Education",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/bilingualesl-education/home",
+     "confidence": "high"
+    },
+    {
+     "name": "Marisa Santos",
+     "title": "Supervisor of ESL/World Language Education",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/bilingualesl-education/home",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth DeSantis",
+     "title": "Supervisor (Mathematics)",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/department-of-curriculum-instruction/ci-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Kydonieus",
+     "title": "Supervisor (Mathematics)",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/department-of-curriculum-instruction/ci-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Brianne Giuliani",
+     "title": "Supervisor (Humanities)",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/department-of-curriculum-instruction/ci-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Darlene Taylor",
+     "title": "Supervisor (Humanities)",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/department-of-curriculum-instruction/ci-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth Nunez",
+     "title": "Supervisor (Science)",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/department-of-curriculum-instruction/ci-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael R. Pekosz",
+     "title": "Supervisor (Science)",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/department-of-curriculum-instruction/ci-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Gregory Pardo",
+     "title": "Supervisor (Instructional Technology)",
+     "where": "district",
+     "source": "https://www.nbpschools.net/curriculum/department-of-curriculum-instruction/ci-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Garret Conger",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.nbpschools.net/departments/athletics-department/welcome",
+     "confidence": "high"
+    }
+   ],
+   "note": "C&I Administrators page lists all directors and supervisors under DIRECTORS/SUPERVISORS headings with their area (shown here in parentheses). Department pages give fuller titles where used."
+  },
+  {
+   "id": "3417040",
+   "name": "Washington Township School District",
+   "status": "unreachable",
+   "pages": [
+    "http://www.wtgreenbank.k12.nj.us"
+   ],
+   "people": [],
+   "note": "robots.txt could not be read; page not fetched."
+  },
+  {
+   "id": "3400770",
+   "name": "Trenton STEM-to-Civics Charter School",
+   "status": "unreachable",
+   "pages": [
+    "http://www.stemcivics.org"
+   ],
+   "people": [],
+   "note": "Homepage returned only a meta tag (empty/script-rendered); no links to follow."
+  },
+  {
+   "id": "3402250",
+   "name": "Bridgeton City School District",
+   "status": "found",
+   "pages": [
+    "http://www.Bridgeton.k12.nj.us",
+    "https://www.bridgeton.k12.nj.us/our_district/administration",
+    "https://www.bridgeton.k12.nj.us/departments/special_education/staff",
+    "https://www.bridgeton.k12.nj.us/departments/curriculum",
+    "https://www.bridgeton.k12.nj.us/how_are_we_doing_/district_directory"
+   ],
+   "people": [
+    {
+     "name": "Dr. Christopher M. Tavani",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "http://www.Bridgeton.k12.nj.us",
+     "confidence": "high"
+    }
+   ],
+   "note": "Administrators page shows names only with an office link (Curriculum: Tara Allen-Butler, Barbara Wilchensky, Chanel Wilson, Amanda Thistle-Natalie; Bilingual Education: Elmer Arrega) but no titles, so they were left out. Special Education staff page has names without titles."
+  },
+  {
+   "id": "3407950",
+   "name": "Keyport School District",
+   "status": "found",
+   "pages": [
+    "http://www.kpsdschools.org",
+    "https://www.kpsdschools.org/page/curriculum-instruction",
+    "https://www.kpsdschools.org/page/special-services",
+    "https://www.kpsdschools.org/staff",
+    "https://www.kpsdschools.org/staff?page_no=2",
+    "https://www.kpsdschools.org/staff?page_no=3"
+   ],
+   "people": [
+    {
+     "name": "Alyssa Buttacavole",
+     "title": "Supervisor of Early Childhood Education",
+     "where": "district",
+     "source": "https://www.kpsdschools.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Gross",
+     "title": "Supervisor of Mathematics / Athletic Director",
+     "where": "district",
+     "source": "https://www.kpsdschools.org/staff?page_no=2",
+     "confidence": "high"
+    }
+   ],
+   "note": "Department pages name nobody; staff directory has 7 alphabetical pages, only 1-3 (to 'Linderoth') read. Directory mentions a Director of Curriculum and Instruction and a Director of Special Services & CST (via secretary titles) whose names were not reached."
+  },
+  {
+   "id": "3400751",
+   "name": "Great Oaks Legacy Charter School",
+   "status": "none_listed",
+   "pages": [
+    "http://www.greatoakslegacy.org",
+    "https://www.greatoakslegacy.org/about/leadership"
+   ],
+   "people": [],
+   "note": "Leadership page lists only executive network roles (Executive Director, Chief Schools Officer, Chief Strategy/People/Operating Officers)."
+  },
+  {
+   "id": "3402610",
+   "name": "Califon Borough School District",
+   "status": "found",
+   "pages": [
+    "http://www.califonschool.org",
+    "https://www.califonschool.org/childstudyteam"
+   ],
+   "people": [
+    {
+     "name": "Dr. Ruthann Champagne",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.califonschool.org/childstudyteam",
+     "confidence": "high"
+    }
+   ],
+   "note": "One-school district; CST page names the supervisor."
+  },
+  {
+   "id": "3407890",
+   "name": "Kearny",
+   "status": "none_listed",
+   "pages": [
+    "http://kearnyschools.com",
+    "https://www.kearnyschools.com/page/curriculum-and-instruction",
+    "https://www.kearnyschools.com/page/special-services",
+    "https://www.kearnyschools.com/page/central-office"
+   ],
+   "people": [],
+   "note": "C&I, Special Services and Central Office pages came back with no staff names (Central Office Staff heading is empty; staff likely loaded by script). No staff directory link on homepage."
+  },
+  {
+   "id": "3413890",
+   "name": "River Edge School District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.riveredgeschools.org",
+    "https://www.riveredgeschools.org/page/board-of-education"
+   ],
+   "people": [],
+   "note": "Homepage has no administration, department or staff directory links (script-heavy Apptegy site); board page names only board members and two untitled administration contacts."
+  },
+  {
+   "id": "3413050",
+   "name": "Piscataway Township School District",
+   "status": "found",
+   "pages": [
+    "http://www.piscatawayschools.org",
+    "https://www.piscatawayschools.org/114524_2",
+    "https://www.piscatawayschools.org/79040_3",
+    "https://www.piscatawayschools.org/27177_1"
+   ],
+   "people": [
+    {
+     "name": "Theresa Edmondson",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/114524_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Kimberly Georgeian",
+     "title": "Director of Community Programs & Early Childhood",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/114524_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Janine Albanese",
+     "title": "Supervisor of Grades PreK-8 Literacy and Social Studies",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/114524_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Noel Aprile",
+     "title": "Supervisor of Special Projects",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/114524_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jeffrey Celebre",
+     "title": "Supervisor of K-8 Science & Engineering",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/114524_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Laura Heimlich",
+     "title": "Supervisor of K-8 Counseling & Behaviorists, and K-12 Health Services",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/114524_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Dayton",
+     "title": "Supervisor of Grades PreK-5 Mathematics",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/114524_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Robert Harmer",
+     "title": "Supervisor of Physical Education (9-12) / Athletic Director",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/114524_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Christopher Irovando",
+     "title": "Supervisor of Instructional Technology Grades PreK-12",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/114524_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Julia Myatt",
+     "title": "Supervisor of Physical Education (K-8) / Assistant Athletic Director",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/114524_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Evelyn Okparaeke",
+     "title": "Supervisor of World Languages/ESL K-12",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/114524_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Kimberly Spruill",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/114524_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebekah Sterlacci",
+     "title": "Supervisor of Visual and Performing Arts",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/114524_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Voigt",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/114524_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Frank Wrublevski",
+     "title": "Supervisor of Grades 6-12 Mathematics",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/114524_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Chilakos",
+     "title": "Supervisor of College, Career & Personal Guidance",
+     "where": "district",
+     "source": "https://www.piscatawayschools.org/79040_3",
+     "confidence": "high"
+    }
+   ],
+   "note": "District Administration page lists all supervisors under 'District Management Staff'. Pupil Services page adds the guidance supervisor and shows Noel Aprile as 'Special Education Supervisor'. Director of DEI (Dr. C. Alex Gray) left out as non-instructional."
+  },
+  {
+   "id": "3413750",
+   "name": "Red Bank Regional School District",
+   "status": "found",
+   "pages": [
+    "http://www.rbrhs.org",
+    "https://www.rbrhs.org/our-district/chain-of-communication",
+    "https://www.rbrhs.org/student-services/special-services2/special-services",
+    "https://www.rbrhs.org/academics/departments/english",
+    "https://www.rbrhs.org/academics/departments/mathematics",
+    "https://www.rbrhs.org/athletics-activities/about-athletics"
+   ],
+   "people": [
+    {
+     "name": "Ms. Jessica Verdiglione",
+     "title": "Director of Curriculum, Data, Testing and Professional Development",
+     "where": "district",
+     "source": "https://www.rbrhs.org/our-district/chain-of-communication",
+     "confidence": "high"
+    },
+    {
+     "name": "Michele Blanco",
+     "title": "Director of School Counseling - 504 Officer",
+     "where": "district",
+     "source": "https://www.rbrhs.org/student-services/special-services2/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Sharlene Pinto",
+     "title": "Supervisor",
+     "where": "district",
+     "source": "https://www.rbrhs.org/student-services/special-services2/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Thomas McDonough",
+     "title": "Supervisor",
+     "where": "district",
+     "source": "https://www.rbrhs.org/academics/departments/english",
+     "confidence": "high"
+    },
+    {
+     "name": "Phil Greene",
+     "title": "Supervisor",
+     "where": "district",
+     "source": "https://www.rbrhs.org/academics/departments/mathematics",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Whitney Ooms",
+     "title": "Assistant Principal, Class of 2028 and 2030 and Supervisor of World Language",
+     "where": "district",
+     "source": "https://www.rbrhs.org/our-district/chain-of-communication",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Dan Apice",
+     "title": "Assistant Principal, Class of 2027 and 2029 and Supervisor of Phys Ed.",
+     "where": "district",
+     "source": "https://www.rbrhs.org/our-district/chain-of-communication",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Stoia",
+     "title": "Athletic Director:",
+     "where": "district",
+     "source": "https://www.rbrhs.org/athletics-activities/about-athletics",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Lisa Boyle",
+     "title": "Family and Consumer Science, Academy of Finance, Visual & Performing Arts",
+     "where": "district",
+     "source": "https://www.rbrhs.org/our-district/chain-of-communication",
+     "confidence": "medium"
+    }
+   ],
+   "note": "Chain of Communication page gives area of responsibility rather than titles; department pages confirm 'Supervisor' for McDonough (English; 'Mr. Tom McDonough' on chain page: ELL, English, Social Studies), Greene (Math; STEM and academies on chain page) and Pinto (Special Services). Lisa Boyle is listed for her areas only, so medium. Chain page spells 'Michelle Blanco'."
+  },
+  {
+   "id": "3409870",
+   "name": "Medford Township School District",
+   "status": "found",
+   "pages": [
+    "http://www.medford.k12.nj.us",
+    "https://www.medford.k12.nj.us/apps/pages/index.jsp?uREC_ID=1759643&type=d&pREC_ID=1941006",
+    "https://www.medford.k12.nj.us/apps/pages/index.jsp?uREC_ID=1754390&type=d",
+    "https://www.medford.k12.nj.us/apps/pages/index.jsp?uREC_ID=1754389&type=d&pREC_ID=1879896",
+    "https://www.medford.k12.nj.us/apps/pages/index.jsp?uREC_ID=1754390&type=d&pREC_ID=1947483"
+   ],
+   "people": [
+    {
+     "name": "Helen Saul",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.medford.k12.nj.us/apps/pages/index.jsp?uREC_ID=1759643&type=d&pREC_ID=1941006",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Espenberg",
+     "title": "Director of Educational Support Services",
+     "where": "district",
+     "source": "https://www.medford.k12.nj.us/apps/pages/index.jsp?uREC_ID=1759643&type=d&pREC_ID=1941006",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Celli",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.medford.k12.nj.us/apps/pages/index.jsp?uREC_ID=1759643&type=d&pREC_ID=1941006",
+     "confidence": "high"
+    },
+    {
+     "name": "Christy Green",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.medford.k12.nj.us/apps/pages/index.jsp?uREC_ID=1759643&type=d&pREC_ID=1941006",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Little",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.medford.k12.nj.us/apps/pages/index.jsp?uREC_ID=1759643&type=d&pREC_ID=1941006",
+     "confidence": "high"
+    }
+   ],
+   "note": "Administration page lists directors and supervisors. Our record has John Gallagher as 'Supervisor of Instruction', but the page lists him as 'Director of Facilities & Safety' (non-instructional, left out). Subject areas (Literacy/STEM) are not shown on the page."
+  },
+  {
+   "id": "3480370",
+   "name": "Henry Hudson Regional School District",
+   "status": "unreachable",
+   "pages": [
+    "http://www.henryhudsonreg.k12.nj.us"
+   ],
+   "people": [],
+   "note": "Site returned a client error; nothing retrieved."
+  },
+  {
+   "id": "3410230",
+   "name": "Millstone Township School District",
+   "status": "found",
+   "pages": [
+    "http://www.millstone.k12.nj.us",
+    "https://www.millstone.k12.nj.us/departments/administrative-offices",
+    "https://www.millstone.k12.nj.us/departments/curriculum",
+    "https://www.millstone.k12.nj.us/departments/special-services"
+   ],
+   "people": [
+    {
+     "name": "Dr. Paul Baker",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.millstone.k12.nj.us/departments/administrative-offices",
+     "confidence": "high"
+    },
+    {
+     "name": "Laurie Hall",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.millstone.k12.nj.us/departments/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": "Administrative Offices and Special Services pages list directors; no subject supervisors shown."
+  },
+  {
+   "id": "3405400",
+   "name": "Franklin Borough School District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.fboe.org",
+    "https://fboe.org/cst/",
+    "https://fboe.org/curriculum/",
+    "https://fboe.org/guidance-department-scholarships/"
+   ],
+   "people": [],
+   "note": "One-school district; CST page lists only CST members (LDTC, social worker, psychologist, secretary); no supervisor or director named."
+  },
+  {
+   "id": "3407350",
+   "name": "Hoboken Public School District",
+   "status": "found",
+   "pages": [
+    "http://www.hoboken.k12.nj.us",
+    "https://www.hoboken.k12.nj.us/central_office/office_of_curriculum",
+    "https://www.hoboken.k12.nj.us/cms/one.aspx?portalId=2822372&pageId=3658066",
+    "https://www.hoboken.k12.nj.us/central_office/student_advocacy_office",
+    "https://www.hoboken.k12.nj.us/central_office/office_of_the_superintendent"
+   ],
+   "people": [
+    {
+     "name": "Mr. Damien Arnone",
+     "title": "Director of District Operations, Guidance, Support Services and Data Management",
+     "where": "district",
+     "source": "https://www.hoboken.k12.nj.us/central_office/office_of_the_superintendent",
+     "confidence": "medium"
+    }
+   ],
+   "note": "Curriculum, Special Education and Student Advocacy pages name no staff. Only director found mixes operations with guidance/support services, so medium."
+  },
+  {
+   "id": "3407170",
+   "name": "Highland Park Boro School District",
+   "status": "none_listed",
+   "pages": [
+    "http://WWW.HPSCHOOLS.NET"
+   ],
+   "people": [],
+   "note": "Homepage loads but exposes no administration, department or directory links (only board/calendar/school links, without readable URLs); nothing to follow."
+  }
+ ]
+}

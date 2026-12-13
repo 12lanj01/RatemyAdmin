@@ -480,7 +480,8 @@ def cmd_export(a):
         else:
             # re-check with the current filters so old crawls benefit from fixes
             name, title = fix_split_name(name, clean_title(title))
-            role = classify(title)
+            # people an agent read off a district page keep their stored role when the title rules don't know it
+            role = classify(title) or (role if source == "agent" else None)
         if not role or (source != "state" and (not looks_like_name(name) or NOT_PERSON_WEB.search(name))) or NOT_PERSON.search(name) \
                 or re.sub(r"\W+", "", name.lower()) == re.sub(r"\W+", "", (oname or "").lower()):
             dropped += 1
