@@ -19,7 +19,10 @@ let sa = null;
 if (!EMU) {
   const raw = process.env.FIREBASE_SA_JSON || (process.env.FIREBASE_SA_FILE && fs.readFileSync(process.env.FIREBASE_SA_FILE, "utf8"));
   if (!raw) die("No credentials: set FIREBASE_SA_JSON or FIREBASE_SA_FILE.");
-  sa = JSON.parse(raw);
+  // tolerate the key pasted with surrounding quotes or with real line breaks inside it
+  const t = raw.trim().replace(/^'([\s\S]*)'$/, "$1");
+  try { sa = JSON.parse(t); } catch { try { sa = JSON.parse(t.replace(/\r?\n/g, "\\n")); } catch { die("FIREBASE_SA_JSON isn't valid JSON."); } }
+  if (sa.private_key) sa.private_key = sa.private_key.replace(/\\n/g, "\n");
 }
 const PROJECT = process.env.FIRESTORE_PROJECT || sa?.project_id;
 const BASE = `${EMU ? `http://${EMU}` : "https://firestore.googleapis.com"}/v1/projects/${PROJECT}/databases/(default)/documents`;
