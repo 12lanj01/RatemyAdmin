@@ -1,0 +1,36 @@
+name: supervisors-ai
+# Reads district leadership pages in a real browser and asks Claude to copy out supervisors
+# (agent_extract.py). Run it by hand: pick states and how many districts. Needs the repository
+# secret ANTHROPIC_API_KEY. High-confidence people go straight into the data; the rest land in
+# out/agent_review.csv for a look. Each district is marked as read, so the next run moves on.
+on:
+  workflow_dispatch:
+    inputs:
+      states: {description: "States, e.g. TX or NJ,OH", required: true, default: "TX"}
+      limit: {description: "How many districts to read this run", default: "100"}
+      model: {description: "Claude model", default: "claude-haiku-5-5"}
+concurrency: {group: crawl, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      - name: read district pages
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python agent_extract.py --states "${{ inputs.states }}" --limit "${{ inputs.limit }}" --model "${{ inputs.model }}" --max-minutes 300
+      - name: rebuild the site data
+        if: ${{ !cancelled() }}
+        run: python rma.py export --out out && python build_site_data.py out/admins.json site/data && python build_search.py
+      - name: save
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "rma-bot" && git config user.email "rma-bot@users.noreply.github.com"
+          git add sources/agent out/agent_review.csv 2>/dev/null || true
+          bash save_results.sh "Supervisors read by AI: ${{ inputs.states }} (${{ inputs.limit }} districts)"
