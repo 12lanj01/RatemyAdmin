@@ -1,0 +1,83 @@
+"""Browser probe for South Carolina and Idaho principal directories.
+Opens each page in a real browser, waits out bot checks, lists links/controls/iframes, records the
+JSON/CSV/Excel requests the page makes behind the scenes, saves a screenshot and the rendered HTML.
+
+  python states/probe10.py
+"""
+import json, re
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+OUT = Path("probe"); OUT.mkdir(exist_ok=True)
+UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+      "Chrome/124.0 Safari/537.36 RateMyAdminBot/0.1 (+https://github.com/12lanj01/RatemyAdmin)")
+PAGES = {
+    "SC": ["https://ed.sc.gov/districts-schools/schools/school-directory/",
+           "https://ed.sc.gov/data/other/school-directory/",
+           "https://ed.sc.gov/districts-schools/school-districts/district-superintendents/"],
+    "ID": ["https://www.sde.idaho.gov/school-and-educators/",
+           "https://www.sde.idaho.gov/",
+           "https://www.sde.idaho.gov/finance/",
+           "https://idahoschools.org/"],
+}
+DATA_RX = re.compile(r"json|csv|excel|spreadsheet|octet-stream|api|ajax|directory|search", re.I)
+WORD_RX = re.compile(r"principal|director|school|superintend|download|export|excel|csv|xlsx|search|educat", re.I)
+
+
+def probe(page, st, url, n):
+    seen = []
+
+    def on_resp(r):
+        ct = r.headers.get("content-type", "")
+        if r.request.resource_type in ("xhr", "fetch", "document") or DATA_RX.search(ct):
+            if not re.search(r"\.(css|js|png|jpg|svg|woff2?|gif)(\?|$)", r.url) and "google" not in r.url:
+                seen.append((r.status, ct[:50], r.request.method, r.url[:300]))
+    page.on("response", on_resp)
+    print(f"\n===== {st} {url}")
+    try:
+        page.goto(url, timeout=90000, wait_until="domcontentloaded")
+        for _ in range(6):                                   # wait out "One moment, please..." style checks
+            page.wait_for_timeout(5000)
+            if "moment" not in (page.title() or "").lower():
+                break
+        try:
+            page.wait_for_load_state("networkidle", timeout=30000)
+        except Exception:
+            pass
+    except Exception as e:
+        print("  error:", type(e).__name__, str(e)[:300])
+    print("  title:", page.title()[:150], "| final", page.url)
+    page.screenshot(path=str(OUT / f"{st}-{n}.png"), full_page=True)
+    (OUT / f"{st}-{n}.html").write_text(page.content())
+    info = page.evaluate("""() => ({
+      links: [...document.querySelectorAll('a[href]')].map(a => [(a.innerText||'').trim().replace(/\\s+/g,' ').slice(0,80), a.href]),
+      frames: [...document.querySelectorAll('iframe')].map(f => f.src),
+      controls: [...document.querySelectorAll('input,select,button')].filter(e => e.offsetParent !== null).slice(0,60)
+        .map(e => [e.tagName, e.type||'', e.name||'', e.id||'', (e.innerText||e.value||e.placeholder||'').trim().slice(0,50),
+                   e.tagName==='SELECT' ? [...e.options].slice(0,6).map(o=>o.text) : '']),
+      tables: [...document.querySelectorAll('table')].map(t => [t.rows.length, (t.rows[0]?.innerText||'').slice(0,200),
+                                                                (t.rows[1]?.innerText||'').slice(0,200)])
+    })""")
+    for t, h in info["links"]:
+        if WORD_RX.search(t) or re.search(r"\.(xlsx?|csv|pdf)(\?|$)|download|export", h, re.I):
+            print(f"  link: {t!r} -> {h}")
+    for f in info["frames"]:
+        print("  iframe:", f)
+    for c in info["controls"]:
+        print("  control:", " | ".join(map(str, c)))
+    for t in info["tables"]:
+        print("  table:", json.dumps(t)[:500])
+    for s in seen:
+        print("  request:", *s)
+    page.remove_listener("response", on_resp)
+
+
+with sync_playwright() as pw:
+    br = pw.chromium.launch()
+    ctx = br.new_context(user_agent=UA, viewport={"width": 1280, "height": 900})
+    for st, urls in PAGES.items():
+        for n, url in enumerate(urls):
+            page = ctx.new_page()
+            probe(page, st, url, n)
+            page.close()
+    br.close()
