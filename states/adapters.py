@@ -379,14 +379,20 @@ def ga(ids):
     data = get(GA_CSV).content
     rows = table(data, find="Principal Name")
     print(f"  GA: {len(rows)} rows, columns {list(rows[0])[:12] if rows else []}")
-    for r in rows[:4]:
-        print("   ", {k: v for k, v in r.items() if v})
     lea_cache = {}
     for r in rows:
         dist, school = r.get("District") or "", r.get("School") or ""
         t = " ".join((r.get("Principal Title") or "").split())     # usually a salutation (Mr., Dr.)
         title = t.title() if classify(t) in ("principal", "assistant_principal") or re.search(r"(?i)interim|acting|co-", t) else "Principal"
         role = "principal" if title == "Principal" else classify(title) or "principal"
+        dcode, _, dname = dist.partition("-")             # "601-Appling County"
+        scode, _, sname = school.partition("-")           # "0103-Appling County High School"
+        if dcode.isdigit() and scode.isdigit():
+            org = ids.state("GA", "S", f"{dcode}{scode}")
+            if org:
+                yield org, person(r.get("Principal Name"), r.get("Principal Last Name")), title, role
+                continue
+            dist, school = dname, sname
         if dist not in lea_cache:
             lea_cache[dist] = ids.named("GA", "L", dist) or ids.named("GA", "L", re.sub(r"(?i)\b(public )?schools?$", "", dist).strip())
         lea = lea_cache[dist]

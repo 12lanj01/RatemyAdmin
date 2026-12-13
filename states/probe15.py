@@ -11,7 +11,7 @@ OUT = Path("probe"); OUT.mkdir(exist_ok=True)
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36 RateMyAdminBot/0.1 (+https://github.com/12lanj01/RatemyAdmin)")
 PAGES = [
-    ("WI", "https://apps6.dpi.wi.gov/SchDirPublic/contacts/statewide-downloads"),
+    ("WI", "https://apps6.dpi.wi.gov/SchDirPublic/contacts"),
 ]
 CLICK = re.compile(r"export|download|excel|csv|xlsx|spreadsheet", re.I)
 
@@ -77,27 +77,35 @@ def visit(ctx, st, url, n):
                 print("  select:", e.get_attribute("name") or e.get_attribute("id"), opts)
         except Exception:
             continue
-    tried = 0
-    for e in els:
-        try:
-            txt = (e.inner_text() or e.get_attribute("value") or e.get_attribute("title") or e.get_attribute("aria-label") or "").strip()
-        except Exception:
-            continue
-        if not CLICK.search(txt) or not e.is_visible() or tried >= 6:
-            continue
-        tried += 1
-        print(f"  clicking {txt[:60]!r}")
-        try:
-            with page.expect_download(timeout=60000) as dl:
-                e.click()
-            d = dl.value
-            path = OUT / f"{st}-15-{n}-{tried}-{d.suggested_filename}"
-            d.save_as(str(path))
-            show_file(path)
-        except Exception as ex:
-            print("    no download:", type(ex).__name__, str(ex)[:150])
-            page.wait_for_timeout(2000)
-            print("    now at", page.url, "| title", (page.title() or "")[:80])
+    tried, clicked = 0, set()
+    for _ in range(4):                                # a click may open a new page with its own download button
+        moved = False
+        for e in page.query_selector_all("a, button, input[type=submit], input[type=button], [role=button]"):
+            try:
+                txt = (e.inner_text() or e.get_attribute("value") or e.get_attribute("title") or e.get_attribute("aria-label") or "").strip()
+            except Exception:
+                continue
+            if not CLICK.search(txt) or txt in clicked or not e.is_visible() or tried >= 6:
+                continue
+            clicked.add(txt); tried += 1
+            before = page.url
+            print(f"  clicking {txt[:60]!r}")
+            try:
+                with page.expect_download(timeout=90000) as dl:
+                    e.click()
+                d = dl.value
+                path = OUT / f"{st}-15-{n}-{tried}-{d.suggested_filename}"
+                d.save_as(str(path))
+                show_file(path)
+            except Exception as ex:
+                print("    no download:", type(ex).__name__, str(ex)[:120])
+                page.wait_for_timeout(3000)
+                print("    now at", page.url, "| title", (page.title() or "")[:80])
+                if page.url != before:
+                    moved = True
+                    break
+        if not moved:
+            break
     text = page.inner_text("body")[:1500].replace("\n", " | ")
     print("  page text:", text)
     page.close()
