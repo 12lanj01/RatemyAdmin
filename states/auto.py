@@ -44,12 +44,14 @@ def groups(cols, kind=None):
         if l:
             pre = re.split(r"first|fname|f ?name", f, flags=re.I)[0]
             pre_title = " ".join(re.sub(r"([a-z])([A-Z])", r"\1 \2", pre).replace("_", " ").split()).title()
-            if re.search(r"counsel|nurs|business|board|secretary|clerk|test|food|transport|coordinator|contact|homeless|title", pre, re.I):
+            if re.search(r"counsel|nurs|business|board|secretary|clerk|test|food|transport|coordinator|contact|homeless|title|liaison|account|manager|data|technolog|personnel|assessment", pre, re.I):
                 continue
-            if classify(pre_title) or re.search(r"director|officer|official|manager|supervisor|specialist|dean|head\b", pre_title, re.I):
+            if classify(pre_title) or re.search(r"director|officer|supervisor|dean|head\b", pre_title, re.I):
                 word = pre_title             # the column says the job: "Special Education Director First Name"
             else:
                 word = next((t for w, t in ROLE_WORDS if w and re.search(rf"\b{w}|{w}", f, re.I)), "")
+            if pre.strip(" _-") and not word and not re.match(r"(?i)\s*(staff|employee|person|contact person|admin|administrator|leader|lea|district|dist|school|sch|building|bldg|org|entity|site)\b", pre):
+                continue                     # a named job we don't know (e.g. "McKinney-Vento Liaison"): never the default title
             out.append((f, l, None, word))
             used.update((f, l))
     if out:
@@ -114,7 +116,10 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
         other = c_title and any(p and p != pre and c_title.lower().startswith(p) for p in prefixes.values())
         gtitle_col[g] = own or (None if other else c_title)
         gkind[g] = "district" if re.search(r"^(lea|district|corp|supt|super)", pre) else kind
+    c_status = [c for c in cols if re.search(r"type|status|operational", c, re.I)]
     for r in rows:
+        if any(re.search(r"retired|closed|inactive|\bclosing\b", r.get(c) or "", re.I) for c in c_status):
+            continue                         # closed schools keep their last principal in some directories (TN)
         for g in gs:
             f, l, full, gtitle = g
             raw = r.get(full) if full else None

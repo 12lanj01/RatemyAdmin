@@ -258,9 +258,16 @@ def pa(ids):
     c_sch = pick_col(cols, "school number", "branch", "schl")
     for x in rows:
         title = x.get(c_title) or ""
-        role = classify(title) or ("superintendent" if re.search(r"chief|superintend|ceo|director", title, re.I) else None)
+        role = classify(title) or ("superintendent" if re.search(r"chief executive|chief administrator|superintend|\bceo\b", title, re.I)
+                                   else "central_office" if re.search(r"director|chief", title, re.I) else None)
         sch = (x.get(c_sch) or "").strip() if c_sch else ""
-        org = (ids.state("PA", "S", f"{x.get(c_aun)}{sch.zfill(4)}") if sch else None) or ids.state("PA", "L", x.get(c_aun))
+        org = (ids.state("PA", "S", f"{x.get(c_aun)}{sch.zfill(4)}") if sch else None)
+        if not org:
+            org = ids.state("PA", "L", x.get(c_aun))
+            if org and role in ("principal", "assistant_principal"):
+                import auto
+                if org[1:] not in auto.one_school_districts():
+                    continue             # school not found: don't list a principal under the whole district
         name = person(x.get(c_full)) if c_full else person(x.get(c_first), x.get(c_last))
         yield org, name, title.strip() or "Administrator", role
     pa.url = url
