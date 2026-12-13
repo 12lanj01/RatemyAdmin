@@ -2082,7 +2082,7 @@ function starInputs(name,val,label,sm){
   return`<span class="stars${sm?" sm":""}" role="radiogroup" aria-label="${esc(label)}">${[1,2,3,4,5].map(k=>`<label class="${k<=val?"on":""}"><input type="radio" name="${name}" value="${k}"${k===val?" checked":""} aria-label="${k} of 5"><span aria-hidden="true">★</span></label>`).join("")}</span>`;
 }
 // ---- comment moderation, modeled on what review sites of this kind publish (Niche, Rate My Professors, Glassdoor):
-// contact details and links are sent back to fix; likely rule breaks are held for a person to review; everything else posts.
+// contact details and links are sent back to fix; likely rule breaks are held for review; everything else posts.
 // The same rules move to the server at launch, so they can't be skipped by editing the page.
 const MOD=[
   ["hold","an accusation of a crime or misconduct",/\b(arrest(ed)?|crim(e|inal)|illegal(ly)?|steal(s|ing)?|stole|theft|embezzl\w*|fraud\w*|brib\w*|kickbacks?|drunk|alcoholic|high on|li(e|ed|es|ar|ars)|lying|hung ?over|booze|drinks? (at|during|on|before)( the)? (work|school|lunch|job)|drinking (at|during|on)( the)? (work|school|lunch|job)|smell(s|ed|ing)? (of|like) (alcohol|booze|liquor|beer|weed|pot)|drugs?|dui|dwi|affair|cheat(s|ed|ing)? on|sexual(ly)?|harass\w*|assault\w*|abus(e|ed|ive|ing)|molest\w*|rap(e|ed|ist)|groom(ed|ing)|pedo\w*|inappropriate(ly)? (touch\w*|relationship|with (a )?students?)|fired for|lawsuit|su(e|ed|ing) (the|him|her|them)|police|investigat\w*|cover(ed)?[- ]up|racist|sexist|homophob\w*|discriminat\w*|retaliat\w*)\b/i],
@@ -2637,7 +2637,7 @@ about:{t:"About",h:`<h1>About Rate My School Admin</h1>
 <li><b>Recognizing great leaders.</b> Strong principals and superintendents deserve to be seen. We highlight them and never publish "worst" lists.</li>
 <li><b>Better decisions.</b> Teachers choosing a job and families choosing a school get a clearer picture of leadership.</li></ul>
 <h2>What we're not for</h2>
-<p>This isn't a place for gossip, personal attacks, rumors or private matters. Every written comment is checked against our <a href="#guidelines">Content Guidelines</a>, and a person reviews anything that might cross the line.</p>
+<p>This isn't a place for gossip, personal attacks, rumors or private matters. Every written comment is checked against our <a href="#guidelines">Content Guidelines</a>, and anything that might cross the line is reviewed before it appears.</p>
 <h2>Where the names come from</h2>
 <p>Administrator names and job titles come from public sources: state education department directories, county directories and school and district websites. We list people only by their public, professional role. If something is out of date, anyone can <a href="#contact">tell us</a> or use "Suggest a correction" on a profile.</p>
 <h2>For administrators</h2>
@@ -2664,10 +2664,10 @@ guidelines:{t:"Content Guidelines",h:`<h1>Content Guidelines</h1><p class="eff">
 <p>Star ratings post right away. Every written comment goes through an automatic check first:</p>
 <ul><li>Comments that look fine are published right away.</li>
 <li>Comments that include contact details or links are sent back so you can remove them.</li>
-<li>Comments that might break these guidelines, such as possible accusations, private details, other people's names or harsh language, are held for a person to review before they appear. Your stars still count while you wait.</li></ul>
+<li>Comments that might break these guidelines, such as possible accusations, private details, other people's names or harsh language, are held for review before they appear. Your stars still count while you wait.</li></ul>
 <p>We don't edit comments. We publish them as written or not at all. We don't remove ratings because they're negative, and administrators can't pay to change or hide anything.</p>
 <h2>Reporting</h2>
-<p>Every comment has a <b>Report</b> link. Choose what's wrong and a person will review it. A comment reported by several people is hidden until it's reviewed. Comments that break these guidelines are removed; the star rating may stay.</p>
+<p>Every comment has a <b>Report</b> link. Choose what's wrong and we'll review it. A comment reported by several people is hidden until it's reviewed. Comments that break these guidelines are removed; the star rating may stay.</p>
 <p>Administrators who believe a comment is false or harmful can also <a href="#contact">contact us</a> and choose "A comment about me."</p>
 <h2>Enforcement</h2>
 <p>We may remove content, limit features or close accounts that break these guidelines or our <a href="#terms">Terms of Use</a>. Our decisions are final, but you're welcome to post a new rating that follows the rules.</p>`},
@@ -3013,8 +3013,17 @@ async function conReview(){
   $("cBody").innerHTML=`<h3 class="rvh">Comments held by the automatic check</h3><div id="revHeld"><p class="sub">Loading…</p></div>
   <h3 class="rvh">Reported comments</h3><div id="revRep"><p class="sub">Loading…</p></div>
   <h3 class="rvh">Messages</h3><div id="revMsg"><p class="sub">Loading…</p></div>
-  <h3 class="rvh">Additions and corrections</h3><div id="revAdd"><p class="sub">Loading…</p></div>`;
-  await Promise.all([loadHeld(),loadReported(),loadMessages(),loadAdditions()]);revCount();conStats();
+  <h3 class="rvh">Additions and corrections</h3><div id="revAdd"><p class="sub">Loading…</p></div>
+  <h3 class="rvh">The daily moderator's recent decisions</h3><div id="revMod"><p class="sub">Loading…</p></div>`;
+  await Promise.all([loadHeld(),loadReported(),loadMessages(),loadAdditions(),loadModLog()]);revCount();conStats();
+}
+async function loadModLog(){
+  const el=$("revMod");
+  try{const s=await RT.db.doc("opsnotes/site").get(),d=s.exists?s.data()||{}:{},log=Array.isArray(d.modlog)?d.modlog.slice().reverse().slice(0,40):[];
+    const lab={published:"Published",declined:"Declined",kept:"Kept up",removed:"Removed",approved:"Approved",left:"Left for you",dryrun:"Test item, no action"};
+    el.innerHTML=(d.modsummary?`<p class="where" style="margin:0 0 10px">${esc(String(d.modsummary.at||"").slice(0,16).replace("T"," "))} · ${esc(String(d.modsummary.text||""))}</p>`:"")
+      +(log.length?log.map(x=>`<div class="revitem"><b>${esc(lab[x.decision]||String(x.decision||""))}</b> · ${esc(String(x.what||""))}<div class="meta">${esc(String(x.at||"").slice(0,16).replace("T"," "))} · ${esc(String(x.who||""))}</div>${x.text?`<p style="margin:6px 0 0;white-space:pre-wrap">${esc(String(x.text).slice(0,300))}</p>`:""}<div class="meta">Why: ${esc(String(x.reason||""))}</div></div>`).join(""):`<p class="sub">No decisions yet. The moderator runs every morning.</p>`);
+  }catch(e){console.error(e);el.innerHTML=`<p class="err">Couldn't load the moderator's log.</p>`}
 }
 async function opsLog(t,notes){
   try{const ref=RT.db.doc("opsnotes/site"),s=await ref.get(),cur=s.exists?s.data()||{}:{};
