@@ -206,6 +206,22 @@ for st in sorted(schools):
                              "withPrin": len({a[3] for a in kept if a[2] == 2 and a[3] >= 0}),
                              "withSupt": len({a[4] for a in kept if a[2] == 0 and not re.search(r"assistant|associate|deputy|area|regional", a[1] or "", re.I)}),
                              "bySrc": [sum(1 for a in kept if a[5] == v) for v in (0, 1, 2)]}
+# run status for the console: states the change guard held back, and the spot check's found-rate
+status, src_dir = {}, Path(ADMINS).parent
+try:
+    ch = (src_dir / "changes.md").read_text()
+    status["held"] = re.findall(r"^- ([A-Z]{2}): .*$", ch.split("## By state")[0], re.M)
+    status["heldText"] = re.findall(r"^- [A-Z]{2}: .*$", ch.split("## By state")[0], re.M)
+except OSError:
+    pass
+try:
+    sp = (src_dir / "spotcheck.md").read_text()
+    m = re.search(r"^Overall: .*$", sp, re.M)
+    status["spot"] = m.group(0) if m else ""
+    status["spotFlag"] = (re.search(r"^Flagged: (.*)$", sp, re.M) or [None, ""])[1]
+except OSError:
+    pass
+index["status"] = status
 json.dump(index, open(OUT / "index.json", "w"), separators=(",", ":"))
 tot = sum(v["admins"] for v in index["states"].values())
 print(f"{len(index['states'])} states, {sum(v['schools'] for v in index['states'].values())} schools, {tot} administrators")

@@ -2609,6 +2609,12 @@ async function loadAdditions(){
     for(const u of users.docs){const its=await RT.db.collection(`suggestions/${u.id}/items`).get();its.docs.forEach(x=>items.push({uid:u.id,id:x.id,...x.data()}))}
     const pend=items.filter(x=>x.status==="pending").sort((a,b)=>String(a.at).localeCompare(String(b.at)));
     REVN.add=pend.length;
+    const past=items.filter(x=>x.status&&x.status!=="pending").sort((a,b)=>String(b.at).localeCompare(String(a.at)));
+    const drawPast=()=>{const el=$("revPast");if(!el)return;const q=normS($("revQ")?.value||"");
+      const hit=past.filter(x=>!q||normS(`${x.name} ${x.replacesName||""} ${x.where} ${x.dname} ${x.st} ${x.toWhere||""} ${x.label||""}`).includes(q)).slice(0,40);
+      el.innerHTML=hit.length?hit.map(x=>`<div class="revitem"><b>${esc(x.kind==="move"?`${x.name} moved to ${x.toWhere}`:x.kind==="school"?`Missing school: ${x.name}`:x.kind==="left"?`${x.replacesName||"Someone"} has left`:x.label?`${x.replacesName||x.name}: ${String(x.label).toLowerCase()}`:x.name)}</b><div class="meta">${esc(String(x.status))}${x.by?" by "+esc(String(x.by)):""} · ${esc(x.where)}, ${esc(x.st)} · sent ${esc(String(x.at||"").slice(0,10))}</div></div>`).join("")
+        :`<p class="sub">${past.length?"No matches.":"No decisions yet."}</p>`};
+    drawPast();if($("revQ"))$("revQ").oninput=drawPast;
     $("revAdd").innerHTML=pend.length?pend.map((x,k)=>`<div class="revitem"><b>${esc(x.kind==="move"?`${x.name} moved to ${x.toWhere}, ${x.toSt}`:x.kind==="school"?`Missing school: ${x.name}, ${x.st}`:x.label?`${x.replacesName}: ${x.label.toLowerCase()}`:x.kind==="left"?`${x.replacesName||"Someone"} has left`:`${x.name} · ${x.title||ROLES[x.role]||""}`)}</b>${x.label&&(x.kind==="add"||x.kind==="note")?`<div>${esc(x.kind==="note"?x.note:x.name!==x.replacesName?(x.label.startsWith("No longer")?"Replaced by ":"Should be ")+x.name:"Title should be "+x.title)}</div>`:""}
       <div class="meta">${esc(x.where)}${x.where!==x.dname?` · ${esc(x.dname)}`:""}, ${esc(x.st)}${x.kind==="move"?` → ${esc(x.toWhere)}${x.toWhere!==x.toDname?` · ${esc(x.toDname)}`:""}, ${esc(x.toSt)}`:x.replacesName&&x.kind!=="left"?` · replaces ${esc(x.replacesName)}`:""}</div>
       <div class="meta">${esc(HOW[x.how]||"Visitor report")}${x.url&&/^https:\/\//i.test(x.url)?` · <a href="${esc(x.url)}" target="_blank" rel="noopener">check source</a>`:""} · sent ${esc(String(x.at||"").slice(0,10))}</div>
@@ -2619,11 +2625,11 @@ async function loadAdditions(){
       const x=pend[+(ok||no).dataset[ok?"ok":"no"]];(ok||no).closest(".revitem").style.opacity=.5;
       try{
         if(ok&&x.kind==="move"&&typeof x.toFips==="string"&&typeof x.toLid==="string"){   // off the old listing, onto the new school
-          const off_={name:"",title:"",role:x.role,fips:x.fips,lid:x.lid,nces:x.nces||"",replaces:x.replaces||"",at:x.at},on={name:x.name,title:x.title||"",role:x.role,fips:x.toFips,lid:x.toLid,nces:x.toNces||"",replaces:"",at:x.at};
+          const off_={name:"",title:"",role:x.role,fips:x.fips,lid:x.lid,nces:x.nces||"",replaces:x.replaces||"",at:x.at,where:String(x.where||"").slice(0,120)},on={name:x.name,title:x.title||"",role:x.role,fips:x.toFips,lid:x.toLid,nces:x.toNces||"",replaces:"",at:x.at,where:String(x.toWhere||"").slice(0,120)};
           await RT.db.doc(`added/${x.id}x`).set(off_);await RT.db.doc(`added/${x.id}`).set(on);
           ADDED.push({id:x.id+"x",...off_},{id:x.id,...on});injectAdded(x.fips);injectAdded(x.toFips);refreshAll()}
         else if(ok&&x.kind==="school"){}   // schools come from the data files: added by hand in the next data update
-        else if(ok&&x.kind!=="note"){const rec={name:x.kind==="left"?"":x.name,title:x.title||"",role:x.role,fips:x.fips,lid:x.lid,nces:x.nces||"",replaces:x.replaces||"",at:x.at};
+        else if(ok&&x.kind!=="note"){const rec={name:x.kind==="left"?"":x.name,title:x.title||"",role:x.role,fips:x.fips,lid:x.lid,nces:x.nces||"",replaces:x.replaces||"",at:x.at,where:String(x.where||"").slice(0,120)};
           await RT.db.doc(`added/${x.id}`).set(rec);ADDED.push({id:x.id,...rec});injectAdded(x.fips);refreshAll()}
         await RT.db.doc(`suggestions/${x.uid}/items/${x.id}`).update({status:ok?"approved":"rejected"});
         (ok||no).closest(".revitem").innerHTML=`<p class="sub">${ok?(x.kind==="note"?"Marked done.":x.kind==="school"?"Marked. It joins the site with the next data update.":"Approved and now on the site."):"Rejected."}</p>`;
@@ -3129,9 +3135,46 @@ async function conReview(){
   $("cBody").innerHTML=`<h3 class="rvh">Comments held by the automatic check</h3><div id="revHeld"><p class="sub">Loading…</p></div>
   <h3 class="rvh">Reported comments</h3><div id="revRep"><p class="sub">Loading…</p></div>
   <h3 class="rvh">Messages</h3><div id="revMsg"><p class="sub">Loading…</p></div>
+  <h3 class="rvh">Unusual activity</h3><div id="revOdd"><p class="sub">Loading…</p></div>
   <h3 class="rvh">Additions and corrections</h3><div id="revAdd"><p class="sub">Loading…</p></div>
+  <h3 class="rvh">Past decisions</h3><input class="tin" id="revQ" placeholder="Search by name, school or state" aria-label="Search past decisions" style="max-width:340px;margin:4px 0 10px"><div id="revPast"><p class="sub">Loading…</p></div>
+  <h3 class="rvh">On the site from approvals</h3><p class="sub" style="margin:0 0 8px">Approved additions, corrections and moves, newest first. Undo takes one back off the site.</p><div id="revLive"><p class="sub">Loading…</p></div>
   <h3 class="rvh">The daily moderator's recent decisions</h3><div id="revMod"><p class="sub">Loading…</p></div>`;
-  await Promise.all([loadHeld(),loadReported(),loadMessages(),loadAdditions(),loadModLog()]);revCount();conStats();
+  await Promise.all([loadHeld(),loadReported(),loadMessages(),loadAdditions(),loadModLog(),loadOdd(),loadLive()]);revCount();conStats();
+}
+// a pile-on: many new ratings on one person in a few days, or a run of one-star ratings. Ratings can't be linked
+// to the person who gave them (on purpose), so this looks at each administrator, not at visitors.
+async function loadOdd(){
+  const el=$("revOdd");
+  try{const docs=await ratingDocs(true),now=Date.now(),day=864e5,iso=t=>new Date(t).toISOString().slice(0,10);
+    const d3=iso(now-3*day),d7=iso(now-7*day),list=[];
+    docs.forEach(({id,d})=>{if(d.test===true||!isObj(d.r))return;
+      const es=Object.values(d.r).filter(v=>isObj(v)&&num(v.o,1,5)&&v.test!==true),all=es.length;
+      const r3=es.filter(v=>strv(v.at,10)>=d3),r7=es.filter(v=>strv(v.at,10)>=d7),low7=r7.filter(v=>v.o<=1).length;
+      const why=[];if(r3.length>=5&&r3.length>=all*0.6)why.push(`${r3.length} of ${all} ratings in the last 3 days`);
+      if(r7.length>=4&&low7>=r7.length*0.75)why.push(`${low7} one-star ratings this week`);
+      if(why.length)list.push({id,d,why,n:r3.length+low7})});
+    list.sort((a,b)=>b.n-a.n);
+    el.innerHTML=list.length?list.slice(0,20).map(x=>`<div class="revitem"><b>${esc(strv(x.d.name,80))} · ${esc(strv(x.d.where,120))}, ${esc(strv(x.d.st,2))}</b><div class="meta">${esc(x.why.join(" · "))}</div>
+      <div class="btns" style="margin-top:10px"><a class="btn sm" href="#p/${esc(Object.entries(index.states).find(([,v])=>v.st===strv(x.d.st,2))?.[0]||"")}/${encodeURIComponent(x.id)}">Open profile</a><a class="btn sm" href="#console/switches">Lock or hide in Switches</a></div></div>`).join("")
+      :`<p class="sub">Nothing unusual. This flags a burst of new ratings on one person, or a week of mostly one-star ratings.</p>`;
+  }catch(e){console.error(e);el.innerHTML=`<p class="err">Couldn't check activity.</p>`}
+}
+// approved additions that are live, with undo
+async function loadLive(){
+  const el=$("revLive");
+  try{const snap=await RT.db.collection("added").get(),docs=snap.docs.map(x=>({id:x.id,...x.data()}));
+    const byId=new Map(docs.map(r=>[r.id,r]));
+    const rows=docs.filter(r=>!(r.id.endsWith("x")&&!r.name&&byId.get(r.id.slice(0,-1))?.name)).sort((a,b)=>String(b.at).localeCompare(String(a.at))).slice(0,40);
+    const what=r=>{const pair=r.name&&byId.get(r.id+"x");return pair&&!pair.name?`${r.name} moved here`:r.name?(r.replaces?`${r.name} (replaced someone)`:r.name):`Removed: ${String(r.replaces||"").split("~").pop().replace(/-/g," ")}`};
+    el.innerHTML=rows.length?rows.map((r,k)=>{const st=info(r.fips)?.st||"",dd=districts.find(x=>x.fips===r.fips&&x.id===r.lid),sc=r.nces?schools.find(x=>x.st===r.fips&&x.id===r.nces):null;
+      return`<div class="revitem"><b>${esc(what(r))}</b><div class="meta">${esc(ROLES[r.role]||"")}${sc||dd||r.where?" · "+esc((sc||dd)?.name||strv(r.where,120)):""}${st?", "+esc(st):""} · ${esc(String(r.at||"").slice(0,10))}</div><div class="btns" style="margin-top:8px"><button class="btn sm" data-undo="${k}">Undo</button></div></div>`}).join("")
+      :`<p class="sub">Nothing approved yet.</p>`;
+    el.onclick=async e=>{const b=e.target.closest("[data-undo]");if(!b)return;const r=rows[+b.dataset.undo],row=b.closest(".revitem");row.style.opacity=.5;
+      try{await RT.db.doc(`added/${r.id}`).delete();const pr=byId.get(r.id+"x");if(r.name&&pr&&!pr.name)await RT.db.doc(`added/${r.id}x`).delete();
+        ADDED=ADDED.filter(x=>x.id!==r.id&&x.id!==r.id+"x");await opsLog(`Undid approval: ${what(r)}`);
+        row.innerHTML=`<p class="sub">Undone. It's off the site for visitors now; reload to see your own view update.</p>`}catch(err){row.style.opacity=1;toast(writeErr(err))}};
+  }catch(e){console.error(e);el.innerHTML=`<p class="err">Couldn't load approvals.</p>`}
 }
 async function loadModLog(){
   const el=$("revMod");
@@ -3258,6 +3301,10 @@ function conData(){
   const pct=x=>Math.round(x*100)+"%",bar=x=>`<span class="dbar"><i style="width:${Math.round(x*100)}%"></i></span>`;
   const draw=()=>{const list=rows.slice().sort((a,b)=>key==="st"?a.st.localeCompare(b.st):key==="admins"?b.admins-a.admins:a[key]-b[key]);
     el.innerHTML=`<p class="sub" style="margin:0 0 6px">Data as of ${esc(index.asOf)}. Schools with a principal listed: <b>${pct(tot.p/tot.s)}</b> (${tot.p.toLocaleString()} of ${tot.s.toLocaleString()}). Districts with a superintendent: <b>${pct(tot.sd/tot.d)}</b>. ${tot.a.toLocaleString()} people in all.</p>
+    ${(()=>{const st=index.status||{},bits=[];
+      bits.push(st.heldText?.length?`<b>Held back by the change guard:</b> ${st.heldText.map(esc).join("; ")}. These states kept their previous list because too much changed at once; ask Claude to check the source.`:"<b>Change guard:</b> nothing held back in the last update.");
+      bits.push(st.spot?`<b>Weekly spot check:</b> ${esc(st.spot)}${st.spotFlag?` Sources to look at: ${esc(st.spotFlag)}.`:""}`:"<b>Weekly spot check:</b> first results after Monday's run.");
+      return`<div class="where" style="margin:0 0 12px">${bits.map(b=>`<div style="margin:2px 0">${b}</div>`).join("")}</div>`})()}
     <p class="fine" style="margin:0 0 14px">Lowest first, so the states that need work are at the top. Sources: state directory / websites / county lists. Accuracy reports (spot checks, held-back changes) are in the repo's out/ folder after each run.</p>
     <div style="overflow-x:auto"><table class="dtab"><thead><tr>${[["st","State"],["p","Schools with a principal"],["sd","Districts with a superintendent"],["admins","People"]].map(([k,t])=>`<th><button type="button" class="linkbtn" data-dk="${k}"${k===key?' aria-pressed="true"':""}>${t}</button></th>`).join("")}<th>Sources</th></tr></thead>
     <tbody>${list.map(r=>`<tr><td><a href="#${esc(r.st)}">${esc(r.name)}</a></td><td>${bar(r.p)} ${pct(r.p)} <small>${(r.withPrin||0).toLocaleString()}/${r.schools.toLocaleString()}</small></td><td>${bar(r.sd)} ${pct(r.sd)}</td><td>${r.admins.toLocaleString()}</td><td><small>${(r.bySrc||[]).map(n=>n.toLocaleString()).join(" / ")}</small></td></tr>`).join("")}</tbody></table></div>`;
