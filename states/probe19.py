@@ -41,68 +41,77 @@ def show(data):
             print(f"   [{h}] {len(vals)} distinct:", vals.most_common(12))
 
 
-def run(page, name, url):
-    print(f"\n===== {name}")
+def viewer_ready(page):
+    return page.evaluate("""() => { try { const k = Object.keys(Sys.Application._components).find(k => /rv/i.test(k));
+        const v = $find(k); return !!(v && !v.get_isLoading() && v.get_reportAreaContentType && v.get_reportAreaContentType() !== 0); } catch (e) { return false } }""")
+
+
+def run(page, name, url, filt):
+    print(f"\n===== {name}, filter {filt}")
     page.goto(url, timeout=90000, wait_until="domcontentloaded")
     page.wait_for_timeout(4000)
-    first = page.query_selector("select")
-    if not first:
-        print("  no filter select"); controls(page); return
-    opts = first.evaluate("e => [...e.options].map(o => o.text)")
-    pick = next((o for o in opts if o.strip().lower() == "county"), opts[0])
-    first.select_option(label=pick)
-    page.wait_for_timeout(6000)   # postback shows the second parameter
-    print("  after choosing", pick); controls(page)
-    # multi-value parameter: a dropdown of checkboxes with "(Select All)"
-    sa = page.query_selector("label:has-text('Select All')")
-    if sa:
-        for t in page.query_selector_all("input[type=text][readonly], input[id*='txtValue']"):
-            try:
-                t.click(timeout=3000); break
-            except Exception:
-                pass
-        page.wait_for_timeout(1000)
-        try:
-            page.check("input[type=checkbox][id*='divDropDown_ctl00'], label:has-text('Select All') >> xpath=preceding-sibling::input", timeout=5000)
-        except Exception as e:
-            print("  select-all:", str(e)[:120])
-    else:
-        for s in page.query_selector_all("select")[1:]:
-            vals = s.evaluate("e => [...e.options].map(o => o.value)")
-            print("  second select options:", len(vals))
-            if s.get_attribute("multiple"):
-                s.select_option(vals)
-    btn = page.query_selector("input[value='View Report'], input[type=submit]")
+    sel = page.query_selector("select[name$='ddValue']")
+    if not sel:
+        print("  no filter select"); controls(page); return False
+    opts = sel.evaluate("e => [...e.options].map(o => o.text.replace(/\\u00a0/g, ' '))")
+    print("  filter options:", opts, "current:", sel.evaluate("e => e.options[e.selectedIndex].text"))
+    # choosing an option posts the page back and fills the second parameter; the default (County) never posts back,
+    # so pick another option first and then the one we want
+    other = next(i for i, o in enumerate(opts) if o != filt)
+    for i in (other, opts.index(filt)):
+        page.select_option("select[name$='ddValue']", index=i)
+        page.wait_for_timeout(7000)
+    print("  after choosing", filt); controls(page)
+    btn = page.query_selector("input[name$='ddDropDownButton']")
     if btn:
-        btn.click()
-        try:
-            page.wait_for_load_state("networkidle", timeout=90000)
-        except Exception:
-            pass
-        page.wait_for_timeout(8000)
+        btn.click(); page.wait_for_timeout(1500)
+        boxes = page.query_selector_all("div[id$='divDropDown'] input[type=checkbox]")
+        print("  value checkboxes:", len(boxes))
+        if boxes:
+            boxes[0].check()   # (Select All)
+            page.wait_for_timeout(800)
+            page.mouse.click(5, 5)   # close the list
+            page.wait_for_timeout(800)
+        print("  chosen:", page.eval_on_selector("input[name$='txtValue']", "e => e.value")[:200])
+    else:
+        sec = page.query_selector_all("select")[1:]
+        for s_ in sec:
+            vals = s_.evaluate("e => [...e.options].map(o => o.value)")
+            print("  second select options:", len(vals), vals[:5])
+            s_.select_option(vals if s_.get_attribute("multiple") else vals[-1])
+    page.click("input[value='View Report']")
+    for _ in range(60):
+        page.wait_for_timeout(3000)
+        if viewer_ready(page):
+            break
     txt = " ".join(page.inner_text("body").split())
-    print("  report text:", txt[:1500])
-    for fmt in ("EXCELOPENXML", "EXCEL", "CSV"):
+    print("  ready:", viewer_ready(page), " report text:", txt[:1200])
+    for fmt in ("EXCELOPENXML", "CSV"):
         try:
-            with page.expect_download(timeout=90000) as dl:
+            with page.expect_download(timeout=180000) as dl:
                 page.evaluate(f"() => {{ const v = $find(Object.keys(Sys.Application._components).find(k => /rv/i.test(k))); v.exportReport('{fmt}'); }}")
             data = open(dl.value.path(), "rb").read()
-            print(f"  export {fmt}: {len(data)} bytes, starts {data[:4]!r}")
+            print(f"  export {fmt}: {len(data)} bytes")
+            import pathlib; pathlib.Path("probe").mkdir(exist_ok=True)
+            pathlib.Path(f"probe/mo_{name.replace(' ', '_')}.{'xlsx' if data[:2] == b'PK' else 'csv'}").write_bytes(data)
             if data[:2] == b"PK":
                 show(data)
             else:
-                print(data[:2000].decode("utf-8", "replace"))
-            return
+                print(data[:3000].decode("utf-8", "replace"))
+            return True
         except Exception as e:
             print(f"  export {fmt} failed:", type(e).__name__, str(e)[:160])
+    return False
 
 
 with sync_playwright() as p:
     br = p.chromium.launch()
     page = br.new_context(user_agent=UA, accept_downloads=True).new_page()
     for n, u in REPORTS.items():
-        try:
-            run(page, n, u)
-        except Exception as e:
-            print("  error:", type(e).__name__, str(e)[:300])
+        for filt in ("State Supervisor Area", "County"):
+            try:
+                if run(page, n, u, filt):
+                    break
+            except Exception as e:
+                print("  error:", type(e).__name__, str(e)[:300])
     br.close()
