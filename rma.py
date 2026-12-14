@@ -498,6 +498,53 @@ def school_mentioned(school, *texts):
     blob = " ".join(t.lower() for t in texts)
     return any(re.search(rf"(?<![a-z0-9]){re.escape(k)}(?![a-z0-9])", blob) for k in keys)
 
+# the level a principal's title names, and the levels a school's name covers
+LVL_TITLE = [("e", r"\belem(entary|\.)?\b|\bprimary\b|\bgrade school\b|\bk-[2-6]\b|\bpk-[2-6]\b"),
+             ("m", r"\bmiddle\b|\bms\b|\bjr\.?\s*high\b|\bjunior high\b|\bjh\b|\b6-8\b|\b7-8\b"),
+             ("h", r"(?<!jr\. )(?<!jr )(?<!junior )\bhigh\b(?! school assistant)|\bhs\b|\bsr\.?\s*high\b|\b9-12\b")]
+
+
+def title_levels(t):
+    t = t.lower().replace("jr./sr.", "jr high/sr high").replace("jr/sr", "jr high/sr high").replace("jr.-sr.", "jr high/sr high")
+    lv = {k for k, rx in LVL_TITLE if re.search(rx, t)}
+    if re.search(r"\b(pk|k)-12\b|\bk12\b", t):
+        lv = {"e", "m", "h"}
+    return lv
+
+
+def school_levels(n):
+    n = n.lower()
+    if re.search(r"\b(jr\.?|junior)[\s./-]*(sr\.?|senior)\b|\b7-12\b|\b6-12\b|middle[\s/-]+high", n):
+        return {"m", "h"}
+    if re.search(r"\bk-12\b|\bpk-12\b", n):
+        return {"e", "m", "h"}
+    lv = set()
+    if re.search(r"\belem|\bprimary\b|\bgrade school\b|\bk-[2-6]\b", n):
+        lv.add("e")
+    if re.search(r"\bmiddle\b|\bjr\.?\s*high\b|\bjunior high\b|\bj\.?\s*h\.?\s*s?\b", n):
+        lv.add("m")
+    if re.search(r"\bhigh\b|\bh\.?\s*s\.?\b|\bsr\.?\s*high\b", n) and not re.search(r"\b(jr\.?|junior)\s*high\b", n):
+        lv.add("h")
+    return lv
+
+
+def place_principal(title, schools):
+    """A principal found on a district site: their school, when the title settles it. Returns (org id, name) or None.
+    1. the title names one of the district's schools (a distinctive word of its name), and only one;
+    2. otherwise the title names a level ("Elementary Principal", "MS/HS Principal") and exactly one open school
+       in the district covers all of those levels."""
+    if not schools:
+        return None
+    named = [x for x in schools if school_mentioned(x[1], title)]
+    if len(named) == 1:
+        return named[0]
+    want = title_levels(title)
+    if not want:
+        return None
+    fit = [x for x in (named or schools) if want <= school_levels(x[1])]   # "Branson High School Principal": the Branson school that is a high school
+    return fit[0] if len(fit) == 1 else None
+
+
 RANK = {"superintendent": 0, "central_office": 1, "principal": 2, "assistant_principal": 3, "supervisor": 4}
 GENERIC_HOST = re.compile(r"(^|\.)(gmail\.com|yahoo\.com|aol\.com|hotmail\.com|outlook\.com|icloud\.com|comcast\.net|verizon\.net|optonline\.net|att\.net|sboffice\.com|google\.com|sharpschool\.com|weebly\.com|wixsite\.com|edlio\.com|"
                           r"finalsite\.net|gov|edu)$|rutgers", re.I)
@@ -546,9 +593,16 @@ def cmd_export(a):
     con = db()
     dist = {r[0]: r[1:] for r in con.execute("select district_id, name, website from orgs where kind='district'")}
     only = {r[0]: (r[1], r[2]) for r in con.execute("select district_id, min(name), min(id) from orgs where kind='school' group by district_id having count(*)=1")}
-    schools_in = defaultdict(list)   # district -> [(org id, school name)]
+    closed = set()
+    ccd = Path(__file__).parent / "sources" / "ccd_schools.csv.gz"
+    if ccd.exists():
+        import gzip
+        closed = {"S" + r["nces"] for r in csv.DictReader(gzip.open(ccd, "rt")) if r.get("status") in ("Closed", "Inactive", "Future")}
+    schools_in = defaultdict(list)   # district -> [(org id, school name)], open schools only
     for oid_, did_, n_ in con.execute("select id, district_id, name from orgs where kind='school'"):
-        schools_in[did_].append((oid_, n_))
+        if oid_ not in closed:
+            schools_in[did_].append((oid_, n_))
+    placed = 0
     rows = con.execute("""select a.name,a.title,a.role,a.email_domain,a.source_url,max(a.found_at,coalesce(a.seen_at,0)),
                                  o.kind,o.name,o.district_id,o.district,o.city,o.state,o.website,
                                  coalesce(a.source,'scrape'),o.id,a.id
@@ -597,6 +651,11 @@ def cmd_export(a):
                 school_id = ""
         if not school and role in ("principal", "assistant_principal", "supervisor") and did in only:
             school, school_id = only[did]         # one-school district (most charters)
+        elif not school and role in ("principal", "assistant_principal") and source != "state":
+            hit = place_principal(title, schools_in.get(did, []))   # "Elementary Principal" in a district with one elementary
+            if hit:
+                school_id, school = hit
+                placed += 1
         key = (st, did, name_key(name))
         rec = {"name": name, "title": title, "role": role, "school": school, "district": dname or district,
                "schoolId": school_id, "districtId": did,
@@ -651,6 +710,7 @@ def cmd_export(a):
                 del best[kb if keep_a else ka]
                 merged += 1
     print(f"merged {merged} duplicate listings of the same person")
+    print(f"placed {placed} principals found on district sites at their school (named in the title, or the only school at that level)")
     admins = []
     for (st, did, n), r in best.items():
         r["id"] = re.sub(r"[^a-z0-9]+", "-", f"{st}-{did}-{n}-{r['role']}".lower()).strip("-")[:120]
