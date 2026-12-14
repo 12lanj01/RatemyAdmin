@@ -1,0 +1,1067 @@
+{
+ "state": "IL",
+ "districts": [
+  {
+   "id": "1709930",
+   "name": "Chicago Public Schools District 299",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_RESET at http://www.cps.k12.il.us/\nCall log:\nnavigating to \"http://www.cps.k12.il.us/\", w"
+  },
+  {
+   "id": "1713710",
+   "name": "SD U-46",
+   "status": "unreachable",
+   "pages": [
+    "https://www.u-46.org/",
+    "https://www.u-46.org/events?id=65679294",
+    "https://www.u-46.org/page/curriculum-instruction",
+    "https://www.u-46.org/page/district-administration",
+    "https://www.u-46.org/page/leadership"
+   ],
+   "people": [],
+   "note": "JSONDecodeError: Expecting ',' delimiter: line 1 column 2757 (char 2756)"
+  },
+  {
+   "id": "1734510",
+   "name": "Rockford SD 205",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rps205.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1737080",
+   "name": "Springfield SD 186",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sps186.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1741690",
+   "name": "Indian Prairie CUSD 204",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ipsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ipsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1731230",
+   "name": "Peoria SD 150",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.psd150.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "1731740",
+   "name": "Plainfield SD 202",
+   "status": "found",
+   "pages": [
+    "https://www.psd202.org/",
+    "https://www.psd202.org/page/admin-and-person",
+    "https://www.psd202.org/page/administration",
+    "https://www.psd202.org/page/curriculum-instruction",
+    "https://www.psd202.org/page/special-education-parent-advisory-committee"
+   ],
+   "people": [
+    {
+     "name": "Casey Hartman",
+     "title": "Director of Curriculum & Instruction Elementary School",
+     "where": "district",
+     "source": "https://www.psd202.org/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Imbordino",
+     "title": "Director of Curriculum & Instruction Middle School",
+     "where": "district",
+     "source": "https://www.psd202.org/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Tara Piatek",
+     "title": "Director of Curriculum & Instruction High School",
+     "where": "district",
+     "source": "https://www.psd202.org/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Shervino",
+     "title": "Director of Digital Learning and Innovation - K-12",
+     "where": "district",
+     "source": "https://www.psd202.org/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Cindy Castanon",
+     "title": "Director of Multilingual Education",
+     "where": "district",
+     "source": "https://www.psd202.org/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Cindy Westfall",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.psd202.org/page/curriculum-instruction",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Julie Anderson",
+     "title": "Director of Elementary and ESY",
+     "where": "district",
+     "source": "https://www.psd202.org/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Mary Ann Deliberto",
+     "title": "Director of Student Services for Middle School and Specialized Programs",
+     "where": "district",
+     "source": "https://www.psd202.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Timothy Albores",
+     "title": "Director of Student Services for High School and ED/Alternative Programs",
+     "where": "district",
+     "source": "https://www.psd202.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth Massaro",
+     "title": "Director of Student Services for Student Services for Private Placements",
+     "where": "district",
+     "source": "https://www.psd202.org/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1708550",
+   "name": "CUSD 300",
+   "status": "thin_page",
+   "pages": [
+    "https://www.d300.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.d300.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1734740",
+   "name": "Schaumburg CCSD 54",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sd54.org/",
+    "https://www.sd54.org/events?id=66010095",
+    "https://www.sd54.org/events?id=66010096"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1728620",
+   "name": "McLean County USD 5",
+   "status": "thin_page",
+   "pages": [
+    "https://www.unit5.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.unit5.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1730270",
+   "name": "CUSD 308",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sd308.org/",
+    "https://www.sd308.org/Departments-and-Programs/Central-Registration-and-Residency",
+    "https://www.sd308.org/Departments-and-Programs/Central-Registration-and-Residency/Boundary-Maps/index.html",
+    "https://www.sd308.org/Departments-and-Programs/Central-Registration-and-Residency/index.html",
+    "https://www.sd308.org/Departments-and-Programs/Classroom-Resources/Assessments/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1720580",
+   "name": "Joliet PSD 86",
+   "status": "none_listed",
+   "pages": [
+    "https://www.joliet86.org/",
+    "https://www.joliet86.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1727710",
+   "name": "Naperville CUSD 203",
+   "status": "thin_page",
+   "pages": [
+    "https://www.naperville203.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.naperville203.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1741250",
+   "name": "Waukegan CUSD 60",
+   "status": "found",
+   "pages": [
+    "https://www.wps60.org/",
+    "https://www.wps60.org/o/wcusd/page/departments",
+    "https://wps60.org/staff",
+    "https://www.wps60.org/o/wcusd/page/school-directory"
+   ],
+   "people": [
+    {
+     "name": "RICARDO ACEVES",
+     "title": "Coordinator - Bilingual English Language Learners",
+     "where": "district",
+     "source": "https://wps60.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "DENIS ADAMS",
+     "title": "Coordinator - Private Day Diverse Learners",
+     "where": "district",
+     "source": "https://wps60.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1709420",
+   "name": "Champaign CUSD 4",
+   "status": "none_listed",
+   "pages": [
+    "https://www.champaignschools.org/",
+    "https://www.champaignschools.org/o/cu4sd/page/sped-audit"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1740070",
+   "name": "Valley View CUSD 365U",
+   "status": "thin_page",
+   "pages": [
+    "https://www.vvsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.vvsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1704680",
+   "name": "Aurora East USD 131",
+   "status": "thin_page",
+   "pages": [
+    "https://www.d131.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.d131.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1730420",
+   "name": "Palatine CCSD 15",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ccsd15.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ccsd15.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "1742180",
+   "name": "CUSD 200",
+   "status": "found",
+   "pages": [
+    "https://www.cusd200.org/",
+    "https://www.cusd200.org/article/2705813",
+    "https://www.cusd200.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Evan James",
+     "title": "Director for Career Pathways",
+     "where": "district",
+     "source": "https://www.cusd200.org/article/2705813",
+     "confidence": "high"
+    },
+    {
+     "name": "Ian Smith",
+     "title": "Director for High School Instruction",
+     "where": "district",
+     "source": "https://www.cusd200.org/article/2705813",
+     "confidence": "high"
+    },
+    {
+     "name": "MEGAN BURRESS",
+     "title": "Dir - Sp Ed",
+     "where": "district",
+     "source": "https://www.cusd200.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "SCOTT CHEDISTER",
+     "title": "Dir - Secondary Core Curriculum",
+     "where": "district",
+     "source": "https://www.cusd200.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "LEE COOK",
+     "title": "Curriculum Coord",
+     "where": "district",
+     "source": "https://www.cusd200.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700191",
+   "name": "Kane ROE",
+   "status": "none_listed",
+   "pages": [
+    "https://kaneroe.org/",
+    "https://kaneroe.org/student-services/",
+    "https://kaneroe.org/contact-2/",
+    "https://kaneroe.org/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1737170",
+   "name": "St Charles CUSD 303",
+   "status": "found",
+   "pages": [
+    "https://district.d303.org/",
+    "http://district.d303.org/departments/department-of-college-and-career-readiness",
+    "http://district.d303.org/departments/department-of-curriculum",
+    "https://district.d303.org/",
+    "https://district.d303.org/departments/Facilities"
+   ],
+   "people": [
+    {
+     "name": "Monica Boehle",
+     "title": "Director of Secondary Learning and Teaching",
+     "where": "district",
+     "source": "http://district.d303.org/departments/department-of-curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Tina King",
+     "title": "Senior Director of Learning & Teaching",
+     "where": "district",
+     "source": "http://district.d303.org/departments/department-of-curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Wojcik",
+     "title": "K-5 Curriculum Coordinator",
+     "where": "district",
+     "source": "http://district.d303.org/departments/department-of-curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1704710",
+   "name": "Aurora West USD 129",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sd129.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sd129.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1714460",
+   "name": "Evanston CCSD 65",
+   "status": "thin_page",
+   "pages": [
+    "https://www.district65.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.district65.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1711850",
+   "name": "Decatur SD 61",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dps61.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.dps61.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1710200",
+   "name": "Cicero SD 99",
+   "status": "found",
+   "pages": [
+    "https://www.cicd99.edu/",
+    "https://www.cicd99.edu/215499_2",
+    "https://www.cicd99.edu/departments2",
+    "https://www.cicd99.edu/41949_1",
+    "https://www.cicd99.edu/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Dr. Ben Zulauf",
+     "title": "Director of Teaching and Learning (Grades K-5)",
+     "where": "district",
+     "source": "https://www.cicd99.edu/departments2",
+     "confidence": "high"
+    },
+    {
+     "name": "Jo Lago",
+     "title": "Director of Teaching and Learning (Grades 6-8)",
+     "where": "district",
+     "source": "https://www.cicd99.edu/departments2",
+     "confidence": "high"
+    },
+    {
+     "name": "Ted Henley",
+     "title": "Fine Arts Director",
+     "where": "district",
+     "source": "https://www.cicd99.edu/departments2",
+     "confidence": "high"
+    },
+    {
+     "name": "Monique Abbate",
+     "title": "Health Director",
+     "where": "district",
+     "source": "https://www.cicd99.edu/departments2",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Heyes",
+     "title": "Library/Media Coordinator",
+     "where": "district",
+     "source": "https://www.cicd99.edu/departments2",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Monique Abbate",
+     "title": "Physical Education Director",
+     "where": "district",
+     "source": "https://www.cicd99.edu/departments2",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Heyes",
+     "title": "STEAM & Digital Literacy Coordinator",
+     "where": "district",
+     "source": "https://www.cicd99.edu/departments2",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Wojcik",
+     "title": "Early Childhood Education Assistant Director",
+     "where": "district",
+     "source": "https://www.cicd99.edu/departments2",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Dr. Jack Rein",
+     "title": "MTSS Director",
+     "where": "district",
+     "source": "https://www.cicd99.edu/departments2",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Betty Moreno-Paz",
+     "title": "Multilingual Director",
+     "where": "district",
+     "source": "https://www.cicd99.edu/departments2",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Anthony Grazzini",
+     "title": "School Improvement Executive Director",
+     "where": "district",
+     "source": "https://www.cicd99.edu/departments2",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Dr. Ella Farmer",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.cicd99.edu/departments2",
+     "confidence": "high"
+    },
+    {
+     "name": "Maritza Becerra",
+     "title": "Data & Assessment Director",
+     "where": "district",
+     "source": "https://www.cicd99.edu/departments2",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Heyes",
+     "title": "Instructional & Digital Technology Coordinator",
+     "where": "district",
+     "source": "https://www.cicd99.edu/departments2",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1713770",
+   "name": "Comm Cons SD 59",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ccsd59.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ccsd59.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "1712000",
+   "name": "DeKalb CUSD 428",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dist428.org/",
+    "https://www.dist428.org/departments",
+    "https://www.dist428.org/departments/business/food_service",
+    "https://www.dist428.org/departments/business_finance",
+    "https://www.dist428.org/departments/business_finance/contact_us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1726400",
+   "name": "Moline-Coal Valley CUSD 40",
+   "status": "thin_page",
+   "pages": [
+    "https://www.molineschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.molineschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1734410",
+   "name": "Rock Island SD 41",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rimsd41.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1711350",
+   "name": "Crystal Lake CCSD 47",
+   "status": "thin_page",
+   "pages": [
+    "https://www.d47.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.d47.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "1712540",
+   "name": "Downers Grove GSD 58",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dg58.org/",
+    "https://www.dg58.org/academics/curriculum/areas-of-study",
+    "https://www.dg58.org/academics/curriculum/assessments",
+    "https://www.dg58.org/academics/curriculum/grade-level-overviews",
+    "https://www.dg58.org/academics/curriculum/index"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1713970",
+   "name": "Elmhurst SD 205",
+   "status": "found",
+   "pages": [
+    "https://www.elmhurst205.org/",
+    "https://www.elmhurst205.org/forms/communications-department",
+    "https://www.elmhurst205.org/page/student-services",
+    "https://www.elmhurst205.org/page/about-us",
+    "https://www.elmhurst205.org/staff"
+   ],
+   "people": [
+    {
+     "name": "PATRICK BAKER",
+     "title": "Director of Arts, PE & Health",
+     "where": "district",
+     "source": "https://www.elmhurst205.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "AMY BAKER ZALESKI",
+     "title": "Director of Language Pathways",
+     "where": "district",
+     "source": "https://www.elmhurst205.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "DAVID BEEDY",
+     "title": "Director of STEM & Pathways",
+     "where": "district",
+     "source": "https://www.elmhurst205.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "MELISSA CASTREJON",
+     "title": "Coordinator of Language Pathways",
+     "where": "district",
+     "source": "https://www.elmhurst205.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "COLLEEN COOK",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.elmhurst205.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1742210",
+   "name": "Wheeling CCSD 21",
+   "status": "none_listed",
+   "pages": [
+    "http://www.ccsd21.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1743330",
+   "name": "Woodstock CUSD 200",
+   "status": "thin_page",
+   "pages": [
+    "https://www.woodstockschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.woodstockschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "1705050",
+   "name": "Barrington CUSD 220",
+   "status": "thin_page",
+   "pages": [
+    "https://www.barrington220.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.barrington220.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1713320",
+   "name": "East St Louis SD 189",
+   "status": "thin_page",
+   "pages": [
+    "https://estl189.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'estl189.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "1728140",
+   "name": "New Lenox SD 122",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nlsd122.org/c/index.php",
+    "https://www.nlsd122.org/c/index.php/departments",
+    "https://www.nlsd122.org/c/index.php/departments/business/department-overview",
+    "https://www.nlsd122.org/c/index.php/departments/business/directors-biography",
+    "https://www.nlsd122.org/c/index.php/departments/business/resources"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1703600",
+   "name": "Alton CUSD 11",
+   "status": "found",
+   "pages": [
+    "https://altonschools.org/",
+    "https://altonschools.org/253566_2",
+    "https://altonschools.org/administrative-directory",
+    "https://altonschools.org/special-education",
+    "https://altonschools.org/specialeducationnotices"
+   ],
+   "people": [
+    {
+     "name": "Jody Meggos",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://altonschools.org/administrative-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Charmaine Downton",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://altonschools.org/administrative-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Kuchnicki",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://altonschools.org/administrative-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Golley",
+     "title": "Educational Equity and Program Coordinator",
+     "where": "district",
+     "source": "https://altonschools.org/administrative-directory",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Rebecca Huller",
+     "title": "PreK-5 Special Education Supervisor",
+     "where": "district",
+     "source": "https://altonschools.org/administrative-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Hilary Himmelberg",
+     "title": "6-12 Special Education Supervisor",
+     "where": "district",
+     "source": "https://altonschools.org/administrative-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1704170",
+   "name": "Township HSD 214",
+   "status": "found",
+   "pages": [
+    "https://www.d214.org/",
+    "https://www.d214.org/o/d214/page/district-departments",
+    "https://www.d214.org/o/d214/page/student-services",
+    "https://www.d214.org/page/district-administrators",
+    "https://www.d214.org/page/district-departments"
+   ],
+   "people": [
+    {
+     "name": "Mary Kate Smith",
+     "title": "Director for Student Services",
+     "where": "district",
+     "source": "https://www.d214.org/o/d214/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Meghan Muldoon Brown",
+     "title": "Director for Special Education",
+     "where": "district",
+     "source": "https://www.d214.org/o/d214/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1705610",
+   "name": "Belleville SD 118",
+   "status": "none_listed",
+   "pages": [
+    "https://www.belleville118.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1705790",
+   "name": "Belvidere CUSD 100",
+   "status": "thin_page",
+   "pages": [
+    "https://www.district100.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.district100.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "1709960",
+   "name": "Chicago Heights SD 170",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sd170.com/",
+    "https://www.sd170.com/documents/departments/curriculum-and-instruction/parent-resources/340318",
+    "https://www.sd170.com/documents/departments/human-resources/collective-bargaining-agreements/340377",
+    "https://www.sd170.com/documents/departments/human-resources/family-%26-medical-leave-act-information/340345",
+    "https://www.sd170.com/documents/departments/human-resources/imrf-disability/340387"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1710650",
+   "name": "Collinsville CUSD 10",
+   "status": "found",
+   "pages": [
+    "https://www.kahoks.org/",
+    "https://www.kahoks.org/13289_1",
+    "https://www.kahoks.org/46397_2",
+    "https://www.kahoks.org/curriculum",
+    "https://www.kahoks.org/listofschools"
+   ],
+   "people": [
+    {
+     "name": "LaToya Berry-Coleman",
+     "title": "Director of Curriculum and Assessment",
+     "where": "district",
+     "source": "https://www.kahoks.org/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1711790",
+   "name": "Danville CCSD 118",
+   "status": "thin_page",
+   "pages": [
+    "https://www.danville118.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.danville118.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "1712120",
+   "name": "CCSD 62",
+   "status": "thin_page",
+   "pages": [
+    "https://www.d62.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.d62.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "1718240",
+   "name": "Harlem UD 122",
+   "status": "none_listed",
+   "pages": [
+    "https://www.harlem122.org/",
+    "https://www.harlem122.org/departments",
+    "https://www.harlem122.org/departments/business-services",
+    "https://www.harlem122.org/departments/food-and-nutrition-services",
+    "https://www.harlem122.org/departments/human-resources"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1720280",
+   "name": "Jacksonville SD 117",
+   "status": "found",
+   "pages": [
+    "https://www.jsd117.org/",
+    "https://www.jsd117.org/o/jsd/page/departments"
+   ],
+   "people": [
+    {
+     "name": "Kelly Zoellner",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://www.jsd117.org/o/jsd/page/departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Barbie Davidsmeyer",
+     "title": "Director of Student Services and Special Education",
+     "where": "district",
+     "source": "https://www.jsd117.org/o/jsd/page/departments",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1720760",
+   "name": "Kankakee SD 111",
+   "status": "thin_page",
+   "pages": [
+    "http://www.kankakeeschooldistrict.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'NGINX Proxy - Ready'"
+  },
+  {
+   "id": "1731080",
+   "name": "Pekin PSD 108",
+   "status": "found",
+   "pages": [
+    "https://www.pekin.net/",
+    "https://www.pekin.net/page/coordinator-of-curriculum-and-instruction",
+    "https://www.pekin.net/page/coordinator-of-student-services",
+    "https://www.pekin.net/page/special-education",
+    "https://www.pekin.net/page/instructional-technology"
+   ],
+   "people": [
+    {
+     "name": "Dr. Lynn Brown",
+     "title": "Coordinator of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.pekin.net/page/coordinator-of-curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Hubner",
+     "title": "Coordinator of Student Services",
+     "where": "district",
+     "source": "https://www.pekin.net/page/coordinator-of-student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1739960",
+   "name": "Urbana SD 116",
+   "status": "found",
+   "pages": [
+    "https://www.usd116.org/",
+    "https://www.usd116.org/departments",
+    "https://www.usd116.org/leadership",
+    "https://www.usd116.org/student-learning",
+    "https://www.usd116.org/student-services"
+   ],
+   "people": [
+    {
+     "name": "Jessica Bradford",
+     "title": "Director of Curriculum and Student Learning",
+     "where": "district",
+     "source": "https://www.usd116.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Cail-Lewandowski",
+     "title": "Director of Assessment & Accountability",
+     "where": "district",
+     "source": "https://www.usd116.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Crawford",
+     "title": "Assistant Director of Student Services",
+     "where": "district",
+     "source": "https://www.usd116.org/leadership",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tonya Dieken",
+     "title": "Director of Grant Based Program and Secondary Lead ...",
+     "where": "district",
+     "source": "https://www.usd116.org/leadership",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Chad Harper",
+     "title": "Co-Director BSCCP/ASCCP",
+     "where": "district",
+     "source": "https://www.usd116.org/leadership",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Elizabeth Ladd",
+     "title": "Executive Director of Student Services",
+     "where": "district",
+     "source": "https://www.usd116.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Terry Napper",
+     "title": "Co-Director BSCCP/ASCCP",
+     "where": "district",
+     "source": "https://www.usd116.org/leadership",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Guadalupe Ricconi",
+     "title": "Director of Multilingual Programs and Early Childh ...",
+     "where": "district",
+     "source": "https://www.usd116.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Yavonnda Smith",
+     "title": "Director of Professional Development",
+     "where": "district",
+     "source": "https://www.usd116.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Taylor",
+     "title": "Executive Director of Leadership Development",
+     "where": "district",
+     "source": "https://www.usd116.org/leadership",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dionne Webster",
+     "title": "Director of Family Engagement and Student Supports",
+     "where": "district",
+     "source": "https://www.usd116.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Joseph Wiemelt",
+     "title": "Executive Director Secondary Multilingual and Alte ...",
+     "where": "district",
+     "source": "https://www.usd116.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Wienke",
+     "title": "Special Education Administrator",
+     "where": "district",
+     "source": "https://www.usd116.org/leadership",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

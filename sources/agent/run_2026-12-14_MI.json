@@ -1,0 +1,1122 @@
+{
+ "state": "MI",
+ "districts": [
+  {
+   "id": "2601103",
+   "name": "Detroit Public Schools Community District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.detroitk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.detroitk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "2616440",
+   "name": "Grand Rapids Public Schools",
+   "status": "found",
+   "pages": [
+    "https://grps.org/",
+    "https://grps.org/departments/",
+    "https://grps.org/departments/academics/",
+    "https://grps.org/departments/academics/extended-learning/",
+    "https://grps.org/departments/academics/fine-arts/"
+   ],
+   "people": [
+    {
+     "name": "Dan Van Til",
+     "title": "Director",
+     "where": "district",
+     "source": "https://grps.org/departments/academics/fine-arts/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2611600",
+   "name": "Dearborn City School District",
+   "status": "found",
+   "pages": [
+    "https://dearbornschools.org/",
+    "https://dearbornschools.org/",
+    "https://dearbornschools.org/departments/",
+    "https://dearbornschools.org/departments/english-language-learners/",
+    "https://dearbornschools.org/departments/school-nurses/"
+   ],
+   "people": [
+    {
+     "name": "Rose Aldubaily",
+     "title": "EL & Compensatory Education Director",
+     "where": "district",
+     "source": "https://dearbornschools.org/departments/english-language-learners/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amal Abdulla",
+     "title": "EL & Compensatory Education Coordinator",
+     "where": "district",
+     "source": "https://dearbornschools.org/departments/english-language-learners/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2634470",
+   "name": "Utica Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.uticak12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.uticak12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "2602820",
+   "name": "Ann Arbor Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.a2schools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.a2schools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "2619950",
+   "name": "Kalamazoo Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kalamazoopublicschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.kalamazoopublicschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed w'"
+  },
+  {
+   "id": "2621150",
+   "name": "Lansing Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lansingschools.net/",
+    "https://www.lansingschools.net/departments/",
+    "https://www.lansingschools.net/departments/district-athletics/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600001",
+   "name": "Michigan Department of Corrections",
+   "status": "thin_page",
+   "pages": [
+    "http://www.michigan.gov/corrections"
+   ],
+   "people": [],
+   "note": "title: 'Access Denied'; text: 'Access Denied You don\\'t have permission to access \"http://www.michigan.gov/corrections\" on this server. Reference #18.cfed2717.1797266386.ed91bf75 https://error'"
+  },
+  {
+   "id": "2621840",
+   "name": "Livonia Public Schools School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.livoniapublicschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.livoniapublicschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "2628560",
+   "name": "Plymouth-Canton Community Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.pccs.k12.mi.us/\nCall log:\nnavigating to \"http://www.pccs.k12.mi.us/\""
+  },
+  {
+   "id": "2635190",
+   "name": "Warren Consolidated Schools",
+   "status": "found",
+   "pages": [
+    "https://www.wcskids.com/",
+    "https://www.wcskids.com/departments",
+    "https://www.wcskids.com/departments/athletics",
+    "https://www.wcskids.com/departments/curriculum___instruction",
+    "https://www.wcskids.com/departments/employee___fiscal_services"
+   ],
+   "people": [
+    {
+     "name": "Pamela Fry",
+     "title": "Executive Director of Curriculum",
+     "where": "district",
+     "source": "https://www.wcskids.com/departments/curriculum___instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2629940",
+   "name": "Rochester Community School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rochester.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rochester.k12.mi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2609570",
+   "name": "Chippewa Valley Schools",
+   "status": "found",
+   "pages": [
+    "https://www.chippewavalleyschools.org//",
+    "https://www.chippewavalleyschools.org/academics/curriculum/",
+    "https://www.chippewavalleyschools.org/academics/curriculum/elementary-math-bridges/",
+    "https://www.chippewavalleyschools.org/departments/",
+    "https://www.chippewavalleyschools.org/departments/admin/"
+   ],
+   "people": [
+    {
+     "name": "Kelly Newhouse",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.chippewavalleyschools.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Pamela Torrence",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.chippewavalleyschools.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mark Johnson",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.chippewavalleyschools.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nikki Gawlowski",
+     "title": "Preschool Supervisor",
+     "where": "district",
+     "source": "https://www.chippewavalleyschools.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Karen Langlands, Ed. D.",
+     "title": "Executive Director of Innovation and Learning",
+     "where": "district",
+     "source": "https://www.chippewavalleyschools.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Paul Sibley",
+     "title": "Executive Director of Secondary Education",
+     "where": "district",
+     "source": "https://www.chippewavalleyschools.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Marina Licari",
+     "title": "Executive Director of Elementary Education",
+     "where": "district",
+     "source": "https://www.chippewavalleyschools.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Nicole Faehner",
+     "title": "Director of State and Federal Programs and Outreach",
+     "where": "district",
+     "source": "https://www.chippewavalleyschools.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dean Sabelhaus",
+     "title": "Director for Career Technical Education",
+     "where": "district",
+     "source": "https://www.chippewavalleyschools.org/departments/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2621870",
+   "name": "L'Anse Creuse Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lc-ps.org//",
+    "https://www.lc-ps.org/departments/",
+    "https://www.lc-ps.org/departments/business-office/",
+    "https://www.lc-ps.org/departments/business-office/budget-transparency/",
+    "https://www.lc-ps.org/departments/business-office/request-use-of-school-facilities/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2635160",
+   "name": "Walled Lake Consolidated Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wlcsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wlcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2614610",
+   "name": "Forest Hills Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "http://www.fhps.net/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fhps.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "2620340",
+   "name": "Kentwood Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.kentwoodps.org/",
+    "https://www.kentwoodps.org/academics/curriculum/",
+    "https://www.kentwoodps.org/academics/personal-curriculum/",
+    "https://www.kentwoodps.org/arts/elementary-fine-arts/elementary-curriculum-guide/",
+    "https://www.kentwoodps.org/departments/"
+   ],
+   "people": [
+    {
+     "name": "Carrie Tellerico",
+     "title": "Executive Director of Elementary Education",
+     "where": "district",
+     "source": "https://www.kentwoodps.org/academics/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Brevet Bartels",
+     "title": "Executive Director of Secondary Education",
+     "where": "district",
+     "source": "https://www.kentwoodps.org/academics/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Deborah Schuitema",
+     "title": "Director of New Teacher Development and Curriculum",
+     "where": "district",
+     "source": "https://www.kentwoodps.org/academics/curriculum/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600015",
+   "name": "Wayne-Westland Community School District",
+   "status": "found",
+   "pages": [
+    "https://www.wwcsd.net/",
+    "https://www.wwcsd.net/departments/",
+    "https://www.wwcsd.net/departments/administrative-services/",
+    "https://www.wwcsd.net/departments/administrative-services/communications/",
+    "https://www.wwcsd.net/departments/administrative-services/food-and-nutrition-services/"
+   ],
+   "people": [
+    {
+     "name": "Nick Applebee",
+     "title": "Supervisor of Communications",
+     "where": "district",
+     "source": "https://www.wwcsd.net/departments/administrative-services/communications/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2614070",
+   "name": "Farmington Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.farmington.k12.mi.us/",
+    "https://www.farmington.k12.mi.us/page/administration",
+    "https://www.farmington.k12.mi.us/page/curriculum-overview",
+    "https://www.farmington.k12.mi.us/page/leadership",
+    "https://www.farmington.k12.mi.us/page/mckinney-vento-homeless-and-foster-care-student-support"
+   ],
+   "people": [
+    {
+     "name": "Margaret Hendrickson",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://www.farmington.k12.mi.us/page/curriculum-overview",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2628830",
+   "name": "Port Huron Area School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.phasd.us/",
+    "https://www.phasd.us/o/phasd/page/port-huron-schools-career-opportunities"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2633870",
+   "name": "Traverse City Area Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.tcaps.net/",
+    "https://www.tcaps.net/events?id=51212770",
+    "https://www.tcaps.net/o/tcaps/page/academics-curriculum",
+    "https://www.tcaps.net/o/tcaps/page/special-education",
+    "https://www.tcaps.net/page/academics-curriculum"
+   ],
+   "people": [
+    {
+     "name": "Tiffany Pomaville",
+     "title": "Executive Director of Special Education",
+     "where": "district",
+     "source": "https://www.tcaps.net/o/tcaps/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Teri Banish",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.tcaps.net/o/tcaps/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2618990",
+   "name": "Huron Valley Schools",
+   "status": "found",
+   "pages": [
+    "https://www.hvs.org/",
+    "https://www.hvs.org/article/3646337",
+    "https://www.hvs.org/page/administration",
+    "https://www.hvs.org/page/food-service-department",
+    "https://www.hvs.org/page/student-support-services"
+   ],
+   "people": [
+    {
+     "name": "Todd Kalmbach",
+     "title": "Executive Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.hvs.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Sara Fraza",
+     "title": "Associate Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.hvs.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Connie Gilbert",
+     "title": "Associate Director, Curriculum, Instruction & Assessment",
+     "where": "district",
+     "source": "https://www.hvs.org/page/administration",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Jennifer Kidd",
+     "title": "Director, Early Childhood Apollo Center",
+     "where": "district",
+     "source": "https://www.hvs.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Bjorkman",
+     "title": "Director, State & Federal Programs and School Improvement",
+     "where": "district",
+     "source": "https://www.hvs.org/page/administration",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Benjamin Dowker",
+     "title": "Director, Adult and Alternative Educational Programs",
+     "where": "district",
+     "source": "https://www.hvs.org/page/administration",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Randy Rouke",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "https://www.hvs.org/page/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Melynda Fenzel",
+     "title": "Coordinator, Elementary Categorical Programming",
+     "where": "district",
+     "source": "https://www.hvs.org/page/student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2609900",
+   "name": "Clarkston Community School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.clarkston.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.clarkston.k12.mi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2628950",
+   "name": "Portage Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.portageps.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2635910",
+   "name": "West Ottawa Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.westottawa.net/",
+    "https://www.westottawa.net/our-departments/",
+    "https://www.westottawa.net/student-services/",
+    "https://www.westottawa.net/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Becky Oudbier",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.westottawa.net/student-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Pat Collins",
+     "title": "Director of Student and Family Engagement",
+     "where": "district",
+     "source": "https://www.westottawa.net/student-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Kelly",
+     "title": "Director of Early Childhood Education",
+     "where": "district",
+     "source": "https://www.westottawa.net/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600005",
+   "name": "Battle Creek Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.battlecreekpublicschools.org/",
+    "https://www.battlecreekpublicschools.org/about/student-services",
+    "https://www.battlecreekpublicschools.org/programs/special-education",
+    "https://www.battlecreekpublicschools.org/about/contact",
+    "https://www.battlecreekpublicschools.org/about/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Monique Cheeks",
+     "title": "Director of Student Services and Pupil Accounting, District",
+     "where": "district",
+     "source": "https://www.battlecreekpublicschools.org/about/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Jones",
+     "title": "Student Support Services Coordinator, District",
+     "where": "district",
+     "source": "https://www.battlecreekpublicschools.org/about/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Tammy Robinson",
+     "title": "Special Education Supervisor, Special Education",
+     "where": "district",
+     "source": "https://www.battlecreekpublicschools.org/programs/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Gregory Bish",
+     "title": "Director of Elementary Education, District",
+     "where": "district",
+     "source": "https://www.battlecreekpublicschools.org/about/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Gardner",
+     "title": "Coordinator of ELL and World Languages, District",
+     "where": "district",
+     "source": "https://www.battlecreekpublicschools.org/about/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Juliette \"Jules\" Antilla",
+     "title": "Early Childhood Care Coordinator, Dudley Early Learning Center",
+     "where": "Dudley Early Learning Center",
+     "source": "https://www.battlecreekpublicschools.org/about/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2604260",
+   "name": "Bay City School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bcschools.net/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2605850",
+   "name": "Birmingham Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.birmingham.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.birmingham.k12.mi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2616350",
+   "name": "Grand Blanc Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gbcs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gbcs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "2616380",
+   "name": "Grand Haven Area Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ghaps.org/",
+    "https://www.ghaps.org/district/board-of-ed/policies-administrative-guidelines/",
+    "https://www.ghaps.org/district/departments/",
+    "https://www.ghaps.org/district/departments/business-services/",
+    "https://www.ghaps.org/district/departments/business-services/18-mill-non-homestead-millage/"
+   ],
+   "people": [
+    {
+     "name": "Mary Jane Evink",
+     "title": "Instructional Services Executive Director",
+     "where": "district",
+     "source": "https://www.ghaps.org/district/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Cassady Krumm",
+     "title": "Special Education Executive Director",
+     "where": "district",
+     "source": "https://www.ghaps.org/district/departments/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2618840",
+   "name": "Hudsonville Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hudsonvillepublicschools.org/",
+    "https://www.hudsonvillepublicschools.org/curr",
+    "https://www.hudsonvillepublicschools.org/departments/",
+    "https://www.hudsonvillepublicschools.org/student-services-and-special-education/hps-counseling-department",
+    "https://www.hudsonvillepublicschools.org/student-services-and-special-education/index"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2623820",
+   "name": "Midland Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.midlandps.org/home",
+    "https://www.midlandps.org/curriculum",
+    "https://www.midlandps.org/earlyliteracy",
+    "https://www.midlandps.org/specialservices",
+    "https://www.midlandps.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2632250",
+   "name": "South Lyon Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.slcs.us/",
+    "https://www.slcs.us/departments.php",
+    "https://www.slcs.us/departments/administration_building/business_and_finance/index.php",
+    "https://www.slcs.us/departments/administration_building/cita/academically_talented/index.php",
+    "https://www.slcs.us/departments/administration_building/cita/index.php"
+   ],
+   "people": [
+    {
+     "name": "Kelley Engblom",
+     "title": "Director of Elementary and District Programs",
+     "where": "district",
+     "source": "https://www.slcs.us/departments/administration_building/cita/index.php",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristin Weber",
+     "title": "Director of Secondary and District Programs",
+     "where": "district",
+     "source": "https://www.slcs.us/departments/administration_building/cita/index.php",
+     "confidence": "high"
+    },
+    {
+     "name": "Dan Winther",
+     "title": "Data, Assessment, and Instructional Technology Coordinator",
+     "where": "district",
+     "source": "https://www.slcs.us/departments/administration_building/cita/index.php",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680520",
+   "name": "Ingham ISD",
+   "status": "found",
+   "pages": [
+    "https://www.inghamisd.org/",
+    "https://www.inghamisd.org/about-us/our-impact/leadership/",
+    "https://www.inghamisd.org/about-us/our-impact/special-education-facilities-bond/",
+    "https://www.inghamisd.org/about-us/our-service-area/parentadvisorycommittee/",
+    "https://www.inghamisd.org/families-community/special-education-resources/"
+   ],
+   "people": [
+    {
+     "name": "Alex Gaitan-Flores",
+     "title": "Supervisor, Early On",
+     "where": "district",
+     "source": "https://www.inghamisd.org/about-us/our-impact/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Noelle Duvall",
+     "title": "Director, Mental Health & Wellness",
+     "where": "district",
+     "source": "https://www.inghamisd.org/about-us/our-impact/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brian Grew",
+     "title": "Director, Itinerant Services",
+     "where": "district",
+     "source": "https://www.inghamisd.org/about-us/our-impact/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shalonda James Garza",
+     "title": "Clinical Supervisor, Mental Health & Wellness",
+     "where": "district",
+     "source": "https://www.inghamisd.org/about-us/our-impact/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michele Lambaria",
+     "title": "Director, Early Childhood, Special Education Birth to 3",
+     "where": "district",
+     "source": "https://www.inghamisd.org/about-us/our-impact/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole LaRue",
+     "title": "Director, Special Education Finance and Pupil Accounting",
+     "where": "district",
+     "source": "https://www.inghamisd.org/about-us/our-impact/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Beth Longshore",
+     "title": "Director, Student Support Services",
+     "where": "district",
+     "source": "https://www.inghamisd.org/about-us/our-impact/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lanea Martin",
+     "title": "Director, Organizational Learning",
+     "where": "district",
+     "source": "https://www.inghamisd.org/about-us/our-impact/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michel McDonald",
+     "title": "Director, Transition & Itinerant Services",
+     "where": "district",
+     "source": "https://www.inghamisd.org/about-us/our-impact/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Greg Molenda",
+     "title": "Director, Technical Assistance and Program Accountability",
+     "where": "district",
+     "source": "https://www.inghamisd.org/about-us/our-impact/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michelle Ruh",
+     "title": "Director, Student Instructional Services",
+     "where": "district",
+     "source": "https://www.inghamisd.org/about-us/our-impact/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Sabo",
+     "title": "Director, Early Childhood, Special Education Birth to 3",
+     "where": "district",
+     "source": "https://www.inghamisd.org/about-us/our-impact/leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2614520",
+   "name": "Flint School District of the City of",
+   "status": "found",
+   "pages": [
+    "https://www.flintschools.org/",
+    "https://www.flintschools.org/page/athletic-department",
+    "https://www.flintschools.org/page/curriculum",
+    "https://www.flintschools.org/page/fboe-and-administration-communications",
+    "https://www.flintschools.org/page/operations-and-maintenance-department"
+   ],
+   "people": [
+    {
+     "name": "Michael Maienbrook",
+     "title": "Director of Community Education & Athletics",
+     "where": "district",
+     "source": "https://www.flintschools.org/page/athletic-department",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2619620",
+   "name": "Jackson Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jpsk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jpsk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2625740",
+   "name": "Grosse Pointe Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gpschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gpschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "2633540",
+   "name": "Taylor School District",
+   "status": "none_listed",
+   "pages": [
+    "https://taylorschools.net/",
+    "https://taylorschools.net/232686_2",
+    "https://taylorschools.net/core-curriculum",
+    "https://taylorschools.net/curriculum",
+    "https://taylorschools.net/curriculum-home"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2636660",
+   "name": "Zeeland Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.zps.org//",
+    "https://www.zps.org/about-us/curriculum/",
+    "https://www.zps.org/about-us/curriculum/academics/",
+    "https://www.zps.org/about-us/curriculum/assessment/",
+    "https://www.zps.org/about-us/curriculum/read-by-grade-3-law/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2616470",
+   "name": "Grandville Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gpsbulldogs.org/",
+    "https://www.gpsbulldogs.org/apps/pages/index.jsp?uREC_ID=279068&type=d",
+    "https://www.gpsbulldogs.org/apps/pages/index.jsp?uREC_ID=279589&type=d",
+    "https://www.gpsbulldogs.org/apps/pages/QuestionsConcerns",
+    "https://www.gpsbulldogs.org/apps/pages/StaffDirectory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2618030",
+   "name": "Hazel Park School District of the City of",
+   "status": "found",
+   "pages": [
+    "https://www.hazelparkschools.org/",
+    "https://www.hazelparkschools.org/board-of-education/administrative-regulations/",
+    "https://www.hazelparkschools.org/departments/",
+    "https://www.hazelparkschools.org/departments/administration/",
+    "https://www.hazelparkschools.org/departments/athletics/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Megan Papasian-Broadwell",
+     "title": "Executive Director of Student Services",
+     "where": "district",
+     "source": "https://www.hazelparkschools.org/departments/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Bregier",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.hazelparkschools.org/departments/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tracy Murphy",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.hazelparkschools.org/departments/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Samantha Geldhof",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.hazelparkschools.org/departments/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Debbie Kondek",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.hazelparkschools.org/departments/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Charles Pleiness",
+     "title": "Director of Communications & Athletics",
+     "where": "district",
+     "source": "https://www.hazelparkschools.org/departments/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Charles Pleiness",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.hazelparkschools.org/departments/athletics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christopher Rattee",
+     "title": "Assistant Athletic Director",
+     "where": "district",
+     "source": "https://www.hazelparkschools.org/departments/athletics/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2619830",
+   "name": "Jenison Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.jpsonline.org/",
+    "https://www.jpsonline.org/page/central-office",
+    "https://www.jpsonline.org/page/leadership",
+    "https://www.jpsonline.org/forms/contact-form",
+    "https://www.jpsonline.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Kristy Rogalla",
+     "title": "Director of Teaching & Learning TK-6",
+     "where": "district",
+     "source": "https://www.jpsonline.org/page/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Alana Kooi",
+     "title": "Director of Teaching & Learning 7-12",
+     "where": "district",
+     "source": "https://www.jpsonline.org/page/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Julie Roby",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.jpsonline.org/page/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Johnston",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.jpsonline.org/page/leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2620730",
+   "name": "Lake Orion Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lakeorionschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lakeorionschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2621600",
+   "name": "Lincoln Park School District of the City of",
+   "status": "found",
+   "pages": [
+    "https://www.lincolnparkpublicschools.com/",
+    "https://www.lincolnparkpublicschools.com/apps/pages/index.jsp?uREC_ID=445836&type=d&pREC_ID=961367",
+    "https://www.lincolnparkpublicschools.com/apps/pages/index.jsp?uREC_ID=445841&type=d&pREC_ID=961379",
+    "https://www.lincolnparkpublicschools.com/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Robyn Castle",
+     "title": "Executive Director of Special Education",
+     "where": "district",
+     "source": "https://www.lincolnparkpublicschools.com/apps/pages/index.jsp?uREC_ID=445841&type=d&pREC_ID=961379",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2625560",
+   "name": "Niles Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://nilesschools.org/",
+    "https://nilesschools.org/",
+    "https://nilesschools.org/ncs/about-ncs/schools/ballard-elementary-school/district/departments/curriculum/",
+    "https://nilesschools.org/ncs/about-ncs/schools/ballard-elementary-school/district/departments/superintendent/",
+    "https://nilesschools.org/ncs/about-ncs/schools/ballard-elementary-school/district/departments/superintendent/?ref=53"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2626130",
+   "name": "Novi Community School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.novi.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.novi.k12.mi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "2628740",
+   "name": "Pontiac City School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pontiac.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pontiac.k12.mi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2632310",
+   "name": "Southfield Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.southfieldk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.southfieldk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2607890",
+   "name": "Carman-Ainsworth Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.carman.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.carman.k12.mi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2618720",
+   "name": "Howell Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.howellschools.com/",
+    "https://www.howellschools.com/academics/curriculum",
+    "https://www.howellschools.com/academics/curriculum/curriculum_standards",
+    "https://www.howellschools.com/academics/curriculum/curriculum_subjects"
+   ],
+   "people": [],
+   "note": "skip https://www.howellschools.com/academics/curriculum/CurriculumApprovalProcess: Error; "
+  }
+ ]
+}

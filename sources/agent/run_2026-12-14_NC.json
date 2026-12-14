@@ -1,0 +1,954 @@
+{
+ "state": "NC",
+ "districts": [
+  {
+   "id": "3704720",
+   "name": "Wake County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wcpss.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wcpss.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3702970",
+   "name": "Charlotte-Mecklenburg Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cmsk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cmsk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3701920",
+   "name": "Guilford County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gcsnc.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gcsnc.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3700011",
+   "name": "Cumberland County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ccs.k12.nc.us/",
+    "https://www.ccs.k12.nc.us/article/3650806",
+    "https://www.ccs.k12.nc.us/documents/departments/operations/bids/693790",
+    "https://www.ccs.k12.nc.us/o/ccs/page/departments",
+    "https://www.ccs.k12.nc.us/o/ccs/page/k-12-curriculum-and-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3701500",
+   "name": "Winston Salem / Forsyth County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.wsfcs.k12.nc.us/",
+    "https://www.wsfcs.k12.nc.us/page/wsfcs-contact-us",
+    "https://www.wsfcs.k12.nc.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Brad Fisher",
+     "title": "Athletic Director",
+     "where": "Reynolds High School",
+     "source": "https://www.wsfcs.k12.nc.us/",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3701260",
+   "name": "Durham Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.dpsnc.net/",
+    "https://www.dpsnc.net/page/departments"
+   ],
+   "people": [
+    {
+     "name": "Paula Januzzi-Godfrey",
+     "title": "Media Coordinator",
+     "where": "Glenn Elementary School",
+     "source": "https://www.dpsnc.net/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Antonio King",
+     "title": "Athletic Director",
+     "where": "Jordan High School",
+     "source": "https://www.dpsnc.net/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3701620",
+   "name": "Gaston County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gaston.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gaston.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3704620",
+   "name": "Union County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ucpsnc.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ucpsnc.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3702370",
+   "name": "Johnston County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.johnston.k12.nc.us/",
+    "https://www.johnston.k12.nc.us/o/jcps/events?id=60933620",
+    "https://www.johnston.k12.nc.us/o/jcps/events?id=60933621",
+    "https://www.johnston.k12.nc.us/o/jcps/events?id=60933625",
+    "https://www.johnston.k12.nc.us/o/jcps/page/high-school-choice-programs"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700450",
+   "name": "Buncombe County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.buncombeschools.org/",
+    "https://www.buncombeschools.org/article/3652589"
+   ],
+   "people": [
+    {
+     "name": "Dr. Theresa Melenas",
+     "title": "Director of Secondary Education",
+     "where": "district",
+     "source": "https://www.buncombeschools.org/article/3652589",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700530",
+   "name": "Cabarrus County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cabarrus.k12.nc.us/",
+    "https://www.cabarrus.k12.nc.us/10671_4",
+    "https://www.cabarrus.k12.nc.us/10672_4",
+    "https://www.cabarrus.k12.nc.us/19880_1",
+    "https://www.cabarrus.k12.nc.us/31455_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3703330",
+   "name": "New Hanover County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nhcs.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nhcs.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "3700012",
+   "name": "Pitt County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pitt.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pitt.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3703450",
+   "name": "Onslow County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.onslow.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.onslow.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3700030",
+   "name": "Alamance-Burlington Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.abss.k12.nc.us/",
+    "https://www.abss.k12.nc.us/page/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3702310",
+   "name": "Iredell-Statesville Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.iss.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.iss.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3703930",
+   "name": "Public Schools of Robeson County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.robeson.k12.nc.us/",
+    "https://www.robeson.k12.nc.us/documents/departments/staff-development/141666"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3701140",
+   "name": "Davidson County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.davidson.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.davidson.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3704050",
+   "name": "Rowan-Salisbury Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rssed.org/",
+    "https://www.rssed.org/169833_2",
+    "https://www.rssed.org/440630_2",
+    "https://www.rssed.org/student-services",
+    "https://www.rssed.org/district-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3704880",
+   "name": "Wayne County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.waynecountyschools.org/",
+    "https://www.waynecountyschools.org/events?id=68802625",
+    "https://www.waynecountyschools.org/o/wcps/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3703780",
+   "name": "Randolph County School System",
+   "status": "none_listed",
+   "pages": [
+    "https://www.randolph.k12.nc.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3702010",
+   "name": "Harnett County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.harnett.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.harnett.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3700690",
+   "name": "Catawba County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.catawbaschools.net/",
+    "https://www.catawbaschools.net/departments",
+    "https://www.catawbaschools.net/district-leadership",
+    "https://www.catawbaschools.net/student-services",
+    "https://www.catawbaschools.net/directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700900",
+   "name": "Cleveland County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.clevelandcountyschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.clevelandcountyschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed w'"
+  },
+  {
+   "id": "3700480",
+   "name": "Burke County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.burke.k12.nc.us/",
+    "https://www.burke.k12.nc.us/article/3038632",
+    "https://www.burke.k12.nc.us/page/special-education-process",
+    "https://www.burke.k12.nc.us/staff?filter_ids=682491",
+    "https://www.burke.k12.nc.us/staff"
+   ],
+   "people": [
+    {
+     "name": "CHRISTIE ABERNATHY",
+     "title": "Director - Advanced Learning / Testing and Accountability",
+     "where": "district",
+     "source": "https://www.burke.k12.nc.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "CASEY ROGERS",
+     "title": "Director - CTE / Athletics",
+     "where": "district",
+     "source": "https://www.burke.k12.nc.us/staff?filter_ids=682491",
+     "confidence": "high"
+    },
+    {
+     "name": "NATASHA WILLIAMS",
+     "title": "Coordinator - CTE/CIMC",
+     "where": "district",
+     "source": "https://www.burke.k12.nc.us/staff?filter_ids=682491",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3703310",
+   "name": "Craven County Board of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cravenk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cravenk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3700580",
+   "name": "Caldwell County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.caldwellschools.com/",
+    "https://www.caldwellschools.com/115716_2",
+    "https://www.caldwellschools.com/12809_1",
+    "https://www.caldwellschools.com/44398_3",
+    "https://www.caldwellschools.com/44501_3"
+   ],
+   "people": [
+    {
+     "name": "Dr. Ryan Cooper",
+     "title": "Student Support Services Director",
+     "where": "district",
+     "source": "https://www.caldwellschools.com/44398_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Carol Sturgis",
+     "title": "Student Outreach Homeless Liaison Foster Care Point of Contact Title IX Coord.",
+     "where": "district",
+     "source": "https://www.caldwellschools.com/44398_3",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Traci Waters",
+     "title": "English as a Second Language Coord.",
+     "where": "district",
+     "source": "https://www.caldwellschools.com/44398_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3705020",
+   "name": "Wilson County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wilsonschoolsnc.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wilsonschoolsnc.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3703090",
+   "name": "Moore County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ncmcs.org/",
+    "https://www.ncmcs.org/about_us/departments",
+    "https://www.ncmcs.org/about_us/departments/communications/mcs_news/2025-2026",
+    "https://www.ncmcs.org/about_us/departments/communications/mcs_news/2025-2026/student_begins_construction_pre-_apprenticeship",
+    "https://www.ncmcs.org/about_us/departments/human_resources/employee_portal"
+   ],
+   "people": [
+    {
+     "name": "Nichole Jaffee",
+     "title": "Union Pines High School Career Development Coordinator",
+     "where": "Union Pines High School",
+     "source": "https://www.ncmcs.org/about_us/departments/communications/mcs_news/2025-2026/student_begins_construction_pre-_apprenticeship",
+     "confidence": "high"
+    },
+    {
+     "name": "Tannelaine Wilson",
+     "title": "Moore County Schools Work-Based Learning Coordinator",
+     "where": "district",
+     "source": "https://www.ncmcs.org/about_us/departments/communications/mcs_news/2025-2026/student_begins_construction_pre-_apprenticeship",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3703990",
+   "name": "Rockingham County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rock.k12.nc.us/",
+    "https://www.rock.k12.nc.us/o/rcs/page/curriculum",
+    "https://www.rock.k12.nc.us/page/curriculum",
+    "https://www.rock.k12.nc.us/page/curriculum-and-standards",
+    "https://www.rock.k12.nc.us/page/curriculum-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3702100",
+   "name": "Henderson County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.hendersoncountypublicschoolsnc.org/",
+    "https://www.hendersoncountypublicschoolsnc.org//student-services/",
+    "https://www.hendersoncountypublicschoolsnc.org/administrative-services/admission-affidavits/",
+    "https://www.hendersoncountypublicschoolsnc.org/administrative-services/facility-rental/",
+    "https://www.hendersoncountypublicschoolsnc.org/administrative-services/reassignment"
+   ],
+   "people": [
+    {
+     "name": "Michael Gates",
+     "title": "Director of Exceptional Children",
+     "where": "district",
+     "source": "https://www.hendersoncountypublicschoolsnc.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shannon Auten",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.hendersoncountypublicschoolsnc.org//student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3702680",
+   "name": "Lincoln County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lincoln.k12.nc.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3703270",
+   "name": "Nash County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ncpschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ncpschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3704320",
+   "name": "Stanly County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.stanlycountyschools.org/",
+    "https://www.stanlycountyschools.org/apps/pages/index.jsp?uREC_ID=1226086&type=d&pREC_ID=1460107",
+    "https://www.stanlycountyschools.org/apps/pages/index.jsp?uREC_ID=1226436&type=d&pREC_ID=1460258",
+    "https://www.stanlycountyschools.org/apps/contact/",
+    "https://www.stanlycountyschools.org/apps/pages/index.jsp?uREC_ID=1225987&type=d&pREC_ID=2242382"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Jolene Graham",
+     "title": "Director of Elementary Education and Federal Programs",
+     "where": "district",
+     "source": "https://www.stanlycountyschools.org/apps/pages/index.jsp?uREC_ID=1226086&type=d&pREC_ID=1460107",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Lauren Raper",
+     "title": "Director of Secondary Education",
+     "where": "district",
+     "source": "https://www.stanlycountyschools.org/apps/pages/index.jsp?uREC_ID=1226086&type=d&pREC_ID=1460107",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Mandy Melton",
+     "title": "Director of Career and Technical Education",
+     "where": "district",
+     "source": "https://www.stanlycountyschools.org/apps/pages/index.jsp?uREC_ID=1226086&type=d&pREC_ID=1460107",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Tim Hatley",
+     "title": "Director of Testing and Accountability",
+     "where": "district",
+     "source": "https://www.stanlycountyschools.org/apps/pages/index.jsp?uREC_ID=1226086&type=d&pREC_ID=1460107",
+     "confidence": "high"
+    },
+    {
+     "name": "Judith Taylor",
+     "title": "Executive Director of Student Services & Athletics",
+     "where": "district",
+     "source": "https://www.stanlycountyschools.org/apps/pages/index.jsp?uREC_ID=1226436&type=d&pREC_ID=1460258",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3704950",
+   "name": "Wilkes County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.wilkescountyschools.org/",
+    "https://www.wilkescountyschools.org/apps/pages/index.jsp?uREC_ID=427861&type=d&pREC_ID=934039",
+    "https://www.wilkescountyschools.org/apps/pages/index.jsp?uREC_ID=428272&type=d&pREC_ID=945945",
+    "https://www.wilkescountyschools.org/apps/staff/",
+    "https://www.wilkescountyschools.org/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "David Johnson",
+     "title": "Director of Secondary Education, Athletics, School Safety, and CTE",
+     "where": "district",
+     "source": "https://www.wilkescountyschools.org/apps/pages/index.jsp?uREC_ID=427861&type=d&pREC_ID=934039",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeffrey Johnson",
+     "title": "Director of Pre-K and Elementary Education",
+     "where": "district",
+     "source": "https://www.wilkescountyschools.org/apps/pages/index.jsp?uREC_ID=427861&type=d&pREC_ID=934039",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Blankenship",
+     "title": "Director of Exceptional Children",
+     "where": "district",
+     "source": "https://www.wilkescountyschools.org/apps/pages/index.jsp?uREC_ID=427861&type=d&pREC_ID=934039",
+     "confidence": "high"
+    },
+    {
+     "name": "Lori Holguin",
+     "title": "ML Coordinator",
+     "where": "district",
+     "source": "https://www.wilkescountyschools.org/apps/pages/index.jsp?uREC_ID=427861&type=d&pREC_ID=934039",
+     "confidence": "high"
+    },
+    {
+     "name": "Angie Lamb",
+     "title": "AIG and Enhancements Coordinator",
+     "where": "district",
+     "source": "https://www.wilkescountyschools.org/apps/pages/index.jsp?uREC_ID=427861&type=d&pREC_ID=934039",
+     "confidence": "high"
+    },
+    {
+     "name": "April Marr",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.wilkescountyschools.org/apps/pages/index.jsp?uREC_ID=427861&type=d&pREC_ID=934039",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Dion Stocks",
+     "title": "Director of Accountability, Cultural Arts, Healthy Living, 504, and Multi-Tiered System of Supports (MTSS)",
+     "where": "district",
+     "source": "https://www.wilkescountyschools.org/apps/pages/index.jsp?uREC_ID=427861&type=d&pREC_ID=934039",
+     "confidence": "high"
+    },
+    {
+     "name": "Whitney Abrams",
+     "title": "Career and Technical Education Curriculum and Instruction Management Coordinator/Special Populations Coordinator",
+     "where": "district",
+     "source": "https://www.wilkescountyschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "JordAnne Belcher",
+     "title": "GEAR UP Coordinator",
+     "where": "district",
+     "source": "https://www.wilkescountyschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jody Freeman",
+     "title": "GEAR UP Coordinator",
+     "where": "district",
+     "source": "https://www.wilkescountyschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Whittington",
+     "title": "GEAR UP Coordinator",
+     "where": "district",
+     "source": "https://www.wilkescountyschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Styers",
+     "title": "Career Development Coordinator/Work-Based Learning Coordinator",
+     "where": "district",
+     "source": "https://www.wilkescountyschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Paula Farmer",
+     "title": "Digital Learning Facilitator/Media Program Coordinator",
+     "where": "district",
+     "source": "https://www.wilkescountyschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tamara Roath",
+     "title": "Pre-K Coordinator",
+     "where": "district",
+     "source": "https://www.wilkescountyschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Holman",
+     "title": "EC Preschool Coordinator",
+     "where": "district",
+     "source": "https://www.wilkescountyschools.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700750",
+   "name": "Chatham County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.chatham.k12.nc.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3701320",
+   "name": "Edgecombe County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ecps.us/",
+    "https://www.ecps.us/apps/pages/index.jsp?uREC_ID=4456158&type=d",
+    "https://www.ecps.us/apps/pages/index.jsp?uREC_ID=4456372&type=d",
+    "https://www.ecps.us/apps/pages/index.jsp?uREC_ID=4456538&type=d&pREC_ID=2718763",
+    "https://www.ecps.us/apps/pages/index.jsp?uREC_ID=4459378&type=d"
+   ],
+   "people": [
+    {
+     "name": "Sherika King",
+     "title": "Student Support Services Director",
+     "where": "district",
+     "source": "https://www.ecps.us/apps/pages/index.jsp?uREC_ID=4456372&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700420",
+   "name": "Brunswick County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bcswan.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bcswan.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3700720",
+   "name": "Chapel Hill-Carrboro City Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.chccs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.chccs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3704410",
+   "name": "Surry County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.surry.k12.nc.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3703570",
+   "name": "Pender County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pender.k12.nc.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3704140",
+   "name": "Sampson County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sampson.k12.nc.us/",
+    "https://www.sampson.k12.nc.us/documents/departments/finance/rfq%2Frfp-listings/772612"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700630",
+   "name": "Carteret County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.carteretcountyschools.org/",
+    "https://www.carteretcountyschools.org/documents/departments/transportation/charter-bus-operators-%26-related-forms/808586",
+    "https://www.carteretcountyschools.org/documents/departments/transportation/forms%2C-waivers-and-agreements/808588",
+    "https://www.carteretcountyschools.org/documents/departments/transportation/requirements-%26-study-guide/808584",
+    "https://www.carteretcountyschools.org/documents/departments/transportation/sections/808562"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3702610",
+   "name": "Lenoir County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lcpsnc.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3704380",
+   "name": "Stokes County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stokes.k12.nc.us/",
+    "https://www.stokes.k12.nc.us/article/2671524"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3701530",
+   "name": "Franklin County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fcschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fcschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3702560",
+   "name": "Lee County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lee.k12.nc.us/",
+    "https://www.lee.k12.nc.us/events?id=58156934",
+    "https://www.lee.k12.nc.us/events?id=58157004",
+    "https://www.lee.k12.nc.us/o/lcs/page/curriculum-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3704080",
+   "name": "Rutherford County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.rcsnc.org/",
+    "https://www.rcsnc.org/apps/pages/index.jsp?uREC_ID=1621804&type=d&pREC_ID=1758898",
+    "https://www.rcsnc.org/apps/pages/index.jsp?uREC_ID=3652334&type=d&pREC_ID=2414791",
+    "https://www.rcsnc.org/apps/pages/index.jsp?uREC_ID=4432749&type=d&pREC_ID=staff",
+    "https://www.rcsnc.org/apps/contact"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Michelle Alcorn",
+     "title": "Director of Exceptional Children's Programs/MTSS and 504 Support",
+     "where": "district",
+     "source": "https://www.rcsnc.org/apps/pages/index.jsp?uREC_ID=4432749&type=d&pREC_ID=staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Keith Silver",
+     "title": "Director of Federal Programs/Director of K-8 Curriculum",
+     "where": "district",
+     "source": "https://www.rcsnc.org/apps/pages/index.jsp?uREC_ID=4432749&type=d&pREC_ID=staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Mark Snyder",
+     "title": "Coordinator of Testing, Accountability and Student Services",
+     "where": "district",
+     "source": "https://www.rcsnc.org/apps/pages/index.jsp?uREC_ID=4432749&type=d&pREC_ID=staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Tina Dobbins",
+     "title": "Testing Data Coordinator",
+     "where": "district",
+     "source": "https://www.rcsnc.org/apps/pages/index.jsp?uREC_ID=4432749&type=d&pREC_ID=staff",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mr. Ritchie Garland",
+     "title": "AIG Coordinator",
+     "where": "district",
+     "source": "https://www.rcsnc.org/apps/pages/index.jsp?uREC_ID=1621804&type=d&pREC_ID=1758898",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3704650",
+   "name": "Vance County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.vcs.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.vcs.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3702040",
+   "name": "Haywood County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.haywood.k12.nc.us/",
+    "https://www.haywood.k12.nc.us/about-us/leadership/",
+    "http://www.haywood.k12.nc.us/resources/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Karley Wells",
+     "title": "Curriculum and Instruction: Elementary Schools",
+     "where": "district",
+     "source": "https://www.haywood.k12.nc.us/about-us/leadership/",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Charly Inman",
+     "title": "High Schools",
+     "where": "district",
+     "source": "https://www.haywood.k12.nc.us/about-us/leadership/",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Brandi Stephenson",
+     "title": "Exceptional Children",
+     "where": "district",
+     "source": "https://www.haywood.k12.nc.us/about-us/leadership/",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Charly Inman",
+     "title": "Federal Programs/Title I",
+     "where": "district",
+     "source": "https://www.haywood.k12.nc.us/about-us/leadership/",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Stephanie Benson",
+     "title": "Career & Technical Education",
+     "where": "district",
+     "source": "https://www.haywood.k12.nc.us/about-us/leadership/",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Teresa Cook",
+     "title": "AIG",
+     "where": "district",
+     "source": "https://www.haywood.k12.nc.us/about-us/leadership/",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Teresa Cook",
+     "title": "Testing and Accountability",
+     "where": "district",
+     "source": "https://www.haywood.k12.nc.us/about-us/leadership/",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Jenny Wood",
+     "title": "Arts Education",
+     "where": "district",
+     "source": "https://www.haywood.k12.nc.us/about-us/leadership/",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Brian Wyatt",
+     "title": "Library Media",
+     "where": "district",
+     "source": "https://www.haywood.k12.nc.us/about-us/leadership/",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

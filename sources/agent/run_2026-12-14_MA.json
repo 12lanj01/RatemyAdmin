@@ -1,0 +1,1663 @@
+{
+ "state": "MA",
+ "districts": [
+  {
+   "id": "2502790",
+   "name": "Boston",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bostonpublicschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bostonpublicschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "2511130",
+   "name": "Springfield",
+   "status": "found",
+   "pages": [
+    "https://www.springfieldpublicschools.com/",
+    "https://www.springfieldpublicschools.com/cms/One.aspx?portalId=494689&pageId=219489546",
+    "https://www.springfieldpublicschools.com/departments",
+    "https://www.springfieldpublicschools.com/departments/OITA",
+    "https://www.springfieldpublicschools.com/departments/OITA/c_s_ed_week_2026"
+   ],
+   "people": [
+    {
+     "name": "Dwayne Early",
+     "title": "Department Head, Athletics",
+     "where": "district",
+     "source": "https://www.springfieldpublicschools.com/departments",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Dr. Marisa McCarthy",
+     "title": "Department Head, Exceptional Learning and Related Services",
+     "where": "district",
+     "source": "https://www.springfieldpublicschools.com/departments",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Terry Powe",
+     "title": "Department Head, Instruction",
+     "where": "district",
+     "source": "https://www.springfieldpublicschools.com/departments",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Sacha Garcia-Mailloux",
+     "title": "Department Head, Multilingual Learners",
+     "where": "district",
+     "source": "https://www.springfieldpublicschools.com/departments",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Dr. Yolanda Johnson",
+     "title": "Department Head, Student Services and Post-Secondary Success",
+     "where": "district",
+     "source": "https://www.springfieldpublicschools.com/departments",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2513230",
+   "name": "Worcester",
+   "status": "found",
+   "pages": [
+    "https://www.worcesterschools.org/",
+    "https://www.worcesterschools.org/documents/about/departments-%26-offices/nursing/health-documents-%2F-forms/559423",
+    "https://www.worcesterschools.org/events?id=66548785",
+    "https://www.worcesterschools.org/o/wps/page/special-education-intervention-services",
+    "https://www.worcesterschools.org/page/culture-and-climate-office"
+   ],
+   "people": [
+    {
+     "name": "Tammy Murray, Ed.D.",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.worcesterschools.org/o/wps/page/special-education-intervention-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Gina Creamer",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.worcesterschools.org/o/wps/page/special-education-intervention-services",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tom Toney",
+     "title": "Administrative Director of Positive Youth Development",
+     "where": "district",
+     "source": "https://www.worcesterschools.org/page/culture-and-climate-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeffrey Creamer",
+     "title": "Director of Student Supports and Engagement",
+     "where": "district",
+     "source": "https://www.worcesterschools.org/page/culture-and-climate-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2507110",
+   "name": "Lynn",
+   "status": "found",
+   "pages": [
+    "https://www.lynnschools.org/",
+    "https://www.lynnschools.org/253324_3",
+    "https://www.lynnschools.org/80364_4",
+    "https://www.lynnschools.org/84121_4",
+    "https://www.lynnschools.org/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Julie Carroll",
+     "title": "Assistant Director of Curriculum \u2013 Music",
+     "where": "district",
+     "source": "https://www.lynnschools.org/80364_4",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2507020",
+   "name": "Lowell",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lowell.k12.ma.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lowell.k12.ma.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2506660",
+   "name": "Lawrence",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lawrence.k12.ma.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lawrence.k12.ma.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2503090",
+   "name": "Brockton",
+   "status": "found",
+   "pages": [
+    "https://www.bpsma.org/",
+    "https://www.bpsma.org/apps/pages/index.jsp?uREC_ID=4408273&type=d&pREC_ID=2636957",
+    "https://www.bpsma.org/apps/pages/index.jsp?uREC_ID=4408279&type=d",
+    "https://www.bpsma.org/apps/pages/index.jsp?uREC_ID=4408279&type=d&pREC_ID=2636970",
+    "https://www.bpsma.org/apps/pages/index.jsp?uREC_ID=4408288&type=d&pREC_ID=2636985"
+   ],
+   "people": [
+    {
+     "name": "Jami Langley",
+     "title": "Associate Director of Exceptional Learning (Special Education)",
+     "where": "district",
+     "source": "https://www.bpsma.org/apps/pages/index.jsp?uREC_ID=4408279&type=d&pREC_ID=2636970",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2508430",
+   "name": "New Bedford",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newbedfordschools.org/",
+    "https://www.newbedfordschools.org/190971_3",
+    "https://www.newbedfordschools.org/320546_2",
+    "https://www.newbedfordschools.org/66513_4",
+    "https://www.newbedfordschools.org/fnsdepartmentinformation"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2508610",
+   "name": "Newton",
+   "status": "thin_page",
+   "pages": [
+    "https://www.newton.k12.ma.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.newton.k12.ma.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2504830",
+   "name": "Fall River",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fallriverschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fallriverschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2509870",
+   "name": "Quincy",
+   "status": "found",
+   "pages": [
+    "https://www.quincypublicschools.com/#/",
+    "https://www.quincypublicschools.com/district_contact_directory/administrators",
+    "https://www.quincypublicschools.com/family_resources/family/student_registration/search_directory",
+    "https://www.quincypublicschools.com/our_district/academic_programs/special_education"
+   ],
+   "people": [
+    {
+     "name": "Jill Bernardo",
+     "title": "Coordinator of Career & Technical Education",
+     "where": "district",
+     "source": "https://www.quincypublicschools.com/district_contact_directory/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Julie Graham",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.quincypublicschools.com/district_contact_directory/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Kyranis",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.quincypublicschools.com/district_contact_directory/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Leary",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.quincypublicschools.com/district_contact_directory/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Courtney Mitchell",
+     "title": "McKinney-Vento Coordinator",
+     "where": "district",
+     "source": "https://www.quincypublicschools.com/district_contact_directory/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Kevin Mahoney",
+     "title": "Director of Athletics & Wellness",
+     "where": "district",
+     "source": "https://www.quincypublicschools.com/district_contact_directory/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Marani",
+     "title": "Senior Director of Curriculum",
+     "where": "district",
+     "source": "https://www.quincypublicschools.com/district_contact_directory/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Cara Pekarcik, Ed.D.",
+     "title": "Coordinator of Science K-12",
+     "where": "district",
+     "source": "https://www.quincypublicschools.com/district_contact_directory/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Tierney",
+     "title": "Coordinator of Data & Assessment",
+     "where": "district",
+     "source": "https://www.quincypublicschools.com/district_contact_directory/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Bridget Vaughan",
+     "title": "Coordinator of ELA and Literacy",
+     "where": "district",
+     "source": "https://www.quincypublicschools.com/district_contact_directory/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Wojcik",
+     "title": "Director of English Learner Education PreK-12",
+     "where": "district",
+     "source": "https://www.quincypublicschools.com/district_contact_directory/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Quinn",
+     "title": "Coordinator of Math Programs, Grades K-8",
+     "where": "district",
+     "source": "https://www.quincypublicschools.com/district_contact_directory/administrators",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://www.quincypublicschools.com/family_resources/family/student_registration/street_directory: Error; "
+  },
+  {
+   "id": "2505970",
+   "name": "Haverhill",
+   "status": "found",
+   "pages": [
+    "https://www.haverhill-ps.org/",
+    "https://www.haverhill-ps.org/business-department",
+    "https://www.haverhill-ps.org/curriculum",
+    "https://www.haverhill-ps.org/curriculum-health-and-wellness",
+    "https://www.haverhill-ps.org/departments-curriculum"
+   ],
+   "people": [
+    {
+     "name": "Megan Arivella",
+     "title": "Supervisor of School Counseling, Grades K-12",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Irene Collins",
+     "title": "Assessment Coordinator and Data Coach",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Meghan Correll",
+     "title": "Coach/Coordinator Health & Wellness, Grades K-12",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Meghan DeLong",
+     "title": "Supervisor of Science & Technology, Grades K-12",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Hatfield",
+     "title": "Supervisor of Fine & Performing Arts, Grades PreK-12",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Victoria Kelley",
+     "title": "Supervisor Career & Technical Education, Grades 5-12",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Catherine Lally",
+     "title": "Supervisor of Mathematics, Grade K-12",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Peterson",
+     "title": "Supervisor of English Language Arts, Grades K-12",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Arivella",
+     "title": "Supervisor of School Counseling, Grades K-12",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/departments-curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Irene Collins",
+     "title": "Assessment Coordinator and Data Coach",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/departments-curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Meghan Correll",
+     "title": "Coach/Coordinator Health & Wellness, Grades K-12",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/departments-curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Meghan DeLong",
+     "title": "Supervisor of Science & Technology, Grades K-12",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/departments-curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Hatfield",
+     "title": "Supervisor of Fine & Performing Arts, Grades PreK-12",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/departments-curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Victoria Kelley",
+     "title": "Supervisor Career & Technical Education, Grades 5-12",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/departments-curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Catherine Lally",
+     "title": "Supervisor of Mathematics, Grade K-12",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/departments-curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Peterson",
+     "title": "Supervisor of English Language Arts, Grades K-12",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/departments-curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Meghan Correll",
+     "title": "District Coach/Coordinator K-12 Health & Wellness",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/curriculum-health-and-wellness",
+     "confidence": "high"
+    },
+    {
+     "name": "Thomas O\u2019Brien",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.haverhill-ps.org/curriculum-health-and-wellness",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2503660",
+   "name": "Chicopee",
+   "status": "found",
+   "pages": [
+    "https://www.chicopeeps.org/en-US",
+    "https://www.chicopeeps.org/en-US/pages/3e621c74-eee2-4c74-8533-654003930fd6"
+   ],
+   "people": [
+    {
+     "name": "Robert Carey",
+     "title": "Special Ed Coordinator",
+     "where": "district",
+     "source": "https://www.chicopeeps.org/en-US/pages/3e621c74-eee2-4c74-8533-654003930fd6",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen Coelho",
+     "title": "Family and Community Engagement Supervisor",
+     "where": "district",
+     "source": "https://www.chicopeeps.org/en-US/pages/3e621c74-eee2-4c74-8533-654003930fd6",
+     "confidence": "high"
+    },
+    {
+     "name": "Anthony Couture",
+     "title": "Director of Instructional Technology",
+     "where": "district",
+     "source": "https://www.chicopeeps.org/en-US/pages/3e621c74-eee2-4c74-8533-654003930fd6",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Katie Geoffroy",
+     "title": "Supervisor of Attendance",
+     "where": "district",
+     "source": "https://www.chicopeeps.org/en-US/pages/3e621c74-eee2-4c74-8533-654003930fd6",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Natasha Halfkenny",
+     "title": "Director of Secondary Education",
+     "where": "district",
+     "source": "https://www.chicopeeps.org/en-US/pages/3e621c74-eee2-4c74-8533-654003930fd6",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Hurley",
+     "title": "Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.chicopeeps.org/en-US/pages/3e621c74-eee2-4c74-8533-654003930fd6",
+     "confidence": "high"
+    },
+    {
+     "name": "Carl Ingram",
+     "title": "Director of Career and Technical Education (CTE)",
+     "where": "district",
+     "source": "https://www.chicopeeps.org/en-US/pages/3e621c74-eee2-4c74-8533-654003930fd6",
+     "confidence": "high"
+    },
+    {
+     "name": "Tama Lang",
+     "title": "Director of Counseling & SEL",
+     "where": "district",
+     "source": "https://www.chicopeeps.org/en-US/pages/3e621c74-eee2-4c74-8533-654003930fd6",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Ramsdell",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.chicopeeps.org/en-US/pages/3e621c74-eee2-4c74-8533-654003930fd6",
+     "confidence": "high"
+    },
+    {
+     "name": "Cynthia Schonagel",
+     "title": "Director of ELL Services and New Educator Development",
+     "where": "district",
+     "source": "https://www.chicopeeps.org/en-US/pages/3e621c74-eee2-4c74-8533-654003930fd6",
+     "confidence": "high"
+    },
+    {
+     "name": "Lexus McCollaum",
+     "title": "Educational Stabilization Coordinator",
+     "where": "district",
+     "source": "https://www.chicopeeps.org/en-US/pages/3e621c74-eee2-4c74-8533-654003930fd6",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2504980",
+   "name": "Framingham",
+   "status": "found",
+   "pages": [
+    "https://framingham.k12.ma.us/23249_1",
+    "https://framingham.k12.ma.us/17979_4",
+    "https://framingham.k12.ma.us/24574_1",
+    "https://framingham.k12.ma.us/55977_3",
+    "https://framingham.k12.ma.us/55994_3"
+   ],
+   "people": [
+    {
+     "name": "Dr. Marybeth O'Brien",
+     "title": "Director of Curriculum, Instruction, & Assessment",
+     "where": "district",
+     "source": "https://framingham.k12.ma.us/55977_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Vanessa Acheampong",
+     "title": "Assistant Director of Curriculum, Instruction and Assessment",
+     "where": "district",
+     "source": "https://framingham.k12.ma.us/55977_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Tami Miqueta",
+     "title": "Family Support Coordinator",
+     "where": "district",
+     "source": "https://framingham.k12.ma.us/55994_3",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Jonathan Batista",
+     "title": "Family Support Coordinator",
+     "where": "district",
+     "source": "https://framingham.k12.ma.us/55994_3",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Yesi Gaudet",
+     "title": "Family Support Coordinator",
+     "where": "district",
+     "source": "https://framingham.k12.ma.us/55994_3",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Fabio Vailant",
+     "title": "Family Support Coordinator",
+     "where": "district",
+     "source": "https://framingham.k12.ma.us/55994_3",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Eliza DeCarvalho",
+     "title": "Family Support Coordinator",
+     "where": "district",
+     "source": "https://framingham.k12.ma.us/55994_3",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2509630",
+   "name": "Pittsfield",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pittsfield.net/en-US",
+    "https://www.pittsfield.net/en-US/pages/a28940b2-b7dd-416d-a977-2b9ee532ec59"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2506780",
+   "name": "Leominster",
+   "status": "found",
+   "pages": [
+    "https://www.leominsterps.org/",
+    "https://www.leominsterps.org/departments/business/index",
+    "https://www.leominsterps.org/departments/curriculum",
+    "https://www.leominsterps.org/departments/curriculum/index",
+    "https://www.leominsterps.org/departments/ell"
+   ],
+   "people": [
+    {
+     "name": "Jenny Ahlin",
+     "title": "Administrator of Pupil Services",
+     "where": "district",
+     "source": "https://www.leominsterps.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2509720",
+   "name": "Plymouth",
+   "status": "found",
+   "pages": [
+    "https://www.plymouth.k12.ma.us/",
+    "https://www.plymouth.k12.ma.us/page/special-education504",
+    "https://www.plymouth.k12.ma.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Becky Durocher",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.plymouth.k12.ma.us/page/special-education504",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Sean Halpin",
+     "title": "Homeless Coordinator",
+     "where": "district",
+     "source": "https://www.plymouth.k12.ma.us/page/special-education504",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2511520",
+   "name": "Taunton",
+   "status": "found",
+   "pages": [
+    "https://www.tauntonschools.org/",
+    "https://www.tauntonschools.org/230419_3",
+    "https://www.tauntonschools.org/253189_3",
+    "https://www.tauntonschools.org/253499_3",
+    "https://www.tauntonschools.org/253687_3"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Hoye",
+     "title": "Director of Student Services and Transportation",
+     "where": "district",
+     "source": "https://www.tauntonschools.org/230419_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Moynihan",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tauntonschools.org/253189_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2511880",
+   "name": "Wachusett",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wrsd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wrsd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "2502190",
+   "name": "Attleboro",
+   "status": "none_listed",
+   "pages": [
+    "https://www.attleboroschools.com/",
+    "https://www.attleboroschools.com/o/aps/page/aps-curriculum",
+    "https://www.attleboroschools.com/page/aps-curriculum",
+    "https://www.attleboroschools.com/page/hr-departmentinformation",
+    "https://www.attleboroschools.com/page/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2503150",
+   "name": "Brookline",
+   "status": "thin_page",
+   "pages": [
+    "https://www.brookline.k12.ma.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.brookline.k12.ma.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2501980",
+   "name": "Arlington",
+   "status": "none_listed",
+   "pages": [
+    "https://www.arlington.k12.ma.us/",
+    "https://www.arlington.k12.ma.us/apps/departments/index.jsp?show=CLU",
+    "https://www.arlington.k12.ma.us/apps/news/article/2225036?categoryId=19481",
+    "https://www.arlington.k12.ma.us/apps/pages/index.jsp?uREC_ID=2858114&type=d&pREC_ID=2524685",
+    "https://www.arlington.k12.ma.us/apps/pages/index.jsp?uREC_ID=2858114&type=d&pREC_ID=2643708"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2503540",
+   "name": "Chelsea",
+   "status": "thin_page",
+   "pages": [
+    "https://www.chelseaschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.chelseaschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2509360",
+   "name": "Peabody",
+   "status": "found",
+   "pages": [
+    "https://peabody.k12.ma.us/",
+    "https://peabody.k12.ma.us/",
+    "https://peabody.k12.ma.us/admin/",
+    "https://peabody.k12.ma.us/curriculum-and-instruction/",
+    "https://peabody.k12.ma.us/departments/athletics/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Shannon Crompton",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://peabody.k12.ma.us/admin/",
+     "confidence": "high"
+    },
+    {
+     "name": "Deb Jackson",
+     "title": "Director of ELE & World Languages",
+     "where": "district",
+     "source": "https://peabody.k12.ma.us/admin/",
+     "confidence": "high"
+    },
+    {
+     "name": "Steven Magno",
+     "title": "Director of Student Services & McKinney-Vento Liaison",
+     "where": "district",
+     "source": "https://peabody.k12.ma.us/admin/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dennis DesRoches",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://peabody.k12.ma.us/departments/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2510050",
+   "name": "Revere",
+   "status": "found",
+   "pages": [
+    "https://www.reverek12.org/",
+    "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+    "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191746&type=d&pREC_ID=2254929",
+    "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191757&type=d&pREC_ID=2372651",
+    "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=4460653&type=d&pREC_ID=2726966"
+   ],
+   "people": [
+    {
+     "name": "Lisa Hanifan",
+     "title": "Director of Student Services (PreK-5)",
+     "where": "district",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Marco Basiliere",
+     "title": "Director of Student Services (6-Post Grad)",
+     "where": "district",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Briana Tsoupas",
+     "title": "Director of Early Childhood/Literacy",
+     "where": "district",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Caitlyn Loucks",
+     "title": "Early Childhood (PreK) Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Olivia Allen",
+     "title": "Special Education Coordinator",
+     "where": "Beachmont Elementary School",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Flaherty",
+     "title": "Special Education Coordinator",
+     "where": "Garfield Elementary School",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Corrie Baur",
+     "title": "Special Education Coordinator",
+     "where": "Hill Elementary School",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Meaghan Prentiss",
+     "title": "Special Education Coordinator",
+     "where": "Lincoln Elementary School",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Jaqualine Singer",
+     "title": "Special Education Coordinator",
+     "where": "Paul Revere Elementary School",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Katelyn Ferrari",
+     "title": "Special Education Coordinator",
+     "where": "Whelan Elementary School",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Donna Page",
+     "title": "Special Education Coordinator",
+     "where": "Garfield Middle School",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Sally Hancock",
+     "title": "Special Education Coordinator",
+     "where": "Susan B. Anthony Middle School",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Geotis",
+     "title": "Special Education Coordinator",
+     "where": "Rumney Marsh Academy",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Robin Friedman",
+     "title": "Special Education Coordinator",
+     "where": "Revere High School and City Lab Innovation High School",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Lauren Lopez",
+     "title": "Special Education Coordinator",
+     "where": "Revere High School/City Lab Innovation High School",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen Murphy-Cormier",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Emily Delauri",
+     "title": "Out-of-District Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191743&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Kati Phelan",
+     "title": "Director of Student Services 6th Grade\u2013 Post Graduate",
+     "where": "district",
+     "source": "https://www.reverek12.org/apps/pages/index.jsp?uREC_ID=2191746&type=d&pREC_ID=2254929",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2510380",
+   "name": "Salem",
+   "status": "none_listed",
+   "pages": [
+    "https://salemk12.org/",
+    "https://salemk12.org/district-departments/",
+    "https://salemk12.org/district-departments/curriculum-and-instruction/",
+    "https://salemk12.org/district-departments/curriculum-and-instruction/district-homework-guidance/",
+    "https://salemk12.org/district-departments/curriculum-and-instruction/report-cards/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2510890",
+   "name": "Somerville",
+   "status": "found",
+   "pages": [
+    "https://www.somerville.k12.ma.us/",
+    "https://www.somerville.k12.ma.us/about-sps/district-administration/",
+    "https://www.somerville.k12.ma.us/about-sps/district-administration/communications/",
+    "https://www.somerville.k12.ma.us/about-sps/district-administration/equity-and-excellence/",
+    "https://www.somerville.k12.ma.us/about-sps/district-administration/finance-and-facilities/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Michele Shannon",
+     "title": "Director of Equity and Excellence",
+     "where": "district",
+     "source": "https://www.somerville.k12.ma.us/about-sps/district-administration/equity-and-excellence/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2512000",
+   "name": "Waltham",
+   "status": "none_listed",
+   "pages": [
+    "https://www.walthampublicschools.org/",
+    "https://www.walthampublicschools.org/109242",
+    "https://www.walthampublicschools.org/418783_2",
+    "https://www.walthampublicschools.org/curriculum-and-instruction",
+    "https://www.walthampublicschools.org/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2512840",
+   "name": "Weymouth",
+   "status": "thin_page",
+   "pages": [
+    "https://www.weymouthschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.weymouthschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2501950",
+   "name": "Andover",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aps1.net/",
+    "https://www.aps1.net/article/3065114",
+    "https://www.aps1.net/documents/departments/human-resources/forms/703057",
+    "https://www.aps1.net/documents/departments/human-resources/payroll-(school)/612614",
+    "https://www.aps1.net/documents/departments/nursing/forms/612427"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2504770",
+   "name": "Everett",
+   "status": "found",
+   "pages": [
+    "https://www.everettpublicschools.org/",
+    "https://www.everettpublicschools.org/apps/pages/Central",
+    "https://www.everettpublicschools.org/apps/pages/index.jsp?uREC_ID=1623277&type=d&pREC_ID=1761603",
+    "https://www.everettpublicschools.org/apps/pages/index.jsp?uREC_ID=1641952&type=d&pREC_ID=1784406",
+    "https://www.everettpublicschools.org/apps/pages/index.jsp?uREC_ID=2228612&type=d&pREC_ID=1753574"
+   ],
+   "people": [
+    {
+     "name": "Shamus Brady",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.everettpublicschools.org/apps/pages/Central",
+     "confidence": "high"
+    },
+    {
+     "name": "Genevieve McDonough",
+     "title": "Director of English Learners",
+     "where": "district",
+     "source": "https://www.everettpublicschools.org/apps/pages/Central",
+     "confidence": "high"
+    },
+    {
+     "name": "Kerri O'Donnell",
+     "title": "Director of Grants and Professional Development",
+     "where": "district",
+     "source": "https://www.everettpublicschools.org/apps/pages/Central",
+     "confidence": "high"
+    },
+    {
+     "name": "Tammy Turner",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.everettpublicschools.org/apps/pages/Central",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Brian Wallace",
+     "title": "Social Emotional Learning Director",
+     "where": "district",
+     "source": "https://www.everettpublicschools.org/apps/pages/Central",
+     "confidence": "high"
+    },
+    {
+     "name": "Louise DeSisto",
+     "title": "Director of K-8 Literacy/ELA",
+     "where": "district",
+     "source": "https://www.everettpublicschools.org/apps/pages/Central",
+     "confidence": "high"
+    },
+    {
+     "name": "Jacqueline Fallon",
+     "title": "Director of Tier II Mathematics",
+     "where": "district",
+     "source": "https://www.everettpublicschools.org/apps/pages/Central",
+     "confidence": "high"
+    },
+    {
+     "name": "Rupi Kaur",
+     "title": "Director of K-8 STEM",
+     "where": "district",
+     "source": "https://www.everettpublicschools.org/apps/pages/Central",
+     "confidence": "high"
+    },
+    {
+     "name": "Audra Lessard",
+     "title": "Director of Tier II Literacy (K-12)",
+     "where": "district",
+     "source": "https://www.everettpublicschools.org/apps/pages/Central",
+     "confidence": "high"
+    },
+    {
+     "name": "Marena MacLaughlin",
+     "title": "K-8 Social Studies Coordinator",
+     "where": "district",
+     "source": "https://www.everettpublicschools.org/apps/pages/Central",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Lambresa",
+     "title": "ABA Services Director",
+     "where": "district",
+     "source": "https://www.everettpublicschools.org/apps/pages/Central",
+     "confidence": "high"
+    },
+    {
+     "name": "Kerrianne Norton",
+     "title": "Out of District Coordinator",
+     "where": "district",
+     "source": "https://www.everettpublicschools.org/apps/pages/Central",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2506840",
+   "name": "Lexington",
+   "status": "found",
+   "pages": [
+    "https://www.lexingtonma.org/",
+    "https://www.lexingtonma.org/curriculum",
+    "https://www.lexingtonma.org/departments",
+    "https://www.lexingtonma.org/equity-at-lps",
+    "https://www.lexingtonma.org/special-education"
+   ],
+   "people": [
+    {
+     "name": "Andrea So",
+     "title": "Director of Curriculum, Instruction & Student Engagement",
+     "where": "district",
+     "source": "https://www.lexingtonma.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Spear",
+     "title": "Executive Director of Student Services",
+     "where": "district",
+     "source": "https://www.lexingtonma.org/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Sara Fenzel",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.lexingtonma.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2513200",
+   "name": "Woburn",
+   "status": "found",
+   "pages": [
+    "https://www.woburnps.com/",
+    "https://www.woburnps.com/curriculum/",
+    "https://www.woburnps.com/departments/",
+    "https://www.woburnps.com/departments/staff-resources/",
+    "https://www.woburnps.com/district-administration/"
+   ],
+   "people": [
+    {
+     "name": "Natasha Lopez-Bock",
+     "title": "Humanities Coordinators Grades K-5",
+     "where": "district",
+     "source": "https://www.woburnps.com/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tim Daly",
+     "title": "Humanities Coordinators Grades 6-12",
+     "where": "district",
+     "source": "https://www.woburnps.com/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Maynes",
+     "title": "STEM Coordinators Grades K-5",
+     "where": "district",
+     "source": "https://www.woburnps.com/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Gustenhoven",
+     "title": "STEM Coordinators Grades 6-12",
+     "where": "district",
+     "source": "https://www.woburnps.com/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rania Caldwell",
+     "title": "Director of Multilingual Learners Grades Pre K-12",
+     "where": "district",
+     "source": "https://www.woburnps.com/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Thifault",
+     "title": "Visual and Performing Arts Coordinator Grades K-12",
+     "where": "district",
+     "source": "https://www.woburnps.com/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Catherine Boege",
+     "title": "Asst. Director of Curriculum & Instruction, Grant Management",
+     "where": "district",
+     "source": "https://www.woburnps.com/curriculum/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Abby Gillis",
+     "title": "MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.woburnps.com/curriculum/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2502310",
+   "name": "Barnstable",
+   "status": "thin_page",
+   "pages": [
+    "https://www.barnstable.k12.ma.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.barnstable.k12.ma.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2502940",
+   "name": "Braintree",
+   "status": "found",
+   "pages": [
+    "https://www.braintreeschools.org/",
+    "https://www.braintreeschools.org/departments",
+    "https://www.braintreeschools.org/departments/academics",
+    "https://www.braintreeschools.org/departments/academics/physical-education-and-health",
+    "https://www.braintreeschools.org/departments/facilities"
+   ],
+   "people": [
+    {
+     "name": "Dr. Mary Ellen Janeiro",
+     "title": "Director of English and Reading",
+     "where": "district",
+     "source": "https://www.braintreeschools.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Melonie Bennett",
+     "title": "Director of Physical Education and Health",
+     "where": "district",
+     "source": "https://www.braintreeschools.org/departments/academics/physical-education-and-health",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2506270",
+   "name": "Holyoke",
+   "status": "found",
+   "pages": [
+    "https://www.hps.holyoke.ma.us/",
+    "https://www.hps.holyoke.ma.us/page/departments-offices",
+    "https://www.hps.holyoke.ma.us/page/leadership",
+    "https://www.hps.holyoke.ma.us/page/sped-pupil-services",
+    "https://www.hps.holyoke.ma.us/page/student-support-services"
+   ],
+   "people": [
+    {
+     "name": "Melanie Martin",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.hps.holyoke.ma.us/page/departments-offices",
+     "confidence": "high"
+    },
+    {
+     "name": "Giselle M. Rojas, MSW",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.hps.holyoke.ma.us/page/student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2509060",
+   "name": "Norwood",
+   "status": "found",
+   "pages": [
+    "https://www.norwood.k12.ma.us/",
+    "http://www.norwood.k12.ma.us/curriculum/summer-math",
+    "https://www.norwood.k12.ma.us/about/administration",
+    "https://www.norwood.k12.ma.us/curriculum/Best-Practices",
+    "https://www.norwood.k12.ma.us/curriculum/Norwood-Public-Schools-Transition-Activities-PreK-13"
+   ],
+   "people": [
+    {
+     "name": "Jill K. Milton",
+     "title": "Elementary Math Coordinator",
+     "where": "district",
+     "source": "http://www.norwood.k12.ma.us/curriculum/summer-math",
+     "confidence": "high"
+    },
+    {
+     "name": "JJ Mu\u00f1oz",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.norwood.k12.ma.us/about/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "JJ Mu\u00f1oz",
+     "title": "Professional Development Director",
+     "where": "district",
+     "source": "https://www.norwood.k12.ma.us/about/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Davey",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.norwood.k12.ma.us/about/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Stefanie West",
+     "title": "Title I Director",
+     "where": "district",
+     "source": "https://www.norwood.k12.ma.us/about/administration",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2509990",
+   "name": "Reading",
+   "status": "found",
+   "pages": [
+    "https://www.reading.k12.ma.us/en-US",
+    "https://www.reading.k12.ma.us/en-US/pages/da381b5f-3dbe-4710-814e-bcd7f022379c"
+   ],
+   "people": [
+    {
+     "name": "Tom Zaya",
+     "title": "Athletic Director",
+     "where": "Reading Memorial High School",
+     "source": "https://www.reading.k12.ma.us/en-US",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2510770",
+   "name": "Shrewsbury",
+   "status": "none_listed",
+   "pages": [
+    "https://schools.shrewsburyma.gov/",
+    "https://schools.shrewsburyma.gov/curriculum/",
+    "https://schools.shrewsburyma.gov/curriculum/Academic-Departments",
+    "https://schools.shrewsburyma.gov/departments",
+    "https://schools.shrewsburyma.gov/district/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2512270",
+   "name": "Wellesley",
+   "status": "thin_page",
+   "pages": [
+    "https://wellesleyps.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'wellesleyps.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "2512630",
+   "name": "Westfield",
+   "status": "found",
+   "pages": [
+    "https://www.schoolsofwestfield.org/",
+    "https://www.schoolsofwestfield.org/o/wps/page/westfield-public-schools-special-education-department-review",
+    "https://www.schoolsofwestfield.org/page/curriculum-and-instruction",
+    "https://www.schoolsofwestfield.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Greg Rosenthal, Ed. D.",
+     "title": "Administrator of Special Education & Related Services",
+     "where": "district",
+     "source": "https://www.schoolsofwestfield.org/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2512660",
+   "name": "Westford",
+   "status": "thin_page",
+   "pages": [
+    "https://westfordk12.us/Pages/index"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'westfordk12.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2501800",
+   "name": "Agawam",
+   "status": "none_listed",
+   "pages": [
+    "https://www.agawamed.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2502640",
+   "name": "Beverly",
+   "status": "found",
+   "pages": [
+    "https://www.beverlyschools.org/",
+    "https://www.beverlyschools.org/apps/events/2026/12/16/58741407/?REC_ID=58741407&id=0",
+    "https://www.beverlyschools.org/apps/pages/index.jsp?uREC_ID=2083064&type=d",
+    "https://www.beverlyschools.org/apps/pages/index.jsp?uREC_ID=2083085&type=d&pREC_ID=2133517",
+    "https://www.beverlyschools.org/apps/pages/index.jsp?uREC_ID=2090433&type=d"
+   ],
+   "people": [
+    {
+     "name": "Bethany Splansky",
+     "title": "Administrator of Special Education and PPS",
+     "where": "district",
+     "source": "https://www.beverlyschools.org/apps/pages/index.jsp?uREC_ID=2083085&type=d&pREC_ID=2133517",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2502670",
+   "name": "Billerica",
+   "status": "thin_page",
+   "pages": [
+    "http://www.billericak12.com/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.billericak12.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2503030",
+   "name": "Bridgewater-Raynham",
+   "status": "none_listed",
+   "pages": [
+    "https://bridge-rayn.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2503510",
+   "name": "Chelmsford",
+   "status": "none_listed",
+   "pages": [
+    "https://chelmsfordschools.org/",
+    "https://chelmsfordschools.org/",
+    "https://chelmsfordschools.org/departments/",
+    "https://chelmsfordschools.org/departments/business/",
+    "https://chelmsfordschools.org/departments/business/ethcis-and-gifts/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2507350",
+   "name": "Marshfield",
+   "status": "found",
+   "pages": [
+    "https://www.mpsd.org/",
+    "https://www.mpsd.org/page/curriculum-and-instruction",
+    "https://www.mpsd.org/page/special-education-and-pupil-services",
+    "https://www.mpsd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Courtney Coutts",
+     "title": "Director of Early Childhood Education",
+     "where": "district",
+     "source": "https://www.mpsd.org/page/special-education-and-pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Landolfi",
+     "title": "Out-of-District Coordinator",
+     "where": "district",
+     "source": "https://www.mpsd.org/page/special-education-and-pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Morrison",
+     "title": "FBMS Special Education Department Head",
+     "where": "Furnace Brook Middle School",
+     "source": "https://www.mpsd.org/page/special-education-and-pupil-services",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Erin Wiggin",
+     "title": "MHS Special Education Department Head",
+     "where": "Marshfield High School",
+     "source": "https://www.mpsd.org/page/special-education-and-pupil-services",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2507560",
+   "name": "Medford",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mps02155.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mps02155.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "2507620",
+   "name": "Melrose",
+   "status": "found",
+   "pages": [
+    "https://www.melroseschools.com/",
+    "https://www.melroseschools.com/o/melrose-sd/page/ela-department-secondary",
+    "https://www.melroseschools.com/o/melrose-sd/page/math-department-webpage-secondary",
+    "https://www.melroseschools.com/o/melrose-sd/page/mps-leadership-team",
+    "https://www.melroseschools.com/o/melrose-sd/page/pre-k-elementary-curriculum"
+   ],
+   "people": [
+    {
+     "name": "Melanie Acevedo",
+     "title": "Executive Director of Academics & Accountability",
+     "where": "district",
+     "source": "https://www.melroseschools.com/o/melrose-sd/page/mps-leadership-team",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Doreen Ward",
+     "title": "Director of Student Relations",
+     "where": "district",
+     "source": "https://www.melroseschools.com/o/melrose-sd/page/mps-leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Proulx",
+     "title": "Director of Education Stations",
+     "where": "district",
+     "source": "https://www.melroseschools.com/o/melrose-sd/page/mps-leadership-team",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Nora Tsoutsis",
+     "title": "Director of Academics 6-12",
+     "where": "district",
+     "source": "https://www.melroseschools.com/o/melrose-sd/page/mps-leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Theresa Melito-Conners",
+     "title": "Out-of-District Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.melroseschools.com/o/melrose-sd/page/mps-leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen Sasso",
+     "title": "Franklin School Special Education Coordinator",
+     "where": "Franklin School",
+     "source": "https://www.melroseschools.com/o/melrose-sd/page/mps-leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacie Hanewich",
+     "title": "Hoover School Special Education Coordinator",
+     "where": "Hoover School",
+     "source": "https://www.melroseschools.com/o/melrose-sd/page/mps-leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Theresa Melito-Conners",
+     "title": "Horace Mann School Special Education Coordinator",
+     "where": "Horace Mann School",
+     "source": "https://www.melroseschools.com/o/melrose-sd/page/mps-leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Gifford",
+     "title": "Lincoln School Assistant Principal & Special Ed Coordinator",
+     "where": "Lincoln School",
+     "source": "https://www.melroseschools.com/o/melrose-sd/page/mps-leadership-team",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Marissa Puccio",
+     "title": "Roosevelt School Assistant Principal & Special Ed Coordinator",
+     "where": "Roosevelt School",
+     "source": "https://www.melroseschools.com/o/melrose-sd/page/mps-leadership-team",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Miriam Conaway",
+     "title": "Winthrop School Assistant Principal & Special Ed Coordinator",
+     "where": "Winthrop School",
+     "source": "https://www.melroseschools.com/o/melrose-sd/page/mps-leadership-team",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Vanetta McFadden",
+     "title": "MVMMS Special Education Coordinator",
+     "where": "Melrose Veterans Memorial Middle School",
+     "source": "https://www.melroseschools.com/o/melrose-sd/page/mps-leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Roxanne Wilson",
+     "title": "MHS Special Education Coordinator",
+     "where": "Melrose High School",
+     "source": "https://www.melroseschools.com/o/melrose-sd/page/mps-leadership-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

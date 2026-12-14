@@ -1,0 +1,871 @@
+{
+ "state": "CA",
+ "districts": [
+  {
+   "id": "0622710",
+   "name": "Los Angeles Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lausd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0634320",
+   "name": "San Diego Unified",
+   "status": "found",
+   "pages": [
+    "https://www.sandiegounified.org/",
+    "https://sandiegounified.org/departments/ada_section_504/accessibility_notice",
+    "https://www.sandiegounified.org/academics/Special_Education",
+    "https://www.sandiegounified.org/academics/multilingual_education_department",
+    "https://www.sandiegounified.org/academics/special_education"
+   ],
+   "people": [
+    {
+     "name": "Thomas Liberto",
+     "title": "Director \u2013 Strategic Planning for Student Achievement",
+     "where": "district",
+     "source": "https://sandiegounified.org/departments/ada_section_504/accessibility_notice",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Eri Nall",
+     "title": "District 504 Coordinator",
+     "where": "district",
+     "source": "https://sandiegounified.org/departments/ada_section_504/accessibility_notice",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Amanda Urena",
+     "title": "District 504 Coordinator",
+     "where": "district",
+     "source": "https://sandiegounified.org/departments/ada_section_504/accessibility_notice",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0634410",
+   "name": "San Francisco Unified",
+   "status": "found",
+   "pages": [
+    "https://www.sfusd.edu/",
+    "https://www.sfusd.edu/about-sfusd/our-team",
+    "https://www.sfusd.edu/learning/curriculum",
+    "https://www.sfusd.edu/services/student-services",
+    "https://www.sfusd.edu/services/student-support-programs"
+   ],
+   "people": [
+    {
+     "name": "Wade King-Gallman",
+     "title": "Wellness Coordinator",
+     "where": "Phillip and Sala Burton High School",
+     "source": "https://www.sfusd.edu/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michele McAdams",
+     "title": "District Section 504 Coordinator",
+     "where": "district",
+     "source": "https://www.sfusd.edu/about-sfusd/our-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0614550",
+   "name": "Fresno Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fresnounified.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fresnounified.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0628050",
+   "name": "Oakland Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ousd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ousd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0622500",
+   "name": "Long Beach Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lbschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lbschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0634170",
+   "name": "San Bernardino City Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sbcusd.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sbcusd.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0633840",
+   "name": "Sacramento City Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.scusd.edu/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.scusd.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0612330",
+   "name": "Elk Grove Unified",
+   "status": "found",
+   "pages": [
+    "https://www.egusd.net/",
+    "https://www.egusd.net/Departments/Accounting/index.html",
+    "https://www.egusd.net/Departments/Adult-and-Community-Education/index.html",
+    "https://www.egusd.net/Departments/AthleticsFacilities-Use/index.html",
+    "https://www.egusd.net/Departments/Behavioral-Health-and-Counseling-Services/index.html"
+   ],
+   "people": [
+    {
+     "name": "Jodi Boyle, Ed.D.",
+     "title": "Lead Director of Schools, Elementary Education/Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.egusd.net/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Shana Henry, Ed.D.",
+     "title": "Lead Director of Schools, Secondary Education/Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.egusd.net/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Noel Estacio",
+     "title": "Coordinator, Prevention and Intervention Services",
+     "where": "district",
+     "source": "https://www.egusd.net/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dave Nickerson",
+     "title": "District Athletic Director/Facility Utilization Coordinator",
+     "where": "district",
+     "source": "https://www.egusd.net/Departments/AthleticsFacilities-Use/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Travis Collier",
+     "title": "Executive Director of School Supports, MTSS",
+     "where": "district",
+     "source": "https://www.egusd.net/Departments/Behavioral-Health-and-Counseling-Services/index.html",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0634620",
+   "name": "San Juan Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sanjuan.edu/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sanjuan.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0614880",
+   "name": "Garden Grove Unified",
+   "status": "found",
+   "pages": [
+    "https://www.ggusd.us/",
+    "https://www.ggusd.us/departments",
+    "https://www.ggusd.us/departments/assessment-and-registration",
+    "https://www.ggusd.us/departments/business-division",
+    "https://www.ggusd.us/departments/food-services"
+   ],
+   "people": [
+    {
+     "name": "John Marsh",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.ggusd.us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rosario Dur\u00e1n",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.ggusd.us/departments/assessment-and-registration",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0607440",
+   "name": "Capistrano Unified",
+   "status": "found",
+   "pages": [
+    "https://www.capousd.org/",
+    "https://www.capousd.org/Departments/Business--and-Support-Services/Business--and-Support-Services/index.html",
+    "https://www.capousd.org/Departments/Business--and-Support-Services/Construction/Contact-Us/index.html",
+    "https://www.capousd.org/Departments/Business--and-Support-Services/Construction/Frequently-Asked-Questions/index.html",
+    "https://www.capousd.org/Departments/Business--and-Support-Services/Construction/Projects/Current-Projects/index.html"
+   ],
+   "people": [
+    {
+     "name": "Don Prescott",
+     "title": "Director,Information Services & Assessment Accountability",
+     "where": "district",
+     "source": "https://www.capousd.org/Departments/Business--and-Support-Services/Business--and-Support-Services/index.html",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0632550",
+   "name": "West Contra Costa Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wccusd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wccusd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0638010",
+   "name": "Stockton Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stocktonusd.net/",
+    "https://www.stocktonusd.net/119778_3",
+    "https://www.stocktonusd.net/120103_3",
+    "https://www.stocktonusd.net/127229_3",
+    "https://www.stocktonusd.net/127232_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0609030",
+   "name": "Clovis Unified",
+   "status": "found",
+   "pages": [
+    "https://www.cusd.com/",
+    "https://www.cusd.com/109195_2",
+    "https://www.cusd.com/109201_2",
+    "https://www.cusd.com/118425_2",
+    "https://www.cusd.com/242560_3"
+   ],
+   "people": [
+    {
+     "name": "Russ Harding",
+     "title": "Student Services and School Attendance Assistant Director",
+     "where": "district",
+     "source": "https://www.cusd.com/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Wendy Karsevar",
+     "title": "Section 504 Coordinator",
+     "where": "district",
+     "source": "https://www.cusd.com/",
+     "confidence": "medium",
+     "checked": "2026-12-14"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0609850",
+   "name": "Corona-Norco Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cnusd.k12.ca.us/",
+    "https://www.cnusd.k12.ca.us/c_n_u_s_d_c_o_n_n_e_c_t_i_o_n/november_2026_r_c_o_e_student_of_the_month",
+    "https://www.cnusd.k12.ca.us/departments",
+    "https://www.cnusd.k12.ca.us/departments/business_services",
+    "https://www.cnusd.k12.ca.us/departments/business_services/accounting_budget"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0635310",
+   "name": "Santa Ana Unified",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.sausd.k12.ca.us/\nCall log:\nnavigating to \"http://www.sausd.k12.ca.us"
+  },
+  {
+   "id": "0626370",
+   "name": "Mt. Diablo Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mdusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mdusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0633150",
+   "name": "Riverside Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.riversideunified.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.riversideunified.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "0622230",
+   "name": "Lodi Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lodiusd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lodiusd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0603630",
+   "name": "Bakersfield City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bcsd.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bcsd.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0684500",
+   "name": "Irvine Unified",
+   "status": "found",
+   "pages": [
+    "https://iusd.org/",
+    "https://iusd.org/about/departments/education-services/academics/historysocial-science/ethnic-studies",
+    "https://iusd.org/about/departments/education-services/college-and-career-readiness",
+    "https://iusd.org/about/departments/education-services/graduation-requirements",
+    "https://iusd.org/about/departments/education-services/student-support-services/mental-health-and-wellness/say"
+   ],
+   "people": [
+    {
+     "name": "Jenna Berumen",
+     "title": "Literacy Director",
+     "where": "district",
+     "source": "https://iusd.org/about/departments/education-services/academics/historysocial-science/ethnic-studies",
+     "confidence": "high"
+    },
+    {
+     "name": "Blair Pador",
+     "title": "History-Social Science, Content Literacy, and World Languages Coordinator",
+     "where": "district",
+     "source": "https://iusd.org/about/departments/education-services/academics/historysocial-science/ethnic-studies",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Paulsen",
+     "title": "Director, College, Career, and Life Readiness",
+     "where": "district",
+     "source": "https://iusd.org/about/departments/education-services/college-and-career-readiness",
+     "confidence": "high"
+    },
+    {
+     "name": "Connie Jacobs",
+     "title": "Coordinator, College, Career, and Life Readiness Secondary School Counseling College and Career K12 SWP & K16",
+     "where": "district",
+     "source": "https://iusd.org/about/departments/education-services/college-and-career-readiness",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601332",
+   "name": "Twin Rivers Unified",
+   "status": "thin_page",
+   "pages": [
+    "http://www.trusd.net/"
+   ],
+   "people": [],
+   "note": "title: '403 - Forbidden: Access is denied.'; text: 'Server Error 403 - Forbidden: Access is denied. You do not have permission to view this directory or page using the credentials that you supplied.'"
+  },
+  {
+   "id": "0608610",
+   "name": "Chula Vista Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cvesd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cvesd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0613920",
+   "name": "Fontana Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fusd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fusd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0614400",
+   "name": "Fremont Unified",
+   "status": "thin_page",
+   "pages": [
+    "http://fremontunified.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'fremontunified.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0628650",
+   "name": "Orange Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.orangeusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.orangeusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0634590",
+   "name": "San Jose Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sjusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sjusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0641160",
+   "name": "Visalia Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.vusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.vusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0631530",
+   "name": "Poway Unified",
+   "status": "found",
+   "pages": [
+    "https://www.powayusd.com/",
+    "https://www.powayusd.com/apps/pages/divisions-and-department-contacts",
+    "https://www.powayusd.com/apps/pages/index.jsp?uREC_ID=3720037&type=d&pREC_ID=2428432",
+    "https://www.powayusd.com/apps/pages/index.jsp?uREC_ID=3724999&type=d&pREC_ID=2435535",
+    "https://www.powayusd.com/apps/pages/index.jsp?uREC_ID=3728764&type=d&pREC_ID=2428432"
+   ],
+   "people": [
+    {
+     "name": "Heather Schauder",
+     "title": "Executive Director II",
+     "where": "district",
+     "source": "https://www.powayusd.com/apps/pages/index.jsp?uREC_ID=3724999&type=d&pREC_ID=2435535",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Harkins Mobarak",
+     "title": "Director II Family Engagement, Support and Resolution",
+     "where": "district",
+     "source": "https://www.powayusd.com/apps/pages/index.jsp?uREC_ID=3724999&type=d&pREC_ID=2435535",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephen Whittaker",
+     "title": "Director II",
+     "where": "district",
+     "source": "https://www.powayusd.com/apps/pages/index.jsp?uREC_ID=3724999&type=d&pREC_ID=2435535",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Jilly",
+     "title": "Director II",
+     "where": "district",
+     "source": "https://www.powayusd.com/apps/pages/index.jsp?uREC_ID=3724999&type=d&pREC_ID=2435535",
+     "confidence": "high"
+    },
+    {
+     "name": "Karen Crawford",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.powayusd.com/apps/pages/index.jsp?uREC_ID=3724999&type=d&pREC_ID=2435535",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sara Wildman",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.powayusd.com/apps/pages/index.jsp?uREC_ID=3724999&type=d&pREC_ID=2435535",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0609620",
+   "name": "Compton Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.compton.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.compton.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0613890",
+   "name": "Folsom-Cordova Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fcusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fcusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0625800",
+   "name": "Moreno Valley Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mvusd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mvusd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0631320",
+   "name": "Pomona Unified",
+   "status": "found",
+   "pages": [
+    "https://proudtobe.pusd.org/",
+    "https://proudtobe.pusd.org/apps/pages/SpecialEducation",
+    "https://proudtobe.pusd.org/apps/pages/index.jsp?uREC_ID=1251073&type=d&pREC_ID=1476333",
+    "https://proudtobe.pusd.org/apps/staff/departmental.jsp?show=ESD"
+   ],
+   "people": [
+    {
+     "name": "Marlo Yep-Vaughan",
+     "title": "Associate Director II",
+     "where": "district",
+     "source": "https://proudtobe.pusd.org/apps/pages/SpecialEducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0635130",
+   "name": "San Ramon Valley Unified",
+   "status": "found",
+   "pages": [
+    "https://www.srvusd.net/",
+    "https://www.srvusd.net/Departments/Business-Services/Business-Services/7-11-Committee/index.html",
+    "https://www.srvusd.net/Departments/Business-Services/Business-Services/Accounting--Payroll/index.html",
+    "https://www.srvusd.net/Departments/Business-Services/Business-Services/BudgetFiscal-Services/Budget-Advisory-Committee/index.html",
+    "https://www.srvusd.net/Departments/Business-Services/Business-Services/BudgetFiscal-Services/Budget-Breakdown/index.html"
+   ],
+   "people": [
+    {
+     "name": "Dr. Hong Nguyen",
+     "title": "Director of Student Services and Educational Equity",
+     "where": "district",
+     "source": "https://www.srvusd.net/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0608460",
+   "name": "Chino Valley Unified",
+   "status": "found",
+   "pages": [
+    "https://www.chino.k12.ca.us/",
+    "https://www.chino.k12.ca.us/133440_3",
+    "https://www.chino.k12.ca.us/146536_3",
+    "https://www.chino.k12.ca.us/56911?articleID=85512",
+    "https://www.chino.k12.ca.us/curriculum-instruction-innovation-2"
+   ],
+   "people": [
+    {
+     "name": "Ofelia Verdugo",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.chino.k12.ca.us/133440_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Randi Chapluk",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.chino.k12.ca.us/146536_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0611110",
+   "name": "Desert Sands Unified",
+   "status": "found",
+   "pages": [
+    "https://www.dsusd.us/",
+    "https://www.dsusd.us/departments",
+    "https://www.dsusd.us/departments/business_services",
+    "https://www.dsusd.us/departments/business_services/facilities_services",
+    "https://www.dsusd.us/departments/business_services/fiscal_services"
+   ],
+   "people": [
+    {
+     "name": "Dr. Angela Randolph",
+     "title": "Title II Coordinator",
+     "where": "district",
+     "source": "https://www.dsusd.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0615240",
+   "name": "Glendale Unified",
+   "status": "found",
+   "pages": [
+    "https://www.gusd.net/",
+    "https://gusd.net/25716_2",
+    "https://www.gusd.net/curriculum",
+    "https://www.gusd.net/elementary-anti-bias-curriculum-1",
+    "https://www.gusd.net/special-education"
+   ],
+   "people": [
+    {
+     "name": "Dr. Julie Ton Fercho",
+     "title": "Executive Director",
+     "where": "district",
+     "source": "https://www.gusd.net/special-education",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Darrin Browne",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.gusd.net/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Bill Gifford",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.gusd.net/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Aida Babayan",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.gusd.net/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather O'Dell",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.gusd.net/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0628470",
+   "name": "Ontario-Montclair",
+   "status": "thin_page",
+   "pages": [
+    "https://www.omsd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.omsd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0630660",
+   "name": "Placentia-Yorba Linda Unified",
+   "status": "found",
+   "pages": [
+    "https://www.pylusd.org/",
+    "https://www.pylusd.org/apps/pages/index.jsp?uREC_ID=198894&type=d&pREC_ID=384959",
+    "https://www.pylusd.org/apps/pages/index.jsp?uREC_ID=198909&type=d",
+    "https://www.pylusd.org/apps/pages/index.jsp?uREC_ID=198909&type=d&pREC_ID=453994",
+    "https://www.pylusd.org/apps/pages/index.jsp?uREC_ID=205646&type=d&pREC_ID=450777"
+   ],
+   "people": [
+    {
+     "name": "Tonya Gordillo",
+     "title": "Assistant Director, Student Services",
+     "where": "district",
+     "source": "https://www.pylusd.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jaymie Shill",
+     "title": "Assistant Director, Special Education",
+     "where": "district",
+     "source": "https://www.pylusd.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0633860",
+   "name": "Saddleback Valley Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.svusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.svusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0627240",
+   "name": "Newport-Mesa Unified",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_DATE_INVALID at http://www.nmusd.us/\nCall log:\nnavigating to \"http://www.nmusd.us/\", waiting un"
+  },
+  {
+   "id": "0629490",
+   "name": "Pajaro Valley Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pvusd.net/",
+    "https://www.pvusd.net/Departments/Business-Services/Accounting/index.html",
+    "https://www.pvusd.net/Departments/Business-Services/Finance--Budget/Archive-Financial--Budget/index.html",
+    "https://www.pvusd.net/Departments/Business-Services/Finance--Budget/Finance-Directory/index.html",
+    "https://www.pvusd.net/Departments/Business-Services/Finance--Budget/Financial-Statements/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0639420",
+   "name": "Torrance Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0613360",
+   "name": "Fairfield-Suisun Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fsusd.org/",
+    "https://www.fsusd.org/curriculum-instruction-and-assessment",
+    "https://www.fsusd.org/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600028",
+   "name": "Temecula Valley Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tvusd.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tvusd.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0601620",
+   "name": "ABC Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.abcusd.us/",
+    "https://www.abcusd.us/apps/pages/index.jsp?uREC_ID=1558840&type=d"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0616325",
+   "name": "Hacienda la Puente Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hlpschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hlpschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0632370",
+   "name": "Rialto Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://kec.rialto.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'kec.rialto.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0635430",
+   "name": "Santa Clara Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.santaclarausd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.santaclarausd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  }
+ ]
+}

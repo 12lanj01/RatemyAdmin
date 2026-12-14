@@ -1,0 +1,849 @@
+{
+ "state": "KS",
+ "districts": [
+  {
+   "id": "2012990",
+   "name": "Wichita",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd259.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd259.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2010140",
+   "name": "Olathe",
+   "status": "thin_page",
+   "pages": [
+    "https://www.olatheschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.olatheschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2011640",
+   "name": "Shawnee Mission Pub Sch",
+   "status": "thin_page",
+   "pages": [
+    "https://www.smsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.smsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "2007950",
+   "name": "Kansas City",
+   "status": "found",
+   "pages": [
+    "https://www.kckschools.org/",
+    "https://www.kckschools.org/administration-organizational-chart",
+    "https://www.kckschools.org/ask-cai",
+    "https://www.kckschools.org/ask-kckps-curriculum",
+    "https://www.kckschools.org/ask-sped"
+   ],
+   "people": [
+    {
+     "name": "Dr. Dezarae Allbritton",
+     "title": "Executive Director of Secondary Schools",
+     "where": "district",
+     "source": "https://www.kckschools.org/administration-organizational-chart",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Joshua Snyder",
+     "title": "Executive Director of Elementary Schools",
+     "where": "district",
+     "source": "https://www.kckschools.org/administration-organizational-chart",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Danira Fernandez-Flores",
+     "title": "Executive Director of Diploma+",
+     "where": "district",
+     "source": "https://www.kckschools.org/administration-organizational-chart",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jacqueline Rodriguez",
+     "title": "Executive Director of Multilingual Education Services",
+     "where": "district",
+     "source": "https://www.kckschools.org/administration-organizational-chart",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Angela Grant",
+     "title": "Executive Director of Data, Evaluation, Research, & Assessment",
+     "where": "district",
+     "source": "https://www.kckschools.org/administration-organizational-chart",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth Foss",
+     "title": "Director of Parents as Teachers",
+     "where": "district",
+     "source": "https://www.kckschools.org/administration-organizational-chart",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Debbie Lair",
+     "title": "Coordinator of Infant & Toddler Services",
+     "where": "district",
+     "source": "https://www.kckschools.org/administration-organizational-chart",
+     "confidence": "high"
+    },
+    {
+     "name": "Samuel Simmons",
+     "title": "Executive Director of Athletics, Activities, & Student Development",
+     "where": "district",
+     "source": "https://www.kckschools.org/administration-organizational-chart",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Sarah Lucero",
+     "title": "Executive Director of Student Services",
+     "where": "district",
+     "source": "https://www.kckschools.org/administration-organizational-chart",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Megan Cook",
+     "title": "Executive Director of Early Childhood",
+     "where": "district",
+     "source": "https://www.kckschools.org/administration-organizational-chart",
+     "confidence": "high"
+    },
+    {
+     "name": "Lajasmia Bates",
+     "title": "Director of Health Services",
+     "where": "district",
+     "source": "https://www.kckschools.org/administration-organizational-chart",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "La'Derrick Collins",
+     "title": "Director of Alternative Learning & Special Programming",
+     "where": "district",
+     "source": "https://www.kckschools.org/administration-organizational-chart",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Octavio Estrella",
+     "title": "Director of Family & Community Engagement",
+     "where": "district",
+     "source": "https://www.kckschools.org/administration-organizational-chart",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dana Nelson",
+     "title": "Director of Secondary Special Education",
+     "where": "district",
+     "source": "https://www.kckschools.org/administration-organizational-chart",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Richardson",
+     "title": "Director of PK-5 Special Education",
+     "where": "district",
+     "source": "https://www.kckschools.org/administration-organizational-chart",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2012000",
+   "name": "Blue Valley",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bluevalleyk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bluevalleyk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2012260",
+   "name": "Topeka Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.topekapublicschools.net/",
+    "https://www.topekapublicschools.net/about_us/administration",
+    "https://www.topekapublicschools.net/about_us/policies_and_regulations/2000_-_administration",
+    "https://www.topekapublicschools.net/departments",
+    "https://www.topekapublicschools.net/departments/BishopProfessionalDevelopmentCenter"
+   ],
+   "people": [
+    {
+     "name": "Gray, Aarion",
+     "title": "General Director of Instructional Services",
+     "where": "district",
+     "source": "https://www.topekapublicschools.net/about_us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kipp, Aaron",
+     "title": "General Director of Demographics & Assessment",
+     "where": "district",
+     "source": "https://www.topekapublicschools.net/about_us/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2006390",
+   "name": "Garden City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gckschools.com/",
+    "https://www.gckschools.com/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2008400",
+   "name": "Lawrence",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd497.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd497.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2007890",
+   "name": "Geary County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://usd475.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'usd475.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ver'"
+  },
+  {
+   "id": "2009180",
+   "name": "Manhattan-Ogden",
+   "status": "found",
+   "pages": [
+    "https://www.usd383.org/",
+    "https://www.usd383.org/12770_1",
+    "https://www.usd383.org/32689_3",
+    "https://www.usd383.org/34712_3",
+    "https://www.usd383.org/34871_3"
+   ],
+   "people": [
+    {
+     "name": "Dr. Felicity Post",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.usd383.org/32689_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Brett Reichert",
+     "title": "Elementary Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.usd383.org/32689_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Caroline Holt",
+     "title": "Secondary Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.usd383.org/32689_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Shannon Molt",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.usd383.org/34712_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2005460",
+   "name": "Derby",
+   "status": "thin_page",
+   "pages": [
+    "https://www.derbyschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.derbyschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2005490",
+   "name": "De Soto",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd232.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd232.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2011370",
+   "name": "Salina",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd305.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd305.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2006540",
+   "name": "Goddard",
+   "status": "none_listed",
+   "pages": [
+    "https://www.goddardusd.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2009140",
+   "name": "Maize",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd266.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd266.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2003360",
+   "name": "Andover",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd385.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd385.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2005580",
+   "name": "Dodge City",
+   "status": "found",
+   "pages": [
+    "https://www.usd443.org/",
+    "https://www.usd443.org/110181_2",
+    "https://www.usd443.org/75352_3",
+    "https://www.usd443.org/administrativecabinet",
+    "https://www.usd443.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Wright, Jason",
+     "title": "Executive Director of Special Education",
+     "where": "district",
+     "source": "https://www.usd443.org/administrativecabinet",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2006420",
+   "name": "Gardner Edgerton",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd231.com/",
+    "https://www.usd231.com/article/3638212"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2011850",
+   "name": "Spring Hill",
+   "status": "found",
+   "pages": [
+    "https://www.usd230.org/",
+    "https://www.usd230.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Leah Good",
+     "title": "RWL/CTE Coordinator",
+     "where": "district",
+     "source": "https://www.usd230.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2003200",
+   "name": "Auburn-Washburn",
+   "status": "none_listed",
+   "pages": [
+    "https://usd437.net/",
+    "https://usd437.net/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2007620",
+   "name": "Hutchinson Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd308.com/",
+    "https://www.usd308.com/page/hiring"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2005940",
+   "name": "Emporia",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd253.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd253.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2007050",
+   "name": "Haysville",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd261.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd261.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2009960",
+   "name": "Newton",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd373.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd373.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2003450",
+   "name": "Arkansas City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd470.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd470.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2003780",
+   "name": "Basehor-Linwood",
+   "status": "found",
+   "pages": [
+    "https://www.usd458.org/",
+    "https://www.usd458.org/apps/pages/index.jsp?uREC_ID=681005&type=d&pREC_ID=1123518",
+    "https://www.usd458.org/apps/pages/index.jsp?uREC_ID=681239&type=d&pREC_ID=1123624",
+    "https://www.usd458.org/apps/pages/index.jsp?uREC_ID=681239&type=d&pREC_ID=1231787",
+    "https://www.usd458.org/apps/pages/index.jsp?uREC_ID=681301&type=d&pREC_ID=1123754"
+   ],
+   "people": [
+    {
+     "name": "Chris Cullinan",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.usd458.org/apps/pages/index.jsp?uREC_ID=681239&type=d&pREC_ID=1123624",
+     "confidence": "high"
+    },
+    {
+     "name": "Melanie French",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.usd458.org/apps/pages/index.jsp?uREC_ID=681239&type=d&pREC_ID=1123624",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2008430",
+   "name": "Leavenworth",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd453.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd453.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2008730",
+   "name": "Liberal",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd480.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd480.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2012360",
+   "name": "Turner-Kansas City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.turnerusd202.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.turnerusd202.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2003300",
+   "name": "Labette County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd506.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd506.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2004200",
+   "name": "Buhler",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd313.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2006660",
+   "name": "Great Bend",
+   "status": "thin_page",
+   "pages": [
+    "https://www.greatbendschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.greatbendschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2008070",
+   "name": "Kingman - Norwich",
+   "status": "none_listed",
+   "pages": [
+    "https://www.knusd331.com/",
+    "https://www.knusd331.com/o/knusd331/page/special-education-services-offered",
+    "https://www.knusd331.com/page/tech-dept",
+    "https://www.knusd331.com/events?id=68539731",
+    "https://www.knusd331.com/events?id=68539742"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2011490",
+   "name": "Seaman",
+   "status": "none_listed",
+   "pages": [
+    "https://www.seamanschools.org/",
+    "https://www.seamanschools.org/departments",
+    "https://www.seamanschools.org/departments/business",
+    "https://www.seamanschools.org/departments/business/PurchaseRequisitions",
+    "https://www.seamanschools.org/departments/business/bids_rfps"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2012510",
+   "name": "Valley Center Pub Sch",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd262.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd262.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2012840",
+   "name": "Wellington",
+   "status": "found",
+   "pages": [
+    "https://www.usd353.com/",
+    "https://www.usd353.com/apps/contact/",
+    "https://www.usd353.com/apps/directory/",
+    "https://www.usd353.com/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Robinson",
+     "title": "Special Education and MIS Coordinator",
+     "where": "district",
+     "source": "https://www.usd353.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Karen Cornejo",
+     "title": "CTE Administrator",
+     "where": "High School",
+     "source": "https://www.usd353.com/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brenda Gray",
+     "title": "18 & Over Program Coordinator",
+     "where": "High School",
+     "source": "https://www.usd353.com/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2000015",
+   "name": "Ottawa",
+   "status": "found",
+   "pages": [
+    "https://www.usd290.org/",
+    "https://www.usd290.org/page/curriculum-director",
+    "https://www.usd290.org/page/transportation-department"
+   ],
+   "people": [
+    {
+     "name": "Amy Bybee",
+     "title": "ASSISTANT SUPERINTENDENT & DIRECTOR OF CURRICULUM INSTRUCTION & ASSESSMENTS",
+     "where": "district",
+     "source": "https://www.usd290.org/page/curriculum-director",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2003180",
+   "name": "Abilene",
+   "status": "none_listed",
+   "pages": [
+    "https://www.abileneschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2003630",
+   "name": "Augusta",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd402.com/",
+    "https://www.usd402.com/116875_2",
+    "https://www.usd402.com/116961_2",
+    "https://www.usd402.com/26217_4",
+    "https://www.usd402.com/26219_4"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2004050",
+   "name": "Bonner Springs",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd204.net/",
+    "https://www.usd204.net/page/central-office",
+    "https://www.usd204.net/page/special-education",
+    "https://www.usd204.net/page/instruction",
+    "https://www.usd204.net/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2004620",
+   "name": "Chapman",
+   "status": "found",
+   "pages": [
+    "http://usd473.net/",
+    "http://usd473.net/",
+    "https://usd473.net/board-of-education/district-office/"
+   ],
+   "people": [
+    {
+     "name": "Stacy Smiley",
+     "title": "MTSS Coordinator",
+     "where": "district",
+     "source": "https://usd473.net/board-of-education/district-office/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2004890",
+   "name": "Clay County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd379.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2005730",
+   "name": "El Dorado",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd490.org/",
+    "https://www.usd490.org/article/3657347"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2006180",
+   "name": "Fort Scott",
+   "status": "found",
+   "pages": [
+    "https://www.usd234.org/",
+    "https://www.usd234.org/page/curriculum-instruction",
+    "https://www.usd234.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Tonya Barnes",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.usd234.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2007020",
+   "name": "Hays",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd489.com/",
+    "https://www.usd489.com/o/wcksec"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2009390",
+   "name": "McPherson",
+   "status": "found",
+   "pages": [
+    "https://www.mcpherson.com/",
+    "https://www.mcpherson.com/apps/pages/index.jsp?uREC_ID=386457&type=d&pREC_ID=893953"
+   ],
+   "people": [
+    {
+     "name": "Ms. Brandi Martinez-McWilliams",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.mcpherson.com/apps/pages/index.jsp?uREC_ID=386457&type=d&pREC_ID=893953",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Katherine Herrman",
+     "title": "McPherson County Special Education Cooperative Executive Director",
+     "where": "district",
+     "source": "https://www.mcpherson.com/apps/pages/index.jsp?uREC_ID=386457&type=d&pREC_ID=893953",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2010260",
+   "name": "Osawatomie",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd367.org/index.html",
+    "https://www.usd367.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2010710",
+   "name": "Pittsburg",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd250.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd250.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2011080",
+   "name": "Renwick",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd267.com/",
+    "https://www.usd267.com/102947_2",
+    "https://www.usd267.com/31291_1",
+    "http://www.usd267.com/127735_2",
+    "https://www.usd267.com/districtofficestaff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2012180",
+   "name": "Shawnee Heights",
+   "status": "found",
+   "pages": [
+    "https://www.usd450.net/",
+    "https://www.usd450.net/page/early-childhood-special-education",
+    "https://www.usd450.net/page/special-education",
+    "https://www.usd450.net/page/usd-450-curriculum",
+    "https://www.usd450.net/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Hummer",
+     "title": "Associate Superintendent & Elementary Curriculum Director",
+     "where": "district",
+     "source": "https://www.usd450.net/page/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Kristin O'Brien",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.usd450.net/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacey Bell",
+     "title": "Secondary Curriculum Director",
+     "where": "district",
+     "source": "https://www.usd450.net/page/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

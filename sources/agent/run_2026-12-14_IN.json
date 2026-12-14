@@ -1,0 +1,1059 @@
+{
+ "state": "IN",
+ "districts": [
+  {
+   "id": "1803630",
+   "name": "Fort Wayne Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fortwayneschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fortwayneschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "1804770",
+   "name": "Indianapolis Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.myips.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.myips.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1803450",
+   "name": "Evansville Vanderburgh School Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.evscschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.evscschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "1810290",
+   "name": "South Bend Community School Corp",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.sbcsc.k12.in.us/\", waiting until \"domcontentloa"
+  },
+  {
+   "id": "1812090",
+   "name": "Vigo County School Corp",
+   "status": "found",
+   "pages": [
+    "https://site.vigoschools.org/",
+    "https://site.vigoschools.org/239769_2",
+    "https://site.vigoschools.org/39463",
+    "https://site.vigoschools.org/adminhomeangie",
+    "https://site.vigoschools.org/administration-1"
+   ],
+   "people": [
+    {
+     "name": "Janet Brosmer",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://site.vigoschools.org/39463",
+     "confidence": "high"
+    },
+    {
+     "name": "Teresa Stuckey",
+     "title": "Director of Elementary Education",
+     "where": "district",
+     "source": "https://site.vigoschools.org/39463",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Korkes",
+     "title": "Director of Secondary Education",
+     "where": "district",
+     "source": "https://site.vigoschools.org/39463",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800630",
+   "name": "Monroe County Community Sch Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mccsc.edu/",
+    "https://www.mccsc.edu/10553_3",
+    "https://www.mccsc.edu/10555_3",
+    "https://www.mccsc.edu/10556_3",
+    "https://www.mccsc.edu/10565_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1810650",
+   "name": "Hamilton Southeastern Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hseschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hseschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1808820",
+   "name": "Perry Township Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.perryschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.perryschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1811340",
+   "name": "Tippecanoe School Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tsc.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tsc.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "1803270",
+   "name": "Elkhart Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.elkhart.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.elkhart.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1812390",
+   "name": "Warrick County School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.warrick.k12.in.us/",
+    "https://www.warrick.k12.in.us/166311_3",
+    "https://www.warrick.k12.in.us/173388_3",
+    "https://www.warrick.k12.in.us/188942_3",
+    "https://www.warrick.k12.in.us/317460_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800360",
+   "name": "Bartholomew Con School Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bcscschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bcscschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "1812810",
+   "name": "MSD Wayne Township",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wayne.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wayne.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "1805670",
+   "name": "MSD Lawrence Township",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ltschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ltschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "1807410",
+   "name": "New Albany-Floyd Co Con Sch",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nafcs.k12.in.us/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1812360",
+   "name": "MSD Warren Township",
+   "status": "found",
+   "pages": [
+    "https://www.warren.k12.in.us/",
+    "https://www.warren.k12.in.us/page/curriculum",
+    "https://www.warren.k12.in.us/page/special-education",
+    "https://www.warren.k12.in.us/page/technology-department",
+    "https://www.warren.k12.in.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Cynthia Arnold",
+     "title": "Assistant Director of Exceptional Learners",
+     "where": "district",
+     "source": "https://www.warren.k12.in.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Sue Mahoney",
+     "title": "Assistant Director of Exceptional Learners",
+     "where": "district",
+     "source": "https://www.warren.k12.in.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Park",
+     "title": "Director of Multilingual Learners and Dual Language",
+     "where": "district",
+     "source": "https://www.warren.k12.in.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen Cripe",
+     "title": "Office of Exceptional Learners Coordinator",
+     "where": "district",
+     "source": "https://www.warren.k12.in.us/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michelle Kirk",
+     "title": "Office of Exceptional Learners Coordinator",
+     "where": "district",
+     "source": "https://www.warren.k12.in.us/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Anna Findley",
+     "title": "Autism & Special Programs Coordinator",
+     "where": "district",
+     "source": "https://www.warren.k12.in.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Huseman",
+     "title": "Instruction and Compliance Coordinator",
+     "where": "district",
+     "source": "https://www.warren.k12.in.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Margee Pumphrey",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.warren.k12.in.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Veronica Holmes",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "https://www.warren.k12.in.us/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Laura Butgereit",
+     "title": "Director of College & Career Readiness, School Counseling and Family Engagement",
+     "where": "district",
+     "source": "https://www.warren.k12.in.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1801200",
+   "name": "Carmel Clay Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ccs.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ccs.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "1802850",
+   "name": "East Allen County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eacs.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1804320",
+   "name": "School City of Hammond",
+   "status": "found",
+   "pages": [
+    "https://www.hammond.k12.in.us/",
+    "https://www.hammond.k12.in.us/departments/adult-education/index",
+    "https://www.hammond.k12.in.us/departments/buildings-grounds/index",
+    "https://www.hammond.k12.in.us/departments/business-office/index",
+    "https://www.hammond.k12.in.us/departments/federalprograms/index"
+   ],
+   "people": [
+    {
+     "name": "Allison Allen-Lenzo",
+     "title": "Director of Federal Programs",
+     "where": "district",
+     "source": "https://www.hammond.k12.in.us/departments/federalprograms/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Koval-Patterson",
+     "title": "Program Coordinator and McKinney-Vento Liaison",
+     "where": "district",
+     "source": "https://www.hammond.k12.in.us/departments/federalprograms/index",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1808760",
+   "name": "Penn-Harris-Madison School Corp",
+   "status": "found",
+   "pages": [
+    "https://www.phmschools.org/",
+    "https://www.phmschools.org/about-us/district-overview/penn-harris-madison-contacts/",
+    "https://www.phmschools.org/mandatory-curriculum/",
+    "https://www.phmschools.org/parents/stay-informed/parentsquare-instructions/",
+    "https://www.phmschools.org/services/department-contact/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Mindy Higginson",
+     "title": "Director of Professional Development & Student Learning",
+     "where": "district",
+     "source": "https://www.phmschools.org/about-us/district-overview/penn-harris-madison-contacts/",
+     "confidence": "high"
+    },
+    {
+     "name": "Gena L. Todd",
+     "title": "Director of Exceptional Education",
+     "where": "district",
+     "source": "https://www.phmschools.org/about-us/district-overview/penn-harris-madison-contacts/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Derrick White",
+     "title": "Director of Special Projects and Alternative Education",
+     "where": "district",
+     "source": "https://www.phmschools.org/about-us/district-overview/penn-harris-madison-contacts/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tommy Teeter",
+     "title": "Director of Safety and Student Services",
+     "where": "district",
+     "source": "https://www.phmschools.org/about-us/district-overview/penn-harris-madison-contacts/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Gena Todd",
+     "title": "Exceptional Education Executive Director",
+     "where": "district",
+     "source": "https://www.phmschools.org/services/department-contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Renee Dunwoody",
+     "title": "Exceptional Education District Supervisor",
+     "where": "district",
+     "source": "https://www.phmschools.org/services/department-contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelsey Moon",
+     "title": "Exceptional Education District Supervisor",
+     "where": "district",
+     "source": "https://www.phmschools.org/services/department-contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Beth Zachary",
+     "title": "Exceptional Education District Supervisor",
+     "where": "district",
+     "source": "https://www.phmschools.org/services/department-contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tammy Kenna",
+     "title": "IIEP Coordinator",
+     "where": "district",
+     "source": "https://www.phmschools.org/services/department-contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Hannah Moore",
+     "title": "IIEP Coordinator",
+     "where": "district",
+     "source": "https://www.phmschools.org/services/department-contact/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1803940",
+   "name": "Greater Clark County Schools",
+   "status": "thin_page",
+   "pages": [
+    "http://www.gcs.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Site is not available'; text: 'Site is not available The domain name in the URL is not associated with any active site on the WP Engine platform. If this is your site, please visit your User '"
+  },
+  {
+   "id": "1805370",
+   "name": "Kokomo School Corporation",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.kokomo.k12.in.us/\nCall log:\nnavigating to \"http://www.kokomo.k12.in."
+  },
+  {
+   "id": "1806570",
+   "name": "Michigan City Area Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mcas.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mcas.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1812720",
+   "name": "MSD Washington Township",
+   "status": "found",
+   "pages": [
+    "https://www.msdwt.k12.in.us/",
+    "https://www.msdwt.k12.in.us/administration",
+    "https://www.msdwt.k12.in.us/district-leadership",
+    "https://www.msdwt.k12.in.us/school-leadership",
+    "https://www.msdwt.k12.in.us/special-services-home"
+   ],
+   "people": [
+    {
+     "name": "Timothy Blom",
+     "title": "Director of Elementary Education",
+     "where": "district",
+     "source": "https://www.msdwt.k12.in.us/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Rose Bobal",
+     "title": "Elementary Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.msdwt.k12.in.us/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Robin Conti",
+     "title": "Secondary Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.msdwt.k12.in.us/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Dodson",
+     "title": "Coordinator of School Counseling & Student Wellnes ...",
+     "where": "district",
+     "source": "https://www.msdwt.k12.in.us/district-leadership",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brian Funk",
+     "title": "Director of J. Everett Light Career Center",
+     "where": "J. Everett Light Career Center",
+     "source": "https://www.msdwt.k12.in.us/school-leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800270",
+   "name": "Avon Community School Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.avon-schools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.avon-schools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1808910",
+   "name": "MSD Pike Township",
+   "status": "found",
+   "pages": [
+    "https://www.pike.k12.in.us/",
+    "https://www.pike.k12.in.us/243668_3",
+    "https://www.pike.k12.in.us/business-department",
+    "https://www.pike.k12.in.us/curriculum-instruction-and-professi",
+    "https://www.pike.k12.in.us/departments-section"
+   ],
+   "people": [
+    {
+     "name": "Dr. Gregory Nunley, Jr.",
+     "title": "Director of Professional Development and Programs",
+     "where": "district",
+     "source": "https://www.pike.k12.in.us/curriculum-instruction-and-professi",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Troy Inman",
+     "title": "Director of Secondary Education",
+     "where": "district",
+     "source": "https://www.pike.k12.in.us/curriculum-instruction-and-professi",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Starlena Hardimon",
+     "title": "Director of Elementary Education",
+     "where": "district",
+     "source": "https://www.pike.k12.in.us/curriculum-instruction-and-professi",
+     "confidence": "high"
+    },
+    {
+     "name": "Sandy Baker",
+     "title": "District Data and Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.pike.k12.in.us/curriculum-instruction-and-professi",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Ayana Wilson-Coles",
+     "title": "Academic Support Coordinator",
+     "where": "district",
+     "source": "https://www.pike.k12.in.us/curriculum-instruction-and-professi",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1801020",
+   "name": "Brownsburg Community School Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.brownsburg.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.brownsburg.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "1805580",
+   "name": "La Porte Community School Corp",
+   "status": "found",
+   "pages": [
+    "https://www.lpcsc.k12.in.us/en-US",
+    "https://www.lpcsc.k12.in.us/en-US/pages/06b7466f-2a78-47f4-b0e0-1bfd0523c2c6"
+   ],
+   "people": [
+    {
+     "name": "Zach Huber",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.lpcsc.k12.in.us/en-US",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1809150",
+   "name": "Portage Township Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.portage.k12.in.us/",
+    "https://www.portage.k12.in.us/apps/pages/index.jsp?uREC_ID=2027075&type=d",
+    "https://www.portage.k12.in.us/apps/pages/index.jsp?uREC_ID=2027075&type=d&pREC_ID=2772566"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1802800",
+   "name": "Duneland School Corporation",
+   "status": "thin_page",
+   "pages": [
+    "https://www.duneland.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.duneland.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "1803750",
+   "name": "Franklin Township Com Sch Corp",
+   "status": "found",
+   "pages": [
+    "https://www.ftcsc.org/",
+    "https://www.ftcsc.org/page/business-department",
+    "https://www.ftcsc.org/page/communication-department-about",
+    "https://www.ftcsc.org/page/english-language-arts-curriculum-intervention",
+    "https://www.ftcsc.org/page/math-curriculum-intervention"
+   ],
+   "people": [
+    {
+     "name": "Ashley Kimbrell",
+     "title": "Assistant Program Director",
+     "where": "Wanamaker Early Learning Center",
+     "source": "https://www.ftcsc.org/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1803870",
+   "name": "Gary Community School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.garycsc.k12.in.us/",
+    "https://www.garycsc.k12.in.us/o/gcs/page/administration",
+    "https://www.garycsc.k12.in.us/o/wsla"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1805400",
+   "name": "Lafayette School Corporation",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lsc.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lsc.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "1807320",
+   "name": "Muncie Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.muncie.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.muncie.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1807440",
+   "name": "New Castle Community School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nccsc.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1808250",
+   "name": "Northwest Allen County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nacs.k12.in.us/",
+    "https://www.nacs.k12.in.us/19494_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1811970",
+   "name": "Valparaiso Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.valpo.k12.in.us/",
+    "https://www.valpo.k12.in.us/apps/pages/index.jsp?uREC_ID=1219855&type=d&pREC_ID=1535788",
+    "https://www.valpo.k12.in.us/apps/pages/index.jsp?uREC_ID=1220670&type=d&pREC_ID=1528049",
+    "https://www.valpo.k12.in.us/apps/pages/index.jsp?uREC_ID=3839027&type=d",
+    "https://www.valpo.k12.in.us/apps/pages/index.jsp?uREC_ID=1219855&type=d&pREC_ID=2100132"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Chrissy Giraud",
+     "title": "Director of Special Education Services",
+     "where": "district",
+     "source": "https://www.valpo.k12.in.us/apps/pages/index.jsp?uREC_ID=3839027&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1812420",
+   "name": "Warsaw Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.warsaw.k12.in.us/",
+    "https://www.warsaw.k12.in.us/229111_2",
+    "https://www.warsaw.k12.in.us/312027_2",
+    "https://www.warsaw.k12.in.us/business-department",
+    "https://www.warsaw.k12.in.us/communication-department"
+   ],
+   "people": [
+    {
+     "name": "Kelly Meeks",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.warsaw.k12.in.us/312027_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1813080",
+   "name": "Westfield-Washington Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wws.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wws.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "1800030",
+   "name": "MSD Southwest Allen County Schls",
+   "status": "found",
+   "pages": [
+    "https://www.sacs.k12.in.us/",
+    "https://www.sacs.k12.in.us/13972_2",
+    "https://www.sacs.k12.in.us/18823_2",
+    "https://www.sacs.k12.in.us/369733_2",
+    "https://www.sacs.k12.in.us/79283_3"
+   ],
+   "people": [
+    {
+     "name": "Patricia Hartman",
+     "title": "Director - Special Education",
+     "where": "district",
+     "source": "https://www.sacs.k12.in.us/13972_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Lindsay Wolf",
+     "title": "Assistant Director - Special Ed",
+     "where": "district",
+     "source": "https://www.sacs.k12.in.us/13972_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Patty Hartman, Ed.D.",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.sacs.k12.in.us/18823_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Lindsay Wolf, Ph.D.",
+     "title": "Assistant Director Special Education",
+     "where": "district",
+     "source": "https://www.sacs.k12.in.us/18823_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Meghan Skelton",
+     "title": "Elementary Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.sacs.k12.in.us/18823_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Holly Wenning",
+     "title": "Secondary Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.sacs.k12.in.us/18823_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Meghan Skelton",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.sacs.k12.in.us/369733_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Holly Wenning",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.sacs.k12.in.us/369733_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Cathy German",
+     "title": "Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.sacs.k12.in.us/79283_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800150",
+   "name": "Anderson Community School Corp",
+   "status": "found",
+   "pages": [
+    "https://www.acsc.net/",
+    "https://www.acsc.net/apps/pages/index.jsp?uREC_ID=618370&type=d&pREC_ID=2273593",
+    "https://www.acsc.net/apps/pages/index.jsp?uREC_ID=619342&type=d&pREC_ID=1094305",
+    "https://www.acsc.net/apps/staff",
+    "https://www.acsc.net/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Chas F. Jones",
+     "title": "Director of Special Services Birth - 6th Grade",
+     "where": "district",
+     "source": "https://www.acsc.net/apps/pages/index.jsp?uREC_ID=618370&type=d&pREC_ID=2273593",
+     "confidence": "high"
+    },
+    {
+     "name": "Bethany Cmar",
+     "title": "Director of Special Services Grades 7 - Adult",
+     "where": "district",
+     "source": "https://www.acsc.net/apps/pages/index.jsp?uREC_ID=618370&type=d&pREC_ID=2273593",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Merkel",
+     "title": "Preschool/Paraeducator Coordinator",
+     "where": "district",
+     "source": "https://www.acsc.net/apps/pages/index.jsp?uREC_ID=618370&type=d&pREC_ID=2273593",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Shay Bonnell",
+     "title": "Director of Student Services and Transportation",
+     "where": "district",
+     "source": "https://www.acsc.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrew Jones",
+     "title": "STEM Coordinator",
+     "where": "district",
+     "source": "https://www.acsc.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Smith Jones",
+     "title": "Student Services & Digital Learning Operations Coordinator",
+     "where": "district",
+     "source": "https://www.acsc.net/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Karen Heffelmire",
+     "title": "Director of Assessment",
+     "where": "district",
+     "source": "https://www.acsc.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Treva Bostic",
+     "title": "Director of Student and Employee Support",
+     "where": "district",
+     "source": "https://www.acsc.net/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-14",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Scott Merkel",
+     "title": "Preschool Assessment Coordinator & Paraeducator Coordinator",
+     "where": "district",
+     "source": "https://www.acsc.net/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800840",
+   "name": "Clay Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.clay.k12.in.us/",
+    "https://www.clay.k12.in.us/departments",
+    "https://www.clay.k12.in.us/departments/Administration",
+    "https://www.clay.k12.in.us/departments/Technology",
+    "https://www.clay.k12.in.us/departments/Transportation"
+   ],
+   "people": [
+    {
+     "name": "Aron Hammond",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.clay.k12.in.us/departments/Administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Doug Lunn",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.clay.k12.in.us/departments/Administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1802490",
+   "name": "Crown Point Community School Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cps.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cps.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "1802640",
+   "name": "MSD Decatur Township",
+   "status": "found",
+   "pages": [
+    "https://www.decaturproud.org/updates",
+    "https://www.decaturproud.org/about/Decatur-Township-Schools-Police-Department",
+    "https://www.decaturproud.org/departments",
+    "https://www.decaturproud.org/families/exceptional-learners",
+    "https://www.decaturproud.org/hr"
+   ],
+   "people": [
+    {
+     "name": "Dustin Robinson",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.decaturproud.org/families/exceptional-learners",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1803930",
+   "name": "Goshen Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.goshenschools.org/",
+    "https://www.goshenschools.org/athletics-department",
+    "https://www.goshenschools.org/current-adopted-curriculum",
+    "https://www.goshenschools.org/elprogram",
+    "https://www.goshenschools.org/food-service-department"
+   ],
+   "people": [
+    {
+     "name": "Deleticia Dolores Pfenning",
+     "title": "Director of English Learners",
+     "where": "district",
+     "source": "https://www.goshenschools.org/elprogram",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1805450",
+   "name": "Lake Central School Corporation",
+   "status": "found",
+   "pages": [
+    "https://lcsc.us/",
+    "https://lcsc.us/administrators/",
+    "https://lcsc.us/administrators/human-resources/",
+    "https://lcsc.us/administrators/school-board/",
+    "https://lcsc.us/departments/"
+   ],
+   "people": [
+    {
+     "name": "Misty Scheuneman",
+     "title": "Director of Secondary Education",
+     "where": "district",
+     "source": "https://lcsc.us/administrators/",
+     "confidence": "high"
+    },
+    {
+     "name": "Yolanda Bracey",
+     "title": "Director of Primary Education",
+     "where": "district",
+     "source": "https://lcsc.us/administrators/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Rebey",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://lcsc.us/administrators/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1806510",
+   "name": "MSD Martinsville Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://msdofmartinsville.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'msdofmartinsville.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1806840",
+   "name": "School City of Mishawaka",
+   "status": "none_listed",
+   "pages": [
+    "http://www.mishawaka.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1807650",
+   "name": "Noblesville Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.noblesvilleschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.noblesvilleschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "1801440",
+   "name": "Center Grove Community School Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.centergrove.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.centergrove.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  }
+ ]
+}
