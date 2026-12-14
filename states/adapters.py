@@ -458,38 +458,54 @@ MO_REPORTS = {"district": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx
               "building": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=9cebc711-eb02-48bd-ae0e-47f11d8ef9f4"}
 
 
-def mo_download(url):
+def mo_download(url, tries=3):
     """Missouri DESE's directory reports run in a Reporting Services viewer: filter by State Supervisor Area, tick
-    every area, view, then export to Excel. The default filter (County) never loads, so another is chosen first."""
+    every area, view, then export to Excel. The default filter (County) never loads, so another is chosen first.
+    The viewer is slow and sometimes isn't ready when asked, so each step waits for it and the whole thing is retried."""
     from playwright.sync_api import sync_playwright
+    viewer = "$find(Object.keys(Sys.Application._components).find(k => /rv/i.test(k)))"
+    ready = f"() => {{ try {{ const v = {viewer}; return !!(v && !v.get_isLoading() && v.get_reportAreaContentType() !== 0) }} catch (e) {{ return false }} }}"
     with sync_playwright() as pw:
         br = pw.chromium.launch()
-        page = br.new_context(user_agent=UA, accept_downloads=True).new_page()
-        page.goto(url, timeout=120000, wait_until="domcontentloaded")
-        page.wait_for_timeout(4000)
-        sel = "select[name$='ddValue']"
-        opts = page.eval_on_selector(sel, "e => [...e.options].map(o => o.text.replace(/\\u00a0/g, ' '))")
-        want = opts.index("State Supervisor Area")
-        for i in (next(i for i in range(len(opts)) if i != want), want):
-            page.select_option(sel, index=i)
-            page.wait_for_timeout(7000)
-        page.click("input[name$='ddDropDownButton']")
-        page.wait_for_timeout(1500)
-        page.query_selector_all("div[id$='divDropDown'] input[type=checkbox]")[0].check()   # (Select All)
-        page.mouse.click(5, 5)
-        page.wait_for_timeout(800)
-        page.click("input[value='View Report']")
-        ready = """() => { try { const v = $find(Object.keys(Sys.Application._components).find(k => /rv/i.test(k)));
-                   return !!(v && !v.get_isLoading() && v.get_reportAreaContentType() !== 0) } catch (e) { return false } }"""
-        for _ in range(60):
-            page.wait_for_timeout(3000)
-            if page.evaluate(ready):
-                break
-        with page.expect_download(timeout=180000) as dl:
-            page.evaluate("() => $find(Object.keys(Sys.Application._components).find(k => /rv/i.test(k))).exportReport('EXCELOPENXML')")
-        data = Path(dl.value.path()).read_bytes()
-        br.close()
-        return data
+        try:
+            for attempt in range(1, tries + 1):
+                page = br.new_context(user_agent=UA, accept_downloads=True).new_page()
+                try:
+                    page.goto(url, timeout=120000, wait_until="domcontentloaded")
+                    page.wait_for_timeout(5000)
+                    sel = "select[name$='ddValue']"
+                    opts = page.eval_on_selector(sel, "e => [...e.options].map(o => o.text.replace(/\\u00a0/g, ' '))")
+                    want = opts.index("State Supervisor Area")
+                    for i in (next(i for i in range(len(opts)) if i != want), want):
+                        page.select_option(sel, index=i)
+                        page.wait_for_timeout(8000)
+                    page.click("input[name$='ddDropDownButton']")
+                    page.wait_for_timeout(2000)
+                    page.query_selector_all("div[id$='divDropDown'] input[type=checkbox]")[0].check()   # (Select All)
+                    page.wait_for_timeout(1000)
+                    page.mouse.click(5, 5)
+                    page.wait_for_timeout(1500)
+                    page.click("input[value='View Report']")
+                    for _ in range(80):
+                        page.wait_for_timeout(3000)
+                        if page.evaluate(ready) and "CTYDIST" in page.inner_text("body"):
+                            break
+                    else:
+                        raise RuntimeError("the report never finished loading")
+                    page.wait_for_timeout(3000)
+                    with page.expect_download(timeout=240000) as dl:
+                        page.evaluate(f"() => {viewer}.exportReport('EXCELOPENXML')")
+                    data = Path(dl.value.path()).read_bytes()
+                    if data[:2] != b"PK":
+                        raise RuntimeError("the export wasn't an Excel file")
+                    print(f"  MO: {url.rsplit('=', 1)[-1][:8]} exported {len(data):,} bytes on try {attempt}")
+                    return data
+                except Exception as e:
+                    print(f"  MO: try {attempt} failed: {type(e).__name__}: {str(e)[:160]}")
+                    page.context.close()
+            raise RuntimeError(f"Missouri report didn't export after {tries} tries")
+        finally:
+            br.close()
 
 
 MO_TITLES = {"prin": "Principal", "principal": "Principal", "asst. prin": "Assistant Principal", "asst prin": "Assistant Principal",
