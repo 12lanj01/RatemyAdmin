@@ -1,0 +1,1951 @@
+{
+ "state": "OH",
+ "districts": [
+  {
+   "id": "3904380",
+   "name": "Columbus City Schools District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ccsoh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ccsoh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "3904378",
+   "name": "Cleveland Municipal",
+   "status": "thin_page",
+   "pages": [
+    "https://clevelandmetroschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'clevelandmetroschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3904375",
+   "name": "Cincinnati Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cps-k12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cps-k12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "3904490",
+   "name": "Toledo City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tps.org/",
+    "https://www.tps.org/departments",
+    "https://www.tps.org/departments/administration",
+    "https://www.tps.org/departments/business_division",
+    "https://www.tps.org/departments/career_tech"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904348",
+   "name": "Akron City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.akronschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.akronschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3904384",
+   "name": "Dayton City",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.daytonpublic/\nCall log:\nnavigating to \"http://www.daytonpublic/\", wa"
+  },
+  {
+   "id": "3904676",
+   "name": "Olentangy Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.olentangy.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.olentangy.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3904504",
+   "name": "Westerville City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.westerville.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.westerville.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3904702",
+   "name": "Dublin City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dublinschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.dublinschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3904611",
+   "name": "Lakota Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lakotaonline.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lakotaonline.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3904513",
+   "name": "Worthington City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.worthington.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.worthington.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3904371",
+   "name": "Canton City",
+   "status": "found",
+   "pages": [
+    "https://www.ccsdistrict.org/",
+    "https://www.ccsdistrict.org/12797_4",
+    "https://www.ccsdistrict.org/12916_1",
+    "https://www.ccsdistrict.org/154570_3",
+    "https://www.ccsdistrict.org/158421_3"
+   ],
+   "people": [
+    {
+     "name": "Lori Nickels",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.ccsdistrict.org/158421_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904481",
+   "name": "Springfield City School District",
+   "status": "found",
+   "pages": [
+    "https://www.scsdoh.org/",
+    "https://www.scsdoh.org/forms/27019",
+    "https://www.scsdoh.org/page/special-education",
+    "https://www.scsdoh.org/page/student-support-services",
+    "https://www.scsdoh.org/o/scsd/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Krystal Brown",
+     "title": "Student Services Supervisor",
+     "where": "district",
+     "source": "https://www.scsdoh.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Lorraine Clemons",
+     "title": "Student Services Supervisor",
+     "where": "district",
+     "source": "https://www.scsdoh.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Shimika Duerson",
+     "title": "Student Services Supervisor",
+     "where": "district",
+     "source": "https://www.scsdoh.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Janice Golden",
+     "title": "Student Services Supervisor",
+     "where": "district",
+     "source": "https://www.scsdoh.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Taylor Hunsaker",
+     "title": "Student Services Supervisor",
+     "where": "Clark",
+     "source": "https://www.scsdoh.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Robyn Wheeler",
+     "title": "Student Services Supervisor",
+     "where": "district",
+     "source": "https://www.scsdoh.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelli Liebherr",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "https://www.scsdoh.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Rachel Hill",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.scsdoh.org/page/student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904426",
+   "name": "Lorain City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lorainschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lorainschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3904689",
+   "name": "Pickerington Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pickerington.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pickerington.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "3904516",
+   "name": "Youngstown City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ycsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904418",
+   "name": "Kettering City School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ketteringschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ketteringschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904419",
+   "name": "Lakewood City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lakewoodcityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lakewoodcityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "3904445",
+   "name": "Newark City Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.newarkcityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.newarkcityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3904463",
+   "name": "Parma City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.parmacityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.parmacityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904487",
+   "name": "Sylvania Schools",
+   "status": "found",
+   "pages": [
+    "https://www.sylvania.k12.oh.us/",
+    "https://www.sylvania.k12.oh.us/DisabilityServices.aspx",
+    "https://www.sylvania.k12.oh.us/StudentServices.aspx",
+    "https://www.sylvania.k12.oh.us/StaffDirectoryPublic.aspx"
+   ],
+   "people": [
+    {
+     "name": "Laura Low",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.sylvania.k12.oh.us/DisabilityServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Shanahan",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.sylvania.k12.oh.us/DisabilityServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Mark Pugh",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.sylvania.k12.oh.us/StudentServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Awls",
+     "title": "Intervention Specialist/Department Chair/ IAT Coordinator",
+     "where": "Southview",
+     "source": "https://www.sylvania.k12.oh.us/StaffDirectoryPublic.aspx",
+     "confidence": "medium"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904510",
+   "name": "Willoughby-Eastlake City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.weschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.weschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3904696",
+   "name": "Gahanna-Jefferson City",
+   "status": "thin_page",
+   "pages": [
+    "https://gahannaschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'gahannaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3904373",
+   "name": "Centerville City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.centerville.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.centerville.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3904410",
+   "name": "Hamilton City",
+   "status": "thin_page",
+   "pages": [
+    "https://hamiltoncityschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'hamiltoncityschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3904736",
+   "name": "Northwest Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nwlsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904439",
+   "name": "Miamisburg City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.miamisburgcityschools.org/",
+    "https://www.miamisburgcityschools.org/o/cd",
+    "https://www.miamisburgcityschools.org/o/ss",
+    "https://www.miamisburgcityschools.org/o/td"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904467",
+   "name": "Princeton City",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.princeton.k12.oh.us/\nCall log:\nnavigating to \"http://www.princeton.k"
+  },
+  {
+   "id": "3904610",
+   "name": "Fairfield City",
+   "status": "found",
+   "pages": [
+    "https://www.fairfieldcityschools.com/",
+    "https://www.fairfieldcityschools.com/curriculum-instruction",
+    "https://www.fairfieldcityschools.com/departments",
+    "https://www.fairfieldcityschools.com/specialservices",
+    "https://www.fairfieldcityschools.com/studentservices"
+   ],
+   "people": [
+    {
+     "name": "Mandy Aug",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.fairfieldcityschools.com/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Pospisil",
+     "title": "Coordinator of Secondary Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.fairfieldcityschools.com/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Georgine Bowman",
+     "title": "Coordinator of Elementary Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.fairfieldcityschools.com/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Dan Jeffers",
+     "title": "Coordinator of Data & Instructional Technology",
+     "where": "district",
+     "source": "https://www.fairfieldcityschools.com/curriculum-instruction",
+     "confidence": "medium"
+    },
+    {
+     "name": "Lauren Webb",
+     "title": "Coordinator of Gifted Services",
+     "where": "district",
+     "source": "https://www.fairfieldcityschools.com/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Skirvin",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.fairfieldcityschools.com/specialservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Samantha Mundey",
+     "title": "Supervisor South, West, and North Elementary, Creekside Middle School, Academy, and Senior High School",
+     "where": "district",
+     "source": "https://www.fairfieldcityschools.com/specialservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Teresa Sunderman",
+     "title": "Supervisor East, Central, and Compass Elementary, Crossroads Middle School, Academy, Freshman, and Senior High School",
+     "where": "district",
+     "source": "https://www.fairfieldcityschools.com/specialservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Matthew Crapo",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.fairfieldcityschools.com/studentservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Shannon Cupp",
+     "title": "Hope Squad Coordinator",
+     "where": "district",
+     "source": "https://www.fairfieldcityschools.com/studentservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Shannon Cupp",
+     "title": "Bullying & Harassment Specialist/Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.fairfieldcityschools.com/studentservices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904697",
+   "name": "Groveport Madison Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gocruisers.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gocruisers.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3904724",
+   "name": "Beavercreek City",
+   "status": "found",
+   "pages": [
+    "https://www.beavercreek.k12.oh.us/",
+    "https://www.beavercreek.k12.oh.us/323996_2",
+    "https://www.beavercreek.k12.oh.us/curriculum",
+    "https://www.beavercreek.k12.oh.us/leadership",
+    "https://www.beavercreek.k12.oh.us/specialservices"
+   ],
+   "people": [
+    {
+     "name": "Jessica Sullivan",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.beavercreek.k12.oh.us/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Sharma Nachlinger",
+     "title": "Curriculum Supervisor: Elementary",
+     "where": "district",
+     "source": "https://www.beavercreek.k12.oh.us/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Trisha Rahe",
+     "title": "Curriculum Supervisor: Secondary",
+     "where": "district",
+     "source": "https://www.beavercreek.k12.oh.us/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Nichole Erwin",
+     "title": "Gifted Services Coordinator",
+     "where": "district",
+     "source": "https://www.beavercreek.k12.oh.us/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Dale Wren",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.beavercreek.k12.oh.us/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Snyder",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.beavercreek.k12.oh.us/specialservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Donnie Phelps",
+     "title": "Supervisor of Elementary and Student Supports",
+     "where": "Fairbrook Elementary",
+     "source": "https://www.beavercreek.k12.oh.us/specialservices",
+     "confidence": "medium"
+    },
+    {
+     "name": "Kelley Jones",
+     "title": "Supervisor of Elementary and Student Supports",
+     "where": "Main Elementary",
+     "source": "https://www.beavercreek.k12.oh.us/specialservices",
+     "confidence": "medium"
+    },
+    {
+     "name": "Dr. Carrie Shawver",
+     "title": "Supervisor of Elementary and Student Supports",
+     "where": "Parkwood Elementary",
+     "source": "https://www.beavercreek.k12.oh.us/specialservices",
+     "confidence": "medium"
+    },
+    {
+     "name": "Jen Holdren",
+     "title": "Supervisor of Elementary and Student Supports",
+     "where": "Shaw Elementary",
+     "source": "https://www.beavercreek.k12.oh.us/specialservices",
+     "confidence": "medium"
+    },
+    {
+     "name": "Dan Schwieterman",
+     "title": "Supervisor of Elementary and Student Supports",
+     "where": "Trebein Elementary",
+     "source": "https://www.beavercreek.k12.oh.us/specialservices",
+     "confidence": "medium"
+    },
+    {
+     "name": "Megan Rawlins",
+     "title": "Supervisor of Elementary and Student Supports",
+     "where": "Valley Elementary",
+     "source": "https://www.beavercreek.k12.oh.us/specialservices",
+     "confidence": "medium"
+    },
+    {
+     "name": "Daniel Lewis",
+     "title": "Special Education Supervisor",
+     "where": "BHS, Ferguson Hall, & Greene County Career Center",
+     "source": "https://www.beavercreek.k12.oh.us/specialservices",
+     "confidence": "medium"
+    },
+    {
+     "name": "Christy King",
+     "title": "Special Education Supervisor",
+     "where": "Ankeney & Coy Middle Schools",
+     "source": "https://www.beavercreek.k12.oh.us/specialservices",
+     "confidence": "medium"
+    },
+    {
+     "name": "Alex Morris",
+     "title": "Special Education Supervisor",
+     "where": "Preschool",
+     "source": "https://www.beavercreek.k12.oh.us/specialservices",
+     "confidence": "medium"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904737",
+   "name": "Oak Hills Local",
+   "status": "found",
+   "pages": [
+    "https://www.ohlsd.us/",
+    "https://www.ohlsd.us/departments/",
+    "https://www.ohlsd.us/departments/athletics-15/",
+    "https://www.ohlsd.us/departments/curriculum-3/preschool-program-32/",
+    "https://www.ohlsd.us/contact-directions/"
+   ],
+   "people": [
+    {
+     "name": "Ben Hageman",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.ohlsd.us/departments/athletics-15/",
+     "confidence": "high"
+    },
+    {
+     "name": "Britney Eckstein",
+     "title": "Preschool Supervisor",
+     "where": "district",
+     "source": "https://www.ohlsd.us/departments/curriculum-3/preschool-program-32/",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Toon",
+     "title": "Preschool Supervisor, J.F. Dulles Elementary",
+     "where": "J.F. Dulles Elementary",
+     "source": "https://www.ohlsd.us/departments/curriculum-3/preschool-program-32/",
+     "confidence": "high"
+    },
+    {
+     "name": "Candice Lessing",
+     "title": "Preschool Special Education Director",
+     "where": "district",
+     "source": "https://www.ohlsd.us/departments/curriculum-3/preschool-program-32/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904823",
+   "name": "Washington Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wls4kids.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910000",
+   "name": "Findlay City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.findlaycityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.findlaycityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "3904379",
+   "name": "Cleveland Heights-University Heights City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.chuh.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.chuh.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "3904394",
+   "name": "Elyria City Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.elyriaschools.org/",
+    "https://www.elyriaschools.org/departments",
+    "https://www.elyriaschools.org/departments/academic_services",
+    "https://www.elyriaschools.org/departments/academic_services/TheThirdGradeReadingGuarantee",
+    "https://www.elyriaschools.org/departments/academic_services/english_learners"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904420",
+   "name": "Lancaster City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lancaster.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lancaster.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3904438",
+   "name": "Medina City SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.medinabees.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.medinabees.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3904493",
+   "name": "Upper Arlington City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.uaschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.uaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3904547",
+   "name": "Marysville Exempted Village",
+   "status": "thin_page",
+   "pages": [
+    "https://www.marysville.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.marysville.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904700",
+   "name": "Reynoldsburg City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.reyn.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.reyn.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "3904383",
+   "name": "Cuyahoga Falls City School District",
+   "status": "found",
+   "pages": [
+    "https://www.cfalls.org/",
+    "https://www.cfalls.org/",
+    "https://www.cfalls.org/CurriculumandInstruction.aspx",
+    "https://www.cfalls.org/Departments.aspx",
+    "https://www.cfalls.org/SpecialEducation.aspx"
+   ],
+   "people": [
+    {
+     "name": "Alyssa Bird",
+     "title": "Coordinator PK-12 Curriculum and Instruction Coordinator PK-12 Testing Coordinator",
+     "where": "district",
+     "source": "https://www.cfalls.org/CurriculumandInstruction.aspx",
+     "confidence": "medium"
+    },
+    {
+     "name": "Heather Zeman",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.cfalls.org/SpecialEducation.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Cameron Lazar",
+     "title": "Coordinator of Special Education PreK-5",
+     "where": "district",
+     "source": "https://www.cfalls.org/SpecialEducation.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Michalec",
+     "title": "Coordinator of Special Education 6-12",
+     "where": "district",
+     "source": "https://www.cfalls.org/SpecialEducation.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904422",
+   "name": "Lima City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.limacityschools.org/",
+    "https://www.limacityschools.org/departmentcontacts",
+    "https://www.limacityschools.org/specialeducation"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904440",
+   "name": "Middletown City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.middletowncityschools.com/",
+    "https://www.middletowncityschools.com/departments/",
+    "https://www.middletowncityschools.com/departments/arts/",
+    "https://www.middletowncityschools.com/departments/board-of-education/",
+    "https://www.middletowncityschools.com/departments/business-services/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904448",
+   "name": "New Philadelphia City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.npschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.npschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3904483",
+   "name": "Stow-Munroe Falls City School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.smfschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.smfschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3904484",
+   "name": "Strongsville City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.strongnet.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.strongnet.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3904492",
+   "name": "Troy City",
+   "status": "found",
+   "pages": [
+    "https://www.troy.k12.oh.us/",
+    "https://www.troy.k12.oh.us/departments",
+    "https://www.troy.k12.oh.us/ohio-department-of-education-notice",
+    "https://www.troy.k12.oh.us/pupil-services"
+   ],
+   "people": [
+    {
+     "name": "DEBORAH TURNER",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.troy.k12.oh.us/pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "BAYLEE QUINTER",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.troy.k12.oh.us/pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "HEATHER GERKEN",
+     "title": "Behavioral Systems & Supports Coordinator",
+     "where": "district",
+     "source": "https://www.troy.k12.oh.us/pupil-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904515",
+   "name": "Xenia Community City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.xeniaschools.org/",
+    "https://www.xeniaschools.org/139866_3",
+    "https://www.xeniaschools.org/139867_3",
+    "https://www.xeniaschools.org/139868_3",
+    "https://www.xeniaschools.org/141762_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904550",
+   "name": "Milford Exempted Village",
+   "status": "found",
+   "pages": [
+    "https://www.milfordschools.org/",
+    "https://www.milfordschools.org/o/mevs/page/secondary-curriculum",
+    "https://www.milfordschools.org/o/mhs/page/counseling-department",
+    "https://www.milfordschools.org/page/special-education",
+    "https://www.milfordschools.org/"
+   ],
+   "people": [
+    {
+     "name": "Haley Colwell",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.milfordschools.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Hayden",
+     "title": "Preschool and Special Education Coorindator",
+     "where": "district",
+     "source": "https://www.milfordschools.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Matt Sampsel",
+     "title": "Coordinator of Special Education",
+     "where": "district",
+     "source": "https://www.milfordschools.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904635",
+   "name": "West Clermont Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westcler.org/",
+    "https://www.westcler.org/260530_3",
+    "https://www.westcler.org/260849_3",
+    "https://www.westcler.org/261359_3",
+    "https://www.westcler.org/83306_4"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904734",
+   "name": "Forest Hills Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.foresthills.edu/",
+    "https://www.foresthills.edu/anderson-high-school/departments/counseling",
+    "https://www.foresthills.edu/anderson-high-school/departments/learning-commons",
+    "https://www.foresthills.edu/anderson-high-school/departments/military-family-resources",
+    "https://www.foresthills.edu/anderson-high-school/departments/nurse-health-aid"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904804",
+   "name": "Southwest Licking Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.swl.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.swl.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3904870",
+   "name": "Mad River Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://thunder.madriver.k12.oh.us/\", waiting until \"domcon"
+  },
+  {
+   "id": "3904872",
+   "name": "Northmont City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.northmontschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.northmontschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904993",
+   "name": "Plain Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.plainlocal.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.plainlocal.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3906568",
+   "name": "Gallia County Local",
+   "status": "found",
+   "pages": [
+    "https://www.gallialocal.org/",
+    "https://www.gallialocal.org/page/instructional-servicescurriculum"
+   ],
+   "people": [
+    {
+     "name": "ROCHELLE HALLEY",
+     "title": "DIRECTOR OF INSTRUCTIONAL SERVICES",
+     "where": "district",
+     "source": "https://www.gallialocal.org/page/instructional-servicescurriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904366",
+   "name": "Brunswick City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bcsoh.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bcsoh.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3904395",
+   "name": "Euclid City",
+   "status": "found",
+   "pages": [
+    "https://www.euclidschools.org/",
+    "https://www.euclidschools.org/o/ecsd/page/student-services",
+    "https://www.euclidschools.org/page/administration",
+    "https://www.euclidschools.org/page/business-department-copy",
+    "https://www.euclidschools.org/page/communications-department"
+   ],
+   "people": [
+    {
+     "name": "Dr. Valencia Thomas",
+     "title": "Assistant Director of Student Services Exceptional Children",
+     "where": "district",
+     "source": "https://www.euclidschools.org/o/ecsd/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Jocelyn Boyd",
+     "title": "Assistant Director of Student Services Wellness",
+     "where": "district",
+     "source": "https://www.euclidschools.org/o/ecsd/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Jerimie Acree",
+     "title": "Assistant Director of Student Services Attendance & Engagement",
+     "where": "district",
+     "source": "https://www.euclidschools.org/o/ecsd/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Patrick O'Neill",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.euclidschools.org/o/ecsd/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "April Knight",
+     "title": "Special Education Coordinator (Bluestone, ELV, Shoreview)",
+     "where": "district",
+     "source": "https://www.euclidschools.org/o/ecsd/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Shyanna Lindberg",
+     "title": "Preschool Coordinator",
+     "where": "district",
+     "source": "https://www.euclidschools.org/o/ecsd/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Rachael Seifert",
+     "title": "Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.euclidschools.org/o/ecsd/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Corey Russell",
+     "title": "Executive Director of Education and Workforce",
+     "where": "district",
+     "source": "https://www.euclidschools.org/page/administration",
+     "confidence": "medium"
+    },
+    {
+     "name": "Becky Mamich",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.euclidschools.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Gonakis",
+     "title": "Director of College & Career Readiness",
+     "where": "district",
+     "source": "https://www.euclidschools.org/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904433",
+   "name": "Marion City",
+   "status": "found",
+   "pages": [
+    "https://www.marioncityschools.org/",
+    "https://www.marioncityschools.org/",
+    "https://www.marioncityschools.org/Administration.aspx",
+    "https://www.marioncityschools.org/ArtDepartment.aspx",
+    "https://www.marioncityschools.org/MusicDepartment.aspx"
+   ],
+   "people": [
+    {
+     "name": "Sean Kearns",
+     "title": "Director of Athletics & Activities",
+     "where": "district",
+     "source": "https://www.marioncityschools.org/Administration.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904475",
+   "name": "Shaker Heights City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.shaker.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.shaker.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3904558",
+   "name": "Perrysburg Exempted Village",
+   "status": "found",
+   "pages": [
+    "https://www.perrysburgschools.net/",
+    "https://www.perrysburgschools.net/AthleticDepartment_HS.aspx",
+    "https://www.perrysburgschools.net/AthleticDepartment_PJH.aspx",
+    "https://www.perrysburgschools.net/CurriculumInstruction.aspx",
+    "https://www.perrysburgschools.net/PupilServices.aspx"
+   ],
+   "people": [
+    {
+     "name": "Andrea Monheim",
+     "title": "Jr. High Athletic Director",
+     "where": "Perrysburg Junior High",
+     "source": "https://www.perrysburgschools.net/AthleticDepartment_PJH.aspx",
+     "confidence": "medium"
+    },
+    {
+     "name": "Emily Wolcott",
+     "title": "Director of Elementary Teaching & Learning",
+     "where": "district",
+     "source": "https://www.perrysburgschools.net/CurriculumInstruction.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Brent Swartzmiller",
+     "title": "Director of Secondary Teaching & Learning",
+     "where": "district",
+     "source": "https://www.perrysburgschools.net/CurriculumInstruction.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Brian Billings",
+     "title": "Coordinator Gifted Services",
+     "where": "district",
+     "source": "https://www.perrysburgschools.net/CurriculumInstruction.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Nancy Stough",
+     "title": "Executive Assistant Federal Programs Coordinator, District Test Coordinator",
+     "where": "district",
+     "source": "https://www.perrysburgschools.net/CurriculumInstruction.aspx",
+     "confidence": "medium"
+    },
+    {
+     "name": "Andrea Glesser",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.perrysburgschools.net/PupilServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Harper",
+     "title": "Director of Student Services and Well-Being",
+     "where": "district",
+     "source": "https://www.perrysburgschools.net/PupilServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrew Shilling",
+     "title": "Assistant Director of Special Education (K-6)",
+     "where": "district",
+     "source": "https://www.perrysburgschools.net/PupilServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Byron Swartz",
+     "title": "Assistant Director of Special Education (7-12)",
+     "where": "district",
+     "source": "https://www.perrysburgschools.net/PupilServices.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904674",
+   "name": "Big Walnut Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bwls.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bwls.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "3904768",
+   "name": "East Holmes Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastholmes.org/",
+    "https://www.eastholmes.org/page/curriculum-resources",
+    "https://www.eastholmes.org/page/test"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904865",
+   "name": "Switzerland of Ohio Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.swissohio.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.swissohio.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3904909",
+   "name": "Teays Valley Local",
+   "status": "found",
+   "pages": [
+    "https://www.tvsd.us/",
+    "https://www.tvsd.us/documents/departments/health/bed-bugs/431766",
+    "https://www.tvsd.us/documents/departments/health/medical-presentations/431834",
+    "https://www.tvsd.us/page/department-of-teaching-learning",
+    "https://www.tvsd.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Beth Keplar",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.tvsd.us/page/department-of-teaching-learning",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905088",
+   "name": "Butler Technology & Career Development Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.butlertech.org/",
+    "https://www.butlertech.org/campus/fairfield-township-campus/",
+    "https://www.butlertech.org/event/reading-police-department-facility-rental-2/",
+    "https://www.butlertech.org/event/reading-police-department-facility-rental/",
+    "https://www.butlertech.org/update/alumni-spotlight-austin-smith-warren-county-sheriffs-department/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910012",
+   "name": "Mount Vernon City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mvcsd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mvcsd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "3904351",
+   "name": "Ashtabula Area City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aacs.net/",
+    "https://www.aacs.net/Departments/Health-Services/ARMC-School-based-Health-Center/index.html",
+    "https://www.aacs.net/Departments/Health-Services/Forms/index.html",
+    "https://www.aacs.net/Departments/Health-Services/Health-Screenings/index.html",
+    "https://www.aacs.net/Departments/Health-Services/Immunization-Information-and-Requirements/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904387",
+   "name": "Delaware City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dcs.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.dcs.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3904424",
+   "name": "Logan-Hocking Local",
+   "status": "found",
+   "pages": [
+    "https://www.loganhocking.school/",
+    "https://www.loganhocking.school/administration",
+    "https://www.loganhocking.school/administration-office",
+    "https://www.loganhocking.school/curriculum-and-instruction",
+    "https://www.loganhocking.school/departments"
+   ],
+   "people": [
+    {
+     "name": "Andy Rice",
+     "title": "High School/Middle School Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.loganhocking.school/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Debbie Heath",
+     "title": "Elementary Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.loganhocking.school/curriculum-and-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904437",
+   "name": "Mayfield City",
+   "status": "found",
+   "pages": [
+    "https://www.mayfieldschools.org/",
+    "https://www.mayfieldschools.org/265653_3",
+    "https://www.mayfieldschools.org/curriculum",
+    "https://www.mayfieldschools.org/curriculum-home",
+    "https://www.mayfieldschools.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Kati Tomco",
+     "title": "Director of Student Services and Supports",
+     "where": "district",
+     "source": "https://www.mayfieldschools.org/265653_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Vickie Loncar",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.mayfieldschools.org/curriculum-home",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Coury",
+     "title": "Coordinator of Data and Assessment",
+     "where": "district",
+     "source": "https://www.mayfieldschools.org/curriculum-home",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904486",
+   "name": "Sycamore Community City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sycamoreschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sycamoreschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3904660",
+   "name": "Solon City",
+   "status": "thin_page",
+   "pages": [
+    "https://solonschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'solonschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "3904769",
+   "name": "West Holmes Local",
+   "status": "found",
+   "pages": [
+    "https://westholmes.org/",
+    "https://westholmes.org/district/",
+    "https://westholmes.org/district/departments/",
+    "https://westholmes.org/district/departments/curriculum/",
+    "https://westholmes.org/district/departments/food-services/"
+   ],
+   "people": [
+    {
+     "name": "Kiana Leppla",
+     "title": "Director of Curriculum and Federal Programs",
+     "where": "district",
+     "source": "https://westholmes.org/district/departments/curriculum/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904800",
+   "name": "Licking Heights Local",
+   "status": "found",
+   "pages": [
+    "https://www.lhschools.org/",
+    "https://www.lhschools.org/Departments.aspx",
+    "https://www.lhschools.org/StudentServices.aspx"
+   ],
+   "people": [
+    {
+     "name": "Mitch Tom",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.lhschools.org/StudentServices.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904830",
+   "name": "Boardman Local",
+   "status": "found",
+   "pages": [
+    "https://www.boardman.k12.oh.us/",
+    "https://www.boardman.k12.oh.us/page/curriculum-office",
+    "https://www.boardman.k12.oh.us/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Jared Cardillo",
+     "title": "Director of Instruction",
+     "where": "district",
+     "source": "https://www.boardman.k12.oh.us/page/curriculum-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Edward Adams",
+     "title": "Supervisor of Digital Learning / STEAM / PBL Coach",
+     "where": "district",
+     "source": "https://www.boardman.k12.oh.us/page/curriculum-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Scarmack",
+     "title": "Coordinator of Special Education",
+     "where": "district",
+     "source": "https://www.boardman.k12.oh.us/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Rebecca Cmil",
+     "title": "Supervisor of Student Services",
+     "where": "district",
+     "source": "https://www.boardman.k12.oh.us/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Bart Smith",
+     "title": "Coordinator of Student Supports",
+     "where": "district",
+     "source": "https://www.boardman.k12.oh.us/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904992",
+   "name": "Perry Local",
+   "status": "found",
+   "pages": [
+    "https://perrylocal.org/",
+    "https://perrylocal.org/364529_2",
+    "https://perrylocal.org/administration",
+    "https://perrylocal.org/curriculum",
+    "https://perrylocal.org/pupil-services"
+   ],
+   "people": [
+    {
+     "name": "Joe Hug",
+     "title": "Curriculum and Gifted/Talented Director",
+     "where": "district",
+     "source": "https://perrylocal.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebekah H. Silla, Ed.S.",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://perrylocal.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Janelle Rodocker",
+     "title": "Curriculum/Technology Director",
+     "where": "district",
+     "source": "https://perrylocal.org/administration",
+     "confidence": "medium"
+    },
+    {
+     "name": "Katy Parnacott",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://perrylocal.org/pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Jack Everetts",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "https://perrylocal.org/pupil-services",
+     "confidence": "medium"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905004",
+   "name": "Nordonia Hills City",
+   "status": "found",
+   "pages": [
+    "https://www.nordoniaschools.org/",
+    "https://www.nordoniaschools.org/",
+    "https://www.nordoniaschools.org/Administration.aspx",
+    "https://www.nordoniaschools.org/CurriculumInstruction.aspx",
+    "https://www.nordoniaschools.org/PupilServices.aspx"
+   ],
+   "people": [
+    {
+     "name": "Carol S. Tonsing",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.nordoniaschools.org/CurriculumInstruction.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Carrie A. Hutchinson",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.nordoniaschools.org/PupilServices.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905043",
+   "name": "Kings Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kingslocal.net/",
+    "https://www.kingslocal.net/district-blog/entry/kings-secondary-campus-administration-change-784/",
+    "https://www.kingslocal.net/district-departments/",
+    "https://www.kingslocal.net/district-departments/Board-of-Education-3/",
+    "https://www.kingslocal.net/district-departments/Business-Department-13/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3906190",
+   "name": "Adams County Ohio Valley Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.ohiovalley.k12.oh.us/\", waiting until \"domconte"
+  },
+  {
+   "id": "3910017",
+   "name": "Bedford City",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.bedfordschools.org/\nCall log:\nnavigating to \"http://www.bedfordschoo"
+  },
+  {
+   "id": "3910030",
+   "name": "Celina City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.celinaschools.org/",
+    "https://www.celinaschools.org/Admin_SpecialEdTeam.aspx",
+    "https://www.celinaschools.org/CelinaCitySchools.aspx",
+    "https://www.celinaschools.org/ContactUS.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910032",
+   "name": "Wooster City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.woostercityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.woostercityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "3904349",
+   "name": "Alliance City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.alliancecityschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904362",
+   "name": "Bexley City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bexley.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bexley.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3904363",
+   "name": "Bowling Green City School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bgcs.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bgcs.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3904390",
+   "name": "East Cleveland City School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.east-cleveland.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.east-cleveland.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "3904391",
+   "name": "East Liverpool City",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.elcsd.k12.oh.us/\nCall log:\nnavigating to \"http://www.elcsd.k12.oh.us"
+  },
+  {
+   "id": "3904400",
+   "name": "Franklin City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.franklincityschools.com/",
+    "https://www.franklincityschools.com/boardapprovedcurriculumedtechres",
+    "https://www.franklincityschools.com/curriculum",
+    "https://www.franklincityschools.com/departments",
+    "https://www.franklincityschools.com/departments-home"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904401",
+   "name": "Fremont City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fremontschools.net/",
+    "https://www.fremontschools.net/curriculum",
+    "https://www.fremontschools.net/curriculum-home",
+    "https://www.fremontschools.net/departments",
+    "https://www.fremontschools.net/student-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904408",
+   "name": "Winton Woods City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wintonwoods.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wintonwoods.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3904416",
+   "name": "Kent City",
+   "status": "found",
+   "pages": [
+    "https://www.kentschools.net/",
+    "https://www.kentschools.net/asst-superintendent-and-student-ser",
+    "https://www.kentschools.net/district-departments",
+    "https://www.kentschools.net/instruction-and-assessment",
+    "https://www.kentschools.net/office-of-instructional-program"
+   ],
+   "people": [
+    {
+     "name": "Dr. Justin Gates",
+     "title": "Assistant Superintendent / Director of Student Services",
+     "where": "district",
+     "source": "https://www.kentschools.net/asst-superintendent-and-student-ser",
+     "confidence": "medium"
+    },
+    {
+     "name": "Abbey Bolton",
+     "title": "Director of Instructional Program",
+     "where": "district",
+     "source": "https://www.kentschools.net/office-of-instructional-program",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeremy Bish",
+     "title": "Coordinator, Office of Data Analysis",
+     "where": "district",
+     "source": "https://www.kentschools.net/office-of-instructional-program",
+     "confidence": "medium"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904427",
+   "name": "Loveland City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lovelandschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lovelandschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3904429",
+   "name": "Mansfield City",
+   "status": "found",
+   "pages": [
+    "https://www.tygerpride.com/",
+    "https://www.tygerpride.com/",
+    "https://www.tygerpride.com/FoodServiceDepartment.aspx",
+    "https://www.tygerpride.com/PupilServicesDepartment.aspx",
+    "https://www.tygerpride.com/TalentedandGiftedDepartment.aspx"
+   ],
+   "people": [
+    {
+     "name": "Amanda Terakedis",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.tygerpride.com/PupilServicesDepartment.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Veronica Williams Payne",
+     "title": "District Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.tygerpride.com/TalentedandGiftedDepartment.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904452",
+   "name": "North Olmsted City",
+   "status": "found",
+   "pages": [
+    "http://www.northolmstedschools.org/",
+    "http://www.northolmstedschools.org/CurriculumandInstruction.aspx",
+    "http://www.northolmstedschools.org/Departments.aspx",
+    "http://www.northolmstedschools.org/PupilServices.aspx",
+    "http://www.northolmstedschools.org/protected/ArticleView.aspx?iid=4GYBB&dasi=2AI"
+   ],
+   "people": [
+    {
+     "name": "Julie McGarey",
+     "title": "Coordinator of Curriculum",
+     "where": "district",
+     "source": "http://www.northolmstedschools.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Elliott",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "http://www.northolmstedschools.org/CurriculumandInstruction.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Kesh Boodheshwar",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "http://www.northolmstedschools.org/PupilServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Jacquelyn Kelly",
+     "title": "Supervisor of Pupil Services",
+     "where": "district",
+     "source": "http://www.northolmstedschools.org/PupilServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Brigid Godic",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "http://www.northolmstedschools.org/PupilServices.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904456",
+   "name": "Norwalk City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.norwalktruckers.net/",
+    "https://www.norwalktruckers.net/page/departments",
+    "https://www.norwalktruckers.net/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904457",
+   "name": "Norwood City",
+   "status": "found",
+   "pages": [
+    "https://www.norwoodschools.org/",
+    "https://www.norwoodschools.org/page/administration",
+    "https://www.norwoodschools.org/page/curriculum",
+    "https://www.norwoodschools.org/page/curriculum-standards",
+    "https://www.norwoodschools.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Kristina Chesson",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.norwoodschools.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Havlin",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.norwoodschools.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904460",
+   "name": "Oregon City",
+   "status": "found",
+   "pages": [
+    "https://www.oregoncityschools.org/en-US",
+    "https://www.oregoncityschools.org/en-US/pages/5e3edb41-214f-4956-9217-715ea53c7ba9"
+   ],
+   "people": [
+    {
+     "name": "Becci Bihn",
+     "title": "Director Career Tech",
+     "where": "district",
+     "source": "https://www.oregoncityschools.org/en-US/pages/5e3edb41-214f-4956-9217-715ea53c7ba9",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Coy",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.oregoncityschools.org/en-US/pages/5e3edb41-214f-4956-9217-715ea53c7ba9",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Kollarik",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.oregoncityschools.org/en-US/pages/5e3edb41-214f-4956-9217-715ea53c7ba9",
+     "confidence": "high"
+    },
+    {
+     "name": "Joseph Kiss",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.oregoncityschools.org/en-US/pages/5e3edb41-214f-4956-9217-715ea53c7ba9",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Spallino",
+     "title": "Dean of Students/ Athletic Director",
+     "where": "district",
+     "source": "https://www.oregoncityschools.org/en-US/pages/5e3edb41-214f-4956-9217-715ea53c7ba9",
+     "confidence": "medium"
+    },
+    {
+     "name": "Mrs. K Claydon",
+     "title": "ODA coordinator",
+     "where": "district",
+     "source": "https://www.oregoncityschools.org/en-US/pages/5e3edb41-214f-4956-9217-715ea53c7ba9",
+     "confidence": "medium"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904479",
+   "name": "South Euclid-Lyndhurst City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sel.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sel.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  }
+ ]
+}

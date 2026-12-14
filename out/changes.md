@@ -1,7 +1,7 @@
-# Changes in this export (2026-12-14 12:24)
+# Changes in this export (2026-12-14 14:37)
 
 ## By state
 
 | State | Before | After | Added | Removed | Superintendents changed |
 |---|---|---|---|---|---|
-| TX | 11781 | 11844 | +63 | -0 | 0 |
+| OH | 4960 | 5044 | +84 | -0 | 0 |
