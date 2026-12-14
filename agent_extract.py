@@ -28,6 +28,7 @@ LINK_WORDS = re.compile(r"administrat|leadership|central office|district office|
 SKIP_LINKS = re.compile(r"calendar|menu|lunch|board (meeting|minutes|agenda)|policy|employment|jobs|careers|login|facebook|twitter|instagram|youtube|\.pdf$", re.I)
 MAX_PAGES = 5
 MAX_CHARS = 14000
+THIN = 400  # a page with less text than this is a block, a challenge or an empty shell: don't pay to read it
 
 PROMPT = """You are reading pages from a US school district's website to find administrators for a public directory.
 District: {district} ({state}).
@@ -65,6 +66,10 @@ def page_text(page, url):
     except Exception:
         pass
     text = page.evaluate("() => document.body ? document.body.innerText : ''")
+    if len(text.strip()) < THIN:
+        # some district sites build the page with script after load: give it a few more seconds
+        page.wait_for_timeout(5000)
+        text = page.evaluate("() => document.body ? document.body.innerText : ''")
     links = page.evaluate("""() => [...document.querySelectorAll('a[href]')].map(a => [a.innerText.trim().slice(0, 80), a.href])""")
     return " ".join(text.split())[:MAX_CHARS], links
 
@@ -105,6 +110,8 @@ def main():
     ap.add_argument("--limit", type=int, default=100)
     ap.add_argument("--max-minutes", type=float, default=300)
     ap.add_argument("--model", default=os.environ.get("AGENT_MODEL", "claude-haiku-5-5"))
+    ap.add_argument("--redo-thin", action="store_true",
+                    help="re-read districts whose last AI pass saw only a near-empty home page")
     a = ap.parse_args()
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key:
@@ -116,6 +123,18 @@ def main():
     except sqlite3.OperationalError:
         pass
     q = ",".join("?" * len(states))
+    if a.redo_thin:
+        thin = set()
+        for f in sorted((ROOT / "sources" / "agent").glob("run_*.json")):
+            for r in json.loads(f.read_text()).get("districts", []):
+                if r.get("status") == "thin_page" or (r.get("status") in ("none_listed", "unreachable") and len(set(r.get("pages", []))) <= 1):
+                    thin.add(r["id"])
+                elif r.get("people") or len(set(r.get("pages", []))) > 1:
+                    thin.discard(r["id"])
+        if thin:
+            db.execute(f"update orgs set ai_at=null where kind='district' and district_id in ({','.join('?'*len(thin))})", tuple(thin))
+            db.commit()
+        print(f"re-reading up to {len(thin)} districts that showed a near-empty page last time")
     rows = db.execute(f"""select o.id, o.district_id, o.name, o.state, o.website from orgs o
         where o.kind='district' and o.state in ({q}) and coalesce(o.website,'') like 'http%' and o.website not like '%n/a%'
         order by (o.ai_at is not null), o.ai_at,
@@ -148,6 +167,10 @@ def main():
                             pages.append((u, t)); rec["pages"].append(u)
                     except Exception as e:
                         rec["note"] += f"skip {u}: {type(e).__name__}; "
+                if sum(len(t) for _, t in pages) < THIN * len(pages) and len(pages) == 1:
+                    rec["status"] = "thin_page"
+                    rec["note"] += f"title: {page.title()[:80]!r}; text: {text[:160]!r}"
+                    raise StopIteration
                 people, i, o = ask_claude(key, a.model, name, st, pages)
                 tin += i; tout += o
                 rec["people"] = people
