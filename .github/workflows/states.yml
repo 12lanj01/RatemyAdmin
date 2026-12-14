@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       states: {description: "e.g. CA,TX (or all)", default: "all"}
+      accept: {description: "States whose big change you've checked and accept (the change guard would hold them), e.g. MO", default: ""}
 concurrency: {group: crawl, cancel-in-progress: false}   # never write the database at the same time as a crawl
 permissions: {contents: write}
 jobs:
@@ -28,6 +29,7 @@ jobs:
             python county_pdf.py "sources/$file" --county "$county" --url "$url" --lea sources/ccd_lea_nj.csv
           done < sources/county_directories.csv
       - run: python rma.py export --out out
+        env: {RMA_ACCEPT_DROP: "${{ inputs.accept }}"}
       - name: build the map's per-state data
         run: pip install zipcodes && python build_site_data.py out/admins.json site/data && python build_search.py
       - name: save results
