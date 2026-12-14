@@ -454,7 +454,82 @@ def wi(ids):
                 yield org, name, title, role
 wi.url = WI_CONTACTS
 
-ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi}
+MO_REPORTS = {"district": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=ee8cf509-bf32-455e-b49e-c366a23b37db",
+              "building": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=9cebc711-eb02-48bd-ae0e-47f11d8ef9f4"}
+
+
+def mo_download(url):
+    """Missouri DESE's directory reports run in a Reporting Services viewer: filter by State Supervisor Area, tick
+    every area, view, then export to Excel. The default filter (County) never loads, so another is chosen first."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as pw:
+        br = pw.chromium.launch()
+        page = br.new_context(user_agent=UA, accept_downloads=True).new_page()
+        page.goto(url, timeout=120000, wait_until="domcontentloaded")
+        page.wait_for_timeout(4000)
+        sel = "select[name$='ddValue']"
+        opts = page.eval_on_selector(sel, "e => [...e.options].map(o => o.text.replace(/\\u00a0/g, ' '))")
+        want = opts.index("State Supervisor Area")
+        for i in (next(i for i in range(len(opts)) if i != want), want):
+            page.select_option(sel, index=i)
+            page.wait_for_timeout(7000)
+        page.click("input[name$='ddDropDownButton']")
+        page.wait_for_timeout(1500)
+        page.query_selector_all("div[id$='divDropDown'] input[type=checkbox]")[0].check()   # (Select All)
+        page.mouse.click(5, 5)
+        page.wait_for_timeout(800)
+        page.click("input[value='View Report']")
+        ready = """() => { try { const v = $find(Object.keys(Sys.Application._components).find(k => /rv/i.test(k)));
+                   return !!(v && !v.get_isLoading() && v.get_reportAreaContentType() !== 0) } catch (e) { return false } }"""
+        for _ in range(60):
+            page.wait_for_timeout(3000)
+            if page.evaluate(ready):
+                break
+        with page.expect_download(timeout=180000) as dl:
+            page.evaluate("() => $find(Object.keys(Sys.Application._components).find(k => /rv/i.test(k))).exportReport('EXCELOPENXML')")
+        data = Path(dl.value.path()).read_bytes()
+        br.close()
+        return data
+
+
+MO_TITLES = {"prin": "Principal", "principal": "Principal", "asst. prin": "Assistant Principal", "asst prin": "Assistant Principal",
+             "interim prin": "Interim Principal", "co-prin": "Co-Principal", "head prin": "Head Principal"}
+
+
+def mo(ids):
+    """Missouri DESE District List (superintendent: SD* columns) and Building List (principal: PRIN* columns).
+    Buildings are matched by building number + county-district code, the same pair NCES keeps as Missouri's id."""
+    d_url, b_url = MO_REPORTS["district"], MO_REPORTS["building"]
+    rows = table(mo_download(d_url), find="CTYDIST")
+    print(f"  MO districts: {len(rows)} rows, columns {list(rows[0]) if rows else []}")
+    fn = next((c for c in (rows[0] if rows else {}) if re.fullmatch(r"SDFNAME", c)), None)
+    ln = next((c for c in (rows[0] if rows else {}) if re.fullmatch(r"SDLNAME", c)), None)
+    for r in rows if fn and ln else []:
+        yield ids.state("MO", "L", r.get("CTYDIST")), person(r.get(fn), r.get(ln)), "Superintendent", "superintendent", d_url
+    rows = table(mo_download(b_url), find="SCHNUM")
+    print(f"  MO buildings: {len(rows)} rows, titles {Counter(r.get('PRINTITL', '') for r in rows).most_common(15)}")
+    for r in rows:
+        t = " ".join((r.get("PRINTITL") or "").split())
+        key = t.lower().rstrip(".")
+        if key in MO_TITLES:
+            title = MO_TITLES[key]
+        elif classify(t) in ("principal", "assistant_principal") or re.search(r"(?i)\bprin(cipal)?\b\.?", t):
+            title = re.sub(r"(?i)\basst\.?\s*", "Assistant ", re.sub(r"(?i)\bprin\b\.?", "Principal", t))   # "Supt./Prin." etc.
+            title = re.sub(r"(?i)\bsupt\b\.?", "Superintendent", title)
+        elif re.search(r"(?i)^(dir\.?|director|head of school|school leader|administrator|building administrator|campus director)\b", t):
+            title = re.sub(r"(?i)^dir\.?\s", "Director of ", t).replace("Director of of", "Director of")   # the building's own head
+        else:
+            continue
+        role = "assistant_principal" if re.search(r"(?i)assistant|asst", title) else "principal"
+        dist, num = re.sub(r"\D", "", r.get("CTYDIST") or ""), re.sub(r"\D", "", r.get("SCHNUM") or "")
+        org = ids.state("MO", "S", f"{num}{dist.zfill(6)}") if dist and num else None
+        if not org and dist:
+            lea = ids.state("MO", "L", dist)
+            org = ids.named("MO", "S", r.get("SCHNAME"), r.get("SCHCITY"), lea[1:] if lea else None)
+        yield org, person(r.get("PRINFN"), r.get("PRINLN")), title, role, b_url
+mo.url = MO_REPORTS["building"]
+
+ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "MO": mo}
 
 
 # ---------- load ----------
