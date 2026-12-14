@@ -1,7 +1,7 @@
-# Changes in this export (2026-12-14 14:37)
+# Changes in this export (2026-12-14 15:06)
 
 ## By state
 
 | State | Before | After | Added | Removed | Superintendents changed |
 |---|---|---|---|---|---|
-| OH | 4960 | 5044 | +84 | -0 | 0 |
+| PA | 3713 | 3838 | +125 | -0 | 0 |
