@@ -17,7 +17,9 @@ GENERIC = set("school schools elementary elem middle high senior junior jr sr th
               "academy center centre primary intermediate learning early childhood k-8 k8 k-12 es ms hs magnet program "
               "campus upper lower district schl sch el inc".split())
 LEVEL = re.compile(r"\b(elementary|middle|high|primary|intermediate|junior|k-?8)\b")
-SKIP = re.compile(r"facebook|twitter|instagram|youtube|linkedin|google\.|x\.com|\.pdf$|mailto:|tel:|javascript:", re.I)
+SKIP = re.compile(r"facebook|twitter|instagram|youtube|linkedin|google\.|x\.com|mailto:|tel:|javascript:|\.gov\b|reportcard|"
+                  r"\.(pdf|jpe?g|png|gif|docx?|xlsx?|pptx?|mp4|zip)(\?|$)", re.I)
+STATE_NAMES = {"GA": "georgia", "AZ": "arizona", "MO": "missouri", "AL": "alabama", "MN": "minnesota"}
 SCHOOLS_LINK = re.compile(r"\b(our schools|schools|find a school|school directory|school websites|campuses|locations)\b", re.I)
 TEMPLATES = {   # {s} = the name's main word(s) run together, e.g. "appling", "jeffdavis"
     "GA": ["{s}.k12.ga.us", "{s}schools.org", "{s}countyschools.org", "{s}county.k12.ga.us", "{s}.k12.ga.us/district",
@@ -61,7 +63,13 @@ async def _find_district(c, oid, name, st):
             m = re.search(r"(?is)<title[^>]*>(.*?)</title>", html)
             head = (m.group(1) if m else "") + " " + " ".join(re.findall(r"(?is)<h1[^>]*>(.*?)</h1>", html)[:2])
             head = re.sub(r"<[^>]+>", " ", head).lower()
-            if all(re.search(rf"\b{re.escape(k)}\b", head) for k in key) and re.search(r"school|district|board of education", head):
+            body = re.sub(r"<[^>]+>", " ", html).lower()
+            other = {"county": "city", "city": "county"}
+            wrong_kind = any(w in name.lower().split() and re.search(rf"\b{o}\b", head) and not re.search(rf"\b{w}\b", head)
+                             for w, o in other.items())
+            in_state = re.search(rf"\b{STATE_NAMES.get(st, '#')}\b|[, ]{st.lower()}\.? +\d{{5}}\b", body)   # Georgia / ", GA 31510"
+            if all(re.search(rf"\b{re.escape(k)}\b", head) for k in key) and re.search(r"school|district|board of education", head) \
+                    and in_state and not wrong_kind:
                 p = urllib.parse.urlparse(final)
                 return f"{p.scheme}://{p.netloc}"
     return ""
