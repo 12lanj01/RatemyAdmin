@@ -1,11 +1,13 @@
 name: sites
-# Fills in missing Idaho school and district websites from the Idaho Report Card (idaho_sites.py),
-# so the crawler (crawl.yml, every 6 hours) can visit them. Run by hand: Actions -> sites -> Run workflow.
+# Fills in missing school and district websites so the crawler (crawl.yml, every 6 hours) can visit them.
+# states = ID: from the Idaho Report Card (idaho_sites.py). Any other states: find_sites.py guesses and verifies
+# district addresses, then reads each district's site for links to its schools. Run by hand: Actions -> sites.
 on:
   workflow_dispatch:
     inputs:
       dry: {description: "true = print what would be filled, save nothing", default: "true"}
-      limit: {description: "how many pages to read (0 = all)", default: "0"}
+      limit: {description: "Idaho only: how many pages to read (0 = all)", default: "0"}
+      states: {description: "ID, or other states for find_sites.py, e.g. GA,AZ", default: "ID"}
 concurrency: {group: crawl, cancel-in-progress: false}   # never write the database at the same time as a crawl
 permissions: {contents: write}
 jobs:
@@ -18,11 +20,15 @@ jobs:
       - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      - name: find websites from district sites
+        if: ${{ inputs.states != 'ID' }}
+        run: python find_sites.py --states "${{ inputs.states }}" ${{ inputs.dry == 'true' && '--dry' || '' }}
       - name: read websites from the Idaho Report Card
+        if: ${{ inputs.states == 'ID' }}
         run: python idaho_sites.py --districts --limit "${{ inputs.limit }}" ${{ inputs.dry == 'true' && '--dry' || '' }}
       - name: save results
         if: ${{ inputs.dry != 'true' }}
         run: |
           git config user.name "rma-sites"
           git config user.email "actions@users.noreply.github.com"
-          bash save_results.sh "Idaho websites from the Idaho Report Card $(date -u +%F)"
+          bash save_results.sh "websites for ${{ inputs.states }} $(date -u +%F)"

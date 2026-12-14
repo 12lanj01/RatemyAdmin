@@ -7,14 +7,14 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
       - run: sudo apt-get install -y poppler-utils && pip install -r requirements.txt openpyxl xlrd && python -m playwright install --with-deps chromium
       - run: python states/probe.py ${{ inputs.states }}
-        if: ${{ inputs.states != 'browser' && inputs.states != 'pages' && inputs.states != 'clicks' && inputs.states != 'ny' && inputs.states != 'domains' && inputs.states != 'tm' && inputs.states != 'p8' && inputs.states != 'p9' && inputs.states != 'p10' && inputs.states != 'p11' && inputs.states != 'p12' && inputs.states != 'p13' && inputs.states != 'p14' && inputs.states != 'p15' && inputs.states != 'p16' && !startsWith(inputs.states, 'p12:') }}
+        if: ${{ inputs.states != 'browser' && inputs.states != 'pages' && inputs.states != 'clicks' && inputs.states != 'ny' && inputs.states != 'domains' && inputs.states != 'tm' && inputs.states != 'p8' && inputs.states != 'p9' && inputs.states != 'p10' && inputs.states != 'p11' && inputs.states != 'p12' && inputs.states != 'p13' && inputs.states != 'p14' && inputs.states != 'p15' && inputs.states != 'p16' && inputs.states != 'p17' && !startsWith(inputs.states, 'p12:') }}
       - run: python states/probe3.py
         if: ${{ inputs.states == 'pages' }}
       - run: python states/probe4.py
@@ -46,6 +46,8 @@ jobs:
         if: ${{ inputs.states == 'p15' }}
       - run: python states/probe16.py
         if: ${{ inputs.states == 'p16' }}
+      - run: python find_sites.py --states GA,AZ --dry   # dry run: prints the websites it would fill
+        if: ${{ inputs.states == 'p17' }}
       - run: python states/probe2.py
         if: ${{ inputs.states == 'browser' }}
       - uses: actions/upload-artifact@v4

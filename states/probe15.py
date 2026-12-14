@@ -1,5 +1,5 @@
 """Read-only browser probe: open directory pages, click their Export / Download / Excel / CSV controls,
-and report the files that come back (columns and first rows). For WI and MO.
+and report the files that come back (columns and first rows). Currently Missouri (Wisconsin done).
 
     python states/probe15.py
 """
@@ -11,7 +11,8 @@ OUT = Path("probe"); OUT.mkdir(exist_ok=True)
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36 RateMyAdminBot/0.1 (+https://github.com/12lanj01/RatemyAdmin)")
 PAGES = [
-    ("WI", "https://apps6.dpi.wi.gov/SchDirPublic/contacts"),
+    ("MO", "https://dese.mo.gov/school-directory/data-downloads"),
+    ("MO", "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=9cebc711-eb02-48bd-ae0e-47f11d8ef9f4"),
 ]
 CLICK = re.compile(r"export|download|excel|csv|xlsx|spreadsheet", re.I)
 
