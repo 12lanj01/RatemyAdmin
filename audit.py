@@ -11,12 +11,19 @@ Problems:
   duplicate_spelling  same organization, same last name, first names one letter apart (Eric / Erich)
   unconfirmed      from a state list that spot checks found out of date (CONFIRM_ONLY): shown only once the
                    school's or district's own website, read by the crawler, names the same person
+  gone             a re-check of the website found the page no longer lists them (rma.py crawl --refresh)
+  stale            not confirmed by any source for over STALE_DAYS (state files reload monthly, websites are
+                   re-checked about every 75 days, so this means every source has gone quiet)
+  supt_one_source  a superintendent confirmed by only one source and not in the last SUPT_DAYS: a district head
+                   is the listing people notice most, so it needs a second source (state file + the district's site)
+                   or a recent check
 For ambiguous_head, a person is kept (not flagged) when the organization's own website, read by the
 crawler, also lists that person with a head title. The others in that group are flagged.
 """
-import collections, csv, os, re, sqlite3, sys
+import collections, csv, os, re, sqlite3, sys, time
 
-DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "rma.sqlite")
+DB = os.environ.get("RMA_DB") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "rma.sqlite")
+STALE_DAYS, SUPT_DAYS = 365, 270
 PLACE = re.compile(r"\b(school|schools|elementary|elem|middle|high|secondary|academy|district|center|centre|campus|"
                    r"county|charter|learning|institute|program|preparatory|prep|primary|intermediate|junior|"
                    r"montessori|virtual|online|public|usd|isd|cusd|no\.)\b", re.I)
@@ -45,18 +52,31 @@ def audit(con):
     con.row_factory = sqlite3.Row
     orgs = {r["id"]: r for r in con.execute("select id, kind, name, state, district_id from orgs")}
     one_school = {r[0] for r in con.execute("select district_id from orgs where kind='school' group by district_id having count(*)=1")}
-    rows = con.execute("select id, org_id, name, title, role, source, source_url from admins").fetchall()
+    cols = {r[1] for r in con.execute("pragma table_info(admins)")}
+    extra = ", seen_at, gone_at" if "gone_at" in cols else ", null as seen_at, null as gone_at"
+    rows = con.execute("select id, org_id, name, title, role, source, source_url, found_at" + extra + " from admins").fetchall()
+    now = time.time()
+    checked = lambda r: max(r["found_at"] or 0, r["seen_at"] or 0)
     by_org = collections.defaultdict(list)
     for r in rows:
         by_org[r["org_id"]].append(r)
     flags = {}                                     # admin id -> reason
+    dist_people = collections.defaultdict(lambda: collections.defaultdict(list))   # district -> (last, initial) -> rows
+    for r in rows:
+        o = orgs.get(r["org_id"])
+        if o:
+            dist_people[o["district_id"]][(last(r["name"] or ""), (r["name"] or " ")[0].lower())].append(r)
 
     for r in rows:
         o = orgs.get(r["org_id"])
         if not o:
             continue
         nm = r["name"] or ""
-        if PLACE.search(nm) or len(nm.split()) < 2 or re.search(r"\d", nm):
+        if r["gone_at"]:
+            flags[r["id"]] = "gone"
+        elif now - checked(r) > STALE_DAYS * 86400:
+            flags[r["id"]] = "stale"
+        elif PLACE.search(nm) or len(nm.split()) < 2 or re.search(r"\d", nm):
             flags[r["id"]] = "not_a_person"
         elif o["kind"] == "district" and r["role"] in ("principal", "assistant_principal") and r["source"] == "state" \
                 and o["district_id"] not in one_school:      # one-school districts: export places them on the school
@@ -85,6 +105,14 @@ def audit(con):
             if x["source"] == "state" and (x["source_url"] or "").startswith(CONFIRM_ONLY) and x["id"] not in flags \
                     and (last(x["name"]), (x["name"] or " ")[0].lower()) not in web:
                 flags[x["id"]] = "unconfirmed"
+        # a superintendent needs two sources that agree (same last name and first initial, any source, any
+        # organization in the district) or a check within SUPT_DAYS
+        for x in lst:
+            if x["role"] == "superintendent" and x["id"] not in flags and now - checked(x) > SUPT_DAYS * 86400:
+                k = (last(x["name"]), (x["name"] or " ")[0].lower())
+                others = {y["source"] or "scrape" for y in dist_people[o["district_id"]].get(k, ()) if y["id"] != x["id"] and not y["gone_at"]}
+                if not others - {x["source"] or "scrape"}:
+                    flags[x["id"]] = "supt_one_source"
         live = [x for x in lst if x["id"] not in flags]
         for i, a in enumerate(live):
             for b in live[i + 1:]:

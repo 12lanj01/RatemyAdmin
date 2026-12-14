@@ -4,8 +4,9 @@
 #   bash save_results.sh "commit message"
 set -u
 msg="$1"
-gen="rma.sqlite out/admins.json out/domains.json site/data"
-git add $gen
+gen="rma.sqlite out/admins.json out/domains.json site/data out/changes.md out/spotcheck.md"
+add() { for f in $gen; do [ -e "$f" ] && git add "$f"; done; }   # the two reports exist only after some runs
+add
 git diff --cached --quiet && { echo "nothing to save"; exit 0; }
 git commit -q -m "$msg"
 for try in 1 2 3; do
@@ -17,7 +18,7 @@ for try in 1 2 3; do
   git reset -q --hard origin/main
   python merge_db.py /tmp/ours.sqlite rma.sqlite
   python rma.py export --out out && python build_site_data.py out/admins.json site/data && python build_search.py || exit 1
-  git add $gen
+  add
   git diff --cached --quiet && { echo "nothing new after merging"; exit 0; }
   git commit -q -m "$msg (merged)"
   git push -q origin HEAD:main && { echo "saved after merging"; exit 0; }

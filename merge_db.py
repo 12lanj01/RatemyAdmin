@@ -21,6 +21,26 @@ c.execute("""insert or replace into pages select x.* from o.pages x left join pa
 c.execute("""insert or ignore into admins (org_id, name, title, role, email_domain, source_url, found_at, source)
              select org_id, name, title, role, email_domain, source_url, found_at, coalesce(source, 'scrape')
              from o.admins where coalesce(source, 'scrape') != 'state'""")
+# re-check results: the later look at a person wins (confirmed again, or found gone)
+for db_ in ("main", "o"):
+    for col in ("seen_at", "gone_at"):
+        try:
+            c.execute(f"alter table {db_}.admins add column {col} real")
+        except sqlite3.OperationalError:
+            pass
+M = "x.org_id = admins.org_id and x.name = admins.name and x.role = admins.role"
+# ours found them gone after upstream last confirmed them -> gone
+c.execute(f"""update admins set gone_at = (select max(x.gone_at) from o.admins x where {M})
+             where exists (select 1 from o.admins x where {M} and x.gone_at > coalesce(admins.seen_at, 0))""")
+# ours confirmed them after upstream marked them gone -> back
+c.execute(f"""update admins set gone_at = null
+             where gone_at is not null and exists (select 1 from o.admins x where {M} and x.seen_at > admins.gone_at)""")
+c.execute(f"""update admins set seen_at = (select max(x.seen_at) from o.admins x where {M})
+             where exists (select 1 from o.admins x where {M} and x.seen_at > coalesce(admins.seen_at, 0))""")
+# spot-check results
+if c.execute("select 1 from o.sqlite_master where name='checks'").fetchone():
+    c.execute("create table if not exists checks as select * from o.checks where 0")
+    c.execute("insert into checks select * from o.checks except select * from checks")
 c.commit()
 after = c.execute("select count(*) from admins").fetchone()[0]
 print(f"merged: {after - before} administrators added")

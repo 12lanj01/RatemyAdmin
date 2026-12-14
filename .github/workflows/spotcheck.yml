@@ -1,0 +1,29 @@
+name: spotcheck
+# Weekly: picks about 200 random people from the published list and looks for each name on their school's or
+# district's own website. Keeps a running found-rate per state and source in out/spotcheck.md; a state source
+# that falls well below the rest is going stale. A confirmed name also counts as a fresh check for that person.
+on:
+  schedule:
+    - cron: "29 15 * * 1"   # Mondays
+  workflow_dispatch:
+    inputs:
+      n: {description: "How many people to check", default: "200"}
+concurrency: {group: crawl, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  spotcheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt zipcodes
+      - run: python spotcheck.py --n "${{ inputs.n || 200 }}" && cat out/spotcheck.md >> "$GITHUB_STEP_SUMMARY"
+      - run: python rma.py export --out out && python build_site_data.py out/admins.json site/data && python build_search.py
+      - name: save results
+        run: |
+          git config user.name "rma-spotcheck"
+          git config user.email "actions@users.noreply.github.com"
+          bash save_results.sh "spot check $(date -u +%F)"

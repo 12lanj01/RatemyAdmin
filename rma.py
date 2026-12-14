@@ -11,13 +11,13 @@ public school and district with its website, but not administrator names.
 Step 2 visits each district/school website, finds the staff / administration /
 leadership pages and pulls name + title pairs, keeping only admin roles.
 """
-import argparse, asyncio, csv, json, re, sqlite3, sys, time, urllib.parse, urllib.robotparser
+import argparse, asyncio, csv, json, os, re, sqlite3, sys, time, urllib.parse, urllib.robotparser
 from collections import defaultdict
 from pathlib import Path
 
 from roles import classify, looks_like_name, clean_name, clean_title, fix_split_name, name_key
 
-DB = Path(__file__).with_name("rma.sqlite")
+DB = Path(os.environ.get("RMA_DB") or Path(__file__).with_name("rma.sqlite"))   # RMA_DB: test on a copy
 UA = "RateMyAdminBot/0.1 (+contact: claudelanks@gmail.com)"
 STAFF_LINK = re.compile(r"\b(administration|administrators|leadership|our team|staff directory|"
                         r"staff|directory|central office|superintendent|principal'?s? (page|message|corner)|"
@@ -37,7 +37,9 @@ def db():
     create index if not exists orgs_district on orgs(district_id, kind);
     """)
     for sql in ("alter table admins add column source text default 'scrape'",
-                "alter table orgs add column sup_at real"):   # when the supervisor pass last visited a district
+                "alter table orgs add column sup_at real",
+                "alter table admins add column seen_at real",    # last time a crawl saw this person on the site again
+                "alter table admins add column gone_at real"):   # a re-check found the page no longer lists them   # when the supervisor pass last visited a district
         try:
             con.execute(sql)
         except sqlite3.OperationalError:
@@ -305,6 +307,23 @@ class Crawler:
                 return html, final
         return None, None
 
+    def recheck(self, oid, pages, per_page, seen, found, now):
+        """People found here on an earlier visit: confirmed again if their name is still on a page we just read;
+        marked gone only when the evidence is clear (their own page loaded and still lists people, just not them,
+        or their page is gone (404/410) while the site still lists other people). A page that loads but lists no one
+        (often a JavaScript page without the browser) proves nothing, so nobody is removed on that basis."""
+        text = {u: " ".join(re.sub(r"<[^>]+>", " ", h).split()).lower() for u, h in pages}
+        rows = self.con.execute("select id, name, source_url from admins where org_id=? and coalesce(source,'scrape')='scrape'"
+                                " and gone_at is null and found_at < ?", (oid, now)).fetchall()
+        for aid, name, src in rows:
+            nm = " ".join((name or "").split()).lower()
+            if nm in seen or any(nm and nm in t for t in text.values()):
+                self.con.execute("update admins set seen_at=? where id=?", (now, aid))
+                continue
+            dead = self.con.execute("select status from pages where url=? and fetched_at>=?", (src, now - 3600)).fetchone()
+            if per_page.get(src, 0) > 0 or (found and dead and dead[0] in (404, 410)):
+                self.con.execute("update admins set gone_at=? where id=?", (now, aid))
+
     async def org(self, oid, url):
         try:
             return await self._org(oid, url)
@@ -339,11 +358,17 @@ class Crawler:
                         for sub in candidate_links(h, final, limit=4 if self.sup else 3, sup=self.sup):   # one level deeper: Administration -> Staff
                             if sub not in links and fetched < cap and (self.sup or "admin" in sub.lower()):
                                 links.append(sub)
+                now, per_page, seen = time.time(), {}, set()
                 for purl, h in pages:
+                    per_page[purl] = 0
                     for name, title, role, dom in extract_people(h, purl):
                         self.con.execute("insert or ignore into admins(org_id,name,title,role,email_domain,source_url,found_at) values(?,?,?,?,?,?,?)",
-                                         (oid, name, title, role, dom, purl, time.time()))
+                                         (oid, name, title, role, dom, purl, now))
+                        self.con.execute("update admins set seen_at=?, gone_at=null where org_id=? and name=? and role=?", (now, oid, name, role))
+                        seen.add(name.lower()); per_page[purl] += 1
                         found += 1
+                if not self.sup:
+                    self.recheck(oid, pages, per_page, seen, found, now)
             if self.sup:   # leave the main crawl's status alone; just note the visit
                 self.con.execute("update orgs set sup_at=? where id=?", (time.time(), oid))
                 self.con.commit()
@@ -360,17 +385,29 @@ async def crawl(a):
     if a.supervisors:   # districts the supervisor pass hasn't visited, biggest first
         q = ("select o.id, o.website from orgs o where o.kind='district' and o.website!='' and o.sup_at is null"
              " and coalesce(o.status,'') not like 'unreachable%'")
+    elif a.refresh:   # sites we already read, oldest visit first; in July and August, everything not seen since July 1
+        cut = time.time() - a.refresh_days * 86400
+        lt = time.localtime()
+        if lt.tm_mon in (7, 8):
+            cut = max(cut, time.mktime((lt.tm_year, 7, 1, 0, 0, 0, 0, 0, -1)))
+        q = ("select o.id, o.website from orgs o where o.website!='' and o.crawled_at < ? and (o.status='ok'"
+             " or (o.status in ('empty','unreachable') and o.crawled_at < ?))")
+        args0 = [cut, cut - 120 * 86400]   # empty / unreachable sites get another plain try after about 6 months
     else:
         q = "select id, website from orgs where website!='' and status in ('new'" + (",'unreachable','empty'" if a.retry else "") + ")"
     if a.name:
         q += " and (name like ? or district like ?)"
-    args = [f"%{a.name}%", f"%{a.name}%"] if a.name else []
+    args = (args0 if a.refresh and not a.supervisors else []) + ([f"%{a.name}%", f"%{a.name}%"] if a.name else [])
     if a.states:
         st = a.states.upper().split(",")
         q += f" and state in ({','.join('?'*len(st))})"; args += st
     q += (" order by (select count(*) from orgs s where s.kind='school' and s.district_id=o.district_id) desc limit ?"
-          if a.supervisors else " order by kind='school', id limit ?"); args.append(a.limit)
+          if a.supervisors else " order by o.status!='ok', o.crawled_at limit ?" if a.refresh else " order by kind='school', id limit ?")
+    args.append(a.limit)
     rows = con.execute(q, args).fetchall()
+    if not rows and a.refresh:
+        print("Nothing due for a re-check yet.")
+        return
     if not rows:
         print("Nothing to crawl. Run `python rma.py ccd` first so the school list is loaded.")
         return
@@ -462,7 +499,7 @@ def cmd_export(a):
     schools_in = defaultdict(list)   # district -> [(org id, school name)]
     for oid_, did_, n_ in con.execute("select id, district_id, name from orgs where kind='school'"):
         schools_in[did_].append((oid_, n_))
-    rows = con.execute("""select a.name,a.title,a.role,a.email_domain,a.source_url,a.found_at,
+    rows = con.execute("""select a.name,a.title,a.role,a.email_domain,a.source_url,max(a.found_at,coalesce(a.seen_at,0)),
                                  o.kind,o.name,o.district_id,o.district,o.city,o.state,o.website,
                                  coalesce(a.source,'scrape'),o.id,a.id
                           from admins a join orgs o on o.id=a.org_id
@@ -569,6 +606,8 @@ def cmd_export(a):
         r["id"] = re.sub(r"[^a-z0-9]+", "-", f"{st}-{did}-{n}-{r['role']}".lower()).strip("-")[:120]
         admins.append(r)
     Path(a.out).mkdir(exist_ok=True)
+    import guard   # a state that suddenly loses many people keeps its previous listings (see guard.py)
+    admins = guard.guard(admins, Path(a.out, "admins.json"))
     Path(a.out, "admins.json").write_text(json.dumps(admins, indent=0))
     Path(a.out, "domains.json").write_text(json.dumps({k: sorted(v) for k, v in domains.items()}))
     by = defaultdict(int)
@@ -592,6 +631,8 @@ if __name__ == "__main__":
     c.add_argument("--browser", action="store_true", help="run each page's JavaScript (slower; needs: pip install playwright && playwright install chromium)")
     c.add_argument("--max-minutes", type=float, default=0, help="stop starting new batches after this many minutes")
     c.add_argument("--supervisors", action="store_true", help="revisit districts for department and curriculum pages, largest first")
+    c.add_argument("--refresh", action="store_true", help="re-check sites already read, oldest first; confirms or removes the people found there")
+    c.add_argument("--refresh-days", type=int, default=75, help="with --refresh: only sites not visited in this many days")
     c.add_argument("--name", help="only orgs whose name or district contains this text, e.g. Ramsey")
     c = s.add_parser("export"); c.add_argument("--out", default="out")
     s.add_parser("stats")

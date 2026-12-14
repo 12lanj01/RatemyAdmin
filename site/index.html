@@ -2614,6 +2614,17 @@ function renderSchoolPage(){
   </div>
 `;
 }
+// where a listing came from and when a source last confirmed it, so visitors can judge how fresh it is
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function srcLine(a){
+  const ok=/^https:\/\//i.test(a.url||""),lnk=t=>ok?`<a href="${esc(a.url)}" target="_blank" rel="noopener nofollow">${esc(t)}</a>`:esc(t);
+  const from=a.src===0?`the ${esc(stName(a.d.fips))} education department's directory${ok?` (${lnk("source")})`:""}`
+    :a.src===2?`a county school directory${ok?` (${lnk("source")})`:""}`
+    :a.src===3?"a visitor's correction, reviewed by us"
+    :a.host?`the ${a.school?"school's":"district's"} website, ${lnk(a.host)}`:"a school or district website";
+  const m=/^(\d{4})-(\d{2})/.exec(a.date||""),when=m?` · last checked ${MON[+m[2]-1]} ${m[1]}`:"";
+  return`Listed from ${from}${when} ·`;
+}
 function renderPersonPage(){
   if(!PP||$("vPerson").hidden)return;
   ensureProf(PP.a);
@@ -2629,7 +2640,7 @@ function renderPersonPage(){
     <div class="bigstars" role="group" aria-label="Overall rating">${[1,2,3,4,5].map(k=>`<button type="button" data-pre="${k}" aria-label="${k} star${k>1?"s":""}">★</button>`).join("")}</div></section>`}
   ${claimLine(a)}
   ${entries(rkey(a)).length?`<section class="box pbody" style="margin-top:16px" aria-label="Ratings">${profileBody(a,PP.rel)}</section>`:""}
-  <p class="fine" style="margin-top:14px"><button class="linkbtn" data-add-r="${a.i}" style="font-size:inherit;color:var(--mute);font-weight:500">Suggest a correction</button></p>`;
+  <p class="fine" style="margin-top:14px">${srcLine(a)} <button class="linkbtn" data-add-r="${a.i}" style="font-size:inherit;color:var(--mute);font-weight:500">Suggest a correction</button></p>`;
   bindProfile($("personPage"),a,r=>{PP.rel=r;renderPersonPage()});
   const bs=$("personPage").querySelector(".bigstars");
   if(bs){const lit=k=>bs.querySelectorAll("button").forEach((b,i)=>b.classList.toggle("on",i<k));
