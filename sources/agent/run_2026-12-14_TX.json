@@ -1,0 +1,1883 @@
+{
+ "state": "TX",
+ "districts": [
+  {
+   "id": "4823640",
+   "name": "HOUSTON ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.houstonisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4816230",
+   "name": "DALLAS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dallasisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4819700",
+   "name": "FORT WORTH ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fwisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4833120",
+   "name": "NORTHSIDE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.nisd.net/",
+    "https://www.nisd.net/o/nisd/page/superintendents-cabinet",
+    "https://www.nisd.net/page/departments"
+   ],
+   "people": [
+    {
+     "name": "Conrad Hernandez",
+     "title": "Executive Director of Athletics",
+     "where": "district",
+     "source": "https://www.nisd.net/o/nisd/page/superintendents-cabinet",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800211",
+   "name": "IDEA PUBLIC SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://ideapublicschools.org/",
+    "https://ideapublicschools.org/our-approach/curriculum/",
+    "https://ideapublicschools.org/our-approach/curriculum/academy/",
+    "https://ideapublicschools.org/our-approach/curriculum/college-prep/",
+    "https://ideapublicschools.org/our-approach/special-programs/"
+   ],
+   "people": [
+    {
+     "name": "Daniel Allen",
+     "title": "Regional Director of Special Programs (Greater Cincinnati)",
+     "where": "district",
+     "source": "https://ideapublicschools.org/our-approach/special-programs/",
+     "confidence": "high"
+    },
+    {
+     "name": "Debra Schoeninger",
+     "title": "Regional Director of Special Programs (Jacksonville)",
+     "where": "district",
+     "source": "https://ideapublicschools.org/our-approach/special-programs/",
+     "confidence": "high"
+    },
+    {
+     "name": "Gwendalyn Alford",
+     "title": "Regional Director of Special Programs (Tampa)",
+     "where": "district",
+     "source": "https://ideapublicschools.org/our-approach/special-programs/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4808940",
+   "name": "AUSTIN ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.austinisd.org/",
+    "https://www.austinisd.org/",
+    "https://www.austinisd.org/departments",
+    "https://www.austinisd.org/osl",
+    "https://www.austinisd.org/police"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4816110",
+   "name": "CYPRESS-FAIRBANKS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cfisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4819650",
+   "name": "FORT BEND ISD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.fortbend.k12.tx.us/\nCall log:\nnavigating to \"http://www.fortbend.k12"
+  },
+  {
+   "id": "4838730",
+   "name": "SAN ANTONIO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.saisd.net/",
+    "https://www.saisd.net/documents/departments/construction-%26-development-services/technical-design-guidelines/807536",
+    "https://www.saisd.net/page/curriculum-instruction-and-assessment",
+    "https://www.saisd.net/page/department-function",
+    "https://www.saisd.net/page/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4825170",
+   "name": "KATY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.katyisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4835100",
+   "name": "PLANO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pisd.edu/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4820010",
+   "name": "FRISCO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.friscoisd.org/",
+    "https://www.friscoisd.org/o/fisd/page/frisco-flex-department",
+    "https://www.friscoisd.org/page/board-leadership-academy",
+    "https://www.friscoisd.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4807710",
+   "name": "ALDINE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.aldineisd.org/",
+    "https://aldineisd.org/about/departments/",
+    "https://aldineisd.org/about/departments/scholarship-office/",
+    "https://aldineisd.org/about/departments/student-services-department/online-enrollment/",
+    "https://www.aldineisd.org/2026/12/11/dr-latonya-m-goffney-named-finalist-for-district-administrations-2027-superintendent-of-the-year/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Autumn Boyd",
+     "title": "Executive Director of Post Secondary Outcomes",
+     "where": "district",
+     "source": "https://aldineisd.org/about/departments/scholarship-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Minter",
+     "title": "Director of College Readiness",
+     "where": "district",
+     "source": "https://aldineisd.org/about/departments/scholarship-office/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4808700",
+   "name": "ARLINGTON ISD",
+   "status": "none_listed",
+   "pages": [
+    "http://www.aisd.net/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4815000",
+   "name": "CONROE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.conroeisd.net/",
+    "https://www.conroeisd.net/o/cisd/page/departments",
+    "https://www.conroeisd.net/o/cisd/page/district-leadership",
+    "https://www.conroeisd.net/o/cisd/page/student-support-services",
+    "https://www.conroeisd.net/page/curriculum-instruction"
+   ],
+   "people": [
+    {
+     "name": "Dr. Paola Gorman",
+     "title": "Executive Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.conroeisd.net/o/cisd/page/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. LaTory Jacobs",
+     "title": "Director of Multi-Tiered System of Supports",
+     "where": "district",
+     "source": "https://www.conroeisd.net/o/cisd/page/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Jess Winkler",
+     "title": "Coordinator of Multi-Tiered System of Supports",
+     "where": "district",
+     "source": "https://www.conroeisd.net/o/cisd/page/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Jason Rucker",
+     "title": "Coordinator of Behavioral Support",
+     "where": "district",
+     "source": "https://www.conroeisd.net/o/cisd/page/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Dayren Carlisle",
+     "title": "Executive Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.conroeisd.net/page/curriculum-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4818300",
+   "name": "EL PASO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.episd.org/",
+    "https://www.episd.org/o/episd/page/prohibited-dei-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4832940",
+   "name": "NORTH EAST ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.neisd.net/",
+    "https://www.neisd.net/About-NEISD/Leadership-and-Governance/Legal-Notices--District-Guidelines/Web-Accessibility/index.html",
+    "https://www.neisd.net/About-NEISD/Leadership-and-Governance/Legal-Notices--District-Guidelines/index.html",
+    "https://www.neisd.net/Departments/Human-Resources/North-East-ISD-Job-Opportunities/",
+    "https://www.neisd.net/Departments/Pupil-Personnel/Enrollment-Options--Transfers/School-Choice/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4820340",
+   "name": "GARLAND ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.garlandisd.net/",
+    "https://www.garlandisd.net/about/departments",
+    "https://www.garlandisd.net/about/departments/facility-leasing",
+    "https://www.garlandisd.net/about/district-leadership",
+    "https://www.garlandisd.net/about/leadership-matters"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4834320",
+   "name": "PASADENA ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pasadenaisd.org/",
+    "https://www.pasadenaisd.org/38037_3",
+    "https://www.pasadenaisd.org/47778_4",
+    "https://www.pasadenaisd.org/administration",
+    "https://www.pasadenaisd.org/benchmark-5-student-support"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4838080",
+   "name": "ROUND ROCK ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roundrockisd.org/",
+    "https://www.roundrockisd.org/o/rrisd/page/contact-us",
+    "https://www.roundrockisd.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4826580",
+   "name": "LAMAR CISD",
+   "status": "found",
+   "pages": [
+    "https://www.lcisd.org/",
+    "https://www.lcisd.org/107791_2",
+    "https://www.lcisd.org/129975_2",
+    "https://www.lcisd.org/132904_2",
+    "https://www.lcisd.org/135694_2"
+   ],
+   "people": [
+    {
+     "name": "Kathryn Reaves",
+     "title": "Elementary Counselor Coordinator",
+     "where": "district",
+     "source": "https://www.lcisd.org/135694_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Melissa Earls",
+     "title": "Secondary Counselor Coordinator",
+     "where": "district",
+     "source": "https://www.lcisd.org/135694_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelle Kipping",
+     "title": "Family Support Coordinator",
+     "where": "district",
+     "source": "https://www.lcisd.org/135694_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4825660",
+   "name": "KILLEEN ISD",
+   "status": "found",
+   "pages": [
+    "https://www.killeenisd.org/",
+    "https://www.killeenisd.org/o/kisd/page/curriculum-instruction",
+    "https://www.killeenisd.org/o/kisd/page/deputy-superintendent-for-curriculum-instruction-and-school-leadership",
+    "https://www.killeenisd.org/o/kisd/page/leadership",
+    "https://www.killeenisd.org/o/kisd/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Dr. Keonna White",
+     "title": "Executive Director of Schools (Elementary)",
+     "where": "district",
+     "source": "https://www.killeenisd.org/o/kisd/page/leadership",
+     "confidence": "medium"
+    },
+    {
+     "name": "Yanitizie Oquendo",
+     "title": "Executive Director of Schools (Elementary)",
+     "where": "district",
+     "source": "https://www.killeenisd.org/o/kisd/page/leadership",
+     "confidence": "medium"
+    },
+    {
+     "name": "Dr. Julie Sims",
+     "title": "Executive Director of Schools (Elementary)",
+     "where": "district",
+     "source": "https://www.killeenisd.org/o/kisd/page/leadership",
+     "confidence": "medium"
+    },
+    {
+     "name": "Amber Dibble",
+     "title": "Executive Director of Schools (Elementary)",
+     "where": "district",
+     "source": "https://www.killeenisd.org/o/kisd/page/leadership",
+     "confidence": "medium"
+    },
+    {
+     "name": "Tomas Sias",
+     "title": "Executive Director of Schools (Middle)",
+     "where": "district",
+     "source": "https://www.killeenisd.org/o/kisd/page/leadership",
+     "confidence": "medium"
+    },
+    {
+     "name": "Lance Williams",
+     "title": "Executive Director of Schools (Middle)",
+     "where": "district",
+     "source": "https://www.killeenisd.org/o/kisd/page/leadership",
+     "confidence": "medium"
+    },
+    {
+     "name": "Micah Wells",
+     "title": "Executive Director of Schools (Gateway)",
+     "where": "district",
+     "source": "https://www.killeenisd.org/o/kisd/page/leadership",
+     "confidence": "medium"
+    },
+    {
+     "name": "MaryLynn Gawryszewski",
+     "title": "Executive Director of Schools (High)",
+     "where": "district",
+     "source": "https://www.killeenisd.org/o/kisd/page/leadership",
+     "confidence": "medium"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4827300",
+   "name": "LEWISVILLE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800264",
+   "name": "KIPP TEXAS PUBLIC SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://kipptexas.org/",
+    "https://kipptexas.org/about/leadership/",
+    "https://kipptexas.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4815270",
+   "name": "CORPUS CHRISTI ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ccisd.us/",
+    "https://www.ccisd.us/documents/departments/district-support/legal-services/board-of-trustee-general-election%2F-forms/november-2026-board-of-trustee-general-election/23945547",
+    "https://www.ccisd.us/page/lets-talk"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4827030",
+   "name": "LEANDER ISD",
+   "status": "found",
+   "pages": [
+    "https://www.leanderisd.org/",
+    "https://www.leanderisd.org/staffdirectory/"
+   ],
+   "people": [
+    {
+     "name": "MaryBeth Pinell",
+     "title": "Coordinator of Evaluation and Related Services",
+     "where": "district",
+     "source": "https://www.leanderisd.org/staffdirectory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4825740",
+   "name": "KLEIN ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kleinisd.net/",
+    "https://www.kleinisd.net/o/kisd/page/district-leadership",
+    "https://www.kleinisd.net/o/kisd/page/contact",
+    "https://www.kleinisd.net/o/kisd/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4811680",
+   "name": "BROWNSVILLE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bisd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4823910",
+   "name": "HUMBLE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.humbleisd.net/",
+    "https://www.humbleisd.net/o/ess/staff",
+    "https://www.humbleisd.net/o/teachinglearning/staff"
+   ],
+   "people": [
+    {
+     "name": "SHAWNA HUNT",
+     "title": "Director of Special Ed Programming & Campus Support",
+     "where": "district",
+     "source": "https://www.humbleisd.net/o/ess/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "DR. ASHLEY CLARK",
+     "title": "Director of Special Ed Assessment",
+     "where": "district",
+     "source": "https://www.humbleisd.net/o/ess/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "KRYSTAL VINCENT",
+     "title": "Director of Communicative & Health Specialty Support Services",
+     "where": "district",
+     "source": "https://www.humbleisd.net/o/ess/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "LAURA DOWDY NORTHCUTT",
+     "title": "Director of Responsive Services",
+     "where": "district",
+     "source": "https://www.humbleisd.net/o/ess/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "LESLIE JOHNSON",
+     "title": "Director of Cambridge",
+     "where": "district",
+     "source": "https://www.humbleisd.net/o/ess/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "JERRICA HEIM",
+     "title": "Elementary Coordinator",
+     "where": "district",
+     "source": "https://www.humbleisd.net/o/ess/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "NICOLE AYEN METOYER",
+     "title": "Elementary Coordinator",
+     "where": "district",
+     "source": "https://www.humbleisd.net/o/ess/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "JASMINE OGEGA",
+     "title": "Elementary Coordinator",
+     "where": "district",
+     "source": "https://www.humbleisd.net/o/ess/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "NAYSHON NORRIS-WILLIAMS",
+     "title": "Secondary Coordinator",
+     "where": "district",
+     "source": "https://www.humbleisd.net/o/ess/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "NICOLE HOUSE",
+     "title": "Secondary Coordinator",
+     "where": "district",
+     "source": "https://www.humbleisd.net/o/ess/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "CHRISTINA SAMPSON",
+     "title": "Secondary Coordinator",
+     "where": "district",
+     "source": "https://www.humbleisd.net/o/ess/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "TAMALA FREEMAN",
+     "title": "Secondary Coordinator",
+     "where": "district",
+     "source": "https://www.humbleisd.net/o/ess/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "NETTA WHITAKER",
+     "title": "Director of Elementary Curriculum and Design",
+     "where": "district",
+     "source": "https://www.humbleisd.net/o/teachinglearning/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "LUCRESY GOFF",
+     "title": "Coordinator Elementary ELA",
+     "where": "district",
+     "source": "https://www.humbleisd.net/o/teachinglearning/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "RACHEL SMITH",
+     "title": "Coordinator Elementary Math",
+     "where": "district",
+     "source": "https://www.humbleisd.net/o/teachinglearning/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4808130",
+   "name": "AMARILLO ISD",
+   "status": "found",
+   "pages": [
+    "https://www.amaisd.org/",
+    "https://www.amaisd.org/148025_3",
+    "https://www.amaisd.org/148028_3",
+    "https://www.amaisd.org/148059_3",
+    "https://www.amaisd.org/186949_3"
+   ],
+   "people": [
+    {
+     "name": "Brad Thiessen",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.amaisd.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4837020",
+   "name": "RICHARDSON ISD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.risd.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "4840710",
+   "name": "SOCORRO ISD",
+   "status": "found",
+   "pages": [
+    "https://www.sisd.net/",
+    "https://www.sisd.net/page/administrative-services",
+    "https://www.sisd.net/page/curriculum-and-instruction",
+    "https://www.sisd.net/page/special-education",
+    "https://www.sisd.net/o/sisd/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Jina Pacheco",
+     "title": "School Improvement Officer",
+     "where": "district",
+     "source": "https://www.sisd.net/page/curriculum-and-instruction",
+     "confidence": "medium"
+    },
+    {
+     "name": "Cindy Apodaca",
+     "title": "Secondary Science Instructional Officer",
+     "where": "district",
+     "source": "https://www.sisd.net/page/curriculum-and-instruction",
+     "confidence": "medium"
+    },
+    {
+     "name": "Juan Carlos Berumen",
+     "title": "Elementary Math Instructional Officer",
+     "where": "district",
+     "source": "https://www.sisd.net/page/curriculum-and-instruction",
+     "confidence": "medium"
+    },
+    {
+     "name": "Adrian Estorga",
+     "title": "Secondary Math Instructional Officer",
+     "where": "district",
+     "source": "https://www.sisd.net/page/curriculum-and-instruction",
+     "confidence": "medium"
+    },
+    {
+     "name": "Tiffany Heras",
+     "title": "UTEP Residency, Secondary Math Instructional Officer",
+     "where": "district",
+     "source": "https://www.sisd.net/page/curriculum-and-instruction",
+     "confidence": "medium"
+    },
+    {
+     "name": "Jeannette Limon",
+     "title": "Secondary ELAR Instructional Officer",
+     "where": "district",
+     "source": "https://www.sisd.net/page/curriculum-and-instruction",
+     "confidence": "medium"
+    },
+    {
+     "name": "Sarah Mena",
+     "title": "Elementary RLA Instructional Officer",
+     "where": "district",
+     "source": "https://www.sisd.net/page/curriculum-and-instruction",
+     "confidence": "medium"
+    },
+    {
+     "name": "Eduardo Reyes",
+     "title": "Dual Language Instructional Officer",
+     "where": "district",
+     "source": "https://www.sisd.net/page/curriculum-and-instruction",
+     "confidence": "medium"
+    },
+    {
+     "name": "Stephanie Ruiz",
+     "title": "Pre-K 3 & 4 Instructional Officer",
+     "where": "district",
+     "source": "https://www.sisd.net/page/curriculum-and-instruction",
+     "confidence": "medium"
+    },
+    {
+     "name": "Omar Sifuentes",
+     "title": "Social Studies/Health Instructional Officer",
+     "where": "district",
+     "source": "https://www.sisd.net/page/curriculum-and-instruction",
+     "confidence": "medium"
+    },
+    {
+     "name": "Lisa Stephenson",
+     "title": "Secondary Social Studies Instructional Officer",
+     "where": "district",
+     "source": "https://www.sisd.net/page/curriculum-and-instruction",
+     "confidence": "medium"
+    },
+    {
+     "name": "Joseph Testerman",
+     "title": "Secondary RLA Instructional Officer",
+     "where": "district",
+     "source": "https://www.sisd.net/page/curriculum-and-instruction",
+     "confidence": "medium"
+    },
+    {
+     "name": "Anne Thomas",
+     "title": "Elementary Math Instructional Officer",
+     "where": "district",
+     "source": "https://www.sisd.net/page/curriculum-and-instruction",
+     "confidence": "medium"
+    },
+    {
+     "name": "Monica Velarde",
+     "title": "Elementary Science Instructional Officer",
+     "where": "district",
+     "source": "https://www.sisd.net/page/curriculum-and-instruction",
+     "confidence": "medium"
+    },
+    {
+     "name": "Melissa Olivarez",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.sisd.net/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Penelope Flores",
+     "title": "Interim Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.sisd.net/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Graciela Ocana",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.sisd.net/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4843650",
+   "name": "UNITED ISD",
+   "status": "found",
+   "pages": [
+    "https://www.uisd.net/",
+    "https://www.uisd.net/156276_3",
+    "https://www.uisd.net/156278_3",
+    "https://www.uisd.net/156317_3"
+   ],
+   "people": [
+    {
+     "name": "Christine Romanelli",
+     "title": "Instructional Technology Coordinator",
+     "where": "district",
+     "source": "https://www.uisd.net/156317_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Sonia Reyna",
+     "title": "Instructional Technology Coordinator",
+     "where": "district",
+     "source": "https://www.uisd.net/156317_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Reyes",
+     "title": "Instructional Technology Coordinator",
+     "where": "district",
+     "source": "https://www.uisd.net/156317_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Garza",
+     "title": "Instructional Technology Coordinator",
+     "where": "district",
+     "source": "https://www.uisd.net/156317_3",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://www.uisd.net/118859_3: Error; "
+  },
+  {
+   "id": "4800207",
+   "name": "PREMIER HIGH SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://responsiveed.com/",
+    "https://responsiveed.com/leadership/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jaime Callahan, Ed. D.",
+     "title": "Executive Director of Academics",
+     "where": "district",
+     "source": "https://responsiveed.com/leadership/",
+     "confidence": "medium"
+    },
+    {
+     "name": "Terri Baumann",
+     "title": "Vice President of Curriculum Development",
+     "where": "district",
+     "source": "https://responsiveed.com/leadership/",
+     "confidence": "medium"
+    },
+    {
+     "name": "Jennifer Farmer, Ph.D",
+     "title": "Executive Director of Special Education & 504",
+     "where": "district",
+     "source": "https://responsiveed.com/leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4816740",
+   "name": "DENTON ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dentonisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4846680",
+   "name": "YSLETA ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.yisd.net/",
+    "https://www.yisd.net/o/ywla",
+    "https://www.yisd.net/events?id=57228510",
+    "https://www.yisd.net/events?id=57228511",
+    "https://www.yisd.net/events?id=57228512"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4828920",
+   "name": "MANSFIELD ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mansfieldisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4807830",
+   "name": "ALIEF ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aliefisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4814280",
+   "name": "CLEAR CREEK ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ccisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4818000",
+   "name": "ECTOR COUNTY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ectorcountyisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4818180",
+   "name": "EDINBURG CISD",
+   "status": "found",
+   "pages": [
+    "https://www.ecisd.us/",
+    "https://www.ecisd.us/apps/pages/index.jsp?uREC_ID=1322697&type=d&pREC_ID=1520751",
+    "https://www.ecisd.us/apps/pages/index.jsp?uREC_ID=1182571&type=d&pREC_ID=1428431"
+   ],
+   "people": [
+    {
+     "name": "Sofia Hinojosa",
+     "title": "Director of Student & Social Services",
+     "where": "district",
+     "source": "https://www.ecisd.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4841100",
+   "name": "SPRING BRANCH ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.springbranchisd.com/",
+    "https://www.springbranchisd.com/o/academics/page/special-education",
+    "https://www.springbranchisd.com/page/administration-talent",
+    "https://www.springbranchisd.com/page/join-our-team",
+    "https://www.springbranchisd.com/page/resources-join"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800030",
+   "name": "UPLIFT EDUCATION",
+   "status": "none_listed",
+   "pages": [
+    "http://www.upliftparent.org/uplifteducation"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4828500",
+   "name": "LUBBOCK ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lubbockisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4834860",
+   "name": "PHARR-SAN JUAN-ALAMO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.psjaisd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801440",
+   "name": "INTERNATIONAL LEADERSHIP OF TEXAS (ILTEXAS)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.iltexas.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4833180",
+   "name": "NORTHWEST ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nisdtx.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4899136",
+   "name": "TEXAS WORKS",
+   "status": "none_listed",
+   "pages": [
+    "https://texasworks.com/about/",
+    "https://texasworks.com/program/curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4814730",
+   "name": "COMAL ISD",
+   "status": "found",
+   "pages": [
+    "https://www.comalisd.org/",
+    "https://www.comalisd.org/apps/news/article/2264870?categoryId=11304",
+    "https://www.comalisd.org/apps/pages/Curriculum",
+    "https://www.comalisd.org/apps/pages/curriculum/accountability",
+    "https://www.comalisd.org/apps/pages/index.jsp?uREC_ID=1214748&type=d&pREC_ID=1449692"
+   ],
+   "people": [
+    {
+     "name": "Sarah King",
+     "title": "Director of Gifted, Talented and Enrichment",
+     "where": "district",
+     "source": "https://www.comalisd.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Denise Ayala",
+     "title": "Senior Director of Accountability and Assessment",
+     "where": "district",
+     "source": "https://www.comalisd.org/apps/pages/curriculum/accountability",
+     "confidence": "high"
+    },
+    {
+     "name": "Anita Rivera",
+     "title": "Coordinator of Accountability and Attendance",
+     "where": "district",
+     "source": "https://www.comalisd.org/apps/pages/curriculum/accountability",
+     "confidence": "high"
+    },
+    {
+     "name": "Michele Martella",
+     "title": "Executive Director of Special Programs and Services",
+     "where": "district",
+     "source": "https://www.comalisd.org/apps/pages/index.jsp?uREC_ID=1214748&type=d&pREC_ID=1449692",
+     "confidence": "high"
+    },
+    {
+     "name": "Jordan Long",
+     "title": "Senior Director of Special Education",
+     "where": "district",
+     "source": "https://www.comalisd.org/apps/pages/index.jsp?uREC_ID=1214748&type=d&pREC_ID=1449692",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4841220",
+   "name": "SPRING ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.springisd.org/",
+    "https://www.springisd.org/page/leadership-definition",
+    "https://www.springisd.org/page/senior-leadership-team",
+    "https://www.springisd.org/page/directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4830570",
+   "name": "MIDLAND ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.midlandisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4825260",
+   "name": "KELLER ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kellerisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800163",
+   "name": "TEXAS COLLEGE PREPARATORY ACADEMIES",
+   "status": "found",
+   "pages": [
+    "https://responsiveed.com/",
+    "https://responsiveed.com/leadership/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jaime Callahan, Ed. D.",
+     "title": "Executive Director of Academics",
+     "where": "district",
+     "source": "https://responsiveed.com/leadership/",
+     "confidence": "medium"
+    },
+    {
+     "name": "Jennifer Farmer, Ph.D",
+     "title": "Executive Director of Special Education & 504",
+     "where": "district",
+     "source": "https://responsiveed.com/leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4808090",
+   "name": "ALVIN ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.alvinisd.net/",
+    "https://www.alvinisd.net/page/department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4821420",
+   "name": "GRAND PRAIRIE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gpisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4824990",
+   "name": "JUDSON ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.judsonisd.org/",
+    "https://www.judsonisd.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4836000",
+   "name": "PROSPER ISD",
+   "status": "found",
+   "pages": [
+    "https://www.prosper-isd.net/",
+    "https://www.prosper-isd.net/o/pisd/page/curriculum-and-instruction",
+    "https://www.prosper-isd.net/o/pisd/page/district-leadership"
+   ],
+   "people": [
+    {
+     "name": "Dr. Matthew Sipes",
+     "title": "Director of Expanded Learning",
+     "where": "district",
+     "source": "https://www.prosper-isd.net/",
+     "confidence": "medium"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4813050",
+   "name": "CARROLLTON-FARMERS BRANCH ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cfbisd.edu/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4824420",
+   "name": "IRVING ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.irvingisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4826130",
+   "name": "LA JOYA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.lajoyaisd.com/",
+    "https://www.lajoyaisd.com/283687_3",
+    "https://www.lajoyaisd.com/academics-school-leadership",
+    "https://www.lajoyaisd.com/business-finance-administrative-ser",
+    "https://www.lajoyaisd.com/counseling-department"
+   ],
+   "people": [
+    {
+     "name": "Claudia Bazan",
+     "title": "Female Athletic Coordinator",
+     "where": "Palmview High School",
+     "source": "https://www.lajoyaisd.com/",
+     "confidence": "medium"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4824060",
+   "name": "HURST-EULESS-BEDFORD ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hebisd.edu/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4834830",
+   "name": "PFLUGERVILLE ISD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.pflugervilleisd.net/\nCall log:\nnavigating to \"http://www.pflugervill"
+  },
+  {
+   "id": "4810230",
+   "name": "BIRDVILLE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.birdvilleschools.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4821150",
+   "name": "GOOSE CREEK CISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gccisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4829850",
+   "name": "MCKINNEY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mckinneyisd.net/",
+    "https://www.mckinneyisd.net/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4817700",
+   "name": "EAGLE MT-SAGINAW ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.emsisd.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4822530",
+   "name": "HARLINGEN CISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hcisd.org/",
+    "https://www.hcisd.org/150288_3",
+    "https://www.hcisd.org/222953_2",
+    "https://www.hcisd.org/accounting-department",
+    "https://www.hcisd.org/administrative-resources"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4829670",
+   "name": "MCALLEN ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mcallenisd.org/",
+    "https://www.mcallenisd.org/page/departments",
+    "https://www.mcallenisd.org/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4826790",
+   "name": "LAREDO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.laredoisd.org/",
+    "https://www.laredoisd.org/events?id=68811292"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800010",
+   "name": "HAYS CISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hayscisd.net/",
+    "https://www.hayscisd.net/article/3224877",
+    "https://www.hayscisd.net/o/hcisd/page/contacts"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4809670",
+   "name": "BEAUMONT ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bmtisd.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4815910",
+   "name": "CROWLEY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.crowleyisdtx.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4842960",
+   "name": "TOMBALL ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tomballisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800209",
+   "name": "YES PREP PUBLIC SCHOOLS INC",
+   "status": "none_listed",
+   "pages": [
+    "https://www.yesprep.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4811790",
+   "name": "BRYAN ISD",
+   "status": "found",
+   "pages": [
+    "https://www.bryanisd.org/",
+    "https://www.bryanisd.org/o/bisd/page/leadership",
+    "https://www.bryanisd.org/page/district-administration",
+    "https://www.bryanisd.org/page/school-leadership",
+    "https://www.bryanisd.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Dereck Rush",
+     "title": "Executive Director of Athletics",
+     "where": "district",
+     "source": "https://www.bryanisd.org/page/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jennifer Warren",
+     "title": "Executive Director of Special Programs",
+     "where": "district",
+     "source": "https://www.bryanisd.org/page/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura King",
+     "title": "Director of Career & Technical Education (CTE)",
+     "where": "district",
+     "source": "https://www.bryanisd.org/page/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Christina Richardson",
+     "title": "Director of Advanced Academics",
+     "where": "district",
+     "source": "https://www.bryanisd.org/page/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Georgeanna Adams-Molina",
+     "title": "Director of Bilingual Education",
+     "where": "district",
+     "source": "https://www.bryanisd.org/page/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Catherine George",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.bryanisd.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Dala Henry",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.bryanisd.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Joyce Gallier",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.bryanisd.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Melinda Gandrud",
+     "title": "Supervisor-Deaf Education",
+     "where": "district",
+     "source": "https://www.bryanisd.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Rosser",
+     "title": "Special Education Coordinator-Elementary",
+     "where": "district",
+     "source": "https://www.bryanisd.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Ciara Oatman",
+     "title": "Special Education Coordinator-Secondary",
+     "where": "district",
+     "source": "https://www.bryanisd.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Tonnette Smith",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "https://www.bryanisd.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "TaShauna Green",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "https://www.bryanisd.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4820250",
+   "name": "GALENA PARK ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.galenaparkisd.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4843470",
+   "name": "TYLER ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tylerisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4807440",
+   "name": "ABILENE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.abileneisd.org/",
+    "https://www.abileneisd.org/page/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4819560",
+   "name": "FORNEY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.forneyisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4820600",
+   "name": "GEORGETOWN ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.georgetownisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4844150",
+   "name": "VICTORIA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.visd.net/",
+    "https://www.visd.net/browse/241011",
+    "https://www.visd.net/documents/departments/human-resources/employee-compensation-plan/27904774",
+    "https://www.visd.net/documents/departments/student-services/student-handbook-folder/241607",
+    "https://www.visd.net/documents/departments/talent-acquisition%2C-support-%26-retention-(formerly-hr)/job-descriptions/420013"
+   ],
+   "people": [
+    {
+     "name": "Dawn Maroney",
+     "title": "Executive Director of Student Services",
+     "where": "district",
+     "source": "https://www.visd.net/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelli Cotton",
+     "title": "Executive Director of Special Services",
+     "where": "district",
+     "source": "https://www.visd.net/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4845780",
+   "name": "WICHITA FALLS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wfisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4807890",
+   "name": "ALLEN ISD",
+   "status": "found",
+   "pages": [
+    "https://www.allenisd.org/",
+    "https://www.allenisd.org/article/3655205",
+    "https://www.allenisd.org/article/3655215",
+    "https://www.allenisd.org/article/3656919",
+    "https://www.allenisd.org/documents/departments/purchasing/purchasing-manual/472019"
+   ],
+   "people": [
+    {
+     "name": "Ashley Crowson",
+     "title": "STEAM Center Director",
+     "where": "district",
+     "source": "https://www.allenisd.org/article/3655215",
+     "confidence": "medium"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4817730",
+   "name": "EAGLE PASS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eaglepassisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4832400",
+   "name": "NEW CANEY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newcaneyisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4834440",
+   "name": "PEARLAND ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pearlandisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4846530",
+   "name": "WYLIE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wylieisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800071",
+   "name": "UNIVERSITY OF TEXAS UNIVERSITY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "http://utcharter.org/",
+    "http://utcharter.org/",
+    "https://utcharter.org/curriculum-instruction/",
+    "https://utcharter.org/leadership/",
+    "https://utcharter.org/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Janina Roberts",
+     "title": "Special Programs Director",
+     "where": "district",
+     "source": "http://utcharter.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Veronica Ruiz, Ph.D.",
+     "title": "director of Academics and Professional Development",
+     "where": "district",
+     "source": "http://utcharter.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Menchaca, LMSW",
+     "title": "School Social Work Coordinator",
+     "where": "district",
+     "source": "http://utcharter.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Guerra",
+     "title": "College & Career Education Transition Coordinator",
+     "where": "district",
+     "source": "http://utcharter.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Janina Roberts, LSSP",
+     "title": "UT Charter School System Director of Special Programs",
+     "where": "district",
+     "source": "https://utcharter.org/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4831040",
+   "name": "MISSION CISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mcisd.net/",
+    "https://www.mcisd.net/apps/departments/index.jsp?show=TDE",
+    "https://www.mcisd.net/apps/contact/",
+    "https://www.mcisd.net/apps/staff/"
+   ],
+   "people": [],
+   "note": "JSONDecodeError: Expecting ',' delimiter: line 1 column 2992 (char 2991)"
+  },
+  {
+   "id": "4837650",
+   "name": "ROCKWALL ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rockwallisd.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4838790",
+   "name": "SAN BENITO CISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sbcisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4818150",
+   "name": "EDGEWOOD ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eisd.net/",
+    "https://www.eisd.net/events?id=65576235",
+    "https://www.eisd.net/events?id=65576574",
+    "https://www.eisd.net/events?id=65576617",
+    "https://www.eisd.net/events?id=65576659"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4844280",
+   "name": "WACO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wacoisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4807350",
+   "name": "COLLEGE STATION ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.csisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4809860",
+   "name": "BELTON ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4812810",
+   "name": "CANYON ISD",
+   "status": "found",
+   "pages": [
+    "https://www.canyonisd.net/",
+    "https://www.canyonisd.net/470125_2",
+    "https://www.canyonisd.net/470246_2",
+    "https://www.canyonisd.net/curriculum1",
+    "https://www.canyonisd.net/departments"
+   ],
+   "people": [
+    {
+     "name": "Montess Callahan",
+     "title": "DIRECTOR OF STUDENT SERVICES",
+     "where": "district",
+     "source": "https://www.canyonisd.net/470125_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Steven Coursey",
+     "title": "COORDINATOR OF ATHLETICS",
+     "where": "district",
+     "source": "https://www.canyonisd.net/470125_2",
+     "confidence": "medium"
+    },
+    {
+     "name": "Tina Finke",
+     "title": "COORDINATOR STUDENT SERVICES",
+     "where": "district",
+     "source": "https://www.canyonisd.net/470125_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Hawkins",
+     "title": "COORDINATOR FINE ARTS & ACADEMICS",
+     "where": "district",
+     "source": "https://www.canyonisd.net/470125_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Lisa Hill",
+     "title": "DIRECTOR OF INSTRUCTION",
+     "where": "district",
+     "source": "https://www.canyonisd.net/470125_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Brittnee Hooks",
+     "title": "DIRECTOR SPECIAL SERVICES",
+     "where": "district",
+     "source": "https://www.canyonisd.net/470125_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Nic Johnson",
+     "title": "Coordinator of Special Services",
+     "where": "district",
+     "source": "https://www.canyonisd.net/470125_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Erika Kirkland",
+     "title": "COORDINATOR DISCIPLINE/SAFETY",
+     "where": "district",
+     "source": "https://www.canyonisd.net/470125_2",
+     "confidence": "medium"
+    },
+    {
+     "name": "John Peterson",
+     "title": "DIRECTOR OF ATHLETICS",
+     "where": "district",
+     "source": "https://www.canyonisd.net/470125_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4821660",
+   "name": "GRAPEVINE-COLLEYVILLE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gcisd.net/",
+    "https://www.gcisd.net/documents/departments/athletics/booster-clubs/466245",
+    "https://www.gcisd.net/documents/departments/career-%26-tech-ed/forms/466250",
+    "https://www.gcisd.net/documents/departments/curriculum-and-instruction/course-selection-guide/564954",
+    "https://www.gcisd.net/documents/departments/facility-services/building-or-site-modifications-improvements/466947"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4838700",
+   "name": "SAN ANGELO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.saisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4844960",
+   "name": "WESLACO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wisd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801438",
+   "name": "BASIS TEXAS",
+   "status": "none_listed",
+   "pages": [
+    "https://btxschools.org/",
+    "https://btxschools.org//",
+    "https://btxschools.org/about-basis-texas/public-notice-directory-information/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}
