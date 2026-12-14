@@ -469,7 +469,10 @@ def mo_download(url, tries=3):
         br = pw.chromium.launch()
         try:
             for attempt in range(1, tries + 1):
-                page = br.new_context(user_agent=UA, accept_downloads=True).new_page()
+                # ASP.NET serves its script-free "downlevel" viewer to browsers it doesn't recognise, and that viewer never
+                # loads the report: say we're Chrome as well as who we are (the same identity auto.py uses)
+                page = br.new_context(user_agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 " + UA,
+                                      accept_downloads=True).new_page()
                 try:
                     page.goto(url, timeout=120000, wait_until="domcontentloaded")
                     page.wait_for_timeout(5000)
