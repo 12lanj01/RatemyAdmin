@@ -18,6 +18,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
 import httpx
+from itertools import zip_longest
 
 ROOT = Path(__file__).parent
 DB = ROOT / "rma.sqlite"
@@ -110,6 +111,7 @@ def main():
     ap.add_argument("--limit", type=int, default=100)
     ap.add_argument("--max-minutes", type=float, default=300)
     ap.add_argument("--model", default=os.environ.get("AGENT_MODEL", "claude-haiku-5-5"))
+    ap.add_argument("--reread", action="store_true", help="also re-read districts already read (oldest first) once none are left unread")
     ap.add_argument("--redo-thin", action="store_true",
                     help="re-read districts whose last AI pass saw only a near-empty home page")
     a = ap.parse_args()
@@ -135,12 +137,18 @@ def main():
             db.execute(f"update orgs set ai_at=null where kind='district' and district_id in ({','.join('?'*len(thin))})", tuple(thin))
             db.commit()
         print(f"re-reading up to {len(thin)} districts that showed a near-empty page last time")
-    rows = db.execute(f"""select o.id, o.district_id, o.name, o.state, o.website from orgs o
-        where o.kind='district' and o.state in ({q}) and coalesce(o.website,'') like 'http%' and o.website not like '%n/a%'
-        order by (o.ai_at is not null), o.ai_at,
-                 (select count(*) from admins a where a.org_id=o.id and a.role='supervisor'),
-                 (select count(*) from orgs s where s.district_id=o.district_id and s.kind='school') desc
-        limit ?""", (*states, a.limit)).fetchall()
+    # the limit is per state; states take turns (one district each) so a run that hits its time limit covers them all
+    per = {}
+    for st in states:
+        per[st] = db.execute("""select o.id, o.district_id, o.name, o.state, o.website from orgs o
+            where o.kind='district' and o.state=? and coalesce(o.website,'') like 'http%' and o.website not like '%n/a%'
+              and (o.ai_at is null or ?)
+            order by (o.ai_at is not null), o.ai_at,
+                     (select count(*) from admins a where a.org_id=o.id and a.role='supervisor'),
+                     (select count(*) from orgs s where s.district_id=o.district_id and s.kind='school') desc
+            limit ?""", (st, 1 if a.reread else 0, a.limit)).fetchall()
+    rows = [r for group in zip_longest(*per.values()) for r in group if r]
+    print("districts to read: " + ", ".join(f"{st} {len(v)}" for st, v in per.items()))
     from playwright.sync_api import sync_playwright
     start, rp_cache, out, tin, tout = time.time(), {}, {s: [] for s in states}, 0, 0
     with sync_playwright() as pw:

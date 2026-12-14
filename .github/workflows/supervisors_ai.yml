@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       states: {description: "States, e.g. TX or NJ,OH", required: true, default: "TX"}
-      limit: {description: "How many districts to read this run", default: "100"}
+      limit: {description: "How many districts to read in each state this run", default: "100"}
       redo_thin: {description: "Re-read districts that showed a near-empty page last time", type: boolean, default: false}
       model: {description: "Claude model", default: "claude-haiku-5-5"}
       verify_only: {description: "Skip reading new districts; only double-check the unsure people already on file (free)", type: boolean, default: false}
