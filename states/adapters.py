@@ -491,7 +491,9 @@ def mo_download(url, tries=3):
                         if page.evaluate(ready) and "CTYDIST" in page.inner_text("body"):
                             break
                     else:
-                        raise RuntimeError("the report never finished loading")
+                        txt = " ".join(page.inner_text("body").split())
+                        raise RuntimeError(f"the report never finished loading (viewer ready: {page.evaluate(ready)}; "
+                                           f"chosen: {page.eval_on_selector('input[name$=txtValue]', 'e => e.value')[:80]!r}; page: {txt[:300]!r})")
                     page.wait_for_timeout(3000)
                     with page.expect_download(timeout=240000) as dl:
                         page.evaluate(f"() => {viewer}.exportReport('EXCELOPENXML')")
