@@ -3187,7 +3187,7 @@ async function loadModLog(){
 async function opsLog(t,notes){
   try{const ref=RT.db.doc("opsnotes/site"),s=await ref.get(),cur=s.exists?s.data()||{}:{};
     const log=(Array.isArray(cur.log)?cur.log:[]).concat({at:new Date().toISOString(),t}).slice(-40);
-    const rec={states:isObj(cur.states)?{...cur.states}:{},people:isObj(cur.people)?{...cur.people}:{},log};
+    const rec={...cur,states:isObj(cur.states)?{...cur.states}:{},people:isObj(cur.people)?{...cur.people}:{},log};   // keep the moderator's fields
     if(notes?.states)Object.assign(rec.states,notes.states);if(notes?.people)Object.assign(rec.people,notes.people);
     await ref.set(rec);OPSN=rec;
   }catch(e){console.error(e)}
@@ -3308,8 +3308,41 @@ function conData(){
     <p class="fine" style="margin:0 0 14px">Lowest first, so the states that need work are at the top. Sources: state directory / websites / county lists. Accuracy reports (spot checks, held-back changes) are in the repo's out/ folder after each run.</p>
     <div style="overflow-x:auto"><table class="dtab"><thead><tr>${[["st","State"],["p","Schools with a principal"],["sd","Districts with a superintendent"],["admins","People"]].map(([k,t])=>`<th><button type="button" class="linkbtn" data-dk="${k}"${k===key?' aria-pressed="true"':""}>${t}</button></th>`).join("")}<th>Sources</th></tr></thead>
     <tbody>${list.map(r=>`<tr><td><a href="#${esc(r.st)}">${esc(r.name)}</a></td><td>${bar(r.p)} ${pct(r.p)} <small>${(r.withPrin||0).toLocaleString()}/${r.schools.toLocaleString()}</small></td><td>${bar(r.sd)} ${pct(r.sd)}</td><td>${r.admins.toLocaleString()}</td><td><small>${(r.bySrc||[]).map(n=>n.toLocaleString()).join(" / ")}</small></td></tr>`).join("")}</tbody></table></div>`;
-    el.querySelectorAll("[data-dk]").forEach(b=>b.onclick=()=>{key=CON.dkey=b.dataset.dk;draw()})};
+    el.querySelectorAll("[data-dk]").forEach(b=>b.onclick=()=>{key=CON.dkey=b.dataset.dk;draw()});
+    el.insertAdjacentHTML("beforeend",`<div id="hand" style="margin-top:28px"></div>`);conHand()};
   draw();
+}
+// districts whose websites show a "checking your browser" screen to our crawler: the owner can look them up by hand
+let HAND=null;
+async function conHand(){
+  const el=$("hand");if(!el)return;
+  if(!HAND){el.innerHTML=`<p class="sub">Loading the by-hand list…</p>`;
+    try{const [list,snap]=await Promise.all([d3.json("data/todo.json").catch(()=>[]),RT.db.doc("opsnotes/manual").get().catch(()=>null)]);
+      HAND={list:Array.isArray(list)?list:[],done:snap&&snap.exists&&isObj((snap.data()||{}).done)?snap.data().done:{},st:"",show:false}}
+    catch(e){console.error(e);HAND={list:[],done:{},st:"",show:false}}}
+  const fipsOf=st=>Object.keys(index.states).find(f=>index.states[f].st===st);
+  const why={crawler:"turned away our crawler",ai:"turned away the supervisor reader",schools:"its schools' sites turned away our crawler"};
+  const sts=[...new Set(HAND.list.map(r=>r.st))].sort();
+  const rows=HAND.list.filter(r=>(!HAND.st||r.st===HAND.st)&&(HAND.show||!HAND.done[r.lid]));
+  const left=HAND.list.filter(r=>!HAND.done[r.lid]).length;
+  el.innerHTML=`<h3 style="margin:0 0 4px">Sites to check by hand</h3>
+  <p class="sub" style="margin:0 0 10px">These districts show automated visitors a "checking your browser" screen, so the crawler and the supervisor reader skip them. You can open the site yourself, find the leadership or staff page, and add people with <b>Add a person</b> (it goes to the review queue like any addition). <b>${left}</b> left of ${HAND.list.length}. Biggest districts first.</p>
+  ${HAND.list.length?`<div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:0 0 10px"><label>State <select id="hSt"><option value="">All</option>${sts.map(x=>`<option${x===HAND.st?" selected":""}>${esc(x)}</option>`).join("")}</select></label>
+  <label class="ccok" style="margin:0"><input type="checkbox" id="hShow"${HAND.show?" checked":""}> Show ones I've done</label></div>
+  <div style="overflow-x:auto"><table class="dtab"><thead><tr><th>Done</th><th>District</th><th>Website</th><th>Schools</th><th>Why</th><th></th></tr></thead><tbody>
+  ${rows.slice(0,200).map(r=>{const f=fipsOf(r.st);return`<tr><td><input type="checkbox" data-hdone="${esc(r.lid)}" aria-label="Done with ${esc(r.name)}"${HAND.done[r.lid]?" checked":""}></td><td>${f?`<a href="#d/${f}/${encodeURIComponent(r.lid)}">${esc(r.name)}</a>`:esc(r.name)}, ${esc(r.st)}${r.hasSup?` <small>(has supervisors)</small>`:""}</td>
+    <td><a href="${esc(r.web)}" target="_blank" rel="noopener">${esc(r.web.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a></td><td>${r.schools}${r.blockedSchools?` <small>(${r.blockedSchools} blocked)</small>`:""}</td>
+    <td><small>${r.why.map(w=>why[w]||w).join("; ")}</small></td><td><button type="button" class="btn sm" data-hadd="${esc(r.lid)}" data-hf="${f||""}">Add a person</button></td></tr>`}).join("")}</tbody></table></div>
+  ${rows.length>200?`<p class="fine">Showing the first 200. Pick a state to see the rest.</p>`:""}${rows.length?"":`<p class="sub">Nothing left here.</p>`}`
+  :`<p class="sub">Nothing on the list yet. It fills in after the next data update.</p>`}`;
+  $("hSt")&&($("hSt").onchange=()=>{HAND.st=$("hSt").value;conHand()});
+  $("hShow")&&($("hShow").onchange=()=>{HAND.show=$("hShow").checked;conHand()});
+  el.querySelectorAll("[data-hadd]").forEach(b=>b.onclick=()=>{const f=b.dataset.hf,lid=b.dataset.hadd;if(!f)return;
+    loadState(f).then(()=>{const d=districts.find(x=>x.fips===f&&x.id===lid);if(d)openAdd({d,role:4});else toast("Couldn't open that district.")})});
+  el.querySelectorAll("[data-hdone]").forEach(c=>c.onchange=async()=>{const lid=c.dataset.hdone;
+    if(c.checked)HAND.done[lid]={at:new Date().toISOString()};else delete HAND.done[lid];
+    try{await RT.db.doc("opsnotes/manual").set({done:HAND.done})}catch(e){console.error(e);toast("Couldn't save that.")}
+    conHand()});
 }
 async function conNumbers(){
   const el=$("cBody");el.innerHTML=`<p class="sub">Loading…</p>`;

@@ -157,7 +157,11 @@ def main():
                 text, links = page_text(page, web)
                 pages = [(page.url, text)]
                 rec["pages"].append(page.url)
-                for u in pick_links(page.url, links):
+                # pages where supervisors were found before go first (the crawler's or an earlier AI pass)
+                known = [u for (u,) in db.execute(
+                    "select source_url from admins where org_id=? and role='supervisor' and source_url like 'http%'"
+                    " and gone_at is null group by source_url order by count(*) desc limit 3", (oid,))]
+                for u in ([k for k in known if k != page.url] + [x for x in pick_links(page.url, links) if x not in known])[:MAX_PAGES - 1]:
                     if not allowed(rp_cache, u):
                         continue
                     time.sleep(1.5)

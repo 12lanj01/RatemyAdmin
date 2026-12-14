@@ -181,6 +181,14 @@ def extract_people(html, base_url):
                     seen.add(key); out.append((clean_name(name), clean_title(title), role, ""))
     return out
 
+CHALLENGE = re.compile(r"<title>\s*(Just a moment\.\.\.|Attention Required! \| Cloudflare|Access denied|Checking your browser)|Performing security verification|cf-chl-|challenge-platform", re.I)
+
+
+def is_challenge(html):
+    """A 'checking your browser' screen: the site turns away automated visitors, and we respect that."""
+    return bool(html) and len(html) < 60000 and bool(CHALLENGE.search(html))
+
+
 def site_key(host):
     """Registered site: 'www.ramsey.k12.nj.us' -> 'ramsey.k12.nj.us', 'bcts.bergen.org' -> 'bergen.org'."""
     parts = host.lower().split(":")[0].removeprefix("www.").split(".")
@@ -274,8 +282,11 @@ class Crawler:
                 except Exception:
                     pass
                 code = r.status if r else -1
+                html = await page.content()
+                if is_challenge(html):
+                    code = 499   # our own code for "security check screen"
                 self.con.execute("insert or replace into pages values(?,?,?,?)", (url, org_id, time.time(), code))
-                return (await page.content(), page.url) if code < 400 else (None, None)
+                return (html, page.url) if code < 400 else (None, None)
             except Exception:
                 self.con.execute("insert or replace into pages values(?,?,?,?)", (url, org_id, time.time(), -1))
                 return None, None
@@ -283,8 +294,9 @@ class Crawler:
                 await page.close()
         try:
             r = await self.client.get(url)
-            self.con.execute("insert or replace into pages values(?,?,?,?)", (url, org_id, time.time(), r.status_code))
-            if r.status_code == 200 and "html" in r.headers.get("content-type", ""):
+            code = 499 if r.status_code in (200, 403, 429, 503) and is_challenge(r.text) else r.status_code
+            self.con.execute("insert or replace into pages values(?,?,?,?)", (url, org_id, time.time(), code))
+            if code == 200 and "html" in r.headers.get("content-type", ""):
                 return r.text, str(r.url)
         except Exception:
             self.con.execute("insert or replace into pages values(?,?,?,?)", (url, org_id, time.time(), -1))
@@ -344,6 +356,11 @@ class Crawler:
                 pages = [(base, home)]
                 cap = 12 if self.sup else 8
                 links = candidate_links(home, base, limit=8 if self.sup else 6, sup=self.sup)
+                # pages where we found people before go first, so a re-visit goes straight to the staff list
+                known = [u for (u,) in self.con.execute(
+                    "select source_url from admins where org_id=? and source_url like 'http%' and gone_at is null and role"
+                    + (" = 'supervisor'" if self.sup else " != 'supervisor'") + " group by source_url order by count(*) desc limit 4", (oid,))]
+                links = [u for u in known if u != base] + [u for u in links if u not in known]
                 if len(links) < 2:   # menu built by JavaScript or hidden: try the usual addresses
                     root = "{0.scheme}://{0.netloc}".format(urllib.parse.urlparse(base))
                     links += [root + g for g in (SUP_PATHS if self.sup else GUESS_PATHS)]
@@ -373,7 +390,9 @@ class Crawler:
                 self.con.execute("update orgs set sup_at=? where id=?", (time.time(), oid))
                 self.con.commit()
                 return found
-            status = "ok" if found else ("empty" if home else "unreachable")
+            blocked = not home and self.con.execute("select 1 from pages where org_id=? and status=499 and fetched_at>=?",
+                                                    (oid, time.time() - 3600)).fetchone()
+            status = "ok" if found else ("empty" if home else "blocked" if blocked else "unreachable")
             if self.br and not found:
                 status += "_browser"   # already retried with a real browser: --retry skips it next time
             self.con.execute("update orgs set crawled_at=?, status=? where id=?", (time.time(), status, oid))
@@ -384,14 +403,14 @@ async def crawl(a):
     con = db()
     if a.supervisors:   # districts the supervisor pass hasn't visited, biggest first
         q = ("select o.id, o.website from orgs o where o.kind='district' and o.website!='' and o.sup_at is null"
-             " and coalesce(o.status,'') not like 'unreachable%'")
+             " and coalesce(o.status,'') not like 'unreachable%' and coalesce(o.status,'') not like 'blocked%'")
     elif a.refresh:   # sites we already read, oldest visit first; in July and August, everything not seen since July 1
         cut = time.time() - a.refresh_days * 86400
         lt = time.localtime()
         if lt.tm_mon in (7, 8):
             cut = max(cut, time.mktime((lt.tm_year, 7, 1, 0, 0, 0, 0, 0, -1)))
         q = ("select o.id, o.website from orgs o where o.website!='' and o.crawled_at < ? and (o.status='ok'"
-             " or (o.status in ('empty','unreachable') and o.crawled_at < ?))")
+             " or (o.status in ('empty','unreachable','blocked','blocked_browser') and o.crawled_at < ?))")
         args0 = [cut, cut - 120 * 86400]   # empty / unreachable sites get another plain try after about 6 months
     else:
         q = "select id, website from orgs where website!='' and status in ('new'" + (",'unreachable','empty'" if a.retry else "") + ")"
@@ -491,6 +510,37 @@ def fix_case(n):
 def cmd_njdoe(a):
     import njdoe
     njdoe.load(db(), a.districts, a.schools)
+
+def write_todo(con, path):
+    """Districts whose sites turn our crawler away (a security check screen), for the owner to look at by hand.
+    From the crawler (status 'blocked') and from the AI supervisor pass (its latest visit was a near-empty page)."""
+    ai = {}
+    for f in sorted((Path(__file__).parent / "sources" / "agent").glob("run_*.json")):
+        try:
+            for r in json.loads(f.read_text()).get("districts", []):
+                ai[r["id"]] = r
+        except Exception:
+            pass
+    sup = {d for (d,) in con.execute("select o.district_id from admins a join orgs o on o.id=a.org_id where a.role='supervisor' and a.gone_at is null")}
+    blocked_schools = dict(con.execute("select district_id, count(*) from orgs where kind='school' and status like 'blocked%' group by district_id"))
+    out = []
+    for oid, lea, name, st, web, status in con.execute("select id, district_id, name, state, website, coalesce(status,'') from orgs where kind='district' and website like 'http%'"):
+        r = ai.get(lea, {})
+        why = []
+        if status.startswith("blocked"):
+            why.append("crawler")
+        if r.get("status") == "thin_page":
+            why.append("ai")
+        if blocked_schools.get(lea) and not why:
+            why.append("schools")
+        if why:
+            n = con.execute("select count(*) from orgs where kind='school' and district_id=?", (lea,)).fetchone()[0]
+            out.append({"st": st, "lid": lea, "name": name, "web": web, "why": why, "schools": n,
+                        "blockedSchools": blocked_schools.get(lea, 0), "hasSup": lea in sup})
+    out.sort(key=lambda x: (x["st"], -x["schools"]))
+    path.write_text(json.dumps(out, indent=0))
+    print(f"to check by hand: {len(out)} districts whose sites turn the crawler away -> {path}")
+
 
 def cmd_export(a):
     con = db()
@@ -607,6 +657,7 @@ def cmd_export(a):
         admins.append(r)
     Path(a.out).mkdir(exist_ok=True)
     import guard   # a state that suddenly loses many people keeps its previous listings (see guard.py)
+    write_todo(con, Path(a.out, "todo.json"))
     admins = guard.guard(admins, Path(a.out, "admins.json"))
     Path(a.out, "admins.json").write_text(json.dumps(admins, indent=0))
     Path(a.out, "domains.json").write_text(json.dumps({k: sorted(v) for k, v in domains.items()}))

@@ -222,6 +222,10 @@ try:
 except OSError:
     pass
 index["status"] = status
+# districts to check by hand (sites that turn the crawler away), for the console
+todo = src_dir / "todo.json"
+if todo.exists():
+    (OUT / "todo.json").write_text(todo.read_text())
 json.dump(index, open(OUT / "index.json", "w"), separators=(",", ":"))
 tot = sum(v["admins"] for v in index["states"].values())
 print(f"{len(index['states'])} states, {sum(v['schools'] for v in index['states'].values())} schools, {tot} administrators")

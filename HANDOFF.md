@@ -137,3 +137,12 @@ The new prototype (Dec 13, 2026) otherwise started empty. The old work-account p
 - The canvases' copies in `design/` carry the original titles in `canvas.json`; the new artifacts are titled "Rate My School Admin: pages and console" and "Rate My School Admin: logos and colors".
 - Push with `git fetch && git rebase origin/main && git push`; `save_results.sh` merges `rma.sqlite` when a workflow pushed first. `rma.sqlite` is ~71 MB (GitHub warns over 50 MB; consider Git LFS).
 - Workflows share the `crawl` concurrency group, except `geo`.
+
+## Blocked sites and remembered pages (Dec 14, 2026)
+- Some district sites show automated visitors a "checking your browser" screen (Cloudflare and similar). We respect it and don't try to get around it.
+  - The crawler records those pages with status 499 and marks the org `blocked`. `--retry` skips blocked orgs; `--refresh` tries them again after about 6 months.
+  - The AI supervisor pass marks them `thin_page` and doesn't call Claude for them, so they cost nothing.
+- `rma.py export` writes out/todo.json: districts blocked for the crawler or the AI pass, biggest first. build_site_data.py copies it to site/data/todo.json.
+  - The console's Data tab shows it as "Sites to check by hand", with Add a person and a Done box. Done marks are stored in opsnotes/manual.
+- Remembered pages: on a revisit, the crawler and the AI pass open the pages where they found people last time before searching the menus. These come from admins.source_url for people not marked gone.
+- Fixed: console actions used to rewrite opsnotes/site with only states/people/log, which erased the moderator's modlog, modsummary and liveReviewedThrough. opsLog now keeps every field.
