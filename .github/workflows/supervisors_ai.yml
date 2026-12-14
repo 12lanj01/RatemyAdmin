@@ -9,7 +9,7 @@ on:
       states: {description: "States, e.g. TX or NJ,OH", required: true, default: "TX"}
       limit: {description: "How many districts to read this run", default: "100"}
       model: {description: "Claude model", default: "claude-haiku-5-5"}
-concurrency: {group: crawl, cancel-in-progress: false}
+concurrency: {group: supervisors-ai, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
   read:
