@@ -14,6 +14,16 @@ c.execute("""update orgs set website = coalesce((select x.website from o.orgs x 
                crawled_at = (select x.crawled_at from o.orgs x where x.id = orgs.id),
                status = (select x.status from o.orgs x where x.id = orgs.id)
              where id in (select x.id from o.orgs x join orgs y on y.id = x.id where coalesce(x.crawled_at, 0) > coalesce(y.crawled_at, 0))""")
+# visit stamps of the supervisor pass and the AI pass: the later visit wins (otherwise a merged save
+# forgets which districts an AI run already read, and the next run pays to read them again)
+for col in ("sup_at", "ai_at"):
+    for db_ in ("main", "o"):
+        try:
+            c.execute(f"alter table {db_}.orgs add column {col} real")
+        except sqlite3.OperationalError:
+            pass
+    c.execute(f"""update orgs set {col} = (select x.{col} from o.orgs x where x.id = orgs.id)
+                 where exists (select 1 from o.orgs x where x.id = orgs.id and coalesce(x.{col}, 0) > coalesce(orgs.{col}, 0))""")
 # pages: newer fetch wins
 c.execute("""insert or replace into pages select x.* from o.pages x left join pages y on y.url = x.url
              where y.url is null or coalesce(x.fetched_at, 0) > coalesce(y.fetched_at, 0)""")

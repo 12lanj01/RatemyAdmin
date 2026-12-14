@@ -1,0 +1,805 @@
+{
+ "state": "NY",
+ "districts": [
+  {
+   "id": "3605850",
+   "name": "BUFFALO CITY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3624750",
+   "name": "ROCHESTER CITY SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3631920",
+   "name": "YONKERS CITY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3602460",
+   "name": "ALBANY CITY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3605280",
+   "name": "BRENTWOOD UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3612630",
+   "name": "GREECE CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3620340",
+   "name": "CLARKSTOWN CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3626010",
+   "name": "SCHENECTADY CITY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3629880",
+   "name": "WAPPINGERS CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3619200",
+   "name": "MIDDLE COUNTRY CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3627810",
+   "name": "EAST RAMAPO CENTRAL SCHOOL DISTRICT (SPRING VALLEY)",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3617520",
+   "name": "LIVERPOOL CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3620100",
+   "name": "MOUNT VERNON SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3629370",
+   "name": "UTICA CITY SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3631470",
+   "name": "WILLIAMSVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3615570",
+   "name": "ITHACA CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3626670",
+   "name": "SHENENDEHOWA CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3627060",
+   "name": "SMITHTOWN CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3603270",
+   "name": "ARLINGTON CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3610560",
+   "name": "ELMIRA CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3620820",
+   "name": "NIAGARA FALLS CITY SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3622470",
+   "name": "PATCHOGUE-MEDFORD UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3630360",
+   "name": "WEBSTER CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3604870",
+   "name": "BINGHAMTON CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3608160",
+   "name": "CONNETQUOT CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3609840",
+   "name": "EAST MEADOW UNION FREE SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3612510",
+   "name": "GREAT NECK UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3615390",
+   "name": "WEST IRONDEQUOIT CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3616230",
+   "name": "KENMORE-TONAWANDA UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3616290",
+   "name": "KINGSTON CITY SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3617160",
+   "name": "LEVITTOWN UNION FREE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3620490",
+   "name": "NEW ROCHELLE CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3621570",
+   "name": "OCEANSIDE UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3628560",
+   "name": "SYOSSET CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3608400",
+   "name": "CORNING CITY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3613290",
+   "name": "HALF HOLLOW HILLS CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3614340",
+   "name": "HICKSVILLE UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3615630",
+   "name": "JAMESTOWN CITY SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3618630",
+   "name": "MASSAPEQUA UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3618690",
+   "name": "WILLIAM FLOYD UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3623160",
+   "name": "PITTSFORD CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3624900",
+   "name": "ROME CITY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3625170",
+   "name": "RUSH-HENRIETTA CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3630780",
+   "name": "WEST SENECA CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3603870",
+   "name": "BALDWINSVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3604080",
+   "name": "BAY SHORE UNION FREE SCHOOL DISTRICT",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3606870",
+   "name": "CENTRAL ISLIP UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3608130",
+   "name": "COMMACK UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3610890",
+   "name": "FAIRPORT CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3611550",
+   "name": "FREEPORT UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3614130",
+   "name": "HEMPSTEAD UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3615090",
+   "name": "HUNTINGTON UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3615300",
+   "name": "INDIAN RIVER CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3616620",
+   "name": "LAKELAND CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3617670",
+   "name": "LOCKPORT CITY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3620880",
+   "name": "NISKAYUNA CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3621000",
+   "name": "NORTH COLONIE CSD",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3624690",
+   "name": "RIVERHEAD CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3625770",
+   "name": "SARATOGA SPRINGS CITY SD",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3628200",
+   "name": "THREE VILLAGE CENTRAL SCHOOL DISTRICT",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3628950",
+   "name": "TROY CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3629280",
+   "name": "UNIONDALE UNION FREE SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3630120",
+   "name": "WATERTOWN CITY SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3603480",
+   "name": "AUBURN CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3603840",
+   "name": "BALDWIN UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3610710",
+   "name": "UNION-ENDICOTT CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3611760",
+   "name": "GARDEN CITY UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3613080",
+   "name": "GUILDERLAND CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3616680",
+   "name": "LANCASTER CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3617910",
+   "name": "LYNBROOK UNION FREE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3619230",
+   "name": "LONGWOOD CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3619650",
+   "name": "MONROE-WOODBURY CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3619950",
+   "name": "BEDFORD CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3620910",
+   "name": "NORTH BABYLON UNION FREE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3621270",
+   "name": "NORTHPORT-EAST NORTHPORT UNION FREE SCHOOL DISTRICT",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3622050",
+   "name": "OSWEGO CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3623010",
+   "name": "PINE BUSH CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3623220",
+   "name": "PLAINVIEW-OLD BETHPAGE CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3623580",
+   "name": "PORT WASHINGTON UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3623760",
+   "name": "POUGHKEEPSIE CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3624780",
+   "name": "ROCKVILLE CENTRE UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3625950",
+   "name": "SCARSDALE UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3629610",
+   "name": "VESTAL CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3630630",
+   "name": "WEST GENESEE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3630690",
+   "name": "WEST ISLIP UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3630960",
+   "name": "WESTBURY UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3631260",
+   "name": "WHITE PLAINS CITY SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3631320",
+   "name": "WHITESBORO CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3600008",
+   "name": "SOUTH COUNTRY CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3602970",
+   "name": "AMSTERDAM CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3603930",
+   "name": "BALLSTON SPA CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3604140",
+   "name": "BEACON CITY SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3606570",
+   "name": "CARMEL CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3606900",
+   "name": "CENTRAL SQUARE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3606990",
+   "name": "CHAPPAQUA CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3607590",
+   "name": "CLARENCE CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3608310",
+   "name": "COPIAGUE UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3609690",
+   "name": "EAST IRONDEQUOIT CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3609720",
+   "name": "EAST ISLIP UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  },
+  {
+   "id": "3610620",
+   "name": "ELMONT UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [],
+   "people": [],
+   "note": "rebuilt from the run log (the original file was lost when two saves overlapped)"
+  }
+ ]
+}
