@@ -433,6 +433,8 @@ a.rsum{text-decoration:none}
 .cchk .ok{color:var(--state)}.cchk .ok i{background:var(--state)}.cchk .no{color:var(--bad)}.cchk .no i{background:var(--bad)}.cchk .wait{color:var(--mute)}.cchk .wait i{background:var(--edge)}
 .nbox{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:14px}.nbox>b{display:block;margin-bottom:10px}
 .nbars{display:flex;align-items:flex-end;gap:6px;height:140px}
+.dtab{border-collapse:collapse;width:100%;font-size:14px}.dtab th,.dtab td{text-align:left;padding:7px 8px;border-top:1px solid var(--line,#ddd);white-space:nowrap}.dtab th{border-top:0}.dtab small{color:var(--mute)}
+.dbar{display:inline-block;width:70px;height:8px;border-radius:4px;background:color-mix(in srgb,currentColor 12%,transparent);vertical-align:middle;overflow:hidden}.dbar i{display:block;height:100%;background:currentColor;opacity:.7}
 .nbars span{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px}
 .nbars i{display:block;width:100%;background:var(--blue);border-radius:4px 4px 0 0;min-height:2px}.nbars small{font-size:11px;color:var(--mute)}
 .ngrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:640px){.ngrid{grid-template-columns:1fr}}
@@ -2307,20 +2309,31 @@ function openFix(a){
   const dlg=$("addDlg"),d=a.d,s=a.school;
   dlg.innerHTML=`<form method="dialog" novalidate><div class="shd"><div><h2 id="addTitle">What needs fixing?</h2><div class="sub">${esc(a.name)} · ${esc(a.title||ROLES[a.role])}</div></div><button type="button" class="btn sm" data-x>Close</button></div>
   <div class="sbody"><div class="fixopts" role="radiogroup" aria-label="What needs fixing">${FIX.map(([k,l],i)=>`<label class="fixopt"><input type="radio" name="fx" value="${i}"><span>${esc(l)}</span></label>`).join("")}</div>
-    <div class="fld" id="fxMore" hidden style="margin-top:14px"><label for="fxIn" id="fxLab"></label><input id="fxIn" maxlength="80" autocomplete="off"></div></div>
+    <div class="fld" id="fxMore" hidden style="margin-top:14px"><label for="fxIn" id="fxLab"></label><input id="fxIn" maxlength="80" autocomplete="off"><div id="fxList" role="listbox"></div><div id="fxPick" class="where" hidden style="margin-top:8px"></div></div></div>
   <div class="sfoot"><span class="err" id="fxErr" role="alert"></span><button type="submit" class="btn pri" disabled>Send</button></div></form>`;
   const form=dlg.querySelector("form"),btn=form.querySelector("[type=submit]");
   form.querySelector("[data-x]").onclick=()=>dlg.close();
+  let moveTo=null;   // the school (or district) they moved to, picked from the list
+  const showPick=()=>{const b=$("fxPick");b.hidden=!moveTo;if(!moveTo)return;const m=moveTo.s||moveTo.d,dd=moveTo.s?moveTo.s.d:moveTo.d;
+    b.innerHTML=`<b>${esc(m.name)}</b><div class="sub">${moveTo.s?esc(dd.name)+" · ":""}${esc(info(dd.fips).st)} · <button type="button" class="linkbtn" data-unpick>Change</button></div>`;
+    b.querySelector("[data-unpick]").onclick=()=>{moveTo=null;showPick();$("fxIn").hidden=false;$("fxIn").value="";$("fxIn").focus()}};
+  placeSearch($("fxIn"),$("fxList"),pick=>{moveTo=pick;$("fxList").innerHTML="";$("fxIn").hidden=true;showPick()},{missing:nm=>{dlg.close();openAddSchool(nm)}});
+  const plainInput=$("fxIn").oninput;
   form.querySelectorAll("input[name=fx]").forEach(r=>r.onchange=()=>{const f=FIX[+r.value];btn.disabled=false;$("fxErr").textContent="";
+    const mv=f[0]==="school";$("fxIn").oninput=mv?plainInput:null;$("fxList").innerHTML="";moveTo=null;showPick();$("fxIn").hidden=false;
+    $("fxIn").placeholder=mv?"Start typing the school's name":"";
     $("fxMore").hidden=false;$("fxLab").innerHTML=esc(f[2])+(f[3]?"":` <span style="font-weight:400;color:var(--mute)">(optional)</span>`);
     $("fxIn").value=f[0]==="title"?(a.title||""):f[0]==="spell"?a.name:"";$("fxIn").focus()});
   form.onsubmit=async e=>{
     e.preventDefault();const r=form.querySelector("input[name=fx]:checked");if(!r)return;
     const [k,l,,req]=FIX[+r.value],v=$("fxIn").value.replace(/\s+/g," ").trim().slice(0,80);
-    if(req&&!v){$("fxErr").textContent="Add a few words so we can fix it.";return}
+    if(k==="school"&&!moveTo){$("fxErr").textContent="Pick the school from the list, or use \"Can't find it?\" below it.";return}
+    if(req&&!v&&k!=="school"){$("fxErr").textContent="Add a few words so we can fix it.";return}
     if((k==="spell"||(k==="left"&&v))&&(!/\s/.test(v)||v.length<4)){$("fxErr").textContent="Use a first and last name.";return}
     const at=new Date().toISOString(),base={fips:d.fips,lid:d.id,nces:s?s.id:"",st:a.abbr,where:s?s.name:d.name,dname:d.name,replaces:rkey(a),replacesName:a.name,how:-1,url:"",status:"pending",at,label:l};
-    const item=k==="left"?{...base,kind:v?"add":"left",name:v,role:a.role,title:a.title||ROLES[a.role]}
+    const to=moveTo&&(moveTo.s||moveTo.d),toD=moveTo&&(moveTo.s?moveTo.s.d:moveTo.d);
+    const item=k==="school"?{...base,kind:"move",name:a.name,role:a.role,title:a.title||ROLES[a.role],toFips:toD.fips,toLid:toD.id,toNces:moveTo.s?moveTo.s.id:"",toSt:info(toD.fips).st,toWhere:to.name,toDname:toD.name}
+      :k==="left"?{...base,kind:v?"add":"left",name:v,role:a.role,title:a.title||ROLES[a.role]}
       :k==="title"?{...base,kind:"add",name:a.name,role:a.role,title:v}
       :k==="spell"?{...base,kind:"add",name:v,role:a.role,title:a.title||ROLES[a.role]}
       :{...base,kind:"note",name:a.name,role:a.role,title:a.title||"",note:v};
@@ -2416,6 +2429,51 @@ function openAdd(ctx){
   dlg.showModal();dlg.scrollTop=0;$("adName").focus({preventScroll:true});
 }
 
+// a type-ahead list of schools (and districts) from the national search; onPick gets the loaded school or district
+function placeSearch(input,list,onPick,opts={}){
+  let t;const run=()=>{
+    const q=input.value;if(!q.trim()){list.innerHTML="";return}
+    if(!searchReady(q)){list.innerHTML=`<p class="sub">Loading…</p>`;loadSearch(q).then(run);return}
+    const r=smartSearch(q),pl=(r?r.places:[]).filter(d=>!opts.only||d.kind===opts.only).slice(0,7);
+    list.innerHTML=(pl.length?pl.map((d,i)=>`<button type="button" class="sopt pk" data-i="${i}" style="width:100%;text-align:left;border:0;background:none;font:inherit;color:inherit"><b>${esc(d.name)}</b><small>${esc(docSub(d))}</small></button>`).join("")
+      :`<p class="sub">No ${opts.only===1?"district":"school"} matches yet. Add the town or state, like "Lincoln Elementary Omaha".</p>`)
+      +(opts.missing?`<p class="fine" style="margin:8px 0 0"><button type="button" class="linkbtn" data-missing>Can't find it? Tell us about a school we're missing</button></p>`:"");
+    list.querySelectorAll(".pk").forEach(b=>b.onclick=()=>{const d=pl[+b.dataset.i];list.innerHTML=`<p class="sub">Loading…</p>`;
+      loadState(d.fips).then(()=>{const o=off[d.fips];onPick(d.kind===0?{s:schools[o.s0+d.idx]}:{d:districts[o.d0+d.idx]})})});
+    list.querySelector("[data-missing]")?.addEventListener("click",()=>opts.missing(input.value.trim()));
+  };
+  input.oninput=()=>{clearTimeout(t);t=setTimeout(run,120)};
+}
+// a school we don't list (new this year, or missing from the federal list): a note for the owner to add
+function openAddSchool(name=""){
+  if(!needDb())return;
+  const dlg=$("addDlg");let dist=null;
+  dlg.innerHTML=`<form method="dialog" novalidate><div class="shd"><div><h2 id="addTitle">Suggest a school</h2><div class="sub">For a public or charter school we don't list yet. We check it, then add it.</div></div><button type="button" class="btn sm" data-x>Close</button></div>
+  <div class="sbody">
+    <div class="fld"><label for="nsName">School name</label><input id="nsName" maxlength="120" autocomplete="off" value="${esc(name)}" placeholder="e.g. Riverside STEM Academy"></div>
+    <div class="fld"><label for="nsDist">District <span style="font-weight:400;color:var(--mute)">(start typing, then pick it; charters can skip)</span></label><input id="nsDist" autocomplete="off" placeholder="e.g. Omaha Public Schools"><div id="nsDl" role="listbox"></div></div>
+    <div class="fld"><label for="nsCity">Town or city</label><input id="nsCity" maxlength="80" autocomplete="off"></div>
+    <div class="fld"><label for="nsSt">State</label><select id="nsSt"><option value="">Choose…</option>${Object.keys(stateById).filter(f=>info(f)).sort((a,b)=>stName(a).localeCompare(stName(b))).map(f=>`<option value="${f}">${esc(stName(f))}</option>`).join("")}</select></div>
+    <div class="fld"><label for="nsWeb">School website <span style="font-weight:400;color:var(--mute)">(optional, speeds up review)</span></label><input id="nsWeb" type="url" inputmode="url" maxlength="300" placeholder="https://"></div>
+    <div class="fld"><label for="nsNote">Anything else? <span style="font-weight:400;color:var(--mute)">(optional, like "opened in 2026" or its principal)</span></label><textarea id="nsNote" maxlength="300"></textarea></div>
+  </div>
+  <div class="sfoot"><span class="err" id="nsErr" role="alert"></span><button type="submit" class="btn pri">Send for review</button></div></form>`;
+  const form=dlg.querySelector("form");form.querySelector("[data-x]").onclick=()=>dlg.close();
+  placeSearch($("nsDist"),$("nsDl"),({d,s})=>{dist=d||s.d;$("nsDist").value=dist.name;$("nsDl").innerHTML="";$("nsSt").value=dist.fips},{only:1});
+  $("nsDist").addEventListener("input",()=>{dist=null});
+  form.onsubmit=async e=>{e.preventDefault();
+    const nm=$("nsName").value.replace(/\s+/g," ").trim(),city=$("nsCity").value.trim(),fips=$("nsSt").value;let web=$("nsWeb").value.trim();
+    if(nm.length<4){$("nsErr").textContent="Add the school's name.";return}
+    if(!fips){$("nsErr").textContent="Choose the state.";return}
+    if(!city){$("nsErr").textContent="Add the town or city.";return}
+    if(web&&!/^https?:\/\//i.test(web))web="https://"+web;
+    const at=new Date().toISOString(),id="a"+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+    const item={kind:"school",name:nm.slice(0,120),title:"School",role:-1,note:[`${city}, ${info(fips).st}`,dist?"":$("nsDist").value.trim(),$("nsNote").value.trim()].filter(Boolean).join(" · ").slice(0,300),
+      url:web.slice(0,300),fips,lid:dist?dist.id:"",nces:"",st:info(fips).st,where:nm.slice(0,120),dname:dist?dist.name:($("nsDist").value.trim().slice(0,120)||"(no district given)"),replaces:"",replacesName:"",how:-1,status:"pending",at,label:"Missing school"};
+    try{await RT.db.doc(`suggestions/${RT.uid}`).set({at});await RT.db.doc(`suggestions/${RT.uid}/items/${id}`).set(item);dlg.close();toast("Thanks. We'll check it and add the school.")}
+    catch(err){$("nsErr").textContent=writeErr(err)}};
+  dlg.showModal();$(name?"nsDist":"nsName").focus();
+}
 // adding someone from search: first find the school or district they work at
 function pickPlace(ctx){
   const dlg=$("addDlg");
@@ -2425,7 +2483,8 @@ function pickPlace(ctx){
   let t;const run=()=>{
     const q=$("pkQ").value;if(!searchReady(q)){$("pkList").innerHTML=`<p class="sub">Loading…</p>`;loadSearch(q).then(run);return}
     const r=q.trim()?smartSearch(q):null,pl=r?r.places.slice(0,8):[];
-    $("pkList").innerHTML=!q.trim()?"":pl.length?pl.map((d,i)=>`<button type="button" class="sopt pk" data-i="${i}" style="width:100%;text-align:left;border:0;background:none;font:inherit;color:inherit"><b>${esc(d.name)}</b><small>${esc(docSub(d))}</small></button>`).join(""):`<p class="sub">No school or district matches yet.</p>`;
+    $("pkList").innerHTML=!q.trim()?"":pl.length?pl.map((d,i)=>`<button type="button" class="sopt pk" data-i="${i}" style="width:100%;text-align:left;border:0;background:none;font:inherit;color:inherit"><b>${esc(d.name)}</b><small>${esc(docSub(d))}</small></button>`).join(""):`<p class="sub">No school or district matches yet.</p><p class="fine" style="margin:8px 0 0"><button type="button" class="linkbtn" data-missing>Can't find it? Tell us about a school we're missing</button></p>`;
+    $("pkList").querySelector("[data-missing]")?.addEventListener("click",()=>{dlg.close();openAddSchool(q.trim())});
     $("pkList").querySelectorAll(".pk").forEach(b=>b.onclick=()=>{const d=pl[+b.dataset.i];
       $("pkList").innerHTML=`<p class="sub">Loading…</p>`;
       loadState(d.fips).then(()=>{const o=off[d.fips];dlg.close();
@@ -2550,19 +2609,24 @@ async function loadAdditions(){
     for(const u of users.docs){const its=await RT.db.collection(`suggestions/${u.id}/items`).get();its.docs.forEach(x=>items.push({uid:u.id,id:x.id,...x.data()}))}
     const pend=items.filter(x=>x.status==="pending").sort((a,b)=>String(a.at).localeCompare(String(b.at)));
     REVN.add=pend.length;
-    $("revAdd").innerHTML=pend.length?pend.map((x,k)=>`<div class="revitem"><b>${esc(x.label?`${x.replacesName}: ${x.label.toLowerCase()}`:x.kind==="left"?`${x.replacesName||"Someone"} has left`:`${x.name} · ${x.title||ROLES[x.role]||""}`)}</b>${x.label&&(x.kind==="add"||x.kind==="note")?`<div>${esc(x.kind==="note"?x.note:x.name!==x.replacesName?(x.label.startsWith("No longer")?"Replaced by ":"Should be ")+x.name:"Title should be "+x.title)}</div>`:""}
-      <div class="meta">${esc(x.where)}${x.where!==x.dname?` · ${esc(x.dname)}`:""}, ${esc(x.st)}${x.replacesName&&x.kind!=="left"?` · replaces ${esc(x.replacesName)}`:""}</div>
+    $("revAdd").innerHTML=pend.length?pend.map((x,k)=>`<div class="revitem"><b>${esc(x.kind==="move"?`${x.name} moved to ${x.toWhere}, ${x.toSt}`:x.kind==="school"?`Missing school: ${x.name}, ${x.st}`:x.label?`${x.replacesName}: ${x.label.toLowerCase()}`:x.kind==="left"?`${x.replacesName||"Someone"} has left`:`${x.name} · ${x.title||ROLES[x.role]||""}`)}</b>${x.label&&(x.kind==="add"||x.kind==="note")?`<div>${esc(x.kind==="note"?x.note:x.name!==x.replacesName?(x.label.startsWith("No longer")?"Replaced by ":"Should be ")+x.name:"Title should be "+x.title)}</div>`:""}
+      <div class="meta">${esc(x.where)}${x.where!==x.dname?` · ${esc(x.dname)}`:""}, ${esc(x.st)}${x.kind==="move"?` → ${esc(x.toWhere)}${x.toWhere!==x.toDname?` · ${esc(x.toDname)}`:""}, ${esc(x.toSt)}`:x.replacesName&&x.kind!=="left"?` · replaces ${esc(x.replacesName)}`:""}</div>
       <div class="meta">${esc(HOW[x.how]||"Visitor report")}${x.url&&/^https:\/\//i.test(x.url)?` · <a href="${esc(x.url)}" target="_blank" rel="noopener">check source</a>`:""} · sent ${esc(String(x.at||"").slice(0,10))}</div>
       ${x.note&&x.kind!=="note"?`<p style="margin:6px 0 0">${esc(x.note)}</p>`:""}
-      <div class="btns" style="margin-top:10px"><button class="btn sm pri" data-ok="${k}">${x.kind==="note"?"Mark done":"Approve"}</button><button class="btn sm" data-no="${k}">Reject</button></div></div>`).join(""):`<p class="sub">Nothing waiting for review.</p>`;
+      <div class="btns" style="margin-top:10px"><button class="btn sm pri" data-ok="${k}">${x.kind==="note"?"Mark done":x.kind==="school"?"Mark added":"Approve"}</button><button class="btn sm" data-no="${k}">Reject</button></div></div>`).join(""):`<p class="sub">Nothing waiting for review.</p>`;
     $("revAdd").onclick=async e=>{
       const ok=e.target.closest("[data-ok]"),no=e.target.closest("[data-no]");if(!ok&&!no)return;
       const x=pend[+(ok||no).dataset[ok?"ok":"no"]];(ok||no).closest(".revitem").style.opacity=.5;
       try{
-        if(ok&&x.kind!=="note"){const rec={name:x.kind==="left"?"":x.name,title:x.title||"",role:x.role,fips:x.fips,lid:x.lid,nces:x.nces||"",replaces:x.replaces||"",at:x.at};
+        if(ok&&x.kind==="move"&&typeof x.toFips==="string"&&typeof x.toLid==="string"){   // off the old listing, onto the new school
+          const off_={name:"",title:"",role:x.role,fips:x.fips,lid:x.lid,nces:x.nces||"",replaces:x.replaces||"",at:x.at},on={name:x.name,title:x.title||"",role:x.role,fips:x.toFips,lid:x.toLid,nces:x.toNces||"",replaces:"",at:x.at};
+          await RT.db.doc(`added/${x.id}x`).set(off_);await RT.db.doc(`added/${x.id}`).set(on);
+          ADDED.push({id:x.id+"x",...off_},{id:x.id,...on});injectAdded(x.fips);injectAdded(x.toFips);refreshAll()}
+        else if(ok&&x.kind==="school"){}   // schools come from the data files: added by hand in the next data update
+        else if(ok&&x.kind!=="note"){const rec={name:x.kind==="left"?"":x.name,title:x.title||"",role:x.role,fips:x.fips,lid:x.lid,nces:x.nces||"",replaces:x.replaces||"",at:x.at};
           await RT.db.doc(`added/${x.id}`).set(rec);ADDED.push({id:x.id,...rec});injectAdded(x.fips);refreshAll()}
         await RT.db.doc(`suggestions/${x.uid}/items/${x.id}`).update({status:ok?"approved":"rejected"});
-        (ok||no).closest(".revitem").innerHTML=`<p class="sub">${ok?(x.kind==="note"?"Marked done.":"Approved and now on the site."):"Rejected."}</p>`;
+        (ok||no).closest(".revitem").innerHTML=`<p class="sub">${ok?(x.kind==="note"?"Marked done.":x.kind==="school"?"Marked. It joins the site with the next data update.":"Approved and now on the site."):"Rejected."}</p>`;
       }catch(err){console.error(err);toast(writeErr(err))}
     };
   }catch(err){console.error(err);$("revAdd").innerHTML=`<p class="err">Couldn't load the queue.</p>`}
@@ -3037,9 +3101,9 @@ function openConsole(tab){
   if(!RT.owner){el.innerHTML=`<h1>Console</h1><p class="sub" style="margin-top:12px">This page is only for the site owner. <a href="#">Back to search</a></p>`;return}
   el.innerHTML=`<div class="dtop"><div><h1>Console</h1><div class="sub">Only you can see this page.</div></div></div>
    <div class="tiles4 t5" id="cStats"></div>
-   <nav class="ctabs" aria-label="Console sections">${[["review","Review"],["claims","Claims"],["switches","Switches"],["numbers","Numbers"]].map(([id,t])=>`<a id="ct-${id}" href="#console${id==="review"?"":"/"+id}"${id===CTAB?' aria-current="page"':""}>${t}</a>`).join("")}</nav>
+   <nav class="ctabs" aria-label="Console sections">${[["review","Review"],["claims","Claims"],["switches","Switches"],["numbers","Numbers"],["data","Data"]].map(([id,t])=>`<a id="ct-${id}" href="#console${id==="review"?"":"/"+id}"${id===CTAB?' aria-current="page"':""}>${t}</a>`).join("")}</nav>
    <div id="cBody"></div>`;
-  conStats();({review:conReview,claims:conClaims,switches:conSwitches,numbers:conNumbers}[CTAB]||conReview)();
+  conStats();({review:conReview,claims:conClaims,switches:conSwitches,numbers:conNumbers,data:conData}[CTAB]||conReview)();
 }
 async function ratingDocs(force){
   if(!CON.docs||force){const s=await RT.db.collection("ratings").get();CON.docs=s.docs.map(x=>({id:x.id,d:x.data()||{}}))}
@@ -3185,6 +3249,21 @@ async function conClaims(){
       }catch(err){console.error(err);toast(writeErr(err));b.disabled=false}};
   }catch(e){console.error(e);el.innerHTML=`<p class="err">Couldn't load claims.</p>`}
 }
+// how complete each state's listings are, from the data files (updated by every data run)
+function conData(){
+  const el=$("cBody"),rows=Object.entries(index.states).map(([f,v])=>({f,...v,p:v.schools?(v.withPrin||0)/v.schools:0,sd:v.districts?(v.withSupt||0)/v.districts:0}));
+  if(!rows.some(r=>r.withPrin!=null)){el.innerHTML=`<p class="sub">These numbers appear after the next data update.</p>`;return}
+  const tot=rows.reduce((t,r)=>({s:t.s+r.schools,p:t.p+(r.withPrin||0),d:t.d+r.districts,sd:t.sd+(r.withSupt||0),a:t.a+r.admins}),{s:0,p:0,d:0,sd:0,a:0});
+  let key=CON.dkey||"p";
+  const pct=x=>Math.round(x*100)+"%",bar=x=>`<span class="dbar"><i style="width:${Math.round(x*100)}%"></i></span>`;
+  const draw=()=>{const list=rows.slice().sort((a,b)=>key==="st"?a.st.localeCompare(b.st):key==="admins"?b.admins-a.admins:a[key]-b[key]);
+    el.innerHTML=`<p class="sub" style="margin:0 0 6px">Data as of ${esc(index.asOf)}. Schools with a principal listed: <b>${pct(tot.p/tot.s)}</b> (${tot.p.toLocaleString()} of ${tot.s.toLocaleString()}). Districts with a superintendent: <b>${pct(tot.sd/tot.d)}</b>. ${tot.a.toLocaleString()} people in all.</p>
+    <p class="fine" style="margin:0 0 14px">Lowest first, so the states that need work are at the top. Sources: state directory / websites / county lists. Accuracy reports (spot checks, held-back changes) are in the repo's out/ folder after each run.</p>
+    <div style="overflow-x:auto"><table class="dtab"><thead><tr>${[["st","State"],["p","Schools with a principal"],["sd","Districts with a superintendent"],["admins","People"]].map(([k,t])=>`<th><button type="button" class="linkbtn" data-dk="${k}"${k===key?' aria-pressed="true"':""}>${t}</button></th>`).join("")}<th>Sources</th></tr></thead>
+    <tbody>${list.map(r=>`<tr><td><a href="#${esc(r.st)}">${esc(r.name)}</a></td><td>${bar(r.p)} ${pct(r.p)} <small>${(r.withPrin||0).toLocaleString()}/${r.schools.toLocaleString()}</small></td><td>${bar(r.sd)} ${pct(r.sd)}</td><td>${r.admins.toLocaleString()}</td><td><small>${(r.bySrc||[]).map(n=>n.toLocaleString()).join(" / ")}</small></td></tr>`).join("")}</tbody></table></div>`;
+    el.querySelectorAll("[data-dk]").forEach(b=>b.onclick=()=>{key=CON.dkey=b.dataset.dk;draw()})};
+  draw();
+}
 async function conNumbers(){
   const el=$("cBody");el.innerHTML=`<p class="sub">Loading…</p>`;
   try{const docs=await ratingDocs(true),r=flatRatings(docs,CON.test);
@@ -3204,7 +3283,7 @@ function route(){
   if(h){document.querySelectorAll(".ccard.sheet").forEach(c=>c.remove());document.body.classList.remove("sheeted")}   // the phone sheet lives outside the map
   if(PAGES[h]){showView("vPage");openPage(h);window.scrollTo(0,0);return}
   if(h==="me"){showView("vMe");window.scrollTo(0,0);openMe();return}
-  const cm=h.match(/^console(?:\/(claims|switches|numbers))?$/);if(cm){showView("vConsole");window.scrollTo(0,0);openConsole(cm[1]||"review");return}
+  const cm=h.match(/^console(?:\/(claims|switches|numbers|data))?$/);if(cm){showView("vConsole");window.scrollTo(0,0);openConsole(cm[1]||"review");return}
   if(h==="for-administrators"){showView("vAdmins");document.title="For administrators · Rate My School Admin";window.scrollTo(0,0);return}
   const m=h.match(/^([dsp])\/(\d\d)\/(.+)$/);
   if(m){const v={d:"vDistrict",s:"vSchool",p:"vPerson"}[m[1]];showView(v);window.scrollTo(0,0);

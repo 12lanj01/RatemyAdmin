@@ -201,7 +201,11 @@ for st in sorted(schools):
     index["states"][fips] = {"st": st, "name": state_name.get(fips, st), "schools": len(out_s), "admins": len(kept),
                              "roles": [roles.get(i, 0) for i in range(5)],
                              "sources": sorted({k for k, v in SOURCE.items() if any(a[5] == v for a in kept)}),
-                             "supDistricts": len({a[4] for a in kept if a[2] == 4}), "districts": len(dist)}
+                             "supDistricts": len({a[4] for a in kept if a[2] == 4}), "districts": len(dist),
+                             # for the console's Data tab: how complete the state is
+                             "withPrin": len({a[3] for a in kept if a[2] == 2 and a[3] >= 0}),
+                             "withSupt": len({a[4] for a in kept if a[2] == 0 and not re.search(r"assistant|associate|deputy|area|regional", a[1] or "", re.I)}),
+                             "bySrc": [sum(1 for a in kept if a[5] == v) for v in (0, 1, 2)]}
 json.dump(index, open(OUT / "index.json", "w"), separators=(",", ":"))
 tot = sum(v["admins"] for v in index["states"].values())
 print(f"{len(index['states'])} states, {sum(v['schools'] for v in index['states'].values())} schools, {tot} administrators")

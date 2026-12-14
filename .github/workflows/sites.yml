@@ -7,7 +7,7 @@ on:
     inputs:
       dry: {description: "true = print what would be filled, save nothing", default: "true"}
       limit: {description: "Idaho only: how many pages to read (0 = all)", default: "0"}
-      states: {description: "ID, or other states for find_sites.py, e.g. GA,AZ", default: "ID"}
+      states: {description: "ID (Idaho Report Card), AZRC (Arizona Report Cards), or states for find_sites.py, e.g. GA,AZ", default: "ID"}
 concurrency: {group: crawl, cancel-in-progress: false}   # never write the database at the same time as a crawl
 permissions: {contents: write}
 jobs:
@@ -21,8 +21,11 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
       - name: find websites from district sites
-        if: ${{ inputs.states != 'ID' }}
+        if: ${{ inputs.states != 'ID' && inputs.states != 'AZRC' }}
         run: python find_sites.py --states "${{ inputs.states }}" ${{ inputs.dry == 'true' && '--dry' || '' }}
+      - name: read websites from the Arizona School Report Cards
+        if: ${{ inputs.states == 'AZRC' }}
+        run: python az_sites.py ${{ inputs.dry == 'true' && '--dry' || '' }}
       - name: read websites from the Idaho Report Card
         if: ${{ inputs.states == 'ID' }}
         run: python idaho_sites.py --districts --limit "${{ inputs.limit }}" ${{ inputs.dry == 'true' && '--dry' || '' }}
