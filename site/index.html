@@ -2051,10 +2051,9 @@ const distKey=d=>segOK(`${d.st}~${d.id}`);
 const rkey=a=>segOK(`${a.abbr}~${a.d.id}~${normS(a.name).replace(/ /g,"-")}`).slice(0,180);
 // a pseudonymous id for "this person's rating of this administrator": lets people edit their own without storing who they are
 function h53(str,seed){let h1=0xdeadbeef^seed,h2=0x41c6ce57^seed;for(let i=0;i<str.length;i++){const c=str.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677)}h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);return(4294967296*(2097151&h2)+(h1>>>0)).toString(36)}
-// Ratings are filed under a secret that only this browser keeps ("v" ids), so nobody, us included, can tell which
-// account wrote which rating. Older ratings used the sign-in id ("r" ids); they still show as yours and move to a "v"
-// id the next time you save. To change a "v" rating the page reveals p, the value behind the entry's commitment c.
-const oldRid=key=>!RT.uid?null:window.RMSA_FB?RMSA_FB.rid(RT.uid,key):"r"+h53(RT.uid+"|"+key,7)+h53(key+"|"+RT.uid,11);
+// Ratings are filed under a secret that only this browser keeps ("v" ids), and raters never sign in, so nobody, us
+// included, can tell who wrote which rating. To change a rating the page reveals p, the value behind the entry's
+// commitment c. "Forget me on this device" deletes the secret (and the rating can't be changed after that).
 const sha=s=>window.RMSA_FB?.sha?RMSA_FB.sha(s):(h53(s,1)+h53(s,2)+h53(s,3)+h53(s,4)).padEnd(64,"0").slice(0,64);
 const rndHex=n=>{const b=new Uint8Array(n);crypto.getRandomValues(b);return[...b].map(x=>x.toString(16).padStart(2,"0")).join("")};
 let RSEC=null;
@@ -2064,16 +2063,18 @@ function raterSecret(){
   if(!RSEC){RSEC=rndHex(32);try{localStorage.setItem("rma-rs",RSEC)}catch(e){}}
   return RSEC;
 }
-const ridFor=key=>!RT.uid?null:RT.v1?oldRid(key):"v"+sha(raterSecret()+"|"+key);
+const ridFor=key=>"v"+sha(raterSecret()+"|"+key);
+const goneId=key=>"v"+sha(raterSecret()+"|gone|"+key);   // a separate id, so a "has left" mark (sent with a signed-in correction) can't be matched to a rating
+const hasSecret=()=>{if(RSEC)return true;try{return/^[0-9a-f]{64}$/.test(localStorage.getItem("rma-rs")||"")}catch(e){return false}};
+function forgetMe(){RSEC=null;try{localStorage.removeItem("rma-rs");localStorage.removeItem("rma-pend");localStorage.removeItem("rma-rel")}catch(e){}}
 const proofFor=(key,n)=>sha(raterSecret()+"|"+key+"|"+n);
-const isMine=(key,id)=>!!id&&(id===ridFor(key)||id===oldRid(key));
+const isMine=(key,id)=>!!id&&hasSecret()&&id===ridFor(key);
 // the fields that let only this browser change its "v" entry again: a new commitment, and the proof for the old one
 function vSeal(key,old){const n=rndHex(8),out={n,c:sha(proofFor(key,n))};if(old&&typeof old.n==="string")out.p=proofFor(key,old.n);return out}
-// until the new access rules are published, a "v" write is refused: fall back to the old ids for the rest of the visit
-async function v2(write){
-  try{return await write(false)}
-  catch(e){if(RT.v1||e?.code!=="permission_denied")throw e;RT.v1=true;console.warn("ratings: using the older ids until the new access rules are published");return await write(true)}
-}
+// an anonymous id for messages, corrections and claims only, made the first time a visitor sends one
+async function needUid(){if(RT.uid)return RT.uid;try{if(RT.user?.ensure)RT.uid=await RT.user.ensure()}catch(e){console.error(e)}return RT.uid}
+const ym=()=>new Date().toISOString().slice(0,7);   // dates are kept to the month
+const monthName=at=>{const m=/^(\d{4})-(\d{2})/.exec(at||"");return m?new Date(+m[1],+m[2]-1,15).toLocaleDateString("en-US",{month:"long",year:"numeric"}):""};
 // signed out of Claude (or opened outside Claude): say so plainly instead of "connecting" or "Loading" forever
 const offMsg=()=>window.RMSA_FB&&RT.off?"Ratings and comments couldn't load. Check your connection and refresh.":RT.off==="signedout"?"Sign in to Claude to see and add ratings.":RT.off==="noclaude"?"Ratings and comments load when this page is opened in Claude.":"";
 function goOffline(why){RT.off=why;
@@ -2086,7 +2087,7 @@ function goOffline(why){RT.off=why;
     const [db,user]=await Promise.all([claude.use("db"),claude.use("user")]);
     if(!db)return goOffline("signedout");
     RT.db=db;
-    if(user){RT.uid=await user.id();RT.owner=!!(await user.isOwner());RT.canWrite=await user.can("data.write")}
+    if(user){RT.user=user;RT.uid=await user.id();RT.owner=!!(await user.isOwner());RT.canWrite=await user.can("data.write")}
     RT.ready=true;loadAdded();loadMine();loadOps();loadVerified();if(!$("vConsole").hidden||!$("vMe").hidden)route();if(RT.owner){$("navReview").hidden=false;document.body.classList.add("owner");try{const u=await RT.db.collection("suggestions").get();let n=0;for(const x of u.docs){const it=await RT.db.collection(`suggestions/${x.id}/items`).where("status","==","pending").get();n+=it.size}REVN.add=n;
       const h=await RT.db.collection("held").get();let m=0;for(const x of h.docs){const it=await RT.db.collection(`held/${x.id}/items`).where("status","==","pending").get();m+=it.size}
       try{m+=(await RT.db.collection("pending").where("status","==","pending").get()).size}catch(e){}REVN.held=m;revCount()}catch(e){}}
@@ -2112,11 +2113,11 @@ function entries(key,withHidden){
     if(!v||typeof v!=="object"||v.del===true)return null;const o=num(v.o,1,5);if(!o)return null;
     return{id,o,d:Array.isArray(v.d)?DIMS.map((_,i)=>num(v.d[i],1,5)):DIMS.map(()=>0),ag:v.ag===true?true:v.ag===false?false:null,
       rel:num(v.rel,0,REL.length-1),tags:Array.isArray(v.tags)?[...new Set(v.tags.filter(t=>Number.isInteger(t)&&t>=0&&t<TAGS.length))].slice(0,3):[],
-      len:Number.isInteger(v.len)&&v.len>=0&&v.len<LEN.length?v.len:null,tx:typeof v.tx==="string"?v.tx.slice(0,500):"",yr:YEARS.includes(v.yr)?v.yr:"",at:typeof v.at==="string"?v.at.slice(0,10):"",hid:v.hid===true,
+      tx:typeof v.tx==="string"?v.tx.slice(0,500):"",yr:YEARS.includes(v.yr)?v.yr:"",at:typeof v.at==="string"?v.at.slice(0,7):"",hid:v.hid===true,
       rp:doc.rp&&typeof doc.rp[id]==="object"&&doc.rp[id]?Object.keys(doc.rp[id]).length:0,ok:v.ok===true,pend:v.pend===true};
   }).filter(v=>v&&(withHidden||(!v.hid&&!(v.rp>=3&&!v.ok))));   // three reports hide a comment until the owner looks
 }
-function myEntry(a){const key=rkey(a);if(!RT.uid)return null;const all=entries(key,true);return all.find(v=>v.id===ridFor(key))||all.find(v=>v.id===oldRid(key))||null}
+function myEntry(a){const key=rkey(a);if(!hasSecret())return null;return entries(key,true).find(v=>v.id===ridFor(key))||null}
 function stats(list){
   const n=list.length,avg=x=>x.length?x.reduce((p,q)=>p+q,0)/x.length:null;
   const ags=list.filter(v=>v.ag!==null),tc=new Map();
@@ -2140,7 +2141,7 @@ function refreshRatings(){
 }
 function needDb(){
   if(!RT.ready){toast(offMsg()||"Ratings are still connecting. Try again in a moment.");return false}
-  if(!RT.uid){toast(window.RMSA_FB?"Couldn't connect. Refresh the page and try again.":"Sign in to Claude to rate.");return false}
+  if(!RT.uid&&!window.RMSA_FB){toast("Sign in to Claude to rate.");return false}
   if(RT.canWrite===false){toast("You can read ratings here but not add them. Ask the owner for Contributor access.");return false}
   return true;
 }
@@ -2176,8 +2177,6 @@ function moderate(tx,a){
   out.act=out.why.some(w=>w[0]==="fix")?"fix":out.why.length?"hold":"ok";
   return out;
 }
-const LEN=["Less than a year","1–2 years","3–5 years","More than 5 years"];
-function lenQuestion(rel){return rel===0||rel===1||rel===4?"How long have you worked with them?":"How long have you known them?"}
 function thisYear(){const t=new Date(),y=t.getFullYear()-(t.getMonth()<7?1:0),yr=`${y}-${String(y+1).slice(2)}`;return YEARS.includes(yr)?yr:YEARS[0]}
 async function openRate(a,pre){
   if(!a)return;
@@ -2187,7 +2186,7 @@ async function openRate(a,pre){
   let cur=myEntry(a);
   if(!cur&&RT.dk!==distKey(a.d)){try{const sn=await RT.db.collection("ratings").doc(key).get();if(sn.exists){RT.docs.set(key,sn.data());cur=myEntry(a)}}catch(e){}}
   let lastRel=-1;try{lastRel=+(localStorage.getItem("rma-rel")??-1)}catch(e){}
-  const v=cur||{o:pre||0,d:[0,0,0,0,0],rel:Number.isInteger(lastRel)&&lastRel>=0&&lastRel<REL.length?lastRel:-1,len:null,tx:"",yr:thisYear()};
+  const v=cur||{o:pre||0,d:[0,0,0,0,0],rel:Number.isInteger(lastRel)&&lastRel>=0&&lastRel<REL.length?lastRel:-1,tx:"",yr:thisYear()};
   const where=a.school?a.school.name:a.d.name;
   dlg.innerHTML=`<form method="dialog" novalidate>
   <div class="shd"><div><h2 id="rateTitle">${cur?"Edit your rating of":"Rate"} ${esc(a.name)}</h2><div class="sub">${esc(a.title||ROLES[a.role])} · ${esc(where)}, ${esc(a.abbr)}</div></div><button type="button" class="btn sm" data-x aria-label="Close">Close</button></div>
@@ -2198,20 +2197,20 @@ async function openRate(a,pre){
     <fieldset class="q"><legend>By area <span style="font-weight:400;color:var(--mute)">(optional)</span></legend>
       ${DIMS.map(([t,h],i)=>`<div class="dimrow"><b>${esc(t)}</b><small>${esc(h)}</small>${starInputs("d"+i,v.d[i],t,true)}</div>`).join("")}
     </fieldset>
-    <fieldset class="q"><legend id="lenq">${esc(lenQuestion(v.rel))}</legend><div class="chips">${LEN.map((t,i)=>`<label><input type="radio" name="len" value="${i}"${v.len===i?" checked":""}><span>${esc(t)}</span></label>`).join("")}</div></fieldset>
     <div class="q"><label class="lab" for="cm">Anything else? <span style="font-weight:400;color:var(--mute)">(optional)</span></label>
-      <div class="hint">Your own experience with their work. Leave out names of others, private matters and accusations. <a href="#guidelines" target="_blank">Guidelines</a></div>${cur?.pend?`<div class="hint" style="color:var(--blue)">Your last comment is waiting for review. Edit it below and save to send the new version instead.</div>`:""}
+      <div class="hint">Your own experience with their work. Leave out names of others, private matters and accusations, and details only you would know. <a href="#guidelines" target="_blank">Guidelines</a></div>${cur?.pend?`<div class="hint" style="color:var(--blue)">Your last comment is waiting for review. Edit it below and save to send the new version instead.</div>`:""}
       <textarea class="cm" id="cm" maxlength="500">${esc(v.tx)}</textarea><div class="count" id="cmn">${v.tx.length}/500</div></div>
     <div class="q"><label class="lab" for="yr">School year</label><select class="yr" id="yr">${YEARS.map(y=>`<option${y===(v.yr||thisYear())?" selected":""}>${y}</option>`).join("")}</select></div>
-    <label class="q" style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" id="att"${cur?" checked":""}><span>I'm 18 or older, and this rating is based on my own firsthand experience with their work.</span></label>
-    <p class="fine">Ratings are anonymous to other visitors and are the opinions of the people who post them. One rating per person; you can edit or delete yours.</p>
+    <label class="q" style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" id="att" style="width:auto;flex:none;margin-top:4px"${cur?" checked":""}><span>I'm 18 or older, and this rating is based on my own firsthand experience with their work.</span></label>
+    <label class="q" style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" id="fgt" style="width:auto;flex:none;margin-top:4px"><span>Forget this rating on this device after I post it. <span style="color:var(--mute)">Nothing on this device will link you to it, and you won't be able to edit or delete it later.</span></span></label>
+    <p class="fine">Ratings are anonymous: you don't sign in, and we can't tell who wrote one. For the most privacy, use your own phone on cellular data, not a school device or school Wi-Fi. <a href="#privacy" target="_blank">How it works</a></p>
+    <p class="fine">Ratings are the opinions of the people who post them. One rating per person; you can edit or delete yours from this browser.</p>
   </div>
   <div class="sfoot"><div>${cur?`<button type="button" class="btn sm" data-del>Delete my rating</button>`:""}<span class="err" id="rerr" role="alert"></span></div><button type="submit" class="btn pri">${cur?"Save changes":"Post rating"}</button></div></form>`;
   const form=dlg.querySelector("form");
   const syncStars=()=>form.querySelectorAll(".stars").forEach(g=>{const c=g.querySelector("input:checked");const k=c?+c.value:0;g.querySelectorAll("label").forEach((l,i)=>l.classList.toggle("on",i<k))});
   if(!OPS.comments){const w=$("cm").closest(".q");if(w)w.hidden=true}
   form.addEventListener("change",e=>{
-    if(e.target.name==="rel")$("lenq").textContent=lenQuestion(+e.target.value);
     syncStars();
   });
   // tapping the star that's already chosen clears that area
@@ -2233,12 +2232,12 @@ async function openRate(a,pre){
     const tx=$("cm").value.trim().slice(0,500),mod=moderate(tx,a);
     if(mod.act==="fix"){$("rerr").textContent=`Please remove ${mod.why.filter(w=>w[0]==="fix").map(w=>w[1]).join(" and ")} from your comment.`;$("cm").focus();return}
     const held=mod.act==="hold"&&tx!==(cur?.tx||"");
-    const entry={o,d:DIMS.map((_,i)=>val("d"+i)||0),rel,len:val("len"),tx:held?"":tx,pend:held,yr:$("yr").value,at:new Date().toISOString().slice(0,10)};
+    const entry={o,d:DIMS.map((_,i)=>val("d"+i)||0),rel,tx:held?"":tx,pend:held,yr:$("yr").value,at:ym()};
     const btn=form.querySelector("[type=submit]");btn.disabled=true;$("rerr").textContent="";
-    try{await saveRating(a,entry);
+    try{await saveRating(a,entry);if(!cur)logDay(a);
       if(held)await holdComment(a,tx,mod,o);
       const why=held?mod.why.map(w=>w[1]):[],list=why.length>1?why.slice(0,-1).join(", ")+" or "+why[why.length-1]:why[0];
-      dlg.close();toast(held&&why.length===1&&why[0]===HOLDALL?"Your stars are posted. For now, every comment gets a quick review before it appears.":held?`Your stars are posted. Your comment will appear after a quick review, because it may include ${list.replace(", "+HOLDALL,"").replace(" or "+HOLDALL,"")}.`:a.pend?"Saved. Only you can see them and your rating until we approve the addition.":cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d)}
+      dlg.close();toast(held&&why.length===1&&why[0]===HOLDALL?"Your stars are posted. For now, every comment gets a quick review before it appears.":held?`Your stars are posted. Your comment will appear after a quick review, because it may include ${list.replace(", "+HOLDALL,"").replace(" or "+HOLDALL,"")}.`:a.pend?"Saved. Only you can see them and your rating until we approve the addition.":cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d);if($("fgt")?.checked)forgetMe()}
     catch(err){console.error(err);$("rerr").textContent=writeErr(err)}
     finally{btn.disabled=false}
   };
@@ -2246,8 +2245,6 @@ async function openRate(a,pre){
   if(cur?.pend&&!cur.tx)(async()=>{try{   // bring back their held comment so they can fix it
     let last=null;const pid=pendIds()[key];
     if(pid){const sn=await RT.db.doc(`pending/${pid}`).get();if(sn.exists&&sn.data().status==="pending")last=sn.data()}
-    if(!last){const sn=await RT.db.collection(`held/${RT.uid}/items`).where("key","==",key).get();   // held before the change
-      last=sn.docs.map(x=>x.data()).filter(x=>x.status==="pending").sort((p,q)=>String(q.at).localeCompare(String(p.at)))[0]}
     if(last&&typeof last.tx==="string"&&!$("cm").value){$("cm").value=last.tx.slice(0,500);$("cmn").textContent=$("cm").value.length+"/500"}}catch(e){}})();
 }
 function writeErr(e){
@@ -2259,28 +2256,24 @@ async function saveRating(a,entry){
   const key=rkey(a),ref=RT.db.collection("ratings").doc(key);
   const meta={dk:distKey(a.d),name:a.name,title:a.title||ROLES[a.role],st:a.abbr,where:a.school?a.school.name:a.d.name};
   const snap=await ref.get(),doc=snap.exists?snap.data():null,r=doc&&typeof doc.r==="object"&&doc.r?doc.r:{};
-  await v2(async v1=>{
-    const rid=ridFor(key);
-    if(v1){if(doc)await ref.update({...meta,r:{[rid]:entry}});else await ref.set({...meta,r:{[rid]:entry}});return}
-    const e={...entry,...vSeal(key,r[rid]),del:r[rid]?.del?null:undefined};if(e.del===undefined)delete e.del;
-    if(doc)await ref.update({...meta,w:rid,r:{[rid]:e}});else await ref.set({...meta,w:rid,r:{[rid]:e}});
-    const old=oldRid(key);if(r[old])await ref.update({r:{[old]:null}});   // move a rating saved the old way
-  });
+  const rid=ridFor(key);
+  const e={...entry,...vSeal(key,r[rid]),del:r[rid]?.del?null:undefined};if(e.del===undefined)delete e.del;
+  if(doc)await ref.update({...meta,w:rid,r:{[rid]:e}});else await ref.set({...meta,w:rid,r:{[rid]:e}});
 }
 async function withdrawRating(key){
   const ref=RT.db.collection("ratings").doc(key),snap=await ref.get(),r=snap.exists&&snap.data().r||{};
-  const old=oldRid(key);if(r[old])await ref.update({r:{[old]:null}});
-  const rid="v"+sha(raterSecret()+"|"+key);
+  const rid=ridFor(key);
   if(r[rid]&&!r[rid].del)await ref.update({w:rid,r:{[rid]:{...vSeal(key,r[rid]),del:true,tx:""}}});
 }
+// one short-lived "someone rated this person today" note, for spotting bursts of fake ratings. It holds no rating id,
+// only the administrator and the UTC day; the Daily moderator deletes it after checking, and it expires in 7 days.
+function logDay(a){try{const n=new Date(),d=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate()));
+  RT.db.doc(`daylog/${rndHex(12)}`).set({key:rkey(a),day:d,exp:new Date(d.getTime()+7*864e5)}).catch(()=>{})}catch(e){}}
 // a comment held for review goes under a random id that only this browser remembers, not under the visitor's id
 const pendIds=()=>{try{const m=JSON.parse(localStorage.getItem("rma-pend")||"{}");return m&&typeof m==="object"?m:{}}catch(e){return{}}};
 async function holdComment(a,tx,mod,o){
-  const key=rkey(a),item={key,rid:ridFor(key),tx,why:mod.why.map(w=>w[1]),name:a.name,where:a.school?a.school.name:a.d.name,st:a.abbr,o,status:"pending",at:new Date().toISOString().slice(0,10)};
-  if(!RT.v1)try{const id=rndHex(12);await RT.db.doc(`pending/${id}`).set(item);try{const m=pendIds();m[key]=id;localStorage.setItem("rma-pend",JSON.stringify(m))}catch(e){}return}
-    catch(e){if(e?.code!=="permission_denied")throw e}
-  const id="c"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);   // the older way, until the new rules are published
-  await RT.db.doc(`held/${RT.uid}`).set({at:item.at});await RT.db.doc(`held/${RT.uid}/items/${id}`).set(item);
+  const key=rkey(a),item={key,rid:ridFor(key),tx,why:mod.why.map(w=>w[1]),name:a.name,where:a.school?a.school.name:a.d.name,st:a.abbr,o,status:"pending",at:ym()};
+  const id=rndHex(12);await RT.db.doc(`pending/${id}`).set(item);try{const m=pendIds();m[key]=id;localStorage.setItem("rma-pend",JSON.stringify(m))}catch(e){}
 }
 function openProfile(a,rel){RT.prof={a,rel:rel??-1};renderProfile(a,RT.prof.rel);if(!$("profDlg").open){$("profDlg").showModal();$("profDlg").scrollTop=0}}
 function profileBody(a,rel){
@@ -2295,7 +2288,7 @@ function profileBody(a,rel){
 </div>
    ${st.dims.some(x=>x.avg)?`<div class="sh3">By area</div>`:""}
    <div class="bars"${st.dims.some(x=>x.avg)?"":" hidden"}>${st.dims.map((x,i)=>`<div class="bar"><span>${esc(DIMS[i][0])}</span><i title="${x.n} rating${x.n===1?"":"s"}"><em style="width:${x.avg?x.avg/5*100:0}%"></em></i><b>${x.avg?x.avg.toFixed(1):"–"}</b></div>`).join("")}</div>
-   ${shown.length?`<div class="sh3">Comments</div>${shown.map(v=>`<div class="rev${v.hid?" hid":""}"><div class="meta"><span>${"★".repeat(v.o)}<span style="opacity:.3">${"★".repeat(5-v.o)}</span></span><span>${esc(REL[v.rel])}${v.len!=null?` · ${esc(LEN[v.len].toLowerCase())}`:""}</span>${v.yr?`<span>· ${esc(v.yr)}</span>`:""}${v.at?`<span>· posted ${esc(v.at)}</span>`:""}${v.hid?"<span>· hidden</span>":""}${RT.owner&&v.rp?`<span>· reported ${v.rp}×</span>`:""}</div>${v.tx?`<p>${esc(v.tx)}</p>${replyHtml(a,v.id)}`:""}
+   ${shown.length?`<div class="sh3">Comments</div>${shown.map(v=>`<div class="rev${v.hid?" hid":""}"><div class="meta"><span>${"★".repeat(v.o)}<span style="opacity:.3">${"★".repeat(5-v.o)}</span></span><span>${esc(REL[v.rel])}</span>${v.yr?`<span>· ${esc(v.yr)}</span>`:""}${v.at?`<span>· posted ${esc(monthName(v.at))}</span>`:""}${v.hid?"<span>· hidden</span>":""}${RT.owner&&v.rp?`<span>· reported ${v.rp}×</span>`:""}</div>${v.tx?`<p>${esc(v.tx)}</p>${replyHtml(a,v.id)}`:""}
      ${isMine(key,v.id)?`<span class="fine">Your rating</span>`:RT.owner?`<button class="tiny" data-hide="${esc(v.id)}" data-h="${v.hid?0:1}">${v.hid?"Show again":"Hide"}</button>`:`<button class="tiny" data-report="${esc(v.id)}">Report</button>`}</div>`).join("")}`:""}`}`;
 }
 const RPR=["Personal information","Accusation or rumor","Harassment or hate","Not a real experience","Spam or off-topic","Something else"];
@@ -2310,7 +2303,7 @@ function bindProfile(root,a,onRel){
     b.replaceWith(box);
     box.querySelector("[data-c]").onclick=()=>box.replaceWith(b);
     box.querySelectorAll("[data-r]").forEach(x=>x.onclick=async()=>{
-      try{await v2(v1=>{const me=ridFor(key);return RT.db.collection("ratings").doc(key).update({...(v1?{}:{w:me}),rp:{[b.dataset.report]:{[me]:+x.dataset.r}}})});
+      try{const me=ridFor(key);await RT.db.collection("ratings").doc(key).update({w:me,rp:{[b.dataset.report]:{[me]:+x.dataset.r}}});
         box.replaceWith(Object.assign(document.createElement("span"),{className:"fine",textContent:"Thanks. We'll review it."}))}catch(e){toast(writeErr(e))}});
   });
   root.querySelectorAll("[data-hide]").forEach(b=>b.onclick=async()=>{
@@ -2385,12 +2378,13 @@ function openFix(a){
     btn.disabled=true;
     try{
       const id="a"+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+      if(!(await needUid()))throw new Error("no id");
       await RT.db.doc(`suggestions/${RT.uid}`).set({at});
       await RT.db.doc(`suggestions/${RT.uid}/items/${id}`).set(item);
       if(k==="left"){   // count distinct people who say this person left; three or more shows a quiet "may have moved on"
         const key=rkey(a),ref=RT.db.collection("ratings").doc(key),rid=ridFor(key),meta={dk:distKey(d),name:a.name,title:a.title||ROLES[a.role],st:a.abbr,where:s?s.name:d.name};
         const sn=await ref.get();
-        await v2(v1=>{const me=ridFor(key),w=v1?{}:{w:me};return sn.exists?(sn.data().gone||{})[me]?null:ref.update({...w,gone:{[me]:true}}):ref.set({...meta,...w,r:{},gone:{[me]:true}})})}
+        {const me=goneId(key),w={w:me};await(sn.exists?(sn.data().gone||{})[me]?null:ref.update({...w,gone:{[me]:true}}):ref.set({...meta,...w,r:{},gone:{[me]:true}}))}}
       dlg.close();toast("Thanks. We'll check it.");
     }catch(err){console.error(err);$("fxErr").textContent=writeErr(err);btn.disabled=false}
   };
@@ -2408,7 +2402,7 @@ function openFixPlace(s,d){
     if(v.length<4){$("fpErr").textContent="Add a few words so we can fix it.";return}
     const at=new Date().toISOString(),id="a"+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
     const item={kind:"note",name:place,role:-1,title:s?"School":"District",note:v,fips:d.fips,lid:d.id,nces:s?s.id:"",st:info(d.fips).st,where:place,dname:d.name,replaces:"",replacesName:"",how:-1,url:"",status:"pending",at,label:"School or district details"};
-    try{await RT.db.doc(`suggestions/${RT.uid}`).set({at});await RT.db.doc(`suggestions/${RT.uid}/items/${id}`).set(item);dlg.close();toast("Thanks. We'll check it.")}
+    try{if(!(await needUid()))throw new Error("no id");await RT.db.doc(`suggestions/${RT.uid}`).set({at});await RT.db.doc(`suggestions/${RT.uid}/items/${id}`).set(item);dlg.close();toast("Thanks. We'll check it.")}
     catch(err){$("fpErr").textContent=writeErr(err)}};
   dlg.showModal();$("fpIn").focus();
 }
@@ -2464,6 +2458,7 @@ function openAdd(ctx){
     const btn=form.querySelector("[type=submit]");btn.disabled=true;$("adErr").textContent="";
     try{
       const id="a"+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+      if(!(await needUid()))throw new Error("no id");
       await RT.db.doc(`suggestions/${RT.uid}`).set({at:item.at});
       await RT.db.doc(`suggestions/${RT.uid}/items/${id}`).set(item);
       dlg.close();
@@ -2516,7 +2511,7 @@ function openAddSchool(name=""){
     const at=new Date().toISOString(),id="a"+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
     const item={kind:"school",name:nm.slice(0,120),title:"School",role:-1,note:[`${city}, ${info(fips).st}`,dist?"":$("nsDist").value.trim(),$("nsNote").value.trim()].filter(Boolean).join(" · ").slice(0,300),
       url:web.slice(0,300),fips,lid:dist?dist.id:"",nces:"",st:info(fips).st,where:nm.slice(0,120),dname:dist?dist.name:($("nsDist").value.trim().slice(0,120)||"(no district given)"),replaces:"",replacesName:"",how:-1,status:"pending",at,label:"Missing school"};
-    try{await RT.db.doc(`suggestions/${RT.uid}`).set({at});await RT.db.doc(`suggestions/${RT.uid}/items/${id}`).set(item);dlg.close();toast("Thanks. We'll check it and add the school.")}
+    try{if(!(await needUid()))throw new Error("no id");await RT.db.doc(`suggestions/${RT.uid}`).set({at});await RT.db.doc(`suggestions/${RT.uid}/items/${id}`).set(item);dlg.close();toast("Thanks. We'll check it and add the school.")}
     catch(err){$("nsErr").textContent=writeErr(err)}};
   dlg.showModal();$(name?"nsDist":"nsName").focus();
 }
@@ -2878,16 +2873,25 @@ terms:{t:"Terms of Use",h:`<h1>Terms of Use</h1><p class="eff">Effective ${EFF2}
 privacy:{t:"Privacy Policy",h:`<h1>Privacy Policy</h1><p class="eff">Effective ${EFF2}</p>
 <p>This policy explains what information ${CO} ("we") collects through Rate My School Admin, how we use it and the choices you have. The short version: you don't need an account to rate, and we've set things up so that we can't tell who wrote a rating, even if someone demands it.</p>
 <h2>How ratings stay anonymous</h2>
-<ul><li><b>No account needed.</b> When you first visit, your browser gets a random visitor number. It isn't tied to your name or email.</li>
-<li><b>Ratings aren't filed under you.</b> Each rating is filed under a code made from a secret that's created and kept only in your browser. We never receive that secret, so neither we nor anyone who gets our records can tell which visitor wrote which rating.</li>
+<ul><li><b>No account, no sign-in.</b> You rate without signing in, and ratings are sent over a connection that carries no account at all.</li>
+<li><b>Ratings aren't filed under you.</b> Each rating is filed under a code made from a secret that's created and kept only in your browser. We never receive that secret, so neither we nor anyone who gets our records can tell who wrote which rating.</li>
 <li><b>Comments held for review aren't filed under you either.</b> They're stored under a random number that only your browser remembers, so you can come back and edit.</li>
-<li><b>The trade-off:</b> if you clear your browser's data or switch devices, you can't edit or delete ratings you left before. They stay up, still anonymous.</li></ul>
+<li><b>Little detail, on purpose.</b> A rating shows how you know the person (for example, "Teacher or staff"), the school year and the month it was posted. We don't ask how long you've known them, and ratings keep dates to the month, never the day or time.</li>
+<li><b>One short-lived note for spotting fake ratings.</b> When a new rating is posted, we also save a separate note that someone rated that administrator on that day, with no link to the rating itself. Our moderator uses these notes to spot floods of fake ratings, then deletes them. None is kept longer than 7 days.</li>
+<li><b>Nothing from other companies.</b> The site's fonts and map code are served from our own host, so no font, analytics or advertising company sees your visit.</li>
+<li><b>The trade-off:</b> if you clear your browser's data, switch devices, or choose "forget this rating on this device," you can't edit or delete ratings you left before. They stay up, still anonymous. <button type="button" class="btn sm" id="forgetBtn">Forget me on this device</button></li></ul>
+<h2>What we can't control</h2>
+<p>We keep nothing that identifies a rater. Some things are outside our hands, and you should know about them:</p>
+<ul><li><b>Your network and device.</b> A school or work network, or a school-issued device, can record which sites you visit. For the most privacy, use your own phone or computer on your own connection, such as cellular data. Your browser history also shows sites you've visited.</li>
+<li><b>Our hosting provider's own systems.</b> Google, which runs our hosting and database, handles your IP address to deliver the site and keeps its own security records that we can't see or turn off.</li>
+<li><b>Your words.</b> A comment with details only you would know can give you away. Write about what many people saw.</li>
+<li><b>Messages you send us.</b> If you contact us or suggest a correction, we see whatever you include, such as your email. We keep those apart from ratings and never try to connect them.</li></ul>
 <h2>Information you give us</h2>
-<ul><li>Ratings and comments, including how you know the person and roughly how long. These are public but never shown with a name.</li>
-<li>Corrections, additions, reports and messages you send us, including any name or email you choose to include.</li>
+<ul><li>Ratings and comments, including how you know the person and the school year. These are public but never shown with a name.</li>
+<li>Corrections, additions and messages you send us, including any name or email you choose to include. To send one, your browser gets a random visitor number, used only so you can see what you've sent. Reports on comments don't need one.</li>
 <li>If you're an administrator who claims a profile: your work email, used once to send a verification code, and your sign-in if you choose to sign in.</li></ul>
 <h2>Information collected automatically</h2>
-<p>Our hosting provider, Google Firebase, processes technical information such as your IP address and browser type to deliver pages and protect the Service from attacks. We don't turn on request logging, we don't keep records of visitors' IP addresses, and we never connect IP addresses to ratings. Your browser stores the visitor number, the rating secret and simple preferences. We don't use advertising cookies or trackers.</p>
+<p>Our hosting provider, Google Firebase, processes technical information such as your IP address and browser type to deliver pages and protect the Service from attacks. We don't turn on request logging, we don't keep records of visitors' IP addresses, and we never connect IP addresses to ratings. Your browser stores the rating secret, the visitor number if you've sent us something, and simple preferences. We don't use analytics, advertising cookies or trackers.</p>
 <h2>Information about administrators</h2>
 <p>We collect the names, titles and workplaces of school administrators from public sources, such as state and county education directories and school websites, and list them only in their professional roles. Administrators can ask us to correct their information through "Suggest a correction" or by <a href="#contact">contacting us</a>.</p>
 <h2>How we use information</h2>
@@ -2910,7 +2914,8 @@ privacy:{t:"Privacy Policy",h:`<h1>Privacy Policy</h1><p class="eff">Effective $
 legal:{t:"Legal requests",h:`<h1>Legal requests and transparency</h1><p class="eff">Effective ${EFF2}</p>
 <p>People sometimes ask us to identify who wrote a rating, or to remove one. This page explains what we do, so raters and administrators both know what to expect.</p>
 <h2>What we can and can't hand over</h2>
-<p>We built the site so that we can't tell who wrote a rating. Ratings are filed under a code made from a secret that lives only in the rater's browser. No account, name or email is needed to rate. We don't keep logs of visitors' IP addresses. So even under a court order, we have nothing that identifies a rater.</p>
+<p>We built the site so that we can't tell who wrote a rating. Ratings are filed under a code made from a secret that lives only in the rater's browser. No account, name or email is needed to rate, and raters don't sign in. Ratings keep dates to the month, and the separate day notes used to catch fake ratings are deleted within 7 days and never name the rating. We don't keep logs of visitors' IP addresses. So even under a court order, we have nothing that identifies a rater.</p>
+<p>We can't speak for records others keep, such as a rater's school or internet provider, or our hosting provider's own security systems. See <a href="#privacy">What we can't control</a>.</p>
 <p>What we do hold: the ratings and comments themselves, which are public anyway; messages, corrections and suggestions people send us, with any contact details they chose to include; and, for administrators who claim a profile, the work email used to verify them.</p>
 <h2>Requests to identify someone</h2>
 <ul><li>We respond only to a subpoena, court order or other binding legal process. Letters, emails and demands from a school, district or lawyer aren't enough.</li>
@@ -2937,11 +2942,12 @@ contact:{t:"Contact us",h:`<h1>Contact us</h1>
 };
 function openPage(k){
   const pg=PAGES[k];$("pageBody").innerHTML=pg.h;syncDonate();document.title=`${pg.t} · Rate My School Admin`;
+  const fb=$("forgetBtn");if(fb)fb.onclick=()=>{if(!hasSecret()){toast("Nothing to forget: this device holds no rating secret.");return}forgetMe();refreshRatings();toast("Done. This device no longer links to any rating.")};
   const f=$("contactForm");if(f)f.onsubmit=async e=>{e.preventDefault();
     const name=$("ctName").value.trim(),email=$("ctEmail").value.trim(),msg=$("ctMsg").value.trim(),topic=$("ctTopic").value;
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){$("ctErr").textContent="Add an email address so we can reply.";return}
     if(msg.length<5){$("ctErr").textContent="Add a short message.";return}
-    if(!RT.ready||!RT.uid){$("ctErr").textContent=window.RMSA_FB?"Couldn't connect. Refresh the page and try again.":window.claude?.use?"Sign in to Claude to send this.":"This form works when the page is opened in Claude.";return}
+    if(!RT.ready||!(await needUid())){$("ctErr").textContent=window.RMSA_FB?"Couldn't connect. Refresh the page and try again.":window.claude?.use?"Sign in to Claude to send this.":"This form works when the page is opened in Claude.";return}
     $("ctErr").textContent="";const b=f.querySelector("button");b.disabled=true;
     try{const at=new Date().toISOString(),id="m"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
       await RT.db.doc(`contact/${RT.uid}`).set({at});
@@ -3052,7 +3058,7 @@ function domainCheck(email,web){
 async function openClaim(a){
   if(!needDb())return;
   const k=rkey(a),dlg=$("claimDlg");let mine=null;
-  try{const s=await RT.db.doc(`claims/${RT.uid}`).get();if(s.exists){const x=s.data();if(x&&x.kind==="claim"&&x.key===k&&x.status==="pending")mine=x}}catch(e){}
+  try{if(!RT.uid)throw 0;const s=await RT.db.doc(`claims/${RT.uid}`).get();if(s.exists){const x=s.data();if(x&&x.kind==="claim"&&x.key===k&&x.status==="pending")mine=x}}catch(e){}
   const where=a.school?a.school.name:a.d.name,web=a.d.web||"";
   const steps=n=>`<div class="csteps" aria-label="Step ${n} of 3">${["Your work email","Enter the code","Your profile is yours"].map((t,i)=>`<span class="${i<n?"on":""}"><i></i>${i+1} · ${t}</span>`).join("")}</div>`;
   const head=`<div class="shd"><div><h2 id="claimTitle">Claim this profile</h2><div class="sub">${esc(a.name)} · ${esc(a.title||ROLES[a.role])} · ${esc(where)}</div></div><button type="button" class="btn sm" data-x aria-label="Close">Close</button></div>`;
@@ -3074,7 +3080,7 @@ async function openClaim(a){
       if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){$("ccErr").textContent="Add your work email address.";em.focus();return}
       if(!$("ccMe").checked){$("ccErr").textContent="Tick the box to confirm this is you.";return}
       const b=e.target.querySelector("[type=submit]");b.disabled=true;$("ccErr").textContent="";
-      try{await RT.db.doc(`claims/${RT.uid}`).set({kind:"claim",key:k,name:a.name,title:a.title||ROLES[a.role],role:+$("ccRole").value,fips:a.d.fips,where,st:a.abbr,web:hostOf(web),email:email.slice(0,120),
+      try{if(!(await needUid()))throw new Error("no id");await RT.db.doc(`claims/${RT.uid}`).set({kind:"claim",key:k,name:a.name,title:a.title||ROLES[a.role],role:+$("ccRole").value,fips:a.d.fips,where,st:a.abbr,web:hostOf(web),email:email.slice(0,120),
           dm:domainCheck(email,web)||"",at:new Date().toISOString(),status:"pending",entered:""});
         openClaim(a)}catch(err){console.error(err);$("ccErr").textContent=writeErr(err);b.disabled=false}};
   }else{
@@ -3110,7 +3116,7 @@ async function openMe(){
 function renderMe(){
   if(!ME||$("vMe").hidden)return;
   const a=ME.a,k=rkey(a),pc=PROFC.get(k)||{p:null,replies:{}},p=pc.p||{},reps=pc.replies||{};
-  const all=entries(k).filter(v=>!v.hid),st=stats(all),month=today().slice(0,8)+"01";
+  const all=entries(k).filter(v=>!v.hid),st=stats(all),month=today().slice(0,7);
   const said=all.filter(v=>v.tx&&!v.pend).sort((x,y)=>(y.at||"").localeCompare(x.at||""));
   const waiting=said.filter(v=>!reps[v.id]),answered=said.filter(v=>reps[v.id]);
   const staff=all.length?Math.round(all.filter(v=>v.rel===0||v.rel===1).length/all.length*100):0;
@@ -3181,10 +3187,10 @@ function flatRatings(docs,withTest){
 async function conStats(){
   const el=$("cStats");if(!el)return;
   try{const [docs,cl]=await Promise.all([ratingDocs(),RT.db.collection("claims").get()]);
-    const r=flatRatings(docs,false),t=today(),wk=new Date(Date.now()-6*864e5).toISOString().slice(0,10);
+    const r=flatRatings(docs,false),t=ym(),pd=new Date();pd.setDate(1);pd.setMonth(pd.getMonth()-1);const lm=pd.toISOString().slice(0,7);   // dates are kept to the month
     const claims=cl.docs.map(x=>x.data()).filter(x=>x&&x.kind==="claim"&&x.status==="pending").length;
     const off=Object.keys(OPS.states).length,waiting=REVN.held+REVN.rep+REVN.msg+REVN.add;
-    el.innerHTML=[[r.filter(x=>x.at===t).length,"Ratings today"],[r.filter(x=>x.at>=wk).length,"This week"],[waiting,"Waiting for review",waiting>0],[claims,"Claims to check",claims>0],[off,off===1?"State paused or hidden":"States paused or hidden",off>0]]
+    el.innerHTML=[[r.filter(x=>x.at.slice(0,7)===t).length,"Ratings this month"],[r.filter(x=>x.at.slice(0,7)===lm).length,"Last month"],[waiting,"Waiting for review",waiting>0],[claims,"Claims to check",claims>0],[off,off===1?"State paused or hidden":"States paused or hidden",off>0]]
       .map(([n,l,hot])=>`<div class="tile4${hot?" hot":""}"><b>${n}</b><span>${l}</span></div>`).join("");
     const ct=$("ct-claims");if(ct)ct.textContent=`Claims${claims?` (${claims})`:""}`;
   }catch(e){console.error(e);el.innerHTML=""}
@@ -3407,11 +3413,11 @@ async function conHand(){
 async function conNumbers(){
   const el=$("cBody");el.innerHTML=`<p class="sub">Loading…</p>`;
   try{const docs=await ratingDocs(true),r=flatRatings(docs,CON.test);
-    const days=[...Array(14)].map((_,i)=>new Date(Date.now()-(13-i)*864e5).toISOString().slice(0,10)),cnt=days.map(d=>r.filter(x=>x.at===d).length),mx=Math.max(1,...cnt);
+    const days=[...Array(6)].map((_,i)=>{const d=new Date();d.setDate(1);d.setMonth(d.getMonth()-(5-i));return d.toISOString().slice(0,7)}),cnt=days.map(d=>r.filter(x=>x.at.slice(0,7)===d).length),mx=Math.max(1,...cnt);
     const by={};r.forEach(x=>{if(x.st)by[x.st]=(by[x.st]||0)+1});const top=Object.entries(by).sort((a,b)=>b[1]-a[1]).slice(0,8);
     const tx=r.filter(x=>x.tx||x.pend),held=r.filter(x=>x.pend).length;
     el.innerHTML=`<label class="ccok" style="margin:0 0 16px"><input type="checkbox" id="cTest"${CON.test?" checked":""}> Include test ratings</label>
-    <div class="nbox"><b>Ratings, last 14 days</b><div class="nbars" role="img" aria-label="${esc(days.map((d,i)=>`${d}: ${cnt[i]}`).join(", "))}">${cnt.map((n,i)=>`<span title="${days[i]}: ${n}"><i style="height:${Math.round(n/mx*100)}%"></i><small>${days[i].slice(8)}</small></span>`).join("")}</div></div>
+    <div class="nbox"><b>Ratings, last 6 months</b><div class="nbars" role="img" aria-label="${esc(days.map((d,i)=>`${d}: ${cnt[i]}`).join(", "))}">${cnt.map((n,i)=>`<span title="${days[i]}: ${n}"><i style="height:${Math.round(n/mx*100)}%"></i><small>${esc(monthName(days[i]).slice(0,3))}</small></span>`).join("")}</div></div>
     <div class="ngrid"><div class="nbox"><b>Busiest states</b>${top.length?top.map(([s,n])=>`<div class="nrow"><span>${esc(s)}</span><b>${n}</b></div>`).join(""):`<p class="sub">No ratings yet.</p>`}</div>
     <div class="nbox"><b>Health</b>${[["All ratings",r.length],["With a comment",tx.length],["Comments held for review",tx.length?Math.round(held/tx.length*100)+"%":"–"],["Additions and corrections waiting",REVN.add],["Verified administrators",Object.keys(VER).length]].map(([t,n])=>`<div class="nrow"><span>${t}</span><b>${n}</b></div>`).join("")}</div></div>`;
     $("cTest").onchange=()=>{CON.test=$("cTest").checked;conNumbers()};
@@ -3536,7 +3542,7 @@ $("claimForm").onsubmit=async e=>{if(!$("clName")){e.preventDefault();return}
   const name=$("clName").value.trim(),email=$("clEmail").value.trim(),where=$("clWhere").value.trim();
   if(!name){$("clErr").textContent="Add your name.";return}
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){$("clErr").textContent="Add a valid email address.";return}
-  if(!RT.ready||!RT.uid){$("clErr").textContent=window.RMSA_FB?"Couldn't connect. Refresh the page and try again.":window.claude?.use?"Sign in to Claude to send this.":"This form works when the page is opened in Claude.";return}
+  if(!RT.ready||!(await needUid())){$("clErr").textContent=window.RMSA_FB?"Couldn't connect. Refresh the page and try again.":window.claude?.use?"Sign in to Claude to send this.":"This form works when the page is opened in Claude.";return}
   $("clErr").textContent="";const b=e.target.querySelector("button");b.disabled=true;
   try{await RT.db.doc(`claims/${RT.uid}`).set({name:name.slice(0,80),email:email.slice(0,120),where:where.slice(0,120),at:new Date().toISOString()});
     e.target.innerHTML=`<h2>Thanks, ${esc(name.split(" ")[0])}.</h2><p class="sub">We'll email ${esc(email)} when claiming opens.</p>`}

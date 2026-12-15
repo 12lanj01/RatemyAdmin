@@ -4,13 +4,13 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import crypto from "node:crypto";
 import { initializeTestEnvironment, assertSucceeds, assertFails } from "@firebase/rules-unit-testing";
-import { doc, getDoc, getDocs, setDoc, updateDoc, deleteField, FieldPath, collection } from "firebase/firestore";
+import { doc, getDoc, getDocs, setDoc, updateDoc, deleteDoc, deleteField, FieldPath, collection, Timestamp } from "firebase/firestore";
 
 const OWNER = "ownerUid12345";
 let env;
 const rid = (uid, key) => "r" + crypto.createHash("sha256").update(uid + "|" + key).digest("hex");
 const KEY = "NJ~3401470~test-person";
-const entry = { o: 4, d: [4, 0, 0, 0, 0], rel: 0, len: 1, tx: "Clear and fair.", pend: false, yr: "2025-26", at: "2026-12-13" };
+const entry = { o: 4, d: [4, 0, 0, 0, 0], rel: 0, tx: "Clear and fair.", pend: false, yr: "2025-26", at: "2026-12" };
 const meta = { dk: "NJ~3401470", name: "Test Person", title: "Principal", st: "NJ", where: "Test School" };
 
 before(async () => {
@@ -20,47 +20,21 @@ before(async () => {
 after(async () => { await env?.cleanup(); });
 const as = (uid) => (uid ? env.authenticatedContext(uid) : env.unauthenticatedContext()).firestore();
 
-test("visitor creates and edits only their own rating", async () => {
+test("old sign-in-based ids are refused", async () => {
   await env.clearFirestore();
-  const a = as("alice"), b = as("bob");
-  await assertFails(setDoc(doc(a, "ratings", KEY), { ...meta, r: { [rid("bob", KEY)]: entry } }));
-  await assertSucceeds(setDoc(doc(a, "ratings", KEY), { ...meta, r: { [rid("alice", KEY)]: entry } }));
-  await assertSucceeds(updateDoc(doc(b, "ratings", KEY), new FieldPath("r", rid("bob", KEY)), entry));
-  await assertFails(updateDoc(doc(b, "ratings", KEY), new FieldPath("r", rid("alice", KEY)), deleteField()));
-  await assertFails(updateDoc(doc(b, "ratings", KEY), new FieldPath("r", rid("alice", KEY), "o"), 1));
-  await assertFails(updateDoc(doc(b, "ratings", KEY), "dk", "XX~1"));
-  await assertFails(updateDoc(doc(b, "ratings", KEY), new FieldPath("r", rid("bob", KEY), "o"), 9));
-  await assertFails(updateDoc(doc(b, "ratings", KEY), new FieldPath("r", rid("bob", KEY), "tx"), "x".repeat(501)));
-  await assertFails(updateDoc(doc(b, "ratings", KEY), new FieldPath("r", rid("bob", KEY), "hid"), false));
-  await assertSucceeds(updateDoc(doc(b, "ratings", KEY), new FieldPath("r", rid("bob", KEY)), deleteField()));
-  await assertSucceeds(getDoc(doc(as(null), "ratings", KEY)));
+  const a = as("alice");
+  await assertFails(setDoc(doc(a, "ratings", KEY), { ...meta, r: { [rid("alice", KEY)]: entry } }));
   await assertFails(setDoc(doc(as(null), "ratings", "NJ~1~x"), { ...meta, r: {} }));
-});
-
-test("reports and 'has left' marks are per visitor", async () => {
-  await env.clearFirestore();
-  const a = as("alice"), b = as("bob");
-  await assertSucceeds(setDoc(doc(a, "ratings", KEY), { ...meta, r: { [rid("alice", KEY)]: entry } }));
-  await assertSucceeds(updateDoc(doc(b, "ratings", KEY), new FieldPath("rp", rid("bob", KEY), rid("alice", KEY)), 2));
-  await assertFails(updateDoc(doc(a, "ratings", KEY), new FieldPath("rp", rid("bob", KEY)), deleteField()));
-  await assertSucceeds(updateDoc(doc(b, "ratings", KEY), new FieldPath("gone", rid("bob", KEY)), true));
-  await assertFails(updateDoc(doc(a, "ratings", KEY), new FieldPath("gone", rid("bob", KEY)), false));
-});
-
-test("owner moderates; held entries keep the owner's flags when a visitor edits", async () => {
-  await env.clearFirestore();
-  const a = as("alice"), o = as(OWNER), r = rid("alice", KEY);
-  await assertSucceeds(setDoc(doc(a, "ratings", KEY), { ...meta, r: { [r]: { ...entry, tx: "", pend: true } } }));
-  await assertSucceeds(updateDoc(doc(o, "ratings", KEY), new FieldPath("r", r, "hid"), true));
-  await assertSucceeds(updateDoc(doc(a, "ratings", KEY), new FieldPath("r", r, "o"), 5));
-  await assertFails(updateDoc(doc(a, "ratings", KEY), new FieldPath("r", r, "hid"), false));
-  await assertSucceeds(updateDoc(doc(o, "ratings", KEY), new FieldPath("r", r, "tx"), "ok"));
+  await assertSucceeds(getDoc(doc(as(null), "ratings", KEY)));
 });
 
 test("private inboxes: only the sender and the owner", async () => {
   await env.clearFirestore();
   const a = as("alice"), b = as("bob"), o = as(OWNER);
-  for (const c of ["held", "suggestions", "contact"]) {
+  await assertFails(setDoc(doc(a, "held/alice"), { at: "x" }));
+  await assertFails(setDoc(doc(a, "held/alice/items/i1"), { status: "pending", at: "x" }));
+  await assertSucceeds(getDocs(collection(o, "held")));
+  for (const c of ["suggestions", "contact"]) {
     await assertSucceeds(setDoc(doc(a, `${c}/alice`), { at: "x" }));
     await assertSucceeds(setDoc(doc(a, `${c}/alice/items/i1`), { status: "pending", at: "x" }));
     await assertFails(getDoc(doc(b, `${c}/alice/items/i1`)));
@@ -103,9 +77,9 @@ const vid = (sec, key) => "v" + H(sec + "|" + key);
 const pOf = (sec, key, n) => H(sec + "|" + key + "|" + n);
 const vEntry = (sec, key, n, extra = {}) => ({ ...entry, n, c: H(pOf(sec, key, n)), ...extra });
 
-test("v2 ratings: anyone can add one; only the secret's holder can change or withdraw it", async () => {
+test("ratings need no sign-in; only the secret's holder can change or withdraw one", async () => {
   await env.clearFirestore();
-  const a = as("alice"), b = as("bob"), S = "s".repeat(64), k = vid(S, KEY);
+  const a = as(null), b = as(null), S = "s".repeat(64), k = vid(S, KEY);
   // create with w naming the entry; no proof on create
   await assertSucceeds(setDoc(doc(a, "ratings", KEY), { ...meta, w: k, r: { [k]: vEntry(S, KEY, "n1") } }));
   // a proof on create is refused (another key)
@@ -132,23 +106,32 @@ test("v2 ratings: anyone can add one; only the secret's holder can change or wit
   await assertSucceeds(updateDoc(doc(as(OWNER), "ratings", KEY), new FieldPath("r", k, "hid"), true));
 });
 
-test("v2 reports and 'has left' marks: add only", async () => {
+test("dates are months only; 'how long' is no longer stored", async () => {
   await env.clearFirestore();
-  const a = as("alice"), b = as("bob"), S = "s".repeat(64), T = "t".repeat(64), k = vid(S, KEY), kb = vid(T, KEY);
+  const a = as(null), S = "s".repeat(64), k = vid(S, KEY);
+  await assertFails(setDoc(doc(a, "ratings", KEY), { ...meta, w: k, r: { [k]: vEntry(S, KEY, "n1", { at: "2026-12-13" }) } }));
+  await assertFails(setDoc(doc(a, "ratings", KEY), { ...meta, w: k, r: { [k]: vEntry(S, KEY, "n1", { len: 2 }) } }));
+  await assertSucceeds(setDoc(doc(a, "ratings", KEY), { ...meta, w: k, r: { [k]: vEntry(S, KEY, "n1") } }));
+});
+
+test("reports and 'has left' marks: add only, no sign-in", async () => {
+  await env.clearFirestore();
+  const a = as(null), b = as(null), S = "s".repeat(64), T = "t".repeat(64), k = vid(S, KEY), kb = vid(T, KEY);
   await assertSucceeds(setDoc(doc(a, "ratings", KEY), { ...meta, w: k, r: { [k]: vEntry(S, KEY, "n1") } }));
   await assertSucceeds(updateDoc(doc(b, "ratings", KEY), "w", kb, new FieldPath("rp", kb, k), 2));
   await assertFails(updateDoc(doc(a, "ratings", KEY), "w", kb, new FieldPath("rp", kb, k), 1));
   await assertFails(updateDoc(doc(a, "ratings", KEY), "w", kb, new FieldPath("rp", kb), deleteField()));
   await assertSucceeds(updateDoc(doc(b, "ratings", KEY), "w", kb, new FieldPath("gone", kb), true));
   await assertFails(updateDoc(doc(a, "ratings", KEY), "w", kb, new FieldPath("gone", kb), false));
-  // a v1 writer still works alongside
-  await assertSucceeds(updateDoc(doc(b, "ratings", KEY), new FieldPath("r", rid("bob", KEY)), entry));
+  // the old per-account report ids are refused
+  await assertFails(updateDoc(doc(as("bob"), "ratings", KEY), new FieldPath("rp", rid("bob", KEY), k), 2));
 });
 
 test("held comments: random ids, not filed under the visitor; only the owner lists or decides", async () => {
   await env.clearFirestore();
-  const a = as("alice"), b = as("bob"), o = as(OWNER), id = "p".repeat(24);
-  const item = { key: KEY, rid: vid("s".repeat(64), KEY), tx: "held text", why: ["x"], name: "N", where: "W", st: "NJ", o: 3, status: "pending", at: "2026-12-14" };
+  const a = as(null), b = as(null), o = as(OWNER), id = "p".repeat(24);
+  const item = { key: KEY, rid: vid("s".repeat(64), KEY), tx: "held text", why: ["x"], name: "N", where: "W", st: "NJ", o: 3, status: "pending", at: "2026-12" };
+  await assertFails(setDoc(doc(a, "pending", "d".repeat(24)), { ...item, at: "2026-12-14" }));
   await assertSucceeds(setDoc(doc(a, "pending", id), item));
   await assertFails(setDoc(doc(a, "pending", "short"), item));
   await assertFails(setDoc(doc(a, "pending", "q".repeat(24)), { ...item, status: "published" }));
@@ -158,4 +141,24 @@ test("held comments: random ids, not filed under the visitor; only the owner lis
   await assertFails(updateDoc(doc(a, "pending", id), { status: "published" }));
   await assertSucceeds(getDocs(collection(o, "pending")));
   await assertSucceeds(updateDoc(doc(o, "pending", id), { status: "published" }));
+});
+
+test("day log: only administrator + today's date, 7-day expiry, only the owner reads or deletes", async () => {
+  await env.clearFirestore();
+  const a = as(null), b = as("bob"), o = as(OWNER), now = new Date();
+  const today = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
+  const day = (d) => Timestamp.fromDate(d), plus7 = (d) => Timestamp.fromDate(new Date(d.getTime() + 7 * 864e5));
+  const ok = { key: KEY, day: day(today), exp: plus7(today) };
+  await assertSucceeds(setDoc(doc(a, "daylog", "a".repeat(24)), ok));
+  await assertFails(setDoc(doc(a, "daylog", "short"), ok));
+  await assertFails(setDoc(doc(a, "daylog", "b".repeat(24)), { ...ok, rid: "v" + "0".repeat(64) }));
+  await assertFails(setDoc(doc(a, "daylog", "c".repeat(24)), { ...ok, day: Timestamp.fromDate(now) }));   // exact time refused
+  const old = new Date(today.getTime() - 3 * 864e5);
+  await assertFails(setDoc(doc(a, "daylog", "d".repeat(24)), { key: KEY, day: day(old), exp: plus7(old) }));
+  await assertFails(setDoc(doc(a, "daylog", "e".repeat(24)), { ...ok, exp: Timestamp.fromDate(new Date(today.getTime() + 30 * 864e5)) }));
+  await assertFails(getDoc(doc(b, "daylog", "a".repeat(24))));
+  await assertFails(getDocs(collection(a, "daylog")));
+  await assertFails(deleteDoc(doc(b, "daylog", "a".repeat(24))));
+  await assertSucceeds(getDocs(collection(o, "daylog")));
+  await assertSucceeds(deleteDoc(doc(o, "daylog", "a".repeat(24))));
 });

@@ -25,20 +25,23 @@ const boot = (async () => {
   const app = initializeApp(cfg);
   const auth = getAuth(app);
   const db = initializeFirestore(app, { ignoreUndefinedProperties: true });
+  // A second connection that never signs in: ratings, reports and held comments go through it, so those writes
+  // carry no account at all, even for a visitor who is signed in for something else.
+  const rater = initializeApp(cfg, "rater");
+  const adb = initializeFirestore(rater, { ignoreUndefinedProperties: true });
   if (LOCAL && cfg.projectId.startsWith("demo-")) {
     connectAuthEmulator(auth, "http://127.0.0.1:9099", { disableWarnings: true });
     connectFirestoreEmulator(db, "127.0.0.1", 8080);
+    connectFirestoreEmulator(adb, "127.0.0.1", 8080);
   }
   // local emulator only: tests sign in as a non-anonymous user (the Google popup needs Google's servers)
   const testLogin = LOCAL && cfg.projectId.startsWith("demo-") && localStorage.getItem("rmsaTestLogin");
   if (testLogin) await signInWithEmailAndPassword(auth, testLogin, "test-password");
-  // every visitor gets a quiet anonymous id (one per browser), like the Claude user id the page used before
-  const user = await new Promise((res, rej) => {
-    const off = onAuthStateChanged(auth, (u) => {
-      if (u) { off(); res(u); } else signInAnonymously(auth).catch((e) => { off(); rej(e); });
-    });
-  });
-  return { app, auth, db, user };
+  // Visitors are not signed in. Someone who already has a sign-in on this browser (the owner, a verified
+  // administrator, or a visitor who once sent a message) keeps it; everyone else gets an anonymous id only when
+  // they send a message, a correction or a claim (userApi.ensure below). Rating never needs one.
+  const user = await new Promise((res) => { const off = onAuthStateChanged(auth, (u) => { off(); res(u); }); });
+  return { app, auth, db, adb, user };
 })();
 boot.catch((e) => console.error("Firebase start-up failed", e));
 
@@ -50,6 +53,9 @@ const code = (e) => {   // the page reads e.code the way the artifact runtime sp
 };
 const isObj = (x) => x && typeof x === "object" && !Array.isArray(x) && !(x instanceof Date);
 const isRatings = (path) => /^ratings\/[^/]+$/.test(path);
+// ratings and held comments travel on the connection with no account, except for the owner, who moderates them
+const anonPath = (path) => /^(ratings|pending|daylog)(\/|$)/.test(path);
+const dbFor = async (path) => { const b = await boot; return anonPath(path) && !(await isOwnerP()) ? b.adb : b.db; };
 
 // Reports are stored per reporter (rp.{reporter}.{comment}) so the access rules can check that a visitor only touches
 // their own entry; the page sees them the other way round (rp.{comment}.{reporter}), as before.
@@ -79,7 +85,7 @@ const snapDoc = (path, s) => ({ id: s.id, exists: s.exists(), data: () => (s.exi
 const snapQuery = (col, qs) => { const docs = qs.docs.map((d) => snapDoc(`${col}/${d.id}`, d)); return { docs, size: docs.length, empty: !docs.length }; };
 
 function docApi(path) {
-  const ref = async () => doc((await boot).db, path);
+  const ref = async () => doc(await dbFor(path), path);
   return {
     id: path.split("/").pop(),
     get: async () => { try { return snapDoc(path, await getDoc(await ref())); } catch (e) { throw code(e); } },
@@ -96,7 +102,7 @@ function docApi(path) {
   };
 }
 function queryApi(col, filters = []) {
-  const q = async () => query(collection((await boot).db, col), ...filters.map(([f, op, v]) => where(f, op, v)));
+  const q = async () => query(collection(await dbFor(col), col), ...filters.map(([f, op, v]) => where(f, op, v)));
   return {
     where: (f, op, v) => queryApi(col, [...filters, [f, op, v]]),
     get: async () => { try { return snapQuery(col, await getDocs(await q())); } catch (e) { throw code(e); } },
@@ -113,15 +119,23 @@ const dbApi = {
 };
 
 // ---- who is here. The owner is whoever the access rules let read opsnotes/ (rules carry the owner's id, set at deploy).
-let ownerP = null;
-const userApi = {
-  id: async () => (await boot).user.uid,
-  isOwner: () => (ownerP ||= boot.then(async ({ db, user }) => {
-    if (user.isAnonymous) return false;
+let ownerP = null, uidNow = null;
+function isOwnerP() {
+  return (ownerP ||= boot.then(async ({ db, user }) => {
+    if (!user || user.isAnonymous) return false;
     try { await getDoc(doc(db, "opsnotes/site")); return true; } catch (e) { return false; }
-  })),
+  }));
+}
+const userApi = {
+  id: async () => uidNow ?? (uidNow = (await boot).user?.uid ?? null),   // null until the visitor needs an id
+  ensure: async () => {   // an anonymous id, made only when a visitor sends us something
+    const { auth } = await boot;
+    if (!auth.currentUser) await signInAnonymously(auth);
+    return (uidNow = auth.currentUser.uid);
+  },
+  isOwner: isOwnerP,
   can: async () => true,
-  signedIn: async () => !(await boot).user.isAnonymous,
+  signedIn: async () => { const u = (await boot).user; return !!u && !u.isAnonymous; },
 };
 
 // ---- the backup button: save a file in the browser
@@ -167,4 +181,4 @@ async function onHash() {
 addEventListener("hashchange", onHash);
 onHash();
 
-window.RMSA_FB = { rid: (uid, key) => "r" + sha256hex(uid + "|" + key), sha: (s) => sha256hex(s) };
+window.RMSA_FB = { sha: (s) => sha256hex(s) };
