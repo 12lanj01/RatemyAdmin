@@ -7,6 +7,7 @@
 //   node fsdb.mjs query <collection> <field> <json value>   -> documents where field == value
 //   node fsdb.mjs set    <doc path> <json file|-> [--if-version V|new]   replace the whole document
 //   node fsdb.mjs update <doc path> <json file|-> [--if-version V]       replace only the top-level fields given
+//   node fsdb.mjs delete <doc path>                                       delete one document (used for daylog/ only)
 //
 // Credentials: FIREBASE_SA_JSON (the service account key's JSON text) or FIREBASE_SA_FILE (its path).
 // The key should belong to a service account with only the "Cloud Datastore User" role.
@@ -98,6 +99,12 @@ async function write(p, data, ifVersion, mask) {
   return { ok: true, path: p, version: j.writeResults?.[0]?.updateTime || null };
 }
 
+async function del(p) {
+  if (!/^daylog\/[^/]+$/.test(p)) throw new Error("delete is only for daylog/<id> documents");
+  await call(`${BASE}/${seg(p)}`, { method: "DELETE" });
+  return { ok: true, path: p, deleted: true };
+}
+
 const [cmd, a, b, c, ...rest] = process.argv.slice(2);
 const flag = (n) => { const all = [b, c, ...rest]; const i = all.indexOf(n); return i >= 0 ? all[i + 1] : undefined; };
 const readJson = (src) => JSON.parse(src === "-" ? fs.readFileSync(0, "utf8") : fs.readFileSync(src, "utf8"));
@@ -108,7 +115,8 @@ try {
   else if (cmd === "query") r = await query(a, b, JSON.parse(c));
   else if (cmd === "set") r = await write(a, readJson(b), flag("--if-version"));
   else if (cmd === "update") { const d = readJson(b); r = await write(a, d, flag("--if-version"), Object.keys(d)); }
-  else die("usage: list|get|query|set|update (see the top of this file)");
+  else if (cmd === "delete") r = await del(a);
+  else die("usage: list|get|query|set|update|delete (see the top of this file)");
   console.log(JSON.stringify(r, null, 1));
 } catch (e) {
   die(e.status === 409 || /FAILED_PRECONDITION/.test(e.message) ? "VERSION_CONFLICT: the document changed since you read it. Read it again and redo this change." : String(e.message || e));

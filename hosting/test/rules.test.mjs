@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import crypto from "node:crypto";
 import { initializeTestEnvironment, assertSucceeds, assertFails } from "@firebase/rules-unit-testing";
-import { doc, getDoc, getDocs, setDoc, updateDoc, deleteField, FieldPath, collection } from "firebase/firestore";
+import { doc, getDoc, getDocs, setDoc, updateDoc, deleteDoc, deleteField, FieldPath, collection, Timestamp } from "firebase/firestore";
 
 const OWNER = "ownerUid12345";
 let env;
@@ -141,4 +141,24 @@ test("held comments: random ids, not filed under the visitor; only the owner lis
   await assertFails(updateDoc(doc(a, "pending", id), { status: "published" }));
   await assertSucceeds(getDocs(collection(o, "pending")));
   await assertSucceeds(updateDoc(doc(o, "pending", id), { status: "published" }));
+});
+
+test("day log: only administrator + today's date, 7-day expiry, only the owner reads or deletes", async () => {
+  await env.clearFirestore();
+  const a = as(null), b = as("bob"), o = as(OWNER), now = new Date();
+  const today = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
+  const day = (d) => Timestamp.fromDate(d), plus7 = (d) => Timestamp.fromDate(new Date(d.getTime() + 7 * 864e5));
+  const ok = { key: KEY, day: day(today), exp: plus7(today) };
+  await assertSucceeds(setDoc(doc(a, "daylog", "a".repeat(24)), ok));
+  await assertFails(setDoc(doc(a, "daylog", "short"), ok));
+  await assertFails(setDoc(doc(a, "daylog", "b".repeat(24)), { ...ok, rid: "v" + "0".repeat(64) }));
+  await assertFails(setDoc(doc(a, "daylog", "c".repeat(24)), { ...ok, day: Timestamp.fromDate(now) }));   // exact time refused
+  const old = new Date(today.getTime() - 3 * 864e5);
+  await assertFails(setDoc(doc(a, "daylog", "d".repeat(24)), { key: KEY, day: day(old), exp: plus7(old) }));
+  await assertFails(setDoc(doc(a, "daylog", "e".repeat(24)), { ...ok, exp: Timestamp.fromDate(new Date(today.getTime() + 30 * 864e5)) }));
+  await assertFails(getDoc(doc(b, "daylog", "a".repeat(24))));
+  await assertFails(getDocs(collection(a, "daylog")));
+  await assertFails(deleteDoc(doc(b, "daylog", "a".repeat(24))));
+  await assertSucceeds(getDocs(collection(o, "daylog")));
+  await assertSucceeds(deleteDoc(doc(o, "daylog", "a".repeat(24))));
 });

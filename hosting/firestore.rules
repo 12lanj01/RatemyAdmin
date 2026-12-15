@@ -71,6 +71,20 @@ service cloud.firestore {
         && str('name', 200) && str('where', 300) && str('st', 4) && month(request.resource.data.get('at', '')));
     }
 
+    // ---- day log for spotting bursts of fake ratings. A rating itself keeps only the month; each NEW rating also adds
+    // one of these: which administrator and which day (UTC), nothing else, no link to the rating's id. Only the owner
+    // (and the Daily moderator) can read them; the moderator deletes them after checking, and 'exp' (7 days after the
+    // day) is a hard limit enforced by a Firestore TTL policy on daylog.exp.
+    function utcDay(t) { return timestamp.date(t.year(), t.month(), t.day()); }
+    match /daylog/{id} {
+      allow get, list, delete: if isOwner();
+      allow create: if id.size() >= 20 && request.resource.data.keys().hasOnly(['key', 'day', 'exp'])
+        && request.resource.data.key is string && request.resource.data.key.size() <= 300
+        && request.resource.data.day is timestamp
+        && (request.resource.data.day == utcDay(request.time) || request.resource.data.day == utcDay(request.time - duration.value(1, 'd')))
+        && request.resource.data.exp == request.resource.data.day + duration.value(7, 'd');
+    }
+
     // ---- old held comments filed under a sign-in id: retired; only the owner can read or clear what's left
     match /held/{uid} {
       allow read, write: if isOwner();

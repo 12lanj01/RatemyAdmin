@@ -2234,7 +2234,7 @@ async function openRate(a,pre){
     const held=mod.act==="hold"&&tx!==(cur?.tx||"");
     const entry={o,d:DIMS.map((_,i)=>val("d"+i)||0),rel,tx:held?"":tx,pend:held,yr:$("yr").value,at:ym()};
     const btn=form.querySelector("[type=submit]");btn.disabled=true;$("rerr").textContent="";
-    try{await saveRating(a,entry);
+    try{await saveRating(a,entry);if(!cur)logDay(a);
       if(held)await holdComment(a,tx,mod,o);
       const why=held?mod.why.map(w=>w[1]):[],list=why.length>1?why.slice(0,-1).join(", ")+" or "+why[why.length-1]:why[0];
       dlg.close();toast(held&&why.length===1&&why[0]===HOLDALL?"Your stars are posted. For now, every comment gets a quick review before it appears.":held?`Your stars are posted. Your comment will appear after a quick review, because it may include ${list.replace(", "+HOLDALL,"").replace(" or "+HOLDALL,"")}.`:a.pend?"Saved. Only you can see them and your rating until we approve the addition.":cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d);if($("fgt")?.checked)forgetMe()}
@@ -2265,6 +2265,10 @@ async function withdrawRating(key){
   const rid=ridFor(key);
   if(r[rid]&&!r[rid].del)await ref.update({w:rid,r:{[rid]:{...vSeal(key,r[rid]),del:true,tx:""}}});
 }
+// one short-lived "someone rated this person today" note, for spotting bursts of fake ratings. It holds no rating id,
+// only the administrator and the UTC day; the Daily moderator deletes it after checking, and it expires in 7 days.
+function logDay(a){try{const n=new Date(),d=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate()));
+  RT.db.doc(`daylog/${rndHex(12)}`).set({key:rkey(a),day:d,exp:new Date(d.getTime()+7*864e5)}).catch(()=>{})}catch(e){}}
 // a comment held for review goes under a random id that only this browser remembers, not under the visitor's id
 const pendIds=()=>{try{const m=JSON.parse(localStorage.getItem("rma-pend")||"{}");return m&&typeof m==="object"?m:{}}catch(e){return{}}};
 async function holdComment(a,tx,mod,o){
@@ -2872,7 +2876,8 @@ privacy:{t:"Privacy Policy",h:`<h1>Privacy Policy</h1><p class="eff">Effective $
 <ul><li><b>No account, no sign-in.</b> You rate without signing in, and ratings are sent over a connection that carries no account at all.</li>
 <li><b>Ratings aren't filed under you.</b> Each rating is filed under a code made from a secret that's created and kept only in your browser. We never receive that secret, so neither we nor anyone who gets our records can tell who wrote which rating.</li>
 <li><b>Comments held for review aren't filed under you either.</b> They're stored under a random number that only your browser remembers, so you can come back and edit.</li>
-<li><b>Little detail, on purpose.</b> A rating shows how you know the person (for example, "Teacher or staff"), the school year and the month it was posted. We don't ask how long you've known them, and we keep dates to the month, never the day or time.</li>
+<li><b>Little detail, on purpose.</b> A rating shows how you know the person (for example, "Teacher or staff"), the school year and the month it was posted. We don't ask how long you've known them, and ratings keep dates to the month, never the day or time.</li>
+<li><b>One short-lived note for spotting fake ratings.</b> When a new rating is posted, we also save a separate note that someone rated that administrator on that day, with no link to the rating itself. Our moderator uses these notes to spot floods of fake ratings, then deletes them. None is kept longer than 7 days.</li>
 <li><b>Nothing from other companies.</b> The site's fonts and map code are served from our own host, so no font, analytics or advertising company sees your visit.</li>
 <li><b>The trade-off:</b> if you clear your browser's data, switch devices, or choose "forget this rating on this device," you can't edit or delete ratings you left before. They stay up, still anonymous. <button type="button" class="btn sm" id="forgetBtn">Forget me on this device</button></li></ul>
 <h2>What we can't control</h2>
@@ -2909,7 +2914,7 @@ privacy:{t:"Privacy Policy",h:`<h1>Privacy Policy</h1><p class="eff">Effective $
 legal:{t:"Legal requests",h:`<h1>Legal requests and transparency</h1><p class="eff">Effective ${EFF2}</p>
 <p>People sometimes ask us to identify who wrote a rating, or to remove one. This page explains what we do, so raters and administrators both know what to expect.</p>
 <h2>What we can and can't hand over</h2>
-<p>We built the site so that we can't tell who wrote a rating. Ratings are filed under a code made from a secret that lives only in the rater's browser. No account, name or email is needed to rate, and raters don't sign in. Dates are kept to the month. We don't keep logs of visitors' IP addresses. So even under a court order, we have nothing that identifies a rater.</p>
+<p>We built the site so that we can't tell who wrote a rating. Ratings are filed under a code made from a secret that lives only in the rater's browser. No account, name or email is needed to rate, and raters don't sign in. Ratings keep dates to the month, and the separate day notes used to catch fake ratings are deleted within 7 days and never name the rating. We don't keep logs of visitors' IP addresses. So even under a court order, we have nothing that identifies a rater.</p>
 <p>We can't speak for records others keep, such as a rater's school or internet provider, or our hosting provider's own security systems. See <a href="#privacy">What we can't control</a>.</p>
 <p>What we do hold: the ratings and comments themselves, which are public anyway; messages, corrections and suggestions people send us, with any contact details they chose to include; and, for administrators who claim a profile, the work email used to verify them.</p>
 <h2>Requests to identify someone</h2>

@@ -54,7 +54,7 @@ const code = (e) => {   // the page reads e.code the way the artifact runtime sp
 const isObj = (x) => x && typeof x === "object" && !Array.isArray(x) && !(x instanceof Date);
 const isRatings = (path) => /^ratings\/[^/]+$/.test(path);
 // ratings and held comments travel on the connection with no account, except for the owner, who moderates them
-const anonPath = (path) => /^(ratings|pending)(\/|$)/.test(path);
+const anonPath = (path) => /^(ratings|pending|daylog)(\/|$)/.test(path);
 const dbFor = async (path) => { const b = await boot; return anonPath(path) && !(await isOwnerP()) ? b.adb : b.db; };
 
 // Reports are stored per reporter (rp.{reporter}.{comment}) so the access rules can check that a visitor only touches
