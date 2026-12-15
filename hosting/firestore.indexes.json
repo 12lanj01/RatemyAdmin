@@ -1,1 +1,6 @@
-{ "indexes": [], "fieldOverrides": [] }
+{
+  "indexes": [],
+  "fieldOverrides": [
+    { "collectionGroup": "daylog", "fieldPath": "exp", "ttl": true, "indexes": [] }
+  ]
+}
