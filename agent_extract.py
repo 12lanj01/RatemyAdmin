@@ -6,6 +6,7 @@ show names once their scripts run. This script opens those pages in headless Chr
 asks Claude to copy out the people with supervisory instructional or program titles.
 
   python agent_extract.py --states NJ,TX --limit 200 [--max-minutes 300] [--model claude-haiku-5-5]
+  python agent_extract.py --states ALL --limit 20   # every state with unread districts, 20 each
 
 Needs ANTHROPIC_API_KEY. Writes sources/agent/run_<date>_<states>.json (the same shape the pilot used),
 then loads the high-confidence people with load_agent_people.py; the rest go to out/agent_review.csv.
@@ -124,7 +125,11 @@ def main():
         db.execute("alter table orgs add column ai_at real")
     except sqlite3.OperationalError:
         pass
-    q = ",".join("?" * len(states))
+    if states == ["ALL"]:   # every state that still has unread districts, biggest backlog first
+        states = [st for (st,) in db.execute("""select state from orgs where kind='district' and ai_at is null
+            and coalesce(website,'') like 'http%' and website not like '%n/a%' group by state order by count(*) desc""")]
+        if not states:
+            print("every district with a website has been read; nothing to do"); return
     if a.redo_thin:
         thin = set()
         for f in sorted((ROOT / "sources" / "agent").glob("run_*.json")):
