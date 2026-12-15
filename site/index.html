@@ -3431,8 +3431,33 @@ function conData(){
     <div style="overflow-x:auto"><table class="dtab"><thead><tr>${[["st","State"],["p","Schools with a principal"],["sd","Districts with a superintendent"],["sv","Districts with supervisors"],["ai","Websites read for supervisors"],["admins","People"],...RC].map(([k,t])=>`<th><button type="button" class="linkbtn" data-dk="${k}"${k===key?' aria-pressed="true"':""}>${t}</button></th>`).join("")}<th>Sources</th></tr></thead>
     <tbody>${list.map(r=>`<tr><td><a href="#${esc(r.st)}">${esc(r.name)}</a></td><td>${bar(r.p)} ${pct(r.p)} <small>${(r.withPrin||0).toLocaleString()}/${r.schools.toLocaleString()}</small></td><td>${bar(r.sd)} ${pct(r.sd)}</td><td>${bar(r.sv)} ${pct(r.sv)} <small>${(r.supDistricts||0).toLocaleString()}/${r.districts.toLocaleString()}</small></td><td>${r.aiSites?`${bar(r.ai)} ${pct(r.ai)} <small>${(r.aiRead||0).toLocaleString()}/${r.aiSites.toLocaleString()}</small>`:"<small>no websites</small>"}</td><td>${r.admins.toLocaleString()}</td>${RC.map(([k])=>`<td>${r[k].toLocaleString()}</td>`).join("")}<td><small>${(r.bySrc||[]).map(n=>n.toLocaleString()).join(" / ")}</small></td></tr>`).join("")}</tbody></table></div>`;
     el.querySelectorAll("[data-dk]").forEach(b=>b.onclick=()=>{key=CON.dkey=b.dataset.dk;draw()});
-    el.insertAdjacentHTML("beforeend",`<div id="hand" style="margin-top:28px"></div>`);conHand()};
+    el.insertAdjacentHTML("beforeend",`<div id="ready" style="margin-top:28px"></div><div id="hand" style="margin-top:28px"></div>`);conReady();conHand()};
   draw();
+}
+// rating readiness: where ratings have piled up enough to be useful, so the owner knows which region to push next
+let READY=null;
+async function conReady(){
+  const el=$("ready");if(!el)return;
+  if(!READY){el.innerHTML=`<p class="sub">Loading ratings…</p>`;
+    try{const sn=await RT.db.collection("ratings").get(),by={},dist={};
+      sn.docs.forEach(x=>{const d=x.data()||{},r=d.r&&typeof d.r==="object"?d.r:{};
+        const n=Object.values(r).filter(v=>v&&typeof v==="object"&&num(v.o,1,5)&&v.del!==true&&v.hid!==true).length;if(!n)return;
+        const st=String(d.st||"").toUpperCase(),t=by[st]||(by[st]={st,people:0,ready:0,ratings:0});t.people++;t.ratings+=n;if(n>=3)t.ready++;
+        const dk=String(d.dk||""),u=dist[dk]||(dist[dk]={dk,st,people:0,ready:0,ratings:0});u.people++;u.ratings+=n;if(n>=3)u.ready++});
+      READY={rows:Object.values(by),dist:Object.values(dist),st:""}}
+    catch(e){console.error(e);el.innerHTML=`<p class="sub">Couldn't load ratings.</p>`;return}}
+  const fipsOf=st=>Object.keys(index.states).find(f=>index.states[f].st===st);
+  const rows=READY.rows.slice().sort((a,b)=>b.ready-a.ready||b.ratings-a.ratings);
+  const tot=rows.reduce((t,r)=>({p:t.p+r.people,r:t.r+r.ready,n:t.n+r.ratings}),{p:0,r:0,n:0});
+  const dn=dk=>{const[st,id]=dk.split("~"),f=fipsOf(st),d=f&&loaded[f]?districts.find(x=>x.fips===f&&x.id===id):null;return d?`<a href="${distHref(d)}">${esc(d.name)}</a>`:esc(id||dk)};
+  const drows=READY.st?READY.dist.filter(x=>x.st===READY.st).sort((a,b)=>b.ready-a.ready||b.ratings-a.ratings).slice(0,15):[];
+  el.innerHTML=`<h3 style="margin:0 0 4px">Rating readiness</h3>
+  <p class="sub" style="margin:0 0 10px">A profile is useful once it has 3 or more ratings (the "Early" label drops). Push a region when most leaders there have a few ratings, then move to the next. ${tot.n.toLocaleString()} rating${tot.n===1?"":"s"} on ${tot.p.toLocaleString()} ${tot.p===1?"person":"people"} so far; ${tot.r.toLocaleString()} profile${tot.r===1?" has":"s have"} 3 or more.</p>
+  ${rows.length?`<div style="overflow-x:auto"><table class="dtab"><thead><tr><th>State</th><th>Profiles with 3+ ratings</th><th>People rated</th><th>Ratings</th><th>Share of state's people rated</th></tr></thead><tbody>
+  ${rows.map(r=>{const f=fipsOf(r.st),all=f?index.states[f].admins:0;return`<tr><td><button type="button" class="linkbtn" data-rst="${esc(r.st)}">${esc(r.st)}</button></td><td><b>${r.ready}</b></td><td>${r.people}</td><td>${r.ratings}</td><td>${all?(100*r.people/all).toFixed(1)+"%":"—"}</td></tr>`}).join("")}</tbody></table></div>
+  ${READY.st?`<h4 style="margin:16px 0 6px">${esc(READY.st)}: districts with the most ratings</h4><div style="overflow-x:auto"><table class="dtab"><thead><tr><th>District</th><th>Profiles with 3+</th><th>People rated</th><th>Ratings</th></tr></thead><tbody>${drows.map(x=>`<tr><td>${dn(x.dk)}</td><td><b>${x.ready}</b></td><td>${x.people}</td><td>${x.ratings}</td></tr>`).join("")}</tbody></table></div>`:`<p class="fine">Click a state to see its districts.</p>`}`
+  :`<p class="sub">No ratings yet.</p>`}`;
+  el.querySelectorAll("[data-rst]").forEach(b=>b.onclick=async()=>{READY.st=b.dataset.rst;const f=fipsOf(READY.st);if(f)try{await loadState(f)}catch(e){}conReady()});
 }
 // districts whose websites show a "checking your browser" screen to our crawler: the owner can look them up by hand
 let HAND=null;
