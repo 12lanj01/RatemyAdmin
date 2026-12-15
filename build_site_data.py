@@ -113,6 +113,17 @@ for r in csv.DictReader(gzip.open(SRC / "ccd_schools.csv.gz", "rt")):
         continue
     schools[r["st"]].append(r)
 
+# supervisor reader progress: district websites the AI pass has read, by state (from rma.sqlite's orgs.ai_at)
+ai_read = {}
+if (SRC.parent / "rma.sqlite").exists():
+    import sqlite3
+    try:
+        for st, n, r in sqlite3.connect(SRC.parent / "rma.sqlite").execute(
+                """select state, count(*), sum(ai_at is not null) from orgs where kind='district'
+                   and coalesce(website,'') like 'http%' and website not like '%n/a%' group by state"""):
+            ai_read[st] = (n, r or 0)
+    except sqlite3.OperationalError:   # older database without the ai_at column
+        pass
 index = {"states": {}, "asOf": max((a["scrapedAt"] for a in admins), default="")}
 for st in sorted(schools):
     fips = schools[st][0]["fips"]
@@ -205,6 +216,7 @@ for st in sorted(schools):
                              # for the console's Data tab: how complete the state is
                              "withPrin": len({a[3] for a in kept if a[2] == 2 and a[3] >= 0}),
                              "withSupt": len({a[4] for a in kept if a[2] == 0 and not re.search(r"assistant|associate|deputy|area|regional", a[1] or "", re.I)}),
+                             "aiSites": ai_read.get(st, (0, 0))[0], "aiRead": ai_read.get(st, (0, 0))[1],
                              "bySrc": [sum(1 for a in kept if a[5] == v) for v in (0, 1, 2)]}
 # run status for the console: states the change guard held back, and the spot check's found-rate
 status, src_dir = {}, Path(ADMINS).parent
