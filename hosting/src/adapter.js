@@ -167,4 +167,4 @@ async function onHash() {
 addEventListener("hashchange", onHash);
 onHash();
 
-window.RMSA_FB = { rid: (uid, key) => "r" + sha256hex(uid + "|" + key) };
+window.RMSA_FB = { rid: (uid, key) => "r" + sha256hex(uid + "|" + key), sha: (s) => sha256hex(s) };

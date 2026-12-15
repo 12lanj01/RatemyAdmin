@@ -9,8 +9,12 @@ service cloud.firestore {
     function small(maxKeys) { return request.resource.data.keys().size() <= maxKeys; }
     function str(f, n) { return !(f in request.resource.data) || (request.resource.data[f] is string && request.resource.data[f].size() <= n); }
 
-    // ---- ratings: one document per administrator; each visitor writes only their own entry r.<id>,
-    // where <id> is a hash of their sign-in id and the document id (so readers can't link one person's ratings)
+    // ---- ratings: one document per administrator; each visitor writes only their own entry r.<id>.
+    // New entries (v2): <id> = 'v' + sha256(<a secret that lives only in the rater's browser> | <doc id>). The site
+    // never sees the secret, so neither we nor anyone who obtains our data can tell which account wrote which rating.
+    // To change or withdraw a v2 entry the writer shows the preimage p of the entry's commitment c (sha256(p) == c)
+    // and leaves a new commitment, so a revealed p can't be used again. The writer names its entry in the top-level 'w'.
+    // Old entries (v1): <id> = 'r' + sha256(<sign-in id> | <doc id>), still editable and removable by their writer.
     function myRid(key) { return 'r' + hashing.sha256(request.auth.uid + '|' + key).toHexString().lower(); }
     function onlyMine(f, key) {
       return request.resource.data.get(f, {}).diff(resource == null ? {} : resource.data.get(f, {})).affectedKeys().hasOnly([myRid(key)]);
@@ -23,16 +27,59 @@ service cloud.firestore {
         && n.o is int && n.o >= 1 && n.o <= 5
         && n.get('tx', '') is string && n.get('tx', '').size() <= 500);
     }
-    function metaOk() { return str('dk', 200) && str('name', 200) && str('title', 200) && str('where', 300) && str('st', 4); }
+    function w() { return request.resource.data.get('w', ''); }
+    function isV(k) { return k is string && k.matches('v[0-9a-f]{64}'); }
+    function changed(f) { return request.resource.data.get(f, {}).diff(resource == null ? {} : resource.data.get(f, {})).affectedKeys(); }
+    function vOnly(f) { return isV(w()) && changed(f).hasOnly([w()]); }
+    function vEntryOk() {
+      let n = request.resource.data.get('r', {}).get(w(), null);
+      let o = resource == null ? null : resource.data.get('r', {}).get(w(), null);
+      return n is map
+        && n.diff(o == null ? {} : o).affectedKeys().hasOnly(['o', 'd', 'rel', 'len', 'tx', 'pend', 'yr', 'at', 'c', 'n', 'p', 'del'])
+        && n.o is int && n.o >= 1 && n.o <= 5
+        && n.get('tx', '') is string && n.get('tx', '').size() <= 500
+        && n.get('c', '') is string && n.get('c', '').size() == 64
+        && n.get('n', '') is string && n.get('n', '').size() <= 40
+        && (o == null
+            ? !('p' in n)
+            : (n.get('p', '') is string && n.get('p', '').size() == 64
+               && hashing.sha256(n.get('p', '')).toHexString().lower() == o.get('c', '-')
+               && n.get('c', '') != o.get('c', '')));
+    }
+    function rOk(key) {
+      return (onlyMine('r', key) && entryOk(key)) || (vOnly('r') && vEntryOk());
+    }
+    function rpOk(key) {   // reports are stored per reporter: rp.<reporter>.<comment>; a v2 reporter can only add
+      let o = resource == null ? {} : resource.data.get('rp', {}).get(w(), {});
+      let n = request.resource.data.get('rp', {}).get(w(), {});
+      return onlyMine('rp', key) || (vOnly('rp') && n is map && n.size() <= 100
+        && n.diff(o).removedKeys().size() == 0 && n.diff(o).changedKeys().size() == 0);
+    }
+    function goneOk(key) {
+      return onlyMine('gone', key) || (vOnly('gone') && (resource == null || !(w() in resource.data.get('gone', {}))));
+    }
+    function metaOk() { return str('dk', 200) && str('name', 200) && str('title', 200) && str('where', 300) && str('st', 4) && str('w', 65); }
     match /ratings/{key} {
       allow read: if true;
       allow create: if isOwner() || (signedIn() && metaOk()
-        && request.resource.data.keys().hasOnly(['dk', 'name', 'title', 'st', 'where', 'r', 'gone'])
-        && onlyMine('r', key) && onlyMine('gone', key) && entryOk(key));
+        && request.resource.data.keys().hasOnly(['dk', 'name', 'title', 'st', 'where', 'r', 'gone', 'w'])
+        && rOk(key) && goneOk(key));
       allow update: if isOwner() || (signedIn() && metaOk()
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['r', 'rp', 'gone', 'name', 'title', 'where', 'st'])
-        && onlyMine('r', key) && onlyMine('rp', key) && onlyMine('gone', key) && entryOk(key));
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['r', 'rp', 'gone', 'name', 'title', 'where', 'st', 'w'])
+        && rOk(key) && rpOk(key) && goneOk(key));
       allow delete: if isOwner();
+    }
+
+    // ---- comments held for a quick review. Not filed under the visitor's id: the document id is random and only the
+    // writer's browser keeps it, so a held comment can't be traced to an account either. Anyone with the id can read it
+    // (the writer, to bring the text back); only the owner can list them or decide.
+    match /pending/{id} {
+      allow get: if true;
+      allow list, update, delete: if isOwner();
+      allow create: if isOwner() || (signedIn() && id.size() >= 20 && small(12)
+        && request.resource.data.keys().hasOnly(['key', 'rid', 'tx', 'why', 'name', 'where', 'st', 'o', 'status', 'at'])
+        && request.resource.data.status == 'pending' && str('tx', 600) && str('key', 300) && str('rid', 70)
+        && str('name', 200) && str('where', 300) && str('st', 4) && str('at', 10));
     }
 
     // ---- things a visitor sends to the owner: only they and the owner can see them

@@ -530,7 +530,7 @@ a.rsum{text-decoration:none}
   <section class="asec"><h2>How we keep it fair</h2>
     <div class="fair">
       <div><h3>Experiences, not accusations</h3><p>Questions ask about communication, support and fairness. Claims of crimes or private matters come down.</p></div>
-      <div><h3>One rating per person</h3><p>Raters can edit their own rating, but can't pile on with many.</p></div>
+      <div><h3>One rating per person</h3><p>Raters can edit their own rating, but can't pile on with many, and we watch for bursts of ratings.</p></div>
       <div><h3>"Early" until 3 ratings</h3><p>A single review never reads as a verdict.</p></div>
       <div><h3>No "worst" lists</h3><p>We highlight strong leaders and never rank people from the bottom.</p></div>
     </div>
@@ -538,7 +538,9 @@ a.rsum{text-decoration:none}
   <section class="asec"><h2>Questions</h2>
     <details><summary>Where does my information come from?</summary><p>State education department directories, county directories and your school's own website. We list people only by their public, professional role, and you can correct your details any time.</p></details>
     <details><summary>I've left that school. Can my profile move with me?</summary><p>Yes. Mark your end date and new role, and past ratings stay attached to the job they were about.</p></details>
-    <details><summary>What if a comment is false or crosses a line?</summary><p>Use Report on the comment. A person reviews every report, and comments that break the guidelines come down.</p></details>
+    <details><summary>What if a comment is false or crosses a line?</summary><p>Use Report on the comment. A person reviews every report. Comments that state false facts, accuse someone of a crime, bring up private or family matters, or name students come down. Honest opinions stay, and your public reply is the best answer to those. We publish comments as written or not at all: we never edit someone's words.</p></details>
+    <details><summary>Can you tell me who wrote a rating?</summary><p>No. Ratings are anonymous, and the site is built so that we can't tell who wrote one either: no account is needed, and each rating is filed under a code only the rater's browser can make. We act only on a court order, and even then there's nothing to identify a rater. See <a href="#legal">Legal requests</a>.</p></details>
+    <details><summary>Can my district or a lawyer make you take something down?</summary><p>We remove content that breaks our <a href="#guidelines">Content Guidelines</a>, whoever reports it. We don't remove honest opinions because of a demand letter, and we never accept payment to change or hide anything. <a href="#contact">Contact us</a> about a specific comment.</p></details>
     <details><summary>Can my district see the results?</summary><p>Ratings are public, like the rest of the site. Your dashboard will be yours alone.</p></details>
   </section>
 </div></main>
@@ -547,7 +549,7 @@ a.rsum{text-decoration:none}
 
 <footer class="foot"><div class="wrap">
   <div class="fbrand"><b>Rate My School Admin</b><span>Honest feedback on school leadership, from the people who work with it.</span></div>
-  <nav aria-label="Footer"><a href="#about">About</a><a href="#guidelines">Content Guidelines</a><a href="#for-administrators">For administrators</a><a href="#contact">Contact us</a><a href="#terms">Terms of Use</a><a href="#privacy">Privacy Policy</a></nav>
+  <nav aria-label="Footer"><a href="#about">About</a><a href="#guidelines">Content Guidelines</a><a href="#for-administrators">For administrators</a><a href="#contact">Contact us</a><a href="#terms">Terms of Use</a><a href="#privacy">Privacy Policy</a><a href="#legal">Legal requests</a></nav>
   <div class="fbottom"><p class="fcopy">© 2026 Rate My School Admin. Ratings are the opinions of the people who post them.</p><a class="coffee" href="#" id="navDonate" target="_blank" rel="noopener" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/></svg>Buy us a coffee</a></div>
 </div></footer>
 
@@ -2049,7 +2051,29 @@ const distKey=d=>segOK(`${d.st}~${d.id}`);
 const rkey=a=>segOK(`${a.abbr}~${a.d.id}~${normS(a.name).replace(/ /g,"-")}`).slice(0,180);
 // a pseudonymous id for "this person's rating of this administrator": lets people edit their own without storing who they are
 function h53(str,seed){let h1=0xdeadbeef^seed,h2=0x41c6ce57^seed;for(let i=0;i<str.length;i++){const c=str.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677)}h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);return(4294967296*(2097151&h2)+(h1>>>0)).toString(36)}
-const ridFor=key=>!RT.uid?null:window.RMSA_FB?RMSA_FB.rid(RT.uid,key):"r"+h53(RT.uid+"|"+key,7)+h53(key+"|"+RT.uid,11);   // on Firebase the access rules recompute it, so it is a SHA-256
+// Ratings are filed under a secret that only this browser keeps ("v" ids), so nobody, us included, can tell which
+// account wrote which rating. Older ratings used the sign-in id ("r" ids); they still show as yours and move to a "v"
+// id the next time you save. To change a "v" rating the page reveals p, the value behind the entry's commitment c.
+const oldRid=key=>!RT.uid?null:window.RMSA_FB?RMSA_FB.rid(RT.uid,key):"r"+h53(RT.uid+"|"+key,7)+h53(key+"|"+RT.uid,11);
+const sha=s=>window.RMSA_FB?.sha?RMSA_FB.sha(s):(h53(s,1)+h53(s,2)+h53(s,3)+h53(s,4)).padEnd(64,"0").slice(0,64);
+const rndHex=n=>{const b=new Uint8Array(n);crypto.getRandomValues(b);return[...b].map(x=>x.toString(16).padStart(2,"0")).join("")};
+let RSEC=null;
+function raterSecret(){
+  if(RSEC)return RSEC;
+  try{const v=localStorage.getItem("rma-rs");if(/^[0-9a-f]{64}$/.test(v||""))RSEC=v}catch(e){}
+  if(!RSEC){RSEC=rndHex(32);try{localStorage.setItem("rma-rs",RSEC)}catch(e){}}
+  return RSEC;
+}
+const ridFor=key=>!RT.uid?null:RT.v1?oldRid(key):"v"+sha(raterSecret()+"|"+key);
+const proofFor=(key,n)=>sha(raterSecret()+"|"+key+"|"+n);
+const isMine=(key,id)=>!!id&&(id===ridFor(key)||id===oldRid(key));
+// the fields that let only this browser change its "v" entry again: a new commitment, and the proof for the old one
+function vSeal(key,old){const n=rndHex(8),out={n,c:sha(proofFor(key,n))};if(old&&typeof old.n==="string")out.p=proofFor(key,old.n);return out}
+// until the new access rules are published, a "v" write is refused: fall back to the old ids for the rest of the visit
+async function v2(write){
+  try{return await write(false)}
+  catch(e){if(RT.v1||e?.code!=="permission_denied")throw e;RT.v1=true;console.warn("ratings: using the older ids until the new access rules are published");return await write(true)}
+}
 // signed out of Claude (or opened outside Claude): say so plainly instead of "connecting" or "Loading" forever
 const offMsg=()=>window.RMSA_FB&&RT.off?"Ratings and comments couldn't load. Check your connection and refresh.":RT.off==="signedout"?"Sign in to Claude to see and add ratings.":RT.off==="noclaude"?"Ratings and comments load when this page is opened in Claude.":"";
 function goOffline(why){RT.off=why;
@@ -2064,7 +2088,8 @@ function goOffline(why){RT.off=why;
     RT.db=db;
     if(user){RT.uid=await user.id();RT.owner=!!(await user.isOwner());RT.canWrite=await user.can("data.write")}
     RT.ready=true;loadAdded();loadMine();loadOps();loadVerified();if(!$("vConsole").hidden||!$("vMe").hidden)route();if(RT.owner){$("navReview").hidden=false;document.body.classList.add("owner");try{const u=await RT.db.collection("suggestions").get();let n=0;for(const x of u.docs){const it=await RT.db.collection(`suggestions/${x.id}/items`).where("status","==","pending").get();n+=it.size}REVN.add=n;
-      const h=await RT.db.collection("held").get();let m=0;for(const x of h.docs){const it=await RT.db.collection(`held/${x.id}/items`).where("status","==","pending").get();m+=it.size}REVN.held=m;revCount()}catch(e){}}
+      const h=await RT.db.collection("held").get();let m=0;for(const x of h.docs){const it=await RT.db.collection(`held/${x.id}/items`).where("status","==","pending").get();m+=it.size}
+      try{m+=(await RT.db.collection("pending").where("status","==","pending").get()).size}catch(e){}REVN.held=m;revCount()}catch(e){}}
     if(DP&&!$("vDistrict").hidden)watchDistrict(DP.d);
     else if(PP&&!$("vPerson").hidden)watchDistrict(PP.a.d);
     else if(SP&&!$("vSchool").hidden)watchDistrict(SP.s.d);
@@ -2084,14 +2109,14 @@ const num=(v,lo,hi)=>typeof v==="number"&&isFinite(v)&&v>=lo&&v<=hi?Math.round(v
 function entries(key,withHidden){
   const doc=RT.docs.get(key);if(!doc||typeof doc.r!=="object"||!doc.r)return[];
   return Object.entries(doc.r).map(([id,v])=>{
-    if(!v||typeof v!=="object")return null;const o=num(v.o,1,5);if(!o)return null;
+    if(!v||typeof v!=="object"||v.del===true)return null;const o=num(v.o,1,5);if(!o)return null;
     return{id,o,d:Array.isArray(v.d)?DIMS.map((_,i)=>num(v.d[i],1,5)):DIMS.map(()=>0),ag:v.ag===true?true:v.ag===false?false:null,
       rel:num(v.rel,0,REL.length-1),tags:Array.isArray(v.tags)?[...new Set(v.tags.filter(t=>Number.isInteger(t)&&t>=0&&t<TAGS.length))].slice(0,3):[],
       len:Number.isInteger(v.len)&&v.len>=0&&v.len<LEN.length?v.len:null,tx:typeof v.tx==="string"?v.tx.slice(0,500):"",yr:YEARS.includes(v.yr)?v.yr:"",at:typeof v.at==="string"?v.at.slice(0,10):"",hid:v.hid===true,
       rp:doc.rp&&typeof doc.rp[id]==="object"&&doc.rp[id]?Object.keys(doc.rp[id]).length:0,ok:v.ok===true,pend:v.pend===true};
   }).filter(v=>v&&(withHidden||(!v.hid&&!(v.rp>=3&&!v.ok))));   // three reports hide a comment until the owner looks
 }
-function myEntry(a){const rid=ridFor(rkey(a));return rid?entries(rkey(a),true).find(v=>v.id===rid)||null:null}
+function myEntry(a){const key=rkey(a);if(!RT.uid)return null;const all=entries(key,true);return all.find(v=>v.id===ridFor(key))||all.find(v=>v.id===oldRid(key))||null}
 function stats(list){
   const n=list.length,avg=x=>x.length?x.reduce((p,q)=>p+q,0)/x.length:null;
   const ags=list.filter(v=>v.ag!==null),tc=new Map();
@@ -2195,7 +2220,7 @@ async function openRate(a,pre){
   $("cm").oninput=()=>$("cmn").textContent=$("cm").value.length+"/500";
   form.querySelector("[data-x]").onclick=()=>dlg.close();
   form.querySelector("[data-del]")?.addEventListener("click",async()=>{
-    try{await RT.db.collection("ratings").doc(key).update({r:{[ridFor(key)]:null}});dlg.close();toast("Your rating was deleted.")}catch(e){$("rerr").textContent=writeErr(e)}
+    try{await withdrawRating(key);dlg.close();toast("Your rating was deleted.")}catch(e){$("rerr").textContent=writeErr(e)}
   });
   form.onsubmit=async e=>{
     e.preventDefault();
@@ -2211,9 +2236,7 @@ async function openRate(a,pre){
     const entry={o,d:DIMS.map((_,i)=>val("d"+i)||0),rel,len:val("len"),tx:held?"":tx,pend:held,yr:$("yr").value,at:new Date().toISOString().slice(0,10)};
     const btn=form.querySelector("[type=submit]");btn.disabled=true;$("rerr").textContent="";
     try{await saveRating(a,entry);
-      if(held){const id="c"+Date.now().toString(36)+Math.random().toString(36).slice(2,6),at=new Date().toISOString();
-        await RT.db.doc(`held/${RT.uid}`).set({at});
-        await RT.db.doc(`held/${RT.uid}/items/${id}`).set({key:rkey(a),rid:ridFor(rkey(a)),tx,why:mod.why.map(w=>w[1]),name:a.name,where:a.school?a.school.name:a.d.name,st:a.abbr,o,status:"pending",at})}
+      if(held)await holdComment(a,tx,mod,o);
       const why=held?mod.why.map(w=>w[1]):[],list=why.length>1?why.slice(0,-1).join(", ")+" or "+why[why.length-1]:why[0];
       dlg.close();toast(held&&why.length===1&&why[0]===HOLDALL?"Your stars are posted. For now, every comment gets a quick review before it appears.":held?`Your stars are posted. Your comment will appear after a quick review, because it may include ${list.replace(", "+HOLDALL,"").replace(" or "+HOLDALL,"")}.`:a.pend?"Saved. Only you can see them and your rating until we approve the addition.":cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d)}
     catch(err){console.error(err);$("rerr").textContent=writeErr(err)}
@@ -2221,8 +2244,10 @@ async function openRate(a,pre){
   };
   dlg.showModal();dlg.scrollTop=0;form.querySelector("[data-x]").focus({preventScroll:true});
   if(cur?.pend&&!cur.tx)(async()=>{try{   // bring back their held comment so they can fix it
-    const sn=await RT.db.collection(`held/${RT.uid}/items`).where("key","==",key).get();
-    const last=sn.docs.map(x=>x.data()).filter(x=>x.status==="pending").sort((p,q)=>String(q.at).localeCompare(String(p.at)))[0];
+    let last=null;const pid=pendIds()[key];
+    if(pid){const sn=await RT.db.doc(`pending/${pid}`).get();if(sn.exists&&sn.data().status==="pending")last=sn.data()}
+    if(!last){const sn=await RT.db.collection(`held/${RT.uid}/items`).where("key","==",key).get();   // held before the change
+      last=sn.docs.map(x=>x.data()).filter(x=>x.status==="pending").sort((p,q)=>String(q.at).localeCompare(String(p.at)))[0]}
     if(last&&typeof last.tx==="string"&&!$("cm").value){$("cm").value=last.tx.slice(0,500);$("cmn").textContent=$("cm").value.length+"/500"}}catch(e){}})();
 }
 function writeErr(e){
@@ -2231,11 +2256,31 @@ function writeErr(e){
     :"Couldn't save. Check your connection and try again.";
 }
 async function saveRating(a,entry){
-  const key=rkey(a),ref=RT.db.collection("ratings").doc(key),rid=ridFor(key);
+  const key=rkey(a),ref=RT.db.collection("ratings").doc(key);
   const meta={dk:distKey(a.d),name:a.name,title:a.title||ROLES[a.role],st:a.abbr,where:a.school?a.school.name:a.d.name};
-  const snap=await ref.get();
-  if(snap.exists)await ref.update({...meta,r:{[rid]:entry}});
-  else await ref.set({...meta,r:{[rid]:entry}});
+  const snap=await ref.get(),doc=snap.exists?snap.data():null,r=doc&&typeof doc.r==="object"&&doc.r?doc.r:{};
+  await v2(async v1=>{
+    const rid=ridFor(key);
+    if(v1){if(doc)await ref.update({...meta,r:{[rid]:entry}});else await ref.set({...meta,r:{[rid]:entry}});return}
+    const e={...entry,...vSeal(key,r[rid]),del:r[rid]?.del?null:undefined};if(e.del===undefined)delete e.del;
+    if(doc)await ref.update({...meta,w:rid,r:{[rid]:e}});else await ref.set({...meta,w:rid,r:{[rid]:e}});
+    const old=oldRid(key);if(r[old])await ref.update({r:{[old]:null}});   // move a rating saved the old way
+  });
+}
+async function withdrawRating(key){
+  const ref=RT.db.collection("ratings").doc(key),snap=await ref.get(),r=snap.exists&&snap.data().r||{};
+  const old=oldRid(key);if(r[old])await ref.update({r:{[old]:null}});
+  const rid="v"+sha(raterSecret()+"|"+key);
+  if(r[rid]&&!r[rid].del)await ref.update({w:rid,r:{[rid]:{...vSeal(key,r[rid]),del:true,tx:""}}});
+}
+// a comment held for review goes under a random id that only this browser remembers, not under the visitor's id
+const pendIds=()=>{try{const m=JSON.parse(localStorage.getItem("rma-pend")||"{}");return m&&typeof m==="object"?m:{}}catch(e){return{}}};
+async function holdComment(a,tx,mod,o){
+  const key=rkey(a),item={key,rid:ridFor(key),tx,why:mod.why.map(w=>w[1]),name:a.name,where:a.school?a.school.name:a.d.name,st:a.abbr,o,status:"pending",at:new Date().toISOString().slice(0,10)};
+  if(!RT.v1)try{const id=rndHex(12);await RT.db.doc(`pending/${id}`).set(item);try{const m=pendIds();m[key]=id;localStorage.setItem("rma-pend",JSON.stringify(m))}catch(e){}return}
+    catch(e){if(e?.code!=="permission_denied")throw e}
+  const id="c"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);   // the older way, until the new rules are published
+  await RT.db.doc(`held/${RT.uid}`).set({at:item.at});await RT.db.doc(`held/${RT.uid}/items/${id}`).set(item);
 }
 function openProfile(a,rel){RT.prof={a,rel:rel??-1};renderProfile(a,RT.prof.rel);if(!$("profDlg").open){$("profDlg").showModal();$("profDlg").scrollTop=0}}
 function profileBody(a,rel){
@@ -2251,7 +2296,7 @@ function profileBody(a,rel){
    ${st.dims.some(x=>x.avg)?`<div class="sh3">By area</div>`:""}
    <div class="bars"${st.dims.some(x=>x.avg)?"":" hidden"}>${st.dims.map((x,i)=>`<div class="bar"><span>${esc(DIMS[i][0])}</span><i title="${x.n} rating${x.n===1?"":"s"}"><em style="width:${x.avg?x.avg/5*100:0}%"></em></i><b>${x.avg?x.avg.toFixed(1):"–"}</b></div>`).join("")}</div>
    ${shown.length?`<div class="sh3">Comments</div>${shown.map(v=>`<div class="rev${v.hid?" hid":""}"><div class="meta"><span>${"★".repeat(v.o)}<span style="opacity:.3">${"★".repeat(5-v.o)}</span></span><span>${esc(REL[v.rel])}${v.len!=null?` · ${esc(LEN[v.len].toLowerCase())}`:""}</span>${v.yr?`<span>· ${esc(v.yr)}</span>`:""}${v.at?`<span>· posted ${esc(v.at)}</span>`:""}${v.hid?"<span>· hidden</span>":""}${RT.owner&&v.rp?`<span>· reported ${v.rp}×</span>`:""}</div>${v.tx?`<p>${esc(v.tx)}</p>${replyHtml(a,v.id)}`:""}
-     ${v.id===ridFor(key)?`<span class="fine">Your rating</span>`:RT.owner?`<button class="tiny" data-hide="${esc(v.id)}" data-h="${v.hid?0:1}">${v.hid?"Show again":"Hide"}</button>`:`<button class="tiny" data-report="${esc(v.id)}">Report</button>`}</div>`).join("")}`:""}`}`;
+     ${isMine(key,v.id)?`<span class="fine">Your rating</span>`:RT.owner?`<button class="tiny" data-hide="${esc(v.id)}" data-h="${v.hid?0:1}">${v.hid?"Show again":"Hide"}</button>`:`<button class="tiny" data-report="${esc(v.id)}">Report</button>`}</div>`).join("")}`:""}`}`;
 }
 const RPR=["Personal information","Accusation or rumor","Harassment or hate","Not a real experience","Spam or off-topic","Something else"];
 // filter chips, report and hide buttons inside a profile body
@@ -2265,7 +2310,7 @@ function bindProfile(root,a,onRel){
     b.replaceWith(box);
     box.querySelector("[data-c]").onclick=()=>box.replaceWith(b);
     box.querySelectorAll("[data-r]").forEach(x=>x.onclick=async()=>{
-      try{await RT.db.collection("ratings").doc(key).update({rp:{[b.dataset.report]:{[ridFor(key)]:+x.dataset.r}}});
+      try{await v2(v1=>{const me=ridFor(key);return RT.db.collection("ratings").doc(key).update({...(v1?{}:{w:me}),rp:{[b.dataset.report]:{[me]:+x.dataset.r}}})});
         box.replaceWith(Object.assign(document.createElement("span"),{className:"fine",textContent:"Thanks. We'll review it."}))}catch(e){toast(writeErr(e))}});
   });
   root.querySelectorAll("[data-hide]").forEach(b=>b.onclick=async()=>{
@@ -2344,7 +2389,8 @@ function openFix(a){
       await RT.db.doc(`suggestions/${RT.uid}/items/${id}`).set(item);
       if(k==="left"){   // count distinct people who say this person left; three or more shows a quiet "may have moved on"
         const key=rkey(a),ref=RT.db.collection("ratings").doc(key),rid=ridFor(key),meta={dk:distKey(d),name:a.name,title:a.title||ROLES[a.role],st:a.abbr,where:s?s.name:d.name};
-        const sn=await ref.get();if(sn.exists)await ref.update({gone:{[rid]:true}});else await ref.set({...meta,r:{},gone:{[rid]:true}})}
+        const sn=await ref.get();
+        await v2(v1=>{const me=ridFor(key),w=v1?{}:{w:me};return sn.exists?(sn.data().gone||{})[me]?null:ref.update({...w,gone:{[me]:true}}):ref.set({...meta,...w,r:{},gone:{[me]:true}})})}
       dlg.close();toast("Thanks. We'll check it.");
     }catch(err){console.error(err);$("fxErr").textContent=writeErr(err);btn.disabled=false}
   };
@@ -2565,7 +2611,8 @@ async function openReview(){
 async function loadHeld(){
   const el=$("revHeld");
   try{const users=await RT.db.collection("held").get(),items=[];
-    for(const u of users.docs){const its=await RT.db.collection(`held/${u.id}/items`).get();its.docs.forEach(x=>items.push({uid:u.id,id:x.id,...x.data()}))}
+    for(const u of users.docs){const its=await RT.db.collection(`held/${u.id}/items`).get();its.docs.forEach(x=>items.push({path:`held/${u.id}/items/${x.id}`,...x.data()}))}
+    try{(await RT.db.collection("pending").get()).docs.forEach(x=>items.push({path:`pending/${x.id}`,...x.data()}))}catch(e){}   // held comments filed under random ids
     const pend=items.filter(x=>x.status==="pending"&&typeof x.tx==="string").sort((a,b)=>String(a.at).localeCompare(String(b.at)));REVN.held=pend.length;
     el.innerHTML=pend.length?pend.map((x,k)=>`<div class="revitem"><b>${esc(x.name)} · ${esc(x.where)}, ${esc(x.st)}</b><div class="meta">${"★".repeat(num(x.o,1,5))} · flagged for ${esc((x.why||[]).join(", "))} · ${esc(String(x.at||"").slice(0,10))}</div>
       <p style="margin:6px 0 0;white-space:pre-wrap">${esc(x.tx)}</p><div class="btns" style="margin-top:10px"><button class="btn sm pri" data-ok="${k}">Publish</button><button class="btn sm" data-no="${k}">Don't publish</button></div></div>`).join(""):`<p class="sub">Nothing held.</p>`;
@@ -2573,7 +2620,7 @@ async function loadHeld(){
       const x=pend[+(ok||no).dataset[ok?"ok":"no"]],row=(ok||no).closest(".revitem");row.style.opacity=.5;
       try{if(ok)await RT.db.collection("ratings").doc(x.key).update({r:{[x.rid]:{tx:x.tx,pend:false}}});
         else await RT.db.collection("ratings").doc(x.key).update({r:{[x.rid]:{pend:false}}});
-        await RT.db.doc(`held/${x.uid}/items/${x.id}`).update({status:ok?"published":"declined"});
+        await RT.db.doc(x.path).update({status:ok?"published":"declined"});
         row.innerHTML=`<p class="sub">${ok?"Published.":"Not published. The stars stay."}</p>`;REVN.held--;revCount()}catch(err){console.error(err);toast(writeErr(err))}};
   }catch(err){console.error(err);el.innerHTML=`<p class="err">Couldn't load held comments.</p>`}
 }
@@ -2749,7 +2796,7 @@ const distHref=d=>`#d/${d.fips}/${encodeURIComponent(d.id)}`;
 let DP=null;
 // ---- About, guidelines, legal pages and contact (static text; [bracketed] items are for the owner to fill in) ----
 const PH=t=>`<span class="ph">[${t}]</span>`;
-const CO=PH("Company name, LLC"),EFF="December 11, 2026";
+const CO=PH("Company name, LLC"),EFF="December 11, 2026",EFF2="December 15, 2026";
 const PAGES={
 about:{t:"About",h:`<h1>About Rate My School Admin</h1>
 <p class="lede">School leaders shape the daily life of every teacher, student and family in their building. Yet there's no simple, public place to share what it's actually like to work with them or have them lead your child's school.</p>
@@ -2794,15 +2841,14 @@ guidelines:{t:"Content Guidelines",h:`<h1>Content Guidelines</h1><p class="eff">
 <h2>Enforcement</h2>
 <p>We may remove content, limit features or close accounts that break these guidelines or our <a href="#terms">Terms of Use</a>. Our decisions are final, but you're welcome to post a new rating that follows the rules.</p>`},
 
-terms:{t:"Terms of Use",h:`<h1>Terms of Use</h1><p class="eff">Effective ${EFF}</p>
+terms:{t:"Terms of Use",h:`<h1>Terms of Use</h1><p class="eff">Effective ${EFF2}</p>
 <p>These Terms are an agreement between you and ${CO} ("we," "us"), which operates Rate My School Admin (the "Service"). By using the Service, you agree to these Terms and to our <a href="#privacy">Privacy Policy</a> and <a href="#guidelines">Content Guidelines</a>. If you don't agree, please don't use the Service.</p>
 <h2>1. Who can use the Service</h2>
 <p>You must be at least 18 years old to post ratings, comments, corrections or claims. You're responsible for the accuracy of anything you tell us and for keeping your account secure.</p>
 <h2>2. Your content</h2>
 <p>You're responsible for the ratings, comments, corrections and messages you submit ("Your Content"). You confirm that Your Content reflects your own honest, firsthand experience, follows our Content Guidelines and doesn't violate anyone's rights or any law.</p>
 <p>You keep ownership of Your Content. You give us a worldwide, non-exclusive, royalty-free, perpetual license to host, store, display, reproduce, adapt (for example, to fit a page layout), publish and distribute it in connection with the Service. Ratings are shown without your name.</p>
-<h2>3. Moderation</h2>
-<p>We may screen, hold, decline, remove or restore content at our discretion, including through automated checks and human review, as described in our Content Guidelines. We don't edit what you write. We have no obligation to publish or keep any content.</p>
+<h2>3. Moderation</h2><p>We may screen, hold, decline, remove or restore content at our discretion, including through automated checks and human review, as described in our <a href="#guidelines">Content Guidelines</a>. We don't edit what you write, and we don't add our own commentary to it: content is published as written or not at all. We have no obligation to publish or keep any content.</p>
 <h2>4. Information about administrators</h2>
 <p>Profiles of school administrators are built from public sources and describe people in their public, professional roles. We work to keep them accurate but can't guarantee it. Ratings and comments are the opinions of the people who post them, not statements of fact by us.</p>
 <h2>5. Things you may not do</h2>
@@ -2811,8 +2857,7 @@ terms:{t:"Terms of Use",h:`<h1>Terms of Use</h1><p class="eff">Effective ${EFF}<
 <li>Manipulate ratings, for example with multiple accounts, coordinated or paid ratings, or rating yourself.</li>
 <li>Scrape, copy or harvest data from the Service in bulk, or use automated tools to access it, without our written permission.</li>
 <li>Interfere with the Service's security or operation.</li></ul>
-<h2>6. Reporting and takedown requests</h2>
-<p>To report content, use the Report link on a comment or <a href="#contact">contact us</a>. For copyright complaints, send a notice that meets the requirements of the Digital Millennium Copyright Act to our designated agent at ${PH("legal email")}, ${PH("mailing address")}.</p>
+<h2>6. Reporting, takedown and legal requests</h2><p>To report content, use the Report link on a comment or <a href="#contact">contact us</a>. Our <a href="#legal">Legal requests</a> page explains how we handle demands to remove content or identify a rater: we act only on binding legal process, and we can't identify who wrote a rating. For copyright complaints, send a notice that meets the requirements of the Digital Millennium Copyright Act to our designated agent at ${PH("legal email")}, ${PH("mailing address")}.</p>
 <h2>7. Our content and the Service</h2>
 <p>The Service's design, software and compilation of data belong to us or our licensors. We may change, suspend or stop any part of the Service at any time.</p>
 <h2>8. Disclaimers</h2>
@@ -2830,32 +2875,29 @@ terms:{t:"Terms of Use",h:`<h1>Terms of Use</h1><p class="eff">Effective ${EFF}<
 <h2>14. Contact</h2>
 <p>Questions? <a href="#contact">Contact us</a>.</p>`},
 
-privacy:{t:"Privacy Policy",h:`<h1>Privacy Policy</h1><p class="eff">Effective ${EFF}</p>
-<p>This policy explains what information ${CO} ("we") collects through Rate My School Admin, how we use it and the choices you have.</p>
+privacy:{t:"Privacy Policy",h:`<h1>Privacy Policy</h1><p class="eff">Effective ${EFF2}</p>
+<p>This policy explains what information ${CO} ("we") collects through Rate My School Admin, how we use it and the choices you have. The short version: you don't need an account to rate, and we've set things up so that we can't tell who wrote a rating, even if someone demands it.</p>
+<h2>How ratings stay anonymous</h2>
+<ul><li><b>No account needed.</b> When you first visit, your browser gets a random visitor number. It isn't tied to your name or email.</li>
+<li><b>Ratings aren't filed under you.</b> Each rating is filed under a code made from a secret that's created and kept only in your browser. We never receive that secret, so neither we nor anyone who gets our records can tell which visitor wrote which rating.</li>
+<li><b>Comments held for review aren't filed under you either.</b> They're stored under a random number that only your browser remembers, so you can come back and edit.</li>
+<li><b>The trade-off:</b> if you clear your browser's data or switch devices, you can't edit or delete ratings you left before. They stay up, still anonymous.</li></ul>
 <h2>Information you give us</h2>
-<ul><li><b>Ratings and comments,</b> including how you know the person and how long. These are public but shown without your name.</li>
-<li><b>Account information,</b> such as your email address, used to sign in and to limit each person to one rating per administrator.</li>
-<li><b>Corrections, additions, reports and messages</b> you send us, including any name or email you include.</li></ul>
+<ul><li>Ratings and comments, including how you know the person and roughly how long. These are public but never shown with a name.</li>
+<li>Corrections, additions, reports and messages you send us, including any name or email you choose to include.</li>
+<li>If you're an administrator who claims a profile: your work email, used once to send a verification code, and your sign-in if you choose to sign in.</li></ul>
 <h2>Information collected automatically</h2>
-<p>Like most websites, we receive technical information such as your IP address, browser type, device and pages visited. We use it to run and secure the Service and to prevent fake or abusive ratings. We use only the cookies and similar storage needed for the site to work and to remember simple preferences. We don't use advertising cookies.</p>
+<p>Our hosting provider, Google Firebase, processes technical information such as your IP address and browser type to deliver pages and protect the Service from attacks. We don't turn on request logging, we don't keep records of visitors' IP addresses, and we never connect IP addresses to ratings. Your browser stores the visitor number, the rating secret and simple preferences. We don't use advertising cookies or trackers.</p>
 <h2>Information about administrators</h2>
 <p>We collect the names, titles and workplaces of school administrators from public sources, such as state and county education directories and school websites, and list them only in their professional roles. Administrators can ask us to correct their information through "Suggest a correction" or by <a href="#contact">contacting us</a>.</p>
 <h2>How we use information</h2>
-<ul><li>To operate the Service, publish ratings and keep profiles accurate</li>
-<li>To moderate content and enforce our <a href="#guidelines">Content Guidelines</a> and <a href="#terms">Terms</a></li>
-<li>To detect and prevent fraud, abuse and security problems</li>
-<li>To respond to your messages and requests</li>
-<li>To understand how the Service is used and improve it</li></ul>
+<ul><li>To operate the Service, publish ratings and keep profiles accurate</li><li>To moderate content and enforce our <a href="#guidelines">Content Guidelines</a> and <a href="#terms">Terms</a></li><li>To detect and prevent fake or abusive ratings, using patterns in the ratings themselves, not who wrote them</li><li>To respond to your messages and requests</li></ul>
 <h2>How we share information</h2>
-<p>We don't sell your personal information or share it for targeted advertising. We share it only:</p>
-<ul><li>with service providers that host and run the Service for us, under confidentiality obligations;</li>
-<li>when required by law, such as a valid subpoena or court order, or to protect the safety and rights of people or the Service;</li>
-<li>as part of a merger, acquisition or sale of assets, subject to this policy.</li></ul>
-<p>We never show other visitors who wrote a rating.</p>
+<p>We don't sell personal information or share it for advertising. We share it only with service providers that host and run the Service for us, as part of a merger or sale of the business (subject to this policy), or when legally required. Before handing anything over, we require a court order or other binding legal process, and we tell the person affected when we're allowed to. Because of how ratings are stored, we have nothing that identifies who wrote one. See <a href="#legal">Legal requests</a>.</p>
 <h2>Retention</h2>
-<p>We keep ratings while they're published and account information while your account is active. If you delete a rating, it's removed from the site; we may keep limited records for a reasonable time to prevent abuse or meet legal obligations.</p>
+<p>Ratings stay up while they're published. If you delete a rating, its text and score come off the site right away; a small marker without text stays so the rating can't be brought back, and it isn't linked to you. Messages and suggestions are kept while we need them to handle your request, and no longer than a year after that.</p>
 <h2>Your choices and rights</h2>
-<p>You can edit or delete your own ratings at any time. Depending on where you live, you may have rights to access, correct, delete or get a copy of your personal information. To make a request, <a href="#contact">contact us</a>. We won't treat you differently for exercising these rights.</p>
+<p>You can edit or delete your own ratings from the same browser at any time. Depending on where you live, you may have rights to access, correct, delete or get a copy of your personal information. To make a request, <a href="#contact">contact us</a>. We won't treat you differently for exercising these rights. We can't find ratings by person, because we don't know who wrote them.</p>
 <h2>Children</h2>
 <p>The Service is for adults. It isn't directed to anyone under 18, and we don't knowingly collect personal information from minors. If you believe someone under 18 has given us information, <a href="#contact">contact us</a> and we'll delete it.</p>
 <h2>Security</h2>
@@ -2864,6 +2906,22 @@ privacy:{t:"Privacy Policy",h:`<h1>Privacy Policy</h1><p class="eff">Effective $
 <p>We may update this policy and will post the new version with a new effective date.</p>
 <h2>Contact</h2>
 <p><a href="#contact">Contact us</a>, or write to ${CO}, ${PH("mailing address")}.</p>`},
+
+legal:{t:"Legal requests",h:`<h1>Legal requests and transparency</h1><p class="eff">Effective ${EFF2}</p>
+<p>People sometimes ask us to identify who wrote a rating, or to remove one. This page explains what we do, so raters and administrators both know what to expect.</p>
+<h2>What we can and can't hand over</h2>
+<p>We built the site so that we can't tell who wrote a rating. Ratings are filed under a code made from a secret that lives only in the rater's browser. No account, name or email is needed to rate. We don't keep logs of visitors' IP addresses. So even under a court order, we have nothing that identifies a rater.</p>
+<p>What we do hold: the ratings and comments themselves, which are public anyway; messages, corrections and suggestions people send us, with any contact details they chose to include; and, for administrators who claim a profile, the work email used to verify them.</p>
+<h2>Requests to identify someone</h2>
+<ul><li>We respond only to a subpoena, court order or other binding legal process. Letters, emails and demands from a school, district or lawyer aren't enough.</li>
+<li>We review each request and push back on ones that are overbroad or target protected opinions. Many courts require the person asking to show that a specific statement is false and harmful before anyone is unmasked.</li>
+<li>Unless the law or a court forbids it, we tell the person whose information is requested, with enough time for them to object.</li>
+<li>We hand over only what the order requires, and for ratings we have nothing that identifies the writer.</li></ul>
+<h2>Requests to remove content</h2>
+<p>Anyone can use the Report link on a comment. Administrators can also claim their profile and post a public reply. We remove a comment when it breaks our <a href="#guidelines">Content Guidelines</a>: false statements of fact, accusations of crimes, private or family matters, students' names, contact details or hate. We don't remove honest opinions because the person disagrees with them, and we never take payment to change or hide anything. We remove or keep comments as written: we never edit someone's words or add our own commentary to them. To ask about a specific comment, <a href="#contact">contact us</a> and choose "A comment about me" or "Legal or copyright". Copyright notices go to our designated agent at ${PH("legal email")}.</p>
+<h2>Transparency report</h2>
+<p>Each January we'll publish how many legal requests we received the year before, what kind they were, and how we responded.</p>
+<p>Questions? <a href="#contact">Contact us</a>, or write to ${CO}, ${PH("mailing address")}.</p>`},
 
 contact:{t:"Contact us",h:`<h1>Contact us</h1>
 <p class="lede">Questions, corrections, press or a concern about a comment? Send us a note and we'll get back to you.</p>

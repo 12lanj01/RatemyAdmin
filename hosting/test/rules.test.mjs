@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import crypto from "node:crypto";
 import { initializeTestEnvironment, assertSucceeds, assertFails } from "@firebase/rules-unit-testing";
-import { doc, getDoc, setDoc, updateDoc, deleteField, FieldPath } from "firebase/firestore";
+import { doc, getDoc, getDocs, setDoc, updateDoc, deleteField, FieldPath, collection } from "firebase/firestore";
 
 const OWNER = "ownerUid12345";
 let env;
@@ -95,4 +95,67 @@ test("profiles and replies only for the verified person", async () => {
 test("rid hash matches the page's", async () => {
   const { sha256hex } = await import("../src/sha256.js");
   assert.equal("r" + sha256hex("alice|" + KEY), rid("alice", KEY));
+});
+
+// ---- v2 ratings: filed under a secret only the rater's browser holds; changes need the commitment's preimage
+const H = (s) => crypto.createHash("sha256").update(s).digest("hex");
+const vid = (sec, key) => "v" + H(sec + "|" + key);
+const pOf = (sec, key, n) => H(sec + "|" + key + "|" + n);
+const vEntry = (sec, key, n, extra = {}) => ({ ...entry, n, c: H(pOf(sec, key, n)), ...extra });
+
+test("v2 ratings: anyone can add one; only the secret's holder can change or withdraw it", async () => {
+  await env.clearFirestore();
+  const a = as("alice"), b = as("bob"), S = "s".repeat(64), k = vid(S, KEY);
+  // create with w naming the entry; no proof on create
+  await assertSucceeds(setDoc(doc(a, "ratings", KEY), { ...meta, w: k, r: { [k]: vEntry(S, KEY, "n1") } }));
+  // a proof on create is refused (another key)
+  const k2 = vid("t".repeat(64), KEY);
+  await assertFails(updateDoc(doc(b, "ratings", KEY), "w", k2, new FieldPath("r", k2), { ...vEntry("t".repeat(64), KEY, "n1"), p: "0".repeat(64) }));
+  // bob (no secret) can't change alice's entry: wrong or missing preimage
+  await assertFails(updateDoc(doc(b, "ratings", KEY), "w", k, new FieldPath("r", k, "o"), 1));
+  await assertFails(updateDoc(doc(b, "ratings", KEY), "w", k, new FieldPath("r", k), { ...vEntry("x", KEY, "n9"), p: "0".repeat(64) }));
+  // naming one entry and touching another is refused
+  await assertFails(updateDoc(doc(b, "ratings", KEY), "w", k2, new FieldPath("r", k, "o"), 1));
+  // the holder edits with the preimage and a new commitment
+  await assertSucceeds(updateDoc(doc(a, "ratings", KEY), "w", k, new FieldPath("r", k), { ...vEntry(S, KEY, "n2", { o: 2 }), p: pOf(S, KEY, "n1") }));
+  // replaying the now-public old preimage fails
+  await assertFails(updateDoc(doc(b, "ratings", KEY), "w", k, new FieldPath("r", k), { ...vEntry("x", KEY, "n3", { o: 1 }), p: pOf(S, KEY, "n1") }));
+  // keeping the same commitment is refused
+  await assertFails(updateDoc(doc(a, "ratings", KEY), "w", k, new FieldPath("r", k, "p"), pOf(S, KEY, "n2")));
+  // owner's flags can't be touched; bad stars refused
+  await assertFails(updateDoc(doc(a, "ratings", KEY), "w", k, new FieldPath("r", k), { ...vEntry(S, KEY, "n3", { hid: false }), p: pOf(S, KEY, "n2") }));
+  await assertFails(updateDoc(doc(a, "ratings", KEY), "w", k, new FieldPath("r", k), { ...vEntry(S, KEY, "n3", { o: 9 }), p: pOf(S, KEY, "n2") }));
+  // withdraw: a tombstone with the preimage
+  await assertSucceeds(updateDoc(doc(a, "ratings", KEY), "w", k, new FieldPath("r", k), { ...vEntry(S, KEY, "n3", { del: true, tx: "" }), p: pOf(S, KEY, "n2") }));
+  // nobody but the owner removes the entry outright
+  await assertFails(updateDoc(doc(a, "ratings", KEY), "w", k, new FieldPath("r", k), deleteField()));
+  await assertSucceeds(updateDoc(doc(as(OWNER), "ratings", KEY), new FieldPath("r", k, "hid"), true));
+});
+
+test("v2 reports and 'has left' marks: add only", async () => {
+  await env.clearFirestore();
+  const a = as("alice"), b = as("bob"), S = "s".repeat(64), T = "t".repeat(64), k = vid(S, KEY), kb = vid(T, KEY);
+  await assertSucceeds(setDoc(doc(a, "ratings", KEY), { ...meta, w: k, r: { [k]: vEntry(S, KEY, "n1") } }));
+  await assertSucceeds(updateDoc(doc(b, "ratings", KEY), "w", kb, new FieldPath("rp", kb, k), 2));
+  await assertFails(updateDoc(doc(a, "ratings", KEY), "w", kb, new FieldPath("rp", kb, k), 1));
+  await assertFails(updateDoc(doc(a, "ratings", KEY), "w", kb, new FieldPath("rp", kb), deleteField()));
+  await assertSucceeds(updateDoc(doc(b, "ratings", KEY), "w", kb, new FieldPath("gone", kb), true));
+  await assertFails(updateDoc(doc(a, "ratings", KEY), "w", kb, new FieldPath("gone", kb), false));
+  // a v1 writer still works alongside
+  await assertSucceeds(updateDoc(doc(b, "ratings", KEY), new FieldPath("r", rid("bob", KEY)), entry));
+});
+
+test("held comments: random ids, not filed under the visitor; only the owner lists or decides", async () => {
+  await env.clearFirestore();
+  const a = as("alice"), b = as("bob"), o = as(OWNER), id = "p".repeat(24);
+  const item = { key: KEY, rid: vid("s".repeat(64), KEY), tx: "held text", why: ["x"], name: "N", where: "W", st: "NJ", o: 3, status: "pending", at: "2026-12-14" };
+  await assertSucceeds(setDoc(doc(a, "pending", id), item));
+  await assertFails(setDoc(doc(a, "pending", "short"), item));
+  await assertFails(setDoc(doc(a, "pending", "q".repeat(24)), { ...item, status: "published" }));
+  await assertFails(setDoc(doc(a, "pending", "r".repeat(24)), { ...item, uid: "alice" }));
+  await assertSucceeds(getDoc(doc(b, "pending", id)));
+  await assertFails(getDocs(collection(b, "pending")));
+  await assertFails(updateDoc(doc(a, "pending", id), { status: "published" }));
+  await assertSucceeds(getDocs(collection(o, "pending")));
+  await assertSucceeds(updateDoc(doc(o, "pending", id), { status: "published" }));
 });
