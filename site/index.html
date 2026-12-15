@@ -342,6 +342,8 @@ a.rsum{text-decoration:none}
 /* people */
 .detail{padding-block:26px 4px}
 .detail h2{font-size:26px}
+.thx{margin:4px 0 18px}.thx h3{font-size:16px;font-family:Inter,sans-serif;letter-spacing:0;margin:0 0 4px}.thx p{color:var(--mute);margin:0 0 10px;line-height:1.45}.thxl{list-style:none;margin:0;padding:0}.thxl li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line)}.thxl small{color:var(--mute);display:block}
+.great{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--soft);border:1px solid var(--line)}.great b{display:block}.great span{color:var(--mute);font-size:14px}
 .dhead{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap;margin-bottom:6px}
 .groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px 28px;margin-top:14px}
 .group{margin-top:16px}.group h3{font-size:12px;font-family:Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:var(--mute);margin-bottom:2px}
@@ -558,6 +560,7 @@ a.rsum{text-decoration:none}
 <dialog class="sheet" id="addDlg" aria-labelledby="addTitle"></dialog>
 <dialog class="sheet" id="revDlg" aria-labelledby="revTitle"></dialog>
 <dialog class="sheet" id="claimDlg" aria-labelledby="claimTitle"></dialog>
+<dialog class="sheet" id="thxDlg" aria-labelledby="thxTitle"></dialog>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script>
@@ -2237,7 +2240,7 @@ async function openRate(a,pre){
     try{await saveRating(a,entry);if(!cur)logDay(a);
       if(held)await holdComment(a,tx,mod,o);
       const why=held?mod.why.map(w=>w[1]):[],list=why.length>1?why.slice(0,-1).join(", ")+" or "+why[why.length-1]:why[0];
-      dlg.close();toast(held&&why.length===1&&why[0]===HOLDALL?"Your stars are posted. For now, every comment gets a quick review before it appears.":held?`Your stars are posted. Your comment will appear after a quick review, because it may include ${list.replace(", "+HOLDALL,"").replace(" or "+HOLDALL,"")}.`:a.pend?"Saved. Only you can see them and your rating until we approve the addition.":cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d);if($("fgt")?.checked)forgetMe()}
+      dlg.close();afterRate(a,!cur,held&&why.length===1&&why[0]===HOLDALL?"Your stars are posted. For now, every comment gets a quick review before it appears.":held?`Your stars are posted. Your comment will appear after a quick review, because it may include ${list.replace(", "+HOLDALL,"").replace(" or "+HOLDALL,"")}.`:a.pend?"Saved. Only you can see them and your rating until we approve the addition.":cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d);if($("fgt")?.checked)forgetMe()}
     catch(err){console.error(err);$("rerr").textContent=writeErr(err)}
     finally{btn.disabled=false}
   };
@@ -2246,6 +2249,57 @@ async function openRate(a,pre){
     let last=null;const pid=pendIds()[key];
     if(pid){const sn=await RT.db.doc(`pending/${pid}`).get();if(sn.exists&&sn.data().status==="pending")last=sn.data()}
     if(last&&typeof last.tx==="string"&&!$("cm").value){$("cm").value=last.tx.slice(0,500);$("cmn").textContent=$("cm").value.length+"/500"}}catch(e){}})();
+}
+// ---- after rating: share the school's page, and rate the other leaders there (no email, nothing stored) ----
+const absUrl=h=>location.origin+location.pathname+h;
+async function shareLink(url,text,title){
+  try{if(navigator.share){await navigator.share({title,text,url});return true}}catch(e){if(e?.name==="AbortError")return false}
+  try{await navigator.clipboard.writeText(text+" "+url);toast("Link copied. Paste it anywhere.");return true}catch(e){prompt("Copy this link:",url);return false}
+}
+function afterRate(a,isNew,msg){
+  if(a.pend){toast(msg);return}
+  const s=a.school,place=s?s.name:a.d.name,href=s?schoolHref(s):distHref(a.d);
+  const others=admins.filter(x=>x!==a&&!x.pend&&(s?x.school===s:(!x.school&&x.d===a.d))&&!myEntry(x)).slice(0,6);
+  const dlg=$("thxDlg");
+  dlg.innerHTML=`<form method="dialog"><div class="shd"><div><h2 id="thxTitle">${isNew?"Thanks for rating":"Saved"}</h2><div class="sub">${esc(msg)}</div></div><button type="button" class="btn sm" data-x aria-label="Close">Close</button></div>
+  <div class="sbody">
+    <section class="thx"><h3>Help your colleagues find ${esc(place)}</h3><p>Ratings get useful once a few people weigh in. Share the page. Your rating stays anonymous, and the link doesn't say who sent it.</p>
+      <button type="button" class="btn pri" data-share>Share ${esc(place)}'s page</button></section>
+    ${others.length?`<section class="thx"><h3>Others at ${esc(place)}</h3><p>While you're here: you can rate them too, each one anonymously.</p>
+      <ul class="thxl">${others.map(x=>`<li><span><b>${esc(x.name)}</b> <small>${esc(titleOf(x))}</small></span><button type="button" class="btn sm" data-rate2="${x.i}">Rate</button></li>`).join("")}</ul></section>`:""}
+  </div></form>`;
+  dlg.querySelector("[data-x]").onclick=()=>dlg.close();
+  dlg.querySelector("[data-share]").onclick=()=>shareLink(absUrl(href),`I rated our ${a.role==="principal"?"principal":"school leaders"} anonymously on Rate My School Admin. Add yours:`,place);
+  dlg.querySelectorAll("[data-rate2]").forEach(b=>b.onclick=()=>{dlg.close();openRate(admins[+b.dataset.rate2])});
+  dlg.showModal();
+}
+// ---- "great leader" card: a picture people can post, for leaders rated highly by at least 3 people ----
+const GREAT={n:3,o:4.5};
+function greatStats(a){const st=stats(entries(rkey(a)));return st.n>=GREAT.n&&st.o>=GREAT.o?st:null}
+function cardCanvas(a,st){
+  const W=1200,H=630,c=document.createElement("canvas");c.width=W;c.height=H;const g=c.getContext("2d");
+  g.fillStyle="#12463a";g.fillRect(0,0,W,H);
+  g.fillStyle="#f2b705";g.fillRect(0,0,W,12);
+  const fit=(t,max,size,weight)=>{let f=size;do{g.font=`${weight} ${f}px "Inter Tight",Inter,Arial,sans-serif`;f-=2}while(g.measureText(t).width>max&&f>20);return t};
+  g.fillStyle="#bfe6d6";fit("HIGHLY RATED SCHOOL LEADER",1000,30,600);g.fillText("HIGHLY RATED SCHOOL LEADER",80,110);
+  g.fillStyle="#ffffff";fit(a.name,1040,84,800);g.fillText(a.name,80,210);
+  const sub=a.school?`${titleOf(a)} · ${a.school.name}`:titleOf(a);g.fillStyle="#e7f4ee";fit(sub,1040,36,500);g.fillText(sub,80,270);
+  const loc=`${a.d.name}, ${a.abbr}`;g.fillStyle="#bfe6d6";fit(loc,1040,28,500);g.fillText(loc,80,315);
+  g.fillStyle="#f2b705";g.font=`700 64px Arial,sans-serif`;let x=80;for(let i=1;i<=5;i++){g.globalAlpha=st.o>=i-.25?1:.3;g.fillText("★",x,430);x+=68}g.globalAlpha=1;
+  g.fillStyle="#ffffff";g.font=`700 56px "Inter Tight",Inter,Arial,sans-serif`;g.fillText(st.o.toFixed(1),x+24,428);
+  g.fillStyle="#e7f4ee";g.font=`500 30px Inter,Arial,sans-serif`;g.fillText(`from ${st.n} anonymous ratings by people who work with them`,80,490);
+  g.fillStyle="#ffffff";g.font=`700 32px "Inter Tight",Inter,Arial,sans-serif`;g.fillText("Rate My School Admin",80,575);
+  g.fillStyle="#bfe6d6";g.font=`500 26px Inter,Arial,sans-serif`;const host=location.host||"ratemyschooladmin";g.textAlign="right";g.fillText(host,W-80,575);g.textAlign="left";
+  return c;
+}
+async function shareCard(a){
+  const st=greatStats(a);if(!st)return;
+  const c=cardCanvas(a,st),url=absUrl(personHref(a)),name=`${a.name.replace(/[^A-Za-z0-9]+/g,"-")}-highly-rated.png`;
+  const blob=await new Promise(r=>c.toBlob(r,"image/png"));
+  const text=`${a.name} is highly rated by the people who work with them: ${st.o.toFixed(1)} out of 5 from ${st.n} anonymous ratings.`;
+  try{const f=new File([blob],name,{type:"image/png"});if(navigator.canShare?.({files:[f]})){await navigator.share({files:[f],text,url});return}}catch(e){if(e?.name==="AbortError")return}
+  const u=URL.createObjectURL(blob),l=document.createElement("a");l.href=u;l.download=name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
+  toast("Card downloaded. Post it with the link to the profile.");
 }
 function writeErr(e){
   return e?.code==="invalid_argument"?"You don't have permission to rate here. Ask the owner for Contributor access."
@@ -2751,9 +2805,11 @@ function renderPersonPage(){
   ${mine?"":`<section class="ratecta" aria-label="Rate ${esc(a.name)}"><div><b>${entries(rkey(a)).length?`Know ${esc(a.name.split(" ")[0])}? Add your rating`:RT.off?`Sign in to see and add ratings for ${esc(a.name.split(" ")[0])}`:`Be the first to rate ${esc(a.name.split(" ")[0])}`}</b><span>Anonymous · takes about 30 seconds</span><br><button type="button" class="go">Rate ${esc(a.name.split(" ")[0])} →</button></div>
     <div class="bigstars" role="group" aria-label="Overall rating">${[1,2,3,4,5].map(k=>`<button type="button" data-pre="${k}" aria-label="${k} star${k>1?"s":""}">★</button>`).join("")}</div></section>`}
   ${claimLine(a)}
+  ${greatStats(a)&&!(OPS.people[rkey(a)]?.m==="hide")?`<section class="great" aria-label="Recognition"><div><b>Highly rated by the people who work with ${esc(a.name.split(" ")[0])}</b><span>${greatStats(a).o.toFixed(1)} out of 5 from ${greatStats(a).n} anonymous ratings. Share a card to recognize them.</span></div><button type="button" class="btn" data-card>Share recognition card</button></section>`:""}
   ${entries(rkey(a)).length?`<section class="box pbody" style="margin-top:16px" aria-label="Ratings">${profileBody(a,PP.rel)}</section>`:""}
   <p class="fine" style="margin-top:14px">${srcLine(a)} <button class="linkbtn" data-add-r="${a.i}" style="font-size:inherit;color:var(--mute);font-weight:500">Suggest a correction</button></p>`;
   bindProfile($("personPage"),a,r=>{PP.rel=r;renderPersonPage()});
+  const cb=$("personPage").querySelector("[data-card]");if(cb)cb.onclick=()=>shareCard(a);
   const bs=$("personPage").querySelector(".bigstars");
   if(bs){const lit=k=>bs.querySelectorAll("button").forEach((b,i)=>b.classList.toggle("on",i<k));
     bs.querySelectorAll("button").forEach(b=>{b.onmouseenter=()=>lit(+b.dataset.pre);b.onfocus=()=>lit(+b.dataset.pre);b.onclick=e=>{e.stopPropagation();openRate(a,+b.dataset.pre)}});
