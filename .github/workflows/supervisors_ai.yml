@@ -3,11 +3,16 @@ name: supervisors-ai
 # (agent_extract.py). Run it by hand: pick states and how many districts. Needs the repository
 # secret ANTHROPIC_API_KEY. High-confidence people go straight into the data; the rest land in
 # out/agent_review.csv for a look. Each district is marked as read, so the next run moves on.
+# Rollout: the schedule reads 20 unread districts in every state (ALL) four times a day, about 1,000 per run.
+# Once every district with a website has been read it finds nothing to do and costs nothing. To pause it,
+# disable this workflow in the Actions tab.
 on:
+  schedule:
+    - cron: "47 1,7,13,19 * * *"   # off the crawl's :17 slots
   workflow_dispatch:
     inputs:
-      states: {description: "States, e.g. TX or NJ,OH", required: true, default: "TX"}
-      limit: {description: "How many districts to read in each state this run", default: "100"}
+      states: {description: "States, e.g. TX or NJ,OH, or ALL for every state with unread districts", required: true, default: "ALL"}
+      limit: {description: "How many districts to read in each state this run", default: "20"}
       redo_thin: {description: "Re-read districts that showed a near-empty page last time", type: boolean, default: false}
       model: {description: "Claude model", default: "claude-haiku-5-5"}
       verify_only: {description: "Skip reading new districts; only double-check the unsure people already on file (free)", type: boolean, default: false}
@@ -27,7 +32,7 @@ jobs:
         if: ${{ !inputs.verify_only }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python agent_extract.py --states "${{ inputs.states }}" --limit "${{ inputs.limit }}" --model "${{ inputs.model }}" --max-minutes 300 ${{ inputs.redo_thin && '--redo-thin' || '' }}
+        run: python agent_extract.py --states "${{ inputs.states || 'ALL' }}" --limit "${{ inputs.limit || '20' }}" --model "${{ inputs.model || 'claude-haiku-5-5' }}" --max-minutes 300 ${{ inputs.redo_thin && '--redo-thin' || '' }}
       - name: double-check the unsure people on their pages (free, no Claude calls)
         if: ${{ !cancelled() }}
         run: python agent_verify.py
@@ -39,4 +44,4 @@ jobs:
         run: |
           git config user.name "rma-bot" && git config user.email "rma-bot@users.noreply.github.com"
           git add sources/agent out/agent_review.csv 2>/dev/null || true
-          bash save_results.sh "${{ inputs.verify_only && 'Unsure AI supervisors double-checked' || format('Supervisors read by AI: {0} ({1} districts)', inputs.states, inputs.limit) }}"
+          bash save_results.sh "${{ inputs.verify_only && 'Unsure AI supervisors double-checked' || format('Supervisors read by AI: {0} ({1} districts each)', inputs.states || 'ALL', inputs.limit || '20') }}"
