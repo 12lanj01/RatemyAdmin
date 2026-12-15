@@ -1,3 +1,4 @@
+import crypto from "node:crypto";
 // Builds the Firebase Hosting copy of the site into public/ and the access rules into build/.
 //   node build.mjs            (Node only)
 // OWNER_UID: the owner's Firebase sign-in id, from the environment or a git-ignored .owner file next to this one.
@@ -50,6 +51,9 @@ const swaps = [
   [/https:\/\/cdn\.jsdelivr\.net\/npm\/d3@[^"]+\/d3\.min\.js/, "/vendor/d3.min.js"],
   [/https:\/\/cdn\.jsdelivr\.net\/npm\/topojson-client@[^"]+\/topojson-client\.min\.js/, "/vendor/topojson-client.min.js"],
 ];
+// data/index.json is cached for an hour; stamp it with its content hash so a new build never pairs fresh page code with an old index
+const idxHash = crypto.createHash("sha1").update(fs.readFileSync(path.join(pub, "data", "index.json"))).digest("hex").slice(0, 10);
+swaps.push([/d3\.json\("data\/index\.json"\)/, `d3.json("data/index.json?v=${idxHash}")`]);
 for (const [re, to] of swaps) { if (!re.test(html)) throw new Error("index.html no longer has " + re); html = html.replace(re, to); }
 if (/fonts\.googleapis|fonts\.gstatic|cdn\.jsdelivr/.test(html)) throw new Error("index.html still loads something from another company");
 html = html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex, nofollow">');   // test address: keep it out of search engines
