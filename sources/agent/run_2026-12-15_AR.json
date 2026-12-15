@@ -1,0 +1,636 @@
+{
+ "state": "AR",
+ "districts": [
+  {
+   "id": "0507840",
+   "name": "HOPE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hpsdistrict.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0511880",
+   "name": "QUITMAN SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://quitman.k12.ar.us/\", waiting until \"domcontentloade"
+  },
+  {
+   "id": "0500065",
+   "name": "LAFAYETTE COUNTY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.lcscougars.org/",
+    "https://www.lcscougars.org/page/administration",
+    "https://www.lcscougars.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Harvey Sellers",
+     "title": "Federal Programs/Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.lcscougars.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Jobe",
+     "title": "Special Education LEA",
+     "where": "district",
+     "source": "https://www.lcscougars.org/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lindsay Walters",
+     "title": "Special Education LEA",
+     "where": "district",
+     "source": "https://www.lcscougars.org/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0509270",
+   "name": "MAMMOTH SPRING SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mammothspringschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0514505",
+   "name": "IOTA COMMUNITY SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://ar.iotaschools.org/",
+    "https://ar.iotaschools.org/about/leadership/",
+    "https://ar.iotaschools.org/iota-leadership-academy-6-8/",
+    "https://ar.iotaschools.org/iota-leadership-academy-kindergarten/",
+    "https://ar.iotaschools.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0500002",
+   "name": "SAU-TECH CAREER CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.sautech.edu/",
+    "https://www.sautech.edu/career-placement-services",
+    "https://www.sautech.edu/programs-degrees/business-administration",
+    "https://www.sautech.edu/programs-degrees/medical-office-administration",
+    "https://www.sautech.edu/contact"
+   ],
+   "people": [
+    {
+     "name": "Marcus Copeland",
+     "title": "Director of Student Success and Academic Engagement",
+     "where": "district",
+     "source": "https://www.sautech.edu/career-placement-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0500052",
+   "name": "SOUTH ARK CAREER CENTER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southark.edu/programs/career.htm",
+    "https://www.southark.edu/documents/about/administration/arboretum/21122106",
+    "https://www.southark.edu/page/administrative-procedures-manual-apm",
+    "https://www.southark.edu/page/business-and-leadership-training",
+    "https://www.southark.edu/page/student-help"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0500053",
+   "name": "WESTARK TECHNICAL CENTER",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.uafortsmith.edu/\nCall log:\nnavigating to \"http://www.uafortsmith.edu"
+  },
+  {
+   "id": "0500054",
+   "name": "ASU THREE RIVERS CAREER CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.asutr.edu/",
+    "https://www.asutr.edu/o/asutr/page/healthcare-administration",
+    "https://www.asutr.edu/page/healthcare-administration",
+    "https://www.asutr.edu/page/student-support-services-trio",
+    "https://www.asutr.edu/staff"
+   ],
+   "people": [
+    {
+     "name": "Aurora Adney",
+     "title": "Director of Assessment",
+     "where": "district",
+     "source": "https://www.asutr.edu/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Tara Bratton",
+     "title": "Coordinator Concurrent Enrollment Program",
+     "where": "district",
+     "source": "https://www.asutr.edu/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "John Bratton",
+     "title": "Director Malvern Career Center",
+     "where": "district",
+     "source": "https://www.asutr.edu/staff",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Vergina Smith-Joachim",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.asutr.edu/page/student-support-services-trio",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0500056",
+   "name": "ASU BEEBE REGIONAL CAREER CENTER - SEARCY",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.foothills.tec.ar.us/\", waiting until \"domconten"
+  },
+  {
+   "id": "0500057",
+   "name": "NATIONAL PARK TECHNOLOGY CENTER",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.npcc.edu/\nCall log:\nnavigating to \"http://www.npcc.edu/\", waiting un"
+  },
+  {
+   "id": "0500058",
+   "name": "UA-PTC TECHNICAL CENTER",
+   "status": "found",
+   "pages": [
+    "https://uaptc.edu/",
+    "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff"
+   ],
+   "people": [
+    {
+     "name": "Barnello, Joseph",
+     "title": "Veterans Upward Bound Project Coordinator",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Boski, James",
+     "title": "Veteran's Services Coordinator",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Bournes-McNutt, Bobbie",
+     "title": "Director of Adult Education",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Brown, Terry",
+     "title": "Learning Assistance Center Coordinator",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Buffington, Paige",
+     "title": "Assistant Director of TRIO Student Support Services",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Carpenter, David",
+     "title": "Teaching Professor and Chair of Fine Arts and Humanities",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Charleville, Kelly",
+     "title": "Respiratory Therapy Program Director",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Crook, Curtis",
+     "title": "Director of Academic Advising and Career Services",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Debow, Mary Margaret",
+     "title": "Assistant Director of Advising",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Denham, Kacie",
+     "title": "Director of Surgical Technology",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Dover, Rebecca",
+     "title": "Teaching Professor and Chair of Social and Behavioral Sciences",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Evans, Kate",
+     "title": "Teaching Professor of English and Chair of Co-Curricular Assessment",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Fricks, Lindsey",
+     "title": "Director of Clinical Education",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Gall, Mary",
+     "title": "Professional Development Training Coordinator",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Gill, Robbie",
+     "title": "Career Services Coordinator",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Hale, Blaise",
+     "title": "Student Assistance Coordinator",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Heintz, Kirsten",
+     "title": "Teaching Professor of Speech Communication and Chair of Languages and Communication",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Henderson, Michelle",
+     "title": "Assistant Teaching Professor of Nursing and Student Success Coordinator & Retention Specialist",
+     "where": "district",
+     "source": "https://www.uaptc.edu/about-us/faculty-staff/faculty-and-staff-directory/all-faculty-and-staff",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0500060",
+   "name": "NORTH ARKANSAS COLLEGE SECONDARY CENTER",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.northark.cc.ar.us/\nCall log:\nnavigating to \"http://www.northark.cc.a"
+  },
+  {
+   "id": "0500066",
+   "name": "PHILLIPS COMMUNITY COLLEGE CAREER & TECHNICAL CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.pccua.edu/",
+    "https://www.pccua.edu/student-support-services-trio/",
+    "https://www.pccua.edu/contact/",
+    "https://www.pccua.edu/faculty-and-staff/"
+   ],
+   "people": [
+    {
+     "name": "Bloesch, Vallerie",
+     "title": "Nursing Curriculum Coordinator / Student Success Navigator",
+     "where": "district",
+     "source": "https://www.pccua.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Allen-Jenkins, Sonya",
+     "title": "Learning Center Coordinator",
+     "where": "district",
+     "source": "https://www.pccua.edu/faculty-and-staff/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ballard, Robert",
+     "title": "Distance Learning Coordinator",
+     "where": "district",
+     "source": "https://www.pccua.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Bagley, Andrew",
+     "title": "Social Science Instructor / Athletic Director",
+     "where": "district",
+     "source": "https://www.pccua.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Branscomb, Hester",
+     "title": "Career & Technical Center Coordinator",
+     "where": "district",
+     "source": "https://www.pccua.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Chandler, Adline",
+     "title": "Student Support Services Tutor Coordinator",
+     "where": "district",
+     "source": "https://www.pccua.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Colvin, Valerie",
+     "title": "Professional Advisor / Disabilities Coordinator",
+     "where": "district",
+     "source": "https://www.pccua.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniels, Von",
+     "title": "Director, Student Support Services",
+     "where": "district",
+     "source": "https://www.pccua.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dunigan, Holly",
+     "title": "Practical Nursing Instructor / NA Program Coordinator",
+     "where": "district",
+     "source": "https://www.pccua.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Elliott, Kenneth",
+     "title": "Workforce Training Program Coordinator",
+     "where": "district",
+     "source": "https://www.pccua.edu/faculty-and-staff/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Gant, Tomisha",
+     "title": "Director, GEAR UP",
+     "where": "district",
+     "source": "https://www.pccua.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Gentry, Arthur",
+     "title": "Director, Career & Technical Center",
+     "where": "district",
+     "source": "https://www.pccua.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Gentry, Deborah",
+     "title": "Professional Advisor / Disabilities Coordinator",
+     "where": "district",
+     "source": "https://www.pccua.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Hudman, Amy",
+     "title": "Director Distance Learning / Title III, Project Coordinator",
+     "where": "district",
+     "source": "https://www.pccua.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jones, Karen",
+     "title": "Director of Cosmetology",
+     "where": "district",
+     "source": "https://www.pccua.edu/faculty-and-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0500075",
+   "name": "EAST ARKANSAS CAREER CENTER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.uaeacc.edu/",
+    "https://www.uaeacc.edu/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0500080",
+   "name": "ARKANSAS NORTHEASTERN COLLEGE TECHNICAL CENTER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.anc.edu/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0500081",
+   "name": "NORTHWEST ARKANSAS COMMUNITY COLLEGE REGIONAL CENTER",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://rtc.neacc.edu/\nCall log:\nnavigating to \"http://rtc.neacc.edu/\", waiting "
+  },
+  {
+   "id": "0500428",
+   "name": "ASU - MOUNTAIN HOME CAREER CENTER",
+   "status": "found",
+   "pages": [
+    "https://asumh.edu/",
+    "https://asumh.edu/news/asumh-strengthens-leadership-in-health-sciences-workforce-and-technical-education/",
+    "https://asumh.edu/student-leadership/",
+    "https://asumh.edu/faculty-and-staff/"
+   ],
+   "people": [
+    {
+     "name": "Bailey Hutcheson",
+     "title": "Director of Student Success",
+     "where": "district",
+     "source": "https://asumh.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Bigelow",
+     "title": "Interim Director of Student Success",
+     "where": "district",
+     "source": "https://asumh.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenna Robbins",
+     "title": "Director of Adult Ed",
+     "where": "district",
+     "source": "https://asumh.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Cathy Leppold",
+     "title": "Virtual Learning Coordinator",
+     "where": "district",
+     "source": "https://asumh.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Bourg",
+     "title": "Student Activities and Retention Coordinator",
+     "where": "district",
+     "source": "https://asumh.edu/student-leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeffrey Bookout",
+     "title": "Director of Workforce Development",
+     "where": "district",
+     "source": "https://asumh.edu/faculty-and-staff/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nathan Lueck",
+     "title": "Director of Secondary Center",
+     "where": "district",
+     "source": "https://asumh.edu/faculty-and-staff/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jessica Camp",
+     "title": "Dean/DON - Technology & Health Sciences",
+     "where": "district",
+     "source": "https://asumh.edu/faculty-and-staff/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tyra McGowan",
+     "title": "Testing Center Coordinator/Student Accomodations",
+     "where": "district",
+     "source": "https://asumh.edu/faculty-and-staff/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "David Cullipher",
+     "title": "Director of Institutional Research & Effectiveness",
+     "where": "district",
+     "source": "https://asumh.edu/faculty-and-staff/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Rebecca Baird",
+     "title": "Faculty - English / Director - Fran Coulter Honors Program",
+     "where": "district",
+     "source": "https://asumh.edu/faculty-and-staff/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jeffrey Hicks",
+     "title": "Funeral Science Director",
+     "where": "district",
+     "source": "https://asumh.edu/faculty-and-staff/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0500429",
+   "name": "UACCM TECHNICAL CENTER",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.uaccm.edu/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "0500430",
+   "name": "UA HOPE TEXARKANA TECHNICAL CENTER",
+   "status": "thin_page",
+   "pages": [
+    "https://www.uaht.edu/about/contact-uacch/"
+   ],
+   "people": [],
+   "note": "title: '404 Not Found'; text: 'Not Found The requested URL was not found on this server. Additionally, a 404 Not Found error was encountered while trying to use an ErrorDocument to handle the'"
+  }
+ ]
+}

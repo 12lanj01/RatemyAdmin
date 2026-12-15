@@ -1,0 +1,314 @@
+{
+ "state": "OH",
+ "districts": [
+  {
+   "id": "3904482",
+   "name": "Steubenville City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.steubenville.k12.oh.us/",
+    "https://www.steubenville.k12.oh.us/StaffDirectory.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904489",
+   "name": "Tiffin City Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tiffincityschools.org/",
+    "https://www.tiffincityschools.org/about-tcs/departments/curriculum-and-instruction",
+    "https://www.tiffincityschools.org/about-tcs/departments/food-services",
+    "https://www.tiffincityschools.org/about-tcs/departments/gifted-services/acceleration",
+    "https://www.tiffincityschools.org/about-tcs/departments/gifted-services/early-entrance-to-kindergarten"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904495",
+   "name": "Vandalia-Butler City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.vbcsd.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.vbcsd.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3904499",
+   "name": "Warren City",
+   "status": "found",
+   "pages": [
+    "https://www.warrencityschools.org/",
+    "https://www.warrencityschools.org/",
+    "https://www.warrencityschools.org/curriculum-instruction/",
+    "https://www.warrencityschools.org/curriculum-instruction/educational-service-center-of-eastern-ohio-business-advisory-council/",
+    "https://www.warrencityschools.org/curriculum-instruction/gifted-education/"
+   ],
+   "people": [
+    {
+     "name": "Carly Polder",
+     "title": "Executive Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.warrencityschools.org/curriculum-instruction/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904517",
+   "name": "Zanesville City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.zanesville.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.zanesville.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904738",
+   "name": "Southwest Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southwestschools.org/",
+    "https://www.southwestschools.org/departments/",
+    "http://southwestschools.org/contact-directions/",
+    "https://www.southwestschools.org/alumni-directory/",
+    "https://www.southwestschools.org/contact-directions/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904812",
+   "name": "Avon Lake City",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904817",
+   "name": "Midview Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.midviewk12.org/",
+    "https://www.midviewk12.org/article/3236756"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904820",
+   "name": "Anthony Wayne Local",
+   "status": "found",
+   "pages": [
+    "https://www.anthonywayneschools.org/",
+    "https://www.anthonywayneschools.org/",
+    "https://www.anthonywayneschools.org/StudentServices",
+    "https://www.anthonywayneschools.org/Contact"
+   ],
+   "people": [
+    {
+     "name": "Angela Gardner",
+     "title": "Director of Student Services Grades 7 - 12",
+     "where": "district",
+     "source": "https://www.anthonywayneschools.org/StudentServices",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Karl-Thompson",
+     "title": "Director of Student Services Grades PreK - 6",
+     "where": "district",
+     "source": "https://www.anthonywayneschools.org/StudentServices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904822",
+   "name": "Springfield Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.springfield-schools.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904869",
+   "name": "Trotwood-Madison City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.trotwood.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.trotwood.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3904887",
+   "name": "Tri-Valley Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tvschools.org/about-us"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tvschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3904943",
+   "name": "Lexington Local",
+   "status": "found",
+   "pages": [
+    "https://www.lexington.k12.oh.us/",
+    "https://www.lexington.k12.oh.us/index.php/contacts/central/central-office",
+    "https://www.lexington.k12.oh.us/index.php/contacts/departments",
+    "https://www.lexington.k12.oh.us/index.php/contacts/departments/curriculum",
+    "https://www.lexington.k12.oh.us/index.php/contacts/departments/food-service"
+   ],
+   "people": [
+    {
+     "name": "Bacquet, Tucker",
+     "title": "Curriculum Director 7-12",
+     "where": "district",
+     "source": "https://www.lexington.k12.oh.us/index.php/contacts/departments/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Davis, Danya",
+     "title": "Curriculum Director PK-6",
+     "where": "district",
+     "source": "https://www.lexington.k12.oh.us/index.php/contacts/departments/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeff Eichorn",
+     "title": "Athletics/Activities Director",
+     "where": "district",
+     "source": "https://www.lexington.k12.oh.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904945",
+   "name": "Madison Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mlsd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904985",
+   "name": "Jackson Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jackson.stark.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jackson.stark.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "3905042",
+   "name": "Springboro Community City",
+   "status": "found",
+   "pages": [
+    "https://www.springboro.org/",
+    "https://www.springboro.org/",
+    "https://www.springboro.org/Curriculum.aspx",
+    "https://www.springboro.org/Departments.aspx",
+    "https://www.springboro.org/SpecialEducation.aspx"
+   ],
+   "people": [
+    {
+     "name": "Liz Gruber",
+     "title": "Director of Elementary Instruction",
+     "where": "district",
+     "source": "https://www.springboro.org/Curriculum.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Beth Holtrey",
+     "title": "Director of Secondary Instruction, Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.springboro.org/Curriculum.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Leslie Christofano",
+     "title": "K-12 Coordinator of Instructional Supports",
+     "where": "district",
+     "source": "https://www.springboro.org/Curriculum.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Sara Gerstner",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.springboro.org/SpecialEducation.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicki Dravenstott",
+     "title": "Elementary Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.springboro.org/SpecialEducation.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Mooney",
+     "title": "Secondary Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.springboro.org/SpecialEducation.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910003",
+   "name": "Sidney City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sidneycityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sidneycityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3910014",
+   "name": "Riverside Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.painesville-township.k12.oh.us/\nCall log:\nnavigating to \"http://www."
+  },
+  {
+   "id": "3904350",
+   "name": "Ashland City",
+   "status": "thin_page",
+   "pages": [
+    "https://ashlandcityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'ashlandcityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3904352",
+   "name": "Athens City School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.athenscsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.athenscsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  }
+ ]
+}

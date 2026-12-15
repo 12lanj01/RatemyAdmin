@@ -1,0 +1,298 @@
+{
+ "state": "WI",
+ "districts": [
+  {
+   "id": "5503180",
+   "name": "De Forest Area School District",
+   "status": "thin_page",
+   "pages": [
+    "https://deforestschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'deforestschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "5503860",
+   "name": "Northland Pines School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.npsd.k12.wi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.npsd.k12.wi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "5504290",
+   "name": "Elkhorn Area School District",
+   "status": "found",
+   "pages": [
+    "https://www.elkhorn.k12.wi.us/",
+    "https://www.elkhorn.k12.wi.us/page/curriculum-instruction",
+    "https://www.elkhorn.k12.wi.us/page/pupil-services",
+    "https://www.elkhorn.k12.wi.us/page/special-education",
+    "https://www.elkhorn.k12.wi.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Amy Gee",
+     "title": "K-5 Director of Instruction",
+     "where": "district",
+     "source": "https://www.elkhorn.k12.wi.us/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Bosch",
+     "title": "6-12 Director of Instruction",
+     "where": "district",
+     "source": "https://www.elkhorn.k12.wi.us/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Vince Selbera",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.elkhorn.k12.wi.us/page/pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Vince Selbera",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.elkhorn.k12.wi.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan McBurney",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.elkhorn.k12.wi.us/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5504740",
+   "name": "Fort Atkinson School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fortschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5506540",
+   "name": "Holmen School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.holmen.k12.wi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.holmen.k12.wi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "5507290",
+   "name": "Kaukauna Area School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kaukauna.k12.wi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.kaukauna.k12.wi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "5508850",
+   "name": "Mauston School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.maustonschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.maustonschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "5509090",
+   "name": "Menomonie Area School District",
+   "status": "none_listed",
+   "pages": [
+    "https://sdmaonline.com/",
+    "https://sdmaonline.com/curriculum-and-instruction",
+    "https://sdmaonline.com/curriculum-and-instruction-home",
+    "https://sdmaonline.com/curriculum-maps-scope-and-sequence",
+    "https://sdmaonline.com/curriculum-textbook-resources"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5509210",
+   "name": "Merrill Area School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mapsedu.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5509570",
+   "name": "Milton School District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.milton.k12.wi.us/",
+    "https://www.milton.k12.wi.us/district/",
+    "https://www.milton.k12.wi.us/district/district-administrator/",
+    "https://www.milton.k12.wi.us/district/student-learning/curriculum-and-instruction/",
+    "https://www.milton.k12.wi.us/district/student-services/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5509810",
+   "name": "Monona Grove School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mononagrove.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mononagrove.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "5510590",
+   "name": "New London School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.newlondon.k12.wi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.newlondon.k12.wi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "5512330",
+   "name": "Pulaski Community School District",
+   "status": "found",
+   "pages": [
+    "https://www.pulaskischools.org/",
+    "https://www.pulaskischools.org/",
+    "https://www.pulaskischools.org/learning-services",
+    "https://www.pulaskischools.org/student-services",
+    "https://www.pulaskischools.org/resources/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Jenny Gracyalny",
+     "title": "Secondary Assistant Director of Learning Services",
+     "where": "district",
+     "source": "https://www.pulaskischools.org/learning-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Julie Harris",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.pulaskischools.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa \"Mel\" Martinson",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.pulaskischools.org/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5514160",
+   "name": "Sparta Area School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.spartan.org/",
+    "https://www.spartan.org/",
+    "https://www.spartan.org/district/departments/building-and-grounds/index",
+    "https://www.spartan.org/district/departments/business-services",
+    "https://www.spartan.org/district/departments/grants-and-communications"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5515810",
+   "name": "Waunakee Community School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.waunakee.k12.wi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.waunakee.k12.wi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "5501170",
+   "name": "Birchwood School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.birchwood.k12.wi.us/",
+    "http://birchwood.k12.wi.us/62678",
+    "http://birchwood.k12.wi.us/73115",
+    "https://www.birchwood.k12.wi.us/270404_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5502460",
+   "name": "Cedarburg School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cedarburg.k12.wi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cedarburg.k12.wi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "5503060",
+   "name": "Cudahy School District",
+   "status": "found",
+   "pages": [
+    "https://www.cudahysd.org/",
+    "https://www.cudahysd.org/o/csd/page/cudahy-recreation-department",
+    "https://www.cudahysd.org/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Anna Adl",
+     "title": "Early Childhood Inclusion Coordinator",
+     "where": "district",
+     "source": "https://www.cudahysd.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5503210",
+   "name": "De Pere School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.deperek12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.deperek12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "5505160",
+   "name": "Germantown School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gsdwi.org/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

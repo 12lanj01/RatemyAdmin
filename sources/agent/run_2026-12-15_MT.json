@@ -1,0 +1,237 @@
+{
+ "state": "MT",
+ "districts": [
+  {
+   "id": "3003870",
+   "name": "Billings Elem",
+   "status": "thin_page",
+   "pages": [
+    "https://www.billingsschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.billingsschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3013040",
+   "name": "Great Falls Elem",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gfps.k12.mt.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gfps.k12.mt.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3000005",
+   "name": "Helena Elem",
+   "status": "thin_page",
+   "pages": [
+    "https://helenaschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'helenaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3018570",
+   "name": "Missoula Elem",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mcpsmt.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mcpsmt.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3004560",
+   "name": "Bozeman Elem",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bsd7.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bsd7.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "3007410",
+   "name": "Corvallis K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.corvallisschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3000655",
+   "name": "East Helena K-12",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ehps.k12.mt.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ehps.k12.mt.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3005140",
+   "name": "Browning Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://bps.k12.mt.us/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3005280",
+   "name": "Butte Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bsd1.org/",
+    "https://www.bsd1.org/departments/activities/index",
+    "https://www.bsd1.org/departments/business-office/human-resource/index",
+    "https://www.bsd1.org/departments/business-office/index",
+    "https://www.bsd1.org/departments/business-office/payroll-office/ivemployeeaccess"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3015450",
+   "name": "Kalispell Elem",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sd5.k12.mt.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sd5.k12.mt.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3003900",
+   "name": "Billings H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.billingsschools.org/",
+    "https://www.billingsschools.org/",
+    "https://www.billingsschools.org/about-us/policies-procedures1/6000-administration",
+    "https://www.billingsschools.org/departments",
+    "https://www.billingsschools.org/departments/activities"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3013260",
+   "name": "Hamilton K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hsd3.org/",
+    "https://www.hsd3.org/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3011520",
+   "name": "Frenchtown K-12 Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ftsd.org/",
+    "https://www.ftsd.org/page/curriculumpage",
+    "https://www.ftsd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Quinn Huisman",
+     "title": "Assistant Principal and Director of Curriculum K-5",
+     "where": "Elementary/Intermediate School",
+     "source": "https://www.ftsd.org/page/curriculumpage",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Josh Criner",
+     "title": "Assistant Principal and Director of Curriculum 6-12",
+     "where": "High School",
+     "source": "https://www.ftsd.org/page/curriculumpage",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3013310",
+   "name": "Hardin Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hardin.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3018540",
+   "name": "Missoula H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mcpsmt.org/",
+    "https://www.mcpsmt.org/academics-98/academics-and-community-services/curriculum-resources",
+    "https://www.mcpsmt.org/academics-98/fine-arts-programs/arts-education-curriculum",
+    "https://www.mcpsmt.org/academics-98/special-education-services",
+    "https://www.mcpsmt.org/our-district/administration-office"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3025130",
+   "name": "Centerville Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.centerville.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3000098",
+   "name": "Chester-Joplin-Inverness El",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cji.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3000102",
+   "name": "Dutton/Brady K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dbps.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3000656",
+   "name": "Lockwood K-12",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3002730",
+   "name": "Baker K-12 Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://baker.k12.mt.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'baker.k12.mt.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  }
+ ]
+}

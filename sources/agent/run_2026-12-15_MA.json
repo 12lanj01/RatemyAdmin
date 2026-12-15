@@ -1,0 +1,400 @@
+{
+ "state": "MA",
+ "districts": [
+  {
+   "id": "2508370",
+   "name": "Needham",
+   "status": "none_listed",
+   "pages": [
+    "https://www.needham.k12.ma.us/",
+    "https://www.needham.k12.ma.us/departments",
+    "https://www.needham.k12.ma.us/departments/business__operations",
+    "https://www.needham.k12.ma.us/departments/business__operations/business_office",
+    "https://www.needham.k12.ma.us/departments/business__operations/business_office/archives"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2508730",
+   "name": "North Attleborough",
+   "status": "none_listed",
+   "pages": [
+    "https://www.naschools.net/",
+    "https://www.naschools.net/article/2929912"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2511250",
+   "name": "Stoughton",
+   "status": "found",
+   "pages": [
+    "https://www.stoughtonschools.org/",
+    "https://www.stoughtonschools.org/documents/departments/facilities/facilities-assessment-reports/25683259",
+    "https://www.stoughtonschools.org/page/abc-s-of-special-education",
+    "https://www.stoughtonschools.org/page/administration",
+    "https://www.stoughtonschools.org/page/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Eileen Sprague",
+     "title": "K-8 Director of Humanities",
+     "where": "district",
+     "source": "https://www.stoughtonschools.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Scanlan",
+     "title": "K-8 Director of STEM",
+     "where": "district",
+     "source": "https://www.stoughtonschools.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Diane McDonough",
+     "title": "Director of Data, Data Integration, and Accountability",
+     "where": "district",
+     "source": "https://www.stoughtonschools.org/page/curriculum",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2512510",
+   "name": "West Springfield",
+   "status": "found",
+   "pages": [
+    "https://www.wsps.org/Home",
+    "https://www.wsps.org/District/Department-Directory",
+    "https://www.wsps.org/District/Departments",
+    "https://www.wsps.org/District/Departments/Business-Office",
+    "https://www.wsps.org/District/Departments/Curriculum-Instruction-and-Assessment"
+   ],
+   "people": [
+    {
+     "name": "Neil Gile",
+     "title": "Executive Director or Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.wsps.org/District/Departments/Curriculum-Instruction-and-Assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Kazeroid",
+     "title": "Director of Literacy & Humanities",
+     "where": "district",
+     "source": "https://www.wsps.org/District/Departments/Curriculum-Instruction-and-Assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Katrina Danby",
+     "title": "Director of STEAM",
+     "where": "district",
+     "source": "https://www.wsps.org/District/Departments/Curriculum-Instruction-and-Assessment",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500001",
+   "name": "Quabbin",
+   "status": "none_listed",
+   "pages": [
+    "https://www.qrsd.org/",
+    "https://www.qrsd.org/departments",
+    "https://www.qrsd.org/departments/buildings_and_grounds",
+    "https://www.qrsd.org/departments/business_office",
+    "https://www.qrsd.org/departments/health_services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2502490",
+   "name": "Belmont",
+   "status": "found",
+   "pages": [
+    "https://www.belmont.k12.ma.us/",
+    "https://www.belmont.k12.ma.us/o/bps/page/belmont-sepac",
+    "https://www.belmont.k12.ma.us/page/central-officeadministration",
+    "https://www.belmont.k12.ma.us/page/curriculum-accommodation-plan",
+    "https://www.belmont.k12.ma.us/page/curriculum-instruction"
+   ],
+   "people": [
+    {
+     "name": "Jonathan Libby",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.belmont.k12.ma.us/page/central-officeadministration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2503990",
+   "name": "Danvers",
+   "status": "found",
+   "pages": [
+    "https://danverspublicschools.org/",
+    "https://danverspublicschools.org/",
+    "https://danverspublicschools.org/curriculum-center/",
+    "https://danverspublicschools.org/technology-department/",
+    "https://danverspublicschools.org/technology-department/powerschool-portal/"
+   ],
+   "people": [
+    {
+     "name": "Peter DiMauro",
+     "title": "Secondary Curriculum Director (Curriculum Center)",
+     "where": "district",
+     "source": "https://danverspublicschools.org/curriculum-center/",
+     "confidence": "high"
+    },
+    {
+     "name": "Julie Posternack",
+     "title": "Elementary Curriculum Director (Curriculum Center)",
+     "where": "district",
+     "source": "https://danverspublicschools.org/curriculum-center/",
+     "confidence": "high"
+    },
+    {
+     "name": "Cindy Grady",
+     "title": "Elementary OTAGS Coordinator (Smith School)",
+     "where": "Smith Elementary",
+     "source": "https://danverspublicschools.org/curriculum-center/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Bouchard",
+     "title": "Middle School OTAGS Coordinator (HRMS)",
+     "where": "Holten Richmond Middle",
+     "source": "https://danverspublicschools.org/curriculum-center/",
+     "confidence": "high"
+    },
+    {
+     "name": "Julie Glynn",
+     "title": "High School OTAGS Coordinator (DHS)",
+     "where": "Danvers High School",
+     "source": "https://danverspublicschools.org/curriculum-center/",
+     "confidence": "high"
+    },
+    {
+     "name": "Drew Betts",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://danverspublicschools.org/curriculum-center/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2504050",
+   "name": "Dedham",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dedham.k12.ma.us/",
+    "https://www.dedham.k12.ma.us/central-administration",
+    "https://www.dedham.k12.ma.us/contact-the-special-education-team",
+    "https://www.dedham.k12.ma.us/curriculum",
+    "https://www.dedham.k12.ma.us/curriculum-2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2504360",
+   "name": "Dudley-Charlton Reg",
+   "status": "thin_page",
+   "pages": [
+    "https://dcrsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'dcrsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website veri'"
+  },
+  {
+   "id": "2504860",
+   "name": "Falmouth",
+   "status": "found",
+   "pages": [
+    "https://www.falmouth.k12.ma.us/",
+    "https://www.falmouth.k12.ma.us/academics/art/mission_statement_philosophy",
+    "https://www.falmouth.k12.ma.us/academics/cte/about_our_department",
+    "https://www.falmouth.k12.ma.us/academics/digital_learning/digital_learning_department",
+    "https://www.falmouth.k12.ma.us/academics/english_language_arts/about_our_department"
+   ],
+   "people": [
+    {
+     "name": "Elizabeth Haskell",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.falmouth.k12.ma.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2505010",
+   "name": "Franklin",
+   "status": "found",
+   "pages": [
+    "https://www.franklinps.net/",
+    "https://www.franklinps.net/documents/departments/school-committee/meeting-minutes/653673",
+    "https://www.franklinps.net/documents/departments/school-committee/school-committee-newsletters/653562",
+    "https://www.franklinps.net/o/fpsd/page/curriculum-accommodation-plans",
+    "https://www.franklinps.net/o/fpsd/page/ell"
+   ],
+   "people": [
+    {
+     "name": "Dr. Tina Rogers",
+     "title": "Director of English Language Education",
+     "where": "district",
+     "source": "https://www.franklinps.net/o/fpsd/page/ell",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2505280",
+   "name": "Gloucester",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gloucesterschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2507170",
+   "name": "Malden",
+   "status": "thin_page",
+   "pages": [
+    "https://www.maldenps.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.maldenps.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "2507320",
+   "name": "Marlborough",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mps-edu.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2508340",
+   "name": "Natick",
+   "status": "found",
+   "pages": [
+    "https://www.natickps.org/",
+    "https://www.natickps.org/page/central-administration",
+    "https://www.natickps.org/page/medication-administration",
+    "https://www.natickps.org/page/special-education",
+    "https://www.natickps.org/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Dr. Art Fergusson",
+     "title": "Executive Director of Behavioral Health & Student Safety",
+     "where": "district",
+     "source": "https://www.natickps.org/page/central-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Audi Lynch",
+     "title": "Director of METCO",
+     "where": "district",
+     "source": "https://www.natickps.org/page/central-administration",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2508700",
+   "name": "North Andover",
+   "status": "thin_page",
+   "pages": [
+    "https://www.northandoverpublicschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.northandoverpublicschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displaye'"
+  },
+  {
+   "id": "2511970",
+   "name": "Walpole",
+   "status": "none_listed",
+   "pages": [
+    "https://www.walpole.k12.ma.us/",
+    "https://www.walpole.k12.ma.us/forms/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2512810",
+   "name": "Westwood",
+   "status": "found",
+   "pages": [
+    "https://www.westwood.k12.ma.us/",
+    "https://www.westwood.k12.ma.us/documents/district/district-administration/student-services/discrimination%2C-harassment-%26-retaliation-reporting-protocols/25262169",
+    "https://www.westwood.k12.ma.us/o/wps/page/food-service-department",
+    "https://www.westwood.k12.ma.us/page/curriculum-and-instruction",
+    "https://www.westwood.k12.ma.us/page/curriculum-review-reports"
+   ],
+   "people": [
+    {
+     "name": "Angela Wilson",
+     "title": "Professional Development Coordinator",
+     "where": "district",
+     "source": "https://www.westwood.k12.ma.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2512930",
+   "name": "Whitman-Hanson",
+   "status": "found",
+   "pages": [
+    "https://www.whrsd.org/",
+    "https://www.whrsd.org/central_administration",
+    "https://www.whrsd.org/central_administration/administration_contact_list",
+    "https://www.whrsd.org/central_administration/district_departments"
+   ],
+   "people": [
+    {
+     "name": "Ms. Loretta Braverman",
+     "title": "Director of Special Education and Student Services",
+     "where": "district",
+     "source": "https://www.whrsd.org/central_administration/administration_contact_list",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://www.whrsd.org/central_administration/district_departments/21st_century_community_learning_centers: Error; "
+  },
+  {
+   "id": "2513050",
+   "name": "Wilmington",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wpsk12.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wpsk12.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  }
+ ]
+}

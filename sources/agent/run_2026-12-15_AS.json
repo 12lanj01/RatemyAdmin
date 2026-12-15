@@ -1,0 +1,45 @@
+{
+ "state": "AS",
+ "districts": [
+  {
+   "id": "6000030",
+   "name": "American Samoa Department of Education",
+   "status": "found",
+   "pages": [
+    "https://www.amsamoadoe.com/",
+    "https://www.amsamoadoe.com/director-s-office",
+    "https://www.amsamoadoe.com/divisions/dci",
+    "https://www.amsamoadoe.com/divisions/specialeducation",
+    "https://www.amsamoadoe.com/post/department-of-education-wave-say-no-to-drugs-and-anti-bullying"
+   ],
+   "people": [
+    {
+     "name": "Netini Sene",
+     "title": "Assistant Director",
+     "where": "district",
+     "source": "https://www.amsamoadoe.com/divisions/dci",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Herbert, Boat Jr",
+     "title": "Assistant Director",
+     "where": "district",
+     "source": "https://www.amsamoadoe.com/divisions/specialeducation",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Fa'anati Penetusi",
+     "title": "Program Director",
+     "where": "district",
+     "source": "https://www.amsamoadoe.com/divisions/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

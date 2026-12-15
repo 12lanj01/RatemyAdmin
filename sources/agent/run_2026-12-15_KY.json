@@ -1,0 +1,461 @@
+{
+ "state": "KY",
+ "districts": [
+  {
+   "id": "2102990",
+   "name": "Jefferson County",
+   "status": "found",
+   "pages": [
+    "https://www.jefferson.kyschools.us/",
+    "https://www.jefferson.kyschools.us/page/about",
+    "https://www.jefferson.kyschools.us/page/academics-division",
+    "https://www.jefferson.kyschools.us/page/administration",
+    "https://www.jefferson.kyschools.us/page/police"
+   ],
+   "people": [
+    {
+     "name": "Beth Palmer",
+     "title": "Principal Supervisor",
+     "where": "district",
+     "source": "https://www.jefferson.kyschools.us/page/academics-division",
+     "confidence": "high"
+    },
+    {
+     "name": "Desiree Bush",
+     "title": "Principal Supervisor",
+     "where": "district",
+     "source": "https://www.jefferson.kyschools.us/page/academics-division",
+     "confidence": "high"
+    },
+    {
+     "name": "Courtney Grace",
+     "title": "Principal Supervisor",
+     "where": "district",
+     "source": "https://www.jefferson.kyschools.us/page/academics-division",
+     "confidence": "high"
+    },
+    {
+     "name": "Penny Espinosa",
+     "title": "Principal Supervisor",
+     "where": "district",
+     "source": "https://www.jefferson.kyschools.us/page/academics-division",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. LaMesa Marks-Johns",
+     "title": "Principal Supervisor",
+     "where": "district",
+     "source": "https://www.jefferson.kyschools.us/page/academics-division",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Slusher",
+     "title": "Principal Supervisor",
+     "where": "district",
+     "source": "https://www.jefferson.kyschools.us/page/academics-division",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Nathan Meyer",
+     "title": "Principal Supervisor",
+     "where": "district",
+     "source": "https://www.jefferson.kyschools.us/page/academics-division",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Andrew Terry",
+     "title": "Principal Supervisor",
+     "where": "district",
+     "source": "https://www.jefferson.kyschools.us/page/academics-division",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacie Bowen",
+     "title": "Principal Supervisor",
+     "where": "district",
+     "source": "https://www.jefferson.kyschools.us/page/academics-division",
+     "confidence": "high"
+    },
+    {
+     "name": "Eric Hale",
+     "title": "Principal Supervisor",
+     "where": "district",
+     "source": "https://www.jefferson.kyschools.us/page/academics-division",
+     "confidence": "high"
+    },
+    {
+     "name": "Roshanda Johnson",
+     "title": "Principal Supervisor",
+     "where": "district",
+     "source": "https://www.jefferson.kyschools.us/page/academics-division",
+     "confidence": "high"
+    },
+    {
+     "name": "Shuvon Ray",
+     "title": "Principal Supervisor",
+     "where": "district",
+     "source": "https://www.jefferson.kyschools.us/page/academics-division",
+     "confidence": "high"
+    },
+    {
+     "name": "Jamiera Johnson",
+     "title": "Principal Supervisor",
+     "where": "district",
+     "source": "https://www.jefferson.kyschools.us/page/academics-division",
+     "confidence": "high"
+    },
+    {
+     "name": "Mancell Elam",
+     "title": "Principal Supervisor",
+     "where": "district",
+     "source": "https://www.jefferson.kyschools.us/page/academics-division",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2101860",
+   "name": "Fayette County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fcps.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fcps.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "2100289",
+   "name": "Kentucky Tech System",
+   "status": "none_listed",
+   "pages": [
+    "https://www.education.ky.gov/CTE/kytech/Pages/default.aspx",
+    "https://www.education.ky.gov/",
+    "https://www.education.ky.gov/CommOfEd/Pages/KDE-Leadership-Team.aspx",
+    "https://www.education.ky.gov/curriculum/EarlyLiteracy/Pages/default.aspx",
+    "https://www.education.ky.gov/curriculum/NumeracyCounts/Pages/default.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2105730",
+   "name": "Warren County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.warrencountyschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.warrencountyschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "2100510",
+   "name": "Boone County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.boone.kyschools.us/",
+    "https://www.boone.kyschools.us/documents/district-departments/transportation/employee-information/779232",
+    "https://www.boone.kyschools.us/documents/district-departments/transportation/field-trip-forms/779231",
+    "https://www.boone.kyschools.us/documents/district-departments/transportation/parent-information/779230",
+    "https://www.boone.kyschools.us/documents/district-departments/transportation/student-transportation-forms/779235"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2102490",
+   "name": "Hardin County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.hardin.k12.ky.us/\nCall log:\nnavigating to \"http://www.hardin."
+  },
+  {
+   "id": "2100750",
+   "name": "Bullitt County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bullittschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2101470",
+   "name": "Daviess County",
+   "status": "found",
+   "pages": [
+    "https://www.daviesskyschools.org/",
+    "https://www.daviesskyschools.org/article/3036761",
+    "https://www.daviesskyschools.org/documents/departments/business-and-finance/monthly-financial-reports/23867214"
+   ],
+   "people": [
+    {
+     "name": "Dan Dowell",
+     "title": "District Special Services Coordinator",
+     "where": "district",
+     "source": "https://www.daviesskyschools.org/article/3036761",
+     "confidence": "high"
+    },
+    {
+     "name": "Robin Bush",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.daviesskyschools.org/article/3036761",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2103720",
+   "name": "Madison County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.madison.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.madison.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2104530",
+   "name": "Oldham County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oldham.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oldham.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2103090",
+   "name": "Kenton County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kenton.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.kenton.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2104800",
+   "name": "Pike County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pike.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pike.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2101150",
+   "name": "Christian County",
+   "status": "found",
+   "pages": [
+    "https://www.christian.kyschools.us/",
+    "https://www.christian.kyschools.us/chiefadministrativeofficer",
+    "https://www.christian.kyschools.us/chiefinstructionalofficer",
+    "https://www.christian.kyschools.us/specialeducation",
+    "https://www.christian.kyschools.us/studentservices"
+   ],
+   "people": [
+    {
+     "name": "Lori Dexter",
+     "title": "Director of Instructional Leadership",
+     "where": "district",
+     "source": "https://www.christian.kyschools.us/chiefinstructionalofficer",
+     "confidence": "high"
+    },
+    {
+     "name": "Sara Johnson",
+     "title": "Director of Elementary Instruction",
+     "where": "district",
+     "source": "https://www.christian.kyschools.us/chiefinstructionalofficer",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Kadi Ralston",
+     "title": "Director of Academies",
+     "where": "district",
+     "source": "https://www.christian.kyschools.us/chiefinstructionalofficer",
+     "confidence": "high"
+    },
+    {
+     "name": "Zachary Hibbs",
+     "title": "District Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.christian.kyschools.us/chiefinstructionalofficer",
+     "confidence": "high"
+    },
+    {
+     "name": "Corey Batey",
+     "title": "Director of Special Education/Preschool Services",
+     "where": "district",
+     "source": "https://www.christian.kyschools.us/specialeducation",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Kim Stevenson",
+     "title": "Director or Student Services",
+     "where": "district",
+     "source": "https://www.christian.kyschools.us/studentservices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2103210",
+   "name": "Laurel County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.laurel.k12.ky.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2102860",
+   "name": "Hopkins County",
+   "status": "found",
+   "pages": [
+    "https://www.hopkins.kyschools.us/",
+    "https://www.hopkins.kyschools.us/12060_1",
+    "https://www.hopkins.kyschools.us/32219_3",
+    "https://www.hopkins.kyschools.us/34953_3",
+    "https://www.hopkins.kyschools.us/35565_3"
+   ],
+   "people": [
+    {
+     "name": "Clarissa Byard",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.hopkins.kyschools.us/34953_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2105260",
+   "name": "Scott County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.scott.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.scott.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2102010",
+   "name": "Franklin County",
+   "status": "found",
+   "pages": [
+    "https://www.franklin.kyschools.us/",
+    "https://www.franklin.kyschools.us/page/curriculum-instruction",
+    "https://www.franklin.kyschools.us/page/special-education",
+    "https://www.franklin.kyschools.us/page/student-services",
+    "https://www.franklin.kyschools.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Dr. Cassandra Adams",
+     "title": "Director of Federal Programs",
+     "where": "district",
+     "source": "https://www.franklin.kyschools.us/page/curriculum-instruction",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Charles Lewis",
+     "title": "Director of Career and College Readiness",
+     "where": "district",
+     "source": "https://www.franklin.kyschools.us/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Jami Miller",
+     "title": "Director of Exceptional Children",
+     "where": "district",
+     "source": "https://www.franklin.kyschools.us/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Matt Osborne",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.franklin.kyschools.us/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Whitney Allison",
+     "title": "Director Of Pupil Personnel (DPP)",
+     "where": "district",
+     "source": "https://www.franklin.kyschools.us/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2105320",
+   "name": "Shelby County",
+   "status": "found",
+   "pages": [
+    "https://www.shelby.kyschools.us/",
+    "https://www.shelby.kyschools.us/page/el",
+    "https://www.shelby.kyschools.us/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Beth Cook",
+     "title": "EL Coordinator",
+     "where": "district",
+     "source": "https://www.shelby.kyschools.us/page/el",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Clark",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.shelby.kyschools.us/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Charlotte Marshall",
+     "title": "Student Engagement Coordinator",
+     "where": "district",
+     "source": "https://www.shelby.kyschools.us/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2101950",
+   "name": "Floyd County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.floyd.kyschools.us/",
+    "https://www.floyd.kyschools.us/administrator-hub",
+    "https://www.floyd.kyschools.us/departments",
+    "https://www.floyd.kyschools.us/floyd-county-schools-transportation",
+    "https://www.floyd.kyschools.us/kentucky-department-of-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2102710",
+   "name": "Henderson County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.henderson.kyschools.us/",
+    "https://www.henderson.kyschools.us/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

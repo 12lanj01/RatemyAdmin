@@ -1,0 +1,401 @@
+{
+ "state": "NM",
+ "districts": [
+  {
+   "id": "3500060",
+   "name": "ALBUQUERQUE PUBLIC SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aps.edu/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3501500",
+   "name": "LAS CRUCES PUBLIC SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lcps.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3501110",
+   "name": "GALLUP-MCKINLEY CTY SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gmcs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3502370",
+   "name": "SANTA FE PUBLIC SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.sfps.info/",
+    "https://www.sfps.info/documents/departments/transportation/2026-2027-bus-routes/28591270",
+    "https://www.sfps.info/page/fine-arts-department",
+    "https://www.sfps.info/page/language-and-culture-department"
+   ],
+   "people": [
+    {
+     "name": "Cristina Gonz\u00e1lez, M.F.A.",
+     "title": "Fine Arts Director",
+     "where": "district",
+     "source": "https://www.sfps.info/page/fine-arts-department",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Daniel Pastrana",
+     "title": "Language and Culture Department Executive Director",
+     "where": "district",
+     "source": "https://www.sfps.info/page/language-and-culture-department",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3501080",
+   "name": "GADSDEN INDEPENDENT SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gisd.k12.nm.us/",
+    "https://www.gisd.k12.nm.us/160605_2",
+    "https://www.gisd.k12.nm.us/162840_2",
+    "https://www.gisd.k12.nm.us/49335_1"
+   ],
+   "people": [],
+   "note": "skip https://www.gisd.k12.nm.us/280689_2: Error; "
+  },
+  {
+   "id": "3502250",
+   "name": "ROSWELL INDEPENDENT SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.risd.k12.nm.us/",
+    "https://www.risd.k12.nm.us/instruction",
+    "https://www.risd.k12.nm.us/instruction/student_and_family_services",
+    "https://www.risd.k12.nm.us/instruction/student_and_family_services/attendance__truancy",
+    "https://www.risd.k12.nm.us/instruction/student_and_family_services/homless"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Bola\u00f1os",
+     "title": "Student and Family Services Coordinator",
+     "where": "district",
+     "source": "https://www.risd.k12.nm.us/instruction/student_and_family_services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500010",
+   "name": "RIO RANCHO PUBLIC SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rrps.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500990",
+   "name": "FARMINGTON MUNICIPAL SCHOOLS",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://district.fms.k12.nm.us/\nCall log:\nnavigating to \"http://district.fms.k12"
+  },
+  {
+   "id": "3501260",
+   "name": "HOBBS MUNICIPAL SCHOOLS",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://new.hobbsschools.net/\", waiting until \"domcontentlo"
+  },
+  {
+   "id": "3500570",
+   "name": "CLOVIS MUNICIPAL SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.clovis-schools.org/",
+    "https://www.clovis-schools.org/page/departments",
+    "https://www.clovis-schools.org/events?id=53984787",
+    "https://www.clovis-schools.org/page/social-media-directory"
+   ],
+   "people": [
+    {
+     "name": "Laura Adkins",
+     "title": "Executive Director of Language, Culture and At-Risk Services",
+     "where": "district",
+     "source": "https://www.clovis-schools.org/page/departments",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3501680",
+   "name": "LOS LUNAS PUBLIC SCHOOLS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.llschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.llschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3500030",
+   "name": "ALAMOGORDO PUBLIC SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.alamogordoschools.org/",
+    "https://www.alamogordoschools.org/page/curriculum",
+    "https://www.alamogordoschools.org/page/departments",
+    "https://www.alamogordoschools.org/page/special-education",
+    "https://www.alamogordoschools.org/page/student-support-services"
+   ],
+   "people": [
+    {
+     "name": "Melissa Cole",
+     "title": "Director Special Education Department",
+     "where": "district",
+     "source": "https://www.alamogordoschools.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Reynaldo Gomez",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.alamogordoschools.org/page/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Sandra Wilder",
+     "title": "Mental Health Coordinator",
+     "where": "district",
+     "source": "https://www.alamogordoschools.org/page/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Monica Steeby",
+     "title": "Family Engagement Coordinator",
+     "where": "district",
+     "source": "https://www.alamogordoschools.org/page/student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500390",
+   "name": "CENTRAL CONSOLIDATED SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://centralschools.org/en-US",
+    "https://centralschools.org/en-US/pages/72e1b8c7-56af-463d-9854-9678342f0682"
+   ],
+   "people": [
+    {
+     "name": "Ruth Babcock",
+     "title": "coordinator of special education",
+     "where": "district",
+     "source": "https://centralschools.org/en-US",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Dowdy",
+     "title": "Coordinator of Career and Technical Education",
+     "where": "district",
+     "source": "https://centralschools.org/en-US/pages/72e1b8c7-56af-463d-9854-9678342f0682",
+     "confidence": "high"
+    },
+    {
+     "name": "Guila Curley",
+     "title": "College & Career Readiness Coordinator",
+     "where": "district",
+     "source": "https://centralschools.org/en-US/pages/72e1b8c7-56af-463d-9854-9678342f0682",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500300",
+   "name": "CARLSBAD MUNICIPAL SCHOOLS",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://carlsbadschools.net/\nCall log:\nnavigating to \"http://carlsbadschools.net"
+  },
+  {
+   "id": "3500900",
+   "name": "ESPANOLA PUBLIC SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.k12espanola.org/"
+   ],
+   "people": [
+    {
+     "name": "Michael Stovall",
+     "title": "SPED Director",
+     "where": "district",
+     "source": "https://www.k12espanola.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500690",
+   "name": "DEMING PUBLIC SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.demingps.org/",
+    "https://www.demingps.org/district_info/distict_news/recent_news/leadership_lessons",
+    "https://www.demingps.org/services/financial_services/departments",
+    "https://www.demingps.org/services/financial_services/departments/accounts_payable"
+   ],
+   "people": [],
+   "note": "skip https://www.demingps.org/for_parents/new_mexico_public_education_department: TimeoutError; "
+  },
+  {
+   "id": "3501170",
+   "name": "GRANTS-CIBOLA COUNTY SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.gccs.k12.nm.us/",
+    "https://www.gccs.k12.nm.us/page/facilities-and-operations",
+    "https://www.gccs.k12.nm.us/page/special-education",
+    "https://www.gccs.k12.nm.us/page/student-services",
+    "https://www.gccs.k12.nm.us/page/instruction"
+   ],
+   "people": [
+    {
+     "name": "Hilario Chavez",
+     "title": "Executive Director of Student Services",
+     "where": "district",
+     "source": "https://www.gccs.k12.nm.us/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Vanessa Romero",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.gccs.k12.nm.us/page/instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Tamara Bennet",
+     "title": "Nursing Coordinator",
+     "where": "district",
+     "source": "https://www.gccs.k12.nm.us/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500210",
+   "name": "BERNALILLO PUBLIC SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.bernalillo-schools.org/",
+    "https://www.bernalillo-schools.org/o/bps/page/accountability-and-assessment-department",
+    "https://www.bernalillo-schools.org/o/bps/page/college-career-and-military-readiness-department",
+    "https://www.bernalillo-schools.org/o/bps/page/finance-department",
+    "https://www.bernalillo-schools.org/o/bps/page/health-and-wellbeing-department"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Trujillo",
+     "title": "District Assessment Coordinator/DTC and SAT/504",
+     "where": "district",
+     "source": "https://www.bernalillo-schools.org/o/bps/page/accountability-and-assessment-department",
+     "confidence": "high"
+    },
+    {
+     "name": "Lynette Deuel",
+     "title": "Executive Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.bernalillo-schools.org/o/bps/page/college-career-and-military-readiness-department",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500120",
+   "name": "ARTESIA PUBLIC SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.bulldogs.org/",
+    "https://www.bulldogs.org/o/aps/page/principal",
+    "https://www.bulldogs.org/page/departments",
+    "https://www.bulldogs.org/staff"
+   ],
+   "people": [
+    {
+     "name": "HALEE GOFF",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.bulldogs.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "CARI JOWERS",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.bulldogs.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "JEREMY MAUPIN",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.bulldogs.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500180",
+   "name": "BELEN CONSOLIDATED SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.beleneagles.org/"
+   ],
+   "people": [
+    {
+     "name": "Antonio Sedillo",
+     "title": "Director of Support Services",
+     "where": "district",
+     "source": "https://www.beleneagles.org/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "David Sweet",
+     "title": "AD",
+     "where": "district",
+     "source": "https://www.beleneagles.org/",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

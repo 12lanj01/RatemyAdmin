@@ -1,0 +1,317 @@
+{
+ "state": "CT",
+ "districts": [
+  {
+   "id": "0901920",
+   "name": "Hartford School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hartfordschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900450",
+   "name": "Bridgeport School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bridgeportedu.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bridgeportedu.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0902790",
+   "name": "New Haven School District",
+   "status": "found",
+   "pages": [
+    "https://www.nhps.net/",
+    "https://www.nhps.net/o/nhps/page/office-of-academics",
+    "https://www.nhps.net/page/information-technology-department",
+    "https://www.nhps.net/page/office-of-special-education-student-services",
+    "https://www.nhps.net/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Typhanie Jackson",
+     "title": "Executive Director of Student Services",
+     "where": "district",
+     "source": "https://www.nhps.net/page/office-of-special-education-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Aniballi",
+     "title": "Supervisor of Special Education and Psychological Services",
+     "where": "district",
+     "source": "https://www.nhps.net/page/office-of-special-education-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Brittany Ducran",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.nhps.net/page/office-of-special-education-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Johanna Samberg Champion",
+     "title": "Supervisor of Special Education and Social Work Services",
+     "where": "district",
+     "source": "https://www.nhps.net/page/office-of-special-education-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Kara Buontempo",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.nhps.net/page/office-of-special-education-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Sondi Jackson",
+     "title": "Supervisor of Special Education and Speech, Hearing and Vision Services",
+     "where": "district",
+     "source": "https://www.nhps.net/page/office-of-special-education-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Nutter",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.nhps.net/page/office-of-special-education-student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0904830",
+   "name": "Waterbury School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.waterbury.k12.ct.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.waterbury.k12.ct.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "0903090",
+   "name": "Norwalk School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.norwalkps.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.norwalkps.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0904320",
+   "name": "Stamford School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.stamfordpublicschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.stamfordpublicschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed wh'"
+  },
+  {
+   "id": "0901020",
+   "name": "Danbury School District",
+   "status": "found",
+   "pages": [
+    "https://www.danbury.k12.ct.us/",
+    "https://www.danbury.k12.ct.us/article/3256050",
+    "https://www.danbury.k12.ct.us/article/3657615",
+    "https://www.danbury.k12.ct.us/page/data-department",
+    "https://www.danbury.k12.ct.us/page/finance-department"
+   ],
+   "people": [
+    {
+     "name": "Kara Watson Wanzer",
+     "title": "Director of Data, Assessment & Research",
+     "where": "district",
+     "source": "https://www.danbury.k12.ct.us/page/data-department",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0900002",
+   "name": "Connecticut Technical Education and Career System",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cttech.org/",
+    "https://www.cttech.org/237493_3",
+    "https://www.cttech.org/district-leadership",
+    "https://www.cttech.org/student-support-services",
+    "https://www.cttech.org/116520"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0901530",
+   "name": "Fairfield School District",
+   "status": "thin_page",
+   "pages": [
+    "https://fairfieldschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'fairfieldschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0904920",
+   "name": "West Hartford School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.whps.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.whps.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0901710",
+   "name": "Greenwich School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.greenwichschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.greenwichschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "0902670",
+   "name": "New Britain School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.csdnb.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.csdnb.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0900510",
+   "name": "Bristol School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bristol.k12.ct.us/",
+    "https://www.bristol.k12.ct.us/central-office",
+    "https://www.bristol.k12.ct.us/central-office-cabinet",
+    "https://www.bristol.k12.ct.us/curriculum-instructional-services",
+    "https://www.bristol.k12.ct.us/curriculumdocuments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0902400",
+   "name": "Meriden School District",
+   "status": "found",
+   "pages": [
+    "https://www.meridenk12.org/",
+    "https://www.meridenk12.org/departments/",
+    "https://www.meridenk12.org/departments/administrationanddistrictprograms/",
+    "https://www.meridenk12.org/departments/adult-and-continuing-education/",
+    "https://www.meridenk12.org/departments/arts/"
+   ],
+   "people": [
+    {
+     "name": "Lois B. Lehman",
+     "title": "Director of Adult Continuing & Career Education",
+     "where": "district",
+     "source": "https://www.meridenk12.org/departments/adult-and-continuing-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Richard Tanasi",
+     "title": "Site Coordinator of Adult Continuing & Career Education",
+     "where": "district",
+     "source": "https://www.meridenk12.org/departments/adult-and-continuing-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Cyr",
+     "title": "Fine Arts Coordinator",
+     "where": "district",
+     "source": "https://www.meridenk12.org/departments/arts/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0902520",
+   "name": "Milford School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.milforded.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0904230",
+   "name": "Southington School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.southingtonschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.southingtonschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "0904440",
+   "name": "Stratford School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stratfordk12.org/",
+    "https://www.stratfordk12.org/documents/departments/transportation/bus-routes/301608",
+    "https://www.stratfordk12.org/page/elementary-curriculum",
+    "https://www.stratfordk12.org/page/high-school-curriculum",
+    "https://www.stratfordk12.org/page/pupil-services-staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0901260",
+   "name": "East Hartford School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.easthartford.org/",
+    "https://www.easthartford.org/about_us/executive_leadership_team",
+    "https://www.easthartford.org/departments",
+    "https://www.easthartford.org/departments/academics",
+    "https://www.easthartford.org/departments/academics/transcript_and_document_request"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0904740",
+   "name": "Wallingford School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wallingford.k12.ct.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wallingford.k12.ct.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "0901860",
+   "name": "Hamden School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hamden.org/",
+    "https://www.hamden.org/administration",
+    "https://www.hamden.org/administration-2000-series",
+    "https://www.hamden.org/departments",
+    "https://www.hamden.org/departments/athletics"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

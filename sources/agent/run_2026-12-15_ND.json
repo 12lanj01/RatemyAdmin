@@ -1,0 +1,388 @@
+{
+ "state": "ND",
+ "districts": [
+  {
+   "id": "3800014",
+   "name": "BISMARCK 1",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bismarckschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bismarckschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3806780",
+   "name": "FARGO 1",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fargo.k12.nd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fargo.k12.nd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3819410",
+   "name": "WEST FARGO 6",
+   "status": "thin_page",
+   "pages": [
+    "https://www.west-fargo.k12.nd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.west-fargo.k12.nd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3813030",
+   "name": "MINOT 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.minot.k12.nd.us/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3808130",
+   "name": "GRAND FORKS 1",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gfschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gfschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3800405",
+   "name": "WILLISTON BASIN 7",
+   "status": "none_listed",
+   "pages": [
+    "https://www.willistonschools.org/",
+    "https://www.willistonschools.org/documents/school-district-administrative-policies/307068",
+    "https://www.willistonschools.org/page/curriculum",
+    "https://www.willistonschools.org/page/special-education-504-plans",
+    "https://www.willistonschools.org/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3800038",
+   "name": "DICKINSON 1",
+   "status": "found",
+   "pages": [
+    "https://www.dickinson.k12.nd.us/",
+    "https://www.dickinson.k12.nd.us/departments/business/index",
+    "https://www.dickinson.k12.nd.us/departments/child-nutrition/free-reduced-meals",
+    "https://www.dickinson.k12.nd.us/departments/child-nutrition/index",
+    "https://www.dickinson.k12.nd.us/departments/communications/dps-chronicle"
+   ],
+   "people": [
+    {
+     "name": "Sherry Leavitt",
+     "title": "School Site Coordinator",
+     "where": "Heart River Elementary",
+     "source": "https://www.dickinson.k12.nd.us/departments/communications/dps-chronicle",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Rich Smith",
+     "title": "Behavioral Health Coordinator",
+     "where": "district",
+     "source": "https://www.dickinson.k12.nd.us/departments/communications/dps-chronicle",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3811820",
+   "name": "MANDAN 1",
+   "status": "found",
+   "pages": [
+    "https://www.mandan.k12.nd.us/en-US",
+    "http://www.mandan.k12.nd.us/athletics-9517fe7d",
+    "http://www.mandan.k12.nd.us/morton-sioux-special-education-unit-home-d6b05409",
+    "http://www.mandan.k12.nd.us/contacts-a5e1feae"
+   ],
+   "people": [
+    {
+     "name": "Mark Wiest",
+     "title": "Activities Director",
+     "where": "district",
+     "source": "http://www.mandan.k12.nd.us/athletics-9517fe7d",
+     "confidence": "high"
+    },
+    {
+     "name": "Travis Albers",
+     "title": "MMS Act. Dir.",
+     "where": "Mandan Middle School",
+     "source": "http://www.mandan.k12.nd.us/athletics-9517fe7d",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Dan Driessen",
+     "title": "HEART RIVER CTE DIRECTOR",
+     "where": "district",
+     "source": "http://www.mandan.k12.nd.us/contacts-a5e1feae",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3800021",
+   "name": "JAMESTOWN 1",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jamestown.k12.nd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jamestown.k12.nd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3812540",
+   "name": "MCKENZIE CO 1",
+   "status": "found",
+   "pages": [
+    "https://www.watford-city.k12.nd.us/",
+    "https://www.watford-city.k12.nd.us/departments/activities/index",
+    "https://www.watford-city.k12.nd.us/departments/athletics/hall-of-fame",
+    "https://www.watford-city.k12.nd.us/departments/athletics/index",
+    "https://www.watford-city.k12.nd.us/departments/buildings-grounds/index"
+   ],
+   "people": [
+    {
+     "name": "Mitch Lunde",
+     "title": "Activities Director",
+     "where": "district",
+     "source": "https://www.watford-city.k12.nd.us/departments/activities/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Lowana Arnold",
+     "title": "Activities Coordinator",
+     "where": "district",
+     "source": "https://www.watford-city.k12.nd.us/departments/activities/index",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Cynthia Davis",
+     "title": "Activities Coordinator",
+     "where": "district",
+     "source": "https://www.watford-city.k12.nd.us/departments/activities/index",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3800047",
+   "name": "TGU 60",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tgu.k12.nd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3800058",
+   "name": "LEWIS AND CLARK 161",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lewisandclark.k12.nd.us/",
+    "https://www.lewisandclark.k12.nd.us/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3805040",
+   "name": "DEVILS LAKE 1",
+   "status": "found",
+   "pages": [
+    "https://www.dlschools.org/en-US",
+    "https://www.dlschools.org/en-US/pages/5f285ea5-fa3d-41df-a4f2-4a6085420d84"
+   ],
+   "people": [
+    {
+     "name": "Rhandi Knutson",
+     "title": "Director - Lake Region Special Ed",
+     "where": "district",
+     "source": "https://www.dlschools.org/en-US/pages/5f285ea5-fa3d-41df-a4f2-4a6085420d84",
+     "confidence": "high"
+    },
+    {
+     "name": "Bev Mack",
+     "title": "Lake Region Special Ed Coordinator - Minnie H",
+     "where": "Minnie H Kindergarten Center",
+     "source": "https://www.dlschools.org/en-US/pages/5f285ea5-fa3d-41df-a4f2-4a6085420d84",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Ewert",
+     "title": "LRSE Coordinator - Central Middle School",
+     "where": "Central Middle School",
+     "source": "https://www.dlschools.org/en-US/pages/5f285ea5-fa3d-41df-a4f2-4a6085420d84",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Goldade",
+     "title": "LRSE Coordinator - Devils Lake High School",
+     "where": "Devils Lake High School",
+     "source": "https://www.dlschools.org/en-US/pages/5f285ea5-fa3d-41df-a4f2-4a6085420d84",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristi Bentley",
+     "title": "21st Century Coordinator/Paraprofessional - Minnie H",
+     "where": "Minnie H Kindergarten Center",
+     "source": "https://www.dlschools.org/en-US/pages/5f285ea5-fa3d-41df-a4f2-4a6085420d84",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacy Bitz",
+     "title": "21st Century Coordinator/Paraprofessional - Sweetwater",
+     "where": "Sweetwater Elementary School",
+     "source": "https://www.dlschools.org/en-US/pages/5f285ea5-fa3d-41df-a4f2-4a6085420d84",
+     "confidence": "high"
+    },
+    {
+     "name": "Holly Malheim",
+     "title": "21st Century Coordinator/Paraprofessional - Prairie View",
+     "where": "Prairie View Elementary School",
+     "source": "https://www.dlschools.org/en-US/pages/5f285ea5-fa3d-41df-a4f2-4a6085420d84",
+     "confidence": "high"
+    },
+    {
+     "name": "Karlee Oksendahl",
+     "title": "ESP Coordinator/Paraprofessional - Central Middle School",
+     "where": "Central Middle School",
+     "source": "https://www.dlschools.org/en-US/pages/5f285ea5-fa3d-41df-a4f2-4a6085420d84",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3802530",
+   "name": "BELCOURT 7",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3806090",
+   "name": "ELLENDALE 40",
+   "status": "found",
+   "pages": [
+    "https://www.ellendale.k12.nd.us/",
+    "https://www.ellendale.k12.nd.us/directory",
+    "https://www.ellendale.k12.nd.us/directory/"
+   ],
+   "people": [
+    {
+     "name": "Valerie Jordan",
+     "title": "Full Service Community School & BARR Coordinator",
+     "where": "district",
+     "source": "https://www.ellendale.k12.nd.us/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Vance",
+     "title": "Activites Director",
+     "where": "district",
+     "source": "https://www.ellendale.k12.nd.us/directory",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3818850",
+   "name": "VALLEY CITY 2",
+   "status": "found",
+   "pages": [
+    "https://www.hiliners.org/",
+    "https://www.hiliners.org/page/search-alumni-directory",
+    "https://www.hiliners.org/staff"
+   ],
+   "people": [
+    {
+     "name": "SHEILA KRIEWALD",
+     "title": "JSVC Program Director",
+     "where": "district",
+     "source": "https://www.hiliners.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3800018",
+   "name": "CAVALIER 6",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cavalierschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3800027",
+   "name": "NEW ENGLAND 9",
+   "status": "none_listed",
+   "pages": [
+    "https://www.new-england.k12.nd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3800054",
+   "name": "NORTH BORDER 100",
+   "status": "none_listed",
+   "pages": [
+    "https://www.northborder.k12.nd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3802380",
+   "name": "BEACH 3",
+   "status": "found",
+   "pages": [
+    "https://www.beach.k12.nd.us/",
+    "https://www.beach.k12.nd.us/apps/pages/index.jsp?uREC_ID=4387240&type=d&pREC_ID=2595144",
+    "https://www.beach.k12.nd.us/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Carey Zook",
+     "title": "Assistant Activities Director/Testing Coordinator/Career Advisor/Assistant Girls Basketball Coach",
+     "where": "district",
+     "source": "https://www.beach.k12.nd.us/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

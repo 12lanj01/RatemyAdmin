@@ -1,0 +1,525 @@
+{
+ "state": "GA",
+ "districts": [
+  {
+   "id": "1301230",
+   "name": "Clayton County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.clayton.k12.ga.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.clayton.k12.ga.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1302220",
+   "name": "Forsyth County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.forsyth.k12.ga.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.forsyth.k12.ga.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1300420",
+   "name": "Bibb County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.bibb.k12.ga.us/\nCall log:\nnavigating to \"http://www.bibb.k12.ga.us/\""
+  },
+  {
+   "id": "1302610",
+   "name": "Hall County",
+   "status": "found",
+   "pages": [
+    "http://www.hallco.org/web/",
+    "http://www.hallco.org/web/",
+    "https://www.hallco.org/web/contact-central-office/",
+    "https://www.hallco.org/web/fbhs-deca-fall-leadership-conference/",
+    "https://www.hallco.org/web/fccla-fall-leadership-conference/"
+   ],
+   "people": [
+    {
+     "name": "Matthew Alexander",
+     "title": "Literacy and Numeracy Elementary Director",
+     "where": "district",
+     "source": "https://www.hallco.org/web/contact-central-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jason Carter",
+     "title": "Director of Secondary Education",
+     "where": "district",
+     "source": "https://www.hallco.org/web/contact-central-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jared Belew",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.hallco.org/web/contact-central-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Barrett",
+     "title": "Director of Title I Services",
+     "where": "district",
+     "source": "https://www.hallco.org/web/contact-central-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michele Hood",
+     "title": "Director of Innovative and Advanced Programs",
+     "where": "district",
+     "source": "https://www.hallco.org/web/contact-central-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rhonda Samples",
+     "title": "Executive Director of Career, Technical & Agricultural Education",
+     "where": "district",
+     "source": "https://www.hallco.org/web/contact-central-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Deana Harper",
+     "title": "Assistant Director of CTAE",
+     "where": "district",
+     "source": "https://www.hallco.org/web/contact-central-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stan Lewis",
+     "title": "Director of Community Relations and Athletics Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.hallco.org/web/contact-central-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Robert Wilson",
+     "title": "Director of School Improvement",
+     "where": "district",
+     "source": "https://www.hallco.org/web/contact-central-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Mandy Dale",
+     "title": "Director of Instructional Support",
+     "where": "district",
+     "source": "https://www.hallco.org/web/contact-central-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Staci Wagner",
+     "title": "Director of Assessment",
+     "where": "district",
+     "source": "https://www.hallco.org/web/contact-central-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Eric Radich",
+     "title": "Assistant Athletic Director/Purchasing/Warehouse Manager",
+     "where": "district",
+     "source": "https://www.hallco.org/web/contact-central-office/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Betsy Ainsworth",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.hallco.org/web/contact-central-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Monique Frazier",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.hallco.org/web/contact-central-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sheila Connell",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.hallco.org/web/contact-central-office/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1301500",
+   "name": "Coweta County",
+   "status": "none_listed",
+   "pages": [
+    "https://cowetaschools.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1301170",
+   "name": "Clarke County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_EMPTY_RESPONSE at http://clarke.k12.ga.us/\nCall log:\nnavigating to \"http://clarke.k12.ga.us/\", waiti"
+  },
+  {
+   "id": "1300330",
+   "name": "Bartow County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bartow.k12.ga.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1300290",
+   "name": "Barrow County",
+   "status": "found",
+   "pages": [
+    "https://barrow.k12.ga.us/",
+    "https://barrow.k12.ga.us/201117_3",
+    "https://barrow.k12.ga.us/215911_3",
+    "https://barrow.k12.ga.us/departments",
+    "https://barrow.k12.ga.us/government-public-administration"
+   ],
+   "people": [
+    {
+     "name": "Dr. Christina Lowe",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://barrow.k12.ga.us/201117_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Wadley",
+     "title": "Executive Director of Special Education",
+     "where": "district",
+     "source": "https://barrow.k12.ga.us/215911_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Rodibaugh",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://barrow.k12.ga.us/215911_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Courtney Smith",
+     "title": "Parent Mentor Coordinator",
+     "where": "district",
+     "source": "https://barrow.k12.ga.us/215911_3",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Amy Dew",
+     "title": "Special Education Coordinator, PREP Program (Special Needs Preschool)",
+     "where": "district",
+     "source": "https://barrow.k12.ga.us/215911_3",
+     "confidence": "high"
+    },
+    {
+     "name": "BryAnna Stoll",
+     "title": "Special Education Coordinator, The Lighthouse (GNETS)",
+     "where": "district",
+     "source": "https://barrow.k12.ga.us/215911_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Van Rooyen, M.ED.",
+     "title": "Secondary Special Education Coordinator and Transition Coordinator",
+     "where": "district",
+     "source": "https://barrow.k12.ga.us/215911_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Farmer",
+     "title": "Special Education Coordinator, Elementary",
+     "where": "district",
+     "source": "https://barrow.k12.ga.us/215911_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1300930",
+   "name": "Catoosa County",
+   "status": "none_listed",
+   "pages": [
+    "https://catoosa.k12.ga.us/",
+    "https://catoosa.k12.ga.us/85521_4",
+    "https://catoosa.k12.ga.us/curriculum",
+    "https://catoosa.k12.ga.us/curriculum-assessments",
+    "https://catoosa.k12.ga.us/curriculum-standards"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1302400",
+   "name": "Glynn County",
+   "status": "found",
+   "pages": [
+    "https://www.glynn.k12.ga.us/",
+    "https://www.glynn.k12.ga.us/47056_4",
+    "https://www.glynn.k12.ga.us/curriculum-instruction",
+    "https://www.glynn.k12.ga.us/department-staff-directory",
+    "https://www.glynn.k12.ga.us/special-education-services-suppor-2"
+   ],
+   "people": [
+    {
+     "name": "Senetra Haywood",
+     "title": "Executive Director, Student Services & Compliance",
+     "where": "district",
+     "source": "https://www.glynn.k12.ga.us/department-staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Aunjae Cary",
+     "title": "Student Services Support Coordinator",
+     "where": "district",
+     "source": "https://www.glynn.k12.ga.us/department-staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tonya Barbee",
+     "title": "Mental Health Coordinator",
+     "where": "district",
+     "source": "https://www.glynn.k12.ga.us/department-staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1302190",
+   "name": "Floyd County",
+   "status": "thin_page",
+   "pages": [
+    "https://floydboe.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'floydboe.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1305370",
+   "name": "Walker County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.walkerschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.walkerschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1300780",
+   "name": "Camden County",
+   "status": "found",
+   "pages": [
+    "https://www.camden.k12.ga.us/",
+    "https://www.camden.k12.ga.us/o/ccsd/page/special-education",
+    "https://www.camden.k12.ga.us/page/curriculum",
+    "https://www.camden.k12.ga.us/page/human-resources-leadership-development",
+    "https://www.camden.k12.ga.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Dr. Vannetta Melton",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.camden.k12.ga.us/o/ccsd/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Wachin Kennedy",
+     "title": "Coordinator of Special Education",
+     "where": "district",
+     "source": "https://www.camden.k12.ga.us/o/ccsd/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Deborah Milstead",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.camden.k12.ga.us/page/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1303390",
+   "name": "Lowndes County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lowndes.k12.ga.us/",
+    "https://www.lowndes.k12.ga.us/o/lcs/page/district-leadership",
+    "https://www.lowndes.k12.ga.us/page/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1304200",
+   "name": "Polk County",
+   "status": "found",
+   "pages": [
+    "https://www.polk.k12.ga.us/"
+   ],
+   "people": [
+    {
+     "name": "Charlene Davenport",
+     "title": "Dual Enrollment Counselor/Coordinator",
+     "where": "district",
+     "source": "https://www.polk.k12.ga.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1302310",
+   "name": "Gainesville City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gcssk12.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gcssk12.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "1302430",
+   "name": "Gordon County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gcbe.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1301890",
+   "name": "Laurens County",
+   "status": "found",
+   "pages": [
+    "https://lcboe.net/",
+    "https://lcboe.net/338686_2",
+    "https://lcboe.net/finance"
+   ],
+   "people": [
+    {
+     "name": "Ms. Stacey Sanders",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://lcboe.net/338686_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1303270",
+   "name": "Lee County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lee.k12.ga.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lee.k12.ga.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "1305550",
+   "name": "Wayne County",
+   "status": "found",
+   "pages": [
+    "https://www.wayne.k12.ga.us/",
+    "https://www.wayne.k12.ga.us/page/athletic-department",
+    "https://www.wayne.k12.ga.us/page/curriculum-and-instruction",
+    "https://www.wayne.k12.ga.us/page/curriculum-documents",
+    "https://www.wayne.k12.ga.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Justin McDonald",
+     "title": "WCHS Athletic Director",
+     "where": "Wayne County High School",
+     "source": "https://www.wayne.k12.ga.us/page/athletic-department",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Sheila Brockington",
+     "title": "Middle School Athletic Director",
+     "where": "district",
+     "source": "https://www.wayne.k12.ga.us/page/athletic-department",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Amanda Phelps",
+     "title": "Director of Curriculum & Instruction 6-12",
+     "where": "district",
+     "source": "https://www.wayne.k12.ga.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Karla Ogden",
+     "title": "Director of Curriculum & Instruction K-5",
+     "where": "district",
+     "source": "https://www.wayne.k12.ga.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Kimberly Harrison",
+     "title": "Director of Assessment",
+     "where": "district",
+     "source": "https://www.wayne.k12.ga.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Anna Allday, Ed.S.",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.wayne.k12.ga.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Fore, Ed.S.",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.wayne.k12.ga.us/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kori LeFree, Ed.S.",
+     "title": "Special Education Preschool Coordinator",
+     "where": "district",
+     "source": "https://www.wayne.k12.ga.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Olivia Jern, Ed.D.",
+     "title": "Transition Coordinator",
+     "where": "Wayne County High School",
+     "source": "https://www.wayne.k12.ga.us/page/special-education",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

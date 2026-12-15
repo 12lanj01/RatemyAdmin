@@ -1,0 +1,380 @@
+{
+ "state": "SC",
+ "districts": [
+  {
+   "id": "4502310",
+   "name": "Greenville 01",
+   "status": "found",
+   "pages": [
+    "https://www.greenville.k12.sc.us/",
+    "https://www.greenville.k12.sc.us/About/main.asp?titleid=adminmain",
+    "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_sped",
+    "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_tech",
+    "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_techt1"
+   ],
+   "people": [
+    {
+     "name": "Traci Hogan",
+     "title": "Assistant Superintendent for Special Education Services",
+     "where": "district",
+     "source": "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_sped",
+     "confidence": "high"
+    },
+    {
+     "name": "Tracy Burns",
+     "title": "Director of Secondary Special Education Program Supports",
+     "where": "district",
+     "source": "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_sped",
+     "confidence": "high"
+    },
+    {
+     "name": "Teshia Hair",
+     "title": "Director of Compliance, Monitoring Accountability",
+     "where": "district",
+     "source": "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_sped",
+     "confidence": "high"
+    },
+    {
+     "name": "Jason Mullis",
+     "title": "Director of Psychological Services",
+     "where": "district",
+     "source": "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_sped",
+     "confidence": "high"
+    },
+    {
+     "name": "Peggy Neel",
+     "title": "Director of Speech Services",
+     "where": "district",
+     "source": "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_sped",
+     "confidence": "high"
+    },
+    {
+     "name": "Angie Phillips",
+     "title": "Director of Elementary Special Education Program Supports",
+     "where": "district",
+     "source": "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_sped",
+     "confidence": "high"
+    },
+    {
+     "name": "Erica Urban",
+     "title": "Preschool Coordinator",
+     "where": "district",
+     "source": "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_sped",
+     "confidence": "high"
+    },
+    {
+     "name": "Diane White",
+     "title": "District 504 Coordinator/Compliance Specialist",
+     "where": "district",
+     "source": "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_sped",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tara Dean",
+     "title": "Executive Director of Academic Innovation and Technology",
+     "where": "district",
+     "source": "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_tech",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Anna Brink",
+     "title": "Director of Federal Programs",
+     "where": "district",
+     "source": "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_tech",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Kathie Greer",
+     "title": "Director of Alternative Programs",
+     "where": "district",
+     "source": "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_tech",
+     "confidence": "high"
+    },
+    {
+     "name": "Tanya Franca",
+     "title": "Director of ESOL Programs",
+     "where": "district",
+     "source": "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_tech",
+     "confidence": "high"
+    },
+    {
+     "name": "Timothy Van Heule",
+     "title": "Coordinator of Online Learning",
+     "where": "district",
+     "source": "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_tech",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Nalley",
+     "title": "Coordinator of Advanced Academic Programs (AP, GT and IB)",
+     "where": "district",
+     "source": "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_tech",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Anna Brink",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.greenville.k12.sc.us/Departments/main.asp?titleid=acad_techt1",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4501440",
+   "name": "Charleston 01",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ccsdschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ccsdschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "4502490",
+   "name": "Horry 01",
+   "status": "thin_page",
+   "pages": [
+    "https://www.horrycountyschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.horrycountyschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "4503360",
+   "name": "Richland 01",
+   "status": "thin_page",
+   "pages": [
+    "https://www.richlandone.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.richlandone.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "4501170",
+   "name": "Berkeley 01",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bcsdschools.net/",
+    "https://www.bcsdschools.net/o/bcsd/page/instructional-framework"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4503901",
+   "name": "SC Public Charter School District",
+   "status": "none_listed",
+   "pages": [
+    "https://sccharter.org/",
+    "https://sccharter.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4500720",
+   "name": "Aiken 01",
+   "status": "none_listed",
+   "pages": [
+    "https://www.acpsd.net/",
+    "https://www.acpsd.net/article/3245880",
+    "https://www.acpsd.net/o/district/page/divisions",
+    "https://www.acpsd.net/page/leadership-team",
+    "https://www.acpsd.net/o/dhr/page/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4501110",
+   "name": "Beaufort 01",
+   "status": "thin_page",
+   "pages": [
+    "https://www.beaufortschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.beaufortschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "4502700",
+   "name": "Lexington 01",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lexington1.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lexington1.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "4503390",
+   "name": "Richland 02",
+   "status": "thin_page",
+   "pages": [
+    "https://www.richland2.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.richland2.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "4503909",
+   "name": "Charter Institute at Erskine",
+   "status": "found",
+   "pages": [
+    "https://erskinecharters.org/",
+    "https://erskinecharters.org/contact/",
+    "https://erskinecharters.org/team/"
+   ],
+   "people": [
+    {
+     "name": "TARRENCE MCGOVERN",
+     "title": "EXECUTIVE DIRECTOR OF SPECIAL PROGRAMS",
+     "where": "district",
+     "source": "https://erskinecharters.org/team/",
+     "confidence": "high"
+    },
+    {
+     "name": "WENDY STOUDEMIRE",
+     "title": "DIRECTOR OF SPECIAL PROGRAMS",
+     "where": "district",
+     "source": "https://erskinecharters.org/team/",
+     "confidence": "high"
+    },
+    {
+     "name": "SARAH SHEALY",
+     "title": "DIRECTOR OF FEDERAL PROGRAMS",
+     "where": "district",
+     "source": "https://erskinecharters.org/team/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "LACY LUCAS",
+     "title": "DIRECTOR OF SCHOOL EFFECTIVENESS",
+     "where": "district",
+     "source": "https://erskinecharters.org/team/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "GINGER CATOE",
+     "title": "DIRECTOR OF SCHOOL SUCCESS",
+     "where": "district",
+     "source": "https://erskinecharters.org/team/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4502010",
+   "name": "Dorchester 02",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ddtwo.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ddtwo.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4503870",
+   "name": "York 03",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rock-hill.k12.sc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rock-hill.k12.sc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "4503902",
+   "name": "Sumter 01",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sumterschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sumterschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "4502130",
+   "name": "Florence 01",
+   "status": "thin_page",
+   "pages": [
+    "https://www.f1s.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.f1s.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "4503330",
+   "name": "Pickens 01",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pickens.k12.sc.us/",
+    "https://www.pickens.k12.sc.us/page/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4503910",
+   "name": "Orangeburg",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ocsdsc.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ocsdsc.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "4502580",
+   "name": "Lancaster 01",
+   "status": "found",
+   "pages": [
+    "https://www.lancastercsd.com/",
+    "https://www.lancastercsd.com/o/lancaster-csd/page/instruction-school-libraries",
+    "https://www.lancastercsd.com/staff"
+   ],
+   "people": [
+    {
+     "name": "CALLIE BROWN",
+     "title": "Education/Disabilities Coordinator (SpEd PreK)",
+     "where": "district",
+     "source": "https://www.lancastercsd.com/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4502820",
+   "name": "Lexington 05",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lexrich5.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lexrich5.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "4503900",
+   "name": "York 04",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fortmillschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fortmillschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  }
+ ]
+}

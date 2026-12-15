@@ -1,0 +1,424 @@
+{
+ "state": "WY",
+ "districts": [
+  {
+   "id": "5601980",
+   "name": "Laramie County School District #1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.laramie1.org/",
+    "https://www.laramie1.org/200146_3",
+    "https://www.laramie1.org/208516_3",
+    "https://www.laramie1.org/208519_3",
+    "https://www.laramie1.org/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5604510",
+   "name": "Natrona County School District #1",
+   "status": "found",
+   "pages": [
+    "https://www.natronaschools.org/",
+    "https://www.natronaschools.org/apps/pages/index.jsp?uREC_ID=2060915&type=d",
+    "https://www.natronaschools.org/apps/pages/index.jsp?uREC_ID=2060915&type=d&pREC_ID=2124832",
+    "https://www.natronaschools.org/apps/pages/index.jsp?uREC_ID=2060915&type=d&pREC_ID=2124835",
+    "https://www.natronaschools.org/apps/pages/index.jsp?uREC_ID=2060915&type=d&pREC_ID=2124836"
+   ],
+   "people": [
+    {
+     "name": "Charlotte Gilbar",
+     "title": "Executive Director of School Improvement",
+     "where": "district",
+     "source": "https://www.natronaschools.org/apps/pages/index.jsp?uREC_ID=2060915&type=d",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nicole Rapp",
+     "title": "Executive Director of School Improvement",
+     "where": "district",
+     "source": "https://www.natronaschools.org/apps/pages/index.jsp?uREC_ID=2060915&type=d",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lynn Leslie",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.natronaschools.org/apps/pages/index.jsp?uREC_ID=2060915&type=d&pREC_ID=2124832",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Ostlund",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.natronaschools.org/apps/pages/index.jsp?uREC_ID=2060915&type=d&pREC_ID=2124835",
+     "confidence": "high"
+    },
+    {
+     "name": "Valerie Brus",
+     "title": "Director of Differentiation and Early Childhood",
+     "where": "district",
+     "source": "https://www.natronaschools.org/apps/pages/index.jsp?uREC_ID=2060915&type=d&pREC_ID=2124835",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Myers",
+     "title": "Assistant Director of Special Services",
+     "where": "district",
+     "source": "https://www.natronaschools.org/apps/pages/index.jsp?uREC_ID=2060915&type=d&pREC_ID=2124835",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mike Thompson",
+     "title": "Assistant Director of Special Services",
+     "where": "district",
+     "source": "https://www.natronaschools.org/apps/pages/index.jsp?uREC_ID=2060915&type=d&pREC_ID=2124835",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Casey Cloninger",
+     "title": "Assistant Director of Special Services",
+     "where": "district",
+     "source": "https://www.natronaschools.org/apps/pages/index.jsp?uREC_ID=2060915&type=d&pREC_ID=2124835",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Christopher Dresang",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.natronaschools.org/apps/pages/index.jsp?uREC_ID=2060915&type=d&pREC_ID=2124836",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5601470",
+   "name": "Campbell County School District #1",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ccsd.k12.wy.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ccsd.k12.wy.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "5600730",
+   "name": "Albany County School District #1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.acsd1.org/",
+    "https://www.acsd1.org/article/3258163"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5605302",
+   "name": "Sweetwater County School District #1",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sweetwater1.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sweetwater1.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "5602990",
+   "name": "Goshen County School District #1",
+   "status": "thin_page",
+   "pages": [
+    "https://www.goshen1.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.goshen1.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "5605695",
+   "name": "Sheridan County School District #2",
+   "status": "found",
+   "pages": [
+    "https://scsd2.com/",
+    "https://scsd2.com/administration/human-resources/salaries-and-benefits",
+    "https://scsd2.com/district/district-curriculum",
+    "https://scsd2.com/district/district-facilities-department",
+    "https://scsd2.com/parents/special-programs"
+   ],
+   "people": [
+    {
+     "name": "Traci Turk",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://scsd2.com/parents/special-programs",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5605762",
+   "name": "Sweetwater County School District #2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.swcsd2.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5605830",
+   "name": "Teton County School District #1",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tcsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "5602140",
+   "name": "Converse County School District #1",
+   "status": "found",
+   "pages": [
+    "https://www.ccsd1.org/",
+    "https://www.ccsd1.org/o/ccsd/page/our-schools-and-departments",
+    "https://www.ccsd1.org/page/curriculum-instruction-department",
+    "https://www.ccsd1.org/page/our-schools-and-departments",
+    "https://www.ccsd1.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Jay Rhoades",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.ccsd1.org/o/ccsd/page/our-schools-and-departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Julie Jarvis",
+     "title": "Curriculum & Instruction Director/School Improvement Representative",
+     "where": "district",
+     "source": "https://www.ccsd1.org/o/ccsd/page/our-schools-and-departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Haylei Werkele",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.ccsd1.org/o/ccsd/page/our-schools-and-departments",
+     "confidence": "high"
+    },
+    {
+     "name": "ALYSON COOK",
+     "title": "EL Coordinator Student Support Services",
+     "where": "district",
+     "source": "https://www.ccsd1.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5604060",
+   "name": "Lincoln County School District #2",
+   "status": "found",
+   "pages": [
+    "https://lcsd2.org/",
+    "https://lcsd2.org/administration/",
+    "https://lcsd2.org/standards-and-curriculum/",
+    "https://lcsd2.org/title-ix-training-for-administrators/",
+    "https://lcsd2.org/community-resources-directory/"
+   ],
+   "people": [
+    {
+     "name": "Jason Horsley",
+     "title": "Director of Education",
+     "where": "district",
+     "source": "https://lcsd2.org/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kory Hokanson",
+     "title": "Director of Education",
+     "where": "district",
+     "source": "https://lcsd2.org/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nathan Wescott",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://lcsd2.org/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Isaacson",
+     "title": "Parents-as-Teachers Coordinator",
+     "where": "district",
+     "source": "https://lcsd2.org/administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5602070",
+   "name": "Park County School District # 6",
+   "status": "none_listed",
+   "pages": [
+    "https://www.park6.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5602760",
+   "name": "Uinta County School District #1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.uinta1.com/en-US",
+    "https://www.uinta1.com/en-US/pages/4c263038-9542-48ce-bada-8fb5c3799c05"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5605090",
+   "name": "Platte County School District #1",
+   "status": "none_listed",
+   "pages": [
+    "https://platte1.org/",
+    "https://platte1.org/304446_2",
+    "https://platte1.org/administration-building-staff",
+    "https://platte1.org/administration-building-staff-2",
+    "https://platte1.org/business-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5605690",
+   "name": "Sheridan County School District #1",
+   "status": "found",
+   "pages": [
+    "https://www.sheridan.k12.wy.us/",
+    "https://www.sheridan.k12.wy.us/article/1435257",
+    "https://www.sheridan.k12.wy.us/page/curriculum",
+    "https://www.sheridan.k12.wy.us/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Lee Zimmer",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.sheridan.k12.wy.us/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Jami Clifford",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.sheridan.k12.wy.us/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5601700",
+   "name": "Carbon County School District #2",
+   "status": "found",
+   "pages": [
+    "https://www.crb2.org/",
+    "https://www.crb2.org/130533_2",
+    "https://www.crb2.org/153809_2",
+    "https://www.crb2.org/38756_1",
+    "https://www.crb2.org/39966_1"
+   ],
+   "people": [
+    {
+     "name": "Robin Brown",
+     "title": "Special Education Director / Title IX Coordinator / Homeless Liaison",
+     "where": "district",
+     "source": "https://www.crb2.org/153809_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5605160",
+   "name": "Park County School District # 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pcsd1.org/",
+    "https://www.pcsd1.org/page/curriculum",
+    "https://www.pcsd1.org/page/special-student-services",
+    "https://www.pcsd1.org/o/park-county-1/page/schools",
+    "https://www.pcsd1.org/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5601420",
+   "name": "Big Horn County School District #1",
+   "status": "found",
+   "pages": [
+    "https://www.bighorn1.com/"
+   ],
+   "people": [
+    {
+     "name": "Ryan Boettcher",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.bighorn1.com/",
+     "confidence": "high"
+    },
+    {
+     "name": "Wes Townsend",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.bighorn1.com/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5602870",
+   "name": "Fremont County School District # 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.landerschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5603770",
+   "name": "Johnson County School District #1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jcsd1.us/",
+    "https://www.jcsd1.us/page/curriculum-resource-page",
+    "https://www.jcsd1.us/page/departments",
+    "https://www.jcsd1.us/page/title-ix-copy",
+    "https://www.jcsd1.us/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

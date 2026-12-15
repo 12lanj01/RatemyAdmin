@@ -1,0 +1,337 @@
+{
+ "state": "VA",
+ "districts": [
+  {
+   "id": "5101260",
+   "name": "Fairfax County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fcps.edu/",
+    "https://www.fcps.edu/about-fcps/leadership",
+    "https://www.fcps.edu/about-fcps/leadership/departments-offices",
+    "https://www.fcps.edu/about-fcps/leadership/district-performance-and-transparency",
+    "https://www.fcps.edu/about-fcps/leadership/district-performance-transparency/policies-regulations-notices/virginia"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5102250",
+   "name": "Loudoun County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.lcps.org/",
+    "https://www.lcps.org/events?id=53281568",
+    "https://www.lcps.org/events?id=59272060",
+    "https://www.lcps.org/events?id=63138307",
+    "https://www.lcps.org/o/doss/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Nykea Purnell",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.lcps.org/o/doss/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5103130",
+   "name": "Prince William County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pwcs.edu/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pwcs.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "5103840",
+   "name": "Virginia Beach City Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.vbschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.vbschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "5101890",
+   "name": "Henrico County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.henricoschools.us/",
+    "https://www.henricoschools.us/departments",
+    "https://www.henricoschools.us/elementary-curriculum-and-specialis",
+    "https://www.henricoschools.us/finance-and-administration"
+   ],
+   "people": [
+    {
+     "name": "Sirez McCoy",
+     "title": "exceptional education coordinator",
+     "where": "district",
+     "source": "https://www.henricoschools.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://www.henricoschools.us/a-parents-guide-to-special-educatio: Error; "
+  },
+  {
+   "id": "5100840",
+   "name": "Chesterfield County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oneccps.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oneccps.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "5103240",
+   "name": "Richmond City Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.rvaschools.net/",
+    "https://www.rvaschools.net/curriculum-and-instruction",
+    "https://www.rvaschools.net/enollment-department",
+    "https://www.rvaschools.net/leadership",
+    "https://www.rvaschools.net/leadership-team"
+   ],
+   "people": [
+    {
+     "name": "Cassandra Bell",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.rvaschools.net/curriculum-and-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5102670",
+   "name": "Norfolk City Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "http://www.nps.k12.va.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100810",
+   "name": "Chesapeake City Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cpschools.com/",
+    "https://www.cpschools.com/o/cps/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5102640",
+   "name": "Newport News City Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "http://www.sbo.nn.k12.va.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100270",
+   "name": "Arlington County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.apsva.us/",
+    "https://www.apsva.us/",
+    "https://www.apsva.us/curriculum/",
+    "https://www.apsva.us/curriculum/athletics/",
+    "https://www.apsva.us/curriculum/ctae/"
+   ],
+   "people": [
+    {
+     "name": "Alexandra Fuentes",
+     "title": "CTAE Director",
+     "where": "district",
+     "source": "https://www.apsva.us/curriculum/ctae/",
+     "confidence": "high"
+    },
+    {
+     "name": "Phyllis Gandy",
+     "title": "CTE Supervisor",
+     "where": "district",
+     "source": "https://www.apsva.us/curriculum/ctae/",
+     "confidence": "high"
+    },
+    {
+     "name": "Pam Nagurka",
+     "title": "Partnership Coordinator for Work-Based Learning",
+     "where": "district",
+     "source": "https://www.apsva.us/curriculum/ctae/",
+     "confidence": "high"
+    },
+    {
+     "name": "Yasmin Belinfontie-Rice",
+     "title": "CTE Testing Specialist / Project Y.E.S. Coordinator",
+     "where": "district",
+     "source": "https://www.apsva.us/curriculum/ctae/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michael Krulfeld",
+     "title": "Director of Student Activities",
+     "where": "Yorktown High School",
+     "source": "https://www.apsva.us/curriculum/athletics/",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Brian Parke",
+     "title": "Director of Student Activities",
+     "where": "Wakefield High School",
+     "source": "https://www.apsva.us/curriculum/athletics/",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Justin Bolfek",
+     "title": "Director of Student Activities",
+     "where": "Washington-Liberty High School",
+     "source": "https://www.apsva.us/curriculum/athletics/",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5103660",
+   "name": "Stafford County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.staffordschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.staffordschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "5103640",
+   "name": "Spotsylvania County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.spotsylvania.k12.va.us/",
+    "https://www.spotsylvania.k12.va.us/page/executive-leadership",
+    "https://www.spotsylvania.k12.va.us/o/scps/page/join-our-team",
+    "https://www.spotsylvania.k12.va.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Dr. Maria Lewis",
+     "title": "Executive Director of School Performance and Core Curriculum",
+     "where": "district",
+     "source": "https://www.spotsylvania.k12.va.us/page/executive-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Allison G. Langridge",
+     "title": "Executive Director of Special Education",
+     "where": "district",
+     "source": "https://www.spotsylvania.k12.va.us/page/executive-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Pete Zicari",
+     "title": "Director of Instructional Technology",
+     "where": "district",
+     "source": "https://www.spotsylvania.k12.va.us/page/executive-leadership",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5101800",
+   "name": "Hampton City Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hampton.k12.va.us/",
+    "https://www.hampton.k12.va.us/",
+    "https://www.hampton.k12.va.us/departments/departments.html",
+    "https://www.hampton.k12.va.us/departments/hr/hr.html",
+    "https://www.hampton.k12.va.us/departments/hr/joinourteam/joinourteam.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5103330",
+   "name": "Roanoke County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rcps.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rcps.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "5100090",
+   "name": "Albemarle County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.k12albemarle.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.k12albemarle.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "5103300",
+   "name": "Roanoke City Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rcps.info/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rcps.info Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "5101830",
+   "name": "Hanover County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://hcps.us/",
+    "https://hcps.us/about_us/administration",
+    "https://hcps.us/cms/One.aspx?portalId=1251067&pageId=1251075",
+    "https://hcps.us/departments/business_operations",
+    "https://hcps.us/departments/human_resources"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100042",
+   "name": "Department of Education State-Operated Educ Prgms",
+   "status": "thin_page",
+   "pages": [
+    "http://www.doe.virginia.gov/programs-services/student-services/state-operated-programs"
+   ],
+   "people": [],
+   "note": "title: 'Access Denied'; text: 'Access Denied You don\\'t have permission to access \"http://www.doe.virginia.gov/$(SERVE_403)/programs-services/student-services/state-operated-programs?\" on this'"
+  },
+  {
+   "id": "5103000",
+   "name": "Portsmouth City Public Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://pps.k12.va.us/\nCall log:\nnavigating to \"http://pps.k12.va.us/\", waiting "
+  }
+ ]
+}

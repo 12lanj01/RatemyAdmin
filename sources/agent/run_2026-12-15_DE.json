@@ -1,0 +1,287 @@
+{
+ "state": "DE",
+ "districts": [
+  {
+   "id": "1000200",
+   "name": "Christina School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.christinak12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.christinak12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1001300",
+   "name": "Red Clay Consolidated School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.redclayschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.redclayschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "1000080",
+   "name": "Appoquinimink School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1001240",
+   "name": "Brandywine School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.brandywineschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.brandywineschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "1000180",
+   "name": "Caesar Rodney School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.crk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.crk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1000230",
+   "name": "Colonial School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.colonialschooldistrict.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.colonialschooldistrict.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed w'"
+  },
+  {
+   "id": "1000680",
+   "name": "Indian River School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.irsd.net/",
+    "https://www.irsd.net/documents/departments/finance/audits/27063193",
+    "https://www.irsd.net/documents/departments/finance/budget-information/27063247",
+    "https://www.irsd.net/documents/departments/finance/esserf-lll-funding/27063974",
+    "https://www.irsd.net/documents/departments/finance/financial-position-reports/27064031"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1000190",
+   "name": "Capital School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.capital.k12.de.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.capital.k12.de.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1000170",
+   "name": "Cape Henlopen School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.capehenlopenschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.capehenlopenschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "1001620",
+   "name": "Smyrna School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.smyrna.k12.de.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.smyrna.k12.de.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1001530",
+   "name": "Seaford School District",
+   "status": "found",
+   "pages": [
+    "https://www.seafordbluejays.org/",
+    "https://www.seafordbluejays.org/documents/departments/finance-office-and-payroll/esser-iii/811250",
+    "https://www.seafordbluejays.org/documents/departments/finance-office-and-payroll/monthly-financial-documents/811242",
+    "https://www.seafordbluejays.org/documents/departments/finance-office-and-payroll/opportunity-funds/811251",
+    "https://www.seafordbluejays.org/documents/departments/finance-office-and-payroll/yearly-financial-documents/811249"
+   ],
+   "people": [
+    {
+     "name": "Gary Zoll",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.seafordbluejays.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Virginia Hastings",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.seafordbluejays.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1001080",
+   "name": "Milford School District",
+   "status": "thin_page",
+   "pages": [
+    "https://milfordschooldistrict.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'milfordschooldistrict.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "1001850",
+   "name": "Woodbridge School District",
+   "status": "found",
+   "pages": [
+    "https://www.woodbridgeblueraiders.com/",
+    "https://www.woodbridgeblueraiders.com/article/3655387",
+    "https://www.woodbridgeblueraiders.com/page/child-nutrition",
+    "https://www.woodbridgeblueraiders.com/page/curriculum-instruction",
+    "https://www.woodbridgeblueraiders.com/page/district-leadership1"
+   ],
+   "people": [
+    {
+     "name": "Mr. Brandon Snyder",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.woodbridgeblueraiders.com/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Rachel Gibson",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.woodbridgeblueraiders.com/page/district-leadership1",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1000810",
+   "name": "Laurel School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.laurel.k12.de.us/\nCall log:\nnavigating to \"http://www.laurel."
+  },
+  {
+   "id": "1000270",
+   "name": "Delmar School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1000004",
+   "name": "Charter School of Wilmington",
+   "status": "none_listed",
+   "pages": [
+    "https://www.charterschool.org/",
+    "https://www.charterschool.org/page/academic-depts",
+    "https://www.charterschool.org/page/counseling",
+    "https://www.charterschool.org/page/contact-us",
+    "https://www.charterschool.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1000005",
+   "name": "Positive Outcomes Charter School",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1000006",
+   "name": "East Side Charter School",
+   "status": "found",
+   "pages": [
+    "https://www.eastsidecharterschool.org/",
+    "https://www.eastsidecharterschool.org/curriculum",
+    "https://www.eastsidecharterschool.org/contact-us",
+    "https://www.eastsidecharterschool.org/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Stan Bobowski",
+     "title": "Director, APEX Honors Program",
+     "where": "district",
+     "source": "https://www.eastsidecharterschool.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Katelyn Whelan",
+     "title": "Director of Student Support",
+     "where": "district",
+     "source": "https://www.eastsidecharterschool.org/staffdirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1000007",
+   "name": "Campus Community School",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1000010",
+   "name": "Edison (Thomas A.) Charter School",
+   "status": "found",
+   "pages": [
+    "http://thomasedison.charter.k12.de.us/",
+    "http://thomasedison.charter.k12.de.us/Academics/Music-Department",
+    "http://thomasedison.charter.k12.de.us/TECS/Administration",
+    "http://thomasedison.charter.k12.de.us/Contact",
+    "http://thomasedison.charter.k12.de.us/TECS/Directory"
+   ],
+   "people": [
+    {
+     "name": "Megan Brown",
+     "title": "SES Coordinator",
+     "where": "district",
+     "source": "http://thomasedison.charter.k12.de.us/TECS/Directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Robyn Neal",
+     "title": "Literacy Coordinator",
+     "where": "district",
+     "source": "http://thomasedison.charter.k12.de.us/TECS/Directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Andre Hinds",
+     "title": "Program Coordinator",
+     "where": "district",
+     "source": "http://thomasedison.charter.k12.de.us/TECS/Directory",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

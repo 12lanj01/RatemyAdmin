@@ -1,0 +1,515 @@
+{
+ "state": "MS",
+ "districts": [
+  {
+   "id": "2801320",
+   "name": "DeSoto County School District",
+   "status": "found",
+   "pages": [
+    "https://www.desotocountyschools.org/",
+    "https://www.desotocountyschools.org/o/dcs/page/departments-landing"
+   ],
+   "people": [
+    {
+     "name": "Emily Nelson",
+     "title": "DCS Gifted Director",
+     "where": "district",
+     "source": "https://www.desotocountyschools.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2802190",
+   "name": "Jackson Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jackson.k12.ms.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jackson.k12.ms.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2803830",
+   "name": "Rankin County School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rcsd.ms/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rcsd.ms Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "2801770",
+   "name": "Harrison County School District",
+   "status": "found",
+   "pages": [
+    "https://www.harrison.k12.ms.us/",
+    "https://www.harrison.k12.ms.us/21658_3",
+    "https://www.harrison.k12.ms.us/21663_3",
+    "https://www.harrison.k12.ms.us/21673_3",
+    "https://www.harrison.k12.ms.us/21680_3"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Schepens",
+     "title": "Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.harrison.k12.ms.us/21658_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2802790",
+   "name": "Madison County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.madison-schools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.madison-schools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2803480",
+   "name": "Pascagoula-Gautier School District",
+   "status": "none_listed",
+   "pages": [
+    "https://pgsd.ms/",
+    "https://pgsd.ms/administration",
+    "https://pgsd.ms/administration-2",
+    "https://pgsd.ms/curriculum-instruction",
+    "https://pgsd.ms/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2802400",
+   "name": "Lamar County School District",
+   "status": "found",
+   "pages": [
+    "https://www.lamarcountyschools.org/",
+    "https://www.lamarcountyschools.org/17656_3",
+    "https://www.lamarcountyschools.org/17663_3",
+    "https://www.lamarcountyschools.org/24286_2",
+    "https://www.lamarcountyschools.org/24287_2"
+   ],
+   "people": [
+    {
+     "name": "Heather Daughtry",
+     "title": "Director of Federal Programs",
+     "where": "district",
+     "source": "https://www.lamarcountyschools.org/17656_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Josette Sirmon",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.lamarcountyschools.org/17656_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristy Willis",
+     "title": "Gifted Program Coordinator",
+     "where": "district",
+     "source": "https://www.lamarcountyschools.org/17656_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Brooke Walter",
+     "title": "Director of Accountability, Research and Evaluation",
+     "where": "district",
+     "source": "https://www.lamarcountyschools.org/17656_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Kimberly Ray",
+     "title": "District Test Coordinator/Student Information",
+     "where": "district",
+     "source": "https://www.lamarcountyschools.org/17656_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Register",
+     "title": "Pre-K Coordinator",
+     "where": "district",
+     "source": "https://www.lamarcountyschools.org/17656_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Bianca Toledo",
+     "title": "EL Coordinator",
+     "where": "district",
+     "source": "https://www.lamarcountyschools.org/17656_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Charish Pierce",
+     "title": "Director of Vocational Education",
+     "where": "district",
+     "source": "https://www.lamarcountyschools.org/17656_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Latasha Cowan",
+     "title": "District Mental Health Coordinator",
+     "where": "district",
+     "source": "https://www.lamarcountyschools.org/17656_3",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2802550",
+   "name": "Lee County",
+   "status": "found",
+   "pages": [
+    "https://www.leecountyschools.us/",
+    "https://www.leecountyschools.us/article/3655940",
+    "https://www.leecountyschools.us/page/curriculum",
+    "https://www.leecountyschools.us/page/departments",
+    "https://www.leecountyschools.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Anthony Bryant",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.leecountyschools.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2804470",
+   "name": "Vicksburg Warren School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.vwsd.k12.ms.us/\nCall log:\nnavigating to \"http://www.vwsd.k12.ms.us/\""
+  },
+  {
+   "id": "2802160",
+   "name": "Jackson County School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://jcsd.ms/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "2804320",
+   "name": "Tupelo Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tupeloschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tupeloschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2800187",
+   "name": "Sunflower County Consolidated School District",
+   "status": "found",
+   "pages": [
+    "https://www.sunflower.k12.ms.us/",
+    "https://www.sunflower.k12.ms.us/",
+    "https://www.sunflower.k12.ms.us/career-tech",
+    "https://www.sunflower.k12.ms.us/curriculumandiinstruction",
+    "https://www.sunflower.k12.ms.us/nurse"
+   ],
+   "people": [
+    {
+     "name": "Rosalind Johnson",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.sunflower.k12.ms.us/career-tech",
+     "confidence": "high"
+    },
+    {
+     "name": "LiThesia Kent",
+     "title": "District Testing and Counseling Coordinator",
+     "where": "district",
+     "source": "https://www.sunflower.k12.ms.us/curriculumandiinstruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Pamela Watson",
+     "title": "District Literacy Coordinator",
+     "where": "district",
+     "source": "https://www.sunflower.k12.ms.us/curriculumandiinstruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800198",
+   "name": "Greenwood-Leflore Consolidated School District",
+   "status": "found",
+   "pages": [
+    "https://www.glcsd.org/",
+    "https://www.glcsd.org/",
+    "https://www.glcsd.org/admin",
+    "https://www.glcsd.org/costaff",
+    "https://www.glcsd.org/curriculumrfp"
+   ],
+   "people": [
+    {
+     "name": "Gatewood, Clinton",
+     "title": "Chief of Athletics",
+     "where": "district",
+     "source": "https://www.glcsd.org/costaff",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Johnson, Mary",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.glcsd.org/costaff",
+     "confidence": "high"
+    },
+    {
+     "name": "Parker, Andrea",
+     "title": "Special Education Administrator",
+     "where": "district",
+     "source": "https://www.glcsd.org/costaff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2802430",
+   "name": "Lauderdale County School District",
+   "status": "found",
+   "pages": [
+    "https://www.lauderdale.k12.ms.us/",
+    "https://www.lauderdale.k12.ms.us/apps/pages/index.jsp?uREC_ID=1541539&type=d",
+    "https://www.lauderdale.k12.ms.us/apps/pages/index.jsp?uREC_ID=1543305&type=d",
+    "https://www.lauderdale.k12.ms.us/apps/contact/",
+    "https://www.lauderdale.k12.ms.us/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Rob Smith",
+     "title": "Director of Career & Technical Education",
+     "where": "district",
+     "source": "https://www.lauderdale.k12.ms.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Karen Williams",
+     "title": "Director of Curriculum & Instruction (K-4), MTSS (K-12) & Pre-K",
+     "where": "district",
+     "source": "https://www.lauderdale.k12.ms.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Shane Rodgers",
+     "title": "Director of Curriculum (5-12 ) & Professional Development",
+     "where": "district",
+     "source": "https://www.lauderdale.k12.ms.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ken Hardy",
+     "title": "Director of Federal Programs (ELL, Homeless, Migrant), Student Data (MSIS/SAM), and Assessment",
+     "where": "district",
+     "source": "https://www.lauderdale.k12.ms.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lindsay Dickerson",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.lauderdale.k12.ms.us/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2801620",
+   "name": "Greenville Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.gvillepublicschooldistrict.com/",
+    "https://www.gvillepublicschooldistrict.com/",
+    "https://www.gvillepublicschooldistrict.com/districtleadership",
+    "https://www.gvillepublicschooldistrict.com/specialservices",
+    "https://www.gvillepublicschooldistrict.com/studentsupportservices"
+   ],
+   "people": [
+    {
+     "name": "Dr. Yolanda Johnson",
+     "title": "Director of Elementary Curriculum & Professional Development",
+     "where": "district",
+     "source": "https://www.gvillepublicschooldistrict.com/districtleadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Shiquita Brown",
+     "title": "Director of Secondary Curriculum & Professional Development",
+     "where": "district",
+     "source": "https://www.gvillepublicschooldistrict.com/districtleadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Edwards",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.gvillepublicschooldistrict.com/districtleadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Jennifer Edwards",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.gvillepublicschooldistrict.com/specialservices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2801710",
+   "name": "Gulfport School District",
+   "status": "found",
+   "pages": [
+    "https://www.gulfportschools.org/",
+    "https://www.gulfportschools.org/article/3171679",
+    "https://www.gulfportschools.org/documents/departments/academics/assessment/24137773",
+    "https://www.gulfportschools.org/documents/departments/federal-programs/forms/24156091",
+    "https://www.gulfportschools.org/page/administrative-personnel"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Hornback",
+     "title": "Director of Career and Technical Education",
+     "where": "district",
+     "source": "https://www.gulfportschools.org/page/administrative-personnel",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Courtney Ladner",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.gulfportschools.org/page/administrative-personnel",
+     "confidence": "high"
+    },
+    {
+     "name": "Niki Robinson",
+     "title": "Federal Programs Coordinator",
+     "where": "district",
+     "source": "https://www.gulfportschools.org/page/administrative-personnel",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ricky Smith",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.gulfportschools.org/page/administrative-personnel",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2802280",
+   "name": "Jones County School District",
+   "status": "found",
+   "pages": [
+    "https://www.jonesk12.org/",
+    "https://www.jonesk12.org/curriculum",
+    "https://www.jonesk12.org/departments",
+    "https://www.jonesk12.org/special-services",
+    "https://www.jonesk12.org/studentsupportandmtss"
+   ],
+   "people": [
+    {
+     "name": "Kristy Boone",
+     "title": "Director of Elementary Literacy Elementary Science/Social Studies 504; MTSS",
+     "where": "district",
+     "source": "https://www.jonesk12.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Buckley",
+     "title": "K-12 Director of Professional Growth and Accountability; Math K-12",
+     "where": "district",
+     "source": "https://www.jonesk12.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Missy Bufkin",
+     "title": "Director of Federal Programs; Gifted; Elementary School Improvement; Pre-K",
+     "where": "district",
+     "source": "https://www.jonesk12.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Skye Morgan",
+     "title": "Director of Secondary Literacy; New Teacher Induction; Teacher Support ELA",
+     "where": "district",
+     "source": "https://www.jonesk12.org/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2802910",
+   "name": "Meridian Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mpsdk12.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mpsdk12.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "2803630",
+   "name": "Picayune School District",
+   "status": "thin_page",
+   "pages": [
+    "http://picayuneschools.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'NGINX Proxy - Ready'"
+  },
+  {
+   "id": "2800630",
+   "name": "Biloxi Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.biloxischools.net/",
+    "https://www.biloxischools.net/18536_1",
+    "https://www.biloxischools.net/43183_3",
+    "https://www.biloxischools.net/61485_2",
+    "https://www.biloxischools.net/61486_2"
+   ],
+   "people": [
+    {
+     "name": "Ms. Michelle Milton",
+     "title": "Section 504/SPED Director",
+     "where": "district",
+     "source": "https://www.biloxischools.net/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

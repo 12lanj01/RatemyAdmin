@@ -1,0 +1,343 @@
+{
+ "state": "OK",
+ "districts": [
+  {
+   "id": "4008070",
+   "name": "CLINTON",
+   "status": "none_listed",
+   "pages": [
+    "https://www.clintonokschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4012720",
+   "name": "GLENPOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.glenpoolps.org/",
+    "https://www.glenpoolps.org/page/staff-directory-guide"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4013890",
+   "name": "HARRAH",
+   "status": "none_listed",
+   "pages": [
+    "https://www.harrahschools.com/",
+    "https://www.harrahschools.com/30195_1",
+    "https://www.harrahschools.com/98840_2",
+    "https://www.harrahschools.com/98841_2",
+    "https://www.harrahschools.com/98842_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4016560",
+   "name": "KINGFISHER",
+   "status": "none_listed",
+   "pages": [
+    "https://kingfisher.k12.ok.us/",
+    "https://kingfisher.k12.ok.us/23059_1",
+    "https://kingfisher.k12.ok.us/53191_3",
+    "https://kingfisher.k12.ok.us/77972_2",
+    "https://kingfisher.k12.ok.us/80043_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4018840",
+   "name": "MANNFORD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mannfordschool.com/",
+    "https://www.mannfordschool.com/special-education.html",
+    "https://www.mannfordschool.com/contact.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4019560",
+   "name": "MCLOUD",
+   "status": "found",
+   "pages": [
+    "https://www.mcloudschools.us/",
+    "https://www.mcloudschools.us/page/departments",
+    "https://www.mcloudschools.us/page/special-services"
+   ],
+   "people": [
+    {
+     "name": "Sally Thomason",
+     "title": "Director of Special Services Department",
+     "where": "district",
+     "source": "https://www.mcloudschools.us/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4021630",
+   "name": "NOBLE",
+   "status": "found",
+   "pages": [
+    "https://www.nobleps.com/",
+    "https://www.nobleps.com/athletics-leadership",
+    "https://www.nobleps.com/curriculum-instruction",
+    "https://www.nobleps.com/departments",
+    "https://www.nobleps.com/hu-leadership-team"
+   ],
+   "people": [
+    {
+     "name": "Stacy Storey",
+     "title": "EXECUTIVE DIRECTOR",
+     "where": "district",
+     "source": "https://www.nobleps.com/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Tyler Solomon",
+     "title": "ATHLETIC DIRECTOR",
+     "where": "district",
+     "source": "https://www.nobleps.com/athletics-leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4024870",
+   "name": "POTEAU",
+   "status": "none_listed",
+   "pages": [
+    "https://www.poteau.k12.ok.us/",
+    "http://poteau.k12.ok.us/43092",
+    "https://www.poteau.k12.ok.us/94324_3",
+    "https://www.poteau.k12.ok.us/central-office-administrators",
+    "https://www.poteau.k12.ok.us/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4025200",
+   "name": "PRYOR",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pryorschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4027300",
+   "name": "SEMINOLE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sps.k12.ok.us/",
+    "https://www.sps.k12.ok.us/312915_2",
+    "https://www.sps.k12.ok.us/85688_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4027750",
+   "name": "SKIATOOK",
+   "status": "none_listed",
+   "pages": [
+    "https://www.skiatookschools.org/",
+    "https://www.skiatookschools.org/o/sps/page/departments",
+    "https://www.skiatookschools.org/page/special-services",
+    "https://www.skiatookschools.org/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4029610",
+   "name": "TECUMSEH",
+   "status": "found",
+   "pages": [
+    "https://www.tecumseh.k12.ok.us/"
+   ],
+   "people": [
+    {
+     "name": "J. Lowden",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.tecumseh.k12.ok.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4030420",
+   "name": "TUTTLE",
+   "status": "found",
+   "pages": [
+    "https://www.tuttleschools.org/",
+    "https://www.tuttleschools.org/178154_2",
+    "https://www.tuttleschools.org/administration-forms",
+    "https://www.tuttleschools.org/departments",
+    "https://www.tuttleschools.org/health-services-department"
+   ],
+   "people": [
+    {
+     "name": "Susan Dombek",
+     "title": "Executive Director of Academics",
+     "where": "district",
+     "source": "https://www.tuttleschools.org/178154_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Journeycake",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tuttleschools.org/178154_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Sean Brooks",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.tuttleschools.org/178154_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4000802",
+   "name": "NORTH ROCK CREEK",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nrcps.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000803",
+   "name": "ACADEMY OF SEMINOLE (CHARTER)",
+   "status": "thin_page",
+   "pages": [
+    "https://theacademyofseminole.org/"
+   ],
+   "people": [],
+   "note": "title: 'Home :: The Academy of Seminole'; text: 'Coming Back Soon This site is currently down for maintenance.'"
+  },
+  {
+   "id": "4004110",
+   "name": "BETHANY",
+   "status": "found",
+   "pages": [
+    "https://www.bethanyschools.com/",
+    "https://www.bethanyschools.com/page/administrative-staff",
+    "https://www.bethanyschools.com/page/special-services",
+    "https://www.bethanyschools.com/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Heather Williams, M.Ed.",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.bethanyschools.com/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Heather Graham",
+     "title": "Multilingual Coordinator",
+     "where": "district",
+     "source": "https://www.bethanyschools.com/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Tara Brown",
+     "title": "Indian Education Coordinator",
+     "where": "district",
+     "source": "https://www.bethanyschools.com/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4004680",
+   "name": "BLANCHARD",
+   "status": "found",
+   "pages": [
+    "https://www.blanchard.k12.ok.us/",
+    "https://www.blanchard.k12.ok.us/136937_2",
+    "https://www.blanchard.k12.ok.us/137392_2",
+    "https://www.blanchard.k12.ok.us/40424_1"
+   ],
+   "people": [
+    {
+     "name": "Luke Yost",
+     "title": "Activities/Athletics Director",
+     "where": "district",
+     "source": "https://www.blanchard.k12.ok.us/136937_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4005400",
+   "name": "BRIDGE CREEK",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bridgecreekbobcats.org/",
+    "https://www.bridgecreekbobcats.org/administration/",
+    "https://www.bridgecreekbobcats.org/administration/federal-program-documents/",
+    "https://www.bridgecreekbobcats.org/administration/non-discrimination-disclosure/",
+    "https://www.bridgecreekbobcats.org/administration/school-board/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4005460",
+   "name": "BRISTOW",
+   "status": "found",
+   "pages": [
+    "https://www.bristow.k12.ok.us/",
+    "https://www.bristow.k12.ok.us/page/special-services",
+    "https://www.bristow.k12.ok.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Kim Gilbert",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.bristow.k12.ok.us/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "BJ (BOBBY) MCBRIDE",
+     "title": "ATHLETIC DIRECTOR",
+     "where": "Bristow High School",
+     "source": "https://www.bristow.k12.ok.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4005520",
+   "name": "BROKEN BOW",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.bbisdapp.org/\nCall log:\nnavigating to \"http://www.bbisdapp.org/\", wa"
+  }
+ ]
+}

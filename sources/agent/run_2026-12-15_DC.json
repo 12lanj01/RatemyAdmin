@@ -1,0 +1,528 @@
+{
+ "state": "DC",
+ "districts": [
+  {
+   "id": "1100030",
+   "name": "District of Columbia Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://dcps.dc.gov/",
+    "https://dcps.dc.gov/page/core-leadership-team",
+    "https://dcps.dc.gov/page/school-leadership",
+    "https://dcps.dc.gov/specialeducation",
+    "https://dcps.dc.gov/publication/printable-school-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100031",
+   "name": "KIPP DC PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kippdc.org/",
+    "https://www.kippdc.org/join-kipp-dc-team/school-leadership/",
+    "https://www.kippdc.org/contact-us/",
+    "https://www.kippdc.org/join-kipp-dc-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100008",
+   "name": "Friendship PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.friendshipschools.org/",
+    "https://www.friendshipschools.org/about/leadership-team/",
+    "https://www.friendshipschools.org/schools/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100054",
+   "name": "AppleTree Early Learning PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.appletreeinstitute.org/waterfront-station",
+    "https://www.appletreeinstitute.org/curriculum",
+    "https://www.appletreeinstitute.org/student-support-services",
+    "https://www.appletreeinstitute.org/contact-us",
+    "https://www.appletreeinstitute.org/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100048",
+   "name": "DC Prep PCS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dcprep.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.dcprep.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "1100073",
+   "name": "Center City PCS",
+   "status": "found",
+   "pages": [
+    "https://centercitypcs.org/",
+    "https://centercitypcs.org/about/student-support-services/",
+    "https://centercitypcs.org/about/meet-our-team/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Kate Merrill",
+     "title": "Managing Director Of Curriculum And Instruction",
+     "where": "district",
+     "source": "https://centercitypcs.org/about/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Berger",
+     "title": "Director Of Data And Assessment",
+     "where": "district",
+     "source": "https://centercitypcs.org/about/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jacquelyn Green",
+     "title": "Director, Staff And Student Support",
+     "where": "district",
+     "source": "https://centercitypcs.org/about/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Warrington",
+     "title": "Senior Coordinator, Special Education",
+     "where": "district",
+     "source": "https://centercitypcs.org/about/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Miakoda Atkins-Mose",
+     "title": "Senior Director, Student Support Services",
+     "where": "district",
+     "source": "https://centercitypcs.org/about/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Norton",
+     "title": "Director, Multilingual Support",
+     "where": "district",
+     "source": "https://centercitypcs.org/about/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Trishla Tandon",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://centercitypcs.org/about/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lauren Wong",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://centercitypcs.org/about/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Mays Fields",
+     "title": "Associate Director, Student Support",
+     "where": "district",
+     "source": "https://centercitypcs.org/about/meet-our-team/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Emily Strohbeck",
+     "title": "Associate Director, K-8 Mathematics",
+     "where": "district",
+     "source": "https://centercitypcs.org/about/meet-our-team/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Natasha Taylor",
+     "title": "Associate Director, Early Elementary And Literacy",
+     "where": "district",
+     "source": "https://centercitypcs.org/about/meet-our-team/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Calvin Johnson",
+     "title": "Associate Director, Humanities",
+     "where": "district",
+     "source": "https://centercitypcs.org/about/meet-our-team/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100019",
+   "name": "Washington Latin PCS",
+   "status": "none_listed",
+   "pages": [
+    "http://latinpcs.org/cooper/",
+    "https://latinpcs.org/2026/12/sped/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100035",
+   "name": "Capital City PCS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ccpcs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ccpcs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1100043",
+   "name": "E.L. Haynes PCS",
+   "status": "found",
+   "pages": [
+    "https://www.elhaynes.org/",
+    "https://www.elhaynes.org/about/curriculum/",
+    "https://www.elhaynes.org/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Brittany Grow",
+     "title": "ASSISTANT DIRECTOR OF STUDENT SUPPORT SERVICE",
+     "where": "Elementary School",
+     "source": "https://www.elhaynes.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Erica Hamilton",
+     "title": "ASSISTANT DIRECTOR OF STUDENT SUPPORT SERVICE",
+     "where": "High School",
+     "source": "https://www.elhaynes.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jordan Frasier-Lakes",
+     "title": "DIRECTOR OF POSTSECONDARY SUCCESS",
+     "where": "High School",
+     "source": "https://www.elhaynes.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrew Somerville",
+     "title": "ASSISTANT DIRECTOR OF COLLEGE COUNSELING",
+     "where": "High School",
+     "source": "https://www.elhaynes.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Melissa Ayala",
+     "title": "DIRECTOR OF LITERACY AND LANGUAGE ACQUISITION",
+     "where": "district",
+     "source": "https://www.elhaynes.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Brent Bass",
+     "title": "DIRECTOR OF ATHLETICS",
+     "where": "district",
+     "source": "https://www.elhaynes.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shrilinda Bullock",
+     "title": "ATTENDANCE AND ENGAGEMENT COORDINATOR",
+     "where": "district",
+     "source": "https://www.elhaynes.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nadia Whalen",
+     "title": "OUT OF SCHOOL TIME (OST) COORDINATOR",
+     "where": "Elementary School",
+     "source": "https://www.elhaynes.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Rob Murphy",
+     "title": "MANAGING DIRECTOR OF INSTRUCTION",
+     "where": "district",
+     "source": "https://www.elhaynes.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michelle Pianim",
+     "title": "MANAGING DIRECTOR OF STUDENT SUPPORT SERVICES",
+     "where": "district",
+     "source": "https://www.elhaynes.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Amanda Lumnah",
+     "title": "DIRECTOR OF DATA AND ACCOUNTABILITY",
+     "where": "district",
+     "source": "https://www.elhaynes.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100045",
+   "name": "Two Rivers PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tworiverspcs.org/",
+    "https://www.tworiverspcs.org/who-we-are/team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100106",
+   "name": "Rocketship Education DC PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rocketshipschools.org/en/schools/rise-academy/",
+    "https://www.rocketshipschools.org/en/about/leadership/",
+    "https://www.rocketshipschools.org/parent-leadership/",
+    "https://www.rocketshipschools.org/en/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100009",
+   "name": "Elsie Whitlow Stokes Community Freedom PCS",
+   "status": "found",
+   "pages": [
+    "https://ewstokes.org/",
+    "https://ewstokes.org/about/our-people/network/"
+   ],
+   "people": [
+    {
+     "name": "Everett Richardson",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://ewstokes.org/about/our-people/network/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Courouble",
+     "title": "IB-PYP Coordinator",
+     "where": "district",
+     "source": "https://ewstokes.org/about/our-people/network/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100039",
+   "name": "Paul PCS",
+   "status": "found",
+   "pages": [
+    "https://paulcharter.org/",
+    "https://paulcharter.org/high-school-curriculum/",
+    "https://paulcharter.org/middle-school-curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Avise Hayes",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://paulcharter.org/high-school-curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nkechi Ejiogu",
+     "title": "College Readiness and Retention Coordinator",
+     "where": "district",
+     "source": "https://paulcharter.org/high-school-curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Avise Hayes",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://paulcharter.org/middle-school-curriculum/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100086",
+   "name": "Mundo Verde Bilingual PCS",
+   "status": "found",
+   "pages": [
+    "https://www.mundoverdepcs.org/",
+    "https://www.mundoverdepcs.org/school-leadership",
+    "https://www.mundoverdepcs.org/student-services",
+    "https://www.mundoverdepcs.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "M\u00f3nica Arias Jimenez",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.mundoverdepcs.org/school-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Brandan Persaud",
+     "title": "Sr. Director of Students Success",
+     "where": "district",
+     "source": "https://www.mundoverdepcs.org/school-leadership",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Rodrigo Salgado",
+     "title": "Sr. Director of Data & Academics",
+     "where": "district",
+     "source": "https://www.mundoverdepcs.org/school-leadership",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100087",
+   "name": "DYRS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.seeforever.org/",
+    "https://www.seeforever.org/leadership/",
+    "https://www.seeforever.org/contact-form/",
+    "https://www.seeforever.org/contact/",
+    "https://www.seeforever.org/contactus/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100093",
+   "name": "Lee Montessori PCS",
+   "status": "found",
+   "pages": [
+    "https://leemontessori.org/",
+    "https://leemontessori.org/student-support",
+    "https://leemontessori.org/contact-us",
+    "https://leemontessori.org/team"
+   ],
+   "people": [
+    {
+     "name": "Melody Maitland",
+     "title": "Director of Special Education",
+     "where": "Brookland",
+     "source": "https://leemontessori.org/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiana Beard",
+     "title": "Director of Special Education",
+     "where": "East End",
+     "source": "https://leemontessori.org/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Grace DeChavez",
+     "title": "Literacy Coordinator",
+     "where": "East End",
+     "source": "https://leemontessori.org/team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100005",
+   "name": "Cesar Chavez PCS for Public Policy",
+   "status": "thin_page",
+   "pages": [
+    "https://www.chavezschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.chavezschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1100011",
+   "name": "Perry Street Preparatory PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pspdc.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100013",
+   "name": "IDEA PCS",
+   "status": "found",
+   "pages": [
+    "https://www.ideapcs.org/",
+    "https://www.ideapcs.org/apps/pages/index.jsp?uREC_ID=576124&type=d&pREC_ID=1075184",
+    "https://www.ideapcs.org/apps/pages/index.jsp?uREC_ID=585161&type=d&pREC_ID=1075285",
+    "https://www.ideapcs.org/apps/pages/leadership",
+    "http://www.ideapcs.org/apps/contact"
+   ],
+   "people": [
+    {
+     "name": "Jerome Kyler",
+     "title": "Director of Career & Technical Education",
+     "where": "district",
+     "source": "http://www.ideapcs.org/apps/contact",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100014",
+   "name": "Maya Angelou PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.seeforever.org/",
+    "https://www.seeforever.org/leadership/",
+    "https://www.seeforever.org/contact-form/",
+    "https://www.seeforever.org/contact/",
+    "https://www.seeforever.org/contactus/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

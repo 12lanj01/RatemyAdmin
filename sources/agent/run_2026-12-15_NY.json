@@ -1,0 +1,396 @@
+{
+ "state": "NY",
+ "districts": [
+  {
+   "id": "3611670",
+   "name": "FRONTIER CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.frontier.wnyric.org/\nCall log:\nnavigating to \"http://www.frontier.wn"
+  },
+  {
+   "id": "3611700",
+   "name": "FULTON CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.fultoncsd.org/",
+    "https://www.fultoncsd.org/27739_1",
+    "https://www.fultoncsd.org/63506_3",
+    "https://www.fultoncsd.org/63631_3",
+    "https://www.fultoncsd.org/63632_3"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Homeyer",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.fultoncsd.org/63506_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Gates",
+     "title": "CPSE/CSE Chairperson, Director of Early Childhood Education (Age 3 \u2013 Grade 2)",
+     "where": "district",
+     "source": "https://www.fultoncsd.org/63506_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Desiree Saladin",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.fultoncsd.org/63631_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3611880",
+   "name": "GATES CHILI CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gateschili.org/",
+    "https://www.gateschili.org/111513_2",
+    "https://www.gateschili.org/111539_2",
+    "https://www.gateschili.org/120272_2",
+    "https://www.gateschili.org/33649_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3612180",
+   "name": "GLEN COVE CITY SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.glencoveschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.glencoveschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3613350",
+   "name": "HAMBURG CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.hamburgschools.org/",
+    "https://www.hamburgschools.org/administration",
+    "https://www.hamburgschools.org/administration/athletics",
+    "https://www.hamburgschools.org/administration/athletics/about_hamburg_athletics",
+    "https://www.hamburgschools.org/administration/athletics/announcements"
+   ],
+   "people": [
+    {
+     "name": "Greg Lauer",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.hamburgschools.org/administration/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3613740",
+   "name": "HARRISON CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.harrisoncsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.harrisoncsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3614850",
+   "name": "HORSEHEADS CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.horseheadsdistrict.com/",
+    "https://www.horseheadsdistrict.com/",
+    "https://www.horseheadsdistrict.com/staff.cfm"
+   ],
+   "people": [
+    {
+     "name": "Owen, Tiffany",
+     "title": "Director of Curric/Professional Learning",
+     "where": "district",
+     "source": "https://www.horseheadsdistrict.com/staff.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Comer, Lisa",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.horseheadsdistrict.com/staff.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Koehler, Joseph",
+     "title": "Director of Instruction",
+     "where": "district",
+     "source": "https://www.horseheadsdistrict.com/staff.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Mastroberti, Tiffany",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.horseheadsdistrict.com/staff.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Privetts, Shavon",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.horseheadsdistrict.com/staff.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Saks, Damian",
+     "title": "Director of Physical Education and Athletics",
+     "where": "district",
+     "source": "https://www.horseheadsdistrict.com/staff.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Squires, Kelly",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.horseheadsdistrict.com/staff.cfm",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3614970",
+   "name": "HUDSON FALLS CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.hfcsd.org/",
+    "https://www.hfcsd.org/departments-and-services",
+    "https://www.hfcsd.org/special-education",
+    "https://www.hfcsd.org/instructional-technology"
+   ],
+   "people": [
+    {
+     "name": "Justine Miles",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.hfcsd.org/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Lori Johnson",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.hfcsd.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3615180",
+   "name": "HYDE PARK CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hpcsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hpcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3615360",
+   "name": "IROQUOIS CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.iroquoiscsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.iroquoiscsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3615780",
+   "name": "BROOKHAVEN-COMSEWOGUE UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.comsewogue.k12.ny.us/",
+    "https://www.comsewogue.k12.ny.us/127909_2",
+    "https://www.comsewogue.k12.ny.us/182131_2",
+    "https://www.comsewogue.k12.ny.us/curriculum-standards",
+    "https://www.comsewogue.k12.ny.us/departments"
+   ],
+   "people": [
+    {
+     "name": "Tracie DeRosa",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.comsewogue.k12.ny.us/127909_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3617700",
+   "name": "LOCUST VALLEY CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.locustvalleyschools.org/",
+    "https://www.locustvalleyschools.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3618240",
+   "name": "MAMARONECK UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mamkschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mamkschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3619320",
+   "name": "MIDDLETOWN CITY SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.middletowncityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.middletowncityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed wh'"
+  },
+  {
+   "id": "3619680",
+   "name": "VALLEY CENTRAL SCHOOL DISTRICT (MONTGOMERY)",
+   "status": "found",
+   "pages": [
+    "https://www.vcsd.k12.ny.us/",
+    "https://www.vcsd.k12.ny.us/academics/",
+    "https://www.vcsd.k12.ny.us/departments/",
+    "https://www.vcsd.k12.ny.us/departments/health-services/",
+    "https://www.vcsd.k12.ny.us/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Constance F. Griffin, BS, RN, AE-C, NCSN",
+     "title": "District School Nurse Coordinator",
+     "where": "district",
+     "source": "https://www.vcsd.k12.ny.us/contact-us/",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Afiya Rowlins",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.vcsd.k12.ny.us/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Vincent Brancato, Ph.D.",
+     "title": "Director of Technology and Data Testing",
+     "where": "district",
+     "source": "https://www.vcsd.k12.ny.us/contact-us/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Theresa Uhelsky",
+     "title": "Director of Health, Physical Education & Athletics",
+     "where": "district",
+     "source": "https://www.vcsd.k12.ny.us/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mara Costagliola",
+     "title": "Director of Pupil Personnel Services/Special Programs",
+     "where": "district",
+     "source": "https://www.vcsd.k12.ny.us/contact-us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3620850",
+   "name": "NIAGARA-WHEATFIELD CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.nwcsd.org/",
+    "https://www.nwcsd.org/105362_3",
+    "https://www.nwcsd.org/cpse-committee-on-preschool-special",
+    "https://www.nwcsd.org/cse-committee-on-special-education",
+    "https://www.nwcsd.org/curriculum-instruction-technology"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Golias",
+     "title": "Director of Curriculum, Instruction, and Technology",
+     "where": "district",
+     "source": "https://www.nwcsd.org/curriculum-instruction-technology",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen Laduca",
+     "title": "Assistant Director of Curriculum, Instruction, and Technology",
+     "where": "district",
+     "source": "https://www.nwcsd.org/curriculum-instruction-technology",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3621240",
+   "name": "NORTH TONAWANDA CITY SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ntschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ntschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3621900",
+   "name": "ORCHARD PARK CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.opschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.opschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3622020",
+   "name": "OSSINING UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ossiningufsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ossiningufsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3622650",
+   "name": "PEEKSKILL CITY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.peekskillcsd.org/",
+    "https://www.peekskillcsd.org/153919_3",
+    "https://www.peekskillcsd.org/314648_2",
+    "https://www.peekskillcsd.org/340887_2",
+    "https://www.peekskillcsd.org/committee-on-special-education"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

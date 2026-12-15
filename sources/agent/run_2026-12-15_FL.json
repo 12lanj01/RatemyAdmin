@@ -1,0 +1,339 @@
+{
+ "state": "FL",
+ "districts": [
+  {
+   "id": "1200390",
+   "name": "MIAMI-DADE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dadeschools.net/home",
+    "https://www.dadeschools.net/DistrictOffices/home?csrt=6988519073307781006"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1200180",
+   "name": "BROWARD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.browardschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.browardschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "1200870",
+   "name": "HILLSBOROUGH",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hillsboroughschools.org/",
+    "https://www.hillsboroughschools.org/page/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1201440",
+   "name": "ORANGE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ocps.net/",
+    "https://www.ocps.net/134078_2",
+    "https://www.ocps.net/155364_3",
+    "https://www.ocps.net/41999_4",
+    "https://www.ocps.net/42004_4"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1201500",
+   "name": "PALM BEACH",
+   "status": "thin_page",
+   "pages": [
+    "https://www.palmbeachschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.palmbeachschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "1200480",
+   "name": "DUVAL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.duvalschools.org/",
+    "https://www.duvalschools.org/o/humanresources/page/department-overview",
+    "https://www.duvalschools.org/page/district-contact-us",
+    "https://www.duvalschools.org/page/explore-choices-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1201590",
+   "name": "POLK",
+   "status": "found",
+   "pages": [
+    "https://www.polkschoolsfl.com/",
+    "https://www.polkschoolsfl.com/about/departments",
+    "https://www.polkschoolsfl.com/studentsandparents/curriculum",
+    "https://www.polkschoolsfl.com/about/districtofficevisitors",
+    "https://www.polkschoolsfl.com/about/staff"
+   ],
+   "people": [
+    {
+     "name": "Jennie Lee Abreu",
+     "title": "Senior Coordinator - Exceptional Student Education Instruction Support",
+     "where": "district",
+     "source": "https://www.polkschoolsfl.com/about/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Aisha Adams",
+     "title": "Senior Coordinator - Instruction",
+     "where": "district",
+     "source": "https://www.polkschoolsfl.com/about/staff",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1201560",
+   "name": "PINELLAS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pcsb.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pcsb.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1201080",
+   "name": "LEE",
+   "status": "found",
+   "pages": [
+    "https://www.leeschools.net/",
+    "https://www.leeschools.net/our_district/district_departments",
+    "https://www.leeschools.net/our_schools/curriculum_standards",
+    "https://www.leeschools.net/our_schools/schools/department_of_juvenile_justice",
+    "https://www.leeschools.net/parent_portal/jrotc"
+   ],
+   "people": [
+    {
+     "name": "COL Adam Lewis",
+     "title": "Director Army Instruction",
+     "where": "district",
+     "source": "https://www.leeschools.net/parent_portal/jrotc",
+     "confidence": "high"
+    },
+    {
+     "name": "COL John Bleiler",
+     "title": "ADAI / Operations Officer",
+     "where": "district",
+     "source": "https://www.leeschools.net/parent_portal/jrotc",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Herman Williams",
+     "title": "Program Administrator",
+     "where": "district",
+     "source": "https://www.leeschools.net/our_schools/schools/department_of_juvenile_justice",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1200150",
+   "name": "BREVARD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brevardschools.org/",
+    "https://www.brevardschools.org/o/bps/page/sexual-health-ed",
+    "https://www.brevardschools.org/page/departments-programs",
+    "https://www.brevardschools.org/page/instructional-materials"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1201470",
+   "name": "OSCEOLA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.osceolaschools.net/",
+    "https://www.osceolaschools.net/",
+    "https://www.osceolaschools.net/103415_2",
+    "https://www.osceolaschools.net/23030_4",
+    "https://www.osceolaschools.net/23058_4"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1201230",
+   "name": "MANATEE",
+   "status": "found",
+   "pages": [
+    "https://www.manateeschools.net/",
+    "https://www.manateeschools.net/curriculum",
+    "https://www.manateeschools.net/page/departments",
+    "https://www.manateeschools.net/article/3640725",
+    "https://www.manateeschools.net/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Alison Nichols",
+     "title": "Director of Elementary Curriculum",
+     "where": "district",
+     "source": "https://www.manateeschools.net/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiffany Spradling",
+     "title": "Director of Secondary Curriculum",
+     "where": "district",
+     "source": "https://www.manateeschools.net/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1201920",
+   "name": "VOLUSIA",
+   "status": "thin_page",
+   "pages": [
+    "https://myvolusiaschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'myvolusiaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1200330",
+   "name": "COLLIER",
+   "status": "thin_page",
+   "pages": [
+    "https://www.collierschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.collierschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "1201710",
+   "name": "SEMINOLE",
+   "status": "found",
+   "pages": [
+    "https://www.scps.k12.fl.us/",
+    "https://www.scps.k12.fl.us/124430_2",
+    "https://www.scps.k12.fl.us/88510_3"
+   ],
+   "people": [
+    {
+     "name": "Shannon Stokes",
+     "title": "Director - Early Learning (VPK & Great Start)",
+     "where": "district",
+     "source": "https://www.scps.k12.fl.us/88510_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Maria Longa, Ed.D.",
+     "title": "Director - ECTAC",
+     "where": "district",
+     "source": "https://www.scps.k12.fl.us/88510_3",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mike Alba",
+     "title": "Director - Teaching & Learning",
+     "where": "district",
+     "source": "https://www.scps.k12.fl.us/88510_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Minnie Cardona",
+     "title": "Director - World Languages & ESOL",
+     "where": "district",
+     "source": "https://www.scps.k12.fl.us/88510_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1200510",
+   "name": "ESCAMBIA",
+   "status": "none_listed",
+   "pages": [
+    "http://www.ecsd-fl.schoolloop.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1201680",
+   "name": "SARASOTA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sarasotacountyschools.net/",
+    "https://www.sarasotacountyschools.net/o/scs/page/departments",
+    "https://www.sarasotacountyschools.net/o/scs/page/contact-us",
+    "https://www.sarasotacountyschools.net/o/scs/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1201260",
+   "name": "MARION",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://www.marion.k12.fl.us/\nCall log:\nnavigating to \"http://www.marion.k12.fl"
+  },
+  {
+   "id": "1201050",
+   "name": "LAKE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lake.k12.fl.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1200030",
+   "name": "ALACHUA",
+   "status": "found",
+   "pages": [
+    "https://www.alachuaschools.net/pages/ACPS"
+   ],
+   "people": [
+    {
+     "name": "Dr. Toni Griffin",
+     "title": "School Counseling Supervisor",
+     "where": "district",
+     "source": "https://www.alachuaschools.net/pages/ACPS",
+     "confidence": "high"
+    },
+    {
+     "name": "Damera Hopkins",
+     "title": "Mental Health Supervisor",
+     "where": "district",
+     "source": "https://www.alachuaschools.net/pages/ACPS",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

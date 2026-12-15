@@ -1,0 +1,299 @@
+{
+ "state": "NC",
+ "districts": [
+  {
+   "id": "3702940",
+   "name": "McDowell County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.mcdowell.k12.nc.us/",
+    "https://www.mcdowell.k12.nc.us/departments",
+    "https://www.mcdowell.k12.nc.us/departments/accountability",
+    "https://www.mcdowell.k12.nc.us/departments/athletics-high-school-middle-school/eligibility-documents",
+    "https://www.mcdowell.k12.nc.us/departments/cte/index"
+   ],
+   "people": [
+    {
+     "name": "GREG HUGHES",
+     "title": "Director of Research and Accountability",
+     "where": "district",
+     "source": "https://www.mcdowell.k12.nc.us/departments/accountability",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3701800",
+   "name": "Granville County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gcs.k12.nc.us/",
+    "https://www.gcs.k12.nc.us/curriculum-and-instruction",
+    "https://www.gcs.k12.nc.us/departments",
+    "https://www.gcs.k12.nc.us/66980"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3702250",
+   "name": "Hoke County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hcs.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hcs.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3703870",
+   "name": "Richmond County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.richmond.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.richmond.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3705040",
+   "name": "Yadkin County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.yadkin.k12.nc.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700780",
+   "name": "Cherokee County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.cherokee.k12.nc.us/",
+    "https://www.cherokee.k12.nc.us/apps/pages/index.jsp?uREC_ID=1251604&type=d&pREC_ID=1476527",
+    "https://www.cherokee.k12.nc.us/apps/pages/index.jsp?uREC_ID=1251604&type=d&pREC_ID=1478785",
+    "https://www.cherokee.k12.nc.us/apps/pages/index.jsp?uREC_ID=1251910&type=d",
+    "https://www.cherokee.k12.nc.us/apps/pages/index.jsp?uREC_ID=1251939&type=d&pREC_ID=1478754"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Ruby Cutshaw",
+     "title": "Director Curriculum & Instruction, K-12 Instructional Support, AIG, EL, AP, & MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.cherokee.k12.nc.us/apps/pages/index.jsp?uREC_ID=1251604&type=d&pREC_ID=1476527",
+     "confidence": "high"
+    },
+    {
+     "name": "Anne Boring",
+     "title": "Director - Exceptional Children",
+     "where": "district",
+     "source": "https://www.cherokee.k12.nc.us/apps/pages/index.jsp?uREC_ID=1251604&type=d&pREC_ID=1478785",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Revonda Simmonds",
+     "title": "Director - Career and Technical Education",
+     "where": "district",
+     "source": "https://www.cherokee.k12.nc.us/apps/pages/index.jsp?uREC_ID=1251604&type=d&pREC_ID=1478785",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3701200",
+   "name": "Duplin County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.duplinschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.duplinschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3703480",
+   "name": "Orange County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.orangecountyfirst.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.orangecountyfirst.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3700330",
+   "name": "Beaufort County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.beaufort.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.beaufort.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3700390",
+   "name": "Bladen County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.bladen.k12.nc.us/",
+    "https://www.bladen.k12.nc.us/staff"
+   ],
+   "people": [
+    {
+     "name": "PATTY EVERS",
+     "title": "County Athletic Director",
+     "where": "district",
+     "source": "https://www.bladen.k12.nc.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700960",
+   "name": "Columbus County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.columbus.k12.nc.us/",
+    "https://www.columbus.k12.nc.us/article/3130844",
+    "https://www.columbus.k12.nc.us/page/curriculum-related",
+    "https://www.columbus.k12.nc.us/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Sheirra Meares",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.columbus.k12.nc.us/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Sheirra Meares",
+     "title": "Student Support Services Co-Ordinator",
+     "where": "district",
+     "source": "https://www.columbus.k12.nc.us/article/3130844",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3701110",
+   "name": "Dare County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.daretolearn.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.daretolearn.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3701170",
+   "name": "Davie County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.godavie.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3702760",
+   "name": "Macon County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.macon.k12.nc.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3703540",
+   "name": "Elizabeth City-Pasquotank Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ecpps.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ecpps.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3700090",
+   "name": "Alexander County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.alexander.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.alexander.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3701080",
+   "name": "Currituck County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.currituck.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.currituck.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3701950",
+   "name": "Halifax County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.halifax.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.halifax.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3703060",
+   "name": "Montgomery County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://montgomery.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'montgomery.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3703630",
+   "name": "Person County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.pcsnc.org/",
+    "https://www.pcsnc.org/page/student-support-services",
+    "https://www.pcsnc.org/page/contact"
+   ],
+   "people": [
+    {
+     "name": "Jenna Regan",
+     "title": "Senior Executive Director of Student Support and Secondary Curriculum",
+     "where": "district",
+     "source": "https://www.pcsnc.org/page/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Cathy Waugh",
+     "title": "SISP Coordinator/McKinney-Vento Liaison",
+     "where": "district",
+     "source": "https://www.pcsnc.org/page/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Stephanie Ellis",
+     "title": "Mental Health Coordinator",
+     "where": "district",
+     "source": "https://www.pcsnc.org/page/student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

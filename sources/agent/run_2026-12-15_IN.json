@@ -1,0 +1,426 @@
+{
+ "state": "IN",
+ "districts": [
+  {
+   "id": "1802830",
+   "name": "Zionsville Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.zcs.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.zcs.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "1803690",
+   "name": "Franklin Community School Corp",
+   "status": "found",
+   "pages": [
+    "https://franklinschools.org/",
+    "https://franklinschools.org/departments",
+    "https://franklinschools.org/leadership",
+    "https://franklinschools.org/news/dr.-david-clendening-named-to-district-administrations-top-100?hsLang=en",
+    "https://franklinschools.org/parents-directory"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Jennifer Scott",
+     "title": "Executive Director of Student Support and Accessibility",
+     "where": "district",
+     "source": "https://franklinschools.org/leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1804710",
+   "name": "Huntington Co Com Sch Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hccsc.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hccsc.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "1805190",
+   "name": "Jennings County School Corporation",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jcsc.org/",
+    "https://www.jcsc.org/curriculum",
+    "https://www.jcsc.org/departments",
+    "https://www.jcsc.org/school-directory",
+    "https://www.jcsc.org/supplemental-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1806030",
+   "name": "Logansport Community Sch Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lcsc.k12.in.us/",
+    "https://www.lcsc.k12.in.us/o/logansport-community-school-corporation/staff?filter=42038"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1806390",
+   "name": "Marion Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.marion.k12.in.us/",
+    "https://www.marion.k12.in.us/apps/pages/index.jsp?uREC_ID=3889755&type=d",
+    "https://www.marion.k12.in.us/apps/pages/index.jsp?uREC_ID=3891384&type=d",
+    "https://www.marion.k12.in.us/apps/pages/index.jsp?uREC_ID=3894739&type=d",
+    "https://www.marion.k12.in.us/apps/pages/ContactUs"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1807860",
+   "name": "North Lawrence Com Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nlcs.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nlcs.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1808970",
+   "name": "Plainfield Community School Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.plainfield.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.plainfield.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "1809510",
+   "name": "Richmond Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.werrichmond.com/",
+    "https://www.werrichmond.com/apps/pages/index.jsp?uREC_ID=1668532&type=d&pREC_ID=2143911",
+    "https://www.werrichmond.com/apps/pages/index.jsp?uREC_ID=1675116&type=d&pREC_ID=2707872"
+   ],
+   "people": [
+    {
+     "name": "Carrie Wolfe",
+     "title": "Director of Exceptional Education",
+     "where": "district",
+     "source": "https://www.werrichmond.com/apps/pages/index.jsp?uREC_ID=1668532&type=d&pREC_ID=2143911",
+     "confidence": "high"
+    },
+    {
+     "name": "Bridget Hazelbaker",
+     "title": "Director of Student Support and Communications",
+     "where": "district",
+     "source": "https://www.werrichmond.com/apps/pages/index.jsp?uREC_ID=1668532&type=d&pREC_ID=2143911",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1801890",
+   "name": "Clark-Pleasant Community Sch Corp",
+   "status": "found",
+   "pages": [
+    "https://www.cpcsc.k12.in.us/",
+    "https://www.cpcsc.k12.in.us/page/curriculum-and-student-services",
+    "https://www.cpcsc.k12.in.us/page/police-department"
+   ],
+   "people": [
+    {
+     "name": "Dawn Sonsini",
+     "title": "Director of Curriculum and Instruction-Elementary/Corporation Test Coordinator",
+     "where": "district",
+     "source": "https://www.cpcsc.k12.in.us/page/curriculum-and-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Lakin",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.cpcsc.k12.in.us/page/curriculum-and-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Smallwood",
+     "title": "Director of CP Early Learning Center",
+     "where": "district",
+     "source": "https://www.cpcsc.k12.in.us/page/curriculum-and-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Paige Prough",
+     "title": "Asst. Director of Special Education",
+     "where": "district",
+     "source": "https://www.cpcsc.k12.in.us/page/curriculum-and-student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1803510",
+   "name": "Fayette County School Corporation",
+   "status": "found",
+   "pages": [
+    "https://www.fayette.k12.in.us/",
+    "https://www.fayette.k12.in.us/page/administration-building",
+    "https://www.fayette.k12.in.us/page/curriculum-information",
+    "https://www.fayette.k12.in.us/page/special-services",
+    "https://www.fayette.k12.in.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Meagan Gillman",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.fayette.k12.in.us/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1804050",
+   "name": "Greenfield-Central Com Schools",
+   "status": "found",
+   "pages": [
+    "https://www.gcsc.k12.in.us/",
+    "https://www.gcsc.k12.in.us/gchs-performing-arts-department-to-host-a-holiday-show-home-alone/",
+    "https://www.gcsc.k12.in.us/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Robin LeClaire",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.gcsc.k12.in.us/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lynnea Case",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.gcsc.k12.in.us/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Molly Champion",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.gcsc.k12.in.us/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Joe Risch",
+     "title": "Behavior Support Coordinator",
+     "where": "district",
+     "source": "https://www.gcsc.k12.in.us/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Dawson",
+     "title": "Director of Early Learning",
+     "where": "district",
+     "source": "https://www.gcsc.k12.in.us/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1809690",
+   "name": "Merrillville Community School Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mvsc.k12.in.us/index.htm"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mvsc.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1810080",
+   "name": "Seymour Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.scsc.k12.in.us/",
+    "https://www.scsc.k12.in.us/services/administrative-support-staff",
+    "https://www.scsc.k12.in.us/services/curriculum",
+    "https://www.scsc.k12.in.us/services/curriculum/owltech",
+    "https://www.scsc.k12.in.us/services/special-education"
+   ],
+   "people": [
+    {
+     "name": "Randy Fife",
+     "title": "Counseling Coordinator",
+     "where": "district",
+     "source": "https://www.scsc.k12.in.us/services/administrative-support-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Holly Pressley",
+     "title": "Autism Coordinator",
+     "where": "district",
+     "source": "https://www.scsc.k12.in.us/services/administrative-support-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Joy Stuckwisch",
+     "title": "Director of Secondary Programs",
+     "where": "district",
+     "source": "https://www.scsc.k12.in.us/services/administrative-support-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Bethany Brewster",
+     "title": "Director of Special Needs",
+     "where": "district",
+     "source": "https://www.scsc.k12.in.us/services/administrative-support-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Marykate Helmsing",
+     "title": "Assistant Director of Special Needs",
+     "where": "district",
+     "source": "https://www.scsc.k12.in.us/services/administrative-support-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Bethany Brewster",
+     "title": "Special Education Program Director",
+     "where": "district",
+     "source": "https://www.scsc.k12.in.us/services/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "MaryKate Helmsing",
+     "title": "Assistant Program Director",
+     "where": "district",
+     "source": "https://www.scsc.k12.in.us/services/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1810360",
+   "name": "South Harrison Com Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shcsc.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1812120",
+   "name": "Vincennes Community School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.vcsc.k12.in.us/",
+    "https://www.vcsc.k12.in.us/page/vcsc-police-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800450",
+   "name": "Beech Grove City Schools",
+   "status": "found",
+   "pages": [
+    "https://bgcs.k12.in.us/",
+    "https://bgcs.k12.in.us/",
+    "https://bgcs.k12.in.us/curriculum-instruction-information/",
+    "https://bgcs.k12.in.us/operations-facilities/",
+    "https://bgcs.k12.in.us/student-services/"
+   ],
+   "people": [
+    {
+     "name": "RITA BASS",
+     "title": "DIRECTOR OF ELEMENTARY EDUCATION",
+     "where": "district",
+     "source": "https://bgcs.k12.in.us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Sibley-Story",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://bgcs.k12.in.us/student-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Reeves",
+     "title": "Director of Exceptional Learners",
+     "where": "district",
+     "source": "https://bgcs.k12.in.us/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1801590",
+   "name": "DeKalb Co Ctl United Sch Dist",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dekalbcentral.net/",
+    "https://www.dekalbcentral.net/153714_2",
+    "https://www.dekalbcentral.net/163946_2",
+    "https://www.dekalbcentral.net/281101_2",
+    "https://www.dekalbcentral.net/46866_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1802280",
+   "name": "Whitley County Con Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.wccs.k12.in.us/\nCall log:\nnavigating to \"http://www.wccs.k12.in.us/\""
+  },
+  {
+   "id": "1802400",
+   "name": "Concord Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.concord.k12.in.us/",
+    "https://www.concord.k12.in.us/127071_3",
+    "https://www.concord.k12.in.us/127073_3",
+    "https://www.concord.k12.in.us/142502_3",
+    "https://www.concord.k12.in.us/205926_2"
+   ],
+   "people": [
+    {
+     "name": "Kendra Divine",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.concord.k12.in.us/142502_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Joel Sienicki",
+     "title": "Director of Exceptional Learners",
+     "where": "district",
+     "source": "https://www.concord.k12.in.us/142502_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

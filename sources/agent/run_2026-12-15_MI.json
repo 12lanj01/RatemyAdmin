@@ -1,0 +1,388 @@
+{
+ "state": "MI",
+ "districts": [
+  {
+   "id": "2624750",
+   "name": "Mt. Pleasant City School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://www.mtpleasant.edzone.net/\nCall log:\nnavigating to \"http://www.mtpleasa"
+  },
+  {
+   "id": "2625980",
+   "name": "Northville Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.northvilleschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.northvilleschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "2627240",
+   "name": "Oxford Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oxfordschools.org/",
+    "https://www.oxfordschools.org/o/ocs/page/departments",
+    "https://www.oxfordschools.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2630210",
+   "name": "Roseville Community Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.rcs.misd.net/\", waiting until \"domcontentloaded"
+  },
+  {
+   "id": "2636485",
+   "name": "Woodhaven-Brownstown School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.woodhaven.k12.mi.us/\nCall log:\nnavigating to \"http://www.wood"
+  },
+  {
+   "id": "2600949",
+   "name": "Lighthouse Academy",
+   "status": "found",
+   "pages": [
+    "https://www.lighthouseacademyschool.org//",
+    "https://www.lighthouseacademyschool.org/about-lighthouse/history/",
+    "https://www.lighthouseacademyschool.org//",
+    "https://www.lighthouseacademyschool.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Angela Graham",
+     "title": "DIRECTOR OF SPECIAL EDUCATION",
+     "where": "district",
+     "source": "https://www.lighthouseacademyschool.org/about-lighthouse/history/",
+     "confidence": "high"
+    },
+    {
+     "name": "Elisa DeMaar",
+     "title": "DIRECTOR OF MULTILINGUAL LEARNER SERVICES",
+     "where": "district",
+     "source": "https://www.lighthouseacademyschool.org/about-lighthouse/history/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2602730",
+   "name": "Alpena Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.alpenaschools.com/",
+    "https://www.alpenaschools.com/staff"
+   ],
+   "people": [
+    {
+     "name": "Steve Genschaw",
+     "title": "Family Partnership Interim Director",
+     "where": "Sunset School",
+     "source": "https://www.alpenaschools.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2602790",
+   "name": "Anchor Bay School District",
+   "status": "found",
+   "pages": [
+    "https://www.anchorbay.misd.net//",
+    "https://www.anchorbay.misd.net/departments/",
+    "https://www.anchorbay.misd.net/departments/administration/",
+    "https://www.anchorbay.misd.net/departments/aquatic-recreation/",
+    "https://www.anchorbay.misd.net/departments/athletics/"
+   ],
+   "people": [
+    {
+     "name": "Heidi Stephenson",
+     "title": "Director of Elementary Curriculum",
+     "where": "district",
+     "source": "https://www.anchorbay.misd.net/departments/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily McEvoy",
+     "title": "Director of Data Assessment",
+     "where": "district",
+     "source": "https://www.anchorbay.misd.net/departments/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sherry Kenward",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.anchorbay.misd.net/departments/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Frank Cusimano",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.anchorbay.misd.net/departments/administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2603690",
+   "name": "Avondale School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.avondaleschools.org/",
+    "https://www.avondaleschools.org/about/departments/",
+    "https://www.avondaleschools.org/about/departments/academics-curriculum/",
+    "https://www.avondaleschools.org/about/departments/academics-curriculum/annual-education-reports/",
+    "https://www.avondaleschools.org/about/departments/administration/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2605430",
+   "name": "Berrien Springs Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.homeoftheshamrocks.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.homeoftheshamrocks.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "2606870",
+   "name": "Brighton Area Schools",
+   "status": "found",
+   "pages": [
+    "https://www.brightonk12.com/",
+    "https://www.brightonk12.com/departments/athletics",
+    "https://www.brightonk12.com/departments/business-finance",
+    "https://www.brightonk12.com/departments/community-education-recreation",
+    "https://www.brightonk12.com/departments/curriculum-instruction"
+   ],
+   "people": [
+    {
+     "name": "John Thompson",
+     "title": "Director of Athletics and Community Education",
+     "where": "Brighton High School",
+     "source": "https://www.brightonk12.com/departments/athletics",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Hiller",
+     "title": "Director of Educational Services and Grants",
+     "where": "district",
+     "source": "https://www.brightonk12.com/departments/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Cody Alexander",
+     "title": "MTSS / Intervention Coordinator",
+     "where": "Hilton Elementary School",
+     "source": "https://www.brightonk12.com/departments/curriculum-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2607620",
+   "name": "Caledonia Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.calschools.org/",
+    "https://www.calschools.org/departments/",
+    "https://www.calschools.org/departments/business-services/",
+    "https://www.calschools.org/departments/business-services/archived-business-services-documents/",
+    "https://www.calschools.org/departments/business-services/budget--salarycomp-transparency-report/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Camela Diaz",
+     "title": "Executive Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.calschools.org/departments/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jacqueline Grimes",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.calschools.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kaylynn Lohr",
+     "title": "Assistant Director of Special Programs",
+     "where": "district",
+     "source": "https://www.calschools.org/departments/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2611430",
+   "name": "Davison Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.davisonschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.davisonschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2612420",
+   "name": "East China School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.ecsd.us/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "2617910",
+   "name": "Hartland Consolidated Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hartlandschools.us/",
+    "http://www.hartlandschools.us/",
+    "https://www.hartlandschools.us/Departments/Business/Accounts-Payable--Vendors/index.html",
+    "https://www.hartlandschools.us/Departments/Business/Links/index.html",
+    "https://www.hartlandschools.us/Departments/Business/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2624150",
+   "name": "Monroe Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.monroe.k12.mi.us/",
+    "http://www.monroe.k12.mi.us/District/Department/2-Business-Office/1130-Untitled.html",
+    "https://www.monroe.k12.mi.us/",
+    "https://www.monroe.k12.mi.us/District/Department/12-Technology",
+    "https://www.monroe.k12.mi.us/District/Department/13-Transportation"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2624720",
+   "name": "Mt. Morris Consolidated Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://mtmorrisschools.schoolfusion.us/\nCall log:\nnavigating to \"http://mtmorri"
+  },
+  {
+   "id": "2630300",
+   "name": "Royal Oak Schools",
+   "status": "found",
+   "pages": [
+    "https://www.royaloakschools.org/",
+    "https://www.royaloakschools.org/district/administration_and_departments",
+    "https://www.royaloakschools.org/district/administration_and_departments/business_services",
+    "https://www.royaloakschools.org/district/administration_and_departments/communications",
+    "https://www.royaloakschools.org/district/administration_and_departments/curriculum_and_instruction"
+   ],
+   "people": [
+    {
+     "name": "Julia Kennedy",
+     "title": "Director, Elementary Special Education",
+     "where": "district",
+     "source": "https://www.royaloakschools.org/district/administration_and_departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Leticia Thweatt",
+     "title": "Director, Secondary Special Education",
+     "where": "district",
+     "source": "https://www.royaloakschools.org/district/administration_and_departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jason Parrot",
+     "title": "Supervisor, Special Education",
+     "where": "district",
+     "source": "https://www.royaloakschools.org/district/administration_and_departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Knipper",
+     "title": "Director of Instruction and Student Support",
+     "where": "district",
+     "source": "https://www.royaloakschools.org/district/administration_and_departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Anne Pallischeck",
+     "title": "Supervisor, Elementary Education",
+     "where": "district",
+     "source": "https://www.royaloakschools.org/district/administration_and_departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Ben Roeder",
+     "title": "Supervisor, Secondary Education",
+     "where": "district",
+     "source": "https://www.royaloakschools.org/district/administration_and_departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Patrick Wolynski",
+     "title": "Executive Director Staff & Student Services",
+     "where": "district",
+     "source": "https://www.royaloakschools.org/district/administration_and_departments",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2636540",
+   "name": "Wyandotte School District of the City of",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wyandotte.org//",
+    "https://www.wyandotte.org/departments/",
+    "https://www.wyandotte.org/departments/athletics/",
+    "https://www.wyandotte.org/departments/athletics/academic-eligibility/",
+    "https://www.wyandotte.org/departments/athletics/roosevelt-high-school-athletics/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2680990",
+   "name": "Washtenaw ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.washtenawisd.org//",
+    "https://www.washtenawisd.org/our-services/administrative-departments/",
+    "https://www.washtenawisd.org/our-services/administrative-departments/business-services/",
+    "https://www.washtenawisd.org/our-services/administrative-departments/communications/",
+    "https://www.washtenawisd.org/our-services/administrative-departments/event-services/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

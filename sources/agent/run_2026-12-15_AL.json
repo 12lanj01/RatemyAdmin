@@ -1,0 +1,246 @@
+{
+ "state": "AL",
+ "districts": [
+  {
+   "id": "0102370",
+   "name": "Mobile County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mcpss.com/",
+    "https://www.mcpss.com/page/departments",
+    "https://www.mcpss.com/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0100390",
+   "name": "Birmingham City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bhamcityschools.org/",
+    "https://www.bhamcityschools.org/documents/departments/finance/644041",
+    "https://www.bhamcityschools.org/documents/departments/student-support-services/code-of-conduct-%2F-c%C3%B3digo-de-conducta-estudiantil/644061",
+    "https://www.bhamcityschools.org/events?id=68383431",
+    "https://www.bhamcityschools.org/o/bcs/page/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0100270",
+   "name": "Baldwin County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bcbe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bcbe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0101800",
+   "name": "Huntsville City",
+   "status": "found",
+   "pages": [
+    "https://www.huntsvillecityschools.org/",
+    "https://www.huntsvillecityschools.org/page/special-education",
+    "https://www.huntsvillecityschools.org/o/hcs/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Dr. Elizabeth Long",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.huntsvillecityschools.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0103390",
+   "name": "Tuscaloosa County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tcss.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tcss.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0102220",
+   "name": "Madison County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mcssk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mcssk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0101380",
+   "name": "Etowah County",
+   "status": "none_listed",
+   "pages": [
+    "https://ecboe.org/en-US",
+    "https://www.ecboe.org/en-US/curriculum-materials-2475c924"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0103360",
+   "name": "Tuscaloosa City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tuscaloosacityschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tuscaloosacityschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed wh'"
+  },
+  {
+   "id": "0100540",
+   "name": "Calhoun County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.calhouncountyschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.calhouncountyschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "0103450",
+   "name": "Walker County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.walkercountyschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.walkercountyschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "0101230",
+   "name": "Dothan City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dothan.k12.al.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.dothan.k12.al.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0102480",
+   "name": "Morgan County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.morgank12.org/",
+    "https://www.morgank12.org/409435_2",
+    "https://www.morgank12.org/administrative-hr-leave-and-field-t",
+    "https://www.morgank12.org/alabama-state-department-links",
+    "https://www.morgank12.org/be-a-special-education-aide"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0100420",
+   "name": "Blount County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.blountboe.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.blountboe.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0101830",
+   "name": "Jackson County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.jackson.k12.al.us/\nCall log:\nnavigating to \"http://www.jackson.k12.a"
+  },
+  {
+   "id": "0103180",
+   "name": "Talladega County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tcboe.org/",
+    "https://www.tcboe.org/curriculum-and-instruction",
+    "https://www.tcboe.org/curriculum-standards-and-content",
+    "https://www.tcboe.org/departments",
+    "https://www.tcboe.org/for-principals-and-administrators"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0101770",
+   "name": "Houston County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hcboe.us/",
+    "https://www.hcboe.us/104661_2",
+    "https://www.hcboe.us/2173_1",
+    "https://www.hcboe.us/7537_2",
+    "https://www.hcboe.us/95468_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0102040",
+   "name": "Lawrence County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lawrenceal.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lawrenceal.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0102100",
+   "name": "Limestone County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lcsk12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0100240",
+   "name": "Autauga County",
+   "status": "found",
+   "pages": [
+    "https://www.acboe.net/",
+    "https://www.acboe.net/",
+    "https://www.acboe.net/curriculumresources",
+    "https://www.acboe.net/sped",
+    "https://www.acboe.net/studentserve"
+   ],
+   "people": [
+    {
+     "name": "Tisha Addison",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.acboe.net/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0101620",
+   "name": "Gadsden City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gcs.k12.al.us/",
+    "https://www.gcs.k12.al.us/academic-resources/gadsden-city-schools-curriculum/",
+    "https://www.gcs.k12.al.us/academic-resources/instructional-resources/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

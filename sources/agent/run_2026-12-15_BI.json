@@ -1,0 +1,257 @@
+{
+ "state": "BI",
+ "districts": [
+  {
+   "id": "5900025",
+   "name": "Turtle Mountain Middle School",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900026",
+   "name": "Naa Tsis'aan Community School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.naneelzhiin.org/",
+    "http://naneelzhiin.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900027",
+   "name": "Flandreau Indian Boarding School",
+   "status": "thin_page",
+   "pages": [
+    "http://www.flandreauindianeducation.com/"
+   ],
+   "people": [],
+   "note": "title: 'Project deleted'; text: 'This project has been deleted.'"
+  },
+  {
+   "id": "5900028",
+   "name": "San Ildefonso Day School",
+   "status": "none_listed",
+   "pages": [
+    "https://sis.bie.edu/",
+    "https://sis.bie.edu/news/welcome-back-school-message-indian-affairs-and-bie-leadership",
+    "https://sis.bie.edu/student-services",
+    "https://sis.bie.edu/our-school/contact-us",
+    "https://sis.bie.edu/our-school/our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900029",
+   "name": "Hopi Day School",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900030",
+   "name": "Santa Rosa Day School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://srbsrams.bie.edu/\", waiting until \"domcontentloaded"
+  },
+  {
+   "id": "5900031",
+   "name": "Choctaw Central High School",
+   "status": "found",
+   "pages": [
+    "https://www.choctawtribalschools.com/",
+    "https://www.choctawtribalschools.com/",
+    "https://www.choctawtribalschools.com/curriculum"
+   ],
+   "people": [
+    {
+     "name": "LeAnn Boswell",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.choctawtribalschools.com/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Pamela Quick",
+     "title": "Asst. Curriculum Coordinator/ MTSS Coordinator/ District Test Coordinator",
+     "where": "district",
+     "source": "https://www.choctawtribalschools.com/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5900032",
+   "name": "Cottonwood Day School",
+   "status": "none_listed",
+   "pages": [
+    "https://cds.bie.edu/",
+    "https://cds.bie.edu/news/welcome-back-school-message-indian-affairs-and-bie-leadership",
+    "https://cds.bie.edu/services/special-education",
+    "https://cds.bie.edu/our-school/contact-us",
+    "https://cds.bie.edu/our-school/our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900033",
+   "name": "Dzilth-Na-O-Dith-Hle Community School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dzilth.net/",
+    "https://www.dzilth.net/departments",
+    "https://www.dzilth.net/departments/face",
+    "https://www.dzilth.net/departments/fine_arts",
+    "https://www.dzilth.net/departments/food_services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900034",
+   "name": "Sequoyah High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sequoyahschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900035",
+   "name": "Red Rock Day School",
+   "status": "none_listed",
+   "pages": [
+    "https://rrd.bie.edu/",
+    "https://rrd.bie.edu/services/special-education",
+    "https://rrd.bie.edu/our-school/contact-us",
+    "https://rrd.bie.edu/our-school/our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900036",
+   "name": "Chief Leschi School",
+   "status": "thin_page",
+   "pages": [
+    "https://leschischools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'leschischools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "5900037",
+   "name": "Tuba City Boarding School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.tcbs.bie.edu/\nCall log:\nnavigating to \"http://www.tcbs.bie.edu/\", wa"
+  },
+  {
+   "id": "5900038",
+   "name": "Circle of Life Academy",
+   "status": "found",
+   "pages": [
+    "https://cola.bie.edu/",
+    "https://cola.bie.edu/our-school/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Lera Hephner",
+     "title": "Director of Ojibwe Language and Culture",
+     "where": "district",
+     "source": "https://cola.bie.edu/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5900039",
+   "name": "Te Tsu Geh Oweenge Day School",
+   "status": "none_listed",
+   "pages": [
+    "https://situsbagus.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900040",
+   "name": "Moencopi Day School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://moencopi.bie.edu/\nCall log:\nnavigating to \"http://moencopi.bie.edu/\", wa"
+  },
+  {
+   "id": "5900042",
+   "name": "Indian Township School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.maineindianeducation.org/o/its",
+    "https://www.maineindianeducation.org/o/its/page/curriculum-and-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900043",
+   "name": "Nazlini Community School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.nazlini.bia.edu/\nCall log:\nnavigating to \"http://www.nazlini.bia.edu"
+  },
+  {
+   "id": "5900044",
+   "name": "Na' Neelzhiin Ji'Olta",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.njo.bia.edu/\nCall log:\nnavigating to \"http://www.njo.bia.edu/\", wait"
+  },
+  {
+   "id": "5900045",
+   "name": "Isna Wica Owayawa",
+   "status": "found",
+   "pages": [
+    "https://www.isnawica.org/",
+    "https://www.isnawica.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Evaleen Brave Heart",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.isnawica.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Celena Bear Robe",
+     "title": "G/T Coordinator/Teacher",
+     "where": "district",
+     "source": "https://www.isnawica.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Arslan Chaudhary",
+     "title": "Instructional Support Coordinator",
+     "where": "district",
+     "source": "https://www.isnawica.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

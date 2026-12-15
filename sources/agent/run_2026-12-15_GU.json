@@ -1,0 +1,67 @@
+{
+ "state": "GU",
+ "districts": [
+  {
+   "id": "6600002",
+   "name": "Guam Department of Education",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gdoe.net/",
+    "http://www.gdoe.net/District/Department/28-Federal-Programs-Division",
+    "https://gdoe.net/District/Department/5-Curriculum-Instruction/3135-Project-based-Learning.html",
+    "https://www.gdoe.net/District/",
+    "https://www.gdoe.net/District/Department/10-Finance-Administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "6600003",
+   "name": "Science is Fun and Awesome Learning Academy Charter School",
+   "status": "found",
+   "pages": [
+    "https://sifalacs.org/",
+    "https://sifalacs.org/about/department-of-student-affairs",
+    "https://sifalacs.org/about/department-of-student-affairs/house-system"
+   ],
+   "people": [
+    {
+     "name": "Rianna Rama",
+     "title": "Student Affairs Coordinator",
+     "where": "district",
+     "source": "https://sifalacs.org/about/department-of-student-affairs",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "6600004",
+   "name": "Guahan Academy Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.guahanacademy.org/",
+    "https://www.guahanacademy.org/curriculum",
+    "https://www.guahanacademy.org/studentservices"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "6600005",
+   "name": "iLearn Academy Charter School",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "6600041",
+   "name": "Career Tech High Academy Charter School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.careetechguam.org/\nCall log:\nnavigating to \"http://www.careetechguam"
+  }
+ ]
+}

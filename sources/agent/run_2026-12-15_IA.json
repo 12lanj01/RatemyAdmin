@@ -1,0 +1,361 @@
+{
+ "state": "IA",
+ "districts": [
+  {
+   "id": "1918540",
+   "name": "Maquoketa Valley Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.maquoketa-v.k12.ia.us/",
+    "https://www.maquoketa-v.k12.ia.us/resources/curriculum-professional/",
+    "https://www.maquoketa-v.k12.ia.us/district/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1918690",
+   "name": "Marion Independent School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.marion-isd.org/",
+    "https://www.marion-isd.org/article/3646497",
+    "https://www.marion-isd.org/page/district-curriculum",
+    "https://www.marion-isd.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1919140",
+   "name": "Mid-Prairie Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mphawks.org/",
+    "https://www.mphawks.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1920910",
+   "name": "North Polk Comm School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.northpolk.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.northpolk.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "1921240",
+   "name": "Norwalk Comm School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.norwalkschools.org/"
+   ],
+   "people": [],
+   "note": "title: '403 Forbidden'; text: \"Forbidden You don't have permission to access this resource.\""
+  },
+  {
+   "id": "1921630",
+   "name": "Oelwein Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oelweinschools.com/",
+    "https://www.oelweinschools.com/district/departments/",
+    "https://www.oelweinschools.com/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1926070",
+   "name": "Shenandoah Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.shencsd.com/",
+    "https://www.shencsd.com/administration",
+    "https://www.shencsd.com/administration-home",
+    "https://www.shencsd.com/administrative-staff",
+    "https://www.shencsd.com/departments"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Johnson",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.shencsd.com/administrative-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1926370",
+   "name": "Sioux Center Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.scwarriors.org/en-US",
+    "https://www.scwarriors.org/en-US/pages/d08097f8-681b-4023-be45-5115dc20f831"
+   ],
+   "people": [
+    {
+     "name": "Jared Ackerman",
+     "title": "Intermediate School Principal/Director of Little Warrior Preschool",
+     "where": "district",
+     "source": "https://www.scwarriors.org/en-US/pages/d08097f8-681b-4023-be45-5115dc20f831",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dale Landegent",
+     "title": "IS/MS HAL Coordinator",
+     "where": "IS/MS",
+     "source": "https://www.scwarriors.org/en-US/pages/d08097f8-681b-4023-be45-5115dc20f831",
+     "confidence": "high"
+    },
+    {
+     "name": "Titus Landegent",
+     "title": "HAL Program Coordinator - Kinsey School and High School",
+     "where": "district",
+     "source": "https://www.scwarriors.org/en-US/pages/d08097f8-681b-4023-be45-5115dc20f831",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Burmakow",
+     "title": "MS Interventionist & At-Risk Coordinator",
+     "where": "MS",
+     "source": "https://www.scwarriors.org/en-US/pages/d08097f8-681b-4023-be45-5115dc20f831",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah TeGrotenhuis",
+     "title": "BSN, RN, District Health Supervisor, High School & Preschool Nurse, Orchestra Director",
+     "where": "district",
+     "source": "https://www.scwarriors.org/en-US/pages/d08097f8-681b-4023-be45-5115dc20f831",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1926910",
+   "name": "Spencer Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.spencerschools.org/",
+    "https://www.spencerschools.org/o/scsd/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Jackie Christensen",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.spencerschools.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1930630",
+   "name": "Webster City Comm School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wcschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wcschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "1932010",
+   "name": "Woodward-Granger Comm School District",
+   "status": "found",
+   "pages": [
+    "https://wghawks.school/",
+    "https://wghawks.school/district/curriculum/",
+    "https://wghawks.school/directory/"
+   ],
+   "people": [
+    {
+     "name": "Rebekka Maass",
+     "title": "Director of Special Education & Programs",
+     "where": "district",
+     "source": "https://wghawks.school/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Keri Schlueter",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://wghawks.school/directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1900006",
+   "name": "North Fayette Valley Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.nfvschools.com/",
+    "https://www.nfvschools.com/schools/middle-school/middle-school-directory",
+    "https://www.nfvschools.com/schools/nfv-high-school/high-school-directory",
+    "https://www.nfvschools.com/schools/preschools/preschool-directory"
+   ],
+   "people": [
+    {
+     "name": "Betsy Nefzger",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.nfvschools.com/schools/middle-school/middle-school-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Sara Swensen",
+     "title": "Special Ed Director",
+     "where": "district",
+     "source": "https://www.nfvschools.com/schools/middle-school/middle-school-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Kami McCready",
+     "title": "HSAP Coordinator",
+     "where": "district",
+     "source": "https://www.nfvschools.com/schools/middle-school/middle-school-directory",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Justin Heins",
+     "title": "At-Risk Coordinator/Activities Director",
+     "where": "NFV High School",
+     "source": "https://www.nfvschools.com/schools/nfv-high-school/high-school-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1900022",
+   "name": "Union Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.union.k12.ia.us/",
+    "https://www.union.k12.ia.us/district/iowa-core-curriculum/",
+    "https://www.union.k12.ia.us/families/departments/",
+    "https://www.union.k12.ia.us/district/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "COLLIN ARNDT",
+     "title": "Student Success Coordinator/9-12 Athletics Director",
+     "where": "district",
+     "source": "https://www.union.k12.ia.us/district/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1903060",
+   "name": "AGWSR Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.agwsr.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1903390",
+   "name": "Allamakee Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.allamakee.k12.ia.us/",
+    "https://www.allamakee.k12.ia.us/312260_2",
+    "https://www.allamakee.k12.ia.us/70816_3",
+    "https://www.allamakee.k12.ia.us/89434_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1903480",
+   "name": "Alta-Aurelia Comm School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.alta-aurelia.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.alta-aurelia.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1903750",
+   "name": "Aplington-Parkersburg Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.a-pcsd.net/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1903930",
+   "name": "Atlantic Comm School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.atlanticiaschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.atlanticiaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "1904200",
+   "name": "Ballard Comm School District",
+   "status": "found",
+   "pages": [
+    "https://ballard.k12.ia.us/",
+    "https://ballard.k12.ia.us/departments/academics/",
+    "https://ballard.k12.ia.us/departments/business-and-finance/",
+    "https://ballard.k12.ia.us/departments/communications/",
+    "https://ballard.k12.ia.us/departments/communications/portrait-of-a-graduate-in-the-classroom/"
+   ],
+   "people": [
+    {
+     "name": "Katie Claeys",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://ballard.k12.ia.us/departments/academics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Audra Watson",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://ballard.k12.ia.us/departments/academics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1904950",
+   "name": "Eddyville-Blakesburg- Fremont CSD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rocketsk12.org/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

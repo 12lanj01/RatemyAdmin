@@ -1,0 +1,509 @@
+{
+ "state": "MD",
+ "districts": [
+  {
+   "id": "2400480",
+   "name": "Montgomery County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.montgomeryschoolsmd.org/",
+    "https://www.montgomeryschoolsmd.org/curriculum/",
+    "https://www.montgomeryschoolsmd.org/curriculum/grading-and-reporting/",
+    "https://www.montgomeryschoolsmd.org/curriculum/regional-programs-and-themes/",
+    "https://www.montgomeryschoolsmd.org/curriculum/specialprograms/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2400510",
+   "name": "Prince George's County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.pgcps.org/",
+    "https://www.pgcps.org/about-pgcps/administrative-organization",
+    "https://www.pgcps.org/offices/curriculum-and-instruction",
+    "https://www.pgcps.org/offices/curriculum-and-instruction/enrichment-packets",
+    "https://www.pgcps.org/offices/curriculum-and-instruction/graduation-requirements-and-course-planning"
+   ],
+   "people": [
+    {
+     "name": "Dr. Kia McDaniel",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.pgcps.org/offices/curriculum-and-instruction",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Victoria Holmes",
+     "title": "Coordinating Supervisor of Language and Literacy",
+     "where": "district",
+     "source": "https://www.pgcps.org/offices/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Corey Carter",
+     "title": "Coordinating Supervisor for Academics",
+     "where": "district",
+     "source": "https://www.pgcps.org/offices/curriculum-and-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2400090",
+   "name": "Baltimore City Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.baltimorecityschools.org/",
+    "https://www.baltimorecityschools.org/o/bcps/page/district-directory",
+    "https://www.baltimorecityschools.org/o/bcps/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2400060",
+   "name": "Anne Arundel County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aacps.org/",
+    "https://www.aacps.org/documents/departments/nutrition/wellness/601629",
+    "https://www.aacps.org/events?id=51079229",
+    "https://www.aacps.org/events?id=51079230",
+    "https://www.aacps.org/o/aacps/page/us-department-of-education-fraud-hotline"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2400420",
+   "name": "Howard County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.hcpss.org/",
+    "https://www.hcpss.org/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Melissa Brunson",
+     "title": "Executive Director, Special Education",
+     "where": "district",
+     "source": "https://www.hcpss.org/special-education/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jennifer Riccardi",
+     "title": "Director, Special Education-Early Childhood-Elementary Schools",
+     "where": "district",
+     "source": "https://www.hcpss.org/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Kinsler",
+     "title": "Coordinator, Countywide Services",
+     "where": "district",
+     "source": "https://www.hcpss.org/special-education/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Joanne C. Hoffman",
+     "title": "Coordinator, Special Education Compliance, Non-Public Services and Family Support",
+     "where": "district",
+     "source": "https://www.hcpss.org/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Russo",
+     "title": "Coordinator, Special Education Compliance and Dispute Resolution",
+     "where": "district",
+     "source": "https://www.hcpss.org/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2400390",
+   "name": "Harford County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hcps.org/",
+    "https://www.hcps.org/departments/",
+    "https://www.hcps.org/departments/BusinessServices/procurement.aspx",
+    "https://www.hcps.org/departments/Communications/ViewNewsFlashes.aspx",
+    "https://www.hcps.org/departments/Curriculum/Athletics.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2400210",
+   "name": "Carroll County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.carrollk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.carrollk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "2400660",
+   "name": "Washington County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://wcpsmd.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'wcpsmd.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ver'"
+  },
+  {
+   "id": "2400270",
+   "name": "Charles County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ccboe.com/",
+    "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts"
+   ],
+   "people": [
+    {
+     "name": "Rich Pauole",
+     "title": "Athletics",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Lisa Tilley",
+     "title": "Career & Technical Education",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Samantha Flood",
+     "title": "Counseling Services",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Lakeisha Powell",
+     "title": "Gifted Education Services",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Beverly Goodell",
+     "title": "Home and Hospital",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Renee Eubanks",
+     "title": "Instruction",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Dedra Vangelder",
+     "title": "Library Media Program",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Beth Sorsby",
+     "title": "Prekindergarten",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Velvet Gipson",
+     "title": "Professional Development",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Sandra Mason Savoy",
+     "title": "Pupil Personnel Workers",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Deborah Respress",
+     "title": "School Psychologists",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Larry Johnson",
+     "title": "Special Education",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Julie Dyer",
+     "title": "Student Services",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Allen Hopkins",
+     "title": "Student Service Learning (SSL)",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Arin Bonner",
+     "title": "Title I",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Karen Peters",
+     "title": "Testing",
+     "where": "district",
+     "source": "https://www.ccboe.com/o/ccps/page/administrative-offices-school-contacts",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2400240",
+   "name": "Cecil County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ccps.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ccps.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "2400600",
+   "name": "St. Mary's County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.smcps.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.smcps.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2400690",
+   "name": "Wicomico County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wicomicoschools.org/",
+    "https://www.wicomicoschools.org/events?id=56208807",
+    "https://www.wicomicoschools.org/events?id=56208817",
+    "https://www.wicomicoschools.org/events?id=56208825",
+    "https://www.wicomicoschools.org/events?id=56208838"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2400150",
+   "name": "Calvert County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.calvertnet.k12.md.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.calvertnet.k12.md.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2400540",
+   "name": "Queen Anne's County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.qacps.org/",
+    "https://www.qacps.org/administrative-services/finance/",
+    "https://www.qacps.org/administrative-services/food-service/",
+    "https://www.qacps.org/administrative-services/food-service/school-breakfast-fuel-for-learning/",
+    "https://www.qacps.org/administrative-services/human-resources/"
+   ],
+   "people": [
+    {
+     "name": "Matt Evans",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.qacps.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Joeleen Smith",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.qacps.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Bell",
+     "title": "arts supervisor",
+     "where": "district",
+     "source": "https://www.qacps.org/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2400720",
+   "name": "Worcester County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.worcesterk12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2400300",
+   "name": "Dorchester County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dcps.k12.md.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2400360",
+   "name": "Garrett County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gcps.net/",
+    "https://www.gcps.net/events?id=61849986",
+    "https://www.gcps.net/events?id=61849987",
+    "https://www.gcps.net/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2400180",
+   "name": "Caroline County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.carolineschools.org/"
+   ],
+   "people": [
+    {
+     "name": "Christal Harkowa",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.carolineschools.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2400570",
+   "name": "Somerset County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.somerset.k12.md.us/",
+    "https://www.somerset.k12.md.us/page/special-education",
+    "https://www.somerset.k12.md.us/page/student-services",
+    "https://www.somerset.k12.md.us/page/us-department-of-education-oig-fraud-reporting-hotline",
+    "https://www.somerset.k12.md.us/o/scps/page/early-childhood-instruction"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Evans",
+     "title": "Family Support Services Coordinator",
+     "where": "district",
+     "source": "https://www.somerset.k12.md.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Rachel Abbott-Gray",
+     "title": "Supervisor of Student Services",
+     "where": "district",
+     "source": "https://www.somerset.k12.md.us/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Chari Jones",
+     "title": "Truancy/Home School/ Home & Hospital Coordinator",
+     "where": "district",
+     "source": "https://www.somerset.k12.md.us/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Jerrisha Hood",
+     "title": "Mental Health Coordinator",
+     "where": "district",
+     "source": "https://www.somerset.k12.md.us/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Dorothy Bell-Jackson",
+     "title": "COP/Family Engagement Coordinator",
+     "where": "district",
+     "source": "https://www.somerset.k12.md.us/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Karen Karten",
+     "title": "Early Childhood Supervisor",
+     "where": "district",
+     "source": "https://www.somerset.k12.md.us/o/scps/page/early-childhood-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2400630",
+   "name": "Talbot County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tcps.k12.md.us/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

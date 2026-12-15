@@ -1,0 +1,535 @@
+{
+ "state": "TX",
+ "districts": [
+  {
+   "id": "4800274",
+   "name": "HARMONY PUBLIC SCHOOLS - HOUSTON NORTH",
+   "status": "thin_page",
+   "pages": [
+    "https://www.harmonytx.org/schools/houston-north"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.harmonytx.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "4807780",
+   "name": "ALEDO ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://aledoisd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'aledoisd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4809450",
+   "name": "BARBERS HILL ISD",
+   "status": "found",
+   "pages": [
+    "https://www.bhisd.net/",
+    "https://www.bhisd.net/o/bhsd/page/curriculum-instruction",
+    "https://www.bhisd.net/o/bhsd/page/contact-us",
+    "https://www.bhisd.net/staff"
+   ],
+   "people": [
+    {
+     "name": "JESSICA ACKERMAN",
+     "title": "Coordinator 504",
+     "where": "district",
+     "source": "https://www.bhisd.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "TERRA BARCLAY",
+     "title": "Coordinator SPED C&I",
+     "where": "district",
+     "source": "https://www.bhisd.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "KRISTEN BROWN",
+     "title": "Director Special Services",
+     "where": "district",
+     "source": "https://www.bhisd.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "CHRISTINE BRUTON",
+     "title": "Coordinator Assess & Account",
+     "where": "district",
+     "source": "https://www.bhisd.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "TERESA COOPER",
+     "title": "Coordinator St & Fed Programs",
+     "where": "district",
+     "source": "https://www.bhisd.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "AMY COX",
+     "title": "Coordinator Science & SS",
+     "where": "district",
+     "source": "https://www.bhisd.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "AMY CRAMER",
+     "title": "Coordinator Math",
+     "where": "district",
+     "source": "https://www.bhisd.net/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4813020",
+   "name": "CARROLL ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.southlakecarroll.edu/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.southlakecarroll.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "4813230",
+   "name": "CEDAR HILL ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.chisd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.chisd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4814310",
+   "name": "CLEBURNE ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.c-isd.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.c-isd.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4818540",
+   "name": "ENNIS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ennis.k12.tx.us/",
+    "https://www.ennis.k12.tx.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4826470",
+   "name": "LAKE TRAVIS ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ltisdschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ltisdschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "4827720",
+   "name": "LITTLE ELM ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.littleelmisd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.littleelmisd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "4827870",
+   "name": "LOCKHART ISD",
+   "status": "found",
+   "pages": [
+    "https://www.lockhartisd.org/",
+    "https://www.lockhartisd.org/departments/business-finance/index",
+    "https://www.lockhartisd.org/departments/business-finance/notice-of-public-meetings-to-discuss-tax-rate-budget",
+    "https://www.lockhartisd.org/departments/fine-arts/index",
+    "https://www.lockhartisd.org/departments/human-resources/community-education/index"
+   ],
+   "people": [
+    {
+     "name": "James P. Crowley",
+     "title": "Director of Fine Arts",
+     "where": "district",
+     "source": "https://www.lockhartisd.org/departments/fine-arts/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Liza McCarthy",
+     "title": "Elementary Art Coordinator",
+     "where": "district",
+     "source": "https://www.lockhartisd.org/departments/fine-arts/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessie Galvan",
+     "title": "Elementary Music Coordinator",
+     "where": "district",
+     "source": "https://www.lockhartisd.org/departments/fine-arts/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Deanna Juarez",
+     "title": "Director of Community Education",
+     "where": "district",
+     "source": "https://www.lockhartisd.org/departments/human-resources/community-education/index",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4830640",
+   "name": "MIDWAY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.midwayisd.org/",
+    "https://www.midwayisd.org/department-contacts",
+    "https://www.midwayisd.org/police"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4831260",
+   "name": "MONTGOMERY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.misd.org/",
+    "https://www.misd.org/about/administration",
+    "https://www.misd.org/departments",
+    "https://www.misd.org/departments/advanced_academics",
+    "https://www.misd.org/departments/aquatic_center"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4838970",
+   "name": "SAN MARCOS CISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.smcisd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.smcisd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "4842480",
+   "name": "TEXARKANA ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.txkisd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.txkisd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "4844800",
+   "name": "WEATHERFORD ISD",
+   "status": "found",
+   "pages": [
+    "https://www.weatherfordisd.com/",
+    "https://www.weatherfordisd.com/apps/pages/index.jsp?uREC_ID=4486079&type=d&pREC_ID=2779550",
+    "https://www.weatherfordisd.com/apps/contact/",
+    "https://www.weatherfordisd.com/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Leslie Ackmann",
+     "title": "Executive Director of Special Programs",
+     "where": "district",
+     "source": "https://www.weatherfordisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Linda Bourland",
+     "title": "Elementary & Secondary Science Coordinator",
+     "where": "district",
+     "source": "https://www.weatherfordisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Curran",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.weatherfordisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Derrick Doyle",
+     "title": "Fine Arts Coordinator",
+     "where": "district",
+     "source": "https://www.weatherfordisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jess Duenez",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.weatherfordisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Wendy Farrell",
+     "title": "Supervisor of Community Education",
+     "where": "district",
+     "source": "https://www.weatherfordisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Whitney Guess",
+     "title": "Secondary Math Coordinator",
+     "where": "district",
+     "source": "https://www.weatherfordisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ember McCune",
+     "title": "Director of CTE & CCMR",
+     "where": "district",
+     "source": "https://www.weatherfordisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Nelson",
+     "title": "Adult Ed Academic and Career Programs Coordinator",
+     "where": "district",
+     "source": "https://www.weatherfordisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Theresa Pollok",
+     "title": "Executive Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.weatherfordisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelsey Smith",
+     "title": "Director of Instructional Support",
+     "where": "district",
+     "source": "https://www.weatherfordisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Cassandra Walker",
+     "title": "Elementary Math Curriculum Coordinator and District UIL for Academics Coordinator",
+     "where": "district",
+     "source": "https://www.weatherfordisd.com/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800016",
+   "name": "TEXANS CAN ACADEMIES",
+   "status": "none_listed",
+   "pages": [
+    "https://www.texanscan.org/",
+    "https://www.texanscan.org/page/departments",
+    "https://www.texanscan.org/page/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4808340",
+   "name": "ANNA ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.annaisd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.annaisd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "4812780",
+   "name": "CANUTILLO ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.canutillo-isd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.canutillo-isd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "4814370",
+   "name": "CLEVELAND ISD",
+   "status": "found",
+   "pages": [
+    "https://www.clevelandisd.org/",
+    "https://www.clevelandisd.org/o/cisd/page/cleveland-isd-police-department",
+    "https://www.clevelandisd.org/o/cisd/page/special-education",
+    "https://www.clevelandisd.org/o/cisd/page/student-services",
+    "https://www.clevelandisd.org/page/district-leadership"
+   ],
+   "people": [
+    {
+     "name": "Dr. Brenda Arteaga",
+     "title": "Director of Secondary Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.clevelandisd.org/page/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Simone Barnes",
+     "title": "Director of Counseling Services",
+     "where": "district",
+     "source": "https://www.clevelandisd.org/page/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Darlene Elmore",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.clevelandisd.org/page/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Alex Loredo",
+     "title": "Director of Multilingual",
+     "where": "district",
+     "source": "https://www.clevelandisd.org/page/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Jon Peters",
+     "title": "Director of Assessment & Accountability",
+     "where": "district",
+     "source": "https://www.clevelandisd.org/page/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Ricci",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.clevelandisd.org/page/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Ernest \"Cap\" Roder",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.clevelandisd.org/page/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Danielle Thorp",
+     "title": "Director of Elementary Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.clevelandisd.org/page/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth Moss",
+     "title": "Health Coordinator",
+     "where": "district",
+     "source": "https://www.clevelandisd.org/o/cisd/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4815180",
+   "name": "LUBBOCK-COOPER ISD",
+   "status": "found",
+   "pages": [
+    "https://www.lcisd.net/",
+    "https://www.lcisd.net/article/792607",
+    "https://www.lcisd.net/documents/departments/business/annual-financial-accountability-management-report/22485383",
+    "https://www.lcisd.net/page/business-department",
+    "https://www.lcisd.net/page/curriculum-instruction"
+   ],
+   "people": [
+    {
+     "name": "Sarah Allen, Ph.D.",
+     "title": "Director of Career and Technical Education",
+     "where": "district",
+     "source": "https://www.lcisd.net/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Tara Ballinger",
+     "title": "Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.lcisd.net/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Baxter",
+     "title": "Director of Fine Arts",
+     "where": "district",
+     "source": "https://www.lcisd.net/page/curriculum-instruction",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sandra Beilue, M.Ed.",
+     "title": "Executive Director of Assessment & Accountability",
+     "where": "district",
+     "source": "https://www.lcisd.net/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Matthew Cmerek, M.Ed.",
+     "title": "Director of Mathematics and Advanced Academics",
+     "where": "district",
+     "source": "https://www.lcisd.net/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Keely Harral, CALT, LDT",
+     "title": "Coordinator of Dyslexia Services",
+     "where": "district",
+     "source": "https://www.lcisd.net/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Meg Kattwinkel, M.Ed.",
+     "title": "Director of Social Studies and Professional Learning",
+     "where": "district",
+     "source": "https://www.lcisd.net/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Brittney Loera, M.Ed.",
+     "title": "Secondary Literacy Coordinator",
+     "where": "district",
+     "source": "https://www.lcisd.net/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Shay Troutman, M.Ed.",
+     "title": "Executive Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.lcisd.net/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Meagan Williams, M.Ed.",
+     "title": "Science Coordinator",
+     "where": "district",
+     "source": "https://www.lcisd.net/page/curriculum-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

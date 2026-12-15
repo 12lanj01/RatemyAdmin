@@ -1,0 +1,255 @@
+{
+ "state": "NV",
+ "districts": [
+  {
+   "id": "3200060",
+   "name": "Clark County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ccsd.net/",
+    "https://www.ccsd.net/article/3654312",
+    "https://www.ccsd.net/o/ccsd/page/leadership-team",
+    "https://www.ccsd.net/o/studentservicesdivision/page/special-education-resources",
+    "https://www.ccsd.net/o/ccsd/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3200480",
+   "name": "Washoe County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.washoeschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.washoeschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3200001",
+   "name": "State Sponsored Charter Schools",
+   "status": "found",
+   "pages": [
+    "https://charterschools.nv.gov/",
+    "https://charterschools.nv.gov/ForParents/Student_Supports/",
+    "https://charterschools.nv.gov/About/Contact_Us/",
+    "https://charterschools.nv.gov/About/StaffDirectory/"
+   ],
+   "people": [
+    {
+     "name": "Brandon Gaytan",
+     "title": "Education Programs Supervisor",
+     "where": "district",
+     "source": "https://charterschools.nv.gov/About/StaffDirectory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kimberly Rombardo",
+     "title": "Education Programs Supervisor",
+     "where": "district",
+     "source": "https://charterschools.nv.gov/About/StaffDirectory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3200120",
+   "name": "Elko",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ecsdnv.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3200360",
+   "name": "Nye",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nye.k12.nv.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3200300",
+   "name": "Lyon",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lyoncsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lyoncsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "3200090",
+   "name": "Douglas",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dcsd.k12.nv.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.dcsd.k12.nv.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3200210",
+   "name": "Humboldt",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hcsdnv.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hcsdnv.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3200390",
+   "name": "Carson City",
+   "status": "thin_page",
+   "pages": [
+    "https://carsoncityschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'carsoncityschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3200270",
+   "name": "Lincoln",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lcsdnv.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3200510",
+   "name": "White Pine County School District",
+   "status": "found",
+   "pages": [
+    "https://www.whitepine.k12.nv.us/",
+    "https://www.whitepine.k12.nv.us/contact"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jerri Lynn Williams-Harper",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.whitepine.k12.nv.us/contact",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3200030",
+   "name": "Churchill",
+   "status": "thin_page",
+   "pages": [
+    "https://www.churchillcsd.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.churchillcsd.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3200240",
+   "name": "Lander",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lander.k12.nv.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lander.k12.nv.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3200330",
+   "name": "Mineral",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nvmcsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nvmcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3200420",
+   "name": "Pershing",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.pershing.k12.nv.us/\nCall log:\nnavigating to \"http://www.pershing.k12"
+  },
+  {
+   "id": "3200450",
+   "name": "Storey",
+   "status": "none_listed",
+   "pages": [
+    "http://www.storey.k12.nv.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3200150",
+   "name": "Esmeralda",
+   "status": "found",
+   "pages": [
+    "https://www.esmeraldacountyschools.com/en-US",
+    "https://www.esmeraldacountyschools.com/en-US/pages/65444d72-250b-4572-b2e7-972de1ba699c"
+   ],
+   "people": [
+    {
+     "name": "Sandra Miramontes",
+     "title": "Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.esmeraldacountyschools.com/en-US/pages/65444d72-250b-4572-b2e7-972de1ba699c",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Terry Owens",
+     "title": "SPED Teacher Coordinator",
+     "where": "district",
+     "source": "https://www.esmeraldacountyschools.com/en-US/pages/65444d72-250b-4572-b2e7-972de1ba699c",
+     "confidence": "high"
+    },
+    {
+     "name": "Jasmine Simental",
+     "title": "Federal Programs Director",
+     "where": "district",
+     "source": "https://www.esmeraldacountyschools.com/en-US/pages/65444d72-250b-4572-b2e7-972de1ba699c",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3200180",
+   "name": "Eureka",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eureka.k12.nv.us/",
+    "https://www.eureka.k12.nv.us/administration-eureka-county-school-district",
+    "https://www.eureka.k12.nv.us/curriculum-eureka-county-school-district",
+    "https://www.eureka.k12.nv.us/departments-eureka-county-school-district",
+    "https://www.eureka.k12.nv.us/special-education-eureka-county-school-district"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3200021",
+   "name": "Davidson Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://davidsongifted.instructure.com/login/canvas"
+   ],
+   "people": [],
+   "note": "title: 'Canvas Login | Instructure'; text: 'Log In Login Password Stay signed in Forgot Password? Help Privacy Policy Cookie Notice Acceptable Use Policy Facebook X.com Meet the Instructure Learning Platf'"
+  }
+ ]
+}

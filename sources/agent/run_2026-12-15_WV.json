@@ -1,0 +1,323 @@
+{
+ "state": "WV",
+ "districts": [
+  {
+   "id": "5400060",
+   "name": "Berkeley County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.berkeleycountyschools.org/",
+    "https://www.berkeleycountyschools.org/page/department-of-operations",
+    "https://www.berkeleycountyschools.org/page/pupil-services",
+    "https://www.berkeleycountyschools.org/page/special-education-department",
+    "https://www.berkeleycountyschools.org/page/teaching-learning"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401230",
+   "name": "Raleigh County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://boe.rale.k12.wv.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5400180",
+   "name": "Cabell County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cabellschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5400840",
+   "name": "Mercer County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://boe.merc.k12.wv.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5400510",
+   "name": "Harrison County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.harcoboe.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401200",
+   "name": "Putnam County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.putnamschools.com/",
+    "https://www.putnamschools.com/page/central-office",
+    "https://www.putnamschools.com/page/curriculum-instruction",
+    "https://www.putnamschools.com/page/pupil-services",
+    "https://www.putnamschools.com/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Campbell",
+     "title": "Attendance Director",
+     "where": "district",
+     "source": "https://www.putnamschools.com/page/pupil-services",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5400930",
+   "name": "Monongalia County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.boe.mono.k12.wv.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5400690",
+   "name": "Logan County Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://logancs.schoolsites.com/\nCall log:\nnavigating to \"http://logancs.schools"
+  },
+  {
+   "id": "5401500",
+   "name": "Wayne County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://boe.wayn.k12.wv.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5400570",
+   "name": "Jefferson County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.jcswv.org/",
+    "https://www.jcswv.org/page/administration",
+    "https://www.jcswv.org/page/parent-and-educator-resources",
+    "https://www.jcswv.org/page/instruction",
+    "https://www.jcswv.org/staff?filter_ids=127372"
+   ],
+   "people": [
+    {
+     "name": "Ms. Haley Kern",
+     "title": "Parent Educator Resource Coordinator",
+     "where": "district",
+     "source": "https://www.jcswv.org/page/parent-and-educator-resources",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5400390",
+   "name": "Greenbrier County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.greenbriercountyschools.org/",
+    "https://www.greenbriercountyschools.org/article/3026557"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401020",
+   "name": "Nicholas County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://boe.nich.k12.wv.us/",
+    "https://boe.nich.k12.wv.us/o/ncs/page/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401050",
+   "name": "Ohio County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://boe.ohio.k12.wv.us/",
+    "https://boe.ohio.k12.wv.us/page/special-education",
+    "https://boe.ohio.k12.wv.us/page/student-services",
+    "https://boe.ohio.k12.wv.us/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401260",
+   "name": "Randolph County Schools",
+   "status": "found",
+   "pages": [
+    "https://boe.rand.k12.wv.us/",
+    "https://boe.rand.k12.wv.us/page/curriculum",
+    "https://boe.rand.k12.wv.us/page/special-education",
+    "https://boe.rand.k12.wv.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Amy Smith",
+     "title": "Director of Federal Programs and Elementary Curriculum",
+     "where": "district",
+     "source": "https://boe.rand.k12.wv.us/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan McCauley",
+     "title": "Director of Secondary Education and Technology",
+     "where": "district",
+     "source": "https://boe.rand.k12.wv.us/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Toscano-Nixon",
+     "title": "Director",
+     "where": "district",
+     "source": "https://boe.rand.k12.wv.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "LaDonna Rosencrance",
+     "title": "Director of Child Nutrition and Pre-K",
+     "where": "district",
+     "source": "https://boe.rand.k12.wv.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5400540",
+   "name": "Jackson County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.boe.jack.k12.wv.us/",
+    "https://www.boe.jack.k12.wv.us/article/3188370",
+    "https://www.boe.jack.k12.wv.us/page/special-education",
+    "https://www.boe.jack.k12.wv.us/page/technology-department",
+    "https://www.boe.jack.k12.wv.us/page/assistant-superintendent-non-instructional-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5400750",
+   "name": "Marshall County Schools",
+   "status": "found",
+   "pages": [
+    "https://boe.mars.k12.wv.us/",
+    "https://boe.mars.k12.wv.us/article/3658775",
+    "https://boe.mars.k12.wv.us/documents/curriculum-instruction/educational-links/824965",
+    "https://boe.mars.k12.wv.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Sheila Blackmore",
+     "title": "Interim Director of Special Programs",
+     "where": "district",
+     "source": "https://boe.mars.k12.wv.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5400780",
+   "name": "Mason County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://boe.maso.k12.wv.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5400870",
+   "name": "Mineral County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.boe.mine.k12.wv.us/"
+   ],
+   "people": [
+    {
+     "name": "Kelli Wilson",
+     "title": "Assistant Superintendent/Director of Special Education",
+     "where": "district",
+     "source": "https://www.boe.mine.k12.wv.us/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5400300",
+   "name": "Fayette County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.boe.faye.k12.wv.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401470",
+   "name": "Upshur County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.upshurschools.com/",
+    "https://www.upshurschools.com/page/curriculum",
+    "https://www.upshurschools.com/page/special-education",
+    "https://www.upshurschools.com/page/technology-department",
+    "https://www.upshurschools.com/page/career"
+   ],
+   "people": [
+    {
+     "name": "Tristen Gray",
+     "title": "Curriculum & Instruction Director",
+     "where": "district",
+     "source": "https://www.upshurschools.com/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Ann Osburn",
+     "title": "Director of Special Education and PreK",
+     "where": "district",
+     "source": "https://www.upshurschools.com/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacy Martney",
+     "title": "Coordinator of Special Education and PreK",
+     "where": "district",
+     "source": "https://www.upshurschools.com/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

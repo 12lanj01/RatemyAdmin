@@ -1,0 +1,434 @@
+{
+ "state": "AK",
+ "districts": [
+  {
+   "id": "0200180",
+   "name": "Anchorage School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.asdk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.asdk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0200510",
+   "name": "Matanuska-Susitna Borough School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.matsuk12.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.matsuk12.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0200390",
+   "name": "Kenai Peninsula Borough School District",
+   "status": "found",
+   "pages": [
+    "https://kpbsd.org/",
+    "https://kpbsd.org/curriculum/",
+    "https://kpbsd.org/departments/",
+    "https://kpbsd.org/departments/assistant-superintendent/",
+    "https://kpbsd.org/departments/assistant-superintendent/instructional-services/"
+   ],
+   "people": [
+    {
+     "name": "Melissa Linton",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://kpbsd.org/curriculum/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0200600",
+   "name": "Fairbanks North Star Borough School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.k12northstar.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.k12northstar.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0200001",
+   "name": "Lower Kuskokwim School District",
+   "status": "found",
+   "pages": [
+    "https://www.lksd.org/",
+    "https://www.lksd.org/business-department-overview",
+    "https://www.lksd.org/department-overview",
+    "https://www.lksd.org/department-overview-2",
+    "https://www.lksd.org/department-overview-3"
+   ],
+   "people": [
+    {
+     "name": "Christina Powers",
+     "title": "Director Elementary Education",
+     "where": "district",
+     "source": "https://www.lksd.org/department-overview",
+     "confidence": "high"
+    },
+    {
+     "name": "Natalie Mikesell",
+     "title": "Director, Secondary Education",
+     "where": "district",
+     "source": "https://www.lksd.org/department-overview",
+     "confidence": "high"
+    },
+    {
+     "name": "Alicia Miner",
+     "title": "Director, Special Education, Early Childhood Education",
+     "where": "district",
+     "source": "https://www.lksd.org/department-overview",
+     "confidence": "high"
+    },
+    {
+     "name": "Jazzmin LaValle",
+     "title": "Coordinator, Early Childhood Education & Migrant Education",
+     "where": "district",
+     "source": "https://www.lksd.org/department-overview",
+     "confidence": "high"
+    },
+    {
+     "name": "Delilah Hodge",
+     "title": "District Testing Coordinator",
+     "where": "district",
+     "source": "https://www.lksd.org/department-overview",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Haviland",
+     "title": "Director of Human Resources and Student Services",
+     "where": "district",
+     "source": "https://www.lksd.org/department-overview-3",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kristen Hendrickson",
+     "title": "Student Activities Coordinator",
+     "where": "district",
+     "source": "https://www.lksd.org/department-overview-3",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0200020",
+   "name": "Bering Strait School District",
+   "status": "found",
+   "pages": [
+    "https://www.bssd.org/",
+    "https://www.bssd.org/page/curriculum-and-instruction",
+    "https://www.bssd.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Alex Roberts",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.bssd.org/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "John Weemes",
+     "title": "Coordinator of Program Support",
+     "where": "district",
+     "source": "https://www.bssd.org/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Kevin Busk",
+     "title": "Coordinator of Instructional Support (CTE)",
+     "where": "district",
+     "source": "https://www.bssd.org/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Brittany Wirth",
+     "title": "Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.bssd.org/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Matthews",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.bssd.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Linda Schipman",
+     "title": "Coordinator of Special Education",
+     "where": "district",
+     "source": "https://www.bssd.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0200210",
+   "name": "Juneau Borough School District",
+   "status": "found",
+   "pages": [
+    "https://www.juneauschools.org/en-US",
+    "https://www.juneauschools.org/en-US/pages/a6eb63ae-29aa-4b36-91de-c5b4cf92aff1"
+   ],
+   "people": [
+    {
+     "name": "Kelley Harvey",
+     "title": "director of Teaching and Learning Support",
+     "where": "district",
+     "source": "https://www.juneauschools.org/en-US",
+     "confidence": "high"
+    },
+    {
+     "name": "Monica Buettel",
+     "title": "Student Services director",
+     "where": "district",
+     "source": "https://www.juneauschools.org/en-US",
+     "confidence": "high"
+    },
+    {
+     "name": "Nathan Dutton",
+     "title": "CTE COORDINATOR",
+     "where": "district",
+     "source": "https://www.juneauschools.org/en-US/pages/a6eb63ae-29aa-4b36-91de-c5b4cf92aff1",
+     "confidence": "high"
+    },
+    {
+     "name": "Deborah Cordero",
+     "title": "Full-Service Community Schools Coordinator",
+     "where": "district",
+     "source": "https://www.juneauschools.org/en-US/pages/a6eb63ae-29aa-4b36-91de-c5b4cf92aff1",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0200625",
+   "name": "Northwest Arctic Borough School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nwarctic.org/",
+    "https://www.nwarctic.org/departments_programs",
+    "https://www.nwarctic.org/departments_programs/administrative_services",
+    "https://www.nwarctic.org/departments_programs/administrative_services/administrative_forms",
+    "https://www.nwarctic.org/departments_programs/administrative_services/contact_information"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200003",
+   "name": "Lower Yukon School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lysd.org/en-US",
+    "https://www.lysd.org/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200480",
+   "name": "Kodiak Island Borough School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kibsd.org/",
+    "https://www.kibsd.org/departments/food-service/",
+    "https://www.kibsd.org/departments/human-resources/",
+    "https://www.kibsd.org/evaluation-input-forms-for-administrators-and-teachers/",
+    "https://www.kibsd.org/finance-department/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200485",
+   "name": "Lake and Peninsula Borough School District",
+   "status": "none_listed",
+   "pages": [
+    "https://lpsd.com/",
+    "https://lpsd.com/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200610",
+   "name": "North Slope Borough School District",
+   "status": "found",
+   "pages": [
+    "https://www.nsbsd.org/en-US",
+    "https://www.nsbsd.org/en-US/curriculum/student-records-1345318b"
+   ],
+   "people": [
+    {
+     "name": "Qa\u0121\u0121una Tenna Pili",
+     "title": "Director of I\u00f1upiaq Education",
+     "where": "district",
+     "source": "https://www.nsbsd.org/en-US",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0200862",
+   "name": "Yukon-Koyukuk School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.yksd.com/",
+    "https://www.yksd.com/documents/departments/business-office/financial-audit-reports/638090",
+    "https://www.yksd.com/documents/departments/business-office/p-card-procedures/638284",
+    "https://www.yksd.com/documents/departments/food-services/inventory/638472",
+    "https://www.yksd.com/documents/departments/human-resources/family-and-leave-medical-act/638756"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200150",
+   "name": "Ketchikan Gateway Borough School District",
+   "status": "found",
+   "pages": [
+    "https://www.kgbsd.org/en-US",
+    "https://www.kgbsd.org/en-US/food-services-f1c0fa8b",
+    "https://www.kgbsd.org/en-US/staff"
+   ],
+   "people": [
+    {
+     "name": "Sally Stockhausen",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.kgbsd.org/en-US/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Deborah Olsen",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.kgbsd.org/en-US/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0200520",
+   "name": "Iditarod Area School District",
+   "status": "found",
+   "pages": [
+    "https://www.iditarodsd.org/",
+    "https://www.iditarodsd.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Casey McCarty",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.iditarodsd.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0200700",
+   "name": "Southeast Island School District",
+   "status": "found",
+   "pages": [
+    "http://www.sisd.org/sisd/",
+    "http://www.sisd.org/sisd/departments/business-office/timecards",
+    "http://www.sisd.org/sisd/departments/maintenance/fire-watch-plan-thorne-bay",
+    "http://www.sisd.org/sisd/departments/meal-program/sisd-haccp-based-food-safety-plan",
+    "http://www.sisd.org/sisd/departments/registrar/2025-2026-student-enrollment"
+   ],
+   "people": [
+    {
+     "name": "Paulisa Scarlett",
+     "title": "CTE Project Director",
+     "where": "district",
+     "source": "http://www.sisd.org/sisd/",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0200710",
+   "name": "Southwest Region School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.swrsd.org/",
+    "https://www.swrsd.org/documents/departments/facilities-and-maintenance/forms/19760017",
+    "https://www.swrsd.org/documents/departments/food-service/home/19759173",
+    "https://www.swrsd.org/documents/departments/yup'ik-studies/files/19760453",
+    "https://www.swrsd.org/page/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200760",
+   "name": "Kuspuk School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kuspuk.org/",
+    "https://www.kuspuk.org/departments-updates-articles/aniak-jr-sr-high-school-activities-athletics-registration",
+    "https://www.kuspuk.org/departments-updates-articles/community-notice---crooked-creek-school-sewer-system",
+    "https://www.kuspuk.org/departments-updates-articles/crooked-creek-school-renovation-project-update",
+    "https://www.kuspuk.org/departments-updates-articles/district-wide-unified-sports-2026"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200050",
+   "name": "Alaska Gateway School District",
+   "status": "found",
+   "pages": [
+    "https://www.agsd.us/",
+    "https://www.agsd.us/page/courses-and-curriculum",
+    "https://www.agsd.us/page/curriculum-resources",
+    "https://www.agsd.us/page/special-education-staff",
+    "https://www.agsd.us/page/special-programs-information"
+   ],
+   "people": [
+    {
+     "name": "Amy Werly",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.agsd.us/page/curriculum-resources",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0200240",
+   "name": "Sitka School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sitkaschools.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

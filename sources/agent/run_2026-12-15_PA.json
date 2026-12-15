@@ -1,0 +1,428 @@
+{
+ "state": "PA",
+ "districts": [
+  {
+   "id": "4206840",
+   "name": "Cornwall-Lebanon SD",
+   "status": "found",
+   "pages": [
+    "https://www.clsd.k12.pa.us/",
+    "https://www.clsd.k12.pa.us/page/c3-special-education",
+    "https://www.clsd.k12.pa.us/page/pupil-services",
+    "https://www.clsd.k12.pa.us/page/special-education",
+    "https://www.clsd.k12.pa.us/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Dr. Bernard McGinty",
+     "title": "Pupil Services Director",
+     "where": "district",
+     "source": "https://www.clsd.k12.pa.us/page/pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Richard Dissinger",
+     "title": "Athletic Director",
+     "where": "Cedar Crest High School",
+     "source": "https://www.clsd.k12.pa.us/page/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4207680",
+   "name": "Dover Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.doversd.org//",
+    "https://www.doversd.org/departments/",
+    "https://www.doversd.org/departments/assistant-superintendents-office/",
+    "https://www.doversd.org/departments/assistant-superintendents-office/assessments/",
+    "https://www.doversd.org/departments/assistant-superintendents-office/comprehensive-plan/"
+   ],
+   "people": [
+    {
+     "name": "Jamie Snyder",
+     "title": "Director of Exceptional Children",
+     "where": "district",
+     "source": "https://www.doversd.org//",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4207830",
+   "name": "DuBois Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.dubois.school/",
+    "https://www.dubois.school/apps/pages/index.jsp?uREC_ID=2823527&type=d&pREC_ID=2318028",
+    "https://www.dubois.school/apps/pages/index.jsp?uREC_ID=2824395&type=d"
+   ],
+   "people": [
+    {
+     "name": "Robert Kriner",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.dubois.school/apps/pages/index.jsp?uREC_ID=2823527&type=d&pREC_ID=2318028",
+     "confidence": "high"
+    },
+    {
+     "name": "Brittany Decker",
+     "title": "Director of Curriculum Instruction and Assessment",
+     "where": "district",
+     "source": "https://www.dubois.school/apps/pages/index.jsp?uREC_ID=2823527&type=d&pREC_ID=2318028",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Hill",
+     "title": "Director of Instructional Technology and Innovation",
+     "where": "district",
+     "source": "https://www.dubois.school/apps/pages/index.jsp?uREC_ID=2823527&type=d&pREC_ID=2318028",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Leigh Anne May",
+     "title": "Director of the Virtual Academy",
+     "where": "district",
+     "source": "https://www.dubois.school/apps/pages/index.jsp?uREC_ID=2823527&type=d&pREC_ID=2318028",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Joan Klark",
+     "title": "Director of Federal Programs (Title I Math)",
+     "where": "district",
+     "source": "https://www.dubois.school/apps/pages/index.jsp?uREC_ID=2823527&type=d&pREC_ID=2318028",
+     "confidence": "high"
+    },
+    {
+     "name": "Dew Spicher",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.dubois.school/apps/pages/index.jsp?uREC_ID=2823527&type=d&pREC_ID=2318028",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nicole Adams",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.dubois.school/apps/pages/index.jsp?uREC_ID=2823527&type=d&pREC_ID=2318028",
+     "confidence": "high"
+    },
+    {
+     "name": "Audrey Null",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.dubois.school/apps/pages/index.jsp?uREC_ID=2823527&type=d&pREC_ID=2318028",
+     "confidence": "high"
+    },
+    {
+     "name": "Tony Monella",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.dubois.school/apps/pages/index.jsp?uREC_ID=2823527&type=d&pREC_ID=2318028",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4209090",
+   "name": "Elizabeth Forward SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.efsd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.efsd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4209480",
+   "name": "Exeter Township SD",
+   "status": "found",
+   "pages": [
+    "https://www.exetersd.org/",
+    "https://www.exetersd.org/36656_1",
+    "https://www.exetersd.org/administration",
+    "https://www.exetersd.org/departments",
+    "https://www.exetersd.org/pupil-services"
+   ],
+   "people": [
+    {
+     "name": "Joshua Hoyt",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.exetersd.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Thomas Legath",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.exetersd.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4210070",
+   "name": "Fox Chapel Area SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fcasd.edu/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fcasd.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4210620",
+   "name": "Gateway SD",
+   "status": "found",
+   "pages": [
+    "https://www.gatewayk12.org/",
+    "https://www.gatewayk12.org/departments/administration/index",
+    "https://www.gatewayk12.org/departments/athletics/index",
+    "https://www.gatewayk12.org/departments/business-finance/index",
+    "https://www.gatewayk12.org/departments/communications-media-relations"
+   ],
+   "people": [
+    {
+     "name": "Tara McCrohan",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.gatewayk12.org/departments/administration/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Bova",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.gatewayk12.org/departments/administration/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Donald Holl",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.gatewayk12.org/departments/athletics/index",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4210860",
+   "name": "Governor Mifflin SD",
+   "status": "none_listed",
+   "pages": [
+    "https://indoslot303mobile.com/mobile/slots"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4211610",
+   "name": "Hatboro-Horsham SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hatboro-horsham.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4212170",
+   "name": "Interboro SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.interborosd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.interborosd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "4212690",
+   "name": "Kennett Consolidated SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kcsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.kcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4212840",
+   "name": "Kiski Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.kiskiarea.com/",
+    "https://www.kiskiarea.com/apps/pages/index.jsp?uREC_ID=4378924&type=d&pREC_ID=2582806",
+    "https://www.kiskiarea.com/apps/pages/index.jsp?uREC_ID=4378924&type=d&pREC_ID=2582809",
+    "https://www.kiskiarea.com/apps/pages/index.jsp?uREC_ID=4378924&type=d&pREC_ID=2586156",
+    "https://www.kiskiarea.com/apps/pages/index.jsp?uREC_ID=769468&type=d&pREC_ID=2332445"
+   ],
+   "people": [
+    {
+     "name": "Dr. Emily Mather",
+     "title": "Director of Curriculum K-6 and Federal Programs",
+     "where": "district",
+     "source": "https://www.kiskiarea.com/apps/pages/index.jsp?uREC_ID=769468&type=d&pREC_ID=2332445",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Brian Swartzlander",
+     "title": "Director of Curriculum 7-12 and MTSS",
+     "where": "district",
+     "source": "https://www.kiskiarea.com/apps/pages/index.jsp?uREC_ID=769468&type=d&pREC_ID=2332445",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Jake Nulph",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.kiskiarea.com/apps/pages/index.jsp?uREC_ID=769468&type=d&pREC_ID=2332445",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Darren Kennedy",
+     "title": "Director of Special Education and Student Services",
+     "where": "district",
+     "source": "https://www.kiskiarea.com/apps/pages/index.jsp?uREC_ID=769468&type=d&pREC_ID=2332445",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4213320",
+   "name": "Laurel Highlands SD",
+   "status": "found",
+   "pages": [
+    "https://www.lhsd.org/",
+    "https://www.lhsd.org/administration",
+    "https://www.lhsd.org/special-education",
+    "https://www.lhsd.org/online-instruction-resource"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jessica M. Scott, Ed.D",
+     "title": "Assistant Superintendent Director of Federal Programs",
+     "where": "district",
+     "source": "https://www.lhsd.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mr. Randy Miller, M.Ed",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.lhsd.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Lori DiCenzo, MS",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.lhsd.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Brandi Mancini, MEd",
+     "title": "Food Services Director, Pupil Services/ Personnel, Central Registrar, Homeless Liaison",
+     "where": "district",
+     "source": "https://www.lhsd.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4214760",
+   "name": "Marple Newtown SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mnsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mnsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4216380",
+   "name": "Nazareth Area SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nazarethasd.org/",
+    "https://www.nazarethasd.org/article/3238294",
+    "https://www.nazarethasd.org/documents/departments/business-administration/tax-information/school-district-real-estate-rebate-information/804474",
+    "https://www.nazarethasd.org/page/administration",
+    "https://www.nazarethasd.org/page/business-administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4217220",
+   "name": "North Hills SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nhsd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nhsd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4217370",
+   "name": "Northampton Area SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nasdschools.org/",
+    "https://www.nasdschools.org/page/contact-us",
+    "https://www.nasdschools.org/page/facilities-request-instructions"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4217760",
+   "name": "Northern York County SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.northernpolarbears.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.northernpolarbears.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "4218300",
+   "name": "Oxford Area SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oxfordasd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oxfordasd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "4218390",
+   "name": "Palmyra Area SD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.pasd.us/\", waiting until \"domcontentloaded\"\n"
+  }
+ ]
+}

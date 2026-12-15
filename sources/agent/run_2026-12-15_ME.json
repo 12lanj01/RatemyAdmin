@@ -1,0 +1,295 @@
+{
+ "state": "ME",
+ "districts": [
+  {
+   "id": "2309930",
+   "name": "Portland Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.portlandschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.portlandschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2302820",
+   "name": "Bangor Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bangorschools.net/",
+    "https://www.bangorschools.net/",
+    "https://www.bangorschools.net/article/3631865",
+    "https://www.bangorschools.net/page/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2302610",
+   "name": "Auburn Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.auburnschl.edu/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.auburnschl.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "2307320",
+   "name": "Lewiston Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lewistonpublicschools.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2310770",
+   "name": "RSU 17/MSAD 17",
+   "status": "none_listed",
+   "pages": [
+    "https://www.msad17.org/",
+    "https://www.msad17.org/article/3096289",
+    "https://www.msad17.org/page/curriculum",
+    "https://www.msad17.org/page/curriculum-instruction-assessment",
+    "https://www.msad17.org/page/special-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2311790",
+   "name": "RSU 06/MSAD 06",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bonnyeagle.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314779",
+   "name": "RSU 18",
+   "status": "found",
+   "pages": [
+    "https://rsu18.org/",
+    "https://rsu18.org/resources/curriculum-browser/",
+    "https://rsu18.org/resources/special-services/"
+   ],
+   "people": [
+    {
+     "name": "Cheryl Mercier",
+     "title": "Director / Foster Care Liaison",
+     "where": "district",
+     "source": "https://rsu18.org/resources/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie McLaughlin",
+     "title": "IEP Coordinator",
+     "where": "district",
+     "source": "https://rsu18.org/resources/special-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2314809",
+   "name": "RSU 09",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mtbluersd.org/",
+    "https://www.mtbluersd.org/departments",
+    "https://www.mtbluersd.org/departments/business-office",
+    "https://www.mtbluersd.org/departments/business-office/powerschool-talent-portal",
+    "https://www.mtbluersd.org/departments/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2302640",
+   "name": "Augusta Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.augustaschools.org/",
+    "https://www.augustaschools.org/documents/departments/open-bids/539075",
+    "https://www.augustaschools.org/documents/departments/safety-and-wellness/714085",
+    "https://www.augustaschools.org/events?id=23213434",
+    "https://www.augustaschools.org/o/aps/page/instructional-information"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2311550",
+   "name": "RSU 40/MSAD 40",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.msad40.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "2312330",
+   "name": "South Portland Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.spsd.org/",
+    "https://www.spsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314590",
+   "name": "RSU 54/MSAD 54",
+   "status": "found",
+   "pages": [
+    "https://www.msad54.org/",
+    "https://www.msad54.org/o/sahs/page/athletic-department",
+    "https://www.msad54.org/page/district-curriculum",
+    "https://www.msad54.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Nicolaus Wallace",
+     "title": "Athletic Director",
+     "where": "Skowhegan Area High School",
+     "source": "https://www.msad54.org/o/sahs/page/athletic-department",
+     "confidence": "high"
+    },
+    {
+     "name": "Erica Thompson",
+     "title": "Special Education Office Co-Director",
+     "where": "district",
+     "source": "https://www.msad54.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Renee Stevens",
+     "title": "Special Education Office Co-Director",
+     "where": "district",
+     "source": "https://www.msad54.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2314670",
+   "name": "RSU 57/MSAD 57",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rsu57.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314700",
+   "name": "RSU 60/MSAD 60",
+   "status": "found",
+   "pages": [
+    "https://www.rsu60.org/",
+    "https://www.rsu60.org/specialeducation",
+    "https://www.rsu60.org/student-support-systems",
+    "https://www.rsu60.org/contactus"
+   ],
+   "people": [
+    {
+     "name": "Melissa Adams",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.rsu60.org/specialeducation",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Bothwell",
+     "title": "Assistant Special Ed. Director",
+     "where": "district",
+     "source": "https://www.rsu60.org/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2314768",
+   "name": "RSU 75/MSAD 75",
+   "status": "thin_page",
+   "pages": [
+    "https://www.link75.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.link75.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2314772",
+   "name": "RSU 01 - LKRSU",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rsu1.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rsu1.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "2314822",
+   "name": "RSU 71",
+   "status": "found",
+   "pages": [
+    "https://www.rsu71.org/",
+    "https://www.rsu71.org/departments/curriculum-and-instruction",
+    "https://www.rsu71.org/departments/finance-and-payroll",
+    "https://www.rsu71.org/departments/maintenance-and-transportation",
+    "https://www.rsu71.org/departments/school-nurses"
+   ],
+   "people": [
+    {
+     "name": "Jessica Giorgetti",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.rsu71.org/departments/curriculum-and-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2310500",
+   "name": "Sanford Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sanford.org/",
+    "https://www.sanford.org/",
+    "https://www.sanford.org/o/sanford-school-department/page/dining",
+    "https://www.sanford.org/o/sanford-school-department/page/sanford-spotlight-newsletter"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2310530",
+   "name": "Scarborough Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.scarboroughschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.scarboroughschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "2310590",
+   "name": "RSU 11/MSAD 11",
+   "status": "none_listed",
+   "pages": [
+    "https://www.msad11.org/",
+    "https://www.msad11.org/o/centraloffice"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

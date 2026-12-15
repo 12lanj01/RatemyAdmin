@@ -1,0 +1,309 @@
+{
+ "state": "KS",
+ "districts": [
+  {
+   "id": "2012300",
+   "name": "Circle",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd375.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.usd375.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2013050",
+   "name": "Winfield",
+   "status": "found",
+   "pages": [
+    "https://www.usd465.com/",
+    "https://www.usd465.com/o/wusd/page/leadership",
+    "https://www.usd465.com/page/curriculum",
+    "https://www.usd465.com/page/special-services-coop",
+    "https://www.usd465.com/o/wusd/page/board-of-education-copy"
+   ],
+   "people": [
+    {
+     "name": "Zachary Lawrence",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.usd465.com/page/special-services-coop",
+     "confidence": "high"
+    },
+    {
+     "name": "Deana Waltrip",
+     "title": "Assistant Director of Special Services",
+     "where": "district",
+     "source": "https://www.usd465.com/page/special-services-coop",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2000003",
+   "name": "Wamego",
+   "status": "found",
+   "pages": [
+    "https://www.usd320.com/",
+    "https://www.usd320.com/",
+    "https://www.usd320.com/214414_2",
+    "https://www.usd320.com/214670_2",
+    "https://www.usd320.com/214789_2"
+   ],
+   "people": [
+    {
+     "name": "Suzette McGuire",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "https://www.usd320.com/214414_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Meitler",
+     "title": "Assistant Superintendent, Director of Instructional Services",
+     "where": "district",
+     "source": "https://www.usd320.com/214789_2",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Teri Bailey-Johnson",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.usd320.com/214789_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2000350",
+   "name": "Prairie Hills",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://usd113.org/\nCall log:\nnavigating to \"http://usd113.org/\", waiting until "
+  },
+  {
+   "id": "2000351",
+   "name": "Riverside",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd114.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2004770",
+   "name": "Chetopa-St. Paul",
+   "status": "none_listed",
+   "pages": [
+    "https://usd505.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2005790",
+   "name": "Elkhart",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd218.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2006090",
+   "name": "Eudora",
+   "status": "thin_page",
+   "pages": [
+    "https://www.eudoraschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.eudoraschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2006360",
+   "name": "Galena",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd499.org/",
+    "https://www.usd499.org/",
+    "https://www.usd499.org/vnews/display.v/ContactUs",
+    "https://www.usd499.org/vnews/display.v/SEC/District%20Office",
+    "https://www.usd499.org/vnews/display.v/SEC/District%20Office%7CBoard%20of%20Education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2006580",
+   "name": "Goodland",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd352.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2007350",
+   "name": "Holcomb",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd363.com/",
+    "https://www.usd363.com/o/usd-363-holcomb-school-district/staff?filter=54342",
+    "https://www.usd363.com/page/elementary-esol-title-migrant",
+    "https://www.usd363.com/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2007650",
+   "name": "Independence",
+   "status": "none_listed",
+   "pages": [
+    "https://www.indyschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2008340",
+   "name": "Lansing",
+   "status": "found",
+   "pages": [
+    "https://www.usd469.net/",
+    "https://www.usd469.net/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Ascendra Donald",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.usd469.net/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2008970",
+   "name": "Louisburg",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd416.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2009840",
+   "name": "Mulvane",
+   "status": "found",
+   "pages": [
+    "https://www.usd263.com/",
+    "https://www.usd263.com/vnews/display.v/SEC/Administration",
+    "https://www.usd263.com/vnews/display.v/SEC/Administration%7CBrad%20Canfield",
+    "https://www.usd263.com/vnews/display.v/SEC/Administration%7CCarolyn%20Young",
+    "https://www.usd263.com/vnews/display.v/SEC/Administration%7CCasey%20Lucas"
+   ],
+   "people": [
+    {
+     "name": "Glenda Cowell",
+     "title": "Director of Special Services and Communications",
+     "where": "district",
+     "source": "https://www.usd263.com/vnews/display.v/SEC/Administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Casey Lucas",
+     "title": "Assistant Director of Special Education & Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.usd263.com/vnews/display.v/SEC/Administration%7CCasey%20Lucas",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2009990",
+   "name": "Nickerson",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd309ks.org/",
+    "https://www.usd309ks.org/page/309-building-teacher-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2010560",
+   "name": "Parsons",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd503.org/",
+    "https://www.usd503.org/events?id=52980638"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2010680",
+   "name": "Piper-Kansas City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.piperschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.piperschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2010890",
+   "name": "Pratt",
+   "status": "found",
+   "pages": [
+    "https://www.usd382.com/",
+    "https://www.usd382.com/vnews/display.v/SEC/District%7CTechnology%20Department",
+    "https://www.usd382.com/vnews/display.v/ContactUs",
+    "https://www.usd382.com/vnews/display.v/SEC/Board%20of%20Education%7CBoard%20Policies%3E%3ESection%20I%20-%20Instructional%20Programs",
+    "https://www.usd382.com/vnews/display.v/SEC/District%7CContact%20Us"
+   ],
+   "people": [
+    {
+     "name": "Chris Battin",
+     "title": "Assistant Principal/Athletic Director",
+     "where": "Pratt High School",
+     "source": "https://www.usd382.com/vnews/display.v/SEC/District%7CContact%20Us",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ron Hill",
+     "title": "Assistant Principal/Athletic Director",
+     "where": "Liberty Middle School",
+     "source": "https://www.usd382.com/vnews/display.v/SEC/District%7CContact%20Us",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2012420",
+   "name": "Ulysses",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd214.org/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

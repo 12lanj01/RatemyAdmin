@@ -1,0 +1,360 @@
+{
+ "state": "NJ",
+ "districts": [
+  {
+   "id": "3407830",
+   "name": "Jersey City Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jcboe.org/",
+    "http://www.jcboe.org/apps/departments/index.jsp?show=MDE",
+    "https://www.jcboe.org/apps/departments/index.jsp?show=CLU",
+    "https://www.jcboe.org/apps/departments/index.jsp?show=MDE",
+    "https://www.jcboe.org/apps/events/2026/12/28/47664503/?REC_ID=47664503&id=0"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3404590",
+   "name": "Elizabeth Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.epsnj.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.epsnj.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3416290",
+   "name": "Trenton Public School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.trenton.k12.nj.us/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "3418120",
+   "name": "Woodbridge Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.woodbridge.k12.nj.us/",
+    "https://www.woodbridge.k12.nj.us/documents/administration/emergency-virtual-instruction-plan/834386",
+    "https://www.woodbridge.k12.nj.us/documents/administration/flyer-bulletin-board/136767",
+    "https://www.woodbridge.k12.nj.us/documents/curriculum/parent-student-handbook/136875",
+    "https://www.woodbridge.k12.nj.us/page/central-administration"
+   ],
+   "people": [
+    {
+     "name": "Julie Bair",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.woodbridge.k12.nj.us/page/central-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3406540",
+   "name": "Hamilton Township Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.htsdnj.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.htsdnj.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3403300",
+   "name": "Clifton Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.clifton.k12.nj.us/",
+    "https://www.clifton.k12.nj.us/academic-departments-1",
+    "https://www.clifton.k12.nj.us/back-to-school-night-administrative",
+    "https://www.clifton.k12.nj.us/boe-approved-curriculum-guides",
+    "https://www.clifton.k12.nj.us/curriculum-and-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3404230",
+   "name": "East Orange School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastorange.k12.nj.us/",
+    "https://www.eastorange.k12.nj.us/o/eosd/page/academic-departments",
+    "https://www.eastorange.k12.nj.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3404500",
+   "name": "Edison Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.edison.k12.nj.us/",
+    "https://www.edison.k12.nj.us/article/3635656",
+    "https://www.edison.k12.nj.us/documents/curriculum/office-of-curriculum-%26-instruction/edison-aces/584508",
+    "https://www.edison.k12.nj.us/o/eps/page/cte-business",
+    "https://www.edison.k12.nj.us/o/eps/page/cte-computer-science"
+   ],
+   "people": [
+    {
+     "name": "Laurie Lord Maier",
+     "title": "District Science Supervisor",
+     "where": "district",
+     "source": "https://www.edison.k12.nj.us/article/3635656",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Patrick Kissane",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.edison.k12.nj.us/",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3416230",
+   "name": "Toms River Regional School District",
+   "status": "found",
+   "pages": [
+    "https://www.trschools.com/",
+    "https://www.trschools.com/Administration/",
+    "https://www.trschools.com/Administration/BOE",
+    "https://www.trschools.com/Administration/Budget",
+    "https://www.trschools.com/Administration/ChainofCommunication"
+   ],
+   "people": [
+    {
+     "name": "Rachel Cicala",
+     "title": "Director of K-5 Curriculum",
+     "where": "district",
+     "source": "https://www.trschools.com/Administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Adrienne Gold",
+     "title": "Director of Secondary Curriculum",
+     "where": "district",
+     "source": "https://www.trschools.com/Administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dana Weber",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.trschools.com/Administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "John Green",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.trschools.com/Administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3402640",
+   "name": "Camden City School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.camdencityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.camdencityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3412540",
+   "name": "Passaic City School District",
+   "status": "found",
+   "pages": [
+    "https://www.passaicschools.org/",
+    "https://www.passaicschools.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Cynthia Costa",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.passaicschools.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Totka",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.passaicschools.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Malinda Loflin",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.passaicschools.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa DeStefano",
+     "title": "Teacher Coordinator of Non-Public Schools",
+     "where": "district",
+     "source": "https://www.passaicschools.org/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3413140",
+   "name": "Plainfield Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.plainfieldnjk12.org/",
+    "https://www.plainfieldnjk12.org/athletics",
+    "https://www.plainfieldnjk12.org/auditors-management-report-on-admin",
+    "https://www.plainfieldnjk12.org/compensation-administration-and-pay",
+    "https://www.plainfieldnjk12.org/curriculum-and-instruction-academic"
+   ],
+   "people": [
+    {
+     "name": "Daniel Cone",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.plainfieldnjk12.org/athletics",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3417280",
+   "name": "Wayne Township Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.wayneschools.com/",
+    "https://www.wayneschools.com/page/curriculum-and-instruction",
+    "https://www.wayneschools.com/page/district-administrators",
+    "https://www.wayneschools.com/page/student-support-services",
+    "https://www.wayneschools.com/o/wayne-township-psd/page/staff-directory-links"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Montana",
+     "title": "Director of Student Support and Intervention Services",
+     "where": "district",
+     "source": "https://www.wayneschools.com/page/district-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Dana Sir",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.wayneschools.com/page/district-administrators",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3416800",
+   "name": "Vineland Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.vineland.org/",
+    "https://www.vineland.org/o/vps/page/departments"
+   ],
+   "people": [
+    {
+     "name": "Ismael Bermudez",
+     "title": "Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.vineland.org/",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3401260",
+   "name": "Bayonne School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bboed.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bboed.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3417610",
+   "name": "West Orange Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.woboe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.woboe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3402220",
+   "name": "Brick Township Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.brickschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.brickschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3410560",
+   "name": "Montclair Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.montclairps.org/",
+    "https://www.montclairps.org/bond_referendum/weekly_newsletter_project_updates/newletters_updates/montclair_pre-_k__administration_building",
+    "https://www.montclairps.org/departments",
+    "https://www.montclairps.org/departments/business_office"
+   ],
+   "people": [],
+   "note": "skip https://www.montclairps.org/departments/business_office/asbestos_notification: Error; "
+  },
+  {
+   "id": "3412270",
+   "name": "ORANGE BOARD OF EDUCATION School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.orange.k12.nj.us/",
+    "https://www.orange.k12.nj.us/42939_4",
+    "https://www.orange.k12.nj.us/43280_4",
+    "https://www.orange.k12.nj.us/creative-curriculum-units-of-study",
+    "https://www.orange.k12.nj.us/curriculum-guide"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3412930",
+   "name": "Perth Amboy Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.paps.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.paps.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  }
+ ]
+}

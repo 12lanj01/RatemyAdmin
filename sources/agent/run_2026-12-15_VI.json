@@ -1,0 +1,37 @@
+{
+ "state": "VI",
+ "districts": [
+  {
+   "id": "7800002",
+   "name": "Saint Croix School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.vide.vi/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.vide.vi Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "7800030",
+   "name": "Saint Thomas - Saint John School District",
+   "status": "found",
+   "pages": [
+    "https://www.vide.vi/",
+    "https://www.vide.vi/",
+    "https://www.vide.vi/about/vide-news/~board/vide-news/post/usvi-leadership-academy-newsletter",
+    "https://www.vide.vi/divisions/fiscal-and-administrative-services",
+    "https://www.vide.vi/divisions/fiscal-and-administrative-services/budget"
+   ],
+   "people": [
+    {
+     "name": "Dr. Shamika Williams",
+     "title": "State STEAM Director",
+     "where": "district",
+     "source": "https://www.vide.vi/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

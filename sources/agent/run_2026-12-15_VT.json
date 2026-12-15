@@ -1,0 +1,391 @@
+{
+ "state": "VT",
+ "districts": [
+  {
+   "id": "5000395",
+   "name": "Essex Westford Educational Community Unified Union SD #51",
+   "status": "found",
+   "pages": [
+    "https://www.ewsd.org/",
+    "https://www.ewsd.org/article/3648398",
+    "https://www.ewsd.org/page/special-education",
+    "https://www.ewsd.org/page/support-services",
+    "https://www.ewsd.org/page/effective-instruction"
+   ],
+   "people": [
+    {
+     "name": "Erin Maguire",
+     "title": "Executive Director for Secondary Ed",
+     "where": "district",
+     "source": "https://www.ewsd.org/page/support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Dylan McNamara",
+     "title": "Executive Director for Primary Ed",
+     "where": "district",
+     "source": "https://www.ewsd.org/page/support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Christine Sealey",
+     "title": "EWSD ELL/Multilingual Learner Program Coordinator",
+     "where": "district",
+     "source": "https://www.ewsd.org/page/effective-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5002820",
+   "name": "Burlington School District",
+   "status": "none_listed",
+   "pages": [
+    "https://accounts.google.com/v3/signin/identifier?opparams=%253Fsuppress_webview_warning%253Dtrue&dsh=S-369046374%3A1797302818237129&client_id=138513641593.apps.googleusercontent.com&o2v=1&prompt=select_account&redirect_uri=https%3A%2F%2Fapp.schoology.com%2Flogin%2Fexternal_accounts%2Freceive%2Fgoogle_apps&response_type=code&scope=openid+email&service=lso&state=c2NoZW1lPWh0dHBzJmhvc3Q9YnNkdnQuc2Nob29sb2d5LmNvbSZwYXRoPSUyRmxvZ2luJTJGZXh0ZXJuYWxfYWNjb3VudHMlMkZyZWNlaXZlJTJGZ29vZ2xlX2FwcHMmcXVlcnk9c2Nob29sX25pZCUzRDQ3ODE2MjQ4Mzgmc2Nob29sX25pZD00NzgxNjI0ODM4JnNfY3VzdG9tX2RvbWFpbj1odHRwcyUzQSUyRiUyRmJzZHZ0LnNjaG9vbG9neS5jb20mZGVzdGluYXRpb249bG9naW4lMkZleHRlcm5hbF9hY2NvdW50cyUyRnNlbmQlMkZnb29nbGVfYXBwcyUzRnNjaG9vbF9uaWQlM0Q0NzgxNjI0ODM4JnRzPTE3OTczMDI4MTgmdG9rZW49UUs3SlJBUUVMTVVJVTdONUJEODZGNTRCMUI2OEJBQ0VENzY1QkUxQjI4ODE3QkQ2Jmhhc2g9YWVlMWY0MGU3NTU1ZTJlMmNhNmY1MjkwMThiOTQ5ZGE%3D&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOLtWVcfRm1js5vmzyVXSipQKhLBOm8fsqVjO8yPorKTVk1QObv_G_ty0qtNEq-whBL-zAo-uLvScLIlgPSlNkdXGsAWxodVMCdN3nek1PXmErIm1P_Z1gZ42N_O8Fmb8EMFDNcTHaqYLYhX0PVAsowjae04jE857h6gEWFdeUytHHed79D3NSugcT2ovxmKm0IzN14Z1uNvrXQRoB8-AIHlFGDHGTwz3g1sZgnVh4M5rOwzmB0eDlgRcgkbzmSZSVsfXENHqPWlr6Vgn7QUNwhvnw15-kYqYpkm0MvHOZ-Z4W66gnS0zx-iBiNWEK-aA-LFxxPDW3HMJphRrQYpdQfPHdtk0IfyPKCYSOvIS3zjJfhEXxsydnUX143iOxkd9YCb2sMvFi2ooY2nV520PVjLZYIbK4QcJTMs_f6vqP52ifhcJo%26flowName%3DGeneralOAuthFlow%26as%3DS-369046374%253A1797302818237129%26client_id%3D138513641593.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fapp.schoology.com&rart=ANgoxcfh5P1jJ6Jc-HAfY0pPdllN-42jIWVJrV3BRpGFVE2bSAwHCrpfUiEDQKjIvhRhdEa5FP8fMKjJRfBOuZZnPOWveUiWcSCIo_9JgawcZjP9fOMXNdo"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5000431",
+   "name": "Windham Southeast Unified Union School District #96",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.wssu.k12.vt.us/\", waiting until \"domcontentload"
+  },
+  {
+   "id": "5000402",
+   "name": "Addison Central Unified Union School District #55",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.acsu.k12.vt.us/\", waiting until \"domcontentload"
+  },
+  {
+   "id": "5000443",
+   "name": "Mount Mansfield Unified Union School District #401",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mmuusd.org/",
+    "https://www.mmuusd.org/central_office",
+    "https://www.mmuusd.org/curriculum",
+    "https://www.mmuusd.org/curriculum/2025-2026VTCAPSCORES",
+    "https://www.mmuusd.org/curriculum/2025-2026vtcapscores"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5000403",
+   "name": "Harwood Unified Union School District #60",
+   "status": "found",
+   "pages": [
+    "https://huusd.org/",
+    "https://huusd.org/curriculum",
+    "https://huusd.org/student-support-services",
+    "https://huusd.org/contact",
+    "https://huusd.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Jon Berliner",
+     "title": "Director of Special Ed. and Student Svcs",
+     "where": "district",
+     "source": "https://huusd.org/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Mandy Couturier",
+     "title": "Director of MTSS",
+     "where": "district",
+     "source": "https://huusd.org/student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5000421",
+   "name": "Kingdom East Unified Union School District #64",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kingdomeast.org/",
+    "https://www.kingdomeast.org/curriculum",
+    "https://www.kingdomeast.org/student-services",
+    "https://www.kingdomeast.org/student-services-educators-resources",
+    "https://www.kingdomeast.org/student-services-parent-resources"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5000434",
+   "name": "Southwest Vermont Union Elementary School District #87",
+   "status": "thin_page",
+   "pages": [
+    "https://www.svsu.org/education/district/district.php?sectionid=1"
+   ],
+   "people": [],
+   "note": "title: '403 Forbidden'; text: '403 Forbidden'"
+  },
+  {
+   "id": "5000436",
+   "name": "Lake Region Union Elementary Middle School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ocsu.org/",
+    "https://www.ocsu.org/page/ocsu-curric-map"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5000439",
+   "name": "Washington Central Unified Union School District #92",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.wcsuonline.org/\nCall log:\nnavigating to \"http://www.wcsuonline.org/\""
+  },
+  {
+   "id": "5000450",
+   "name": "Mountain Views School District",
+   "status": "found",
+   "pages": [
+    "https://mtnviews.org/",
+    "https://mtnviews.org/about-us",
+    "https://mtnviews.org/curriculum-instruction-and-assessment"
+   ],
+   "people": [
+    {
+     "name": "Shayna Kalnitsky",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://mtnviews.org/about-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jennifer Settle",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://mtnviews.org/about-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5004590",
+   "name": "Hartford School District",
+   "status": "found",
+   "pages": [
+    "https://hsdvt.com/",
+    "https://hsdvt.com/213277_3",
+    "https://hsdvt.com/curriculum",
+    "https://hsdvt.com/roles-of-special-education-provider",
+    "https://hsdvt.com/student-support-services"
+   ],
+   "people": [
+    {
+     "name": "Sarah Hisman, M.Ed.",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://hsdvt.com/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5000393",
+   "name": "Mill River Unified Union School District #52",
+   "status": "none_listed",
+   "pages": [
+    "http://www.rssu.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5000396",
+   "name": "Champlain Valley Unified Union School District #56",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.cssu.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "5000399",
+   "name": "Maple Run Unified Union School District #57",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.fcsuvt.org/\nCall log:\nnavigating to \"http://www.fcsuvt.org/\", waitin"
+  },
+  {
+   "id": "5000400",
+   "name": "Orange Southwest Unified Union School District #59",
+   "status": "thin_page",
+   "pages": [
+    "https://www.orangesouthwest.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.orangesouthwest.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "5000411",
+   "name": "Quarry Valley Unified Union School District #70",
+   "status": "found",
+   "pages": [
+    "https://grcsu.org/",
+    "https://grcsu.org/curriculum/",
+    "https://grcsu.org/student-services/",
+    "https://grcsu.org/grcsu-staff/"
+   ],
+   "people": [
+    {
+     "name": "Tammy Rescott",
+     "title": "DIRECTOR OF STUDENT SERVICES",
+     "where": "district",
+     "source": "https://grcsu.org/student-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Katy Loomis",
+     "title": "COORDINATOR OF STUDENT SERVICES",
+     "where": "district",
+     "source": "https://grcsu.org/student-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Matt Jensen",
+     "title": "COORDINATOR OF STUDENT SERVICES",
+     "where": "district",
+     "source": "https://grcsu.org/student-services/",
+     "confidence": "medium",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Tammy Rescott",
+     "title": "Interim Director of Student Services",
+     "where": "district",
+     "source": "https://grcsu.org/grcsu-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Katy Loomis",
+     "title": "Coordinator for Student Services",
+     "where": "district",
+     "source": "https://grcsu.org/grcsu-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tyler Weideman",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://grcsu.org/grcsu-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5000417",
+   "name": "Taconic and Green Regional School District #63",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brsu.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5000425",
+   "name": "Mt. Abraham Unified School District #61",
+   "status": "found",
+   "pages": [
+    "https://www.mausd.org/",
+    "https://www.mausd.org/apps/pages/index.jsp?uREC_ID=1793889&type=d",
+    "https://www.mausd.org/apps/pages/index.jsp?uREC_ID=1794148&type=d&pREC_ID=1965921",
+    "https://www.mausd.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Beth McGeorge",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Juli Reiderer",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/pages/index.jsp?uREC_ID=1793889&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Sheena Ronark",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenna Bisset",
+     "title": "Social Emotional Learning and Equity Coordinator",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Bruhl",
+     "title": "Early Intervention & Prevention Coordinator",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Carolyn Brown",
+     "title": "Transition Coordinator: BEE, BES, LCS, MCS, RES",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "John Amory",
+     "title": "ELP (Expanded Learning Program) Co-Director",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Amanda Chesley Park",
+     "title": "ELP (Expanded Learning Program) Co-Director",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5000440",
+   "name": "Slate Valley Unified Union School District #62",
+   "status": "thin_page",
+   "pages": [
+    "http://www.slatevalleyunified.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.slatevalleyunified.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  }
+ ]
+}

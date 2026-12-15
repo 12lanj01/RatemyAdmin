@@ -1,0 +1,433 @@
+{
+ "state": "UT",
+ "districts": [
+  {
+   "id": "4900210",
+   "name": "Davis District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.davis.k12.ut.us/",
+    "https://www.davis.k12.ut.us/article/3639314",
+    "https://www.davis.k12.ut.us/events?id=65809729"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900030",
+   "name": "Alpine District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.alpineschools.org/",
+    "https://www.alpineschools.org/events?id=68451914",
+    "https://www.alpineschools.org/events?id=68451915"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900360",
+   "name": "Granite District",
+   "status": "found",
+   "pages": [
+    "https://www.graniteschools.org/",
+    "https://www.graniteschools.org/curriculuminstruction/",
+    "https://www.graniteschools.org/curriculuminstruction/athletics/",
+    "https://www.graniteschools.org/curriculuminstruction/dual-immersion/",
+    "https://www.graniteschools.org/curriculuminstruction/gifted-talented/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Noelle Converse, Ph.D.",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.graniteschools.org/curriculuminstruction/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kyle Anderson",
+     "title": "Dual Immersion Associate Director",
+     "where": "district",
+     "source": "https://www.graniteschools.org/curriculuminstruction/dual-immersion/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900420",
+   "name": "Jordan District",
+   "status": "none_listed",
+   "pages": [
+    "https://jordandistrict.org/",
+    "https://jordandistrict.org/departments/",
+    "https://jordandistrict.org/departments/programs/",
+    "https://jordandistrict.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4901140",
+   "name": "Washington District",
+   "status": "found",
+   "pages": [
+    "https://www.washk12.org/",
+    "https://www.washk12.org/business",
+    "https://www.washk12.org/district/administration-directories/",
+    "https://www.washk12.org/professional-learning",
+    "https://www.washk12.org/special-education"
+   ],
+   "people": [
+    {
+     "name": "Brian Stevenson",
+     "title": "ASSESSMENT, RESEARCH & PROFESSIONAL DEVELOPMENT DIRECTOR",
+     "where": "district",
+     "source": "https://www.washk12.org/district/administration-directories/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jon Butler",
+     "title": "CAREER & TECHNICAL EDUCATION (CTE) DIRECTOR",
+     "where": "district",
+     "source": "https://www.washk12.org/district/administration-directories/",
+     "confidence": "high"
+    },
+    {
+     "name": "Robert Schmidt",
+     "title": "FINE ARTS COORDINATOR",
+     "where": "district",
+     "source": "https://www.washk12.org/district/administration-directories/",
+     "confidence": "high"
+    },
+    {
+     "name": "Wade Jensen",
+     "title": "EXECUTIVE DIRECTOR OF MIDDLE SCHOOLS",
+     "where": "district",
+     "source": "https://www.washk12.org/district/administration-directories/",
+     "confidence": "high"
+    },
+    {
+     "name": "Steve Gregoire",
+     "title": "EXECUTIVE DIRECTOR OF ELEMENTARY EDUCATION",
+     "where": "district",
+     "source": "https://www.washk12.org/district/administration-directories/",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Harrah",
+     "title": "EXECUTIVE DIRECTOR OF ELEMENTARY EDUCATION",
+     "where": "district",
+     "source": "https://www.washk12.org/district/administration-directories/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rusty Taylor",
+     "title": "EXECUTIVE DIRECTOR OF HIGH SCHOOLS",
+     "where": "district",
+     "source": "https://www.washk12.org/district/administration-directories/",
+     "confidence": "high"
+    },
+    {
+     "name": "Hollee Cullen",
+     "title": "SPECIAL EDUCATION DIRECTOR",
+     "where": "district",
+     "source": "https://www.washk12.org/district/administration-directories/",
+     "confidence": "high"
+    },
+    {
+     "name": "Brad Christensen",
+     "title": "STUDENT SERVICES DIRECTOR",
+     "where": "district",
+     "source": "https://www.washk12.org/district/administration-directories/",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Stevenson",
+     "title": "DEPARTMENT DIRECTOR",
+     "where": "district",
+     "source": "https://www.washk12.org/professional-learning",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4901200",
+   "name": "Weber District",
+   "status": "found",
+   "pages": [
+    "https://www.wsd.net/",
+    "https://wsd.net/o/cuwsd/page/curriculum-instruction-department",
+    "https://www.wsd.net/article/3642748"
+   ],
+   "people": [
+    {
+     "name": "Alicia Mitchell",
+     "title": "Curriculum & Instruction Director",
+     "where": "district",
+     "source": "https://wsd.net/o/cuwsd/page/curriculum-instruction-department",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900142",
+   "name": "Canyons District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.canyonsdistrict.org/",
+    "https://www.canyonsdistrict.org/annual-adoption-process/",
+    "https://www.canyonsdistrict.org/depts/",
+    "https://www.canyonsdistrict.org/depts/isd/curriculum-adoption-process/",
+    "https://www.canyonsdistrict.org/leadership/board/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900630",
+   "name": "Nebo District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nebo.edu/",
+    "https://www.nebo.edu/page/curriculum",
+    "https://www.nebo.edu/page/special-education",
+    "https://www.nebo.edu/page/student-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900870",
+   "name": "Salt Lake District",
+   "status": "found",
+   "pages": [
+    "https://www.slcschools.org/",
+    "https://www.slcschools.org/314101_2",
+    "https://www.slcschools.org/314117_2",
+    "https://www.slcschools.org/314119_2",
+    "https://www.slcschools.org/314255_2"
+   ],
+   "people": [
+    {
+     "name": "Erin Anderson",
+     "title": "Director-Special Education and 504",
+     "where": "district",
+     "source": "https://www.slcschools.org/314255_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Lora Lenehan",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.slcschools.org/314255_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900120",
+   "name": "Cache District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ccsdut.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ccsdut.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "4901050",
+   "name": "Tooele District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tooeleschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tooeleschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "4900090",
+   "name": "Box Elder District",
+   "status": "found",
+   "pages": [
+    "https://www.besd.net/",
+    "https://www.besd.net/page/administrator-job",
+    "https://www.besd.net/page/besd-approved-book-list-aug-2023",
+    "https://www.besd.net/page/business-department",
+    "https://www.besd.net/page/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Ben Wiley",
+     "title": "Director of CTE",
+     "where": "district",
+     "source": "https://www.besd.net/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "AshLee Nelson",
+     "title": "Director of Instructional Support",
+     "where": "district",
+     "source": "https://www.besd.net/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeff Morris",
+     "title": "Director of Assessment, Migrant, and ELL",
+     "where": "district",
+     "source": "https://www.besd.net/page/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900810",
+   "name": "Provo District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.provo.edu/"
+   ],
+   "people": [],
+   "note": "title: ''; text: ''"
+  },
+  {
+   "id": "4900390",
+   "name": "Iron District",
+   "status": "found",
+   "pages": [
+    "https://www.irondistrict.org/",
+    "https://www.irondistrict.org/page/district-cabinet-and-leadership",
+    "https://www.irondistrict.org/page/elementary-curriculum",
+    "https://www.irondistrict.org/page/secondary-curriculum",
+    "https://www.irondistrict.org/page/special-programs"
+   ],
+   "people": [
+    {
+     "name": "Tim Marriott",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.irondistrict.org/page/district-cabinet-and-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Nathan Jenkins",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.irondistrict.org/page/district-cabinet-and-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Taylor Thomas",
+     "title": "Director of Behavior Programs",
+     "where": "district",
+     "source": "https://www.irondistrict.org/page/district-cabinet-and-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Bailey",
+     "title": "Director of Instruction, Curriculum & Assessment",
+     "where": "district",
+     "source": "https://www.irondistrict.org/page/district-cabinet-and-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Roy Mathews",
+     "title": "Executive Director of Secondary Education",
+     "where": "district",
+     "source": "https://www.irondistrict.org/page/district-cabinet-and-leadership",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Steven Burton",
+     "title": "Executive Director of Elem. Education",
+     "where": "district",
+     "source": "https://www.irondistrict.org/page/district-cabinet-and-leadership",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900720",
+   "name": "Ogden City District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ogdensd.org/",
+    "https://www.ogdensd.org/o/ocsd/page/contact-information-location"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900240",
+   "name": "Duchesne District",
+   "status": "thin_page",
+   "pages": [
+    "https://forsale.godaddy.com/forsale/www.dscd.org?utm_source=TDFS_BINNS2&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns2_base&traffic_type=TDFS_BINNS2&traffic_id=binns2&"
+   ],
+   "people": [],
+   "note": "title: 'Access Denied'; text: 'Access Denied You don\\'t have permission to access \"http://forsale.godaddy.com/forsale/www.dscd.org?\" on this server. Reference #18.9d51c317.1797313864.ab3d51f h'"
+  },
+  {
+   "id": "4900930",
+   "name": "Sevier District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.seviersd.org/"
+   ],
+   "people": [],
+   "note": "title: 'The URL you requested has been blocked'; text: 'FortiGuard Intrusion Prevention - Access Blocked Web Page Blocked The page you have requested has been blocked because the URL is banned. URL http://www.seviers'"
+  },
+  {
+   "id": "4901080",
+   "name": "Uintah District",
+   "status": "found",
+   "pages": [
+    "https://www.uintah.net/",
+    "https://www.uintah.net/documents/departments/business-department/budgets/717709"
+   ],
+   "people": [
+    {
+     "name": "Ryan Maughan",
+     "title": "Special Programs Director",
+     "where": "district",
+     "source": "https://www.uintah.net/",
+     "confidence": "high",
+     "checked": "2026-12-15",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900600",
+   "name": "Murray District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.murrayschools.org/",
+    "https://www.murrayschools.org/75139",
+    "https://www.murrayschools.org/district-office"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900900",
+   "name": "San Juan District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sjsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}
