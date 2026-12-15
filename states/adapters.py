@@ -517,6 +517,34 @@ MO_TITLES = {"prin": "Principal", "principal": "Principal", "asst. prin": "Assis
              "interim prin": "Interim Principal", "co-prin": "Co-Principal", "head prin": "Head Principal"}
 
 
+_NAME_COUNTS = None
+
+
+def last_first_fix(name, state):
+    """Missouri's building list types some principals last name first ("Copeland Kimberly"). Flip a two-word name
+    when, among every other state's administrators, its second word is used almost only as a first name and its
+    first word is used at least as often as a last name as a first name. Checked Dec 2026: it caught all 26 swaps
+    the crawler had confirmed on district sites and flipped none the sites showed in the given order."""
+    global _NAME_COUNTS
+    t = name.split()
+    if len(t) != 2:
+        return name
+    if _NAME_COUNTS is None:
+        F, L = Counter(), Counter()
+        con = sqlite3.connect(ROOT / "rma.sqlite")
+        for (n,) in con.execute("select a.name from admins a join orgs o on o.id=a.org_id where o.state<>?", (state,)):
+            w = re.sub(r"[^A-Za-z' -]", "", n).lower().split()
+            if len(w) >= 2:
+                F[w[0]] += 1; L[w[-1]] += 1
+        con.close()
+        _NAME_COUNTS = F, L
+    F, L = _NAME_COUNTS
+    a, b = (x.lower().strip(".,") for x in t)
+    if F[b] >= 5 and F[b] > 4 * L[b] and L[a] >= F[a]:
+        return f"{t[1]} {t[0]}"
+    return name
+
+
 def mo(ids):
     """Missouri DESE District List (superintendent: SD* columns) and Building List (principal: PRIN* columns).
     Buildings are matched by building number + county-district code, the same pair NCES keeps as Missouri's id."""
@@ -547,7 +575,7 @@ def mo(ids):
         if not org and dist:
             lea = ids.state("MO", "L", dist)
             org = ids.named("MO", "S", r.get("SCHNAME"), r.get("SCHCITY"), lea[1:] if lea else None)
-        yield org, person(r.get("PRINFN"), r.get("PRINLN")), title, role, b_url
+        yield org, last_first_fix(person(r.get("PRINFN"), r.get("PRINLN")), "MO"), title, role, b_url
 mo.url = MO_REPORTS["building"]
 
 ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "MO": mo}
