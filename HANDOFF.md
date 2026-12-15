@@ -150,12 +150,15 @@ The new prototype (Dec 13, 2026) otherwise started empty. The old work-account p
 - AI supervisors: `agent_verify.py` runs after every AI pass, and on its own with the `verify_only` input. It re-opens the page for each unsure ("medium") person and loads them if the name is followed by every distinctive word of the title before the next person starts. Anyone else stays in out/agent_review.csv.
 
 ## Rater anonymity (Dec 15, 2026)
-- **New ratings use "v" ids.** A rating is filed under `'v' + sha256(<secret kept only in the rater's browser, localStorage rma-rs> | <ratings doc id>)`. No one, the owner included, can link it to a Firebase account.
-  - To change or withdraw a v entry, the page sends `p`, the preimage of the entry's commitment `c` (sha256(p) must equal the stored c), plus a new `c` and nonce `n`. The top-level field `w` names the entry being written.
-  - Withdrawing leaves a tombstone (`del: true`). Only the owner can remove entries outright.
-  - Rules are in hosting/firestore.rules; tests are in hosting/test/rules.test.mjs, run by `.github/workflows/rules-test.yml`.
-- **Old "r" ids still work.** A rater's "r" entry moves to a "v" id the next time they save.
-- **Rules must be deployed by hand.** Until the new rules are live (manual `npm run deploy` from the laptop), the page falls back to "r" ids for that visit.
-- **Held comments** go to `pending/<random id>`. The id is remembered only in the browser (localStorage rma-pend), not under the visitor's id. The console and the moderator read both `pending` and the older `held/<uid>/items`.
-- **Policies:** the privacy policy was rewritten to match, and there's a new `#legal` page (legal requests and transparency). The Terms say content is published as written or not at all, and the moderator instructions now say "never rewrite".
-- **Still for the owner:** confirm that request logging and Data Access audit logs are off in Google Cloud (see the privacy policy's "we don't keep records of visitors' IP addresses").
+Goal (lawyer, Dec 14): the site holds nothing that identifies a rater, even under a court order. Plan and limits: https://claude.ai/artifact/94z9mXMJdfuyGsrwaobTdo
+- **Ratings use "v" ids only.** An entry is filed under `'v' + sha256(<secret kept only in the rater's browser, localStorage rma-rs> | <ratings doc id>)`. The old sign-in-based "r" ids and `held/<uid>` are retired: the rules refuse them (the owner can still read and clear old ones).
+  - To change or withdraw an entry the page sends `p`, the preimage of the entry's commitment `c` (sha256(p) must equal the stored c), plus a new `c` and nonce `n`. The top-level field `w` names the entry being written. Withdrawing leaves a tombstone (`del: true`). Only the owner removes entries outright.
+  - "Has left" marks use a separate id (`sha256(secret|gone|key)`), because they're sent together with a signed-in correction.
+- **Raters never sign in.** hosting/src/adapter.js no longer signs every visitor in. Ratings, reports and held comments (`ratings/*`, `pending/*`) go through a second Firebase app ("rater") that has no Auth at all, so those requests carry no account even for a signed-in visitor. Only the owner uses the signed-in connection for them. An anonymous id is made only when someone sends a message, a correction or a claim (`userApi.ensure()`, page `needUid()`).
+- **Dates are months.** Entries and held comments store `at: "2026-12"`; the rules refuse a day. The public card shows relationship, school year and "posted December 2026". The "how long have you known them" question is gone and the rules refuse `len`. The console's Numbers show months, and the moderator picks ratings docs by their last-write time (`version`) instead of `at`.
+- **No third parties.** hosting/build.mjs swaps Google Fonts and jsDelivr for local copies in `public/vendor/` (from npm: @fontsource/*, d3, topojson-client). site/index.html keeps the CDN links for the Claude prototype.
+- **Forget me.** The rating form has "Forget this rating on this device after I post it", and the privacy page has a "Forget me on this device" button. Both delete `rma-rs`, `rma-pend` and `rma-rel`.
+- **Policies:** privacy policy has "What we can't control" (school networks/devices, Google's own systems, the words, messages sent to us); the Legal requests page links to it.
+- Rules are in hosting/firestore.rules; tests in hosting/test/rules.test.mjs (`npm test`, also `.github/workflows/rules-test.yml`).
+- **Rules must be deployed by hand** (`npm run deploy` from the laptop). Until they are, ratings on the test site fail to save, because the old live rules require a sign-in and day dates.
+- **Still for the owner:** in Google Cloud, confirm Data Access audit logs are off for Cloud Firestore and Identity Toolkit, Firebase Hosting's Cloud Logging integration is off, Google Analytics isn't linked, and Auth stays on plain Firebase Auth (not Identity Platform).

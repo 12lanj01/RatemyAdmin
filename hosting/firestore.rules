@@ -9,35 +9,26 @@ service cloud.firestore {
     function small(maxKeys) { return request.resource.data.keys().size() <= maxKeys; }
     function str(f, n) { return !(f in request.resource.data) || (request.resource.data[f] is string && request.resource.data[f].size() <= n); }
 
-    // ---- ratings: one document per administrator; each visitor writes only their own entry r.<id>.
-    // New entries (v2): <id> = 'v' + sha256(<a secret that lives only in the rater's browser> | <doc id>). The site
-    // never sees the secret, so neither we nor anyone who obtains our data can tell which account wrote which rating.
-    // To change or withdraw a v2 entry the writer shows the preimage p of the entry's commitment c (sha256(p) == c)
+    // ---- ratings: one document per administrator; each rater writes only their own entry r.<id>.
+    // <id> = 'v' + sha256(<a secret that lives only in the rater's browser> | <doc id>). The site never sees the secret,
+    // and raters don't sign in (the page writes ratings through a connection that carries no account), so neither we
+    // nor anyone who obtains our data can tell who wrote which rating.
+    // To change or withdraw an entry the writer shows the preimage p of the entry's commitment c (sha256(p) == c)
     // and leaves a new commitment, so a revealed p can't be used again. The writer names its entry in the top-level 'w'.
-    // Old entries (v1): <id> = 'r' + sha256(<sign-in id> | <doc id>), still editable and removable by their writer.
-    function myRid(key) { return 'r' + hashing.sha256(request.auth.uid + '|' + key).toHexString().lower(); }
-    function onlyMine(f, key) {
-      return request.resource.data.get(f, {}).diff(resource == null ? {} : resource.data.get(f, {})).affectedKeys().hasOnly([myRid(key)]);
-    }
-    function entryOk(key) {
-      let n = request.resource.data.get('r', {}).get(myRid(key), null);
-      let o = resource == null ? {} : resource.data.get('r', {}).get(myRid(key), {});
-      return n == null || (n is map
-        && n.diff(o == null ? {} : o).affectedKeys().hasOnly(['o', 'd', 'rel', 'len', 'tx', 'pend', 'yr', 'at'])
-        && n.o is int && n.o >= 1 && n.o <= 5
-        && n.get('tx', '') is string && n.get('tx', '').size() <= 500);
-    }
+    // Dates are kept to the month ('2026-12'), never the day or time.
     function w() { return request.resource.data.get('w', ''); }
     function isV(k) { return k is string && k.matches('v[0-9a-f]{64}'); }
     function changed(f) { return request.resource.data.get(f, {}).diff(resource == null ? {} : resource.data.get(f, {})).affectedKeys(); }
     function vOnly(f) { return isV(w()) && changed(f).hasOnly([w()]); }
+    function month(x) { return x is string && x.matches('[0-9]{4}-[0-9]{2}'); }
     function vEntryOk() {
       let n = request.resource.data.get('r', {}).get(w(), null);
       let o = resource == null ? null : resource.data.get('r', {}).get(w(), null);
       return n is map
-        && n.diff(o == null ? {} : o).affectedKeys().hasOnly(['o', 'd', 'rel', 'len', 'tx', 'pend', 'yr', 'at', 'c', 'n', 'p', 'del'])
+        && n.diff(o == null ? {} : o).affectedKeys().hasOnly(['o', 'd', 'rel', 'tx', 'pend', 'yr', 'at', 'c', 'n', 'p', 'del'])
         && n.o is int && n.o >= 1 && n.o <= 5
         && n.get('tx', '') is string && n.get('tx', '').size() <= 500
+        && month(n.get('at', ''))
         && n.get('c', '') is string && n.get('c', '').size() == 64
         && n.get('n', '') is string && n.get('n', '').size() <= 40
         && (o == null
@@ -46,27 +37,25 @@ service cloud.firestore {
                && hashing.sha256(n.get('p', '')).toHexString().lower() == o.get('c', '-')
                && n.get('c', '') != o.get('c', '')));
     }
-    function rOk(key) {
-      return (onlyMine('r', key) && entryOk(key)) || (vOnly('r') && vEntryOk());
-    }
-    function rpOk(key) {   // reports are stored per reporter: rp.<reporter>.<comment>; a v2 reporter can only add
+    function rOk() { return changed('r').size() == 0 || (vOnly('r') && vEntryOk()); }
+    function rpOk() {   // reports are stored per reporter: rp.<reporter>.<comment>; a reporter can only add
       let o = resource == null ? {} : resource.data.get('rp', {}).get(w(), {});
       let n = request.resource.data.get('rp', {}).get(w(), {});
-      return onlyMine('rp', key) || (vOnly('rp') && n is map && n.size() <= 100
+      return changed('rp').size() == 0 || (vOnly('rp') && n is map && n.size() <= 100
         && n.diff(o).removedKeys().size() == 0 && n.diff(o).changedKeys().size() == 0);
     }
-    function goneOk(key) {
-      return onlyMine('gone', key) || (vOnly('gone') && (resource == null || !(w() in resource.data.get('gone', {}))));
+    function goneOk() {
+      return changed('gone').size() == 0 || (vOnly('gone') && (resource == null || !(w() in resource.data.get('gone', {}))));
     }
     function metaOk() { return str('dk', 200) && str('name', 200) && str('title', 200) && str('where', 300) && str('st', 4) && str('w', 65); }
     match /ratings/{key} {
       allow read: if true;
-      allow create: if isOwner() || (signedIn() && metaOk()
+      allow create: if isOwner() || (metaOk()
         && request.resource.data.keys().hasOnly(['dk', 'name', 'title', 'st', 'where', 'r', 'gone', 'w'])
-        && rOk(key) && goneOk(key));
-      allow update: if isOwner() || (signedIn() && metaOk()
+        && rOk() && goneOk() && (changed('r').size() + changed('gone').size()) > 0);
+      allow update: if isOwner() || (metaOk()
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['r', 'rp', 'gone', 'name', 'title', 'where', 'st', 'w'])
-        && rOk(key) && rpOk(key) && goneOk(key));
+        && rOk() && rpOk() && goneOk());
       allow delete: if isOwner();
     }
 
@@ -76,17 +65,19 @@ service cloud.firestore {
     match /pending/{id} {
       allow get: if true;
       allow list, update, delete: if isOwner();
-      allow create: if isOwner() || (signedIn() && id.size() >= 20 && small(12)
+      allow create: if isOwner() || (id.size() >= 20 && small(12)
         && request.resource.data.keys().hasOnly(['key', 'rid', 'tx', 'why', 'name', 'where', 'st', 'o', 'status', 'at'])
         && request.resource.data.status == 'pending' && str('tx', 600) && str('key', 300) && str('rid', 70)
-        && str('name', 200) && str('where', 300) && str('st', 4) && str('at', 10));
+        && str('name', 200) && str('where', 300) && str('st', 4) && month(request.resource.data.get('at', '')));
     }
 
-    // ---- things a visitor sends to the owner: only they and the owner can see them
+    // ---- old held comments filed under a sign-in id: retired; only the owner can read or clear what's left
     match /held/{uid} {
-      allow read, write: if isOwner() || (isSelf(uid) && request.method != 'delete' && small(3));
-      match /items/{id} { allow read: if isOwner() || isSelf(uid); allow write: if isOwner() || (isSelf(uid) && small(20) && str('tx', 600)); }
+      allow read, write: if isOwner();
+      match /items/{id} { allow read, write: if isOwner(); }
     }
+
+    // ---- things a visitor sends to the owner (they sign in for these only): only they and the owner can see them
     match /suggestions/{uid} {
       allow read, write: if isOwner() || (isSelf(uid) && small(3));
       match /items/{id} { allow read: if isOwner() || isSelf(uid); allow write: if isOwner() || (isSelf(uid) && small(30) && str('note', 600) && str('name', 200)); }

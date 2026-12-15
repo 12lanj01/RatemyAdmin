@@ -28,6 +28,30 @@ const tag = '<script src="/fb/fb.js"></script>\n';
 const at = html.indexOf("<script");
 if (at < 0) throw new Error("no <script> in index.html");
 html = html.slice(0, at) + tag + html.slice(at);
+// Serve fonts and map code from our own host, so no outside company (Google Fonts, jsDelivr) sees visitors.
+// site/index.html keeps the CDN links for the Claude prototype; this build swaps them for local copies.
+const vend = path.join(pub, "vendor");
+fs.mkdirSync(path.join(vend, "fonts"), { recursive: true });
+const nm = path.join(here, "node_modules");
+fs.copyFileSync(path.join(nm, "d3", "dist", "d3.min.js"), path.join(vend, "d3.min.js"));
+fs.copyFileSync(path.join(nm, "topojson-client", "dist", "topojson-client.min.js"), path.join(vend, "topojson-client.min.js"));
+let fontCss = "";
+for (const [pkg, weights] of [["inter-tight", [600, 800]], ["inter", [400, 500, 600]], ["outfit", [500, 800]]]) {
+  for (const w of weights) {
+    const css = fs.readFileSync(path.join(nm, "@fontsource", pkg, `latin-${w}.css`), "utf8");
+    for (const m of css.matchAll(/url\(\.\/files\/([^)]+)\)/g)) fs.copyFileSync(path.join(nm, "@fontsource", pkg, "files", m[1]), path.join(vend, "fonts", m[1]));
+    fontCss += css.replaceAll("url(./files/", "url(/vendor/fonts/") + "\n";
+  }
+}
+fs.writeFileSync(path.join(vend, "fonts.css"), fontCss);
+const swaps = [
+  [/<link rel="preconnect" href="https:\/\/fonts\.googleapis\.com">\n?/, ""],
+  [/<link href="https:\/\/fonts\.googleapis\.com\/css2[^"]*" rel="stylesheet">/, '<link href="/vendor/fonts.css" rel="stylesheet">'],
+  [/https:\/\/cdn\.jsdelivr\.net\/npm\/d3@[^"]+\/d3\.min\.js/, "/vendor/d3.min.js"],
+  [/https:\/\/cdn\.jsdelivr\.net\/npm\/topojson-client@[^"]+\/topojson-client\.min\.js/, "/vendor/topojson-client.min.js"],
+];
+for (const [re, to] of swaps) { if (!re.test(html)) throw new Error("index.html no longer has " + re); html = html.replace(re, to); }
+if (/fonts\.googleapis|fonts\.gstatic|cdn\.jsdelivr/.test(html)) throw new Error("index.html still loads something from another company");
 html = html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex, nofollow">');   // test address: keep it out of search engines
 fs.writeFileSync(idx, html);
 fs.writeFileSync(path.join(pub, "robots.txt"), "User-agent: *\nDisallow: /\n");
