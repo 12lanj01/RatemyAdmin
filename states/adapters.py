@@ -573,6 +573,65 @@ def mt(ids):
             yield ids.state("MT", "L", le), name, "Superintendent", "superintendent", MT_SYSTEMS
 mt.url = MT_SCHOOLS
 
+ME_STAFF = "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+ME_SUPTS = "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/ContactSearchByType"
+# NEO position id -> (role, title or None to keep NEO's own)
+ME_POSITIONS = {"7": ("central_office", "Assistant Superintendent"),
+                "16": ("central_office", "Business Manager"), "68": ("principal", None), "89": ("principal", None),
+                "4": ("assistant_principal", None), "31": ("supervisor", None), "6": ("supervisor", None),
+                "81": ("supervisor", None)}
+
+
+def me(ids):
+    """Maine DOE NEO Contact Search, 'Non Teaching Position' for every SAU, exported (an HTML table sent as .xls).
+    No ids in the file: schools are matched by name and town, districts by SAU name."""
+    from bs4 import BeautifulSoup
+    import urllib.parse
+    with httpx.Client(headers={"User-Agent": UA}, follow_redirects=True, timeout=300) as c:
+        soup = BeautifulSoup(c.get(ME_STAFF).text, "html.parser")
+        data = [(i["name"], i.get("value", "")) for i in soup.select("form input[type=hidden][name]")]
+        data += [("SelectedSAU", "")] + [("PostedPositions", k) for k in ME_POSITIONS]
+        data += [("action:NonTeachingPositionTypeExport", "Export to Excel")]
+        r = c.post(ME_STAFF, content=urllib.parse.urlencode(data),
+                   headers={"Content-Type": "application/x-www-form-urlencoded"})
+        r.raise_for_status()
+    rows = [[td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
+            for tr in BeautifulSoup(r.text, "html.parser").find_all("tr")]
+    head, rows = rows[0], [dict(zip(rows[0], x)) for x in rows[1:]]
+    print(f"  ME: {len(rows)} staff rows")
+    titles = {"Asst Superintendent of Schools": "7",
+              "Business Administrator/Manager": "16", "Principal": "68", "Teaching Principal": "89",
+              "Assistant Principal": "4", "Special Education Director": "31", "Special Education Asst Director": "6",
+              "Supervisor of Instruction": "81"}
+    for r in rows:
+        pos = titles.get(r.get("Position") or "")
+        if not pos:
+            continue
+        role, title = ME_POSITIONS[pos]
+        title = title or r["Position"].replace("Special Education Asst Director", "Assistant Director of Special Education")
+        name = person(r.get("First Name"), r.get("Last Name"))
+        if role in ("principal", "assistant_principal"):
+            org = ids.named("ME", "S", r.get("School"), r.get("Town"))
+        else:
+            org = ids.named("ME", "L", r.get("SAU Name"), r.get("Town"))
+        yield org, name, title, role
+    # Superintendents: the SAU primary contact (one per SAU, listed once for each member town), not the staff
+    # position, which also tags office staff of some SAUs as superintendent.
+    with httpx.Client(headers={"User-Agent": UA}, follow_redirects=True, timeout=300) as c:
+        soup = BeautifulSoup(c.get(ME_SUPTS).text, "html.parser")
+        data = [(i["name"], i.get("value", "")) for i in soup.select("form input[type=hidden][name]")]
+        data += [("ContactTypeId", "320"), ("action:ContactTypeExport", "Export to Excel")]
+        r = c.post(ME_SUPTS, content=urllib.parse.urlencode(data),
+                   headers={"Content-Type": "application/x-www-form-urlencoded"})
+        r.raise_for_status()
+    rows = [[td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
+            for tr in BeautifulSoup(r.text, "html.parser").find_all("tr")]
+    print(f"  ME: {len(rows) - 1} superintendent contacts")
+    for x in (dict(zip(rows[0], x)) for x in rows[1:]):
+        yield ids.named("ME", "L", x.get("SAU Name"), x.get("Town")), person(x.get("First Name"), x.get("Last Name")), \
+            "Superintendent", "superintendent", ME_SUPTS
+me.url = ME_STAFF
+
 MO_REPORTS = {"district": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=ee8cf509-bf32-455e-b49e-c366a23b37db",
               "building": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=9cebc711-eb02-48bd-ae0e-47f11d8ef9f4"}
 
@@ -697,7 +756,7 @@ def mo(ids):
         yield org, last_first_fix(person(r.get("PRINFN"), r.get("PRINLN")), "MO"), title, role, b_url
 mo.url = MO_REPORTS["building"]
 
-ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "WI-staff": wi_staff, "MO": mo, "MT": mt}
+ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "WI-staff": wi_staff, "MO": mo, "MT": mt, "ME": me}
 
 
 # ---------- load ----------
