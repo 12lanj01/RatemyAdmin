@@ -172,3 +172,12 @@ NJ DOE's Certificated / Non-Certificated Staff file for 2025-26 (October 2025 sn
 - audit.py keeps these rows from going `stale` until July 1, 2027 (`STALE_UNTIL`); after that they need a crawler or spot-check confirmation, or the 2026-27 file.
 - Profiles say "Listed from the New Jersey education department's staff records for 2025-26 · last checked Oct 2025" (src 5).
 - Bergen County Technical Schools (3401470): automatic rules only; the owner is recused from listings there.
+
+## Free state lists: new loaders (Dec 16, 2026)
+Ranking of all states (free file vs records request) is in the project files: `data-review/state-records-ranking.md`; request drafts in `data-review/records-requests/`.
+- **WI-staff** (`wi_staff`): DPI Public Staff Reports, All Staff Report, one export per administrator position (Playwright). Salary columns are never read or saved. Adds APs, directors, central office; principals/superintendents only where no other source has one; skips a person whose last name another source already lists for the same org and role. Dry run +1,708.
+- **MT** (`mt`): OPI Central Directory, Principal Database + Central Office Staff by System ("Create Excel Spreadsheet" postback). A system's superintendent is listed on each of its districts. Supervising teachers skipped. Principals 73 → 736 schools, supts 70 → 385.
+- **ME** (`me`): NEO Contact Search, Non Teaching Position export (principal, teaching principal, AP, asst supt, business manager, SpEd director/asst, supervisor of instruction) + SAU primary contact "Superintendent of Schools" (the staff position also tags office staff, so it isn't used). Matched by name and town. Principals 111 → 519, supts 58 → 273.
+- **MA** (`ma`): DESE Profiles People Search by function, matched by DESE org code. Principals 251 → 1,787, supts 120 → 329, other admins 1,688 → 3,825. (The diradmin list is directory data managers, not leaders: don't use it.)
+- **UT** (`ut`): JSON feed behind the USBE Schools Directory (`cactus.schools.utah.gov/api/legacy/schools`). Principals 194 → 1,038.
+- Still to do: OR (monthly Combined Directory PDF, two-column layout), CT (EdSight Find Contacts is a SAS VA report on edsight-v.ct.gov), WV (directory moved to wveis.k12.wv.us/school-directory), NH (my.doe.nh.gov/profiles blocks non-browser requests), AK, DC, AL (yearly PDF), supt fixes for NE, NV, VT, KY, VA, LA, NC.

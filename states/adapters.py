@@ -454,6 +454,235 @@ def wi(ids):
                 yield org, name, title, role
 wi.url = WI_CONTACTS
 
+WI_STAFF = "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+# DPI position code -> (title, role). Coordinators (09, 64, 92, 93) are left out, as in NJ.
+WI_POSITIONS = {
+    "05": ("Superintendent", "superintendent"),          # WI calls it "District Administrator"
+    "06": ("Assistant Superintendent", "central_office"),
+    "08": ("Business Manager", "central_office"),
+    "10": ("Director of Instruction", "supervisor"),
+    "51": ("Principal", "principal"),
+    "52": ("Assistant Principal", "assistant_principal"),
+    "79": ("Director of Equity", "supervisor"),
+    "80": ("Director of Special Education and Pupil Services", "supervisor"),
+    "83": ("Assistant Director of Special Education", "supervisor"),
+    "90": ("Central Office Administrator", "central_office"),
+    "91": ("Library Media Supervisor", "supervisor"),
+}
+
+
+def wi_staff_download(positions=WI_POSITIONS):
+    """DPI Public Staff Reports, All Staff Report, latest year: pick one Assignment Position, Search, Export to Excel.
+    The export also has salary and demographics; only name, position, area and agency/school codes are read,
+    and nothing is saved to disk."""
+    from playwright.sync_api import sync_playwright
+    out = {}
+    with sync_playwright() as pw:
+        br = pw.chromium.launch()
+        page = br.new_context(user_agent=UA, accept_downloads=True).new_page()
+        page.goto(WI_STAFF, timeout=120000, wait_until="domcontentloaded")
+        page.wait_for_function("() => window.$ && $('#PositionDropdown').data('kendoDropDownList')", timeout=60000)
+        for code in positions:
+            page.evaluate("""async c => { const dd = $('#PositionDropdown').data('kendoDropDownList');
+                                         await dd.dataSource.read(); dd.value(c); dd.trigger('change'); }""", code)
+            with page.expect_response(lambda r: "GetPublicAllStaffReport" in r.url, timeout=180000):
+                page.click("#FilterButton")
+            page.wait_for_timeout(1500)
+            with page.expect_download(timeout=300000) as dl:
+                page.click("#AllStaffReportDownloadButton")
+            out[code] = Path(dl.value.path()).read_bytes()
+        br.close()
+    return out
+
+
+def wi_staff(ids, files=None):
+    """WI DPI All Staff Report: every administrator assignment by name. Adds assistant principals, directors,
+    supervisors and central office. Principals and superintendents only where no other source lists one."""
+    have, last = set(), set()     # what other sources already list: (org, role) and (org, role, last name)
+    db = ROOT / "rma.sqlite"
+    if db.exists():
+        for o, n, r in sqlite3.connect(db).execute(
+                "select a.org_id, a.name, a.role from admins a join orgs o on o.id=a.org_id where o.state='WI' "
+                "and a.gone_at is null and coalesce(a.source_url,'') != ?", (WI_STAFF,)):
+            have.add((o, r)); last.add((o, r, n.split()[-1].lower()))
+    files = files or wi_staff_download()
+    code = lambda v: (v or "").split(" - ")[0].strip()
+    for pos, data in files.items():
+        base, role = WI_POSITIONS[pos]
+        rows = table(data)
+        print(f"  WI staff {pos} {base}: {len(rows)} assignments")
+        for r in rows:
+            if code(r.get("Assignment Position")) != pos:
+                continue
+            lea, sch = code(r.get("Assignment Work Agency")), code(r.get("Assignment Work School"))
+            school = sch and sch.strip("0") != ""
+            if role in ("principal", "assistant_principal"):
+                if not school:
+                    continue
+                org = ids.state("WI", "S", f"{lea}{sch}") or ids.state("WI", "S", sch)
+            else:
+                org = ids.state("WI", "L", lea)
+            if org and role in ("principal", "superintendent") and (org, role) in have:
+                continue
+            fix = lambda s: (s or "").title() if (s or "").isupper() else s    # "EMILY Rodriguez" -> "Emily Rodriguez"
+            name = person(fix(r.get("First Name")), fix(r.get("Last Name")))
+            if org and name and (org, role, name.split()[-1].lower()) in last:
+                continue                         # already listed, maybe as "Josh" for "Joshua"
+            area = r.get("Assignment Area") or ""
+            area = "" if code(area) in ("", "0000") else area.split(" - ", 1)[-1].strip()
+            title = f"{base}, {area}" if area and role in ("supervisor", "central_office") else base
+            yield org, name, title, role
+wi_staff.url = WI_STAFF
+
+MT_OPI = "https://apps.opi.mt.gov/OPIReportingCenter/frmCentralDirectory.aspx?"
+MT_SCHOOLS = MT_OPI + ("ProcName=procCentralDirectorySchoolStaffByDistrict&ScreenTitle=Principal%20Database&SelectDistrict=1"
+                       "&SelectSector=1&Sector=PUBLIC&SelectRole=1&ShowReport=1")
+MT_SYSTEMS = MT_OPI + ("ProcName=procCentralDirectorySystemStaffBySystem&ScreenTitle=Central%20Office%20Staff%20by%20System"
+                       "&SelectSystem=1&SelectRole=1&ShowReport=1")
+
+
+def mt_excel(url):
+    r, _ = aspnet_post(url, {}, {"ctl00$ContentPlaceHolder1$btnExcel": "Create Excel Spreadsheet"})
+    return table(r.content, find="Last")
+
+
+def mt(ids):
+    """Montana OPI Central Directory: the Principal Database (one row per public school) and Central Office Staff by
+    System (superintendents). A system is one or more districts (LEs) sharing a central office, so its superintendent
+    is listed on each of them. 'Supervising Teacher' (head teacher of a small rural school) is a teacher: skipped."""
+    schools = mt_excel(MT_SCHOOLS)
+    print(f"  MT: {len(schools)} schools")
+    les = {}
+    for r in schools:
+        ss, le, sc = [(r.get(k) or "").strip() for k in ("SS", "LE", "SC")]
+        if ss and le:
+            les.setdefault(ss, set()).add(le)
+        title = " ".join((r.get("Title") or "").split())
+        if classify(title) not in ("principal", "assistant_principal"):
+            continue
+        org = (ids.state("MT", "S", f"{le}{sc}") or ids.state("MT", "S", sc)) if sc else None
+        yield org, person(r.get("First"), r.get("Last")), title, classify(title), MT_SCHOOLS
+    staff = mt_excel(MT_SYSTEMS)
+    print(f"  MT: {len(staff)} central office rows")
+    for r in staff:
+        title = " ".join((r.get("Title") or "").split())
+        if not re.match(r"(?i)superintendent", title):
+            continue
+        name = person(r.get("First"), r.get("Last"))
+        for le in sorted(les.get((r.get("SS") or "").strip(), ())):
+            yield ids.state("MT", "L", le), name, "Superintendent", "superintendent", MT_SYSTEMS
+mt.url = MT_SCHOOLS
+
+ME_STAFF = "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+ME_SUPTS = "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/ContactSearchByType"
+# NEO position id -> (role, title or None to keep NEO's own)
+ME_POSITIONS = {"7": ("central_office", "Assistant Superintendent"),
+                "16": ("central_office", "Business Manager"), "68": ("principal", None), "89": ("principal", None),
+                "4": ("assistant_principal", None), "31": ("supervisor", None), "6": ("supervisor", None),
+                "81": ("supervisor", None)}
+
+
+def me(ids):
+    """Maine DOE NEO Contact Search, 'Non Teaching Position' for every SAU, exported (an HTML table sent as .xls).
+    No ids in the file: schools are matched by name and town, districts by SAU name."""
+    from bs4 import BeautifulSoup
+    import urllib.parse
+    with httpx.Client(headers={"User-Agent": UA}, follow_redirects=True, timeout=300) as c:
+        soup = BeautifulSoup(c.get(ME_STAFF).text, "html.parser")
+        data = [(i["name"], i.get("value", "")) for i in soup.select("form input[type=hidden][name]")]
+        data += [("SelectedSAU", "")] + [("PostedPositions", k) for k in ME_POSITIONS]
+        data += [("action:NonTeachingPositionTypeExport", "Export to Excel")]
+        r = c.post(ME_STAFF, content=urllib.parse.urlencode(data),
+                   headers={"Content-Type": "application/x-www-form-urlencoded"})
+        r.raise_for_status()
+    rows = [[td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
+            for tr in BeautifulSoup(r.text, "html.parser").find_all("tr")]
+    head, rows = rows[0], [dict(zip(rows[0], x)) for x in rows[1:]]
+    print(f"  ME: {len(rows)} staff rows")
+    titles = {"Asst Superintendent of Schools": "7",
+              "Business Administrator/Manager": "16", "Principal": "68", "Teaching Principal": "89",
+              "Assistant Principal": "4", "Special Education Director": "31", "Special Education Asst Director": "6",
+              "Supervisor of Instruction": "81"}
+    for r in rows:
+        pos = titles.get(r.get("Position") or "")
+        if not pos:
+            continue
+        role, title = ME_POSITIONS[pos]
+        title = title or r["Position"].replace("Special Education Asst Director", "Assistant Director of Special Education")
+        name = person(r.get("First Name"), r.get("Last Name"))
+        if role in ("principal", "assistant_principal"):
+            org = ids.named("ME", "S", r.get("School"), r.get("Town"))
+        else:
+            org = ids.named("ME", "L", r.get("SAU Name"), r.get("Town"))
+        yield org, name, title, role
+    # Superintendents: the SAU primary contact (one per SAU, listed once for each member town), not the staff
+    # position, which also tags office staff of some SAUs as superintendent.
+    with httpx.Client(headers={"User-Agent": UA}, follow_redirects=True, timeout=300) as c:
+        soup = BeautifulSoup(c.get(ME_SUPTS).text, "html.parser")
+        data = [(i["name"], i.get("value", "")) for i in soup.select("form input[type=hidden][name]")]
+        data += [("ContactTypeId", "320"), ("action:ContactTypeExport", "Export to Excel")]
+        r = c.post(ME_SUPTS, content=urllib.parse.urlencode(data),
+                   headers={"Content-Type": "application/x-www-form-urlencoded"})
+        r.raise_for_status()
+    rows = [[td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
+            for tr in BeautifulSoup(r.text, "html.parser").find_all("tr")]
+    print(f"  ME: {len(rows) - 1} superintendent contacts")
+    for x in (dict(zip(rows[0], x)) for x in rows[1:]):
+        yield ids.named("ME", "L", x.get("SAU Name"), x.get("Town")), person(x.get("First Name"), x.get("Last Name")), \
+            "Superintendent", "superintendent", ME_SUPTS
+me.url = ME_STAFF
+
+MA_PEOPLE = "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+# DESE Profiles People Search function code -> (role, title)
+MA_FUNCTIONS = {"01": ("superintendent", "Superintendent"), "02": ("central_office", "Assistant Superintendent"),
+                "11": ("central_office", "School Business Official"), "82": ("central_office", "Human Resources Director"),
+                "22": ("principal", "Principal"), "03": ("supervisor", "Curriculum Director"),
+                "05": ("supervisor", "Special Education Director"), "07": ("supervisor", "Career and Technical Education Director"),
+                "09": ("supervisor", "Guidance Director")}
+
+
+def ma(ids):
+    """Massachusetts DESE School and District Profiles, People Search by function (all results on one page).
+    Each result names the organization with its 8-digit DESE code: ....0000 is a district, anything else a school."""
+    import html as htmllib
+    for fn, (role, title) in MA_FUNCTIONS.items():
+        r, _ = aspnet_post(MA_PEOPLE, {"ctl00$ContentPlaceHolder1$functions": fn},
+                           {"ctl00$ContentPlaceHolder1$peopleOrgBtn": "Get Results"})
+        blocks = re.split(r"<a href='/home\.aspx\?orgTypeCode=", r.text)[1:]
+        print(f"  MA {title}: {len(blocks)} organizations")
+        for b in blocks:
+            m = re.match(r"(\d+)&orgCode=(\d{8})", b)
+            if not m:
+                continue
+            code = m.group(2)
+            org = ids.state("MA", "L", code[:4]) if code.endswith("0000") else ids.state("MA", "S", code)
+            for label, name in re.findall(r"<span class='bold'>([^<:]+):</span>&#160;([^<]+)", b):
+                if label.strip().lower() != title.lower():
+                    continue
+                yield org, person(htmllib.unescape(name)), title, role
+ma.url = MA_PEOPLE
+
+UT_SCHOOLS = "https://cactus.schools.utah.gov/api/legacy/schools"
+
+
+def ut(ids):
+    """Utah USBE Schools Directory feed (the JSON behind schools.utah.gov/schoolsdirectory.php): one principal per
+    open public school, with NCES ids. Charter leaders titled Director/Administrator count as the school's head."""
+    data = get(UT_SCHOOLS, params={"overrideCache": "true"}).json()
+    rows = [s for s in data.get("schools", []) if not s.get("isPrivate") and s.get("isOpenThisSchoolYear")]
+    print(f"  UT: {len(rows)} open public schools")
+    for s in rows:
+        title = " ".join((s.get("principalTitle") or "").split())
+        if not re.fullmatch(r"(?i)(assistant |vice )?principal|director|administrator|executive director|head of school", title):
+            continue
+        role = "assistant_principal" if re.match(r"(?i)assistant|vice", title) else "principal"
+        org = None
+        if s.get("ncesAgencyId") and s.get("ncesSchoolId"):
+            org = ids.org(f"{s['ncesAgencyId']}{str(s['ncesSchoolId']).zfill(5)}")
+        org = org or ids.named("UT", "S", s.get("schoolName"), s.get("physicalCity") or s.get("city"))
+        yield org, person(s.get("principalName")), title, role
+ut.url = UT_SCHOOLS
+
 MO_REPORTS = {"district": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=ee8cf509-bf32-455e-b49e-c366a23b37db",
               "building": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=9cebc711-eb02-48bd-ae0e-47f11d8ef9f4"}
 
@@ -578,7 +807,7 @@ def mo(ids):
         yield org, last_first_fix(person(r.get("PRINFN"), r.get("PRINLN")), "MO"), title, role, b_url
 mo.url = MO_REPORTS["building"]
 
-ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "MO": mo}
+ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "WI-staff": wi_staff, "MO": mo, "MT": mt, "ME": me, "MA": ma, "UT": ut}
 
 
 # ---------- load ----------
