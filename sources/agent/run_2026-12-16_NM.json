@@ -306,6 +306,337 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3501380",
+   "name": "JEMEZ MOUNTAIN PUBLIC SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jmsk12.com/",
+    "https://www.jmsk12.com/page/departments",
+    "https://www.jmsk12.com/page/special-education-student-services",
+    "https://www.jmsk12.com/o/jms/page/apply-now",
+    "https://www.jmsk12.com/page/apply-now"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3501470",
+   "name": "LAKE ARTHUR MUNICIPAL SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.la-panthers.org/",
+    "https://www.la-panthers.org/meet-our-administrators",
+    "https://www.la-panthers.org/instruction-1",
+    "https://www.la-panthers.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3501590",
+   "name": "LOGAN MUNICIPAL SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.loganschool.net/",
+    "https://www.loganschool.net/278092_2",
+    "https://www.loganschool.net/special-education-topics",
+    "https://www.loganschool.net/directory",
+    "https://www.loganschool.net/schoolboard"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3501860",
+   "name": "MORA INDEPENDENT SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mora.k12.nm.us/",
+    "https://www.mora.k12.nm.us/documents/departments/administration/title-ix-504-compliance/386505",
+    "https://www.mora.k12.nm.us/documents/departments/athletics/athletic-schedules/357117"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3501980",
+   "name": "MESA VISTA CONSOLIDATED SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mesavistacsd.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3502160",
+   "name": "QUESTA INDEPENDENT SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "http://qisd-nm.schoolloop.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3502310",
+   "name": "RUIDOSO MUNICIPAL SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.ruidososchools.org/",
+    "https://www.ruidososchools.org/apps/departments/index.jsp?show=MDE",
+    "https://www.ruidososchools.org/apps/pages/index.jsp?uREC_ID=4472544&type=d&pREC_ID=2749692",
+    "https://www.ruidososchools.org/apps/pages/index.jsp?uREC_ID=4472544&type=d&pREC_ID=2749831"
+   ],
+   "people": [
+    {
+     "name": "Dr. Melvina Edmister",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.ruidososchools.org/apps/pages/index.jsp?uREC_ID=4472544&type=d&pREC_ID=2749692",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3502670",
+   "name": "TULAROSA MUNICIPAL SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.tularosak12.us/",
+    "https://www.tularosak12.us/page/special-education",
+    "https://www.tularosak12.us/page/contact-us",
+    "https://www.tularosak12.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Darlene Marrujo",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tularosak12.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3502800",
+   "name": "ZUNI PUBLIC SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.zpsd.org/",
+    "https://www.zpsd.org/apps/pages/index.jsp?uREC_ID=3830446&type=d&pREC_ID=2472777",
+    "https://www.zpsd.org/apps/pages/index.jsp?uREC_ID=3830618&type=d&pREC_ID=2472781",
+    "https://www.zpsd.org/apps/staff",
+    "https://www.zpsd.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Boyd Lewis",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.zpsd.org/apps/pages/index.jsp?uREC_ID=3830446&type=d&pREC_ID=2472777",
+     "confidence": "high"
+    },
+    {
+     "name": "Austin Clawson",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.zpsd.org/apps/pages/index.jsp?uREC_ID=3830618&type=d&pREC_ID=2472781",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500011",
+   "name": "JUVENILE JUSTICE",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.evaluate: ReferenceError: d3 is not defined\n    at new cls (http://www.jjgps.org/bundles/jjgps-tools?v=gYHe4CnYyfJ2"
+  },
+  {
+   "id": "3500090",
+   "name": "ANIMAS PUBLIC SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.animask12.net/",
+    "https://www.animask12.net/about_us/administration_faculty_and_staff",
+    "https://www.animask12.net/departments",
+    "https://www.animask12.net/departments/athletics",
+    "https://www.animask12.net/departments/business_office"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500270",
+   "name": "CAPITAN MUNICIPAL SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.capitantigers.org/",
+    "https://www.capitantigers.org/departments",
+    "https://www.capitantigers.org/our-administration",
+    "https://www.capitantigers.org/special-education",
+    "https://www.capitantigers.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Vicki Beets",
+     "title": "Student Services & Federal Programs Director",
+     "where": "district",
+     "source": "https://www.capitantigers.org/our-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Leslie Shepperd",
+     "title": "NOVA Coordinator",
+     "where": "district",
+     "source": "https://www.capitantigers.org/our-administration",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500330",
+   "name": "CARRIZOZO MUNICIPAL SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.carrizozogrizzlies.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500540",
+   "name": "CLOUDCROFT MUNICIPAL SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.cmsbears.org/",
+    "https://www.cmsbears.org/special-education",
+    "https://www.cmsbears.org/contact-us",
+    "https://www.cmsbears.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Lori Garcia",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.cmsbears.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Joni Watson",
+     "title": "Athletics Director/Activities Coordinator",
+     "where": "district",
+     "source": "https://www.cmsbears.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500660",
+   "name": "CUBA INDEPENDENT SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cuba.k12.nm.us/",
+    "https://www.cuba.k12.nm.us/documents/departments/athletics/athletic-schedules/720024",
+    "https://www.cuba.k12.nm.us/documents/federal-programs-%26-indian-education/cisd-navajo-curriculum/720264",
+    "https://www.cuba.k12.nm.us/page/administration",
+    "https://www.cuba.k12.nm.us/page/curriculum-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500750",
+   "name": "DEXTER CONSOLIDATED SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.dexterdemons.org/",
+    "https://www.dexterdemons.org/documents/departments/human-resources/employee-forms/589881",
+    "https://www.dexterdemons.org/documents/departments/human-resources/job-descriptions/589862",
+    "https://www.dexterdemons.org/documents/departments/human-resources/salary-schedules/801165",
+    "https://www.dexterdemons.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Kendra Johnson",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.dexterdemons.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500810",
+   "name": "DULCE INDEPENDENT SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.dulceschools.com/",
+    "https://www.dulceschools.com/documents/departments/student-assistance-team%2Fmlss-teacher-resources/431111",
+    "https://www.dulceschools.com/o/disd/page/athletics-department",
+    "https://www.dulceschools.com/page/athletics-department",
+    "https://www.dulceschools.com/page/business-administration"
+   ],
+   "people": [
+    {
+     "name": "Gilbert Martinez",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.dulceschools.com/o/disd/page/athletics-department",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500960",
+   "name": "EUNICE MUNICIPAL SCHOOLS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.eunice.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.eunice.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3501020",
+   "name": "FLOYD MUNICIPAL SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.floydbroncos.com/",
+    "https://www.floydbroncos.com/129895_2",
+    "https://www.floydbroncos.com/129938_2",
+    "https://www.floydbroncos.com/39614_1",
+    "https://www.floydbroncos.com/86274_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3501050",
+   "name": "FORT SUMNER MUNICIPAL SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ftsumnerk12.com/",
+    "https://www.ftsumnerk12.com/165726_2",
+    "https://www.ftsumnerk12.com/166816_2",
+    "https://www.ftsumnerk12.com/special-education-topics",
+    "http://www.ftsumnerk12.com/37836"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

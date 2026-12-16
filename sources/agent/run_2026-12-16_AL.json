@@ -271,6 +271,358 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "0102400",
+   "name": "Monroe County",
+   "status": "found",
+   "pages": [
+    "https://www.monroe.k12.al.us/en-US",
+    "https://www.monroe.k12.al.us/en-US/pages/10dc8918-0d6c-43ab-b4de-f4b3f84d6ad8"
+   ],
+   "people": [
+    {
+     "name": "Terri Norris",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.monroe.k12.al.us/en-US/pages/10dc8918-0d6c-43ab-b4de-f4b3f84d6ad8",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0103430",
+   "name": "Vestavia Hills City",
+   "status": "thin_page",
+   "pages": [
+    "http://www.vestavia.k12.al.us/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'NGINX Proxy - Ready'"
+  },
+  {
+   "id": "0100630",
+   "name": "Cherokee County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cherokeek12.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0100930",
+   "name": "Covington County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cov.k12.al.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0102650",
+   "name": "Pell City",
+   "status": "found",
+   "pages": [
+    "https://www.pellcityschools.net/",
+    "https://www.pellcityschools.net/185781_3",
+    "https://www.pellcityschools.net/185785_3",
+    "https://www.pellcityschools.net/185786_3",
+    "https://www.pellcityschools.net/312889_2"
+   ],
+   "people": [
+    {
+     "name": "Leah Pendergrass",
+     "title": "Special Programs Director",
+     "where": "district",
+     "source": "https://www.pellcityschools.net/185781_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Laurie Funderburg",
+     "title": "Elementary Curriculum Director",
+     "where": "district",
+     "source": "https://www.pellcityschools.net/185785_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicholas Fink",
+     "title": "Secondary Curriculum Director",
+     "where": "district",
+     "source": "https://www.pellcityschools.net/185786_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Myrus Strong",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.pellcityschools.net/312889_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0102790",
+   "name": "Pike County",
+   "status": "found",
+   "pages": [
+    "https://www.pikecountyschools.com/",
+    "http://pikecountyschools.com/64086",
+    "https://www.pikecountyschools.com/156150_2",
+    "https://www.pikecountyschools.com/47573_1",
+    "https://www.pikecountyschools.com/federalprograms"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Tracillia July",
+     "title": "Special Education",
+     "where": "district",
+     "source": "https://www.pikecountyschools.com/156150_2",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mrs. Arnold",
+     "title": "Grant Coordinator",
+     "where": "district",
+     "source": "https://www.pikecountyschools.com/federalprograms",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0102820",
+   "name": "Randolph County",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0102880",
+   "name": "Russell County",
+   "status": "found",
+   "pages": [
+    "https://www.myrcsd.org/",
+    "https://www.myrcsd.org/curriculum-and-instruction",
+    "https://www.myrcsd.org/departments",
+    "https://www.myrcsd.org/special-services",
+    "https://www.myrcsd.org/directory"
+   ],
+   "people": [
+    {
+     "name": "Marceda Lewis",
+     "title": "K-5 Director of Instruction",
+     "where": "district",
+     "source": "https://www.myrcsd.org/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Reeivice Girtman",
+     "title": "6-12 Director of Instruction",
+     "where": "district",
+     "source": "https://www.myrcsd.org/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Elnora Copeland",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.myrcsd.org/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Carrie Miller",
+     "title": "Special Services Coordinator",
+     "where": "district",
+     "source": "https://www.myrcsd.org/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0103480",
+   "name": "Washington County",
+   "status": "thin_page",
+   "pages": [
+    "https://wcbek12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'wcbek12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "0100005",
+   "name": "Albertville City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.albertk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.albertk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0100510",
+   "name": "Butler County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.butlerco.k12.al.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.butlerco.k12.al.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0100720",
+   "name": "Clarke County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.clarkecountyschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.clarkecountyschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "0100870",
+   "name": "Conecuh County",
+   "status": "found",
+   "pages": [
+    "https://www.conecuh.k12.al.us/",
+    "https://www.conecuh.k12.al.us/",
+    "https://www.conecuh.k12.al.us/curriculum",
+    "https://www.conecuh.k12.al.us/specialed",
+    "https://www.conecuh.k12.al.us/tech"
+   ],
+   "people": [
+    {
+     "name": "Cook, Lynda",
+     "title": "Accountability and Data Coordinator",
+     "where": "district",
+     "source": "https://www.conecuh.k12.al.us/curriculum",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Handcock, Jennifer",
+     "title": "Virtual Coordinator and Student Assessments",
+     "where": "district",
+     "source": "https://www.conecuh.k12.al.us/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Bullard, Teresa",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.conecuh.k12.al.us/specialed",
+     "confidence": "high"
+    },
+    {
+     "name": "Odoms, Nakeya",
+     "title": "Truancy/PowerSchool Coordinator",
+     "where": "district",
+     "source": "https://www.conecuh.k12.al.us/tech",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0100990",
+   "name": "Cullman City",
+   "status": "found",
+   "pages": [
+    "https://www.cullmancats.net/",
+    "https://www.cullmancats.net/administration",
+    "https://www.cullmancats.net/curriculum-instruction-and-assessme",
+    "https://www.cullmancats.net/departments",
+    "https://www.cullmancats.net/stem"
+   ],
+   "people": [
+    {
+     "name": "Lindsay Brannon",
+     "title": "Director of Academic Affairs",
+     "where": "district",
+     "source": "https://www.cullmancats.net/curriculum-instruction-and-assessme",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Reynolds",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.cullmancats.net/stem",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0101710",
+   "name": "Hale County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.halek12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.halek12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0102520",
+   "name": "Muscle Shoals City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mscs.k12.al.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mscs.k12.al.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0102635",
+   "name": "Oxford City",
+   "status": "thin_page",
+   "pages": [
+    "https://oxfordcityschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'oxfordcityschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0102730",
+   "name": "Pickens County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pickenscountyschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pickenscountyschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "0100090",
+   "name": "Anniston City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.annistonschools.com/en-US",
+    "https://www.annistonschools.com/en-US/pages/7e51092f-19eb-4b39-acb8-4c398323b3ca"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0101410",
+   "name": "Eufaula City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.eufaulacityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.eufaulacityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
   }
  ]
 }

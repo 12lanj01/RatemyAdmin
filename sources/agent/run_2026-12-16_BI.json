@@ -335,6 +335,268 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "5900067",
+   "name": "Standing Rock Community School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.standingrockschools.org/en-US",
+    "https://www.standingrockschools.org/en-US/pages/10b382b2-7aa7-4ff7-8c0d-3317aa3da2db"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900068",
+   "name": "Ojibwa Indian School",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ojibwa.k12.nd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ojibwa.k12.nd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "5900069",
+   "name": "Kha'p'o Community School",
+   "status": "none_listed",
+   "pages": [
+    "http://www.khapoeducation.org/",
+    "http://www.khapoeducation.org/our-curriculum.html",
+    "http://www.khapoeducation.org/contact-us.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900070",
+   "name": "American Horse School",
+   "status": "none_listed",
+   "pages": [
+    "https://americanhorsechiefs.org/",
+    "https://americanhorsechiefs.org/departments",
+    "https://americanhorsechiefs.org/sped-department",
+    "https://americanhorsechiefs.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900071",
+   "name": "Coeur d' Alene Tribal School",
+   "status": "none_listed",
+   "pages": [
+    "https://cdatribalschool.org/",
+    "https://cdatribalschool.org/admin/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900072",
+   "name": "Hopi Jr/Sr High School",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900073",
+   "name": "Crow Creek Reservation High School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://crowcreek.k12.sd.us cctribalschools.org\nCall log:\nnavigating to \"http://"
+  },
+  {
+   "id": "5900074",
+   "name": "Hanaa'dli Community School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hanaadlicsd.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900075",
+   "name": "Sanostee Day School",
+   "status": "none_listed",
+   "pages": [
+    "https://sds.bie.edu/",
+    "https://sds.bie.edu/news/welcome-back-school-message-indian-affairs-and-bie-leadership",
+    "https://sds.bie.edu/student-services",
+    "https://sds.bie.edu/our-school/contact-us",
+    "https://sds.bie.edu/our-school/our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900076",
+   "name": "John F. Kennedy Day School",
+   "status": "none_listed",
+   "pages": [
+    "http://www.jfkbie.com/",
+    "http://www.jfkbie.com/tag-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900077",
+   "name": "Twin Buttes Day School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.twinbuttes.k12.nd.us/",
+    "https://www.twinbuttes.k12.nd.us/o/twin-buttes/page/ms-holen-s-homeroom",
+    "https://www.twinbuttes.k12.nd.us/article/1597243"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900078",
+   "name": "Choctaw Central Middle School",
+   "status": "found",
+   "pages": [
+    "https://www.choctawtribalschools.com/",
+    "https://www.choctawtribalschools.com/",
+    "https://www.choctawtribalschools.com/curriculum"
+   ],
+   "people": [
+    {
+     "name": "LeAnn Boswell",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.choctawtribalschools.com/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Pamela Quick",
+     "title": "Asst. Curriculum Coordinator/ MTSS Coordinator/ District Test Coordinator",
+     "where": "district",
+     "source": "https://www.choctawtribalschools.com/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5900079",
+   "name": "Jeehdeez'a Elementary School",
+   "status": "none_listed",
+   "pages": [
+    "https://jes.bie.edu/",
+    "https://jes.bie.edu/news/welcome-back-school-message-indian-affairs-and-bie-leadership",
+    "https://jes.bie.edu/services/special-education",
+    "https://jes.bie.edu/our-school/contact-us",
+    "https://jes.bie.edu/our-school/our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900080",
+   "name": "Pine Ridge School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.prs.bie.edu/\nCall log:\nnavigating to \"http://www.prs.bie.edu/\", wait"
+  },
+  {
+   "id": "5900081",
+   "name": "Isleta Elementary School",
+   "status": "none_listed",
+   "pages": [
+    "http://www.isletaelementary.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900082",
+   "name": "Second Mesa Day School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.secondmesadayschool.com/",
+    "https://www.secondmesadayschool.com/administration",
+    "https://www.secondmesadayschool.com/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900083",
+   "name": "Paschal Sherman Indian School",
+   "status": "found",
+   "pages": [
+    "https://www.psischiefs.org/",
+    "https://www.psischiefs.org/special_education",
+    "https://www.psischiefs.org/student_services_team",
+    "https://www.psischiefs.org/contacts",
+    "https://www.psischiefs.org/directory/faculty"
+   ],
+   "people": [
+    {
+     "name": "Shelby Bohrman",
+     "title": "Interim Special Education Director",
+     "where": "district",
+     "source": "https://www.psischiefs.org/directory/faculty",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5900084",
+   "name": "Ojo Encino Day School",
+   "status": "none_listed",
+   "pages": [
+    "https://oes.bie.edu/",
+    "https://oes.bie.edu/news/welcome-back-school-message-indian-affairs-and-bie-leadership",
+    "https://oes.bie.edu/services/special-education",
+    "https://oes.bie.edu/our-school/contact-us",
+    "https://oes.bie.edu/our-school/our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900085",
+   "name": "Lower Brule Day School",
+   "status": "found",
+   "pages": [
+    "https://www.lowerbruleschools.org/",
+    "https://www.lowerbruleschools.org/",
+    "https://www.lowerbruleschools.org/vnews/display.v/SEC/Administration",
+    "https://www.lowerbruleschools.org/vnews/display.v/SEC/Administration%7CCastaneda%2C%20Carlos",
+    "https://www.lowerbruleschools.org/vnews/display.v/ART/57f7df919cc35"
+   ],
+   "people": [
+    {
+     "name": "Jesse Bien",
+     "title": "Athletic/Activities Director",
+     "where": "district",
+     "source": "https://www.lowerbruleschools.org/vnews/display.v/SEC/Administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5900086",
+   "name": "Santa Rosa Ranch School",
+   "status": "none_listed",
+   "pages": [
+    "https://srr.bie.edu/",
+    "https://srr.bie.edu/news/welcome-back-school-message-indian-affairs-and-bie-leadership",
+    "https://srr.bie.edu/our-school/contact-us",
+    "https://srr.bie.edu/our-school/our-team"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

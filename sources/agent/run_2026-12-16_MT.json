@@ -269,6 +269,261 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.bsd7.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "3004800",
+   "name": "Bridger K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bridgerscouts.org/",
+    "https://www.bridgerscouts.org/o/bsd/page/high-school-home"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3004920",
+   "name": "Broadview K-12",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3004980",
+   "name": "Townsend K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.townsend.k12.mt.us/",
+    "https://www.townsend.k12.mt.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3005850",
+   "name": "Vaughn Elem",
+   "status": "found",
+   "pages": [
+    "https://www.vaughnschool.com/",
+    "https://www.vaughnschool.com/page/administration",
+    "https://www.vaughnschool.com/",
+    "https://www.vaughnschool.com/staff"
+   ],
+   "people": [
+    {
+     "name": "Kayla Gumeson",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.vaughnschool.com/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3006110",
+   "name": "St Ignatius K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://web.stignatiusschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3006260",
+   "name": "Chinook Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.chinookschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3006790",
+   "name": "Circle Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.circleschools.org/",
+    "https://www.circleschools.org/curriculum.html",
+    "https://www.circleschools.org/contact-us.html",
+    "https://www.circleschools.org/staff-directory.html",
+    "https://www.circleschools.org/staff-directory1.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3007110",
+   "name": "Columbia Falls Elem",
+   "status": "thin_page",
+   "pages": [
+    "https://cfmtschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'cfmtschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "3007330",
+   "name": "Conrad Elem",
+   "status": "found",
+   "pages": [
+    "https://www.conradschools.org/",
+    "https://www.conradschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "BRYCE WATTERUD",
+     "title": "Athletic Director/Special Education",
+     "where": "district",
+     "source": "https://www.conradschools.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3008130",
+   "name": "Custer K-12 Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.custerschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.custerschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3008280",
+   "name": "Darby K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.darby.k12.mt.us/",
+    "https://www.darby.k12.mt.us/article/1747772"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3009120",
+   "name": "Dodson K-12",
+   "status": "found",
+   "pages": [
+    "https://www.dodson.k12.mt.us/",
+    "https://www.dodson.k12.mt.us/staff"
+   ],
+   "people": [
+    {
+     "name": "ADRIANNA BIBEAU",
+     "title": "K-12 Physical Education/ Assistant Athletic Director",
+     "where": "district",
+     "source": "https://www.dodson.k12.mt.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3009930",
+   "name": "Ennis K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ennisschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3011100",
+   "name": "Florence-Carlton K-12 Schls",
+   "status": "none_listed",
+   "pages": [
+    "https://www.florencecarlton.org/",
+    "https://www.florencecarlton.org/page/welcome3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3011650",
+   "name": "Fromberg K-12",
+   "status": "thin_page",
+   "pages": [
+    "https://www.frombergpublicschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.frombergpublicschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed wh'"
+  },
+  {
+   "id": "3012210",
+   "name": "Geraldine K-12",
+   "status": "none_listed",
+   "pages": [
+    "https://www.geraldine.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3012300",
+   "name": "Geyser K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://judisini.vip/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3012420",
+   "name": "Glasgow K-12 Schools",
+   "status": "found",
+   "pages": [
+    "https://www.glasgow.k12.mt.us/",
+    "https://www.glasgow.k12.mt.us/staff?filter_ids=156644",
+    "https://www.glasgow.k12.mt.us/staff?filter_ids=156644,156645,156646,156647",
+    "https://www.glasgow.k12.mt.us/staff?filter_ids=156645",
+    "https://www.glasgow.k12.mt.us/staff?filter_ids=156646"
+   ],
+   "people": [
+    {
+     "name": "Mike Erickson",
+     "title": "Strength and Conditioning / Activities Director",
+     "where": "Glasgow High School",
+     "source": "https://www.glasgow.k12.mt.us/staff?filter_ids=156644",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3012510",
+   "name": "Glendive Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.glendiveschools.com/",
+    "https://www.glendiveschools.com/page/curriculum-instruction",
+    "https://www.glendiveschools.com/page/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3012840",
+   "name": "Philipsburg K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.philipsburgschools.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

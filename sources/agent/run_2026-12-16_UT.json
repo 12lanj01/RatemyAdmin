@@ -327,6 +327,442 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4900180",
+   "name": "Daggett District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dsdf.org/",
+    "https://www.dsdf.org/employee-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900184",
+   "name": "Wallace Stegner Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://wsacharter.org/",
+    "https://wsacharter.org/executive-directors-governing-board",
+    "https://wsacharter.org/special-education",
+    "https://wsacharter.org/contact-us",
+    "https://wsacharter.org/highest-starting-salary-for-teachers-in-utah"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900330",
+   "name": "Grand District",
+   "status": "found",
+   "pages": [
+    "https://www.grandschools.org/",
+    "https://www.grandschools.org/apps/departments/index.jsp?show=CLU",
+    "https://www.grandschools.org/apps/departments/index.jsp?show=TDE",
+    "https://www.grandschools.org/apps/pages/index.jsp?uREC_ID=1667389&type=d",
+    "https://www.grandschools.org/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Jill Tatton",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.grandschools.org/apps/pages/index.jsp?uREC_ID=1667389&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900690",
+   "name": "North Summit District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nsummit.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900062",
+   "name": "Freedom Preparatory Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.freedomprep.net/",
+    "https://www.freedomprep.net/Administration",
+    "https://www.freedomprep.net/administration",
+    "https://www.freedomprep.net/main/contact-us",
+    "https://www.freedomprep.net/main/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4901170",
+   "name": "Wayne District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_EMPTY_RESPONSE at http://www.waynesd.org/\nCall log:\nnavigating to \"http://www.waynesd.org/\", waiting"
+  },
+  {
+   "id": "4900014",
+   "name": "John Hancock Charter School",
+   "status": "found",
+   "pages": [
+    "https://www.johnhancockcs.org/",
+    "https://www.johnhancockcs.org/283291_2",
+    "https://www.johnhancockcs.org/77739_1"
+   ],
+   "people": [
+    {
+     "name": "Roberta Galatsatos",
+     "title": "SpEd Director",
+     "where": "district",
+     "source": "https://www.johnhancockcs.org/283291_2",
+     "confidence": "high"
+    },
+    {
+     "name": "JennyLynn Diesen",
+     "title": "BTS Arts Director/Dean Patriot Hall",
+     "where": "Patriot Hall",
+     "source": "https://www.johnhancockcs.org/283291_2",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Heather Rogers",
+     "title": "MTSS Coordinator of Patriot Hall",
+     "where": "Patriot Hall",
+     "source": "https://www.johnhancockcs.org/283291_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900023",
+   "name": "Beehive Science & Technology Academy",
+   "status": "found",
+   "pages": [
+    "https://www.beehiveacademy.org/",
+    "https://www.beehiveacademy.org/academics/curriculum/",
+    "https://www.beehiveacademy.org/curriculum/",
+    "https://www.beehiveacademy.org/leadership/"
+   ],
+   "people": [
+    {
+     "name": "Kim Hamilton",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.beehiveacademy.org/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900037",
+   "name": "Success Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://successacademy.org/",
+    "https://successacademy.org/special-programs/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900041",
+   "name": "Entheos Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.entheosacademy.org/",
+    "https://www.entheosacademy.org/academics",
+    "https://www.entheosacademy.org/special-education",
+    "https://www.entheosacademy.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900042",
+   "name": "Spectrum Academy",
+   "status": "found",
+   "pages": [
+    "https://www.spectrumcharter.org/",
+    "https://spectrumcharter.org/222148_2",
+    "https://www.spectrumcharter.org/214658_2",
+    "https://www.spectrumcharter.org/218438_2",
+    "https://spectrumcharter.org/65283"
+   ],
+   "people": [
+    {
+     "name": "LIZ BANNER",
+     "title": "Executive Director of Academics",
+     "where": "district",
+     "source": "https://spectrumcharter.org/222148_2",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "MANDY FUHRIMAN, Ed.D.",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://spectrumcharter.org/222148_2",
+     "confidence": "high"
+    },
+    {
+     "name": "KATHERINE BANNER",
+     "title": "MTSS Program Administrator",
+     "where": "district",
+     "source": "https://spectrumcharter.org/222148_2",
+     "confidence": "high"
+    },
+    {
+     "name": "LAUREN BERGEMANN",
+     "title": "Positive Behavior Support Program Coordinator",
+     "where": "district",
+     "source": "https://spectrumcharter.org/222148_2",
+     "confidence": "high"
+    },
+    {
+     "name": "KALEY KING",
+     "title": "Digital Learning and CTE Program Administrator",
+     "where": "district",
+     "source": "https://spectrumcharter.org/222148_2",
+     "confidence": "high"
+    },
+    {
+     "name": "BRE MOFFATT",
+     "title": "Assessment Program Administrator",
+     "where": "district",
+     "source": "https://spectrumcharter.org/222148_2",
+     "confidence": "high"
+    },
+    {
+     "name": "BROOKLYN SHUMWAY",
+     "title": "Positive Behavior Support Program Coordinator",
+     "where": "district",
+     "source": "https://spectrumcharter.org/222148_2",
+     "confidence": "high"
+    },
+    {
+     "name": "DARREN STUART",
+     "title": "Positive Behavior Support Program Coordinator",
+     "where": "district",
+     "source": "https://spectrumcharter.org/222148_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900049",
+   "name": "Monticello Academy",
+   "status": "thin_page",
+   "pages": [
+    "http://www.monticelloacademy.net/"
+   ],
+   "people": [],
+   "note": "title: '400 Bad Request'; text: \"Bad Request Your browser sent a request that this server could not understand. Reason: You're speaking plain HTTP to an SSL-enabled server port. Instead use the\""
+  },
+  {
+   "id": "4900063",
+   "name": "No. UT. Acad. for Math Engineering & Science",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nuames.org/",
+    "https://www.nuames.org/davis/administration-davis",
+    "https://www.nuames.org/north/administration-north",
+    "https://www.nuames.org/main/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900137",
+   "name": "Hawthorn Academy",
+   "status": "found",
+   "pages": [
+    "https://www.hawthornacademy.org/",
+    "https://www.hawthornacademy.org/district-leadership",
+    "https://www.hawthornacademy.org/leadership-south-jordan",
+    "https://www.hawthornacademy.org/leadership-west-jordan",
+    "https://www.hawthornacademy.org/stem"
+   ],
+   "people": [
+    {
+     "name": "Karin Petty",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.hawthornacademy.org/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Chandra Radka",
+     "title": "SPED Director",
+     "where": "district",
+     "source": "https://www.hawthornacademy.org/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Beverly Griffith",
+     "title": "Literacy Coordinator",
+     "where": "district",
+     "source": "https://www.hawthornacademy.org/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Clareen Arnold",
+     "title": "Math Coordinator",
+     "where": "district",
+     "source": "https://www.hawthornacademy.org/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Sylvia Setterberg",
+     "title": "ELL Coordinator",
+     "where": "district",
+     "source": "https://www.hawthornacademy.org/district-leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900158",
+   "name": "Valley Academy",
+   "status": "found",
+   "pages": [
+    "https://www.valleyacademycharter.com/",
+    "https://www.valleyacademycharter.com/staff"
+   ],
+   "people": [
+    {
+     "name": "Judy Johnston",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.valleyacademycharter.com/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessamine Gates",
+     "title": "Title 1 Director",
+     "where": "district",
+     "source": "https://www.valleyacademycharter.com/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900162",
+   "name": "Leadership Learning Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.llacharter.org/",
+    "https://www.llacharter.org/administration-layton",
+    "https://www.llacharter.org/administration-ogden",
+    "https://www.llacharter.org/core-subjects-curriculum",
+    "https://www.llacharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900181",
+   "name": "Athenian eAcademy",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.aea.rocks/\nCall log:\nnavigating to \"http://www.aea.rocks/\", w"
+  },
+  {
+   "id": "4900008",
+   "name": "Pinnacle Canyon Academy",
+   "status": "found",
+   "pages": [
+    "https://www.pcaschool.com/",
+    "https://www.pcaschool.com/copy-of-administration",
+    "https://www.pcaschool.com/copy-of-administration-1",
+    "https://www.pcaschool.com/copy-of-administration-2",
+    "https://www.pcaschool.com/copy-of-administration-3"
+   ],
+   "people": [
+    {
+     "name": "Mark Stuckenschneider",
+     "title": "Secondary Vice Principal, Athletic Director, Teacher Mentor, Transportation/Safety Director",
+     "where": "district",
+     "source": "https://www.pcaschool.com/copy-of-administration",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jeri Atwood",
+     "title": "Elementary Principal Special Education Director",
+     "where": "district",
+     "source": "https://www.pcaschool.com/copy-of-administration",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kerry Welch",
+     "title": "Counseling Center Director, School Social Worker, Student Support Services",
+     "where": "district",
+     "source": "https://www.pcaschool.com/copy-of-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Jeppson",
+     "title": "Assessment & Curriculm Director, Professional Development, Evaluation, Licensing, Compliance & Benefits",
+     "where": "district",
+     "source": "https://www.pcaschool.com/copy-of-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900009",
+   "name": "City Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cityacademyslc.org/",
+    "https://www.cityacademyslc.org/advisory-program",
+    "https://www.cityacademyslc.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900011",
+   "name": "Soldier Hollow Charter School",
+   "status": "found",
+   "pages": [
+    "https://www.mysoldierhollow.com/",
+    "https://www.mysoldierhollow.com/administration-front-office",
+    "https://www.mysoldierhollow.com/contact-us",
+    "https://www.mysoldierhollow.com/instructional-support"
+   ],
+   "people": [
+    {
+     "name": "Lori Christensen",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.mysoldierhollow.com/administration-front-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

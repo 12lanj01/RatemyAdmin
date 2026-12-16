@@ -406,6 +406,350 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2804020",
+   "name": "Smith County School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://smith.k12.ms.us/s1/\", waiting until \"domcontentload"
+  },
+  {
+   "id": "2804260",
+   "name": "Tishomingo County School District",
+   "status": "found",
+   "pages": [
+    "https://www.tcsk12.com/",
+    "https://www.tcsk12.com/Staff",
+    "https://www.tcsk12.com/page/curriculum-instruction",
+    "https://www.tcsk12.com/page/special-education",
+    "https://www.tcsk12.com/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Katie Crane",
+     "title": "Federal Programs Coordinator, Testing Director",
+     "where": "district",
+     "source": "https://www.tcsk12.com/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Cliff Nunley",
+     "title": "Special Services Director, Curriculum Coordinator, Foster Care Liaison",
+     "where": "district",
+     "source": "https://www.tcsk12.com/page/curriculum-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2804530",
+   "name": "Wayne County School District",
+   "status": "found",
+   "pages": [
+    "https://www.wcsdms.com/",
+    "https://www.wcsdms.com/curriculum",
+    "https://www.wcsdms.com/departments",
+    "https://www.wcsdms.com/specialservices"
+   ],
+   "people": [
+    {
+     "name": "Tracy Holifield",
+     "title": "Director of Special Services and Section 504",
+     "where": "district",
+     "source": "https://www.wcsdms.com/specialservices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800200",
+   "name": "Chickasaw County School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.houston.k12.ms.us/\nCall log:\nnavigating to \"http://www.houston.k12.m"
+  },
+  {
+   "id": "2800840",
+   "name": "Brookhaven School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brookhavenschools.org/",
+    "http://www.brookhavenschools.org/apps/departments/index.jsp?show=ESD"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2801740",
+   "name": "Hancock School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hancockschools.net/",
+    "https://www.hancockschools.net/departments",
+    "https://www.hancockschools.net/108747_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2802700",
+   "name": "Louisville Municipal School District",
+   "status": "found",
+   "pages": [
+    "https://www.louisville.k12.ms.us/",
+    "https://www.louisville.k12.ms.us/",
+    "https://www.louisville.k12.ms.us/curriculum",
+    "https://www.louisville.k12.ms.us/studentservices"
+   ],
+   "people": [
+    {
+     "name": "Cynthia McDonald",
+     "title": "Director of Curriculum, Professional Development, & Testing",
+     "where": "district",
+     "source": "https://www.louisville.k12.ms.us/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Rosemary Lampley",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.louisville.k12.ms.us/studentservices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2803360",
+   "name": "Ocean Springs School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ossdms.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ossdms.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2803450",
+   "name": "Oxford School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oxfordsd.org/osd"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oxfordsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "2803750",
+   "name": "Prentiss County School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.prentisscountyschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.prentisscountyschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed wh'"
+  },
+  {
+   "id": "2804050",
+   "name": "South Panola  School District",
+   "status": "found",
+   "pages": [
+    "https://www.spsd.k12.ms.us/",
+    "https://www.spsd.k12.ms.us/page/curriculum-and-instruction",
+    "https://www.spsd.k12.ms.us/page/special-services"
+   ],
+   "people": [
+    {
+     "name": "LaSherry Irby",
+     "title": "Director of Special Programs and Services",
+     "where": "district",
+     "source": "https://www.spsd.k12.ms.us/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Amberly Chapman",
+     "title": "MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.spsd.k12.ms.us/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2804080",
+   "name": "South Pike School District",
+   "status": "found",
+   "pages": [
+    "https://www.southpike.org/",
+    "https://www.southpike.org/apps/pages/index.jsp?uREC_ID=1763661&type=d",
+    "https://www.southpike.org/apps/pages/index.jsp?uREC_ID=1764296&type=d",
+    "https://www.southpike.org/apps/contact/",
+    "https://www.southpike.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Angela Jackson",
+     "title": "SPED Director",
+     "where": "district",
+     "source": "https://www.southpike.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Kim Daniels-Lee",
+     "title": "Alternative Education Director, Parent Center Liaison",
+     "where": "district",
+     "source": "https://www.southpike.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800196",
+   "name": "Winona-Montgomery Consolidated School District",
+   "status": "found",
+   "pages": [
+    "https://www.winonamontgomerycsd.com/",
+    "https://www.winonamontgomerycsd.com/o/wmcsd/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Shaquita Lathon",
+     "title": "Director of Career Readiness",
+     "where": "Winona Career & Technical Center",
+     "source": "https://www.winonamontgomerycsd.com/o/wmcsd/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Mark Austin",
+     "title": "Director of College Readiness",
+     "where": "Winona Career & Technical Center",
+     "source": "https://www.winonamontgomerycsd.com/o/wmcsd/page/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800870",
+   "name": "Calhoun County School District",
+   "status": "found",
+   "pages": [
+    "https://www.calhounk12.com/",
+    "https://www.calhounk12.com/",
+    "https://www.calhounk12.com/curriculumassessment",
+    "https://www.calhounk12.com/specialeducation"
+   ],
+   "people": [
+    {
+     "name": "Mr. Michael Gillespie",
+     "title": "Testing Coordinator",
+     "where": "district",
+     "source": "https://www.calhounk12.com/curriculumassessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Hughes",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.calhounk12.com/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2801490",
+   "name": "Forrest County School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fcsd.us/",
+    "https://www.fcsd.us/specialservices",
+    "https://www.fcsd.us/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2801590",
+   "name": "Greene County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gcsd.ms/"
+   ],
+   "people": [],
+   "note": "title: ''; text: ''"
+  },
+  {
+   "id": "2802340",
+   "name": "Kosciusko School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kosciuskoschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.kosciuskoschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2802490",
+   "name": "Lawrence County School District",
+   "status": "found",
+   "pages": [
+    "https://www.lawcosd.org/",
+    "https://www.lawcosd.org/departments",
+    "https://www.lawcosd.org/departments/administration/index",
+    "https://www.lawcosd.org/departments/business-office/index",
+    "https://www.lawcosd.org/departments/business-office/rfps-rfqs"
+   ],
+   "people": [
+    {
+     "name": "Celdric McDowell",
+     "title": "Special Education Director/504 Coordinator/Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.lawcosd.org/departments/administration/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Al Felder",
+     "title": "Curriculum and Instruction Director",
+     "where": "district",
+     "source": "https://www.lawcosd.org/departments/administration/index",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2802520",
+   "name": "Leake County School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.leakesd.org/",
+    "https://www.leakesd.org/",
+    "https://www.leakesd.org/administration",
+    "https://www.leakesd.org/curriculum-instruction",
+    "https://www.leakesd.org/maintenance-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2803000",
+   "name": "Moss Point School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mpsdnow.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mpsdnow.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
   }
  ]
 }

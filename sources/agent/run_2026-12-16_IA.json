@@ -489,6 +489,420 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1914370",
+   "name": "Humboldt Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.humboldt.k12.ia.us/",
+    "https://www.humboldt.k12.ia.us/page/student-services",
+    "https://www.humboldt.k12.ia.us/staff"
+   ],
+   "people": [
+    {
+     "name": "CREIGHTON JENNESS",
+     "title": "Special Education Director",
+     "where": "Humboldt High School",
+     "source": "https://www.humboldt.k12.ia.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1914580",
+   "name": "Independence Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.indeek12.org/",
+    "https://www.indeek12.org/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1914730",
+   "name": "Iowa Falls Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ifacadets.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1915840",
+   "name": "Knoxville Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.knoxville.k12.ia.us/",
+    "https://www.knoxville.k12.ia.us/counselingstudent-services",
+    "https://www.knoxville.k12.ia.us/departments",
+    "https://www.knoxville.k12.ia.us/82511",
+    "https://www.knoxville.k12.ia.us/88201_1"
+   ],
+   "people": [
+    {
+     "name": "Angela Nelson",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.knoxville.k12.ia.us/88201_1",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1916680",
+   "name": "Lewis Central Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.lewiscentral.org/",
+    "https://lewiscentral.org/directory/",
+    "https://www.lewiscentral.org/news/skillsusa_students_shine_at_skillsusa_national_leadership_and_skills_conference/4399/"
+   ],
+   "people": [
+    {
+     "name": "Lisa Spencer",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://lewiscentral.org/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lora Kester",
+     "title": "School Improvement Coordinator Talented & Gifted Coordinator",
+     "where": "district",
+     "source": "https://lewiscentral.org/directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Laurie Thies",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://lewiscentral.org/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Clanton",
+     "title": "District Health Services Coordinator",
+     "where": "district",
+     "source": "https://lewiscentral.org/directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michelle Hoffman",
+     "title": "Associate Principal English Language Learner Coordinator",
+     "where": "Titan Hill Intermediate School",
+     "source": "https://lewiscentral.org/directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lorry Elder",
+     "title": "TeamMates Building Coordinator",
+     "where": "Titan Hill Intermediate School",
+     "source": "https://lewiscentral.org/directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1918120",
+   "name": "MFL MarMac Comm School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.mflmarmac.k12.ia.us/\nCall log:\nnavigating to \"http://www.mflmarmac.k"
+  },
+  {
+   "id": "1918480",
+   "name": "Maple Valley-Anthon Oto Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mvaoschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1918510",
+   "name": "Maquoketa Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.maquoketaschools.org/",
+    "https://www.maquoketaschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Nabb",
+     "title": "Director of Instruction and Student Services",
+     "where": "district",
+     "source": "https://www.maquoketaschools.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1919650",
+   "name": "Monticello Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.monticello.k12.ia.us/",
+    "https://www.monticello.k12.ia.us/",
+    "https://www.monticello.k12.ia.us/congratulations-to-the-music-department-for-another-year-of-being-awarded-as-a-best-community-for-music-education-5th-year-in-a-row/",
+    "https://www.monticello.k12.ia.us/curriculum-instruction/",
+    "https://www.monticello.k12.ia.us/parent-faqs/"
+   ],
+   "people": [
+    {
+     "name": "Cindy Melchert",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.monticello.k12.ia.us/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1920760",
+   "name": "Central Springs Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.centralsprings.net/",
+    "https://www.centralsprings.net/contact-us",
+    "https://www.centralsprings.net/district/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Brian Fessler",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.centralsprings.net/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1921600",
+   "name": "Odebolt Arthur Battle Creek Ida Grove Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oabcig.org/",
+    "https://www.oabcig.org/page/curriculum-instruction-and-assessment",
+    "https://www.oabcig.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1921840",
+   "name": "Osage Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.osageschools.com/",
+    "https://www.osageschools.com/departments",
+    "https://www.osageschools.com/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Molly Ferrell",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.osageschools.com/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Hoppel",
+     "title": "Activity Director / Head Boys Track Coach",
+     "where": "district",
+     "source": "https://www.osageschools.com/staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1921870",
+   "name": "Oskaloosa Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oskyschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1923340",
+   "name": "Postville Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.postvilleschools.com/",
+    "https://www.postvilleschools.com/postville-school-district/curriculum",
+    "https://www.postvilleschools.com/postville-school-district/teacher-leadership"
+   ],
+   "people": [
+    {
+     "name": "Danielle Rose",
+     "title": "K-12 Curriculum Director/ Preschool Administrator",
+     "where": "district",
+     "source": "https://www.postvilleschools.com/postville-school-district/teacher-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Brendan Knudtson",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.postvilleschools.com/postville-school-district/teacher-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Zach Corsbie",
+     "title": "9-12 Athletic Director",
+     "where": "Postville Jr/Sr High School",
+     "source": "https://www.postvilleschools.com/postville-school-district/teacher-leadership",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Karen Hertges",
+     "title": "Elementary 504 Coordinator",
+     "where": "district",
+     "source": "https://www.postvilleschools.com/postville-school-district/teacher-leadership",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brendan Knudtson",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.postvilleschools.com/postville-school-district/teacher-leadership",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1924660",
+   "name": "Rock Valley Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.rvcsd.org/en-US",
+    "https://www.rvcsd.org/en-US?orgId=8d46bec8-1bac-4c64-9418-11f20f282bbb",
+    "https://www.rvcsd.org/en-US/pages/a8cea58b-56e9-48cb-ba1f-c6948699d625"
+   ],
+   "people": [
+    {
+     "name": "Janice Luevano",
+     "title": "Instructional Coach & ESL Director",
+     "where": "district",
+     "source": "https://www.rvcsd.org/en-US/pages/a8cea58b-56e9-48cb-ba1f-c6948699d625",
+     "confidence": "high"
+    },
+    {
+     "name": "April Suter",
+     "title": "Success Coordinator",
+     "where": "district",
+     "source": "https://www.rvcsd.org/en-US/pages/a8cea58b-56e9-48cb-ba1f-c6948699d625",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1925590",
+   "name": "Sergeant Bluff-Luton Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.sblschools.com/",
+    "https://www.sblschools.com/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Brad McCauley",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.sblschools.com/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alissah Albert",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.sblschools.com/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1925980",
+   "name": "Sheldon Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sheldonschools.com/",
+    "https://www.sheldonschools.com/page/high-quality-instructional-materials",
+    "https://www.sheldonschools.com/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1926580",
+   "name": "Solon Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.solon.k12.ia.us/",
+    "https://www.solon.k12.ia.us/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1927500",
+   "name": "West Central Valley Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wcvwildcats.org/",
+    "https://www.wcvwildcats.org/vnews/display.v/SEC/Departments",
+    "https://www.wcvwildcats.org/vnews/display.v/SEC/Departments%7CLibrary%20and%20Media",
+    "https://www.wcvwildcats.org/vnews/display.v/SEC/Departments%7CSpecial%20Education",
+    "https://www.wcvwildcats.org/vnews/display.v/SEC/Departments%7CStudents%20Art"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1927600",
+   "name": "Sumner-Fredericksburg Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sfcougars.org/",
+    "https://www.sfcougars.org/o/sfs/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

@@ -413,6 +413,108 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1001280",
+   "name": "New Castle County Vocational-Technical School District",
+   "status": "found",
+   "pages": [
+    "https://www.nccvotech.com/",
+    "https://www.nccvotech.com/apps/pages/staff",
+    "https://www.nccvotech.com/apps/pages/index.jsp?uREC_ID=1820826&type=d&pREC_ID=2154338",
+    "https://www.nccvotech.com/apps/pages/index.jsp?uREC_ID=2154989&type=d",
+    "https://www.nccvotech.com/apps/pages/index.jsp?uREC_ID=2154989&type=d&pREC_ID=2169817"
+   ],
+   "people": [
+    {
+     "name": "Dr. Stan Spoor",
+     "title": "Director of Student Services & District Programs",
+     "where": "district",
+     "source": "https://www.nccvotech.com/apps/pages/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Sharon Horrocks",
+     "title": "Supervisor of Exceptional Children & Title I Programs",
+     "where": "district",
+     "source": "https://www.nccvotech.com/apps/pages/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Tristan Spates",
+     "title": "District Transition Coordinator",
+     "where": "district",
+     "source": "https://www.nccvotech.com/apps/pages/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Joe Kruemmer",
+     "title": "Special Services Compliance Coordinator",
+     "where": "district",
+     "source": "https://www.nccvotech.com/apps/pages/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Shanta Reynolds",
+     "title": "Director of Teaching, Learning & Equity",
+     "where": "district",
+     "source": "https://www.nccvotech.com/apps/pages/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jermaine Williams",
+     "title": "Supervisor of CTE",
+     "where": "district",
+     "source": "https://www.nccvotech.com/apps/pages/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mark Wilson",
+     "title": "AED Supervisor of Apprenticeship and Technical Training Programs",
+     "where": "district",
+     "source": "https://www.nccvotech.com/apps/pages/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Gail Nowak",
+     "title": "ESL/IELCE Coordinator",
+     "where": "district",
+     "source": "https://www.nccvotech.com/apps/pages/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Autumn Naegle Groves",
+     "title": "Coordinator/Counselor",
+     "where": "district",
+     "source": "https://www.nccvotech.com/apps/pages/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jen Morrow",
+     "title": "ABE/GED Coordinator",
+     "where": "district",
+     "source": "https://www.nccvotech.com/apps/pages/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jacqueline Hawkes",
+     "title": "Supervisor of Delaware Skills Center",
+     "where": "Delaware Skills Center",
+     "source": "https://www.nccvotech.com/apps/pages/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Lynn Williams",
+     "title": "District Transition Coordinator",
+     "where": "district",
+     "source": "https://www.nccvotech.com/apps/pages/index.jsp?uREC_ID=1820826&type=d&pREC_ID=2154338",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
   }
  ]
 }

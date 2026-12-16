@@ -405,6 +405,339 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1741550",
+   "name": "West Chicago ESD 33",
+   "status": "thin_page",
+   "pages": [
+    "https://wego33.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'wego33.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ver'"
+  },
+  {
+   "id": "1700184",
+   "name": "Grundy/Kendall ROE",
+   "status": "thin_page",
+   "pages": [
+    "https://www.roe24.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.roe24.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1700193",
+   "name": "Lake ROE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lake.k12.il.us/",
+    "https://www.lake.k12.il.us/administrator-academy"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700194",
+   "name": "La Salle/Marshall/Putnam ROE",
+   "status": "thin_page",
+   "pages": [
+    "https://www.roe35.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.roe35.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1700221",
+   "name": "Region 06 West Cook ISC 2",
+   "status": "unreachable",
+   "pages": [
+    "https://www.west40.org/",
+    "https://www.west40.org/administrator-academies",
+    "https://www.west40.org/ces-team",
+    "https://www.west40.org/pl-team-1",
+    "https://www.west40.org/sp-team-1"
+   ],
+   "people": [],
+   "note": "JSONDecodeError: Expecting ',' delimiter: line 21 column 176 (char 3438)"
+  },
+  {
+   "id": "1705760",
+   "name": "Bellwood SD 88",
+   "status": "found",
+   "pages": [
+    "https://www.sd88.org/",
+    "https://www.sd88.org/apps/pages/index.jsp?uREC_ID=2572011&type=d&pREC_ID=2751640",
+    "https://www.sd88.org/apps/pages/index.jsp?uREC_ID=2573033&type=d&pREC_ID=2259007",
+    "https://www.sd88.org/apps/pages/index.jsp?uREC_ID=2601837&type=d",
+    "https://www.sd88.org/apps/pages/index.jsp?uREC_ID=2601843&type=d"
+   ],
+   "people": [
+    {
+     "name": "Ms. Tiara Damper",
+     "title": "Director of Special Education & Student Services",
+     "where": "district",
+     "source": "https://www.sd88.org/apps/pages/index.jsp?uREC_ID=2601837&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Tiara Damper",
+     "title": "Director of Special Education and Student Services",
+     "where": "district",
+     "source": "https://www.sd88.org/apps/pages/index.jsp?uREC_ID=2601843&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1707830",
+   "name": "Central CUSD 301",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1708500",
+   "name": "Carmi-White County CUSD 5",
+   "status": "none_listed",
+   "pages": [
+    "https://www.carmischools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1713140",
+   "name": "East Maine SD 63",
+   "status": "found",
+   "pages": [
+    "https://www.emsd63.org/",
+    "https://www.emsd63.org/departments",
+    "https://www.emsd63.org/district-administrators",
+    "https://www.emsd63.org/special-education",
+    "https://emsd63.org/416398_2"
+   ],
+   "people": [
+    {
+     "name": "Erin Sterling",
+     "title": "Director of Multilingual Services",
+     "where": "district",
+     "source": "https://www.emsd63.org/district-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashema Hubbard",
+     "title": "Assistant Director of Special Services",
+     "where": "district",
+     "source": "https://www.emsd63.org/district-administrators",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lindsay Sudol",
+     "title": "Assistant Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.emsd63.org/district-administrators",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1713240",
+   "name": "East Peoria SD 86",
+   "status": "none_listed",
+   "pages": [
+    "https://www.epd86.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1717040",
+   "name": "Woodridge SD 68",
+   "status": "thin_page",
+   "pages": [
+    "https://www.woodridge68.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.woodridge68.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "1721000",
+   "name": "Kewanee CUSD 229",
+   "status": "none_listed",
+   "pages": [
+    "https://kcud229.org/",
+    "https://kcud229.org/242328_3",
+    "https://kcud229.org/grades-k-6-wit-and-wisdom",
+    "https://kcud229.org/242416_3",
+    "https://kcud229.org/district-nursing-staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1721030",
+   "name": "Kildeer Countryside CCSD 96",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kcsd96.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.kcsd96.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "1721270",
+   "name": "Kirby SD 140",
+   "status": "found",
+   "pages": [
+    "https://www.ksd140.org/",
+    "https://www.ksd140.org/",
+    "https://www.ksd140.org/central-admin-staff",
+    "https://www.ksd140.org/central-office-staff",
+    "https://www.ksd140.org/district-curriculum-instruction/"
+   ],
+   "people": [
+    {
+     "name": "Michelle O'Connor",
+     "title": "EL/Title I Coordinator",
+     "where": "district",
+     "source": "https://www.ksd140.org/central-admin-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Lauren Cook",
+     "title": "Special Services Program Coordinator",
+     "where": "district",
+     "source": "https://www.ksd140.org/central-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Caitlin Hastings",
+     "title": "Special Services Program Coordinator",
+     "where": "district",
+     "source": "https://www.ksd140.org/central-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Carol O'Keefe",
+     "title": "Senior Special Services Program Coordinator",
+     "where": "district",
+     "source": "https://www.ksd140.org/central-office-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1724330",
+   "name": "Mannheim SD 83",
+   "status": "found",
+   "pages": [
+    "https://www.d83.org/",
+    "https://www.d83.org/article/3184637",
+    "https://www.d83.org/o/d83/page/special-education-programming",
+    "https://www.d83.org/o/d83/page/student-services",
+    "https://www.d83.org/page/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Deanna Laurie",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.d83.org/o/d83/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Jaime Petras",
+     "title": "TAS Supervisor",
+     "where": "district",
+     "source": "https://www.d83.org/o/d83/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Shannon Cribaro",
+     "title": "TAS Supervisor",
+     "where": "district",
+     "source": "https://www.d83.org/o/d83/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Bree Ana Shanas",
+     "title": "TAS Supervisor",
+     "where": "district",
+     "source": "https://www.d83.org/o/d83/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Courington",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.d83.org/page/curriculum-and-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1724480",
+   "name": "Kaneland CUSD 302",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kaneland.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.kaneland.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "1724600",
+   "name": "Marion CUSD 2",
+   "status": "thin_page",
+   "pages": [
+    "https://www.marionunit2.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.marionunit2.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "1725000",
+   "name": "Massac UD 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.massac.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1726310",
+   "name": "Minooka CCSD 201",
+   "status": "thin_page",
+   "pages": [
+    "https://www.min201.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.min201.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "1729190",
+   "name": "Oak Lawn-Hometown SD 123",
+   "status": "none_listed",
+   "pages": [
+    "https://www.d123.org/",
+    "https://www.d123.org/departments",
+    "https://www.d123.org/departments/board-of-education/agendas-minutes",
+    "https://www.d123.org/departments/board-of-education/board-training-tracker",
+    "https://www.d123.org/departments/board-of-education/index"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

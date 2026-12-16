@@ -243,6 +243,290 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "5401530",
+   "name": "Webster County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.boe.webs.k12.wv.us/",
+    "https://www.boe.webs.k12.wv.us/page/special-education",
+    "https://www.boe.webs.k12.wv.us/page/instructional-resources"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401410",
+   "name": "Tucker County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tuckercountyschools.com/",
+    "https://www.tuckercountyschools.com/o/tcs/page/curriculum-curriculummaps"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401590",
+   "name": "Wirt County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.wirtcountyschools.com/",
+    "https://www.wirtcountyschools.com/page/administrative-office",
+    "https://www.wirtcountyschools.com/page/administrative-office-hours",
+    "https://www.wirtcountyschools.com/page/administrative-office-personnel",
+    "https://www.wirtcountyschools.com/page/special-education-services"
+   ],
+   "people": [
+    {
+     "name": "Carla Brown",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.wirtcountyschools.com/page/administrative-office-personnel",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Bailey",
+     "title": "Project AWARE Coordinator",
+     "where": "district",
+     "source": "https://www.wirtcountyschools.com/page/administrative-office-personnel",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5400330",
+   "name": "Gilmer County Schools",
+   "status": "found",
+   "pages": [
+    "https://boe.gilmer.k12.wv.us/",
+    "https://boe.gilmer.k12.wv.us/article/3026854"
+   ],
+   "people": [
+    {
+     "name": "Raven Friend",
+     "title": "Expanded School Mental Health Coordinator",
+     "where": "district",
+     "source": "https://boe.gilmer.k12.wv.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5400063",
+   "name": "Virtual Preparatory Academy of West Virginia",
+   "status": "found",
+   "pages": [
+    "https://westvirginia.virtualpreparatoryacademy.com/",
+    "https://westvirginia.virtualpreparatoryacademy.com/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Gabrielle Burriss",
+     "title": "Testing Coordinator",
+     "where": "district",
+     "source": "https://westvirginia.virtualpreparatoryacademy.com/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Danyelle Schoonmaker",
+     "title": "WVTSS/Title Coordinator",
+     "where": "district",
+     "source": "https://westvirginia.virtualpreparatoryacademy.com/our-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5400064",
+   "name": "West Virginia Virtual Academy",
+   "status": "found",
+   "pages": [
+    "https://wvva.k12.com/",
+    "https://wvva.k12.com/academics/special-programs/",
+    "https://wvva.k12.com/about-our-school/staff-directory/",
+    "https://wvva.k12.com/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Amanda Bailey",
+     "title": "Special Programs Administrator",
+     "where": "district",
+     "source": "https://wvva.k12.com/academics/special-programs/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nicole Colson",
+     "title": "ELL Coordinator",
+     "where": "district",
+     "source": "https://wvva.k12.com/academics/special-programs/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christopher Arbogast",
+     "title": "McKinney-Vento Coordinator",
+     "where": "district",
+     "source": "https://wvva.k12.com/academics/special-programs/",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Arbogast",
+     "title": "Section 504 Coordinator",
+     "where": "district",
+     "source": "https://wvva.k12.com/academics/special-programs/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christopher Arbogast",
+     "title": "Foster Care Coordinator",
+     "where": "district",
+     "source": "https://wvva.k12.com/academics/special-programs/",
+     "confidence": "high"
+    },
+    {
+     "name": "Maria Clendenin",
+     "title": "Elementary Academic Administrator",
+     "where": "district",
+     "source": "https://wvva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nicole Drobish",
+     "title": "Middle School Academic Administrator",
+     "where": "district",
+     "source": "https://wvva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Hillary Hulver-Thorne",
+     "title": "High School Academic Administrator",
+     "where": "district",
+     "source": "https://wvva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Heather Arbogast",
+     "title": "Child Find Coordinator",
+     "where": "district",
+     "source": "https://wvva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christopher Arbogast",
+     "title": "Child Find Coordinator",
+     "where": "district",
+     "source": "https://wvva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "James Conley",
+     "title": "At Risk Coordinator",
+     "where": "district",
+     "source": "https://wvva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Ellis",
+     "title": "MTSS Coordinator",
+     "where": "district",
+     "source": "https://wvva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeremy Greene",
+     "title": "CRE Coordinator",
+     "where": "district",
+     "source": "https://wvva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kathryn Hurst",
+     "title": "At Risk Coordinator",
+     "where": "district",
+     "source": "https://wvva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5401621",
+   "name": "WV School For The Deaf & Blind",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wvsdb2.state.k12.wv.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401652",
+   "name": "West Virginia Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westvirginiaacademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401654",
+   "name": "Wisdom Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wisdomacademywv.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401655",
+   "name": "Mary Phalen Leadership Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://plawv.org/",
+    "https://plawv.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401651",
+   "name": "WIN Academy at BVCTC",
+   "status": "found",
+   "pages": [
+    "http://www.bridgevalley.edu/winacademy/index.html",
+    "https://www.bridgevalley.edu/directory/index.html",
+    "https://www.bridgevalley.edu/offices/president/college-leadership.html",
+    "https://www.bridgevalley.edu/student-services/index.html",
+    "https://www.bridgevalley.edu/winacademy/academics-curriculum.html"
+   ],
+   "people": [
+    {
+     "name": "Phoebe Greco",
+     "title": "Coordinator of High School Programs",
+     "where": "district",
+     "source": "http://www.bridgevalley.edu/winacademy/index.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

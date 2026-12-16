@@ -9,6 +9,8 @@ Problems:
   ambiguous_head   2+ people with the same plain head title (Superintendent / Principal / Director)
                    from one state file for one organization, and nothing to tell which is real
   duplicate_spelling  same organization, same last name, first names one letter apart (Eric / Erich)
+  same_person      checked by hand: an old name of someone listed under their current name (sources/same_person.csv),
+                   e.g. a maiden name. Name changes the rules can spot on their own are merged in rma.py export.
   unconfirmed      from a state list that spot checks found out of date (CONFIRM_ONLY): shown only once the
                    school's or district's own website, read by the crawler, names the same person
   gone             a re-check of the website found the page no longer lists them (rma.py crawl --refresh)
@@ -33,6 +35,12 @@ HEADS = {"superintendent": re.compile(r"^(superintendent|supt\.?|superintendent 
                                        r"chief administrator|administrator|head of school)$", re.I),
          "principal": re.compile(r"^(principal|head of school|director|building principal)$", re.I)}
 CONFIRM_ONLY = ("https://app3.doe.k12.ga.us/",)      # Georgia: 3 of 8 spot-checked principals had moved on (Dec 2026)
+# people checked by hand and found not to be administrators (or not in the role listed): sources/not_admins.csv
+_NA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources", "not_admins.csv")
+NOT_ADMIN = {(r["district_id"], r["name"].lower()) for r in csv.DictReader(open(_NA))} if os.path.exists(_NA) else set()
+# the same person under two names, checked by hand: the "old_name" listing is hidden (sources/same_person.csv)
+_SP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources", "same_person.csv")
+OLD_NAME = {(r["district_id"], r["old_name"].strip().lower()) for r in csv.DictReader(open(_SP))} if os.path.exists(_SP) else set()
 HEAD_WORD = re.compile(r"superintendent|principal|head of school|executive director|chief executive|ceo\b", re.I)
 
 
@@ -80,6 +88,10 @@ def audit(con):
             flags[r["id"]] = "stale"
         elif PLACE.search(nm) or len(nm.split()) < 2 or re.search(r"\d", nm):
             flags[r["id"]] = "not_a_person"
+        elif (o["district_id"], nm.lower()) in NOT_ADMIN:
+            flags[r["id"]] = "not_admin"
+        elif (o["district_id"], nm.strip().lower()) in OLD_NAME:
+            flags[r["id"]] = "same_person"
         elif o["kind"] == "district" and r["role"] in ("principal", "assistant_principal") and r["source"] == "state" \
                 and o["district_id"] not in one_school:      # one-school districts: export places them on the school
             flags[r["id"]] = "principal_at_district"

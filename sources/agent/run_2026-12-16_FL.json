@@ -459,6 +459,380 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.gcps.k12.fl.us/\nCall log:\nnavigating to \"http://www.gcps.k12.fl.us/\""
+  },
+  {
+   "id": "1200780",
+   "name": "HENDRY",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hendry-schools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hendry-schools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "1201140",
+   "name": "LEVY",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.levy.k12.fl.us/\", waiting until \"domcontentload"
+  },
+  {
+   "id": "1201950",
+   "name": "WAKULLA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wakullaschooldistrict.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1200540",
+   "name": "FLAGLER",
+   "status": "found",
+   "pages": [
+    "https://www.flaglerschools.com/",
+    "https://www.flaglerschools.com/101313_1",
+    "https://www.flaglerschools.com/363239_2",
+    "https://www.flaglerschools.com/364447_2",
+    "https://www.flaglerschools.com/cirriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "John Fanelli",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.flaglerschools.com/364447_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Douglas Glasco",
+     "title": "Coordinator of Behavior and Conduct Management",
+     "where": "district",
+     "source": "https://www.flaglerschools.com/364447_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea McIntyre",
+     "title": "School Choice Coordinator",
+     "where": "district",
+     "source": "https://www.flaglerschools.com/364447_2",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Brandy Williams",
+     "title": "Coordinator of Counseling Services",
+     "where": "district",
+     "source": "https://www.flaglerschools.com/364447_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1201830",
+   "name": "SUWANNEE",
+   "status": "found",
+   "pages": [
+    "https://www.suwannee.k12.fl.us/",
+    "https://www.suwannee.k12.fl.us/documents/departments/facilities/employee-information/536264",
+    "https://www.suwannee.k12.fl.us/documents/departments/federal-programs/grants-and-award-notifications/535870",
+    "https://www.suwannee.k12.fl.us/documents/departments/finance/bids/601630",
+    "https://www.suwannee.k12.fl.us/documents/departments/human-resources/hr-documents/536003"
+   ],
+   "people": [
+    {
+     "name": "Elizabeth Kelley",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.suwannee.k12.fl.us/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1201410",
+   "name": "OKEECHOBEE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.okee.k12.fl.us/",
+    "https://www.okee.k12.fl.us/documents/departments/student-services/english-for-speakers-of-other-languages-(ell)/635305",
+    "https://www.okee.k12.fl.us/page/administrative-services",
+    "https://www.okee.k12.fl.us/page/curriculum-information",
+    "https://www.okee.k12.fl.us/page/grants-special-programs"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1200060",
+   "name": "BAKER",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bakerk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bakerk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "1200120",
+   "name": "BRADFORD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bradfordschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bradfordschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "1200750",
+   "name": "HARDEE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hardee.k12.fl.us/",
+    "https://www.hardee.k12.fl.us/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1200900",
+   "name": "HOLMES",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hdsb.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hdsb.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1202010",
+   "name": "WASHINGTON",
+   "status": "found",
+   "pages": [
+    "https://www.wcsdschools.com/",
+    "https://www.wcsdschools.com/curriculum-and-instruction",
+    "https://www.wcsdschools.com/departments",
+    "https://www.wcsdschools.com/student-ese-services"
+   ],
+   "people": [
+    {
+     "name": "Susan Saunders",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.wcsdschools.com/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Williams",
+     "title": "Director of Exceptional Student Education",
+     "where": "district",
+     "source": "https://www.wcsdschools.com/student-ese-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1200420",
+   "name": "DESOTO",
+   "status": "none_listed",
+   "pages": [
+    "https://www.desotoschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1200450",
+   "name": "DIXIE",
+   "status": "found",
+   "pages": [
+    "https://www.dixie.k12.fl.us/",
+    "https://www.dixie.k12.fl.us/",
+    "https://www.dixie.k12.fl.us/administratorresources",
+    "https://www.dixie.k12.fl.us/curriculumandinstruction",
+    "https://www.dixie.k12.fl.us/studentservicesese"
+   ],
+   "people": [
+    {
+     "name": "Tracy Lee",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.dixie.k12.fl.us/curriculumandinstruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Paul Bennett",
+     "title": "District Coordinator",
+     "where": "district",
+     "source": "https://www.dixie.k12.fl.us/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1200660",
+   "name": "GLADES",
+   "status": "found",
+   "pages": [
+    "https://www.gladesedu.org/",
+    "https://www.gladesedu.org/page/administration1",
+    "https://www.gladesedu.org/page/administrative-services",
+    "https://www.gladesedu.org/page/student-services",
+    "https://www.gladesedu.org/page/instructional-materials-adoption"
+   ],
+   "people": [
+    {
+     "name": "Wendy Mullens",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.gladesedu.org/page/administration1",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Kristen Horn",
+     "title": "Director of Exceptional Student Education",
+     "where": "district",
+     "source": "https://www.gladesedu.org/page/administration1",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1201200",
+   "name": "MADISON",
+   "status": "found",
+   "pages": [
+    "https://www.mcsbfl.us/",
+    "https://www.mcsbfl.us/article/3654645",
+    "https://www.mcsbfl.us/page/curriculum-and-cte",
+    "https://www.mcsbfl.us/page/departments",
+    "https://www.mcsbfl.us/page/esemental-healthstudent-services"
+   ],
+   "people": [
+    {
+     "name": "Dr. Loietta Holmes",
+     "title": "District Coordinator of Curriculum Instruction and CTE",
+     "where": "district",
+     "source": "https://www.mcsbfl.us/page/curriculum-and-cte",
+     "confidence": "high"
+    },
+    {
+     "name": "Keri Bean",
+     "title": "ESE Coordinator",
+     "where": "district",
+     "source": "https://www.mcsbfl.us/page/esemental-healthstudent-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1201170",
+   "name": "LIBERTY",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.lcsbonline.org/\nCall log:\nnavigating to \"http://www.lcsbonline.org/\""
+  },
+  {
+   "id": "1201860",
+   "name": "TAYLOR",
+   "status": "found",
+   "pages": [
+    "https://www.taylor.k12.fl.us/",
+    "https://www.taylor.k12.fl.us/",
+    "https://www.taylor.k12.fl.us/curriculum",
+    "https://www.taylor.k12.fl.us/studentservices"
+   ],
+   "people": [
+    {
+     "name": "Rudd, Jill",
+     "title": "Director of Instruction/Federal Programs",
+     "where": "district",
+     "source": "https://www.taylor.k12.fl.us/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Kamryn Sands",
+     "title": "Supervisor of ESE and Student Services and Section 504 Coordinator",
+     "where": "district",
+     "source": "https://www.taylor.k12.fl.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1200084",
+   "name": "IDEA PUBLIC SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://ideapublicschools.org/states/florida/",
+    "https://ideapublicschools.org/our-approach/curriculum/",
+    "https://ideapublicschools.org/our-approach/curriculum/academy/",
+    "https://ideapublicschools.org/our-approach/curriculum/college-prep/",
+    "https://ideapublicschools.org/our-approach/special-programs/"
+   ],
+   "people": [
+    {
+     "name": "Debra Schoeninger",
+     "title": "Regional Director of Special Programs (Jacksonville)",
+     "where": "district",
+     "source": "https://ideapublicschools.org/our-approach/special-programs/",
+     "confidence": "high"
+    },
+    {
+     "name": "Gwendalyn Alford",
+     "title": "Regional Director of Special Programs (Tampa)",
+     "where": "district",
+     "source": "https://ideapublicschools.org/our-approach/special-programs/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1200210",
+   "name": "CALHOUN",
+   "status": "found",
+   "pages": [
+    "https://www.calhounflschools.org/",
+    "https://www.calhounflschools.org/157477_3",
+    "https://www.calhounflschools.org/administration-of-medication",
+    "https://www.calhounflschools.org/curriculum-and-instruction",
+    "https://www.calhounflschools.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Tracie Taylor",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.calhounflschools.org/157477_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1200630",
+   "name": "GILCHRIST",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://gilchristfl.apptegy.us/\nCall log:\nnavigating to \"http://gilchristfl.appt"
   }
  ]
 }
