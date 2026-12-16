@@ -2787,6 +2787,7 @@ function srcLine(a){
   const from=a.src===0?`the ${esc(stName(a.d.fips))} education department's directory${ok?` (${lnk("source")})`:""}`
     :a.src===2?`a county school directory${ok?` (${lnk("source")})`:""}`
     :a.src===3?"a visitor's correction, reviewed by us"
+    :a.src===5?`the ${esc(stName(a.d.fips))} education department's staff records for 2025-26`
     :a.host?`the ${a.school?"school's":"district's"} website, ${lnk(a.host)}`:"a school or district website";
   const m=/^(\d{4})-(\d{2})/.exec(a.date||""),when=m?` · last checked ${MON[+m[2]-1]} ${m[1]}`:"";
   return`Listed from ${from}${when} ·`;

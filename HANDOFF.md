@@ -163,3 +163,11 @@ Goal (lawyer, Dec 14): the site holds nothing that identifies a rater, even unde
 - Rules are in hosting/firestore.rules; tests in hosting/test/rules.test.mjs (`npm test`, also `.github/workflows/rules-test.yml`).
 - **Rules must be deployed by hand** (`npm run deploy` from the laptop). Until they are, ratings on the test site fail to save, because the old live rules require a sign-in and day dates.
 - **Still for the owner:** in Google Cloud, confirm Data Access audit logs are off for Cloud Firestore and Identity Toolkit, Firebase Hosting's Cloud Logging integration is off, Google Analytics isn't linked, and Auth stays on plain Firebase Auth (not Identity Platform).
+
+## New Jersey staff records (Dec 16, 2026)
+NJ DOE's Certificated / Non-Certificated Staff file for 2025-26 (October 2025 snapshot), received through an OPRA request. The full spreadsheet is **not** in the repo (salaries, degrees, every teacher and aide). `nj_opra.py extract <xlsx>` keeps only administrator job codes (superintendent 0102/0104, business administrators and assistant superintendents 011x/012x, principals and assistant principals 02xx, supervisors 03xx, directors 05xx; coordinators 04xx left out) with name, job code and county/district/school codes → `sources/nj_opra_admins_2025-26.csv`.
+- `python nj_opra.py compare` writes out/nj_opra_compare.md/.csv (new / confirmed / changed / skipped / not in the file).
+- `python nj_opra.py load` runs before every export (crawl.yml, states.yml), source `opra`, dated 2025-10-15. It adds only people no other source lists in that district. Superintendents and principals are never added where the NJ directory (newer) names someone. A school leader whose school isn't on the site is skipped. Rows a newer source later covers are removed on the next run. Nobody is removed from the site for being absent from the file.
+- audit.py keeps these rows from going `stale` until July 1, 2027 (`STALE_UNTIL`); after that they need a crawler or spot-check confirmation, or the 2026-27 file.
+- Profiles say "Listed from the New Jersey education department's staff records for 2025-26 · last checked Oct 2025" (src 5).
+- Bergen County Technical Schools (3401470): automatic rules only; the owner is recused from listings there.

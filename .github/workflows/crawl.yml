@@ -54,6 +54,9 @@ jobs:
             [ "$state" = state ] && continue
             python county_pdf.py "sources/$file" --county "$county" --url "$url" --lea sources/ccd_lea_nj.csv
           done < sources/county_directories.csv
+      - name: NJ staff records (2025-26, records request)
+        if: ${{ !cancelled() }}
+        run: python nj_opra.py load
       - if: ${{ !cancelled() }}
         run: python rma.py export --out out && python rma.py stats
       - name: build the map's per-state data

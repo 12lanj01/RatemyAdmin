@@ -24,6 +24,8 @@ import collections, csv, os, re, sqlite3, sys, time
 
 DB = os.environ.get("RMA_DB") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "rma.sqlite")
 STALE_DAYS, SUPT_DAYS = 365, 270
+# a yearly file published long after its as-of date: it counts as current until the next school year starts
+STALE_UNTIL = {"opra": time.mktime((2027, 7, 1, 0, 0, 0, 0, 0, -1))}   # NJ staff records 2025-26 (nj_opra.py)
 PLACE = re.compile(r"\b(school|schools|elementary|elem|middle|high|secondary|academy|district|center|centre|campus|"
                    r"county|charter|learning|institute|program|preparatory|prep|primary|intermediate|junior|"
                    r"montessori|virtual|online|public|usd|isd|cusd|no\.)\b", re.I)
@@ -74,7 +76,7 @@ def audit(con):
         nm = r["name"] or ""
         if r["gone_at"]:
             flags[r["id"]] = "gone"
-        elif now - checked(r) > STALE_DAYS * 86400:
+        elif now - checked(r) > STALE_DAYS * 86400 and now > STALE_UNTIL.get(r["source"], 0):
             flags[r["id"]] = "stale"
         elif PLACE.search(nm) or len(nm.split()) < 2 or re.search(r"\d", nm):
             flags[r["id"]] = "not_a_person"
