@@ -632,8 +632,8 @@ def cmd_export(a):
         else:
             # re-check with the current filters so old crawls benefit from fixes
             name, title = fix_split_name(name, clean_title(title))
-            # people an agent read off a district page keep their stored role when the title rules don't know it
-            role = classify(title) or (role if source == "agent" else None)
+            # people an agent read off a district page (and NJ staff-record job codes) keep their stored role when the title rules don't know it
+            role = classify(title) or (role if source in ("agent", "opra") else None)
         if not role or (source != "state" and (not looks_like_name(name) or NOT_PERSON_WEB.search(name))) or NOT_PERSON.search(name) \
                 or re.sub(r"\W+", "", name.lower()) == re.sub(r"\W+", "", (oname or "").lower()):
             dropped += 1
@@ -641,7 +641,7 @@ def cmd_export(a):
         dname, dweb = dist.get(did, (district, ""))
         school = oname if kind == "school" else ""
         school_id = oid if kind == "school" else ""
-        if school and source not in ("state", "county"):   # official directories name each person's school directly
+        if school and source not in ("state", "county", "opra"):   # official directories name each person's school directly
             shared = host_of(web) == host_of(dweb) or host_of(src) == host_of(dweb)
             if role in ("superintendent", "central_office"):
                 school = ""                       # district-level people belong to the district

@@ -15,7 +15,7 @@ ADMINS, OUT = sys.argv[1], Path(sys.argv[2])
 OUT.mkdir(parents=True, exist_ok=True)
 SRC = Path(__file__).resolve().parent / "sources"
 ROLE = {"superintendent": 0, "central_office": 1, "principal": 2, "assistant_principal": 3, "supervisor": 4}
-SOURCE = {"state": 0, "scrape": 1, "county": 2, "agent": 1}
+SOURCE = {"state": 0, "scrape": 1, "county": 2, "agent": 1, "opra": 5}
 CLOSED = {"Closed", "Inactive", "Future"}
 
 us = json.load(open(SRC / "us.json"))
@@ -217,7 +217,7 @@ for st in sorted(schools):
                              "withPrin": len({a[3] for a in kept if a[2] == 2 and a[3] >= 0}),
                              "withSupt": len({a[4] for a in kept if a[2] == 0 and not re.search(r"assistant|associate|deputy|area|regional", a[1] or "", re.I)}),
                              "aiSites": ai_read.get(st, (0, 0))[0], "aiRead": ai_read.get(st, (0, 0))[1],
-                             "bySrc": [sum(1 for a in kept if a[5] == v) for v in (0, 1, 2)]}
+                             "bySrc": [sum(1 for a in kept if a[5] in g) for g in ((0, 5), (1,), (2,))]}
 # run status for the console: states the change guard held back, and the spot check's found-rate
 status, src_dir = {}, Path(ADMINS).parent
 try:
