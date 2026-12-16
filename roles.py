@@ -34,6 +34,11 @@ EXCLUDE = re.compile(r"(?<!board )(?<!board/)\bsecretary\b(?! (of|to) the board)
                      r"buildings?|grounds|facilities|maintenance|transportation|food service|nutrition|"
                      r"security|payroll|purchasing|accounts|meet the|message from|welcome from|office of the|confidential|administrative (asst|assistant)|asst\.? to)\b|'s (welcome|corner|message|page|desk|blog)\b", re.I)
 
+# Office staff headings and titles ("School Secretaries", "Administrative Assistants"): a name next to one of
+# these is office staff, even if a principal's title sits two lines further away
+NONADMIN = re.compile(r"\b(secretar(y|ies)|administrative assistants?|admin\.? assistants?|office (manager|assistant|staff)s?|"
+                      r"clerks?|receptionists?|registrars?|aides?|paraprofessionals?|attendance officers?)\b", re.I)
+
 ROLE_LABELS = {
     "superintendent": "Superintendent",
     "principal": "Principal",

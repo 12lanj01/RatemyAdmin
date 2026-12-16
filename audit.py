@@ -33,6 +33,9 @@ HEADS = {"superintendent": re.compile(r"^(superintendent|supt\.?|superintendent 
                                        r"chief administrator|administrator|head of school)$", re.I),
          "principal": re.compile(r"^(principal|head of school|director|building principal)$", re.I)}
 CONFIRM_ONLY = ("https://app3.doe.k12.ga.us/",)      # Georgia: 3 of 8 spot-checked principals had moved on (Dec 2026)
+# people checked by hand and found not to be administrators (or not in the role listed): sources/not_admins.csv
+_NA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources", "not_admins.csv")
+NOT_ADMIN = {(r["district_id"], r["name"].lower()) for r in csv.DictReader(open(_NA))} if os.path.exists(_NA) else set()
 HEAD_WORD = re.compile(r"superintendent|principal|head of school|executive director|chief executive|ceo\b", re.I)
 
 
@@ -80,6 +83,8 @@ def audit(con):
             flags[r["id"]] = "stale"
         elif PLACE.search(nm) or len(nm.split()) < 2 or re.search(r"\d", nm):
             flags[r["id"]] = "not_a_person"
+        elif (o["district_id"], nm.lower()) in NOT_ADMIN:
+            flags[r["id"]] = "not_admin"
         elif o["kind"] == "district" and r["role"] in ("principal", "assistant_principal") and r["source"] == "state" \
                 and o["district_id"] not in one_school:      # one-school districts: export places them on the school
             flags[r["id"]] = "principal_at_district"
