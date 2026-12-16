@@ -1,0 +1,538 @@
+{
+ "state": "MI",
+ "districts": [
+  {
+   "id": "2601980",
+   "name": "Airport Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.airportschools.com/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2602220",
+   "name": "Allegan Public Schools",
+   "status": "found",
+   "pages": [
+    "https://alleganps.org/",
+    "https://alleganps.org/2026/06/food-service-department-will-provide-free-summer-meals-to-aps-students/",
+    "https://alleganps.org/curriculum-instruction",
+    "https://alleganps.org/specialized-instruction",
+    "https://alleganps.org/directory"
+   ],
+   "people": [
+    {
+     "name": "Hillary Baker",
+     "title": "Director of Instructional Services",
+     "where": "district",
+     "source": "https://alleganps.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Cassidy Bloom",
+     "title": "Director of Specialized Instruction",
+     "where": "district",
+     "source": "https://alleganps.org/specialized-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Ron Orr",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://alleganps.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Casey Kroll",
+     "title": "Director of MTSS",
+     "where": "district",
+     "source": "https://alleganps.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2606090",
+   "name": "Bloomfield Hills Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bloomfield.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bloomfield.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "2612450",
+   "name": "Eastpointe Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.eastpointeschools.org//",
+    "https://www.eastpointeschools.org/departments/",
+    "https://www.eastpointeschools.org/departments/curriculum/",
+    "https://www.eastpointeschools.org/departments/curriculum/35j-literacy-grant/",
+    "https://www.eastpointeschools.org/departments/curriculum/district-reproductive-health-information/"
+   ],
+   "people": [
+    {
+     "name": "Lisa Petrella",
+     "title": "Curriculum & Assessment Director",
+     "where": "district",
+     "source": "https://www.eastpointeschools.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Donna Fabian Grossman",
+     "title": "MTSS Coordinator & Homeless Liaison",
+     "where": "district",
+     "source": "https://www.eastpointeschools.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Abernathy",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.eastpointeschools.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Tamiko Walton",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.eastpointeschools.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Paris McCarthy",
+     "title": "Athletics & Activities Director",
+     "where": "district",
+     "source": "https://www.eastpointeschools.org/departments/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2612600",
+   "name": "East Lansing School District",
+   "status": "found",
+   "pages": [
+    "https://elps.us/",
+    "http://elps.us/our-district/departments/businessfinance-/budget-transparency/",
+    "https://elps.us/our-district/departments/",
+    "https://elps.us/our-district/departments/businessfinance-/",
+    "https://elps.us/our-district/departments/curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Precios Armstrong",
+     "title": "Director of Special Education | McKinney Vento Liaison",
+     "where": "district",
+     "source": "https://elps.us/our-district/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Anne Scott",
+     "title": "Supervisor of Sex Education",
+     "where": "district",
+     "source": "https://elps.us/our-district/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Findley",
+     "title": "District Mental Health Coordinator",
+     "where": "district",
+     "source": "https://elps.us/our-district/departments/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2614550",
+   "name": "Flushing Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.flushingschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.flushingschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2614820",
+   "name": "Fraser Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fraser.k12.mi.us/fps"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fraser.k12.mi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2615540",
+   "name": "Garden City Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gardencityschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gardencityschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "2616410",
+   "name": "Grand Ledge Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.glcomets.net//",
+    "https://www.glcomets.net/family-and-student-resources/transportation-department-bus-garage/",
+    "https://www.glcomets.net/ourdistrict/administrativedepartments/",
+    "https://www.glcomets.net/ourdistrict/administrativedepartments/academicservices/",
+    "https://www.glcomets.net/ourdistrict/administrativedepartments/businessoffice/"
+   ],
+   "people": [
+    {
+     "name": "Wendy Seida",
+     "title": "Executive Director of Student Services",
+     "where": "district",
+     "source": "https://www.glcomets.net//",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Bill Albrecht",
+     "title": "Executive Director Curriculum, Instruction & Assessment",
+     "where": "district",
+     "source": "https://www.glcomets.net/ourdistrict/administrativedepartments/academicservices/",
+     "confidence": "high"
+    },
+    {
+     "name": "Abbie Burmeister",
+     "title": "Instructional Supervisor",
+     "where": "district",
+     "source": "https://www.glcomets.net/ourdistrict/administrativedepartments/academicservices/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2617520",
+   "name": "Hamtramck School District of the City of",
+   "status": "found",
+   "pages": [
+    "https://www.hamtramckschools.org/",
+    "https://www.hamtramckschools.org/departments/",
+    "https://www.hamtramckschools.org/departments/adult-education/",
+    "https://www.hamtramckschools.org/departments/athletics/",
+    "https://www.hamtramckschools.org/departments/athletics/facilities/"
+   ],
+   "people": [
+    {
+     "name": "Muntaha AlWashah",
+     "title": "Coordinator",
+     "where": "Hamtramck Adult Education",
+     "source": "https://www.hamtramckschools.org/departments/adult-education/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Ishrak Ismail",
+     "title": "Coordinator",
+     "where": "Hamtramck Adult Education",
+     "source": "https://www.hamtramckschools.org/departments/adult-education/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2618480",
+   "name": "Holt Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.hpsk12.net/",
+    "https://www.hpsk12.net/departments/",
+    "https://www.hpsk12.net/departments/arts/",
+    "https://www.hpsk12.net/departments/athletics/",
+    "https://www.hpsk12.net/departments/curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Max Seidel",
+     "title": "Childcare Director",
+     "where": "Elliot Elementary School",
+     "source": "https://www.hpsk12.net/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Haley Diringer",
+     "title": "High School Athletic Director",
+     "where": "district",
+     "source": "https://www.hpsk12.net/departments/athletics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Gabriel Murley",
+     "title": "High School Assistant Athletic Director",
+     "where": "district",
+     "source": "https://www.hpsk12.net/departments/athletics/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jessica Cotter",
+     "title": "Executive Director of Curriculum and Staff Development",
+     "where": "district",
+     "source": "https://www.hpsk12.net/departments/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Finley",
+     "title": "Pupil Accounting and Data Coordinator",
+     "where": "district",
+     "source": "https://www.hpsk12.net/departments/curriculum/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2618930",
+   "name": "Huron School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.huronschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.huronschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2619250",
+   "name": "Ionia Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ioniaschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ioniaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2621180",
+   "name": "Lapeer Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.lapeerschools.org/",
+    "https://www.lapeerschools.org/page/central-office-leadership-team-colt",
+    "https://www.lapeerschools.org/page/curriculum-plan",
+    "https://www.lapeerschools.org/page/department-of-instruction",
+    "https://www.lapeerschools.org/page/departments"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Tindall",
+     "title": "Executive Director of Special Education",
+     "where": "district",
+     "source": "https://www.lapeerschools.org/page/central-office-leadership-team-colt",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen Jeans",
+     "title": "Supervisor of Pupil Accounting",
+     "where": "district",
+     "source": "https://www.lapeerschools.org/page/department-of-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2622970",
+   "name": "Marshall Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.marshall.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.marshall.k12.mi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2625950",
+   "name": "Northview Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://nvps.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'nvps.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verif'"
+  },
+  {
+   "id": "2629460",
+   "name": "Redford Union Schools District No. 1",
+   "status": "found",
+   "pages": [
+    "https://www.redfordu.k12.mi.us//",
+    "https://www.redfordu.k12.mi.us/beck-education-center/",
+    "https://www.redfordu.k12.mi.us/district/curriculum/",
+    "https://www.redfordu.k12.mi.us/district/special-education/",
+    "https://www.redfordu.k12.mi.us/district/staffdirectory/"
+   ],
+   "people": [
+    {
+     "name": "Tamaran Dillard",
+     "title": "Executive Director of Student Services",
+     "where": "district",
+     "source": "https://www.redfordu.k12.mi.us/district/staffdirectory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Smith",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.redfordu.k12.mi.us/district/staffdirectory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Norton",
+     "title": "Coordinator of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.redfordu.k12.mi.us/district/staffdirectory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2629910",
+   "name": "Riverview Community School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.riverviewschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.riverviewschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2630120",
+   "name": "Romulus Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.romulusk12.org/",
+    "https://www.romulusk12.org/apps/pages/index.jsp?uREC_ID=2848372&type=d",
+    "https://www.romulusk12.org/apps/pages/index.jsp?uREC_ID=4421500&type=d",
+    "http://www.romulusk12.org/apps/contact/",
+    "https://www.romulusk12.org/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Onisia Martin",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.romulusk12.org/apps/pages/index.jsp?uREC_ID=2848372&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Kara Taylor",
+     "title": "EL Coordinator",
+     "where": "district",
+     "source": "https://www.romulusk12.org/apps/pages/index.jsp?uREC_ID=4421500&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2630450",
+   "name": "Saginaw Township Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.stcs.org/",
+    "https://www.stcs.org/documents/departments/community-education/cyber-school/542333",
+    "https://www.stcs.org/page/ell",
+    "https://www.stcs.org/page/learning-curriculum-instruction-and-assessment",
+    "https://www.stcs.org/page/special-services"
+   ],
+   "people": [
+    {
+     "name": "Jamie Hales",
+     "title": "Director of Curriculum and Learning",
+     "where": "district",
+     "source": "https://www.stcs.org/page/learning-curriculum-instruction-and-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Kyle Currie",
+     "title": "MTSS Supervisor",
+     "where": "district",
+     "source": "https://www.stcs.org/page/learning-curriculum-instruction-and-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Smith",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.stcs.org/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Buchman",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.stcs.org/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Brad Gomoluch",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.stcs.org/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexandria Hill",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.stcs.org/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Kempf",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.stcs.org/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Thomas Middlin",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.stcs.org/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Milbourne",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.stcs.org/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Julie VanTol",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.stcs.org/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

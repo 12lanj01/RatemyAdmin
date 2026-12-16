@@ -1,0 +1,408 @@
+{
+ "state": "DC",
+ "districts": [
+  {
+   "id": "1100015",
+   "name": "Meridian PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mpcs-dc.org/",
+    "https://www.mpcs-dc.org/apps/pages/index.jsp?uREC_ID=4405936&type=d&pREC_ID=2634400",
+    "https://www.mpcs-dc.org/apps/alumi_directory/",
+    "https://www.mpcs-dc.org/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100020",
+   "name": "Roots PCS",
+   "status": "thin_page",
+   "pages": [
+    "https://rootspcs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Reconnect Your Domain | Wix.com'; text: \"Create a Website This domain isn't connected to a site If this domain is yours, head to the Domains page in your Wix dashboard. Dreaming of your own domain? Cla\""
+  },
+  {
+   "id": "1100022",
+   "name": "SEED PCS",
+   "status": "found",
+   "pages": [
+    "https://www.seedschooldc.org/",
+    "https://www.seedschooldc.org/school-leadership",
+    "https://www.seedschooldc.org/student-support-services-1",
+    "https://www.seedschooldc.org/contact-us",
+    "https://www.seedschooldc.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Ms. Diandra Best",
+     "title": "Senior Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.seedschooldc.org/school-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Courtney J.J. Lloyd",
+     "title": "Senior Director of Student Life",
+     "where": "district",
+     "source": "https://www.seedschooldc.org/school-leadership",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ms. Anshay B. Tull",
+     "title": "Senior Director of College Knowledge & Advising",
+     "where": "district",
+     "source": "https://www.seedschooldc.org/school-leadership",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100029",
+   "name": "Cedar Tree Academy PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://cedartree-dc.org/",
+    "https://cedartree-dc.org/curriculums/",
+    "https://cedartree-dc.org/contact-us/",
+    "https://cedartree-dc.org/join-our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100032",
+   "name": "Latin American Montessori Bilingual PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lambpcs.org/",
+    "https://www.lambpcs.org/student-support"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100034",
+   "name": "Thurgood Marshall Academy PCS",
+   "status": "thin_page",
+   "pages": [
+    "http://www.thurgoodmarshallacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "1100042",
+   "name": "DC Bilingual PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dcbilingual.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100044",
+   "name": "Mary McLeod Bethune Day Academy PCS",
+   "status": "found",
+   "pages": [
+    "https://www.mmbethune.org/",
+    "https://www.mmbethune.org/apps/pages/index.jsp?uREC_ID=414252&type=d&pREC_ID=1645049",
+    "https://www.mmbethune.org/apps/pages/index.jsp?uREC_ID=414252&type=d&pREC_ID=2629689",
+    "https://www.mmbethune.org/apps/pages/index.jsp?uREC_ID=410263&type=d&pREC_ID=2646231",
+    "https://www.mmbethune.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Tiffany Butler",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.mmbethune.org/apps/pages/index.jsp?uREC_ID=414252&type=d&pREC_ID=1645049",
+     "confidence": "high"
+    },
+    {
+     "name": "Jimia Williams",
+     "title": "Interventionist/Student Support Coordinator",
+     "where": "district",
+     "source": "https://www.mmbethune.org/apps/pages/index.jsp?uREC_ID=414252&type=d&pREC_ID=2629689",
+     "confidence": "high"
+    },
+    {
+     "name": "Rolanda Little",
+     "title": "Social and Emotional Learning Coordinator",
+     "where": "district",
+     "source": "https://www.mmbethune.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Williams-Lee",
+     "title": "Emerging Multilingual Learner Coordinator",
+     "where": "district",
+     "source": "https://www.mmbethune.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100055",
+   "name": "Bridges PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bridgespcs.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100057",
+   "name": "Early Childhood Academy PCS",
+   "status": "found",
+   "pages": [
+    "https://www.ecapcs.org/",
+    "https://www.ecapcs.org/apps/pages/index.jsp?uREC_ID=1381569&type=d&pREC_ID=1645968",
+    "https://www.ecapcs.org/apps/pages/index.jsp?uREC_ID=1381571&type=d&pREC_ID=2528272",
+    "https://www.ecapcs.org/apps/pages/index.jsp?uREC_ID=1442061&type=d&pREC_ID=1604509"
+   ],
+   "people": [
+    {
+     "name": "Amia Johnson",
+     "title": "Director of Math K-3",
+     "where": "district",
+     "source": "https://www.ecapcs.org/apps/pages/index.jsp?uREC_ID=1381569&type=d&pREC_ID=1645968",
+     "confidence": "high"
+    },
+    {
+     "name": "Caelin Hamann",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.ecapcs.org/apps/pages/index.jsp?uREC_ID=1381569&type=d&pREC_ID=1645968",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100058",
+   "name": "Howard University Middle School of Mathematics and Science P",
+   "status": "none_listed",
+   "pages": [
+    "https://hu-ms2.org/",
+    "https://hu-ms2.org/why/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100064",
+   "name": "St. Coletta Special Education PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stcoletta.org/",
+    "https://www.stcoletta.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100072",
+   "name": "Achievement Preparatory Academy PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://achievementprep.org/",
+    "https://achievementprep.org/our-story/our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100077",
+   "name": "Washington Yu Ying PCS",
+   "status": "found",
+   "pages": [
+    "https://www.washingtonyuying.org/",
+    "https://www.washingtonyuying.org/leadership",
+    "https://www.washingtonyuying.org/contact-us",
+    "https://www.washingtonyuying.org/join-our-team",
+    "https://www.washingtonyuying.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Aini Fang",
+     "title": "Director of Chinese Language",
+     "where": "district",
+     "source": "https://www.washingtonyuying.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Allison (Ally) Tyler",
+     "title": "Director of Learning Support, EC",
+     "where": "district",
+     "source": "https://www.washingtonyuying.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100080",
+   "name": "Inspired Teaching Demonstration PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://inspiredteachingschool.org/",
+    "https://inspiredteachingschool.org/curriculum-overview",
+    "https://inspiredteachingschool.org/curriculum-overview/ece-curriculum",
+    "https://inspiredteachingschool.org/curriculum-overview/ele-curriculum",
+    "https://inspiredteachingschool.org/curriculum-overview/ms-curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100081",
+   "name": "Shining Stars Montessori Academy PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shiningstarspcs.org/",
+    "https://www.shiningstarspcs.org/apps/contact/",
+    "https://www.shiningstarspcs.org/apps/pages/Staff_Directory?tota11y=true",
+    "https://www.shiningstarspcs.org/apps/pages/index.jsp?uREC_ID=4416938&type=d",
+    "https://www.shiningstarspcs.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100083",
+   "name": "BASIS DC PCS",
+   "status": "found",
+   "pages": [
+    "https://enrollbasis.com/washington-dc/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Trisha Sanghavi",
+     "title": "DIRECTOR OF PLANNING & INSTRUCTION",
+     "where": "district",
+     "source": "https://enrollbasis.com/washington-dc/",
+     "confidence": "high"
+    },
+    {
+     "name": "Candace Farrell",
+     "title": "DIRECTOR OF STUDENT SUPPORT SERVICES",
+     "where": "district",
+     "source": "https://enrollbasis.com/washington-dc/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael McMillon",
+     "title": "DIRECTOR OF STUDENT AFFAIRS",
+     "where": "district",
+     "source": "https://enrollbasis.com/washington-dc/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Rachael McCarthy",
+     "title": "DIRECTOR OF ACADEMIC PROGRAMS",
+     "where": "district",
+     "source": "https://enrollbasis.com/washington-dc/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100084",
+   "name": "Creative Minds International PCS",
+   "status": "found",
+   "pages": [
+    "https://www.creativemindspcs.org/",
+    "https://www.creativemindspcs.org/about/leadership/",
+    "https://www.creativemindspcs.org/academics/international-curriculum/",
+    "https://www.creativemindspcs.org/visit-us/contact/"
+   ],
+   "people": [
+    {
+     "name": "DR. EMMANUEL TAIWO",
+     "title": "Executive Director of Inclusion",
+     "where": "district",
+     "source": "https://www.creativemindspcs.org/about/leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100085",
+   "name": "DC Scholars PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dcscholars.org/",
+    "https://www.dcscholars.org/leadership-team",
+    "https://www.dcscholars.org/contact",
+    "https://www.dcscholars.org/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100088",
+   "name": "Sela PCS",
+   "status": "found",
+   "pages": [
+    "https://selapcs.org/",
+    "https://selapcs.org/curriculum/",
+    "https://selapcs.org/about/our-team/",
+    "https://selapcs.org/contact/"
+   ],
+   "people": [
+    {
+     "name": "Eulysa Artis",
+     "title": "DIRECTOR, SPECIAL EDUCATION",
+     "where": "district",
+     "source": "https://selapcs.org/about/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Samantha Mild",
+     "title": "DIRECTOR, EARLY CHILDHOOD",
+     "where": "district",
+     "source": "https://selapcs.org/about/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shira Bezie",
+     "title": "DIRECTOR, HEBREW",
+     "where": "district",
+     "source": "https://selapcs.org/about/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Joanna Cange",
+     "title": "RECRUITMENT ASSOCIATE + DIRECTOR OF EXTENDED LEARNING",
+     "where": "district",
+     "source": "https://selapcs.org/about/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

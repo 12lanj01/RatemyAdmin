@@ -1,0 +1,411 @@
+{
+ "state": "MS",
+ "districts": [
+  {
+   "id": "2800750",
+   "name": "Cleveland School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cleveland.k12.ms.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cleveland.k12.ms.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2801860",
+   "name": "Hinds County School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hinds.k12.ms.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2802850",
+   "name": "Marshall County School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.marshallcountysd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2800189",
+   "name": "Starkville Oktibbeha Consolidated School District",
+   "status": "found",
+   "pages": [
+    "https://www.starkvillesd.com/",
+    "https://www.starkvillesd.com/about-socsd/administration",
+    "https://www.starkvillesd.com/departments/box-environmental-education-center/index",
+    "https://www.starkvillesd.com/departments/communications/index",
+    "https://www.starkvillesd.com/departments/curriculum-instruction/advanced-math"
+   ],
+   "people": [
+    {
+     "name": "Angela Grant",
+     "title": "Administrative Assistant & Professional Development Coordinator",
+     "where": "district",
+     "source": "https://www.starkvillesd.com/departments/curriculum-instruction/advanced-math",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800195",
+   "name": "Holmes County Consolidated",
+   "status": "thin_page",
+   "pages": [
+    "https://www.holmesccsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.holmesccsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "2800900",
+   "name": "Canton Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://cantonschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'cantonschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "2801090",
+   "name": "Clinton Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.clintonpublicschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.clintonpublicschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "2801200",
+   "name": "Columbus Municipal School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.columbuscityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.columbuscityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "2801290",
+   "name": "Covington County School District",
+   "status": "found",
+   "pages": [
+    "https://www.covingtoncountyschools.org/en-US",
+    "https://www.covingtoncountyschools.org/en-US/pages/582cb644-e6df-4f08-967e-8a172c4b0289"
+   ],
+   "people": [
+    {
+     "name": "Dr. Joanna Barnes",
+     "title": "Assistant Superintendent/Curriculum Director",
+     "where": "district",
+     "source": "https://www.covingtoncountyschools.org/en-US/pages/582cb644-e6df-4f08-967e-8a172c4b0289",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kathleen Canavin",
+     "title": "Early Childhood Director",
+     "where": "district",
+     "source": "https://www.covingtoncountyschools.org/en-US/pages/582cb644-e6df-4f08-967e-8a172c4b0289",
+     "confidence": "high"
+    },
+    {
+     "name": "Donna Craft",
+     "title": "District Test Coordinator/Case Manager",
+     "where": "district",
+     "source": "https://www.covingtoncountyschools.org/en-US/pages/582cb644-e6df-4f08-967e-8a172c4b0289",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Gwen Hitt",
+     "title": "Attendance and Graduation Support Coordinator",
+     "where": "district",
+     "source": "https://www.covingtoncountyschools.org/en-US/pages/582cb644-e6df-4f08-967e-8a172c4b0289",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tanya Pickering",
+     "title": "Special Programs Director",
+     "where": "district",
+     "source": "https://www.covingtoncountyschools.org/en-US/pages/582cb644-e6df-4f08-967e-8a172c4b0289",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2801560",
+   "name": "George County School District",
+   "status": "found",
+   "pages": [
+    "https://www.gcsd.us/",
+    "https://www.gcsd.us/",
+    "https://www.gcsd.us/curriculum",
+    "https://www.gcsd.us/curriculum-instruction-main-page091e0fcd",
+    "https://www.gcsd.us/leadership-academy-2026-2027"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jennifer Mathis, Ed.D. NBCT",
+     "title": "Secondary Curriculum Director",
+     "where": "district",
+     "source": "https://www.gcsd.us/curriculum",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Gina Hataway",
+     "title": "Director of Student Assessment",
+     "where": "district",
+     "source": "https://www.gcsd.us/curriculum",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kristi Kirkwood",
+     "title": "Early Learning Coordinator",
+     "where": "district",
+     "source": "https://www.gcsd.us/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristi Tanner",
+     "title": "Dyslexia Coordinator",
+     "where": "district",
+     "source": "https://www.gcsd.us/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2801800",
+   "name": "Hattiesburg",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hattiesburgpsd.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hattiesburgpsd.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2803660",
+   "name": "Pontotoc County School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pcsd.ms/",
+    "https://www.pcsd.ms/departments/",
+    "https://www.pcsd.ms/departments/athletics",
+    "https://www.pcsd.ms/departments/child-nutrition",
+    "https://www.pcsd.ms/departments/communications"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2803900",
+   "name": "Scott County School District",
+   "status": "found",
+   "pages": [
+    "https://www.scott.k12.ms.us/",
+    "https://www.scott.k12.ms.us/apps/pages/index.jsp?uREC_ID=1350398&type=d&pREC_ID=1539787",
+    "https://www.scott.k12.ms.us/apps/pages/index.jsp?uREC_ID=1351272&type=d",
+    "https://www.scott.k12.ms.us/apps/contact/",
+    "https://www.scott.k12.ms.us/apps/pages/index.jsp?uREC_ID=1705391&type=d&pREC_ID=1868244"
+   ],
+   "people": [
+    {
+     "name": "Ginger Cockrell",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.scott.k12.ms.us/apps/pages/index.jsp?uREC_ID=1351272&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800191",
+   "name": "West Point Consolidated School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westpoint.k12.ms.us/",
+    "https://www.westpoint.k12.ms.us/",
+    "https://www.westpoint.k12.ms.us/administration",
+    "https://www.westpoint.k12.ms.us/curriculumandinstruction",
+    "https://www.westpoint.k12.ms.us/specialservices"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2801050",
+   "name": "Clarksdale Municipal School District",
+   "status": "thin_page",
+   "pages": [
+    "https://cmsdschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'cmsdschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "2802100",
+   "name": "Itawamba County",
+   "status": "thin_page",
+   "pages": [
+    "https://itawambacsd.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'itawambacsd.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "2802460",
+   "name": "Laurel School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.laurelschools.org/",
+    "https://www.laurelschools.org/curriculum/index",
+    "https://www.laurelschools.org/about/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2802820",
+   "name": "Marion County School District",
+   "status": "found",
+   "pages": [
+    "https://www.marionk12.org/",
+    "https://www.marionk12.org/",
+    "https://www.marionk12.org/adminstaff",
+    "https://www.marionk12.org/curriculum",
+    "https://www.marionk12.org/specialservices"
+   ],
+   "people": [
+    {
+     "name": "Alicia Conerly",
+     "title": "Federal Programs Director & MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.marionk12.org/adminstaff",
+     "confidence": "high"
+    },
+    {
+     "name": "Haley Green",
+     "title": "Early Learning Collaborative Coordinator",
+     "where": "district",
+     "source": "https://www.marionk12.org/adminstaff",
+     "confidence": "high"
+    },
+    {
+     "name": "April Young",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.marionk12.org/adminstaff",
+     "confidence": "high"
+    },
+    {
+     "name": "April Young",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.marionk12.org/specialservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Taylor",
+     "title": "Bookkeeper/Secretary/SBAC Coordinator",
+     "where": "district",
+     "source": "https://www.marionk12.org/specialservices",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2802880",
+   "name": "McComb School District",
+   "status": "found",
+   "pages": [
+    "https://www.mccomb.k12.ms.us/",
+    "https://www.mccomb.k12.ms.us/apps/pages/index.jsp?uREC_ID=369237&type=d&pREC_ID=829597",
+    "https://www.mccomb.k12.ms.us/apps/pages/index.jsp?uREC_ID=369593&type=d&pREC_ID=830673",
+    "https://www.mccomb.k12.ms.us/apps/pages/index.jsp?uREC_ID=445509&type=d&pREC_ID=960576",
+    "http://www.mccomb.k12.ms.us/apps/pages/index.jsp?uREC_ID=898074&type=d&pREC_ID=1245033"
+   ],
+   "people": [
+    {
+     "name": "Ms. Delicia Carter",
+     "title": "Director, Special Services Department",
+     "where": "district",
+     "source": "https://www.mccomb.k12.ms.us/apps/pages/index.jsp?uREC_ID=369237&type=d&pREC_ID=829597",
+     "confidence": "high"
+    },
+    {
+     "name": "Tokie Butler",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.mccomb.k12.ms.us/apps/pages/index.jsp?uREC_ID=445509&type=d&pREC_ID=960576",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2803990",
+   "name": "Simpson County School District",
+   "status": "found",
+   "pages": [
+    "https://www.simpson.k12.ms.us/",
+    "https://www.simpson.k12.ms.us/page/administration",
+    "https://www.simpson.k12.ms.us/page/curriculum-and-instruction",
+    "https://www.simpson.k12.ms.us/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Deberah Collins",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.simpson.k12.ms.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Cindy Allbritton",
+     "title": "Alternative Education Coordinator",
+     "where": "Simpson County Achievement Center",
+     "source": "https://www.simpson.k12.ms.us/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kenneth Devine",
+     "title": "Director",
+     "where": "Simpson County Technical Center",
+     "source": "https://www.simpson.k12.ms.us/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

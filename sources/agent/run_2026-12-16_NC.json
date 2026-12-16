@@ -1,0 +1,501 @@
+{
+ "state": "NC",
+ "districts": [
+  {
+   "id": "3704830",
+   "name": "Watauga County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wataugaschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wataugaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3704200",
+   "name": "Scotland County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.scotland.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.scotland.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3700180",
+   "name": "Anson County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ansonschools.org/",
+    "https://www.ansonschools.org/",
+    "https://www.ansonschools.org/District/Department/10-Human-Resources",
+    "https://www.ansonschools.org/District/Department/10-Human-Resources/11646-Parents-Bill-of-Rights.html",
+    "https://www.ansonschools.org/District/Department/11-Maintenance-Custodial"
+   ],
+   "people": [
+    {
+     "name": "Dr. Mary Ratliff",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.ansonschools.org/District/Department/10-Human-Resources/11646-Parents-Bill-of-Rights.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3702190",
+   "name": "Hickory City Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hickoryschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hickoryschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3702340",
+   "name": "Jackson County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.jcpsnc.org/",
+    "https://www.jcpsnc.org/curriculum-and-instruction",
+    "https://www.jcpsnc.org/departments",
+    "https://www.jcpsnc.org/district-leadership",
+    "https://www.jcpsnc.org/student-support-services"
+   ],
+   "people": [
+    {
+     "name": "Laura Dills",
+     "title": "Executive Director of Federal Programs & Elementary Education",
+     "where": "district",
+     "source": "https://www.jcpsnc.org/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Brent Speckhardt",
+     "title": "Director of Professional Development & Teacher Growth",
+     "where": "district",
+     "source": "https://www.jcpsnc.org/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Janet Roberts",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.jcpsnc.org/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Petra Giles",
+     "title": "EC Preschool Coordinator",
+     "where": "district",
+     "source": "https://www.jcpsnc.org/student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3702430",
+   "name": "Kannapolis City Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kcs.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.kcs.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3702880",
+   "name": "Martin County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.martin.k12.nc.us/",
+    "https://www.martin.k12.nc.us/staff"
+   ],
+   "people": [
+    {
+     "name": "DR. LISA BOWEN",
+     "title": "Executive Director of Human Resources and Exceptional Children",
+     "where": "district",
+     "source": "https://www.martin.k12.nc.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "KIMBERLY LILLEY",
+     "title": "Director of K-5 Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.martin.k12.nc.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "GWEN HUGHSON",
+     "title": "Director of 6-12 Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.martin.k12.nc.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "DR. AMY DRAPER",
+     "title": "Director or Career and Technical Education",
+     "where": "district",
+     "source": "https://www.martin.k12.nc.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "ASIM MCGILL",
+     "title": "Student Services Coordinator/District Athletic Director",
+     "where": "district",
+     "source": "https://www.martin.k12.nc.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "AMY EMERSON",
+     "title": "Preschool Coordinator",
+     "where": "district",
+     "source": "https://www.martin.k12.nc.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "LEIGH ANN HUDSON",
+     "title": "Assistant Director of Exceptional Children & MTSS",
+     "where": "district",
+     "source": "https://www.martin.k12.nc.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "RANA BEACH",
+     "title": "Director of Accountability and Federal Programs",
+     "where": "district",
+     "source": "https://www.martin.k12.nc.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3703120",
+   "name": "Mooresville Graded School District",
+   "status": "found",
+   "pages": [
+    "https://www.mgsd.k12.nc.us/",
+    "https://www.mgsd.k12.nc.us/curriculum-and-instruction",
+    "https://www.mgsd.k12.nc.us/mgsd-departments",
+    "https://www.mgsd.k12.nc.us/student-services",
+    "https://www.mgsd.k12.nc.us/65097_2?_gl=1*bb7hws*_ga*MTc3MDk3NTM5NC4xNzg3NTc4OTc5*_ga_FN6KPGVNPK*czE3ODc1ODYzMDMkbzIkZzEkdDE3ODc1ODYzNDUkajE4JGwwJGgxNzc4OTg4Mjc0"
+   ],
+   "people": [
+    {
+     "name": "Tracey Waid, Ed.D.",
+     "title": "Director of Secondary Instruction",
+     "where": "district",
+     "source": "https://www.mgsd.k12.nc.us/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Jemma Conley",
+     "title": "Director of Elementary Instruction",
+     "where": "district",
+     "source": "https://www.mgsd.k12.nc.us/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Hannah Allen",
+     "title": "McKinney Vento Coordinator",
+     "where": "district",
+     "source": "https://www.mgsd.k12.nc.us/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3704530",
+   "name": "Transylvania County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.tcsnc.org/",
+    "https://www.tcsnc.org/page/departments",
+    "https://www.tcsnc.org/page/student-services",
+    "https://www.tcsnc.org/page/instructionalframework"
+   ],
+   "people": [
+    {
+     "name": "Tonya James",
+     "title": "Director of Exceptional Children and Early Learning",
+     "where": "district",
+     "source": "https://www.tcsnc.org/page/departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Mark Ellenberger",
+     "title": "County Athletic Director",
+     "where": "district",
+     "source": "https://www.tcsnc.org/page/departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Courtney Owen",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.tcsnc.org/page/departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Tom Sweet",
+     "title": "Director of PowerSchool, Drivers Ed, Testing and School Accountability",
+     "where": "district",
+     "source": "https://www.tcsnc.org/page/departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Kerry Putnam",
+     "title": "Director of Career-Technical Education and Facilities",
+     "where": "district",
+     "source": "https://www.tcsnc.org/page/departments",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700240",
+   "name": "Asheboro City Schools",
+   "status": "found",
+   "pages": [
+    "https://www.asheboro.k12.nc.us/",
+    "https://www.asheboro.k12.nc.us/CurriculumandInstructionpage.aspx",
+    "https://www.asheboro.k12.nc.us/Departments.aspx",
+    "https://www.asheboro.k12.nc.us/DirectoryofSchools.aspx"
+   ],
+   "people": [
+    {
+     "name": "Deanna Wiles",
+     "title": "Director of Curriculum & Academic Programs",
+     "where": "district",
+     "source": "https://www.asheboro.k12.nc.us/CurriculumandInstructionpage.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Ana Floyd",
+     "title": "Director of School Improvement & Professional Development",
+     "where": "district",
+     "source": "https://www.asheboro.k12.nc.us/CurriculumandInstructionpage.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Beth Cox",
+     "title": "CTE Curriculum and Instructional Management Coordinator",
+     "where": "district",
+     "source": "https://www.asheboro.k12.nc.us/CurriculumandInstructionpage.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Melvin Diggs",
+     "title": "Director of EC Services",
+     "where": "district",
+     "source": "https://www.asheboro.k12.nc.us/CurriculumandInstructionpage.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Rousseau",
+     "title": "EC Coordinator",
+     "where": "district",
+     "source": "https://www.asheboro.k12.nc.us/CurriculumandInstructionpage.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Holly White",
+     "title": "Pre-school Coordinator",
+     "where": "Early Childhood Development Center",
+     "source": "https://www.asheboro.k12.nc.us/DirectoryofSchools.aspx",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700270",
+   "name": "Asheville City Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ashevillecityschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ashevillecityschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "3700300",
+   "name": "Avery County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.averyschools.net/",
+    "https://www.averyschools.net/page/6-12-curriculum",
+    "https://www.averyschools.net/page/acs-elementary-curriculum",
+    "https://www.averyschools.net/page/curriculum-and-instruction",
+    "https://www.averyschools.net/o/acs/page/itf-resources"
+   ],
+   "people": [
+    {
+     "name": "Amanda Guy",
+     "title": "COORDINATOR of Pre-Kindergarten",
+     "where": "district",
+     "source": "https://www.averyschools.net/page/curriculum-and-instruction",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3702160",
+   "name": "Hertford County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hertford.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hertford.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3702640",
+   "name": "Lexington City Schools",
+   "status": "found",
+   "pages": [
+    "https://www.lexcs.org/",
+    "https://www.lexcs.org/o/lcs/page/transportation-department",
+    "https://www.lexcs.org/page/cte",
+    "https://www.lexcs.org/page/curriculum-dept",
+    "https://www.lexcs.org/page/office-of-assistant-superintendent-of"
+   ],
+   "people": [
+    {
+     "name": "April Thompson",
+     "title": "Senior Director of Career & Technical Education, Student Services and Special Programs",
+     "where": "district",
+     "source": "https://www.lexcs.org/page/cte",
+     "confidence": "high"
+    },
+    {
+     "name": "Tracy Marsh",
+     "title": "CTE Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.lexcs.org/page/cte",
+     "confidence": "high"
+    },
+    {
+     "name": "Nathan Tongel",
+     "title": "CTE, CIMC and SP Coordinator",
+     "where": "district",
+     "source": "https://www.lexcs.org/page/cte",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3702820",
+   "name": "Madison County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.madisonk12.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.madisonk12.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3703360",
+   "name": "Newton Conover City Schools",
+   "status": "found",
+   "pages": [
+    "https://www.newton-conover.org/",
+    "https://www.newton-conover.org/page/central-office-department-contacts",
+    "https://www.newton-conover.org/page/curriculum",
+    "https://www.newton-conover.org/page/k-12-curriculum",
+    "https://www.newton-conover.org/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Jessica Sherrill",
+     "title": "Director of Exceptional Children",
+     "where": "district",
+     "source": "https://www.newton-conover.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Cindy Geddes",
+     "title": "Director of Accountability and Technology",
+     "where": "district",
+     "source": "https://www.newton-conover.org/page/curriculum",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Angelo Palozzi",
+     "title": "Director of CTE",
+     "where": "district",
+     "source": "https://www.newton-conover.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Angie Sigmon",
+     "title": "K-8 Director",
+     "where": "district",
+     "source": "https://www.newton-conover.org/page/curriculum",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3703720",
+   "name": "Polk County Schools",
+   "status": "thin_page",
+   "pages": [
+    "http://www.polkschools.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.55:1797396575.045"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'polkschools.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable co'"
+  },
+  {
+   "id": "3700210",
+   "name": "Ashe County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.asheschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.asheschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3700360",
+   "name": "Bertie County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bertie.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bertie.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3700660",
+   "name": "Caswell County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.caswell.k12.nc.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.caswell.k12.nc.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  }
+ ]
+}

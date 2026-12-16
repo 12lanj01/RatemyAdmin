@@ -1,0 +1,291 @@
+{
+ "state": "KS",
+ "districts": [
+  {
+   "id": "2000002",
+   "name": "Smoky Valley",
+   "status": "found",
+   "pages": [
+    "https://www.smokyvalley.org/",
+    "https://www.smokyvalley.org/special-education-2"
+   ],
+   "people": [
+    {
+     "name": "Katherine Herrman",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.smokyvalley.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2000004",
+   "name": "Rock Creek",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd323.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000012",
+   "name": "Barnes",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd223.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000349",
+   "name": "Central Plains",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd112.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2003390",
+   "name": "Chaparral Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd361.org/",
+    "https://www.usd361.org/page/student-services",
+    "https://www.usd361.org/page/district-office",
+    "https://www.usd361.org/page/district-officesupport-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2003540",
+   "name": "Atchison Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd409.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2003720",
+   "name": "Baldwin City",
+   "status": "found",
+   "pages": [
+    "https://www.usd348.com/",
+    "https://www.usd348.com/for-parents/academic-services/curriculum/",
+    "https://www.usd348.com/for-parents/kansas-department-of-education/",
+    "https://www.usd348.com/schools/besic/curriculumassessment-information/"
+   ],
+   "people": [
+    {
+     "name": "Ashlea Troth",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://www.usd348.com/for-parents/academic-services/curriculum/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2003810",
+   "name": "Baxter Springs",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd508.org/",
+    "https://www.usd508.org/District/Department/3-Baxter-Springs-High-School",
+    "https://www.usd508.org/District/Department/4-Baxter-Springs-Middle-School",
+    "https://www.usd508.org/District/Department/5-Central-Elementary-School",
+    "https://www.usd508.org/District/Department/6-Lincoln-Elementary-School"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2003960",
+   "name": "Twin Valley",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd240.org/",
+    "https://www.usd240.org/page/curriculum-and-resources",
+    "https://www.usd240.org/page/contact-us",
+    "https://www.usd240.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2004560",
+   "name": "Vermillion",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd380.com/",
+    "https://www.usd380.com/page/our-curricu"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2004590",
+   "name": "Chanute Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.usd413.org/",
+    "https://www.usd413.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Angie VanLeeuwen",
+     "title": "SPARKWHEEL - STUDENT SUPPORT COORDINATOR",
+     "where": "ELEMENTARY",
+     "source": "https://www.usd413.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Chase Reed",
+     "title": "DISTRICT PBIS COORDINATOR",
+     "where": "district",
+     "source": "https://www.usd413.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Korenne Wolken",
+     "title": "ANW COORDINATOR",
+     "where": "ELEMENTARY",
+     "source": "https://www.usd413.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristan Costin",
+     "title": "ESC COORDINATOR",
+     "where": "district",
+     "source": "https://www.usd413.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Marsha Stipp",
+     "title": "DIRECTOR OF HEALTH SERVICES",
+     "where": "ELEMENTARY",
+     "source": "https://www.usd413.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nick Nothern",
+     "title": "ATHLETICS/ACTIVITIES DIRECTOR",
+     "where": "CHS",
+     "source": "https://www.usd413.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2004980",
+   "name": "Coffeyville",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cvilleschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cvilleschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2006270",
+   "name": "Fredonia",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fredoniaks.com/",
+    "https://www.fredoniaks.com/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2006330",
+   "name": "Fort Leavenworth",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd207.org/",
+    "https://www.usd207.org/apps/pages/index.jsp?uREC_ID=1904830&type=d&pREC_ID=2341729",
+    "https://www.usd207.org/apps/pages/index.jsp?uREC_ID=261181&type=d&pREC_ID=591522",
+    "https://www.usd207.org/apps/pages/index.jsp?uREC_ID=262512&type=d&pREC_ID=591445"
+   ],
+   "people": [],
+   "note": "skip https://www.usd207.org/apps/pages/index.jsp?uREC_ID=262512&type=d&pREC_ID=591447: Error; "
+  },
+  {
+   "id": "2006450",
+   "name": "Garnett",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd365.org/",
+    "https://www.usd365.org/69953_2",
+    "https://www.usd365.org/80854_2",
+    "https://www.usd365.org/85548_2",
+    "https://www.usd365.org/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2006930",
+   "name": "Southern Lyon County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd252.org/",
+    "https://www.usd252.org/page/district-office"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2006960",
+   "name": "Haven Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.havenschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2007320",
+   "name": "Hoisington",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd431.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2007380",
+   "name": "Holton",
+   "status": "none_listed",
+   "pages": [
+    "https://www.holtonks.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2007440",
+   "name": "Rural Vista",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd481.org/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

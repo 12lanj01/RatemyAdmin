@@ -1,0 +1,365 @@
+{
+ "state": "OH",
+ "districts": [
+  {
+   "id": "3904353",
+   "name": "Barberton City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.barbertonschools.org/",
+    "https://www.barbertonschools.org/Transportation.aspx",
+    "https://www.barbertonschools.org/directory.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904354",
+   "name": "Bay Village City",
+   "status": "found",
+   "pages": [
+    "https://www.bayk12.org/",
+    "https://www.bayk12.org/page/curriculum",
+    "https://www.bayk12.org/page/student-services",
+    "https://www.bayk12.org/page/contact-us",
+    "https://www.bayk12.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Lindsey Holeman",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.bayk12.org/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Accavallo",
+     "title": "District Reading Coordinator",
+     "where": "district",
+     "source": "https://www.bayk12.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Matt Spellman",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.bayk12.org/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904355",
+   "name": "Beachwood City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.beachwoodschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.beachwoodschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904360",
+   "name": "Berea City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.berea.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.berea.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3904369",
+   "name": "Cambridge City",
+   "status": "found",
+   "pages": [
+    "https://www.cambridgecityschools.org/",
+    "https://www.cambridgecityschools.org/GuidanceDepartment.aspx",
+    "https://www.cambridgecityschools.org/K-5CurriculumandAssessment.aspx",
+    "https://www.cambridgecityschools.org/StudentServicesDepartment.aspx",
+    "https://www.cambridgecityschools.org/Contact.aspx"
+   ],
+   "people": [
+    {
+     "name": "Carmen Feldner",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.cambridgecityschools.org/StudentServicesDepartment.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Shelby Stillion",
+     "title": "Preschool Director and IEP Compliance",
+     "where": "district",
+     "source": "https://www.cambridgecityschools.org/StudentServicesDepartment.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904374",
+   "name": "Chillicothe City",
+   "status": "found",
+   "pages": [
+    "https://www.chillicothe.k12.oh.us/",
+    "https://www.chillicothe.k12.oh.us/page/central-office",
+    "https://www.chillicothe.k12.oh.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Dana Letts",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.chillicothe.k12.oh.us/page/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Joshua Tripp",
+     "title": "Assistant Director of Special Services",
+     "where": "district",
+     "source": "https://www.chillicothe.k12.oh.us/page/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Knute Bonner",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.chillicothe.k12.oh.us/page/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Joshua Tripp",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.chillicothe.k12.oh.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904377",
+   "name": "Claymont City",
+   "status": "found",
+   "pages": [
+    "https://www.claymontschools.org/",
+    "https://www.claymontschools.org/",
+    "https://www.claymontschools.org/CurriculumDepartment.aspx",
+    "https://www.claymontschools.org/SpecialServices.aspx",
+    "https://www.claymontschools.org/TransportationDepartment.aspx"
+   ],
+   "people": [
+    {
+     "name": "Greg Grant",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.claymontschools.org/SpecialServices.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904389",
+   "name": "Dover City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dovertornadoes.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904403",
+   "name": "Gallipolis City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gallipoliscityschools.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gallipoliscityschools.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displa'"
+  },
+  {
+   "id": "3904404",
+   "name": "Garfield Heights City Schools",
+   "status": "found",
+   "pages": [
+    "https://www.garfieldheightscityschools.com/",
+    "https://www.garfieldheightscityschools.com/staff"
+   ],
+   "people": [
+    {
+     "name": "ALEXANDRIA BERRY",
+     "title": "Pupil Services Supervisor",
+     "where": "district",
+     "source": "https://www.garfieldheightscityschools.com/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "MATTHEW BRYAN",
+     "title": "Special Ed Supervisor",
+     "where": "district",
+     "source": "https://www.garfieldheightscityschools.com/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "FELICIA CURTAIN",
+     "title": "Supervisor of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.garfieldheightscityschools.com/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904405",
+   "name": "Geneva Area City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.genevaschools.org/",
+    "https://www.genevaschools.org/page/curriculum-and-instruction",
+    "https://www.genevaschools.org/page/departments",
+    "https://www.genevaschools.org/page/special-education-department",
+    "https://www.genevaschools.org/page/technology-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904412",
+   "name": "Hillsboro City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hillsboro.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hillsboro.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3904415",
+   "name": "Jackson City",
+   "status": "found",
+   "pages": [
+    "https://www.jcs.k12.oh.us/",
+    "https://www.jcs.k12.oh.us/page/contact-us",
+    "https://www.jcs.k12.oh.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Scott Lowe",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.jcs.k12.oh.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenny Williams",
+     "title": "TAG Coordinator",
+     "where": "district",
+     "source": "https://www.jcs.k12.oh.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904421",
+   "name": "Lebanon City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lebanonschools.org/",
+    "http://www.lebanonschools.org/departments/student-registration/",
+    "https://www.lebanonschools.org/departments/",
+    "https://www.lebanonschools.org/departments/board-of-education/",
+    "https://www.lebanonschools.org/departments/business-office/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904430",
+   "name": "Maple Heights City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mapleschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904435",
+   "name": "Massillon City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.massillonschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904436",
+   "name": "Maumee City",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904441",
+   "name": "Mt Healthy City",
+   "status": "found",
+   "pages": [
+    "https://www.mthcs.org/",
+    "https://www.mthcs.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Leslie Touassi",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.mthcs.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Marshall",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.mthcs.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jason Sparks",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.mthcs.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904453",
+   "name": "North Ridgeville City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nrcs.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nrcs.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "3904458",
+   "name": "Oakwood City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oakwoodschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oakwoodschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  }
+ ]
+}

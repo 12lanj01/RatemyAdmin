@@ -1,0 +1,508 @@
+{
+ "state": "AR",
+ "districts": [
+  {
+   "id": "0500431",
+   "name": "UACCB TECHNICAL CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.uaccb.edu/",
+    "https://www.uaccb.edu/news/uaccb-recognizes-paramedic-students-for-leadership-clinical-and-academic-excellence/",
+    "https://www.uaccb.edu/contact/",
+    "https://www.uaccb.edu/faculty-and-staff/"
+   ],
+   "people": [
+    {
+     "name": "Cassidy Mitchell",
+     "title": "Director of Workforce & Career Development",
+     "where": "district",
+     "source": "https://www.uaccb.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Cheri Stephens",
+     "title": "Director of Early College Programs",
+     "where": "district",
+     "source": "https://www.uaccb.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Cheyenne Diaz",
+     "title": "Director of Student Life & Engagement",
+     "where": "district",
+     "source": "https://www.uaccb.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Connie Smith",
+     "title": "Director of Cosmetology",
+     "where": "district",
+     "source": "https://www.uaccb.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dana Cox",
+     "title": "Director of Nursing",
+     "where": "district",
+     "source": "https://www.uaccb.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Deanna Tillery",
+     "title": "Director of the Student Success Center",
+     "where": "district",
+     "source": "https://www.uaccb.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth Taylor",
+     "title": "Director of Adult Education",
+     "where": "district",
+     "source": "https://www.uaccb.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Louise Hughes",
+     "title": "Director of Testing and Access Services",
+     "where": "district",
+     "source": "https://www.uaccb.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Maggie Beshears, PhD",
+     "title": "Director of Counseling",
+     "where": "district",
+     "source": "https://www.uaccb.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ronda McLelland",
+     "title": "Director of TRIO/Student Support Services",
+     "where": "district",
+     "source": "https://www.uaccb.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shaneka Brandon",
+     "title": "Director of Career Pathways",
+     "where": "district",
+     "source": "https://www.uaccb.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Thomas Lemon",
+     "title": "Director of EMS Program",
+     "where": "district",
+     "source": "https://www.uaccb.edu/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Marks",
+     "title": "Faculty-Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.uaccb.edu/faculty-and-staff/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Gelena Herrington",
+     "title": "Nursing Clinical Coordinator",
+     "where": "district",
+     "source": "https://www.uaccb.edu/faculty-and-staff/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Shannon Johnson",
+     "title": "Adult Ed SNAP E&T Coordinator",
+     "where": "district",
+     "source": "https://www.uaccb.edu/faculty-and-staff/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0500432",
+   "name": "OZARKA COLLEGE TECHNICAL CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.ozarka.edu/",
+    "https://www.ozarka.edu/administration.cfm",
+    "https://www.ozarka.edu/departments/divisions.cfm",
+    "https://www.ozarka.edu/student_services.cfm",
+    "https://www.ozarka.edu/contact_us.cfm"
+   ],
+   "people": [
+    {
+     "name": "David Mitchell",
+     "title": "Division Chair, Applied Science Technology Division",
+     "where": "district",
+     "source": "https://www.ozarka.edu/departments/divisions.cfm",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Jeremy Nicholson",
+     "title": "Division Chair, Arts, Humanities and Education Division",
+     "where": "district",
+     "source": "https://www.ozarka.edu/departments/divisions.cfm",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Katie Wilson",
+     "title": "Division Chair, Nursing & Allied Health Division",
+     "where": "district",
+     "source": "https://www.ozarka.edu/departments/divisions.cfm",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0500433",
+   "name": "ASU NEWPORT SEC CAREER CENTER (IGNITE)",
+   "status": "none_listed",
+   "pages": [
+    "http://www.asun.edu/programs/ignite#gsc.tab=0",
+    "http://www.asun.edu/programs/_departments/adv-man.php",
+    "http://www.asun.edu/programs/_departments/agri-tech.php",
+    "http://www.asun.edu/programs/_departments/auto-service-tech.php",
+    "http://www.asun.edu/programs/_departments/automation.php"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0500434",
+   "name": "JEFFERSON AREA CAREER CENTER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aresc.k12.ar.us/jatcc",
+    "https://www.aresc.k12.ar.us/page/administration",
+    "https://www.aresc.k12.ar.us/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0500435",
+   "name": "UA RICH MOUNTAIN TECHNICAL CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.uarichmountain.edu/",
+    "https://www.uarichmountain.edu/at_a_glance/college_leadership.html",
+    "https://www.uarichmountain.edu/trio/student-support-services/index.html",
+    "https://www.uarichmountain.edu/faculty/index.html"
+   ],
+   "people": [
+    {
+     "name": "Brianne House",
+     "title": "SSS Director",
+     "where": "district",
+     "source": "https://www.uarichmountain.edu/trio/student-support-services/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Jumper",
+     "title": "SSS Computer Lab Coordinator",
+     "where": "district",
+     "source": "https://www.uarichmountain.edu/trio/student-support-services/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Tonya Boydstun",
+     "title": "Cosmetology Coordinator / Instructor",
+     "where": "district",
+     "source": "https://www.uarichmountain.edu/faculty/index.html",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Julie Gordon",
+     "title": "Director of Adult Education",
+     "where": "district",
+     "source": "https://www.uarichmountain.edu/faculty/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Brianne House",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.uarichmountain.edu/faculty/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeff Neufeld",
+     "title": "Director of Educational Talent Search",
+     "where": "district",
+     "source": "https://www.uarichmountain.edu/faculty/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Lura Powell",
+     "title": "Upward Bound Director",
+     "where": "district",
+     "source": "https://www.uarichmountain.edu/faculty/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Brittany Quinn",
+     "title": "Director of Educational Opportunity Center",
+     "where": "district",
+     "source": "https://www.uarichmountain.edu/faculty/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Shannon Rosson",
+     "title": "Allied Health Div Chair/Nursing Director",
+     "where": "district",
+     "source": "https://www.uarichmountain.edu/faculty/index.html",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Becky Sterner",
+     "title": "Career Pathways Director",
+     "where": "district",
+     "source": "https://www.uarichmountain.edu/faculty/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Charlotte Wiles",
+     "title": "Director of Academic Advising & Retention",
+     "where": "district",
+     "source": "https://www.uarichmountain.edu/faculty/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Vicky Walters",
+     "title": "SNAP E&T Coordinator",
+     "where": "district",
+     "source": "https://www.uarichmountain.edu/faculty/index.html",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Jerod McCormick",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.uarichmountain.edu/faculty/index.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0500436",
+   "name": "ARK TECH UNIVERISTY CAREER CENTER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.atu.edu/career/",
+    "https://www.atu.edu/admin/index.php",
+    "https://www.atu.edu/career/contact.php"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0500437",
+   "name": "BLACK RIVER TECHNICAL COLLEGE",
+   "status": "thin_page",
+   "pages": [
+    "http://www.blackrivertech.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "0500438",
+   "name": "COSSATOT COMMUNITY COLLEGE OF THE UA",
+   "status": "found",
+   "pages": [
+    "https://www.cccua.edu/",
+    "https://www.cccua.edu/about-ua-cossatot/employee-directory/index.html",
+    "https://www.cccua.edu/apply-enroll/contact-us.html"
+   ],
+   "people": [
+    {
+     "name": "Erika Buenrrostro",
+     "title": "Director for Student Success and Enrichment",
+     "where": "district",
+     "source": "https://www.cccua.edu/about-ua-cossatot/employee-directory/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Stan Asumnu",
+     "title": "Athletic Director, Head Mens and Womens Basketball Coach",
+     "where": "district",
+     "source": "https://www.cccua.edu/about-ua-cossatot/employee-directory/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Burrell",
+     "title": "Workforce Development Coordinator",
+     "where": "district",
+     "source": "https://www.cccua.edu/about-ua-cossatot/employee-directory/index.html",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0500439",
+   "name": "MID SOUTH COMMUNITY COLLEGE",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.midsouthcc.edu/\nCall log:\nnavigating to \"http://www.midsouthcc.edu/\""
+  },
+  {
+   "id": "0514492",
+   "name": "NORTHWEST ARK COMMUNITY COLLEGE TECHNICAL CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.nwacc.edu/",
+    "https://www.nwacc.edu/aboutus/collegeleadership/call-to-action.html",
+    "https://www.nwacc.edu/aboutus/collegeleadership/index.html",
+    "https://www.nwacc.edu/academicdivisions/divisionlisting.html",
+    "https://www.nwacc.edu/administrativeservices/campussafety/index.html"
+   ],
+   "people": [
+    {
+     "name": "Brooke Brewer",
+     "title": "Executive Director of Athletics",
+     "where": "district",
+     "source": "https://www.nwacc.edu/aboutus/collegeleadership/index.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0514495",
+   "name": "MONTICELLO OCCUPATIONAL EDUCATION CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.billies.org/",
+    "https://www.billies.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Heather M. Cox, Ed.S.",
+     "title": "LEA/Special Education Director",
+     "where": "district",
+     "source": "https://www.billies.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0514496",
+   "name": "NORTH CENTRAL CAREER CENTER",
+   "status": "none_listed",
+   "pages": [
+    "https://scsd.info/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0514498",
+   "name": "GARFIELD SCHOLARS' ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.garfieldscholars.org/",
+    "https://www.garfieldscholars.org/contactus"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0514503",
+   "name": "PINECREST ACADEMY ROSELAWN",
+   "status": "none_listed",
+   "pages": [
+    "https://pinecrestroselawn.org/",
+    "https://pinecrestroselawn.org/curriculum",
+    "https://pinecrestroselawn.org/",
+    "https://pinecrestroselawn.org/Contact-us",
+    "https://pinecrestroselawn.org/career"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0514504",
+   "name": "ARKANSAS EXECUTIVE PREP HARRISON",
+   "status": "thin_page",
+   "pages": [
+    "https://sites.google.com/view/arkansas-executive-prep-academ/home"
+   ],
+   "people": [],
+   "note": "title: 'Arkansas Executive Prep Academy'; text: 'Skip to main content Skip to navigation Enrollment begins on October 14, 2025! Arkansas Executive Prep Academy ARKANSAS EXECUTIVE PREP ACADEMY ARE YOU LOOKING F'"
+  },
+  {
+   "id": "0514506",
+   "name": "ARKANSAS OUTDOOR ACADEMY",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.arkansasoutdooracademy.org/\nCall log:\nnavigating to \"http://www.arka"
+  },
+  {
+   "id": "0500025",
+   "name": "ARKANSAS CORRECTIONAL SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://doc.arkansas.gov/correctional-school-district/",
+    "https://doc.arkansas.gov/department-directory",
+    "https://doc.arkansas.gov/department-of-corrections-offender-banking/",
+    "https://doc.arkansas.gov/correctional-school-district/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0500389",
+   "name": "DHS DIVISION OF DEVELOPMENTAL DISABILITIES SERVICES",
+   "status": "thin_page",
+   "pages": [
+    "https://humanservices.arkansas.gov/ddds/NewWebsite/index.html"
+   ],
+   "people": [],
+   "note": "title: ''; text: '404 Not Found. We can not find the page you are looking for.'"
+  },
+  {
+   "id": "0506330",
+   "name": "FORT SMITH SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fortsmithschools.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; title: 'Just a moment...'; text: 'www.fortsmithschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "0511850",
+   "name": "PULASKI COUNTY SPECIAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pcssd.org/",
+    "https://www.pcssd.org/events?id=59271606",
+    "https://www.pcssd.org/page/directory-of-schools"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "state": "SD",
+ "districts": [
+  {
+   "id": "4612300",
+   "name": "Chester Area School District 39-1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.chester.k12.sd.us/",
+    "https://www.chester.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4612940",
+   "name": "Clark School District 12-2",
+   "status": "found",
+   "pages": [
+    "https://www.clarkschooldistrict.org/",
+    "https://www.clarkschooldistrict.org/",
+    "https://www.clarkschooldistrict.org/administration",
+    "https://www.clarkschooldistrict.org/specialeducation",
+    "https://www.clarkschooldistrict.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Heggelund",
+     "title": "MS/HS Principal & Special Education Director",
+     "where": "district",
+     "source": "https://www.clarkschooldistrict.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Travis Ahrens",
+     "title": "Superintendent/Athletic Director",
+     "where": "district",
+     "source": "https://www.clarkschooldistrict.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jon Redmond",
+     "title": "Elementary Principal/Title Director",
+     "where": "district",
+     "source": "https://www.clarkschooldistrict.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4620100",
+   "name": "Eagle Butte School District 20-1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ohitika.com/",
+    "https://www.ohitika.com/departments",
+    "https://www.ohitika.com/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4631710",
+   "name": "West Central School District 49-7",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westcentral.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4636060",
+   "name": "Ipswich Public School District 22-6",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ipswich.k12.sd.us/",
+    "https://www.ipswich.k12.sd.us/apps/departments/index.jsp?show=CLU",
+    "https://www.ipswich.k12.sd.us/apps/departments/index.jsp?show=ESD",
+    "https://www.ipswich.k12.sd.us/apps/pages/index.jsp?uREC_ID=1735130&type=d&pREC_ID=1911825",
+    "https://www.ipswich.k12.sd.us/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4641640",
+   "name": "Leola School District 44-2",
+   "status": "found",
+   "pages": [
+    "https://www.leola.k12.sd.us/",
+    "https://www.leola.k12.sd.us/staff"
+   ],
+   "people": [
+    {
+     "name": "JEFF MUELLER",
+     "title": "Colony Alternative Director",
+     "where": "district",
+     "source": "https://www.leola.k12.sd.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4654300",
+   "name": "Parkston School District 33-3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.parkston.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4679350",
+   "name": "Willow Lake School District 12-3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.willowlake.k12.sd.us/",
+    "https://www.willowlake.k12.sd.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4680430",
+   "name": "Yankton School District 63-3",
+   "status": "found",
+   "pages": [
+    "https://www.ysd.k12.sd.us/",
+    "https://www.ysd.k12.sd.us/o/ysd/page/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Nicole Valnes",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.ysd.k12.sd.us/o/ysd/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Jerome Klimisch",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.ysd.k12.sd.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4680437",
+   "name": "Kadoka Area School District 35-2",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kadoka.k12.sd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.kadoka.k12.sd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "4600046",
+   "name": "Hitchcock Tulare School District 56-6",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hitchcock-tulare.k12.sd.us/",
+    "https://www.hitchcock-tulare.k12.sd.us/staff?filter_ids=120050",
+    "https://hitchcock-tulare.k12.sd.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4616950",
+   "name": "Custer School District 16-1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.csd.k12.sd.us/",
+    "https://www.csd.k12.sd.us/o/csd/page/contact-us",
+    "https://www.csd.k12.sd.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4619410",
+   "name": "Douglas School District 51-1",
+   "status": "found",
+   "pages": [
+    "https://www.dsdk12.net/",
+    "https://www.dsdk12.net/apps/departments/index.jsp?show=ESD",
+    "https://www.dsdk12.net/apps/pages/index.jsp?uREC_ID=2237875&type=d&pREC_ID=2201578",
+    "https://www.dsdk12.net/apps/pages/index.jsp?uREC_ID=354226&type=d&pREC_ID=779963",
+    "https://www.dsdk12.net/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Ann Pettit",
+     "title": "Executive Director of Elementary Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.dsdk12.net/apps/pages/index.jsp?uREC_ID=2237875&type=d&pREC_ID=2201578",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Courtney Crosswait",
+     "title": "Executive Director of Secondary Education",
+     "where": "district",
+     "source": "https://www.dsdk12.net/apps/pages/index.jsp?uREC_ID=2237875&type=d&pREC_ID=2201578",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Monica Waltman",
+     "title": "Director of Special Services",
+     "where": "Carrousel School",
+     "source": "https://www.dsdk12.net/apps/pages/index.jsp?uREC_ID=354226&type=d&pREC_ID=779963",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4621390",
+   "name": "Elkton School District 05-3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.elkton.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4625500",
+   "name": "Freeman School District 33-1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.freeman.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4638220",
+   "name": "Kimball School District 07-2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kimball.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4641550",
+   "name": "Lennox School District 41-4",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lennox.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4647100",
+   "name": "Menno School District 33-2",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://menno.k12.sd.us/\nCall log:\nnavigating to \"http://menno.k12.sd.us/\", wait"
+  },
+  {
+   "id": "4655260",
+   "name": "Pierre School District 32-2",
+   "status": "found",
+   "pages": [
+    "https://www.pierre.k12.sd.us/",
+    "https://www.pierre.k12.sd.us/apps/pages/index.jsp?uREC_ID=4477033&type=d&pREC_ID=2751123",
+    "https://www.pierre.k12.sd.us/apps/pages/index.jsp?uREC_ID=4477033&type=d&pREC_ID=2759937",
+    "https://www.pierre.k12.sd.us/apps/pages/index.jsp?uREC_ID=4484348&type=d&pREC_ID=2775339"
+   ],
+   "people": [
+    {
+     "name": "Troy Wiebe",
+     "title": "Director of Education",
+     "where": "district",
+     "source": "https://www.pierre.k12.sd.us/apps/pages/index.jsp?uREC_ID=4477033&type=d&pREC_ID=2759937",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4660450",
+   "name": "Redfield School District 56-4",
+   "status": "thin_page",
+   "pages": [
+    "https://www.redfield.k12.sd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.redfield.k12.sd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  }
+ ]
+}

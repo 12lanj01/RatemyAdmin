@@ -1,0 +1,216 @@
+{
+ "state": "VT",
+ "districts": [
+  {
+   "id": "5000444",
+   "name": "Enosburgh-Richford Unified Union School District #88",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fnesu.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5003240",
+   "name": "Colchester School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.csdvt.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "5007470",
+   "name": "South Burlington School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://district.sf.sbschools.net/\nCall log:\nnavigating to \"http://district.sf.s"
+  },
+  {
+   "id": "5000392",
+   "name": "Otter Valley Unified Union School District #53",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://ovuhs.rnesu.org/home\nCall log:\nnavigating to \"http://ovuhs.rnesu."
+  },
+  {
+   "id": "5000398",
+   "name": "Addison Northwest Unified Union School District #54",
+   "status": "thin_page",
+   "pages": [
+    "https://anwsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'anwsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website veri'"
+  },
+  {
+   "id": "5000401",
+   "name": "Lamoille North Modified Union School District #058A",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://lnsu.cloudaccess.net/\nCall log:\nnavigating to \"http://lnsu.cloudaccess.n"
+  },
+  {
+   "id": "5000408",
+   "name": "Paine Mountain Union School District #68",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cvsu.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cvsu.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "5000426",
+   "name": "White River Unified School District #79",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.owsu.org/\nCall log:\nnavigating to \"http://www.owsu.org/\", waiting un"
+  },
+  {
+   "id": "5000433",
+   "name": "Missisquoi Valley School District #89",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.fnwsu.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "5000437",
+   "name": "Oxbow Unified Union School District #91",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oesu.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oesu.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "5000441",
+   "name": "Northern Mountain Valley Unified Union School District #85",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fnesu.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5000448",
+   "name": "Elmore-Morristown Unified Union School District #90",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.lamoillesouthsu.org/\nCall log:\nnavigating to \"http://www.lamoillesou"
+  },
+  {
+   "id": "5007530",
+   "name": "Springfield School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ssdvt.org/main/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ssdvt.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "5000024",
+   "name": "Rivendell Interstate School District",
+   "status": "found",
+   "pages": [
+    "https://www.rivendellschool.org/",
+    "https://www.rivendellschool.org/",
+    "https://www.rivendellschool.org/specialeducation",
+    "https://www.rivendellschool.org/studentservices",
+    "https://www.rivendellschool.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Lisa Burbach DO",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.rivendellschool.org/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5000397",
+   "name": "Lamoille North Modified Union School District #058B",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://lnsu.cloudaccess.net/\nCall log:\nnavigating to \"http://lnsu.cloudaccess.n"
+  },
+  {
+   "id": "5000410",
+   "name": "Montpelier Roxbury Unified Union School District #71",
+   "status": "found",
+   "pages": [
+    "https://www.mrpsvt.org/",
+    "https://www.mrpsvt.org/departments",
+    "https://www.mrpsvt.org/student-support-services",
+    "https://www.mrpsvt.org/directory",
+    "https://www.mrpsvt.org/district-staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Peggy-Sue Van Nostrand",
+     "title": "DIRECTOR OF STUDENT SUPPORT SERVICES",
+     "where": "district",
+     "source": "https://www.mrpsvt.org/student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5000412",
+   "name": "Caledonia Cooperative Unified School District #78",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.ccsuonline.org/\nCall log:\nnavigating to \"http://www.ccsuonline.org/\""
+  },
+  {
+   "id": "5000427",
+   "name": "Green Mountain Unified School District #77",
+   "status": "none_listed",
+   "pages": [
+    "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/trsu.org/trsu&followup=https://sites.google.com/trsu.org/trsu&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-284031225:1797397427867008"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5000438",
+   "name": "Mountain View Union Elementary School District #94",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ossu.org/en-US",
+    "https://www.ossu.org/board-administration-including-reports-59954fc1",
+    "https://www.ossu.org/en-US/human-resources-department-108d680c/current-job-openings-904bcbc1",
+    "https://www.ossu.org/en-US/human-resources-department-108d680c/volunteer-opportunities-01a31545"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5000445",
+   "name": "Barre Unified Union School District #97",
+   "status": "thin_page",
+   "pages": [
+    "https://bsuvt.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'bsuvt.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website veri'"
+  }
+ ]
+}

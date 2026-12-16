@@ -1,0 +1,410 @@
+{
+ "state": "IL",
+ "districts": [
+  {
+   "id": "1733000",
+   "name": "Quincy SD 172",
+   "status": "found",
+   "pages": [
+    "https://www.qps.org/",
+    "https://www.qps.org/departments",
+    "https://www.qps.org/departments/before-and-after-school-child-care/",
+    "https://www.qps.org/departments/cafeteria/",
+    "https://www.qps.org/departments/cia/"
+   ],
+   "people": [
+    {
+     "name": "KIMBERLY DINKHELLER",
+     "title": "DIRECTOR OF TEACHING & LEARNING PK-12",
+     "where": "district",
+     "source": "https://www.qps.org/departments/cia/",
+     "confidence": "high"
+    },
+    {
+     "name": "ERICA MAYNARD",
+     "title": "ELEMENTARY EDUCATION DIRECTOR",
+     "where": "district",
+     "source": "https://www.qps.org/departments/cia/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1740350",
+   "name": "SD 45 DuPage County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.d45.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.d45.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "1700110",
+   "name": "North Chicago SD 187",
+   "status": "found",
+   "pages": [
+    "https://www.d187.org/",
+    "https://d187.org/forms/north-chicago-cusd-187-curriculum-objection-form",
+    "https://www.d187.org/page/technology-department",
+    "https://www.d187.org/page/contact-us",
+    "https://www.d187.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Monique Auxila",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.d187.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacey Betters-Morris",
+     "title": "Assistant Director Special Education (6-12)",
+     "where": "district",
+     "source": "https://www.d187.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700165",
+   "name": "Bond/Christian/Effingham/Fayette/Montgomery ROE",
+   "status": "thin_page",
+   "pages": [
+    "https://www.roe3.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.roe3.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1700175",
+   "name": "Clk/Cls/Cmbn/Dglas/Edgr/Mltr/Shlb",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roe11.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700186",
+   "name": "Hancck/Fultn/Schuylr/McDonogh ROE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roe26.net/",
+    "https://www.roe26.net/edgenuity-online-curriculum/index"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1705220",
+   "name": "Batavia USD 101",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bps101.net/",
+    "https://www.bps101.net/",
+    "https://www.bps101.net/depts/curriculum-instruction/",
+    "https://www.bps101.net/depts/student-services/",
+    "https://www.bps101.net/special-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1706090",
+   "name": "Berwyn South SD 100",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bsd100.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bsd100.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "1711250",
+   "name": "Crete Monee CUSD 201U",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cm201u.org/",
+    "https://www.cm201u.org/about_us/board_of_education/leadership_training",
+    "https://www.cm201u.org/departments",
+    "https://www.cm201u.org/departments/athletics_activities",
+    "https://www.cm201u.org/departments/buildings___grounds"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1712420",
+   "name": "Dolton SD 149",
+   "status": "thin_page",
+   "pages": [
+    "https://www.schooldistrict149.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.schooldistrict149.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "1712700",
+   "name": "Dunlap CUSD 323",
+   "status": "found",
+   "pages": [
+    "https://www.dunlapcusd.net/#/",
+    "https://www.dunlapcusd.net/departments",
+    "https://www.dunlapcusd.net/departments/Library",
+    "https://www.dunlapcusd.net/departments/curriculum",
+    "https://www.dunlapcusd.net/departments/curriculum/early_entrance"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Hannah Dutton",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.dunlapcusd.net/departments/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Leslie Bee",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.dunlapcusd.net/departments/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1715900",
+   "name": "Freeport SD 145",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.freeport.k12.il.us/\nCall log:\nnavigating to \"http://www.freeport.k12"
+  },
+  {
+   "id": "1716080",
+   "name": "Galesburg CUSD 205",
+   "status": "none_listed",
+   "pages": [
+    "https://www.galesburg205.org/",
+    "https://www.galesburg205.org/page/5-6-curriculum-page",
+    "https://www.galesburg205.org/page/7-8-curriculum-page",
+    "https://www.galesburg205.org/page/9-12-curriculum-page",
+    "https://www.galesburg205.org/page/curriculum-in-cusd-205"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1716920",
+   "name": "Glenview CCSD 34",
+   "status": "thin_page",
+   "pages": [
+    "https://www.glenview34.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.glenview34.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1719970",
+   "name": "Il Valley Central USD 321",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ivcschools.com/",
+    "https://www.ivcschools.com/administration",
+    "https://www.ivcschools.com/district-information/curriculum-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1723460",
+   "name": "Lombard SD 44",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sd44.org/",
+    "https://www.sd44.org/departments/curriculum-instruction",
+    "https://www.sd44.org/departments/curriculum-instruction/commitment-to-educational-equity",
+    "https://www.sd44.org/departments/finance-facilities",
+    "https://www.sd44.org/departments/human-resources"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1725290",
+   "name": "McHenry CCSD 15",
+   "status": "thin_page",
+   "pages": [
+    "https://www.d15.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.d15.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "1726800",
+   "name": "Morton CUSD 709",
+   "status": "found",
+   "pages": [
+    "https://www.morton709.org/"
+   ],
+   "people": [
+    {
+     "name": "Mr. Scott Hammond",
+     "title": "Athletic Director",
+     "where": "MJHS",
+     "source": "https://www.morton709.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Scott Jones",
+     "title": "Athletic Director",
+     "where": "MHS",
+     "source": "https://www.morton709.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1730840",
+   "name": "Park Ridge CCSD 64",
+   "status": "found",
+   "pages": [
+    "https://www.d64.org/",
+    "https://www.d64.org/",
+    "https://www.d64.org/student-services",
+    "https://www.d64.org/about/contact-information",
+    "https://www.d64.org/dir/search-directory"
+   ],
+   "people": [
+    {
+     "name": "Toni Binz",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.d64.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Alyssa Zommick",
+     "title": "Student Services Coordinator: Franklin",
+     "where": "Franklin School",
+     "source": "https://www.d64.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca McClaney",
+     "title": "Student Services Coordinator: Franklin + Outplacement",
+     "where": "Franklin School",
+     "source": "https://www.d64.org/student-services",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tiffany Witt",
+     "title": "Student Services Coordinator: Emerson + Jefferson",
+     "where": "district",
+     "source": "https://www.d64.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Amendt",
+     "title": "Student Services Coordinator: Field + Private/Parochial",
+     "where": "district",
+     "source": "https://www.d64.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Ellis",
+     "title": "Student Services Coordinator: Washington & Lincoln SLC",
+     "where": "district",
+     "source": "https://www.d64.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Jaime Bolognone",
+     "title": "Student Services Coordinator: Roosevelt",
+     "where": "Roosevelt School",
+     "source": "https://www.d64.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Petty",
+     "title": "Student Services Coordinator: Carpenter + Lincoln HOPE",
+     "where": "district",
+     "source": "https://www.d64.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Alison Dauernheim",
+     "title": "Director of Student Learning/MTSS",
+     "where": "district",
+     "source": "https://www.d64.org/about/contact-information",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1736810",
+   "name": "Burbank SD 111",
+   "status": "found",
+   "pages": [
+    "https://www.bsd111.org/",
+    "https://www.bsd111.org/apps/departments/index.jsp?show=TDE",
+    "https://www.bsd111.org/apps/pages/index.jsp?uREC_ID=2835037&type=d&pREC_ID=2320839",
+    "https://www.bsd111.org/apps/pages/index.jsp?uREC_ID=2838434&type=d",
+    "https://www.bsd111.org/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Michaela Faust",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.bsd111.org/apps/pages/index.jsp?uREC_ID=2835037&type=d&pREC_ID=2320839",
+     "confidence": "high"
+    },
+    {
+     "name": "Ela Mulica-Obrochta",
+     "title": "Curriculum Technology Coordinator",
+     "where": "district",
+     "source": "https://www.bsd111.org/apps/pages/index.jsp?uREC_ID=2835037&type=d&pREC_ID=2320839",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Medria Kolb",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.bsd111.org/apps/pages/index.jsp?uREC_ID=2838434&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephani Pedersen",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.bsd111.org/apps/pages/index.jsp?uREC_ID=2838434&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Angie Gasienica",
+     "title": "HR & Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.bsd111.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

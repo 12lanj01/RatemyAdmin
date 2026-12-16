@@ -1,0 +1,311 @@
+{
+ "state": "NM",
+ "districts": [
+  {
+   "id": "3501560",
+   "name": "WEST LAS VEGAS PUBLIC SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wlvs.k12.nm.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3501740",
+   "name": "LOVINGTON MUNICIPAL SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lovingtonschools.net/",
+    "https://www.lovingtonschools.net/central-office",
+    "https://www.lovingtonschools.net/departments",
+    "https://www.lovingtonschools.net/special-programs"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3502430",
+   "name": "SILVER CONSOLIDATED SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.silverschools.org/",
+    "https://www.silverschools.org/curriculum-and-instruction",
+    "https://www.silverschools.org/departments",
+    "https://www.silverschools.org/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3502520",
+   "name": "TAOS MUNICIPAL SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.taosschools.org/",
+    "https://www.taosschools.org/page/facilities-department",
+    "https://www.taosschools.org/page/finance-department",
+    "https://www.taosschools.org/page/food-service-department",
+    "https://www.taosschools.org/page/humanresrouces-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500150",
+   "name": "AZTEC MUNICIPAL SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.aztecschools.com/",
+    "https://www.aztecschools.com/page/administration",
+    "https://www.aztecschools.com/page/department-of-teaching-and-learning",
+    "https://www.aztecschools.com/page/department-of-transportation",
+    "https://www.aztecschools.com/page/departmentofsafety"
+   ],
+   "people": [
+    {
+     "name": "Robi Hess",
+     "title": "EPO Director",
+     "where": "district",
+     "source": "https://www.aztecschools.com/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Dowdy",
+     "title": "CTE Director",
+     "where": "district",
+     "source": "https://www.aztecschools.com/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Warman Hall",
+     "title": "Federal Programs Director",
+     "where": "district",
+     "source": "https://www.aztecschools.com/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Thomas Riddle",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.aztecschools.com/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3501650",
+   "name": "LOS ALAMOS PUBLIC SCHOOLS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.laschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.laschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3501890",
+   "name": "MORIARTY-EDGEWOOD SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mesd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500480",
+   "name": "CIMARRON MUNICIPAL SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cimarronschools.org/",
+    "https://www.cimarronschools.org/page/administration-office",
+    "https://www.cimarronschools.org/staff",
+    "https://www.cimarronschools.org/staff?filter_ids=535572"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500600",
+   "name": "COBRE CONSOLIDATED SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "http://cobre.sharpschool.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3501530",
+   "name": "LAS VEGAS CITY PUBLIC SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.cybercardinal.com/",
+    "https://www.cybercardinal.com/page/curriculum-and-instruction",
+    "https://www.cybercardinal.com/page/special-education",
+    "https://www.cybercardinal.com/o/lvcs/page/contact",
+    "https://www.cybercardinal.com/staff"
+   ],
+   "people": [
+    {
+     "name": "Marie Martinez",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.cybercardinal.com/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Saras Reddy",
+     "title": "Literacy Coordinator",
+     "where": "district",
+     "source": "https://www.cybercardinal.com/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Martha Pe\u00f1a",
+     "title": "Attendance Coordinator",
+     "where": "district",
+     "source": "https://www.cybercardinal.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3502100",
+   "name": "PORTALES MUNICIPAL SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.portalesschools.com/",
+    "https://www.portalesschools.com/198045_2",
+    "https://www.portalesschools.com/198049_2",
+    "https://www.portalesschools.com/283450_2",
+    "https://www.portalesschools.com/58334_1"
+   ],
+   "people": [
+    {
+     "name": "Cheri Jackson",
+     "title": "Director of Special Student Services",
+     "where": "district",
+     "source": "https://www.portalesschools.com/198045_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Rick Segovia",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.portalesschools.com/198049_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Sara Hunton",
+     "title": "Coordinator of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.portalesschools.com/198049_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3502460",
+   "name": "SOCORRO CONSOLIDATED SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.socorroschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3501230",
+   "name": "HATCH VALLEY PUBLIC SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hatchschools.net/",
+    "https://www.hatchschools.net/article/3640385"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3502070",
+   "name": "POJOAQUE VALLEY PUBLIC SCHOOLS",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_SSL_PROTOCOL_ERROR at http://pvs.k12.nm.us/\nCall log:\nnavigating to \"http://pvs.k12.nm.us/\", waiting"
+  },
+  {
+   "id": "3502400",
+   "name": "SANTA ROSA CONSOLIDATED SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.srlions.com/",
+    "https://www.srlions.com/65745_3",
+    "https://www.srlions.com/97037_2",
+    "https://www.srlions.com/97039_2",
+    "https://www.srlions.com/97040_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3502610",
+   "name": "T OR C MUNICIPAL SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.torcschools.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500420",
+   "name": "CHAMA VALLEY INDEP. SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.chamaschools.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500510",
+   "name": "CLAYTON MUNICIPAL SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.claytonschools.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500930",
+   "name": "ESTANCIA MUNICIPAL SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.emsdbears.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3501140",
+   "name": "GRADY MUNICIPAL SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gradyschool.com/",
+    "https://www.gradyschool.com/special-education-topics",
+    "https://www.gradyschool.com/directory",
+    "https://www.gradyschool.com/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

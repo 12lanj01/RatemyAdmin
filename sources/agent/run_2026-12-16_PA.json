@@ -1,0 +1,376 @@
+{
+ "state": "PA",
+ "districts": [
+  {
+   "id": "4218580",
+   "name": "Penn-Delco SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pdsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pdsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4218740",
+   "name": "Penncrest SD",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4219680",
+   "name": "Pottstown SD",
+   "status": "thin_page",
+   "pages": [
+    "http://www.pottstownschools.com/"
+   ],
+   "people": [],
+   "note": "title: '404 Not Found'; text: '404 Not Found openresty/1.27.1.2'"
+  },
+  {
+   "id": "4220550",
+   "name": "Rose Tree Media SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rtmsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rtmsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4221570",
+   "name": "Shippensburg Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.shipk12.org/",
+    "https://www.shipk12.org/",
+    "https://www.shipk12.org/administrators",
+    "https://www.shipk12.org/curriculuminstruction",
+    "https://www.shipk12.org/esl"
+   ],
+   "people": [
+    {
+     "name": "Mr. Jeremy Barnes",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://www.shipk12.org/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Brenna Creedon",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.shipk12.org/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Matthew Polito",
+     "title": "Assistant Director of Student Services",
+     "where": "district",
+     "source": "https://www.shipk12.org/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Sarah Fanus",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.shipk12.org/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Jeremy Barnes",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.shipk12.org/curriculuminstruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Jeremy Barnes",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.shipk12.org/esl",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4222170",
+   "name": "South Eastern SD",
+   "status": "found",
+   "pages": [
+    "https://www.sesdweb.net/",
+    "https://www.sesdweb.net/Staff"
+   ],
+   "people": [
+    {
+     "name": "TERI KEY",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.sesdweb.net/Staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4222400",
+   "name": "Southeast Delco SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sedelco.org/",
+    "https://www.sedelco.org/documents/administration/facilities-and-operations/management-plans-and-policies/717195",
+    "https://www.sedelco.org/documents/administration/facilities-and-operations/use-of-facilities/717198",
+    "https://www.sedelco.org/documents/administration/federal-and-state-programs/arp-esser-fund/planning-documents/717238",
+    "https://www.sedelco.org/documents/administration/federal-and-state-programs/resources/717217"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4222470",
+   "name": "South Western SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.swsd.k12.pa.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4222590",
+   "name": "Spring Grove Area SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sgasd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sgasd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4222740",
+   "name": "Tuscarora SD",
+   "status": "found",
+   "pages": [
+    "https://www.tsdrockets.org/",
+    "https://www.tsdrockets.org/21918_1",
+    "https://www.tsdrockets.org/51238_3",
+    "https://www.tsdrockets.org/73958_2",
+    "https://www.tsdrockets.org/73963_2"
+   ],
+   "people": [
+    {
+     "name": "Mr. Ryan Kaczmark",
+     "title": "K-12 Curriculum Director",
+     "where": "district",
+     "source": "https://www.tsdrockets.org/51238_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Michelle Bennett",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.tsdrockets.org/73963_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4223490",
+   "name": "Titusville Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.gorockets.org/",
+    "https://www.gorockets.org/departments",
+    "https://www.gorockets.org/district-administration-and-staff",
+    "https://www.gorockets.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Dr. Tracy Delmonaco",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.gorockets.org/district-administration-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Donette Porter",
+     "title": "Director of Curriculum and Federal Programs",
+     "where": "district",
+     "source": "https://www.gorockets.org/district-administration-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Kevin Roberts",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.gorockets.org/district-administration-and-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4224210",
+   "name": "Unionville-Chadds Ford SD",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4224390",
+   "name": "Upper Dublin SD",
+   "status": "found",
+   "pages": [
+    "https://www.udsd.org/",
+    "https://www.udsd.org/page/business-administration",
+    "https://www.udsd.org/page/special-education-programs",
+    "https://www.udsd.org/page/student-services",
+    "https://www.udsd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Dr. Tracey Lank",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.udsd.org/page/special-education-programs",
+     "confidence": "high"
+    },
+    {
+     "name": "Char Seiverling",
+     "title": "SRMS Supervisor of Special Education",
+     "where": "Sandy Run Middle School",
+     "source": "https://www.udsd.org/page/special-education-programs",
+     "confidence": "high"
+    },
+    {
+     "name": "Erica Cannon",
+     "title": "Elementary Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.udsd.org/page/special-education-programs",
+     "confidence": "high"
+    },
+    {
+     "name": "Joanna Adelman",
+     "title": "UDHS Supervisor of Special Education",
+     "where": "Upper Dublin High School",
+     "source": "https://www.udsd.org/page/special-education-programs",
+     "confidence": "high"
+    },
+    {
+     "name": "CHRIS MICHENER",
+     "title": "Supervisor of STEM",
+     "where": "district",
+     "source": "https://www.udsd.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "BRIDGET PUSTAY",
+     "title": "Director of Teaching & Learning K-12",
+     "where": "district",
+     "source": "https://www.udsd.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4224570",
+   "name": "Upper St. Clair SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.uscsd.k12.pa.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.uscsd.k12.pa.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "4224960",
+   "name": "Warwick SD",
+   "status": "found",
+   "pages": [
+    "https://www.warwicksd.org/website/index.php",
+    "https://www.warwicksd.org/website/department.php?id=103",
+    "https://www.warwicksd.org/website/department.php?id=104",
+    "https://www.warwicksd.org/website/department.php?id=105",
+    "https://www.warwicksd.org/website/department.php?id=107"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Megan Demianovich",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.warwicksd.org/website/department.php?id=107",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Kirstin Loperena",
+     "title": "Coordinator of Student Services",
+     "where": "district",
+     "source": "https://www.warwicksd.org/website/department.php?id=107",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Amanda Sprague",
+     "title": "Coordinator of Student Services",
+     "where": "district",
+     "source": "https://www.warwicksd.org/website/department.php?id=107",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4224970",
+   "name": "Wayne Highlands SD",
+   "status": "none_listed",
+   "pages": [
+    "https://whsdk12.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4225110",
+   "name": "Waynesboro Area SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wasdpa.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4225950",
+   "name": "Wyoming Valley West SD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.wvwspartans.org/\nCall log:\nnavigating to \"http://www.wvwspartans.org"
+  },
+  {
+   "id": "4226850",
+   "name": "York Suburban SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.yssd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.yssd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4202440",
+   "name": "Ambridge Area SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ambridge.k12.pa.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ambridge.k12.pa.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  }
+ ]
+}

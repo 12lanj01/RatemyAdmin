@@ -1,0 +1,356 @@
+{
+ "state": "NJ",
+ "districts": [
+  {
+   "id": "3417070",
+   "name": "Washington Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wtps.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wtps.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "3400960",
+   "name": "Atlantic City School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.acboe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.acboe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3401830",
+   "name": "Bloomfield Township School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3404110",
+   "name": "East Brunswick Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ebnet.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ebnet.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3405760",
+   "name": "Garfield Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.gboe.org/",
+    "https://www.gboe.org/departments",
+    "https://www.gboe.org/departments/curriculum_instruction/health_and_physical_education",
+    "https://www.gboe.org/departments/food_services",
+    "https://www.gboe.org/departments/superintendent_of_schools/letters_from_the_superintendent"
+   ],
+   "people": [
+    {
+     "name": "Jessica Piskuloski",
+     "title": "District Antibullying Coordinator",
+     "where": "district",
+     "source": "https://www.gboe.org/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3408610",
+   "name": "Linden Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.lindenps.org/"
+   ],
+   "people": [
+    {
+     "name": "Ryan Devaney",
+     "title": "Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.lindenps.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3401350",
+   "name": "Belleville Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.bellevilleschools.org/"
+   ],
+   "people": [
+    {
+     "name": "Mr. Joseph Rotonda",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.bellevilleschools.org/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3403420",
+   "name": "Collingswood Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.collsk12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3405490",
+   "name": "Franklin Township Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.franklinboe.org/",
+    "https://www.franklinboe.org/documents/curriculum-%26-instruction/equity-%26-inclusion/diversity-%26-awareness-resources/640288",
+    "https://www.franklinboe.org/documents/departments-and-services/business-office/budget-management/641287",
+    "https://www.franklinboe.org/o/fahs/page/counseling-department",
+    "https://www.franklinboe.org/o/ftps/page/nj-department-of-education-information"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3413830",
+   "name": "Ridgewood Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.rpsnj.us/",
+    "https://www.rpsnj.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Brian Ross",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://www.rpsnj.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Annunziata D'Amico",
+     "title": "Coordinator - Special Programs",
+     "where": "district",
+     "source": "https://www.rpsnj.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Brianne Dobkowski",
+     "title": "Assistive Tech Coordinator",
+     "where": "district",
+     "source": "https://www.rpsnj.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3415330",
+   "name": "South Orange-Maplewood School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.somsd.k12.nj.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.somsd.k12.nj.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3416500",
+   "name": "Township of Union School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.twpunionschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Build a Free Website - Network Solutions'; text: \"WWW.TWPUNIONSCHOOLS.ORG Our website is under construction. We're coming soon! \u00a9 Copyright 2026 Network Solutions, LLC. All rights reserved. All registered trade\""
+  },
+  {
+   "id": "3417760",
+   "name": "Westfield Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.westfieldnjk12.org/",
+    "https://www.westfieldnjk12.org/page/curriculum-instruction-assessment",
+    "https://www.westfieldnjk12.org/page/special-programs",
+    "https://www.westfieldnjk12.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Alex Linden",
+     "title": "Supervisor of Secondary Student Support Services",
+     "where": "district",
+     "source": "https://www.westfieldnjk12.org/page/special-programs",
+     "confidence": "high"
+    },
+    {
+     "name": "Kathleen Nesheiwat",
+     "title": "Supervisor of Elementary Student Support Services",
+     "where": "district",
+     "source": "https://www.westfieldnjk12.org/page/special-programs",
+     "confidence": "high"
+    },
+    {
+     "name": "Falynn Balassone",
+     "title": "Director of K-12 Counseling",
+     "where": "district",
+     "source": "https://www.westfieldnjk12.org/page/special-programs",
+     "confidence": "high"
+    },
+    {
+     "name": "ANDREA BRENNAN",
+     "title": "K-12 Supervisor of Social Studies",
+     "where": "district",
+     "source": "https://www.westfieldnjk12.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "ELIZABETH DELASANDRO",
+     "title": "K-12 Supervisor of Mathematics",
+     "where": "district",
+     "source": "https://www.westfieldnjk12.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3404980",
+   "name": "Fair Lawn Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.fairlawnschools.org/",
+    "https://www.fairlawnschools.org/",
+    "https://www.fairlawnschools.org/page/human-resources-dep",
+    "https://www.fairlawnschools.org/page/student-service"
+   ],
+   "people": [
+    {
+     "name": "Peter Pitrelli",
+     "title": "Supervisor of Student Services (Elementary)",
+     "where": "district",
+     "source": "https://www.fairlawnschools.org/page/student-service",
+     "confidence": "high"
+    },
+    {
+     "name": "Natalie Balon",
+     "title": "Supervisor of Student Services (Secondary)",
+     "where": "district",
+     "source": "https://www.fairlawnschools.org/page/student-service",
+     "confidence": "high"
+    },
+    {
+     "name": "Anthony Guttilla",
+     "title": "Supervisor of School Counseling & Student Wellness",
+     "where": "district",
+     "source": "https://www.fairlawnschools.org/page/student-service",
+     "confidence": "high"
+    },
+    {
+     "name": "Claire Keller",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.fairlawnschools.org/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3414640",
+   "name": "Sayreville School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sayrevillek12.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sayrevillek12.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3415360",
+   "name": "South Plainfield School District",
+   "status": "found",
+   "pages": [
+    "https://www.spboe.org/"
+   ],
+   "people": [
+    {
+     "name": "Mr. Patrick Sarullo",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.spboe.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3401470",
+   "name": "Bergen County Vocational Technical School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bergen.org/site/Default.aspx?PageID=9"
+   ],
+   "people": [],
+   "note": "title: '404 - File or directory not found.'; text: 'Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name changed, or is temporarily unavailable.'"
+  },
+  {
+   "id": "3402250",
+   "name": "Bridgeton City School District",
+   "status": "found",
+   "pages": [
+    "https://www.bridgeton.k12.nj.us/",
+    "https://www.bridgeton.k12.nj.us/departments",
+    "https://www.bridgeton.k12.nj.us/departments/athletics",
+    "https://www.bridgeton.k12.nj.us/departments/business",
+    "https://www.bridgeton.k12.nj.us/departments/business/bids_and_rfps"
+   ],
+   "people": [
+    {
+     "name": "Dr. Christopher M. Tavani",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.bridgeton.k12.nj.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3403900",
+   "name": "Deptford Township Public School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3404890",
+   "name": "Evesham Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.evesham.k12.nj.us/",
+    "https://www.evesham.k12.nj.us/curriculum-and-instruction",
+    "https://www.evesham.k12.nj.us/curriculum-areas",
+    "https://www.evesham.k12.nj.us/curriculum-revision",
+    "https://www.evesham.k12.nj.us/departments"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

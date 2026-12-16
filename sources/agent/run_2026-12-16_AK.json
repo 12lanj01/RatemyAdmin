@@ -1,0 +1,268 @@
+{
+ "state": "AK",
+ "districts": [
+  {
+   "id": "0200775",
+   "name": "Yukon Flats School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.yfsd.org/",
+    "https://www.yfsd.org/article/3639137"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200070",
+   "name": "Copper River School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.crsd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.crsd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "0200100",
+   "name": "Delta/Greely School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dgsd.us/",
+    "https://www.dgsd.us/apps/pages/index.jsp?uREC_ID=4455742&type=d",
+    "https://www.dgsd.us/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200007",
+   "name": "Aleutians East Borough School District",
+   "status": "found",
+   "pages": [
+    "https://www.aebsd.org/",
+    "https://www.aebsd.org/o/aebsd/page/curriculum",
+    "https://www.aebsd.org/page/about-us",
+    "https://www.aebsd.org/page/administration",
+    "https://www.aebsd.org/page/curriculum-old"
+   ],
+   "people": [
+    {
+     "name": "Amy Eubank",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.aebsd.org/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0200090",
+   "name": "Craig City School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ccsd.k12.ak.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ccsd.k12.ak.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0200130",
+   "name": "Galena City School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.galenaalaska.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.galenaalaska.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0200730",
+   "name": "Chatham School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.chathamsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200770",
+   "name": "Denali Borough School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dbsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200800",
+   "name": "Chugach School District",
+   "status": "none_listed",
+   "pages": [
+    "http://chugachschooldistrict.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200004",
+   "name": "Yupiit School District",
+   "status": "found",
+   "pages": [
+    "https://www.yupiit.org/",
+    "https://www.yupiit.org/district/curriculum_instruction",
+    "https://www.yupiit.org/district/special_programs_assessment",
+    "https://www.yupiit.org/district/district_office_contacts"
+   ],
+   "people": [
+    {
+     "name": "Aaron Litzler",
+     "title": "Curriculum Coordinator & Assessment Director",
+     "where": "district",
+     "source": "https://www.yupiit.org/district/curriculum_instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Kary DelSignore",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.yupiit.org/district/special_programs_assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Aaron Litzler",
+     "title": "Curriculum, Instruction, Assessment & Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.yupiit.org/district/district_office_contacts",
+     "confidence": "high"
+    },
+    {
+     "name": "Kary DelSignore",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.yupiit.org/district/district_office_contacts",
+     "confidence": "high"
+    },
+    {
+     "name": "Janice George (Mikic)",
+     "title": "Yupiaq Education Coordinator",
+     "where": "district",
+     "source": "https://www.yupiit.org/district/district_office_contacts",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0200030",
+   "name": "Bristol Bay Borough School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bbbsd.net/",
+    "https://www.bbbsd.net/page/curriculum",
+    "https://www.bbbsd.net/page/departments",
+    "https://www.bbbsd.net/page/contact-us",
+    "https://www.bbbsd.net/page/directory-search"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200060",
+   "name": "Cordova City School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cordovasd.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200270",
+   "name": "Haines Borough School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hbsd.net/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200525",
+   "name": "Annette Island School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aisdk12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200660",
+   "name": "Petersburg Borough School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pcsd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200780",
+   "name": "Valdez City School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.valdezcityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.valdezcityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "0200810",
+   "name": "Wrangell Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wpsd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wpsd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "0200010",
+   "name": "Aleutian Region School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aleutregion.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200120",
+   "name": "Dillingham City School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dlgsd.org/",
+    "https://www.dlgsd.org/page/finance-department",
+    "https://www.dlgsd.org/page/maintenance",
+    "https://www.dlgsd.org/page/special-educationstudent-services",
+    "https://www.dlgsd.org/page/tech-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0200330",
+   "name": "Hydaburg City School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hydaburg.k12.ak.us/",
+    "https://www.hydaburg.k12.ak.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

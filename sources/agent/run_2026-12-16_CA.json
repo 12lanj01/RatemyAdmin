@@ -1,0 +1,404 @@
+{
+ "state": "CA",
+ "districts": [
+  {
+   "id": "0627690",
+   "name": "Norwalk-La Mirada Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nlmusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nlmusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0641190",
+   "name": "Vista Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.vistausd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.vistausd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "0600014",
+   "name": "Hesperia Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hesperiausd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602850",
+   "name": "Antioch Unified",
+   "status": "found",
+   "pages": [
+    "https://www.antiochschools.net/",
+    "https://www.antiochschools.net/o/ausd/page/curriculum-instruction-assessment",
+    "https://www.antiochschools.net/o/ausd/page/digital-curriculum",
+    "https://www.antiochschools.net/page/curriculum-instruction-assessment",
+    "https://www.antiochschools.net/page/special-education-committee"
+   ],
+   "people": [
+    {
+     "name": "Natasha Thomas",
+     "title": "Director, Transformational Teaching & Learning",
+     "where": "district",
+     "source": "https://www.antiochschools.net/page/curriculum-instruction-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Renita Angus",
+     "title": "Coordinator, Math and Science",
+     "where": "district",
+     "source": "https://www.antiochschools.net/page/curriculum-instruction-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Deborah Meylan",
+     "title": "Coordinator, Literacy",
+     "where": "district",
+     "source": "https://www.antiochschools.net/page/curriculum-instruction-assessment",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0619260",
+   "name": "Jurupa Unified",
+   "status": "found",
+   "pages": [
+    "https://jurupausd.org/",
+    "https://jurupausd.org/our-district/Pages/default.aspx",
+    "https://jurupausd.org/our-district/ps",
+    "https://jurupausd.org/our-district/ps/SpecialEd/Pages/default.aspx",
+    "https://jurupausd.org/ourdistrict/education-services/curriculum-assessment"
+   ],
+   "people": [
+    {
+     "name": "Kimberly Corbin, Ed.D.",
+     "title": "Director Curriculum & Assessment",
+     "where": "district",
+     "source": "https://jurupausd.org/our-district/Pages/default.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Ronald Zahnd",
+     "title": "Director Elementary Education",
+     "where": "district",
+     "source": "https://jurupausd.org/our-district/Pages/default.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Kevin Corridan",
+     "title": "Director Prog. Acct. & Stud. Outcomes",
+     "where": "district",
+     "source": "https://jurupausd.org/our-district/Pages/default.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Josh Lewis, Ed.D.",
+     "title": "Director Secondary Education",
+     "where": "district",
+     "source": "https://jurupausd.org/our-district/Pages/default.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Dolores Alvarado",
+     "title": "Director Special Education",
+     "where": "district",
+     "source": "https://jurupausd.org/our-district/Pages/default.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Olga Alferez",
+     "title": "Director Educational Equity",
+     "where": "district",
+     "source": "https://jurupausd.org/our-district/Pages/default.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Jose Campos",
+     "title": "Director P.I.C.O.",
+     "where": "district",
+     "source": "https://jurupausd.org/our-district/Pages/default.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Victoria Jobe",
+     "title": "Coordinator, Pupil Services Educational Equity",
+     "where": "district",
+     "source": "https://jurupausd.org/our-district/Pages/default.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Shayna Golbaf, Ed.D.",
+     "title": "Coordinator II, Pupil Services P.I.C.O.",
+     "where": "district",
+     "source": "https://jurupausd.org/our-district/Pages/default.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Crystal Garcia-Ruacho",
+     "title": "Supervisor, Behavioral Health Clinical P.I.C.O.",
+     "where": "district",
+     "source": "https://jurupausd.org/our-district/Pages/default.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Laisa Jamison",
+     "title": "Supervisor, Behavioral Health Clinical P.I.C.O.",
+     "where": "district",
+     "source": "https://jurupausd.org/our-district/Pages/default.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Segovia",
+     "title": "Coordinator Special Education",
+     "where": "district",
+     "source": "https://jurupausd.org/our-district/Pages/default.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle St Amant",
+     "title": "Coordinator ll Special Education",
+     "where": "district",
+     "source": "https://jurupausd.org/our-district/Pages/default.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0619540",
+   "name": "Kern High",
+   "status": "found",
+   "pages": [
+    "https://www.kernhigh.org/",
+    "https://www.kernhigh.org/apps/departments/",
+    "https://www.kernhigh.org/apps/pages/index.jsp?uREC_ID=708689&type=d&pREC_ID=1077595",
+    "https://www.kernhigh.org/apps/contact/",
+    "https://www.kernhigh.org/apps/pages/index.jsp?uREC_ID=588959&type=d&pREC_ID=1077059"
+   ],
+   "people": [
+    {
+     "name": "Greg Hicks",
+     "title": "SELPA Director Special Education",
+     "where": "district",
+     "source": "https://www.kernhigh.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0632070",
+   "name": "Redlands Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.redlands.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.redlands.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0608130",
+   "name": "Ceres Unified",
+   "status": "found",
+   "pages": [
+    "https://www.ceres.k12.ca.us/"
+   ],
+   "people": [
+    {
+     "name": "Alfonso Navarro",
+     "title": "Director of Child Welfare and Attendance",
+     "where": "district",
+     "source": "https://www.ceres.k12.ca.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602610",
+   "name": "Anaheim Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://anaheimelementary.org/",
+    "https://anaheimelementary.org/administrative-services/",
+    "https://anaheimelementary.org/administrative-services/fiscal-services/",
+    "https://anaheimelementary.org/administrative-services/fiscal-services/bac/",
+    "https://anaheimelementary.org/administrative-services/food-service/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0609070",
+   "name": "Coachella Valley Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cvusd.us/",
+    "https://www.cvusd.us/251689_3",
+    "https://www.cvusd.us/262777_3",
+    "https://www.cvusd.us/262821_3",
+    "https://www.cvusd.us/83763_4"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0610290",
+   "name": "Cupertino Union",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cusdk8.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cusdk8.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0612880",
+   "name": "Escondido Union",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eusd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0619700",
+   "name": "Kings Canyon Joint Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kcusd.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.kcusd.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0620880",
+   "name": "Lancaster Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.lancsd.org/",
+    "https://www.lancsd.org/Departments/Assessment-Insights--Measurement/Assessments/index.html",
+    "https://www.lancsd.org/Departments/Assessment-Insights--Measurement/index.html",
+    "https://www.lancsd.org/Departments/Business-Services/California-Public-Records-Act-Request/index.html",
+    "https://www.lancsd.org/Departments/Business-Services/Citizens-Oversight-Committee/Measure-L/index.html"
+   ],
+   "people": [
+    {
+     "name": "CINDY QUEEN",
+     "title": "DIRECTOR",
+     "where": "district",
+     "source": "https://www.lancsd.org/Departments/Assessment-Insights--Measurement/index.html",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0628250",
+   "name": "Oceanside Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oside.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oside.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0629940",
+   "name": "Pasadena Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pusd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pusd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "0633750",
+   "name": "Rowland Unified",
+   "status": "found",
+   "pages": [
+    "https://www.rowlandschools.org/",
+    "http://www.rowlandschools.org/apps/pages/index.jsp?uREC_ID=31254&type=d",
+    "https://www.rowlandschools.org/apps/pages/index.jsp?uREC_ID=2020728&type=d",
+    "https://www.rowlandschools.org/apps/pages/index.jsp?uREC_ID=29813&type=d",
+    "https://www.rowlandschools.org/apps/pages/index.jsp?uREC_ID=29813&type=d&pREC_ID=24124"
+   ],
+   "people": [
+    {
+     "name": "Mr. Jason Garcia",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.rowlandschools.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0691135",
+   "name": "Val Verde Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.valverde.edu/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600064",
+   "name": "Porterville Unified",
+   "status": "found",
+   "pages": [
+    "https://www.portervilleschools.org/",
+    "https://www.portervilleschools.org/apps/pages/index.jsp?uREC_ID=212525&type=d&pREC_ID=1009652",
+    "https://www.portervilleschools.org/apps/pages/index.jsp?uREC_ID=212531&type=d&pREC_ID=1714001",
+    "https://www.portervilleschools.org/apps/pages/index.jsp?uREC_ID=294181&type=d&pREC_ID=760830",
+    "https://www.portervilleschools.org/apps/pages/index.jsp?uREC_ID=445727&type=d&pREC_ID=960976"
+   ],
+   "people": [
+    {
+     "name": "ANDREW WOODLEY",
+     "title": "Director of Curriculum and Instructional Technology",
+     "where": "district",
+     "source": "https://www.portervilleschools.org/apps/pages/index.jsp?uREC_ID=212531&type=d&pREC_ID=1714001",
+     "confidence": "high"
+    },
+    {
+     "name": "DIANE RANKIN",
+     "title": "Director of Student Services and Special Education",
+     "where": "district",
+     "source": "https://www.portervilleschools.org/apps/pages/index.jsp?uREC_ID=294181&type=d&pREC_ID=760830",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0608370",
+   "name": "Chico Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.chicousd.org/",
+    "https://www.chicousd.org/Departments/Business-Services/CUSD-School-Bonds/Charter-School-Facilities-Commitee-CSFC/Archived-CSFC-Agendas--Minutes/index.html",
+    "https://www.chicousd.org/Departments/Business-Services/CUSD-School-Bonds/Charter-School-Facilities-Commitee-CSFC/index.html",
+    "https://www.chicousd.org/Departments/Business-Services/CUSD-School-Bonds/Citizens-Bond-Oversight-Committee-CBOC/CBOC-Measure-C/index.html",
+    "https://www.chicousd.org/Departments/Business-Services/CUSD-School-Bonds/Citizens-Bond-Oversight-Committee-CBOC/CBOC-Measure-E/index.html"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

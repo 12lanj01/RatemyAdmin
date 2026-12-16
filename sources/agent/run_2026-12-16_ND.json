@@ -1,0 +1,264 @@
+{
+ "state": "ND",
+ "districts": [
+  {
+   "id": "3803200",
+   "name": "BOWMAN CO 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bowman.k12.nd.us/",
+    "https://www.bowman.k12.nd.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3806210",
+   "name": "BELFIELD 13",
+   "status": "none_listed",
+   "pages": [
+    "https://www.belfield.k12.nd.us/",
+    "https://www.belfield.k12.nd.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3810270",
+   "name": "KILLDEER 16",
+   "status": "none_listed",
+   "pages": [
+    "https://www.killdeer.k12.nd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3812930",
+   "name": "MILNOR 2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.milnor.k12.nd.us/en-US",
+    "https://www.milnor.k12.nd.us/en-US/pages/1b12ae7a-0a44-4cce-83e0-ed66f1950cdc"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3813920",
+   "name": "NEW TOWN 1",
+   "status": "found",
+   "pages": [
+    "https://www.newtown.k12.nd.us/",
+    "https://www.newtown.k12.nd.us/page/administration"
+   ],
+   "people": [
+    {
+     "name": "Orrin Weyrauch",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.newtown.k12.nd.us/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Nancy Reimer",
+     "title": "Career and Technical Education Director",
+     "where": "district",
+     "source": "https://www.newtown.k12.nd.us/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Dana",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.newtown.k12.nd.us/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Dana",
+     "title": "Special Education Director grades 7-12",
+     "where": "district",
+     "source": "https://www.newtown.k12.nd.us/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3819020",
+   "name": "WAHPETON 37",
+   "status": "found",
+   "pages": [
+    "https://www.wahpetonschools.org/",
+    "https://www.wahpetonschools.org/apps/pages/index.jsp?uREC_ID=1842853&type=d&pREC_ID=1996432",
+    "https://www.wahpetonschools.org/apps/pages/index.jsp?uREC_ID=1842853&type=d&pREC_ID=2666521",
+    "https://www.wahpetonschools.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Rosemary Hardie",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.wahpetonschools.org/apps/pages/index.jsp?uREC_ID=1842853&type=d&pREC_ID=1996432",
+     "confidence": "high"
+    },
+    {
+     "name": "Rosemary Hardie",
+     "title": "Special Ed Director",
+     "where": "district",
+     "source": "https://www.wahpetonschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Stoppleworth",
+     "title": "Continuous Improvement Coordinator",
+     "where": "Zimmerman Elementary School",
+     "source": "https://www.wahpetonschools.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3800025",
+   "name": "KINDRED 2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kindred.k12.nd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3800031",
+   "name": "HAZEN 3",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hazen.k12.nd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hazen.k12.nd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3800032",
+   "name": "BEULAH 27",
+   "status": "thin_page",
+   "pages": [
+    "https://www.beulah.k12.nd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.beulah.k12.nd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3800041",
+   "name": "MAY-PORT CG 14",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mayportcg.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3800044",
+   "name": "NORTHERN CASS 97",
+   "status": "none_listed",
+   "pages": [
+    "https://www.northerncassschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3800048",
+   "name": "RICHARDTON-TAYLOR 34",
+   "status": "none_listed",
+   "pages": [
+    "https://www.richardton-taylor.k12.nd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3800061",
+   "name": "ENDERLIN AREA 24",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3800397",
+   "name": "VALLEY-EDINBURG 118",
+   "status": "none_listed",
+   "pages": [
+    "https://www.valley-edinburgk12.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3800406",
+   "name": "GRAFTON 18",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gospoilers.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3804090",
+   "name": "CENTRAL CASS 17",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3805850",
+   "name": "EDGELEY 3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.edgeley.k12.nd.us/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3807170",
+   "name": "FT TOTTEN 30",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fourwinds.k12.nd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3809570",
+   "name": "HILLSBORO 9",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hillsborok12.com/",
+    "https://www.hillsborok12.com/page/administration",
+    "https://www.hillsborok12.com/article/3634545"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3810740",
+   "name": "LAMOURE 8",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lamoure.k12.nd.us/",
+    "https://www.lamoure.k12.nd.us/page/lamoure-school-information-page"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

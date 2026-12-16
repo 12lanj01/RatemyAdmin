@@ -1,0 +1,375 @@
+{
+ "state": "MA",
+ "districts": [
+  {
+   "id": "2513110",
+   "name": "Winchester",
+   "status": "none_listed",
+   "pages": [
+    "https://www.winchesterps.org/",
+    "https://www.winchesterps.org/155709_2",
+    "https://www.winchesterps.org/40819_1",
+    "https://www.winchesterps.org/curriculum",
+    "https://www.winchesterps.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=97949229"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2503240",
+   "name": "Burlington",
+   "status": "found",
+   "pages": [
+    "https://www.burlingtonpublicschools.org/",
+    "https://www.burlingtonpublicschools.org/bps_departments",
+    "https://www.burlingtonpublicschools.org/bps_departments/Athletics",
+    "https://www.burlingtonpublicschools.org/bps_departments/art_design",
+    "https://www.burlingtonpublicschools.org/bps_departments/burlington_science_center"
+   ],
+   "people": [
+    {
+     "name": "Wendy Pavlicek",
+     "title": "Director, K-5 Science Specialist & Lead Animal Curator",
+     "where": "district",
+     "source": "https://www.burlingtonpublicschools.org/bps_departments/burlington_science_center",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2503300",
+   "name": "Canton",
+   "status": "found",
+   "pages": [
+    "https://www.cantonma.org/",
+    "https://www.cantonma.org/administration/bus-routes",
+    "https://www.cantonma.org/administration/index",
+    "https://www.cantonma.org/administration/k-12-transportation-information",
+    "https://www.cantonma.org/curriculum-and-instruction/index"
+   ],
+   "people": [
+    {
+     "name": "Deborah Rooney",
+     "title": "Director of Curriculum, Instruction and Assessment",
+     "where": "district",
+     "source": "https://www.cantonma.org/administration/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Deborah Rooney",
+     "title": "Director of Curriculum, Instruction and Assessment",
+     "where": "district",
+     "source": "https://www.cantonma.org/curriculum-and-instruction/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Nash",
+     "title": "STEM Coordinator PreK-5",
+     "where": "district",
+     "source": "https://www.cantonma.org/curriculum-and-instruction/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Stuart",
+     "title": "District PACE Coordinator",
+     "where": "district",
+     "source": "https://www.cantonma.org/curriculum-and-instruction/index",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2504020",
+   "name": "Dartmouth",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dartmouth.school/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.dartmouth.school Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2504140",
+   "name": "Dennis-Yarmouth",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dy-regional.k12.ma.us/",
+    "https://www.dy-regional.k12.ma.us/135526_3",
+    "https://www.dy-regional.k12.ma.us/135528_3",
+    "https://www.dy-regional.k12.ma.us/135529_3",
+    "https://www.dy-regional.k12.ma.us/135541_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2504320",
+   "name": "Dracut",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dracutps.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2505490",
+   "name": "Greenfield",
+   "status": "none_listed",
+   "pages": [
+    "https://gpsk12.org/",
+    "https://gpsk12.org/",
+    "https://gpsk12.org/administration",
+    "https://gpsk12.org/administration/budget-information/",
+    "https://gpsk12.org/administration/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2506090",
+   "name": "Hingham",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hinghamschools.org/",
+    "https://www.hinghamschools.org/page/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2506330",
+   "name": "Hopkinton",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hopkinton.k12.ma.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hopkinton.k12.ma.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2507740",
+   "name": "Methuen",
+   "status": "thin_page",
+   "pages": [
+    "https://www.methuen.k12.ma.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.methuen.k12.ma.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2507860",
+   "name": "Milford",
+   "status": "thin_page",
+   "pages": [
+    "https://www.milfordpublicschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.milfordpublicschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "2507980",
+   "name": "Milton",
+   "status": "found",
+   "pages": [
+    "https://www.miltonps.org/",
+    "https://www.miltonps.org/o/mps/page/milton-deib-department",
+    "https://www.miltonps.org/page/facilities-department",
+    "https://www.miltonps.org/page/special-education",
+    "https://www.miltonps.org/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Danielle Wetmore",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.miltonps.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Danielle Wetmore",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.miltonps.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2508310",
+   "name": "Nashoba",
+   "status": "found",
+   "pages": [
+    "https://www.nrsd.net/",
+    "https://www.nrsd.net/page/curriculum-guides",
+    "https://www.nrsd.net/page/pupil-personnel-services-directory",
+    "https://www.nrsd.net/page/request-for-students-special-education-record",
+    "https://www.nrsd.net/page/sepac-special-education-parent-advisory-council"
+   ],
+   "people": [
+    {
+     "name": "Roann Demanche",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.nrsd.net/page/pupil-personnel-services-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen Ryan, M. Ed., CAGS",
+     "title": "Early Childhood Coordinator/Team Chairperson",
+     "where": "district",
+     "source": "https://www.nrsd.net/page/pupil-personnel-services-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Anne Neylon. MSW, LCSW",
+     "title": "Team Chairperson/Out-of-District Coordinator",
+     "where": "district",
+     "source": "https://www.nrsd.net/page/pupil-personnel-services-directory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2508790",
+   "name": "North Middlesex",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nmrsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nmrsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2508850",
+   "name": "Northampton",
+   "status": "none_listed",
+   "pages": [
+    "https://northamptonschools.org/",
+    "https://northamptonschools.org/",
+    "https://northamptonschools.org/144246_3",
+    "https://northamptonschools.org/16455_1",
+    "https://northamptonschools.org/47117_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2509450",
+   "name": "Pentucket",
+   "status": "thin_page",
+   "pages": [
+    "https://www.prsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.prsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "2509930",
+   "name": "Randolph",
+   "status": "none_listed",
+   "pages": [
+    "https://www.randolph.k12.ma.us/",
+    "https://www.randolph.k12.ma.us/departments/climate-safety/index",
+    "https://www.randolph.k12.ma.us/departments/climate-safety/visitor-protocol",
+    "https://www.randolph.k12.ma.us/departments/counseling",
+    "https://www.randolph.k12.ma.us/departments/finance-office/index"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2510620",
+   "name": "Sharon",
+   "status": "found",
+   "pages": [
+    "https://www.sharonschools.net/en-US",
+    "https://www.sharonschools.net/en-US/staff"
+   ],
+   "people": [
+    {
+     "name": "Sarah Godino",
+     "title": "English Learner Coordinator & McKinney-Vento Liaison",
+     "where": "district",
+     "source": "https://www.sharonschools.net/en-US/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Carla Hands",
+     "title": "METCO Director",
+     "where": "district",
+     "source": "https://www.sharonschools.net/en-US/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Marielle Wintersteen",
+     "title": "Out of District Coordinator",
+     "where": "district",
+     "source": "https://www.sharonschools.net/en-US/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2511220",
+   "name": "Stoneham",
+   "status": "found",
+   "pages": [
+    "https://www.stonehamschools.org/",
+    "https://www.stonehamschools.org/central-office",
+    "https://www.stonehamschools.org/info-tech/index",
+    "https://www.stonehamschools.org/office-of-special-education-services",
+    "https://www.stonehamschools.org/office-of-special-education-services/index"
+   ],
+   "people": [
+    {
+     "name": "Sarah O'Leary",
+     "title": "Director of Special Education Services",
+     "where": "district",
+     "source": "https://www.stonehamschools.org/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Serino",
+     "title": "Director of Media & Digital Learning",
+     "where": "district",
+     "source": "https://www.stonehamschools.org/central-office",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "David Pignone",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.stonehamschools.org/central-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2511460",
+   "name": "Swansea",
+   "status": "none_listed",
+   "pages": [
+    "https://www.swanseaschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

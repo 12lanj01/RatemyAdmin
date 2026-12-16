@@ -1,0 +1,332 @@
+{
+ "state": "UT",
+ "districts": [
+  {
+   "id": "4900480",
+   "name": "Kane District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.kane.k12.ut.us/\nCall log:\nnavigating to \"http://www.kane.k12."
+  },
+  {
+   "id": "4900510",
+   "name": "Logan City District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.loganschools.org/",
+    "https://www.loganschools.org/administrative-intern-application",
+    "https://www.loganschools.org/administrator-salary-schedule",
+    "https://www.loganschools.org/curriculum",
+    "https://www.loganschools.org/curriculum-2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900750",
+   "name": "Park City District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pcschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pcschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "4900270",
+   "name": "Emery District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.emerycsd.org/\", waiting until \"domcontentloaded"
+  },
+  {
+   "id": "4901110",
+   "name": "Wasatch District",
+   "status": "none_listed",
+   "pages": [
+    "https://wasatch.edu/",
+    "https://wasatch.edu/departments/",
+    "https://wasatch.edu/departments/dual-immersion/",
+    "https://wasatch.edu/student-services/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900150",
+   "name": "Carbon District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.carbonschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900570",
+   "name": "Morgan District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.morgansd.org/",
+    "https://www.morgansd.org/curriculum",
+    "https://www.morgansd.org/departments",
+    "https://www.morgansd.org/districtleadership",
+    "https://www.morgansd.org/directory43c79204"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900300",
+   "name": "Garfield District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.garfk12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900660",
+   "name": "North Sanpete District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nsanpete.org/",
+    "https://www.nsanpete.org/",
+    "https://www.nsanpete.org/departments/facilities-and-maintenance",
+    "https://www.nsanpete.org/departments/finance",
+    "https://www.nsanpete.org/departments/finance/planned-projects-and-bids"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900960",
+   "name": "South Sanpete District",
+   "status": "found",
+   "pages": [
+    "https://www.ssanpete.org/",
+    "https://www.ssanpete.org/",
+    "https://www.ssanpete.org/departments/career-technical-educations/district-cte.html",
+    "https://www.ssanpete.org/departments/career-technical-educations/gunnison-cte.html",
+    "https://www.ssanpete.org/departments/career-technical-educations/manti-cte.html"
+   ],
+   "people": [
+    {
+     "name": "Mark Anderson",
+     "title": "CTE Director",
+     "where": "district",
+     "source": "https://www.ssanpete.org/departments/career-technical-educations/district-cte.html",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Dustin Shakespear",
+     "title": "Central Region Pathway Coordinator",
+     "where": "district",
+     "source": "https://www.ssanpete.org/departments/career-technical-educations/district-cte.html",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900005",
+   "name": "American Preparatory Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.americanprep.org/",
+    "https://www.americanprep.org/our-model/",
+    "https://www.americanprep.org/special-education/",
+    "https://www.americanprep.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900060",
+   "name": "Beaver District",
+   "status": "none_listed",
+   "pages": [
+    "https://beaverk12.org/",
+    "http://beaverk12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900780",
+   "name": "Piute District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.piutek12.org/",
+    "https://www.piutek12.org/covid.html",
+    "https://www.piutek12.org/covid/special-education.html",
+    "https://www.piutek12.org/covid/contact-us.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900990",
+   "name": "South Summit District",
+   "status": "found",
+   "pages": [
+    "https://www.ssummit.org/",
+    "https://www.ssummit.org/administration",
+    "https://www.ssummit.org/departments",
+    "https://www.ssummit.org/student-services",
+    "https://www.ssummit.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Shelley Halverson",
+     "title": "Director of Teaching & Learning / Special Education Director",
+     "where": "district",
+     "source": "https://www.ssummit.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Clegg",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.ssummit.org/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900174",
+   "name": "Ascent Academies of Utah",
+   "status": "found",
+   "pages": [
+    "https://www.ascentutah.org/",
+    "https://www.ascentutah.org/administration-farmington",
+    "https://www.ascentutah.org/administration-lehi",
+    "https://www.ascentutah.org/administration-saratogasprings",
+    "https://www.ascentutah.org/administration-westjordan"
+   ],
+   "people": [
+    {
+     "name": "Rachel Bateman",
+     "title": "SEM Coordinator",
+     "where": "Farmington K-9",
+     "source": "https://www.ascentutah.org/administration-farmington",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Carlos Zuniga",
+     "title": "EL Coordinator",
+     "where": "Lehi",
+     "source": "https://www.ascentutah.org/administration-lehi",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Zuniga",
+     "title": "EL Coordinator",
+     "where": "Saratoga Springs",
+     "source": "https://www.ascentutah.org/administration-saratogasprings",
+     "confidence": "high"
+    },
+    {
+     "name": "Miranda Yonus",
+     "title": "EL Coordinator",
+     "where": "West Jordan",
+     "source": "https://www.ascentutah.org/administration-westjordan",
+     "confidence": "high"
+    },
+    {
+     "name": "Tom Mitchell",
+     "title": "Athletic Director / Elementary PE",
+     "where": "West Jordan",
+     "source": "https://www.ascentutah.org/administration-westjordan",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900450",
+   "name": "Juab District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.juabsd.org/",
+    "https://www.juabsd.org/page/5th-grade-maturation-curriculum",
+    "https://www.juabsd.org/page/administration",
+    "https://www.juabsd.org/page/business-administration",
+    "https://www.juabsd.org/page/curriculum-adoption"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900840",
+   "name": "Rich District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.richschool.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4901020",
+   "name": "Tintic District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.tintic.k12.ut.us/\nCall log:\nnavigating to \"http://www.tintic.k12.ut."
+  },
+  {
+   "id": "4900044",
+   "name": "Syracuse Arts Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.syracuseartsacademy.org/",
+    "https://www.syracuseartsacademy.org/administration-antelope-elementary",
+    "https://www.syracuseartsacademy.org/administration-antelope-junior-high",
+    "https://www.syracuseartsacademy.org/administration-north-elementary",
+    "https://www.syracuseartsacademy.org/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900066",
+   "name": "Summit Academy",
+   "status": "found",
+   "pages": [
+    "https://www.summitacademyschools.org/",
+    "https://www.summitacademyschools.org/",
+    "https://www.summitacademyschools.org/administration-SAHS",
+    "https://www.summitacademyschools.org/administration-bluffdale",
+    "https://www.summitacademyschools.org/administration-draper"
+   ],
+   "people": [
+    {
+     "name": "Noah Togiai",
+     "title": "Athletic Director",
+     "where": "Summit Academy High School",
+     "source": "https://www.summitacademyschools.org/administration-SAHS",
+     "confidence": "high"
+    },
+    {
+     "name": "Tammy Wilkinson",
+     "title": "Attendance Secretary / Draper 504 Coordinator Elementary & Jr. High",
+     "where": "Summit Academy Draper Campus",
+     "source": "https://www.summitacademyschools.org/administration-draper",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

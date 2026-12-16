@@ -1,0 +1,441 @@
+{
+ "state": "ME",
+ "districts": [
+  {
+   "id": "2310860",
+   "name": "RSU 79/MSAD 01",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sad1.org/",
+    "https://www.sad1.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2311520",
+   "name": "RSU 03/MSAD 03",
+   "status": "found",
+   "pages": [
+    "https://www.rsu3.org/",
+    "https://www.rsu3.org/documents/departments/business-office/2024-25-budget-information/614302",
+    "https://www.rsu3.org/page/facilites-department",
+    "https://www.rsu3.org/page/information-technology",
+    "https://www.rsu3.org/page/pupil-services-office"
+   ],
+   "people": [
+    {
+     "name": "Brett Leavitt",
+     "title": "Coordinator of Special Services",
+     "where": "district",
+     "source": "https://www.rsu3.org/page/pupil-services-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2313560",
+   "name": "Westbrook Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westbrookschools.org/",
+    "https://www.westbrookschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314160",
+   "name": "RSU 52/MSAD 52",
+   "status": "found",
+   "pages": [
+    "https://www.msad52.org/en-US",
+    "https://www.msad52.org/en-US/pages/5286c7a4-a502-4f50-90fe-42d4375c4cff"
+   ],
+   "people": [
+    {
+     "name": "Rebekah Drysdale",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.msad52.org/en-US/pages/5286c7a4-a502-4f50-90fe-42d4375c4cff",
+     "confidence": "high"
+    },
+    {
+     "name": "Luci Davis",
+     "title": "Assistant Special Education Director",
+     "where": "district",
+     "source": "https://www.msad52.org/en-US/pages/5286c7a4-a502-4f50-90fe-42d4375c4cff",
+     "confidence": "high"
+    },
+    {
+     "name": "Gretchen Curtis",
+     "title": "Special Education Assistant Director Pre-K",
+     "where": "district",
+     "source": "https://www.msad52.org/en-US/pages/5286c7a4-a502-4f50-90fe-42d4375c4cff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2314210",
+   "name": "RSU 61/MSAD 61",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lakeregionschools.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314773",
+   "name": "RSU 21",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rsu21.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rsu21.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2314787",
+   "name": "RSU 13",
+   "status": "found",
+   "pages": [
+    "https://www.rsu13.org/",
+    "https://www.rsu13.org/board/committees/curriculum_technology",
+    "https://www.rsu13.org/board/policies/section_c_-_general_school_administration",
+    "https://www.rsu13.org/central_office",
+    "https://www.rsu13.org/central_office/central_office_personnel"
+   ],
+   "people": [
+    {
+     "name": "Steffany Tribou",
+     "title": "Assistant Superintendent / Director of Curriculum, Assessment and Instruction",
+     "where": "district",
+     "source": "https://www.rsu13.org/central_office",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Janet Corcoran",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.rsu13.org/central_office",
+     "confidence": "high"
+    },
+    {
+     "name": "Terri Church",
+     "title": "Special Education Assistant Director",
+     "where": "district",
+     "source": "https://www.rsu13.org/central_office",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2314788",
+   "name": "RSU 38",
+   "status": "none_listed",
+   "pages": [
+    "https://www.maranacook.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314789",
+   "name": "RSU 05",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rsu5.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rsu5.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "2314790",
+   "name": "RSU 24",
+   "status": "found",
+   "pages": [
+    "https://www.rsu24.org/",
+    "https://www.rsu24.org/apps/pages/index.jsp?uREC_ID=202331&type=d",
+    "https://www.rsu24.org/apps/pages/index.jsp?uREC_ID=202332&type=d&pREC_ID=2730983",
+    "https://www.rsu24.org/apps/contact",
+    "https://www.rsu24.org/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Hayley Fenton",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.rsu24.org/apps/pages/index.jsp?uREC_ID=202331&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Meagan Worcester",
+     "title": "ESEA Coordinator",
+     "where": "district",
+     "source": "https://www.rsu24.org/apps/pages/index.jsp?uREC_ID=202331&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen McFarland",
+     "title": "21st CCLC Program Director",
+     "where": "district",
+     "source": "https://www.rsu24.org/apps/pages/index.jsp?uREC_ID=202331&type=d",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Cassie McVay",
+     "title": "21st CCLC Assistant Director",
+     "where": "district",
+     "source": "https://www.rsu24.org/apps/pages/index.jsp?uREC_ID=202331&type=d",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Christopher Beals",
+     "title": "MLL Coordinator",
+     "where": "district",
+     "source": "https://www.rsu24.org/apps/pages/index.jsp?uREC_ID=202331&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen McFarland",
+     "title": "After School Director",
+     "where": "district",
+     "source": "https://www.rsu24.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kelley McMillan",
+     "title": "Administrative Assistant to the Superintendent & Curriculum Director",
+     "where": "district",
+     "source": "https://www.rsu24.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sue Leighton",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.rsu24.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Dian Terry",
+     "title": "Assistant Special Education Director",
+     "where": "district",
+     "source": "https://www.rsu24.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2314793",
+   "name": "RSU 14",
+   "status": "found",
+   "pages": [
+    "https://www.rsu14.org/",
+    "https://www.rsu14.org/apps/pages/index.jsp?uREC_ID=1126397&type=d&pREC_ID=1398326",
+    "https://www.rsu14.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Catherine Giuffre-Renaud",
+     "title": "Adult Basic Education Coordinator/Teacher",
+     "where": "district",
+     "source": "https://www.rsu14.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jessica Trimmer",
+     "title": "Adult Ed Career Pathways Coord",
+     "where": "district",
+     "source": "https://www.rsu14.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christine Hesler",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.rsu14.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Garneau",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.rsu14.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Karyn McMullin",
+     "title": "Student Services Asst Director",
+     "where": "district",
+     "source": "https://www.rsu14.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Beth Peavey",
+     "title": "Assistant Director of Student Services, Early Childhood Special Education",
+     "where": "district",
+     "source": "https://www.rsu14.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2314815",
+   "name": "RSU 22",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rsu22.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rsu22.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "2303150",
+   "name": "Biddeford Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.biddefordschools.me/",
+    "https://www.biddefordschools.me/o/biddeford/page/curriculum-instruction-and-assessment",
+    "https://www.biddefordschools.me/o/biddeford/page/transportation-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2306060",
+   "name": "Gorham Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gorhamschools.org/",
+    "https://www.gorhamschools.org/article/3002512",
+    "https://www.gorhamschools.org/page/gorham-curriculum-overview",
+    "https://www.gorhamschools.org/page/gorham-curriculum-standards-performance-indicators-for-each-area",
+    "https://www.gorhamschools.org/page/maine-curriculum-standards-performance-indicators-for-each-area"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2310380",
+   "name": "Saco Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sacoschools.org/",
+    "https://www.sacoschools.org/events?id=61042221",
+    "https://www.sacoschools.org/o/saco/page/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2310710",
+   "name": "RSU 15/MSAD 15",
+   "status": "found",
+   "pages": [
+    "https://msad15.org/",
+    "https://msad15.org/early-childhood-special-education-services/",
+    "https://msad15.org/special-services/",
+    "https://msad15.org/contact-us-home-page/",
+    "https://msad15.org/improvement-of-instruction/"
+   ],
+   "people": [
+    {
+     "name": "Brianna DiDonato-Duran",
+     "title": "Early Childhood Special Education Coordinator",
+     "where": "district",
+     "source": "https://msad15.org/early-childhood-special-education-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2311370",
+   "name": "RSU 35/MSAD 35",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rsu35.org/",
+    "https://www.rsu35.org/page/transportation-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2313350",
+   "name": "Waterville Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aos92.org/",
+    "https://www.aos92.org/curriculum",
+    "https://www.aos92.org/our-district/aos92-technology-department",
+    "https://www.aos92.org/our-district/aos92-technology-department/submit-a-support-request",
+    "https://www.aos92.org/our-district/aos92-technology-department/survey-data"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314330",
+   "name": "RSU 49/MSAD 49",
+   "status": "none_listed",
+   "pages": [
+    "https://www.msad49.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314775",
+   "name": "RSU 16",
+   "status": "found",
+   "pages": [
+    "https://www.rsu16.org/",
+    "https://www.rsu16.org/",
+    "https://www.rsu16.org/departments/academics-curriculum",
+    "https://www.rsu16.org/departments/central-office/people",
+    "https://www.rsu16.org/departments/central-office/people/1734886/carol-depot"
+   ],
+   "people": [
+    {
+     "name": "Cherie Poole",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.rsu16.org/departments/academics-curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Jo St. Peter",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.rsu16.org/departments/central-office/people",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

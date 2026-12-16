@@ -1,0 +1,414 @@
+{
+ "state": "WY",
+ "districts": [
+  {
+   "id": "5604120",
+   "name": "Laramie County School District #2",
+   "status": "thin_page",
+   "pages": [
+    "https://laramie2.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'laramie2.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "5605220",
+   "name": "Fremont County School District #25",
+   "status": "found",
+   "pages": [
+    "https://www.fremont25.org/"
+   ],
+   "people": [
+    {
+     "name": "Alisha Sears",
+     "title": "English Language Learner Program District Coordinator",
+     "where": "district",
+     "source": "https://www.fremont25.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5606240",
+   "name": "Washakie County School District #1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wsh1.k12.wy.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5680250",
+   "name": "BOCES 5",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5601030",
+   "name": "Carbon County School District #1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.crb1.net/",
+    "https://www.crb1.net/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5602370",
+   "name": "Crook County School District #1",
+   "status": "found",
+   "pages": [
+    "https://www.crook1.com/",
+    "https://www.crook1.com/curriculum",
+    "https://www.crook1.com/departments",
+    "https://www.crook1.com/leadership",
+    "https://www.crook1.com/specialeducation"
+   ],
+   "people": [
+    {
+     "name": "Melissa Ruml",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.crook1.com/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Shelby Gill",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.crook1.com/specialeducation",
+     "confidence": "high"
+    },
+    {
+     "name": "Haylee Tetrault",
+     "title": "Adaptive Physical Education, Special Olympics Coordinator & CPI Coordinator",
+     "where": "district",
+     "source": "https://www.crook1.com/specialeducation",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5602830",
+   "name": "Fremont County School District # 6",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fremont6.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5604860",
+   "name": "Sublette County School District #1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sub1.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5601460",
+   "name": "Big Horn County School District #2",
+   "status": "found",
+   "pages": [
+    "https://www.bgh2.org/",
+    "https://www.bgh2.org/bgh2-core-curriculum-and-supplement",
+    "https://www.bgh2.org/curriculum-assessment-instruction",
+    "https://www.bgh2.org/curriculum-assessment-instruction-h",
+    "https://www.bgh2.org/curriculum-transparency"
+   ],
+   "people": [
+    {
+     "name": "Aryn Tippetts",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.bgh2.org/curriculum-assessment-instruction-h",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5604830",
+   "name": "Weston County School District #1",
+   "status": "found",
+   "pages": [
+    "https://www.wcsd1.org/",
+    "https://www.wcsd1.org/apps/pages/Student_Support_Resources",
+    "https://www.wcsd1.org/apps/pages/index.jsp?uREC_ID=1931688&type=d",
+    "https://www.wcsd1.org/apps/pages/index.jsp?uREC_ID=1931703&type=d",
+    "https://www.wcsd1.org/apps/pages/index.jsp?uREC_ID=2191179&type=d&pREC_ID=2386920"
+   ],
+   "people": [
+    {
+     "name": "Devin Dickey",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.wcsd1.org/apps/pages/index.jsp?uREC_ID=1931703&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5680180",
+   "name": "Northeast Wyoming BOCES",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5602150",
+   "name": "Converse County School District #2",
+   "status": "found",
+   "pages": [
+    "https://www.converse2.org/",
+    "https://www.converse2.org/page/curriculum",
+    "https://www.converse2.org/page/departments",
+    "https://www.converse2.org/page/student-services",
+    "https://www.converse2.org/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Pennie Caldwell",
+     "title": "Director of SPED/Student Support Services/McKinney Vento Liaison",
+     "where": "district",
+     "source": "https://www.converse2.org/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5602670",
+   "name": "Fremont County School District # 2",
+   "status": "found",
+   "pages": [
+    "https://www.fremont2.org/",
+    "https://www.fremont2.org/administration",
+    "https://www.fremont2.org/departments",
+    "https://www.fremont2.org/district-administration",
+    "https://www.fremont2.org/student-resources"
+   ],
+   "people": [
+    {
+     "name": "Dan Schmidt",
+     "title": "Superintendent, SPED Director, 504 Coordinator, Title I Director",
+     "where": "district",
+     "source": "https://www.fremont2.org/district-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5602820",
+   "name": "Fremont County School District #21",
+   "status": "found",
+   "pages": [
+    "https://www.fortwashakieschool.com/",
+    "https://www.fortwashakieschool.com/administration-staff-teachers",
+    "https://www.fortwashakieschool.com/departments",
+    "https://www.fortwashakieschool.com/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Fredde Reed",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.fortwashakieschool.com/administration-staff-teachers",
+     "confidence": "high"
+    },
+    {
+     "name": "Erica Parker",
+     "title": "Curriculum, Assessment, & ESEA Consolidated Grant Director",
+     "where": "district",
+     "source": "https://www.fortwashakieschool.com/administration-staff-teachers",
+     "confidence": "high"
+    },
+    {
+     "name": "Randy Nagitsy",
+     "title": "Shoshone Indian Education Coordinator",
+     "where": "district",
+     "source": "https://www.fortwashakieschool.com/administration-staff-teachers",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Stephen Valdez",
+     "title": "Arapaho Indian Education Coordinator",
+     "where": "district",
+     "source": "https://www.fortwashakieschool.com/administration-staff-teachers",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Gale Rowan",
+     "title": "Activities Director/McKinney-Vento/Virtual Ed.",
+     "where": "district",
+     "source": "https://www.fortwashakieschool.com/administration-staff-teachers",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jenine Foote-Durgin",
+     "title": "Home School Coordinator / JOM",
+     "where": "Fort Washakie Elementary School",
+     "source": "https://www.fortwashakieschool.com/administration-staff-teachers",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5603170",
+   "name": "Big Horn County School District #3",
+   "status": "found",
+   "pages": [
+    "https://www.greybullschools.com/",
+    "https://www.greybullschools.com/documents/departments/curriculum-and-grants/english-learner-information/569890",
+    "https://www.greybullschools.com/documents/departments/health-services/569982",
+    "https://www.greybullschools.com/page/curriculum",
+    "https://www.greybullschools.com/page/special-services"
+   ],
+   "people": [
+    {
+     "name": "Kerri Thiel",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.greybullschools.com/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Cadance Putnam",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.greybullschools.com/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Kerri Thiel",
+     "title": "Special Education Compliance Coordinator",
+     "where": "district",
+     "source": "https://www.greybullschools.com/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5603180",
+   "name": "Platte County School District #2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.guernseysunrise.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5603310",
+   "name": "Hot Springs County School District #1",
+   "status": "found",
+   "pages": [
+    "https://www.hotsprings1.org/",
+    "https://www.hotsprings1.org/apps/pages/index.jsp?uREC_ID=2573100&type=d&pREC_ID=2259033",
+    "https://www.hotsprings1.org/apps/pages/index.jsp?uREC_ID=2573515&type=d&pREC_ID=2259159",
+    "https://www.hotsprings1.org/apps/pages/index.jsp?uREC_ID=3692013&type=d",
+    "https://www.hotsprings1.org/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Cassie Hetzel",
+     "title": "District Special Education Director",
+     "where": "district",
+     "source": "https://www.hotsprings1.org/apps/pages/index.jsp?uREC_ID=3692013&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Brandon Deromedi",
+     "title": "TMS Teacher / Activities Director",
+     "where": "Thermopolis Middle School",
+     "source": "https://www.hotsprings1.org/apps/pages/index.jsp?uREC_ID=2573515&type=d&pREC_ID=2259159",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5604030",
+   "name": "Lincoln County School District #1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rangers1.net/",
+    "https://www.rangers1.net/departments",
+    "https://www.rangers1.net/special-education",
+    "https://rangers1.net/242874_2",
+    "https://www.rangers1.net/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5604230",
+   "name": "Niobrara County School District #1",
+   "status": "found",
+   "pages": [
+    "https://www.growingluskleaders.org/",
+    "https://www.growingluskleaders.org/browse/69268",
+    "https://www.growingluskleaders.org/page/district-leadership",
+    "https://www.growingluskleaders.org/page/ncsd-administration",
+    "https://www.growingluskleaders.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Taylor Wagstaff",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.growingluskleaders.org/page/ncsd-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Bilbrey",
+     "title": "Wyoming Virtual Academy Associate Special Education Director",
+     "where": "district",
+     "source": "https://www.growingluskleaders.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5604260",
+   "name": "Uinta County School District #6",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/lymanschools.org/ucsd6",
+    "https://sites.google.com/lymanschools.org/ucsd6/departments",
+    "https://sites.google.com/lymanschools.org/ucsd6/departments/district-office",
+    "https://sites.google.com/lymanschools.org/ucsd6/departments/food-services",
+    "https://sites.google.com/lymanschools.org/ucsd6/departments/health-services"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

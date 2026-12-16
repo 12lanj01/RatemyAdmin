@@ -1,0 +1,555 @@
+{
+ "state": "WI",
+ "districts": [
+  {
+   "id": "5505910",
+   "name": "Greendale School District",
+   "status": "found",
+   "pages": [
+    "https://www.greendaleschools.org/",
+    "https://www.greendaleschools.org/o/gsd/page/curriculum-instructional-services",
+    "https://www.greendaleschools.org/events?id=68177816",
+    "https://www.greendaleschools.org/o/gsd/staff"
+   ],
+   "people": [
+    {
+     "name": "Maggy Olson",
+     "title": "Director of Equity & Instruction",
+     "where": "district",
+     "source": "https://www.greendaleschools.org/o/gsd/page/curriculum-instructional-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Tracy Flater",
+     "title": "Assistant Director of Instruction",
+     "where": "district",
+     "source": "https://www.greendaleschools.org/o/gsd/page/curriculum-instructional-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Denise Burnett",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.greendaleschools.org/o/gsd/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5505940",
+   "name": "Greenfield School District",
+   "status": "found",
+   "pages": [
+    "https://www.greenfield.k12.wi.us/",
+    "https://www.greenfield.k12.wi.us/district/curriculum-assessment-instruction.cfm",
+    "https://www.greenfield.k12.wi.us/district/departments.cfm",
+    "https://www.greenfield.k12.wi.us/district/pupil-services.cfm",
+    "https://www.greenfield.k12.wi.us/district/special-education-resources.cfm"
+   ],
+   "people": [
+    {
+     "name": "Patrice Ball",
+     "title": "Director of Secondary Education",
+     "where": "district",
+     "source": "https://www.greenfield.k12.wi.us/district/curriculum-assessment-instruction.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Charity Meyer",
+     "title": "Director of Elementary Education",
+     "where": "district",
+     "source": "https://www.greenfield.k12.wi.us/district/curriculum-assessment-instruction.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Monica Garcia, Ph.D.",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.greenfield.k12.wi.us/district/pupil-services.cfm",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5506270",
+   "name": "Hayward Community School District",
+   "status": "found",
+   "pages": [
+    "https://www.hayward.k12.wi.us/",
+    "http://www.hayward.k12.wi.us/parents/p_a_c_-_parents_assisting_canes",
+    "https://www.hayward.k12.wi.us/district_information/student_services",
+    "https://www.hayward.k12.wi.us/news/what_s_new/winter_is_coming_",
+    "https://www.hayward.k12.wi.us/parents/p_a_c_-_parents_assisting_canes"
+   ],
+   "people": [
+    {
+     "name": "Laura Kieran",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.hayward.k12.wi.us/district_information/student_services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5508160",
+   "name": "Little Chute Area School District",
+   "status": "found",
+   "pages": [
+    "https://www.littlechute.k12.wi.us/",
+    "https://www.littlechute.k12.wi.us/academics/course-curriculum.cfm",
+    "https://www.littlechute.k12.wi.us/academics/curriculum-instruction.cfm",
+    "https://www.littlechute.k12.wi.us/academics/special-education.cfm",
+    "https://www.littlechute.k12.wi.us/district/district-administrators-message.cfm"
+   ],
+   "people": [
+    {
+     "name": "Angela Wachtel",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://www.littlechute.k12.wi.us/academics/curriculum-instruction.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Wallace",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.littlechute.k12.wi.us/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5509060",
+   "name": "Menomonee Falls School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fallsschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fallsschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "5509130",
+   "name": "Mequon-Thiensville School District",
+   "status": "found",
+   "pages": [
+    "https://www.mtsd.k12.wi.us/",
+    "https://www.mtsd.k12.wi.us/curriculum-a-closer-look",
+    "https://www.mtsd.k12.wi.us/departments",
+    "https://www.mtsd.k12.wi.us/mtrec",
+    "https://www.mtsd.k12.wi.us/special-education"
+   ],
+   "people": [
+    {
+     "name": "Michael Mooren",
+     "title": "Executive Director of Student Services",
+     "where": "district",
+     "source": "https://www.mtsd.k12.wi.us/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5509990",
+   "name": "Mount Horeb Area School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mounthorebschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mounthorebschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "5510170",
+   "name": "Muskego-Norway School District",
+   "status": "found",
+   "pages": [
+    "https://www.muskegonorway.org/",
+    "https://www.muskegonorway.org/about/administrators.cfm",
+    "https://www.muskegonorway.org/about/curriculum.cfm",
+    "https://www.muskegonorway.org/about/departments.cfm",
+    "https://www.muskegonorway.org/about/specialeducation.cfm"
+   ],
+   "people": [
+    {
+     "name": "Olson, Kaari",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.muskegonorway.org/about/administrators.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramon, Abbie",
+     "title": "Coordinator of Student Learning",
+     "where": "district",
+     "source": "https://www.muskegonorway.org/about/administrators.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Sundstrom, Anita",
+     "title": "Director of Student Learning",
+     "where": "district",
+     "source": "https://www.muskegonorway.org/about/administrators.cfm",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5510380",
+   "name": "Nekoosa School District",
+   "status": "found",
+   "pages": [
+    "https://www.nekoosasd.net/",
+    "https://www.nekoosasd.net/district/departments.cfm",
+    "https://www.nekoosasd.net/district/district-administrator-welcome.cfm",
+    "https://www.nekoosasd.net/district/special-education.cfm",
+    "https://www.nekoosasd.net/district/student-services.cfm"
+   ],
+   "people": [
+    {
+     "name": "Sara Goldberg",
+     "title": "Director of Instruction",
+     "where": "district",
+     "source": "https://www.nekoosasd.net/district/departments.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Paul Hahn",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.nekoosasd.net/district/departments.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Betcher",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.nekoosasd.net/district/special-education.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Betcher",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.nekoosasd.net/district/student-services.cfm",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5510470",
+   "name": "New Berlin School District",
+   "status": "found",
+   "pages": [
+    "https://www.nbexcellence.org/",
+    "https://www.nbexcellence.org/district/curriculum.cfm",
+    "https://www.nbexcellence.org/district/do_distservices.cfm",
+    "https://www.nbexcellence.org/district/special-education.cfm",
+    "https://www.nbexcellence.org/district/student-services.cfm"
+   ],
+   "people": [
+    {
+     "name": "Kelli Kwiatkowski",
+     "title": "Director of Secondary Schools",
+     "where": "district",
+     "source": "https://www.nbexcellence.org/district/curriculum.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Matt Stempniewski",
+     "title": "Director of Elementary Schools",
+     "where": "district",
+     "source": "https://www.nbexcellence.org/district/curriculum.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelli Kwiatkowski",
+     "title": "Director of Secondary Schools",
+     "where": "district",
+     "source": "https://www.nbexcellence.org/district/do_distservices.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Matt Stempniewski",
+     "title": "Director of Elementary Schools",
+     "where": "district",
+     "source": "https://www.nbexcellence.org/district/do_distservices.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Mazurkiewicz",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.nbexcellence.org/district/do_distservices.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Mazurkiewicz",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.nbexcellence.org/district/special-education.cfm",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5510620",
+   "name": "New Richmond School District",
+   "status": "found",
+   "pages": [
+    "https://www.newrichmond.k12.wi.us/",
+    "https://www.newrichmond.k12.wi.us/district/departments.cfm",
+    "https://www.newrichmond.k12.wi.us/district/human-resources.cfm",
+    "https://www.newrichmond.k12.wi.us/district/special-education.cfm",
+    "https://www.newrichmond.k12.wi.us/district/student-services.cfm"
+   ],
+   "people": [
+    {
+     "name": "Rogers, Kathryn",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.newrichmond.k12.wi.us/district/special-education.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Rogers, Kathryn",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.newrichmond.k12.wi.us/district/student-services.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Kathryn Rogers",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.newrichmond.k12.wi.us/district/student-services.cfm",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5511010",
+   "name": "Onalaska School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.onalaskaschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.onalaskaschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "5512660",
+   "name": "Reedsburg School District",
+   "status": "found",
+   "pages": [
+    "https://www.rsd.k12.wi.us/",
+    "https://www.rsd.k12.wi.us/district/contactcentraloffice.cfm",
+    "https://www.rsd.k12.wi.us/district/curriculum-and-instruction.cfm",
+    "https://www.rsd.k12.wi.us/district/district-departments.cfm",
+    "https://www.rsd.k12.wi.us/district/districtadministrator.cfm"
+   ],
+   "people": [
+    {
+     "name": "Mark Olson",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.rsd.k12.wi.us/district/contactcentraloffice.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeff Bindl",
+     "title": "Director of Special Education and Pupil Services",
+     "where": "district",
+     "source": "https://www.rsd.k12.wi.us/district/contactcentraloffice.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Danielle Turner",
+     "title": "Curriculum & Instruction Coordinator",
+     "where": "district",
+     "source": "https://www.rsd.k12.wi.us/district/contactcentraloffice.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Tressa Bauer",
+     "title": "Reedsburg Virtual Program Coordinator",
+     "where": "district",
+     "source": "https://www.rsd.k12.wi.us/district/contactcentraloffice.cfm",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5512720",
+   "name": "Rhinelander School District",
+   "status": "found",
+   "pages": [
+    "https://www.rhinelander.k12.wi.us/",
+    "https://www.rhinelander.k12.wi.us/district/administration.cfm",
+    "https://www.rhinelander.k12.wi.us/district/learning-office.cfm",
+    "https://www.rhinelander.k12.wi.us/district/technology-department.cfm",
+    "https://www.rhinelander.k12.wi.us/staff/curriculum-development-forms.cfm"
+   ],
+   "people": [
+    {
+     "name": "Brian Paulson",
+     "title": "Director of Activities - Grades 6-12",
+     "where": "district",
+     "source": "https://www.rhinelander.k12.wi.us/district/administration.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Richard Gretzinger",
+     "title": "Director of Learning Support",
+     "where": "district",
+     "source": "https://www.rhinelander.k12.wi.us/district/administration.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan Ourada",
+     "title": "Director of Instruction",
+     "where": "district",
+     "source": "https://www.rhinelander.k12.wi.us/district/administration.cfm",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5513410",
+   "name": "Sauk Prairie School District",
+   "status": "found",
+   "pages": [
+    "https://www.saukprairieschools.org/",
+    "https://www.saukprairieschools.org/page/pupil-services",
+    "https://www.saukprairieschools.org/o/spsd/page/contact",
+    "https://www.saukprairieschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Noelle Sapiro",
+     "title": "Executive Director - Secondary Education Special Education & Pupil Services",
+     "where": "district",
+     "source": "https://www.saukprairieschools.org/page/pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Chanda Kulow",
+     "title": "Executive Director - Elementary Education Special Education & Pupil Services",
+     "where": "district",
+     "source": "https://www.saukprairieschools.org/page/pupil-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5514040",
+   "name": "South Milwaukee School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sdsm.k12.wi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sdsm.k12.wi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "5514550",
+   "name": "Stoughton Area School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.stoughton.k12.wi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.stoughton.k12.wi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "5515360",
+   "name": "Viroqua Area School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.viroquaareaschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5516320",
+   "name": "West De Pere School District",
+   "status": "found",
+   "pages": [
+    "https://www.wdpsd.com/",
+    "https://www.wdpsd.com/district/administration.cfm",
+    "https://www.wdpsd.com/district/curriculum-staff.cfm",
+    "https://www.wdpsd.com/district/curriculum.cfm",
+    "https://www.wdpsd.com/district/departments.cfm"
+   ],
+   "people": [
+    {
+     "name": "Dr. Amy LaPierre",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.wdpsd.com/district/administration.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Schuh",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.wdpsd.com/district/administration.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Jay O'Konski",
+     "title": "Westwood Associate Principal / 4K Director",
+     "where": "Westwood Elementary",
+     "source": "https://www.wdpsd.com/district/administration.cfm",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Joseph Feldhausen",
+     "title": "Teaching and Learning Coordinator",
+     "where": "district",
+     "source": "https://www.wdpsd.com/district/curriculum-staff.cfm",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5516680",
+   "name": "Whitewater Unified School District",
+   "status": "found",
+   "pages": [
+    "https://www.wwusd.org/",
+    "https://www.wwusd.org/o/wwusd/page/about-us"
+   ],
+   "people": [
+    {
+     "name": "Michael Dowden",
+     "title": "Athletic Director",
+     "where": "Whitewater High School",
+     "source": "https://www.wwusd.org/o/wwusd/page/about-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

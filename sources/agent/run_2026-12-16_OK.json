@@ -1,0 +1,341 @@
+{
+ "state": "OK",
+ "districts": [
+  {
+   "id": "4006850",
+   "name": "OKEMAH",
+   "status": "found",
+   "pages": [
+    "https://www.okemahk12.com/",
+    "https://www.okemahk12.com/administration",
+    "https://www.okemahk12.com/administrator-directory",
+    "https://www.okemahk12.com/student-services",
+    "https://www.okemahk12.com/district-directory"
+   ],
+   "people": [
+    {
+     "name": "Stefanie Norman",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.okemahk12.com/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4007290",
+   "name": "CHANDLER",
+   "status": "found",
+   "pages": [
+    "https://www.chandler.k12.ok.us/",
+    "https://www.chandler.k12.ok.us/211325_2",
+    "https://www.chandler.k12.ok.us/administration"
+   ],
+   "people": [
+    {
+     "name": "Tracie Campbell",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.chandler.k12.ok.us/211325_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4007350",
+   "name": "CHECOTAH",
+   "status": "none_listed",
+   "pages": [
+    "https://www.checotah.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4008040",
+   "name": "CLEVELAND",
+   "status": "none_listed",
+   "pages": [
+    "https://www.clevelandtigers.com/",
+    "https://www.clevelandtigers.com/100944",
+    "https://www.clevelandtigers.com/administrative-services",
+    "https://www.clevelandtigers.com/administrative-services-home",
+    "https://www.clevelandtigers.com/initial-special-education-testing-p"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4008220",
+   "name": "COLBERT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.colbertisd.org/",
+    "https://www.colbertisd.org/137214_2",
+    "https://www.colbertisd.org/137259_2",
+    "https://www.colbertisd.org/91565_3",
+    "https://www.colbertisd.org/91574_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4009910",
+   "name": "DICKSON",
+   "status": "found",
+   "pages": [
+    "https://www.dickson.k12.ok.us/",
+    "http://dickson.k12.ok.us/76451_2",
+    "https://dickson.k12.ok.us/22547",
+    "https://www.dickson.k12.ok.us/22547_1",
+    "https://www.dickson.k12.ok.us/76321_2"
+   ],
+   "people": [
+    {
+     "name": "Jacob Melton",
+     "title": "Director of Curriculum & Teaching",
+     "where": "district",
+     "source": "http://dickson.k12.ok.us/76451_2",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nik Storm",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "http://dickson.k12.ok.us/76451_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Angel Yonkers",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "http://dickson.k12.ok.us/76451_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4010740",
+   "name": "ELK CITY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.elkcityschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4011970",
+   "name": "FORT GIBSON",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fortgibsontigers.org/",
+    "https://www.fortgibsontigers.org/108560_2",
+    "https://www.fortgibsontigers.org/administration-building-home",
+    "https://www.fortgibsontigers.org/contact-the-administration",
+    "https://www.fortgibsontigers.org/osu-the-leadership-experience"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4013530",
+   "name": "GROVE",
+   "status": "found",
+   "pages": [
+    "https://www.ridgerunners.net/"
+   ],
+   "people": [
+    {
+     "name": "Melissa Sadler",
+     "title": "Foreign Language Director",
+     "where": "Grove High School",
+     "source": "https://www.ridgerunners.net/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4014970",
+   "name": "HOMINY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hominy.k12.ok.us/",
+    "https://www.hominy.k12.ok.us/administration",
+    "https://www.hominy.k12.ok.us/administration-home",
+    "https://www.hominy.k12.ok.us/administrator-directory",
+    "https://www.hominy.k12.ok.us/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4015210",
+   "name": "HUGO",
+   "status": "found",
+   "pages": [
+    "https://www.hugoschools.com/",
+    "https://www.hugoschools.com/119835_1",
+    "https://www.hugoschools.com/administration",
+    "https://www.hugoschools.com/administrative-support-professional",
+    "https://www.hugoschools.com/race-and-gender-curriculum"
+   ],
+   "people": [
+    {
+     "name": "Jill Eddinger",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.hugoschools.com/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Brandi Cook",
+     "title": "ESL Director",
+     "where": "district",
+     "source": "https://www.hugoschools.com/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Wallace",
+     "title": "Hugo Buffaloes Daycare Director",
+     "where": "district",
+     "source": "https://www.hugoschools.com/administration",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4015370",
+   "name": "IDABEL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.idabelps.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4015690",
+   "name": "JAY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jayps.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4016170",
+   "name": "KELLYVILLE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kellyvilleschools.org/",
+    "https://www.kellyvilleschools.org/185109_2",
+    "https://www.kellyvilleschools.org/curriculum-instruction",
+    "https://www.kellyvilleschools.org/185113_2",
+    "https://www.kellyvilleschools.org/contact-us-2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4018000",
+   "name": "LOCUST GROVE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lg.k12.ok.us/",
+    "http://lg.k12.ok.us/37059",
+    "https://www.lg.k12.ok.us/123520_2",
+    "https://www.lg.k12.ok.us/37059_1",
+    "https://www.lg.k12.ok.us/37068_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4018090",
+   "name": "LONE GROVE",
+   "status": "found",
+   "pages": [
+    "https://www.lonegrove.k12.ok.us/",
+    "https://www.lonegrove.k12.ok.us/administration",
+    "https://www.lonegrove.k12.ok.us/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Amy Reeder",
+     "title": "Special Education Director and Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.lonegrove.k12.ok.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4018780",
+   "name": "MANGUM",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mangum.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4021510",
+   "name": "NEWCASTLE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newcastle.k12.ok.us/",
+    "https://www.newcastle.k12.ok.us/On-LinePayments-Cafeteria.aspx",
+    "https://www.newcastle.k12.ok.us/OnLinePaymentSystem.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4023040",
+   "name": "OOLOGAH-TALALA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oologah.k12.ok.us/",
+    "https://www.oologah.k12.ok.us/42677_4",
+    "https://www.oologah.k12.ok.us/43351_4",
+    "https://www.oologah.k12.ok.us/43373_4",
+    "https://www.oologah.k12.ok.us/43374_4"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4023550",
+   "name": "PAULS VALLEY",
+   "status": "found",
+   "pages": [
+    "https://www.paulsvalleyschools.com/",
+    "https://www.paulsvalleyschools.com/page/administration",
+    "https://www.paulsvalleyschools.com/page/special-services"
+   ],
+   "people": [
+    {
+     "name": "Elizabeth Sam",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.paulsvalleyschools.com/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

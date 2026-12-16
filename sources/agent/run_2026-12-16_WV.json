@@ -1,0 +1,248 @@
+{
+ "state": "WV",
+ "districts": [
+  {
+   "id": "5400030",
+   "name": "Barbour County Schools",
+   "status": "none_listed",
+   "pages": [
+    "http://www.wvschools.com/barbourcountyschools/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5400900",
+   "name": "Mingo County Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://mingocountyschools.com/\nCall log:\nnavigating to \"http://mingocountyschoo"
+  },
+  {
+   "id": "5401170",
+   "name": "Preston County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.prestoncountyschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5400810",
+   "name": "McDowell County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://boe.mcdo.k12.wv.us/",
+    "https://boe.mcdo.k12.wv.us/o/mcs/page/administration",
+    "https://boe.mcdo.k12.wv.us/o/mcs/page/curriculum",
+    "https://boe.mcdo.k12.wv.us/page/administration",
+    "https://boe.mcdo.k12.wv.us/page/central-office"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5400150",
+   "name": "Brooke County Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://brooke.schoolwires.net/Domain/4\nCall log:\nnavigating to \"http://brooke.s"
+  },
+  {
+   "id": "5400420",
+   "name": "Hampshire County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://boe.hampshire.k12.wv.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5400660",
+   "name": "Lincoln County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lcsdwv.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5400990",
+   "name": "Morgan County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.morganschools.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401560",
+   "name": "Wetzel County Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.edline.net/pages/wetzel_county_school_district\nCall log:\nnavigating "
+  },
+  {
+   "id": "5400480",
+   "name": "Hardy County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.hardycountyschools.com/",
+    "https://www.hardycountyschools.com/documents/departments/board-of-education/board-policies/182308",
+    "https://www.hardycountyschools.com/page/curriculum-and-instruction",
+    "https://www.hardycountyschools.com/page/special-education",
+    "https://www.hardycountyschools.com/page/student-support-services"
+   ],
+   "people": [
+    {
+     "name": "Beth Barr",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.hardycountyschools.com/page/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Mongold",
+     "title": "Coordinator for Student Support Services",
+     "where": "district",
+     "source": "https://www.hardycountyschools.com/page/student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5400630",
+   "name": "Lewis County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lewisboe.com/",
+    "https://www.lewisboe.com/article/2656735",
+    "https://www.lewisboe.com/page/curriculum",
+    "https://www.lewisboe.com/page/curriculum-information",
+    "https://www.lewisboe.com/page/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401110",
+   "name": "Pleasants County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.pleasantscountyschools.com/",
+    "https://www.pleasantscountyschools.com/page/covid-19-school-closure-and-special-education",
+    "https://www.pleasantscountyschools.com/page/curriculum-and-instruction",
+    "https://www.pleasantscountyschools.com/page/special-programs",
+    "https://www.pleasantscountyschools.com/staff"
+   ],
+   "people": [
+    {
+     "name": "Mr. Eric D. Croasmun",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.pleasantscountyschools.com/page/curriculum-and-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5401140",
+   "name": "Pocahontas County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://boe.pocahontas.k12.wv.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401290",
+   "name": "Ritchie County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ritchieschools.com/",
+    "https://www.ritchieschools.com/page/student-support-services"
+   ],
+   "people": [
+    {
+     "name": "Sonya Haught",
+     "title": "Student Support Services Director",
+     "where": "district",
+     "source": "https://www.ritchieschools.com/page/student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5401320",
+   "name": "Roane County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roanewvschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401380",
+   "name": "Taylor County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.taylorcountyboe.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5400210",
+   "name": "Calhoun County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://boe.calhoun.k12.wv.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5400240",
+   "name": "Clay County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.claycountyschools.org/",
+    "https://www.claycountyschools.org/o/ccs/page/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5400270",
+   "name": "Doddridge County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dcschools.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5401080",
+   "name": "Pendleton County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pendletoncountyschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,418 @@
+{
+ "state": "DE",
+ "districts": [
+  {
+   "id": "1000011",
+   "name": "Sussex Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sussexacademy.org/",
+    "https://www.sussexacademy.org/administration/",
+    "https://www.sussexacademy.org/sussex-academy-high-school/high-school-curriculum/",
+    "https://www.sussexacademy.org/sussex-academy-middle-school/middle-school-curriculum/",
+    "https://www.sussexacademy.org/sussex_academy_elementary_school/elementary-curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1000014",
+   "name": "Kuumba Academy Charter School",
+   "status": "found",
+   "pages": [
+    "https://kuumbaacademy.org/",
+    "https://kuumbaacademy.org/about-us/administration",
+    "https://kuumbaacademy.org/about-us/administrative/citizen-budget-oversight-committee",
+    "https://kuumbaacademy.org/about-us/administrative/financial-reports-and-forms",
+    "https://kuumbaacademy.org/prospective-families/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Eula Hooten",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://kuumbaacademy.org/about-us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Diamond Lee",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://kuumbaacademy.org/about-us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Blair Borish",
+     "title": "Director Of Curriculum, Instruction, and Academic Achievement",
+     "where": "district",
+     "source": "https://kuumbaacademy.org/about-us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Erika Demby",
+     "title": "Student Services and Enrollment Coordinator / PAC Coordinator",
+     "where": "district",
+     "source": "https://kuumbaacademy.org/about-us/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1000015",
+   "name": "Newark Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://newarkcharterschool.org/",
+    "https://newarkcharterschool.org/administration-staff",
+    "https://newarkcharterschool.org/hs-curriculum",
+    "https://newarkcharterschool.org/k-8-curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1000016",
+   "name": "Delaware Military Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://demilacad.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1000018",
+   "name": "Providence Creek Academy Charter School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://pcasaints.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "1000019",
+   "name": "MOT Charter School",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1000024",
+   "name": "Charter School of New Castle",
+   "status": "found",
+   "pages": [
+    "https://www.charterschoolnewcastle.org/",
+    "http://www.charterschoolnewcastle.org/curriculum.html",
+    "https://www.charterschoolnewcastle.org/curriculum.html",
+    "https://www.charterschoolnewcastle.org/special-education.html",
+    "https://www.charterschoolnewcastle.org/contact-us.html"
+   ],
+   "people": [
+    {
+     "name": "Amanda Holmes",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.charterschoolnewcastle.org/special-education.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1000050",
+   "name": "ASPIRA Delaware",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aspiraacademy.org/",
+    "https://www.aspiraacademy.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1000052",
+   "name": "Gateway Charter School",
+   "status": "found",
+   "pages": [
+    "https://www.gatewaycharterschoolde.org/",
+    "https://www.gatewaycharterschoolde.org/apps/pages/index.jsp?uREC_ID=292818&type=d&pREC_ID=674606",
+    "https://www.gatewaycharterschoolde.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Tricia Callahan",
+     "title": "Special Ed Coordinator",
+     "where": "district",
+     "source": "https://www.gatewaycharterschoolde.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Doug Nicholas",
+     "title": "Physical Education Teacher/Athletic Director",
+     "where": "district",
+     "source": "https://www.gatewaycharterschoolde.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1000055",
+   "name": "Early College High School at Del State",
+   "status": "found",
+   "pages": [
+    "https://www.echs.desu.edu/",
+    "https://www.echs.desu.edu/page/curriculum",
+    "https://www.echs.desu.edu/staff"
+   ],
+   "people": [
+    {
+     "name": "Reginald Daniel",
+     "title": "Music Director",
+     "where": "district",
+     "source": "https://www.echs.desu.edu/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1000057",
+   "name": "First State Military Academy",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1000059",
+   "name": "Freire Charter School Wilmington",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://freirewilmington.org/\", waiting until \"domcontentlo"
+  },
+  {
+   "id": "1000062",
+   "name": "Great Oaks Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://greatoakswilm.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1000063",
+   "name": "Sussex Montessori School",
+   "status": "found",
+   "pages": [
+    "https://sussexmontessoricharter.com/",
+    "https://sussexmontessoricharter.com/",
+    "https://sussexmontessoricharter.com/our-leadership/",
+    "https://sussexmontessoricharter.com/join-our-team/"
+   ],
+   "people": [
+    {
+     "name": "Peter McClure",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://sussexmontessoricharter.com/our-leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1000750",
+   "name": "POLYTECH School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1001680",
+   "name": "Sussex Technical School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sussexvt.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sussexvt.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "1000053",
+   "name": "Academia Antonia Alonso",
+   "status": "found",
+   "pages": [
+    "https://academiacharterschool.org/",
+    "https://academiacharterschool.org/our-staff",
+    "https://academiacharterschool.org/curriculum",
+    "https://academiacharterschool.org/curriculum/elementary-school",
+    "https://academiacharterschool.org/curriculum/middle-school"
+   ],
+   "people": [
+    {
+     "name": "Caridad Alonso",
+     "title": "Director of Curriculum & Instruction/Reading Specialist",
+     "where": "district",
+     "source": "https://academiacharterschool.org/our-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Olga Rios",
+     "title": "Licensed Clinical Social Worker & Homeless Coordinator",
+     "where": "district",
+     "source": "https://academiacharterschool.org/our-staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1000017",
+   "name": "Academy of Dover Charter School",
+   "status": "found",
+   "pages": [
+    "https://sites.google.com/aodcharter.org/academy-of-dover-website",
+    "https://sites.google.com/aodcharter.org/academy-of-dover-website/aod-staff-directory",
+    "https://sites.google.com/aodcharter.org/academy-of-dover-website/student-support-services"
+   ],
+   "people": [
+    {
+     "name": "Mr. Daniel Jones",
+     "title": "Supervisor of Student Affairs",
+     "where": "district",
+     "source": "https://sites.google.com/aodcharter.org/academy-of-dover-website/aod-staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Ada Todd",
+     "title": "Supervisor of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://sites.google.com/aodcharter.org/academy-of-dover-website/aod-staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Lauren Wetherall",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://sites.google.com/aodcharter.org/academy-of-dover-website/aod-staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Carmen Gallagher",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://sites.google.com/aodcharter.org/academy-of-dover-website/aod-staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1000026",
+   "name": "Odyssey Charter School",
+   "status": "found",
+   "pages": [
+    "https://odysseycharterschooldel.com/",
+    "https://odysseycharterschooldel.com/about/staff-directory",
+    "https://odysseycharterschooldel.com/contact"
+   ],
+   "people": [
+    {
+     "name": "Xuan Bui",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://odysseycharterschooldel.com/about/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Chasity Steele",
+     "title": "Curriculum and Instruction Coordinator, K-5",
+     "where": "district",
+     "source": "https://odysseycharterschooldel.com/about/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Karen Erskine",
+     "title": "Curriculum and Instruction Coordinator, 6-12",
+     "where": "district",
+     "source": "https://odysseycharterschooldel.com/about/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Ramsey",
+     "title": "Multilingual Learner Coordinator",
+     "where": "district",
+     "source": "https://odysseycharterschooldel.com/about/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Kyriakoula Micha",
+     "title": "Greek Language Instructional Coordinator K-12",
+     "where": "district",
+     "source": "https://odysseycharterschooldel.com/about/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Niki Tantalou",
+     "title": "Greek Language Instructional Coordinator K-12",
+     "where": "district",
+     "source": "https://odysseycharterschooldel.com/about/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Terresa Dawson",
+     "title": "K-12 Math Coordinator",
+     "where": "district",
+     "source": "https://odysseycharterschooldel.com/about/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiffany Waller",
+     "title": "Special Education Coordinator, Immersion and K-2 FLES",
+     "where": "district",
+     "source": "https://odysseycharterschooldel.com/about/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1000790",
+   "name": "Lake Forest School District",
+   "status": "found",
+   "pages": [
+    "https://www.lf.k12.de.us/",
+    "https://www.lf.k12.de.us/298504_2",
+    "https://www.lf.k12.de.us/156680_3",
+    "https://www.lf.k12.de.us/173848_3",
+    "https://www.lf.k12.de.us/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Dustin Weller",
+     "title": "Student Services Supervisor",
+     "where": "district",
+     "source": "https://www.lf.k12.de.us/298504_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Allman",
+     "title": "Supervisor of Special Programs",
+     "where": "district",
+     "source": "https://www.lf.k12.de.us/298504_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

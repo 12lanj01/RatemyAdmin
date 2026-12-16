@@ -1,0 +1,464 @@
+{
+ "state": "FL",
+ "districts": [
+  {
+   "id": "1201770",
+   "name": "ST. LUCIE",
+   "status": "found",
+   "pages": [
+    "https://www.stlucie.k12.fl.us/",
+    "https://www.stlucie.k12.fl.us/departments/",
+    "https://www.stlucie.k12.fl.us/departments/accountability-assessment/",
+    "https://www.stlucie.k12.fl.us/departments/athletics/",
+    "https://www.stlucie.k12.fl.us/departments/career-and-technical-education/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Adrian Ocampo",
+     "title": "Executive Director of Assessment and Accountability",
+     "where": "district",
+     "source": "https://www.stlucie.k12.fl.us/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Roderick Natta",
+     "title": "Executive Director of Federal and Special Programs",
+     "where": "district",
+     "source": "https://www.stlucie.k12.fl.us/departments/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Denise Rodriguez",
+     "title": "Executive Director of Teaching, Learning, and Leading",
+     "where": "district",
+     "source": "https://www.stlucie.k12.fl.us/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Roland",
+     "title": "Executive Director Exceptional Student Education & Student Services",
+     "where": "district",
+     "source": "https://www.stlucie.k12.fl.us/departments/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1201740",
+   "name": "ST. JOHNS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stjohns.k12.fl.us/",
+    "https://www.stjohns.k12.fl.us/departments/",
+    "https://www.stjohns.k12.fl.us/events/event/special-school-board-meeting-on-instructional-materials/",
+    "https://www.stjohns.k12.fl.us/contact/",
+    "https://www.stjohns.k12.fl.us/media/instructional-materials/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1200300",
+   "name": "CLAY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oneclay.net/",
+    "https://oneclay.net/o/ccds/page/leadership",
+    "https://www.oneclay.net/page/departments",
+    "https://www.oneclay.net/o/ccds/page/contact-us-about-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1201110",
+   "name": "LEON",
+   "status": "found",
+   "pages": [
+    "https://www.leonschools.net/",
+    "https://www.leonschools.net/194714_3",
+    "https://www.leonschools.net/197695_3",
+    "https://www.leonschools.net/197696_3",
+    "https://www.leonschools.net/applying-with-department-of-educati"
+   ],
+   "people": [
+    {
+     "name": "Lewis Blessing",
+     "title": "Director, Professional Learning & Curriculum Services",
+     "where": "district",
+     "source": "https://www.leonschools.net/194714_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Cavallo",
+     "title": "Coordinator, Professional Learning, TII, Part A Grant Manager",
+     "where": "district",
+     "source": "https://www.leonschools.net/194714_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Jean Pepe",
+     "title": "Coordinator, K-12 Reading",
+     "where": "district",
+     "source": "https://www.leonschools.net/194714_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1201380",
+   "name": "OKALOOSA",
+   "status": "found",
+   "pages": [
+    "https://www.okaloosaschools.com/",
+    "https://www.okaloosaschools.com/o/ocsd/page/curriculum-and-instruction",
+    "https://www.okaloosaschools.com/o/ocsd/page/principals-resource-center",
+    "https://www.okaloosaschools.com/page/departments",
+    "https://www.okaloosaschools.com/page/parent-student-curriculum-resources"
+   ],
+   "people": [
+    {
+     "name": "Amy Dale",
+     "title": "Director - Elementary Curriculum",
+     "where": "district",
+     "source": "https://www.okaloosaschools.com/o/ocsd/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Duscha Ross",
+     "title": "Director - Secondary Curriculum",
+     "where": "district",
+     "source": "https://www.okaloosaschools.com/o/ocsd/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Brooke Barron",
+     "title": "Director - Principal Evaluation",
+     "where": "district",
+     "source": "https://www.okaloosaschools.com/o/ocsd/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Peggy Land",
+     "title": "Program Director - Curriculum",
+     "where": "district",
+     "source": "https://www.okaloosaschools.com/o/ocsd/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Anita Choice",
+     "title": "Program Director - Federal Programs - Title I/Title III/ Title IX",
+     "where": "district",
+     "source": "https://www.okaloosaschools.com/o/ocsd/page/curriculum-and-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1200090",
+   "name": "BAY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bay.k12.fl.us/",
+    "https://www.bay.k12.fl.us/forms/26120"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1201650",
+   "name": "SANTA ROSA",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.santarosa.k12.fl.us/\nCall log:\nnavigating to \"http://www.santarosa.k"
+  },
+  {
+   "id": "1201290",
+   "name": "MARTIN",
+   "status": "none_listed",
+   "pages": [
+    "https://www.martinschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1200810",
+   "name": "HERNANDO",
+   "status": "found",
+   "pages": [
+    "https://www.hernandoschools.org/",
+    "https://www.hernandoschools.org/175970_3",
+    "https://www.hernandoschools.org/258766_2",
+    "https://www.hernandoschools.org/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Deedra Mitchell",
+     "title": "Director of Wilton Simpson Technical College",
+     "where": "Wilton Simpson Technical College",
+     "source": "https://www.hernandoschools.org/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jill Kolasa",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.hernandoschools.org/258766_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Miller Royal",
+     "title": "Coordinator of Student Support Programs",
+     "where": "district",
+     "source": "https://www.hernandoschools.org/258766_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiffany Howard",
+     "title": "Director of Elementary & K-12 ELA Programs",
+     "where": "district",
+     "source": "https://www.hernandoschools.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. John Morris",
+     "title": "Director of Secondary Programs & K-12 Mathematics",
+     "where": "district",
+     "source": "https://www.hernandoschools.org/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://www.hernandoschools.org/155365_3: Error; "
+  },
+  {
+   "id": "1200930",
+   "name": "INDIAN RIVER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.indianriverschools.org/",
+    "https://www.indianriverschools.org/o/sdirc/page/directory",
+    "https://www.indianriverschools.org/events?id=68787904",
+    "https://www.indianriverschools.org/events?id=68787905",
+    "https://www.indianriverschools.org/o/sdirc/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1200240",
+   "name": "CHARLOTTE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.yourcharlotteschools.net/",
+    "https://www.yourcharlotteschools.net/73147_3",
+    "https://www.yourcharlotteschools.net/73628_3",
+    "https://www.yourcharlotteschools.net/81540_3",
+    "https://www.yourcharlotteschools.net/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1200270",
+   "name": "CITRUS",
+   "status": "thin_page",
+   "pages": [
+    "http://www.citrus.k12.fl.us/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'NGINX Proxy - Ready'"
+  },
+  {
+   "id": "1201320",
+   "name": "MONROE",
+   "status": "found",
+   "pages": [
+    "https://www.keysschools.com/",
+    "https://www.keysschools.com/article/3645998",
+    "https://www.keysschools.com/documents/departments/federal-programs/student-residency-questionnaires/758737",
+    "https://www.keysschools.com/o/mcs/page/instructional-materials",
+    "https://www.keysschools.com/o/mcs/page/student-support"
+   ],
+   "people": [
+    {
+     "name": "Christina McPherson",
+     "title": "Executive Director of Student Support",
+     "where": "district",
+     "source": "https://www.keysschools.com/o/mcs/page/student-support",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Erin Williams",
+     "title": "Coordinator of Student Support",
+     "where": "district",
+     "source": "https://www.keysschools.com/o/mcs/page/student-support",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1200840",
+   "name": "HIGHLANDS",
+   "status": "none_listed",
+   "pages": [
+    "https://www2.highlands.k12.fl.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1201350",
+   "name": "NASSAU",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nassau.k12.fl.us/",
+    "https://www.nassau.k12.fl.us/page/departments-programs"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1201980",
+   "name": "WALTON",
+   "status": "found",
+   "pages": [
+    "https://www.walton.k12.fl.us/",
+    "https://www.walton.k12.fl.us/documents/departments/facilities/request-for-proposal/519218",
+    "https://www.walton.k12.fl.us/documents/departments/human-resources/job-descriptions/16300421",
+    "https://www.walton.k12.fl.us/page/administration",
+    "https://www.walton.k12.fl.us/page/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Crystal Appel",
+     "title": "Supervisor of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.walton.k12.fl.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Cathy Hall",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.walton.k12.fl.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Brown",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.walton.k12.fl.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Donna Soley",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.walton.k12.fl.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Jaime Mitchell",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.walton.k12.fl.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Myca Chandler-Schofield",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.walton.k12.fl.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Sharon Wheeless",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.walton.k12.fl.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Stefanie West",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.walton.k12.fl.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Carla Sconiers",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.walton.k12.fl.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1201620",
+   "name": "PUTNAM",
+   "status": "none_listed",
+   "pages": [
+    "https://www.putnamschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1200960",
+   "name": "JACKSON",
+   "status": "found",
+   "pages": [
+    "https://www.jcsb.org/",
+    "https://www.jcsb.org/104694",
+    "https://www.jcsb.org/396857_2",
+    "https://www.jcsb.org/417609_2",
+    "https://www.jcsb.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Jessica Larkin",
+     "title": "Director of Pre-K-12 Curriculum and Programs",
+     "where": "district",
+     "source": "https://www.jcsb.org/396857_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Melynda Howell",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.jcsb.org/417609_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1200360",
+   "name": "COLUMBIA",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.columbia.k12.fl.us/\nCall log:\nnavigating to \"http://www.columbia.k12"
+  },
+  {
+   "id": "1200600",
+   "name": "GADSDEN",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.gcps.k12.fl.us/\nCall log:\nnavigating to \"http://www.gcps.k12.fl.us/\""
+  }
+ ]
+}

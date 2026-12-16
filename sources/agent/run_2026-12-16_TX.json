@@ -1,0 +1,490 @@
+{
+ "state": "TX",
+ "districts": [
+  {
+   "id": "4815240",
+   "name": "COPPERAS COVE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.ccisd.com/",
+    "https://www.ccisd.com/apps/pages/index.jsp?uREC_ID=4477463&type=d&pREC_ID=2757650",
+    "https://www.ccisd.com/apps/pages/index.jsp?uREC_ID=4477463&type=d&pREC_ID=2757670",
+    "https://www.ccisd.com/apps/pages/index.jsp?uREC_ID=4477463&type=d&pREC_ID=2757686",
+    "https://www.ccisd.com/apps/pages/index.jsp?uREC_ID=4477463&type=d&pREC_ID=2757698"
+   ],
+   "people": [
+    {
+     "name": "Rita Alaniz",
+     "title": "Director of Emergent Bilingual Education",
+     "where": "district",
+     "source": "https://www.ccisd.com/apps/pages/index.jsp?uREC_ID=4477463&type=d&pREC_ID=2757670",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Bredwell",
+     "title": "Director of Digital Learning & Innovation",
+     "where": "district",
+     "source": "https://www.ccisd.com/apps/pages/index.jsp?uREC_ID=4477463&type=d&pREC_ID=2757670",
+     "confidence": "high"
+    },
+    {
+     "name": "Bobbie Green",
+     "title": "Director of Assessment and Accountability",
+     "where": "district",
+     "source": "https://www.ccisd.com/apps/pages/index.jsp?uREC_ID=4477463&type=d&pREC_ID=2757670",
+     "confidence": "high"
+    },
+    {
+     "name": "Cynthia Lavallee",
+     "title": "Executive Director of Special Programs",
+     "where": "district",
+     "source": "https://www.ccisd.com/apps/pages/index.jsp?uREC_ID=4477463&type=d&pREC_ID=2757670",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Simpson",
+     "title": "Director of Elementary Counseling and Strategic Initiatives",
+     "where": "district",
+     "source": "https://www.ccisd.com/apps/pages/index.jsp?uREC_ID=4477463&type=d&pREC_ID=2757670",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Sharp",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.ccisd.com/apps/pages/index.jsp?uREC_ID=4477463&type=d&pREC_ID=2757698",
+     "confidence": "high"
+    },
+    {
+     "name": "Chrissa Link",
+     "title": "Special Programs Coordinator",
+     "where": "district",
+     "source": "https://www.ccisd.com/apps/pages/index.jsp?uREC_ID=4477463&type=d&pREC_ID=2757698",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Stevenson",
+     "title": "Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.ccisd.com/apps/pages/index.jsp?uREC_ID=4477463&type=d&pREC_ID=2757698",
+     "confidence": "high"
+    },
+    {
+     "name": "Ellen Thornton",
+     "title": "Compliance Coordinator",
+     "where": "district",
+     "source": "https://www.ccisd.com/apps/pages/index.jsp?uREC_ID=4477463&type=d&pREC_ID=2757698",
+     "confidence": "high"
+    },
+    {
+     "name": "Alfredo Garza",
+     "title": "Behavior Coordinator",
+     "where": "district",
+     "source": "https://www.ccisd.com/apps/pages/index.jsp?uREC_ID=4477463&type=d&pREC_ID=2757698",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4815750",
+   "name": "CROSBY ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.crosbyisd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.crosbyisd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "4816860",
+   "name": "DESOTO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.desotoisd.org/",
+    "https://www.desotoisd.org/board_of_trustees/governance_resources/administrative_regulations",
+    "https://www.desotoisd.org/departments",
+    "https://www.desotoisd.org/departments/communications",
+    "https://www.desotoisd.org/departments/communications/2015_legislative_session"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4818810",
+   "name": "EVERMAN ISD",
+   "status": "found",
+   "pages": [
+    "https://www.eisd.org/",
+    "https://www.eisd.org/documents/departments/early-childhood-education/immunization-requirements/658371",
+    "https://www.eisd.org/documents/departments/health-services/when-to-keep-child-home/658687",
+    "https://www.eisd.org/page/special-education-counselor",
+    "https://www.eisd.org/page/special-programs"
+   ],
+   "people": [
+    {
+     "name": "Roseanne Armendariz",
+     "title": "Executive Director of Special Programs",
+     "where": "district",
+     "source": "https://www.eisd.org/page/special-programs",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Glass Doro",
+     "title": "Special Programs Coordinator",
+     "where": "district",
+     "source": "https://www.eisd.org/page/special-programs",
+     "confidence": "high"
+    },
+    {
+     "name": "Brenda Martinez",
+     "title": "Dyslexia & 504 Coordinator",
+     "where": "district",
+     "source": "https://www.eisd.org/page/special-programs",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4824600",
+   "name": "JARRELL ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jarrellisd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jarrellisd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "4824930",
+   "name": "JOSHUA ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.joshuaisd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.joshuaisd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "4826670",
+   "name": "LANCASTER ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lancasterisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4830060",
+   "name": "MEDINA VALLEY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.mvisd.com/",
+    "https://www.mvisd.com/apps/departments/index.jsp?show=TDE",
+    "https://www.mvisd.com/apps/news/article/2255077?categoryId=18130",
+    "https://www.mvisd.com/apps/pages/index.jsp?uREC_ID=2209014&type=d",
+    "https://www.mvisd.com/apps/pages/index.jsp?uREC_ID=2220099&type=d"
+   ],
+   "people": [
+    {
+     "name": "Robyn RiosHill",
+     "title": "Special Funding Coordinator",
+     "where": "district",
+     "source": "https://www.mvisd.com/apps/pages/index.jsp?uREC_ID=2209014&type=d",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4801447",
+   "name": "KI CHARTER",
+   "status": "found",
+   "pages": [
+    "https://www.kicharter.org/",
+    "https://www.kicharter.org/article/3189619",
+    "https://www.kicharter.org/o/kca/page/special-education-504",
+    "https://www.kicharter.org/page/departments",
+    "https://www.kicharter.org/page/district-cabinet"
+   ],
+   "people": [
+    {
+     "name": "Dr. Kim Ferguson",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.kicharter.org/o/kca/page/special-education-504",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Riley Maginn",
+     "title": "District Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.kicharter.org/o/kca/page/special-education-504",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Sarah Croswell",
+     "title": "Executive Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.kicharter.org/page/district-cabinet",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Becky Stevenson",
+     "title": "Director of Safety and Federal/State Programs",
+     "where": "district",
+     "source": "https://www.kicharter.org/page/district-cabinet",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4813290",
+   "name": "CELINA ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.celinaisd.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.celinaisd.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "4815510",
+   "name": "CRANDALL ISD",
+   "status": "found",
+   "pages": [
+    "https://www.crandall-isd.net/",
+    "https://www.crandall-isd.net/143496_3",
+    "https://www.crandall-isd.net/146152_3",
+    "https://www.crandall-isd.net/146159_3",
+    "https://www.crandall-isd.net/146164_3"
+   ],
+   "people": [
+    {
+     "name": "Dr. Lauren Chism",
+     "title": "Executive Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.crandall-isd.net/146159_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Gonzalez",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.crandall-isd.net/146159_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4816710",
+   "name": "DENISON ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.denisonisd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.denisonisd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "4817760",
+   "name": "EANES ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.eanesisd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.eanesisd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "4818060",
+   "name": "EDCOUCH-ELSA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.eeisd.org/",
+    "https://www.eeisd.org/documents/departments/business-office/legal-postings/226546"
+   ],
+   "people": [
+    {
+     "name": "Virginio Gonzalez",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.eeisd.org/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4818360",
+   "name": "ELGIN ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.elginisd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.elginisd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "4821390",
+   "name": "GRANBURY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.granburyisd.org/",
+    "https://www.granburyisd.org/apps/news/article/2266080?categoryId=20309",
+    "https://www.granburyisd.org/apps/pages/index.jsp?uREC_ID=3757774&type=d",
+    "https://www.granburyisd.org/apps/pages/index.jsp?uREC_ID=3781650&type=d",
+    "https://www.granburyisd.org/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Tamara Hudson",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.granburyisd.org/apps/pages/index.jsp?uREC_ID=3757774&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Keara Sharman",
+     "title": "Assistant Director of Special Programs",
+     "where": "district",
+     "source": "https://www.granburyisd.org/apps/pages/index.jsp?uREC_ID=3757774&type=d",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Stephanie Serda",
+     "title": "Special Programs Coordinator",
+     "where": "district",
+     "source": "https://www.granburyisd.org/apps/pages/index.jsp?uREC_ID=3757774&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa McHugh",
+     "title": "Special Programs Coordinator",
+     "where": "district",
+     "source": "https://www.granburyisd.org/apps/pages/index.jsp?uREC_ID=3757774&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4821720",
+   "name": "GREENVILLE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.greenvilleisd.com/",
+    "https://www.greenvilleisd.com/o/gisd/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4830120",
+   "name": "MELISSA ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.melissaisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4830250",
+   "name": "MERCEDES ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.misdtx.net/",
+    "https://www.misdtx.net/article/3199996",
+    "https://www.misdtx.net/documents/departments/business-office-operations/purchasing/504783"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4832090",
+   "name": "NACOGDOCHES ISD",
+   "status": "found",
+   "pages": [
+    "https://www.nacisd.org/",
+    "https://www.nacisd.org/documents/departments/human-resources/employee-handbook/22488138",
+    "https://www.nacisd.org/page/district-administration",
+    "https://www.nacisd.org/page/peims-department",
+    "https://www.nacisd.org/page/student-support-service"
+   ],
+   "people": [
+    {
+     "name": "Evelyn Sauceda",
+     "title": "Executive Director of ELL/Bi-Lingual",
+     "where": "district",
+     "source": "https://www.nacisd.org/page/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Joyce Garcia",
+     "title": "Director of Student Programs",
+     "where": "district",
+     "source": "https://www.nacisd.org/page/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Emanuel \"Jay\" Brown",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.nacisd.org/page/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "JoLynn Corley",
+     "title": "Executive Director of Instruction and Curriculum",
+     "where": "district",
+     "source": "https://www.nacisd.org/page/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kayla Hughes",
+     "title": "Executive Director of Special Education",
+     "where": "district",
+     "source": "https://www.nacisd.org/page/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kayla Hughes",
+     "title": "Executive Director of Special Education",
+     "where": "district",
+     "source": "https://www.nacisd.org/page/student-support-service",
+     "confidence": "high"
+    },
+    {
+     "name": "Julianne Davis",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.nacisd.org/page/student-support-service",
+     "confidence": "high"
+    },
+    {
+     "name": "Rachel Rosson",
+     "title": "Deaf Education Coordinator",
+     "where": "district",
+     "source": "https://www.nacisd.org/page/student-support-service",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

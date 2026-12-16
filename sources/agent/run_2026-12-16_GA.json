@@ -1,0 +1,511 @@
+{
+ "state": "GA",
+ "districts": [
+  {
+   "id": "1300480",
+   "name": "Brantley County",
+   "status": "found",
+   "pages": [
+    "https://www.brantley.k12.ga.us/",
+    "https://www.brantley.k12.ga.us/departments1099a1cb",
+    "https://www.brantley.k12.ga.us/finance-department"
+   ],
+   "people": [
+    {
+     "name": "Wendi Lee",
+     "title": "Director of Special Education, ADA",
+     "where": "district",
+     "source": "https://www.brantley.k12.ga.us/departments1099a1cb",
+     "confidence": "high"
+    },
+    {
+     "name": "Marcia Chesser",
+     "title": "Director of Curriculum, Instruction and Assessment",
+     "where": "district",
+     "source": "https://www.brantley.k12.ga.us/departments1099a1cb",
+     "confidence": "high"
+    },
+    {
+     "name": "Teri Hendrix",
+     "title": "ELL Coord",
+     "where": "district",
+     "source": "https://www.brantley.k12.ga.us/departments1099a1cb",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1301650",
+   "name": "Dawson County",
+   "status": "found",
+   "pages": [
+    "https://www.dawsoncountyschools.org/",
+    "https://www.dawsoncountyschools.org/adc/leadership",
+    "https://www.dawsoncountyschools.org/departments",
+    "https://www.dawsoncountyschools.org/departments/exceptional_children",
+    "https://www.dawsoncountyschools.org/departments/exceptional_children/exceptional_children_areas"
+   ],
+   "people": [
+    {
+     "name": "Page Arnette",
+     "title": "Director of Instructional Services for Elementary",
+     "where": "district",
+     "source": "https://www.dawsoncountyschools.org/adc/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Brody Hughes",
+     "title": "Director of Instructional Support Secondary Schools",
+     "where": "district",
+     "source": "https://www.dawsoncountyschools.org/adc/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Adam Maroney",
+     "title": "Director of Exceptional Children",
+     "where": "district",
+     "source": "https://www.dawsoncountyschools.org/adc/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Denise Reynolds",
+     "title": "Director of Federal Programs, Assessment, & Accountability",
+     "where": "district",
+     "source": "https://www.dawsoncountyschools.org/adc/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Vikki Brannon",
+     "title": "Youth Health Services Supervisor",
+     "where": "district",
+     "source": "https://www.dawsoncountyschools.org/adc/leadership",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1302700",
+   "name": "Harris County",
+   "status": "found",
+   "pages": [
+    "https://www.harris.k12.ga.us/",
+    "https://www.harris.k12.ga.us/page/district-administrative-leadership",
+    "https://www.harris.k12.ga.us/page/hcsdelacurriculum",
+    "https://www.harris.k12.ga.us/page/math",
+    "https://www.harris.k12.ga.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Phillip Johnson",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.harris.k12.ga.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1303480",
+   "name": "Madison County",
+   "status": "found",
+   "pages": [
+    "https://www.madison.k12.ga.us/",
+    "https://www.madison.k12.ga.us/o/mcs/page/student-support",
+    "https://www.madison.k12.ga.us/page/elementary-curriculum",
+    "https://www.madison.k12.ga.us/page/secondary-curriculum",
+    "https://www.madison.k12.ga.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Tara Thomas",
+     "title": "Board of Education Coordinator, PBIS / Wraparound Mental Health",
+     "where": "district",
+     "source": "https://www.madison.k12.ga.us/o/mcs/page/student-support",
+     "confidence": "high"
+    },
+    {
+     "name": "Meghann Farmer",
+     "title": "Board of Education Director, Elementary Curriculum",
+     "where": "district",
+     "source": "https://www.madison.k12.ga.us/page/elementary-curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Derelle McMenomy",
+     "title": "Board of Education Director, Secondary Curriculum",
+     "where": "district",
+     "source": "https://www.madison.k12.ga.us/page/secondary-curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Jermica Wynn",
+     "title": "Board of Education Director",
+     "where": "district",
+     "source": "https://www.madison.k12.ga.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Shelby Anderson",
+     "title": "Board of Education Coordinator",
+     "where": "district",
+     "source": "https://www.madison.k12.ga.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1304050",
+   "name": "Peach County",
+   "status": "found",
+   "pages": [
+    "https://www.peachschools.org/",
+    "https://www.peachschools.org/o/pcs/page/bullying-prevention-student-support",
+    "https://www.peachschools.org/page/administrative-service-sspecial-programs",
+    "https://www.peachschools.org/page/social-services-and-mental-health-department",
+    "https://www.peachschools.org/page/student-services-copy"
+   ],
+   "people": [
+    {
+     "name": "Shondonette Horton",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.peachschools.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shondonette Horton",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.peachschools.org/page/student-services-copy",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Buford",
+     "title": "REACH GA Coordinator",
+     "where": "district",
+     "source": "https://www.peachschools.org/page/social-services-and-mental-health-department",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1300210",
+   "name": "Baldwin County",
+   "status": "thin_page",
+   "pages": [
+    "http://www.baldwin-county-schools.com/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'The domain baldwin-county-schools.com maybe for sale. Click here for more information. baldwin-county-schools.com Privacy Policy Do Not Sell or Share My Persona'"
+  },
+  {
+   "id": "1300540",
+   "name": "Brooks County",
+   "status": "found",
+   "pages": [
+    "https://www.brooks.k12.ga.us/",
+    "https://www.brooks.k12.ga.us/page/curriculum-professionallearning",
+    "https://www.brooks.k12.ga.us/page/positive-behavorial-interventions-and-supports",
+    "https://www.brooks.k12.ga.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Staci Chastain",
+     "title": "Pre K Director & K-5 Curriculum Director",
+     "where": "district",
+     "source": "https://www.brooks.k12.ga.us/page/curriculum-professionallearning",
+     "confidence": "high"
+    },
+    {
+     "name": "Beth Lee",
+     "title": "6-8 Curriculum Director & Director of DELTA",
+     "where": "district",
+     "source": "https://www.brooks.k12.ga.us/page/curriculum-professionallearning",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Maura Lewis",
+     "title": "Director of Student Supports and Fine Arts",
+     "where": "district",
+     "source": "https://www.brooks.k12.ga.us/page/positive-behavorial-interventions-and-supports",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Bridgette Culpepper",
+     "title": "Special Education Director and Director of Assessments",
+     "where": "district",
+     "source": "https://www.brooks.k12.ga.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1301710",
+   "name": "Decatur County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dcboe.com/",
+    "https://www.dcboe.com/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1302460",
+   "name": "Grady County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.grady.k12.ga.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1303630",
+   "name": "Meriwether County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_ADDRESS_UNREACHABLE at http://www.meriwether.k12.ga.us/\nCall log:\nnavigating to \"http://www.meriweth"
+  },
+  {
+   "id": "1304110",
+   "name": "Pickens County",
+   "status": "found",
+   "pages": [
+    "https://www.pickens.k12.ga.us/",
+    "https://www.pickens.k12.ga.us/o/pcs/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Corey Thompson",
+     "title": "Director of Support Services",
+     "where": "district",
+     "source": "https://www.pickens.k12.ga.us/o/pcs/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Baker",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.pickens.k12.ga.us/o/pcs/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1305670",
+   "name": "White County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.white.k12.ga.us/",
+    "https://www.white.k12.ga.us/board_of_education/fraud_waste_and_corruption_administrative",
+    "https://www.white.k12.ga.us/departments",
+    "https://www.white.k12.ga.us/departments/central_enrollment",
+    "https://www.white.k12.ga.us/departments/central_enrollment/dexter_mosely_act"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1300440",
+   "name": "Bleckley County",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1300600",
+   "name": "Buford City",
+   "status": "found",
+   "pages": [
+    "https://www.bufordcityschools.org/",
+    "https://www.bufordcityschools.org/apps/pages/index.jsp?uREC_ID=1617254&type=d",
+    "https://www.bufordcityschools.org/apps/pages/index.jsp?uREC_ID=1617283&type=d",
+    "https://www.bufordcityschools.org/apps/pages/index.jsp?uREC_ID=1617283&type=d&pREC_ID=1751881",
+    "https://www.bufordcityschools.org/apps/pages/index.jsp?uREC_ID=1617331&type=d&pREC_ID=2542360"
+   ],
+   "people": [
+    {
+     "name": "Sara Blankenship",
+     "title": "Curriculum & Instruction Digital Coordinator",
+     "where": "district",
+     "source": "https://www.bufordcityschools.org/apps/pages/index.jsp?uREC_ID=1617254&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Condon",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.bufordcityschools.org/apps/pages/index.jsp?uREC_ID=1617254&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Marcie Gant",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.bufordcityschools.org/apps/pages/index.jsp?uREC_ID=1617254&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Tim Harris",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.bufordcityschools.org/apps/pages/index.jsp?uREC_ID=1617254&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Ledford",
+     "title": "Curriculum & Instruction Coordinator",
+     "where": "district",
+     "source": "https://www.bufordcityschools.org/apps/pages/index.jsp?uREC_ID=1617254&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Denise Simpson",
+     "title": "MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.bufordcityschools.org/apps/pages/index.jsp?uREC_ID=1617254&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Perkins",
+     "title": "Assistant Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.bufordcityschools.org/apps/pages/index.jsp?uREC_ID=1617254&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Tony Wolfe",
+     "title": "District Athletic Director",
+     "where": "district",
+     "source": "https://www.bufordcityschools.org/apps/pages/index.jsp?uREC_ID=1617254&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1300690",
+   "name": "Butts County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.butts.k12.ga.us/\nCall log:\nnavigating to \"http://www.butts.k12.ga.us"
+  },
+  {
+   "id": "1300720",
+   "name": "Calhoun City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.calhounschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1301560",
+   "name": "Crisp County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.crisp.k12.ga.us/\", waiting until \"domcontentloa"
+  },
+  {
+   "id": "1302250",
+   "name": "Franklin County",
+   "status": "found",
+   "pages": [
+    "https://www.franklin.k12.ga.us/",
+    "https://www.franklin.k12.ga.us/departments",
+    "https://www.franklin.k12.ga.us/departments/athletics",
+    "https://www.franklin.k12.ga.us/departments/curriculum",
+    "https://www.franklin.k12.ga.us/departments/curriculum/curriculum-documents"
+   ],
+   "people": [
+    {
+     "name": "Jason Swiney",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.franklin.k12.ga.us/departments/athletics",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Baskins",
+     "title": "Assistant Special Education Director",
+     "where": "district",
+     "source": "https://www.franklin.k12.ga.us/departments/curriculum",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Michelle Kendrick",
+     "title": "6-12 Curriculum Director",
+     "where": "district",
+     "source": "https://www.franklin.k12.ga.us/departments/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Dawn Osborne",
+     "title": "Assessment Director",
+     "where": "district",
+     "source": "https://www.franklin.k12.ga.us/departments/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Ashlee Underwood",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.franklin.k12.ga.us/departments/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Underwood",
+     "title": "K-5 Curriculum Director",
+     "where": "district",
+     "source": "https://www.franklin.k12.ga.us/departments/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1302340",
+   "name": "Gilmer County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gilmerschools.com/",
+    "https://www.gilmerschools.com/104522_3",
+    "https://www.gilmerschools.com/104523_3",
+    "https://www.gilmerschools.com/34790_4",
+    "https://www.gilmerschools.com/administrative"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1302490",
+   "name": "Greene County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.greene.k12.ga.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.greene.k12.ga.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  }
+ ]
+}

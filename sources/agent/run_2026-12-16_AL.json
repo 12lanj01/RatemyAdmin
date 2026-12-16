@@ -1,0 +1,276 @@
+{
+ "state": "AL",
+ "districts": [
+  {
+   "id": "0102010",
+   "name": "Lauderdale County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lcschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lcschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0100008",
+   "name": "Madison City",
+   "status": "found",
+   "pages": [
+    "https://www.madisoncity.k12.al.us/",
+    "https://www.madisoncity.k12.al.us/130228_3",
+    "https://www.madisoncity.k12.al.us/231768_3",
+    "https://www.madisoncity.k12.al.us/241057_3",
+    "https://www.madisoncity.k12.al.us/247899_3"
+   ],
+   "people": [
+    {
+     "name": "Dorinda White",
+     "title": "Coordinator of Student Services",
+     "where": "district",
+     "source": "https://www.madisoncity.k12.al.us/241057_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0100660",
+   "name": "Chilton County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.chilton.k12.al.us/\nCall log:\nnavigating to \"http://www.chilton.k12.a"
+  },
+  {
+   "id": "0102700",
+   "name": "Phenix City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pcboe.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pcboe.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0101110",
+   "name": "Dallas County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dallask12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.dallask12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0101320",
+   "name": "Enterprise City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.enterpriseschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.enterpriseschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "0102310",
+   "name": "Marion County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mcbe.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0101590",
+   "name": "Franklin County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.franklin.k12.al.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.franklin.k12.al.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0101660",
+   "name": "Geneva County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.genevacountyschools.com/",
+    "https://www.genevacountyschools.com/curriculum-instruction",
+    "https://www.genevacountyschools.com/curriculum-instruction-home",
+    "https://www.genevacountyschools.com/departments",
+    "https://www.genevacountyschools.com/special-education-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0102580",
+   "name": "Opelika City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.opelikaschools.org/",
+    "https://www.opelikaschools.org/85333_3",
+    "https://www.opelikaschools.org/curriculum-instruction",
+    "https://www.opelikaschools.org/curriculuminstruction",
+    "https://www.opelikaschools.org/special-education-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0102970",
+   "name": "Selma City",
+   "status": "thin_page",
+   "pages": [
+    "https://selmacityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'selmacityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0103580",
+   "name": "Winston County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.winstonk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.winstonk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0100120",
+   "name": "Athens City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.acs-k12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.acs-k12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0100330",
+   "name": "Bessemer City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bessk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bessk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0100360",
+   "name": "Bibb County",
+   "status": "found",
+   "pages": [
+    "https://www.bibbed.org/",
+    "https://www.bibbed.org/departments",
+    "https://www.bibbed.org/special-education",
+    "https://www.bibbed.org/special-programs",
+    "https://www.bibbed.org/262150_3"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Downs",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.bibbed.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0100780",
+   "name": "Cleburne County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cleburneschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cleburneschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "0100840",
+   "name": "Colbert County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.colbertk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.colbertk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0101050",
+   "name": "Dale County",
+   "status": "found",
+   "pages": [
+    "https://www.dalecountyboe.org/",
+    "https://www.dalecountyboe.org/",
+    "https://www.dalecountyboe.org/curriculum",
+    "https://www.dalecountyboe.org/sped"
+   ],
+   "people": [
+    {
+     "name": "Lisa Hendrix",
+     "title": "Curriculum/Instruction K-6",
+     "where": "district",
+     "source": "https://www.dalecountyboe.org/curriculum",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Perry Dillard",
+     "title": "Curriculum/Instruction 7-12",
+     "where": "district",
+     "source": "https://www.dalecountyboe.org/curriculum",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Patrick Reed",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.dalecountyboe.org/sped",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0101530",
+   "name": "Florence City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.florencek12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.florencek12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0102160",
+   "name": "Lowndes County",
+   "status": "found",
+   "pages": [
+    "https://www.lowndesboe.org/",
+    "https://www.lowndesboe.org/93865_1",
+    "https://www.lowndesboe.org/93908_1",
+    "https://www.lowndesboe.org/curriculum-and-instruction",
+    "https://www.lowndesboe.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Tara Green",
+     "title": "Coordinator of Mental Health",
+     "where": "district",
+     "source": "https://www.lowndesboe.org/93865_1",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

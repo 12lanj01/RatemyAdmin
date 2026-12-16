@@ -1,0 +1,266 @@
+{
+ "state": "MD",
+ "districts": [
+  {
+   "id": "2400027",
+   "name": "SEED School of Maryland",
+   "status": "found",
+   "pages": [
+    "https://www.seedschoolmd.org/",
+    "https://www.seedschoolmd.org/leadership-boardupdate",
+    "https://www.seedschoolmd.org/student-support",
+    "https://www.seedschoolmd.org/contact-us",
+    "https://www.seedschoolmd.org/seed-staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Vincent Carter-Bey",
+     "title": "Director of Student Support",
+     "where": "district",
+     "source": "https://www.seedschoolmd.org/leadership-boardupdate",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Tashawna Miller",
+     "title": "Director of Academics",
+     "where": "district",
+     "source": "https://www.seedschoolmd.org/leadership-boardupdate",
+     "confidence": "high"
+    },
+    {
+     "name": "Shaneen Powell",
+     "title": "Director of Student Life",
+     "where": "district",
+     "source": "https://www.seedschoolmd.org/leadership-boardupdate",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2400330",
+   "name": "Frederick County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.fcps.org/",
+    "https://www.fcps.org/academics/advanced_academics/contact_us",
+    "https://www.fcps.org/about/career_opportunities/school-_based_administrator_recruitment",
+    "https://www.fcps.org/academics/curiculum_health_p_e",
+    "https://www.fcps.org/academics/curiculum_health_p_e/essential_curriculum"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jessica Reinhard",
+     "title": "Supervisor of Advanced Academics",
+     "where": "district",
+     "source": "https://www.fcps.org/academics/advanced_academics/contact_us",
+     "confidence": "high"
+    },
+    {
+     "name": "Laurie Atwell",
+     "title": "Coordinator for Advanced Placement and Dual Enrollment",
+     "where": "district",
+     "source": "https://www.fcps.org/academics/advanced_academics/contact_us",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Johnson",
+     "title": "Supervisor of Health and Physical Education Pre-K-12",
+     "where": "district",
+     "source": "https://www.fcps.org/academics/curiculum_health_p_e",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2400450",
+   "name": "Kent County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.kent.k12.md.us/",
+    "https://www.kent.k12.md.us/Directory.aspx",
+    "https://www.kent.k12.md.us/",
+    "https://www.kent.k12.md.us/Departments.aspx",
+    "https://www.kent.k12.md.us/SpecialEducation.aspx"
+   ],
+   "people": [
+    {
+     "name": "Dr. Vienna Walker",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.kent.k12.md.us/Directory.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Wendy Keen",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.kent.k12.md.us/Directory.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Boyce",
+     "title": "Supervisor \u2013 Math and Local Accountability",
+     "where": "district",
+     "source": "https://www.kent.k12.md.us/Directory.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Cerino",
+     "title": "Supervisor \u2013 Title I, Title III (ESOL) and Instruction",
+     "where": "district",
+     "source": "https://www.kent.k12.md.us/Directory.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Erika Costa-Gooding",
+     "title": "Supervisor \u2013 Special Education",
+     "where": "district",
+     "source": "https://www.kent.k12.md.us/Directory.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Vandrick Hamlin",
+     "title": "Supervisor \u2013 Safety/Mental Health",
+     "where": "district",
+     "source": "https://www.kent.k12.md.us/Directory.aspx",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Amelia Markosian",
+     "title": "Supervisor \u2013 Accountability and Instruction",
+     "where": "district",
+     "source": "https://www.kent.k12.md.us/Directory.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelley Melvin",
+     "title": "Supervisor of College and Career Readiness Pathways",
+     "where": "district",
+     "source": "https://www.kent.k12.md.us/Directory.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2400120",
+   "name": "Baltimore County Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bcps.org/",
+    "https://www.bcps.org/cms/one.aspx?pageId=66834053",
+    "https://www.bcps.org/academics/special_education",
+    "https://www.bcps.org/curriculum",
+    "https://www.bcps.org/dos/department_of_school_safety/title_i_x"
+   ],
+   "people": [],
+   "note": "JSONDecodeError: Expecting ',' delimiter: line 1 column 2713 (char 2712)"
+  },
+  {
+   "id": "2400030",
+   "name": "Allegany County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://acpsmd.org/",
+    "https://acpsmd.org/staff/directory/",
+    "https://acpsmd.org/academics/early-childhood-education/infants-toddlers/",
+    "https://acpsmd.org/allegany-county-special-education-advisory-committee-presents-shining-star-awards/",
+    "https://acpsmd.org/offices/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Wendy Main",
+     "title": "Director of Special Education & Student Services",
+     "where": "district",
+     "source": "https://acpsmd.org/offices/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Tonya Detrick-Grove",
+     "title": "Supervisor (Elementary)",
+     "where": "district",
+     "source": "https://acpsmd.org/offices/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Abby Rader",
+     "title": "Supervisor (Secondary)",
+     "where": "district",
+     "source": "https://acpsmd.org/offices/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kandi Resh",
+     "title": "Infants and Toddlers Program Coordinator",
+     "where": "district",
+     "source": "https://acpsmd.org/offices/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kandi Resh",
+     "title": "Infants and Children & Preschool Special Education Coordinator",
+     "where": "district",
+     "source": "https://acpsmd.org/academics/early-childhood-education/infants-toddlers/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeffrey Avey",
+     "title": "Central Office Supervisor",
+     "where": "district",
+     "source": "https://acpsmd.org/staff/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Joe Brewer",
+     "title": "Central Office Supervisor",
+     "where": "Center for Career and Technical Education",
+     "source": "https://acpsmd.org/staff/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christian Brooks",
+     "title": "Coordinator of Special Projects",
+     "where": "district",
+     "source": "https://acpsmd.org/staff/directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jaclyn Boor",
+     "title": "Supervisor and Co-Coordinator",
+     "where": "district",
+     "source": "https://acpsmd.org/staff/directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Christa Brakeall",
+     "title": "Coordinator",
+     "where": "Cresaptown Elementary School",
+     "source": "https://acpsmd.org/staff/directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Laura Biser",
+     "title": "Family Engagement Coordinator",
+     "where": "Westernport Elementary School",
+     "source": "https://acpsmd.org/staff/directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

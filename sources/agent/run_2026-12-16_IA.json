@@ -1,0 +1,494 @@
+{
+ "state": "IA",
+ "districts": [
+  {
+   "id": "1905130",
+   "name": "Boone Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.boonecsd.org/",
+    "https://www.boonecsd.org/central-office",
+    "https://www.boonecsd.org/curriculum-and-instruction",
+    "https://www.boonecsd.org/departments",
+    "https://www.boonecsd.org/student-services"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jill Janes",
+     "title": "Director of Innovative Learning",
+     "where": "district",
+     "source": "https://www.boonecsd.org/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Cindy Bassett",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.boonecsd.org/central-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1906270",
+   "name": "Carlisle Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.carlislecsd.org/",
+    "https://www.carlislecsd.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1906330",
+   "name": "Carroll Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.carroll.k12.ia.us/",
+    "https://www.carroll.k12.ia.us/article/2962920"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1906660",
+   "name": "Center Point-Urbana Comm School District",
+   "status": "found",
+   "pages": [
+    "https://cpuschools.org/",
+    "https://cpuschools.org/district-departments/",
+    "https://cpuschools.org/district-departments/activities/",
+    "https://cpuschools.org/district-departments/custodial-maintenance/",
+    "https://cpuschools.org/district-departments/facilities/"
+   ],
+   "people": [
+    {
+     "name": "Mike Halac",
+     "title": "Activities Director",
+     "where": "district",
+     "source": "https://cpuschools.org/district-departments/activities/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1906750",
+   "name": "Centerville Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.centervilleschools.org/",
+    "https://www.centervilleschools.org/centerville-high-school/programofstudies/",
+    "https://www.centervilleschools.org/district-programs/",
+    "https://www.centervilleschools.org/student-support-services/",
+    "https://www.centervilleschools.org/staff/"
+   ],
+   "people": [
+    {
+     "name": "Amber Reed",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.centervilleschools.org/centerville-high-school/programofstudies/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1906810",
+   "name": "Central DeWitt School District",
+   "status": "found",
+   "pages": [
+    "https://www.cd-csd.org/",
+    "https://www.cd-csd.org/page/administration",
+    "https://www.cd-csd.org/page/curriculum-cdhs",
+    "https://www.cd-csd.org/page/curriculum-cdis",
+    "https://www.cd-csd.org/page/curriculum-cdms"
+   ],
+   "people": [
+    {
+     "name": "Bill Petsche",
+     "title": "Director of Instruction and Curriculum",
+     "where": "district",
+     "source": "https://www.cd-csd.org/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1907050",
+   "name": "Chariton Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.charitonschools.org/",
+    "https://www.charitonschools.org/district/special_education/",
+    "https://www.charitonschools.org/directory/"
+   ],
+   "people": [
+    {
+     "name": "Tim Milledge",
+     "title": "Assistant Principal & Athletic Director",
+     "where": "High School",
+     "source": "https://www.charitonschools.org/directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1907080",
+   "name": "Charles City Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.charlescityschools.org/en-US",
+    "https://www.charlescityschools.org/en-US/pages/17874768-89f8-434c-826a-81c405a0d21f",
+    "https://www.charlescityschools.org/en-US/pages/d0a8abe8-54d5-445c-b8a1-165fb765de46"
+   ],
+   "people": [
+    {
+     "name": "Patrick Nyberg",
+     "title": "Talented and Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.charlescityschools.org/en-US",
+     "confidence": "high"
+    },
+    {
+     "name": "Makaela Hoffman",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.charlescityschools.org/en-US/pages/d0a8abe8-54d5-445c-b8a1-165fb765de46",
+     "confidence": "high"
+    },
+    {
+     "name": "Lindsey Staudt",
+     "title": "District Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.charlescityschools.org/en-US/pages/d0a8abe8-54d5-445c-b8a1-165fb765de46",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Johnson",
+     "title": "504 Compliance Coordinator",
+     "where": "district",
+     "source": "https://www.charlescityschools.org/en-US/pages/17874768-89f8-434c-826a-81c405a0d21f",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1908610",
+   "name": "Davis County Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.dcmustangs.com/",
+    "https://www.dcmustangs.com/page/curriculum",
+    "https://www.dcmustangs.com/page/inspectmaterials",
+    "https://www.dcmustangs.com/staff"
+   ],
+   "people": [
+    {
+     "name": "BARTLE, LAURIE",
+     "title": "Home School Director/Teacher",
+     "where": "district",
+     "source": "https://www.dcmustangs.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1908910",
+   "name": "Denison Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.denison.k12.ia.us/",
+    "https://www.denison.k12.ia.us/district/curriculum.aspx",
+    "https://www.denison.k12.ia.us/broadway-elementary/faculty-directory.aspx",
+    "https://www.denison.k12.ia.us/denison-elementary/faculty-directory.aspx",
+    "https://www.denison.k12.ia.us/district/faculty-directory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Heather Langenfeld",
+     "title": "Director of Elementary School Improvement/Director of ELL Services",
+     "where": "district",
+     "source": "https://www.denison.k12.ia.us/district/faculty-directory.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Danielle Schrad",
+     "title": "Student Services Coordinator",
+     "where": "Broadway Elementary",
+     "source": "https://www.denison.k12.ia.us/broadway-elementary/faculty-directory.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Jaynee Ricke",
+     "title": "Student Services Coordinator",
+     "where": "Denison Elementary",
+     "source": "https://www.denison.k12.ia.us/denison-elementary/faculty-directory.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Tracy Beeck",
+     "title": "At-Risk Coordinator",
+     "where": "Denison Elementary",
+     "source": "https://www.denison.k12.ia.us/denison-elementary/faculty-directory.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Lee",
+     "title": "ILC Supervisor",
+     "where": "District High School",
+     "source": "https://www.denison.k12.ia.us/district/faculty-directory.aspx",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1908940",
+   "name": "Denver Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.denver-cyclones.com/",
+    "https://www.denver-cyclones.com/124501_2",
+    "https://www.denver-cyclones.com/elementaryschoolfacultydirectory",
+    "https://www.denver-cyclones.com/highschoolstaff",
+    "https://www.denver-cyclones.com/middleschoolstaff"
+   ],
+   "people": [
+    {
+     "name": "Skaar, Nate",
+     "title": "Activities Director/Head Wrestling Coach",
+     "where": "district",
+     "source": "https://www.denver-cyclones.com/124501_2",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1909120",
+   "name": "Dike-New Hartford Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.dnhcsd.org/",
+    "https://www.dnhcsd.org/directory/"
+   ],
+   "people": [
+    {
+     "name": "Justin Davie",
+     "title": "JH At-Risk Coordinator",
+     "where": "Junior High School",
+     "source": "https://www.dnhcsd.org/directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1910950",
+   "name": "Emmetsburg Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.e-hawks.org/",
+    "https://www.e-hawks.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Dan Hewitt",
+     "title": "grades 9-12 athletic director",
+     "where": "district",
+     "source": "https://www.e-hawks.org/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brett Hansen",
+     "title": "grades 7-8 athletic director",
+     "where": "district",
+     "source": "https://www.e-hawks.org/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1911340",
+   "name": "Fairfield Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fairfieldsfuture.org/",
+    "https://www.fairfieldsfuture.org/page/curriculum-office",
+    "https://www.fairfieldsfuture.org/page/departments",
+    "https://www.fairfieldsfuture.org/page/district-level-admin",
+    "https://www.fairfieldsfuture.org/page/contact-us1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1912510",
+   "name": "Gilbert Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://gilbertcsd.org/",
+    "https://gilbertcsd.org/departments/",
+    "https://gilbertcsd.org/departments/athletics/",
+    "https://gilbertcsd.org/departments/communications/",
+    "https://gilbertcsd.org/departments/counseling/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1913200",
+   "name": "Grinnell-Newburg Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.grinnell-k12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1913350",
+   "name": "Clayton Ridge Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.claytonridgeschools.com/",
+    "https://www.claytonridgeschools.com/district/administration-team",
+    "https://www.claytonridgeschools.com/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Hudson Johnson",
+     "title": "Director of Special Education (PK-5)",
+     "where": "district",
+     "source": "https://www.claytonridgeschools.com/district/administration-team",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Hudson Johnson",
+     "title": "Director of Student Services (PK-5)",
+     "where": "district",
+     "source": "https://www.claytonridgeschools.com/district/administration-team",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Adam Radcliff",
+     "title": "9-12 Athletic Director",
+     "where": "district",
+     "source": "https://www.claytonridgeschools.com/district/administration-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Hudson Johnston",
+     "title": "PK-5 Director of SPED & Student Services",
+     "where": "district",
+     "source": "https://www.claytonridgeschools.com/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Adam Radcliffe",
+     "title": "6-12 Vocal Music, HS Athletic Director",
+     "where": "district",
+     "source": "https://www.claytonridgeschools.com/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tadd Schutte",
+     "title": "Physical Education, Title 1 Reading, MS Athletic Director",
+     "where": "district",
+     "source": "https://www.claytonridgeschools.com/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1913470",
+   "name": "Hampton-Dumont Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hdcsd.org/",
+    "https://www.hdcsd.org/282640_3",
+    "https://www.hdcsd.org/282697_3",
+    "https://www.hdcsd.org/63372_4",
+    "https://www.hdcsd.org/63373_4"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1913500",
+   "name": "Harlan Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.harlan.k12.ia.us/",
+    "https://www.harlan.k12.ia.us/apps/contact",
+    "https://www.harlan.k12.ia.us/apps/staff",
+    "https://www.harlan.k12.ia.us/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Anthony Donahoo",
+     "title": "HS Asst Principal/Athletic Director",
+     "where": "High School",
+     "source": "https://www.harlan.k12.ia.us/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1914280",
+   "name": "Howard-Winneshiek Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.howard-winn.k12.ia.us/",
+    "https://www.howard-winn.k12.ia.us/",
+    "https://www.howard-winn.k12.ia.us/departments",
+    "https://www.howard-winn.k12.ia.us/departments/academics",
+    "https://www.howard-winn.k12.ia.us/departments/athletics-activities"
+   ],
+   "people": [
+    {
+     "name": "Todd Coulter",
+     "title": "Athletic and Activities Director",
+     "where": "district",
+     "source": "https://www.howard-winn.k12.ia.us/departments/athletics-activities",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,398 @@
+{
+ "state": "VA",
+ "districts": [
+  {
+   "id": "5103390",
+   "name": "Rockingham County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.rcps.net/",
+    "https://www.rcps.net/page/special-education-advisory-committee-seac",
+    "https://www.rcps.net/page/specialed",
+    "https://www.rcps.net/staff",
+    "https://www.rcps.net/page/instruction"
+   ],
+   "people": [
+    {
+     "name": "CHRIS BRYANT",
+     "title": "Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.rcps.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "APRIL BUCKMASTER",
+     "title": "Coordinator of Elementary Mathematics",
+     "where": "district",
+     "source": "https://www.rcps.net/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5100360",
+   "name": "Bedford County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.bedford.k12.va.us/",
+    "https://www.bedford.k12.va.us/academics/assessment/vdoe_sols_testing",
+    "https://www.bedford.k12.va.us/academics/curriculum_instruction",
+    "https://www.bedford.k12.va.us/academics/curriculum_instruction/computer_science",
+    "https://www.bedford.k12.va.us/academics/curriculum_instruction/credit-_bearing_summer_session"
+   ],
+   "people": [
+    {
+     "name": "Dr. Shawn Trosper",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.bedford.k12.va.us/academics/curriculum_instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Allison Kappler",
+     "title": "Supervisor of Science and Computer Science",
+     "where": "district",
+     "source": "https://www.bedford.k12.va.us/academics/curriculum_instruction/computer_science",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5103710",
+   "name": "Suffolk City Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.spsk12.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.spsk12.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "5102520",
+   "name": "Montgomery County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.mcps.org/",
+    "https://www.mcps.org/o/mcps/page/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Megan Atkinson",
+     "title": "CTE Administrator",
+     "where": "district",
+     "source": "https://www.mcps.org/o/mcps/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Altizer",
+     "title": "ESL Administrator",
+     "where": "district",
+     "source": "https://www.mcps.org/o/mcps/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Glen Chilcote",
+     "title": "Fine Arts Administrator",
+     "where": "district",
+     "source": "https://www.mcps.org/o/mcps/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Helen Fotinos",
+     "title": "Administrator of Gifted Program",
+     "where": "district",
+     "source": "https://www.mcps.org/o/mcps/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Tony Deibler",
+     "title": "Library Administrator",
+     "where": "district",
+     "source": "https://www.mcps.org/o/mcps/page/curriculum",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Emily Altizer",
+     "title": "Preschool Administrator",
+     "where": "district",
+     "source": "https://www.mcps.org/o/mcps/page/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5102940",
+   "name": "Pittsylvania County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pcs.k12.va.us/",
+    "https://www.pcs.k12.va.us/departments",
+    "https://www.pcs.k12.va.us/departments/admin_finance_hr",
+    "https://www.pcs.k12.va.us/departments/admin_finance_hr/2025-2026_salaries",
+    "https://www.pcs.k12.va.us/departments/admin_finance_hr/2026-2027_salaries"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100120",
+   "name": "Alexandria City Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.acps.k12.va.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.acps.k12.va.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "5100300",
+   "name": "Augusta County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.augusta.k12.va.us/",
+    "https://www.augusta.k12.va.us/staff?filter_ids=138510"
+   ],
+   "people": [
+    {
+     "name": "John G. Childs",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.augusta.k12.va.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5101320",
+   "name": "Fauquier County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fcps1.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fcps1.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "5101470",
+   "name": "Frederick County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.frederickcountyschoolsva.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.frederickcountyschoolsva.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed'"
+  },
+  {
+   "id": "5104150",
+   "name": "York County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://yorkcountyschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'yorkcountyschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "5101110",
+   "name": "Danville City Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.danvillepublicschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.danvillepublicschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed wh'"
+  },
+  {
+   "id": "5102340",
+   "name": "Lynchburg City Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lcsedu.net/",
+    "https://www.lcsedu.net/",
+    "https://www.lcsedu.net/departments"
+   ],
+   "people": [],
+   "note": "skip http://www.lcsedu.net/departments/it/lcs-technology-plan: Error; skip http://www.lcsedu.net/departments/superintendent/intent-to-provide-home-instruction-form: Error; "
+  },
+  {
+   "id": "5103900",
+   "name": "Washington County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.wcs.k12.va.us/",
+    "https://www.wcs.k12.va.us/page/maintenance-department",
+    "https://www.wcs.k12.va.us/page/maintenance-department-resources",
+    "https://www.wcs.k12.va.us/page/special-services",
+    "https://www.wcs.k12.va.us/page/technology-department"
+   ],
+   "people": [
+    {
+     "name": "Justin Gobble",
+     "title": "Transition Coordinators",
+     "where": "AHS",
+     "source": "https://www.wcs.k12.va.us/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Brent Mossholder",
+     "title": "Transition Coordinators",
+     "where": "HHS",
+     "source": "https://www.wcs.k12.va.us/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Gina Turner",
+     "title": "Transition Coordinators",
+     "where": "JSBHS",
+     "source": "https://www.wcs.k12.va.us/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Joanne Thiessen",
+     "title": "Transition Coordinators",
+     "where": "PHHS",
+     "source": "https://www.wcs.k12.va.us/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5104020",
+   "name": "Williamsburg-James City County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "http://wjccschools.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.55:1797394655.361"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'wjccschools.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable co'"
+  },
+  {
+   "id": "5100600",
+   "name": "Campbell County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ccpsva.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ccpsva.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "5103480",
+   "name": "Scott County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.scottschools.com/",
+    "https://www.scottschools.com/departments",
+    "https://www.scottschools.com/departments/central_office_directory",
+    "https://www.scottschools.com/departments/community_involvement",
+    "https://www.scottschools.com/departments/curriculum_and_instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5103520",
+   "name": "Smyth County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.scsb.org/",
+    "https://www.scsb.org/apps/staff/",
+    "https://www.scsb.org/apps/pages/index.jsp?uREC_ID=1658136&type=d&pREC_ID=1809120"
+   ],
+   "people": [
+    {
+     "name": "Jason Kilbourne",
+     "title": "Director of Human Resources & Division Director of Testing",
+     "where": "district",
+     "source": "https://www.scsb.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kim Sturgill",
+     "title": "Director of Pupil Personnel Services, Homeless & Foster Care Liaison",
+     "where": "district",
+     "source": "https://www.scsb.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kimberly Kuykendall",
+     "title": "Director of Instructional Technology",
+     "where": "district",
+     "source": "https://www.scsb.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lori Bruce",
+     "title": "Director of Secondary Education",
+     "where": "district",
+     "source": "https://www.scsb.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike Sturgill",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.scsb.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Steve Blevins",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.scsb.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5103810",
+   "name": "Tazewell County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.tcpsva.org/",
+    "https://www.tcpsva.org/documents/departments/human-resources/health-insurance/464103",
+    "https://www.tcpsva.org/documents/district/departments/departments/english-learners/463996",
+    "https://www.tcpsva.org/o/tcps/page/special-education",
+    "https://www.tcpsva.org/page/finance-department"
+   ],
+   "people": [
+    {
+     "name": "Melinda K. Smith",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.tcpsva.org/o/tcps/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5100060",
+   "name": "Accomack County Public Schools",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100254",
+   "name": "Virginia Department of Corrections",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://vadoc.virginia.gov/\nCall log:\nnavigating to \"http://vadoc.virginia.gov/"
+  }
+ ]
+}

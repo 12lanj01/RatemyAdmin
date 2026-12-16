@@ -1,0 +1,280 @@
+{
+ "state": "ID",
+ "districts": [
+  {
+   "id": "1601110",
+   "name": "FREMONT COUNTY JOINT DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sd215.net/",
+    "https://www.sd215.net/article/3084293",
+    "https://www.sd215.net/events?id=57644929",
+    "https://www.sd215.net/o/sd215/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1601590",
+   "name": "JEROME JOINT DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.jeromeschools.org/",
+    "https://www.jeromeschools.org/curriculum",
+    "https://www.jeromeschools.org/specialserviceshome",
+    "https://www.jeromeschools.org/post/powerschool-parent-access"
+   ],
+   "people": [
+    {
+     "name": "Ryan Evans",
+     "title": "JSD Curriculum/Professional Development Director",
+     "where": "district",
+     "source": "https://www.jeromeschools.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Hanna",
+     "title": "District Trauma Informed Grant Coordinator",
+     "where": "district",
+     "source": "https://www.jeromeschools.org/specialserviceshome",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1602520",
+   "name": "OROFINO JOINT DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sd171.k12.id.us/",
+    "https://www.sd171.k12.id.us/",
+    "https://www.sd171.k12.id.us/specialed"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600240",
+   "name": "BEAR LAKE COUNTY DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.blsd.net/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1602220",
+   "name": "MOSCOW DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.msd281.org/",
+    "https://www.msd281.org/o/msd/page/destruction-of-special-education-records",
+    "https://www.msd281.org/page/cs-2-3-computational-thinking-curriculum",
+    "https://www.msd281.org/page/cs-4-5-computational-thinking-curriculum",
+    "https://www.msd281.org/page/cs-computational-thinking-curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1602910",
+   "name": "SHELLEY JOINT DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.shelleyschools.org/",
+    "https://www.shelleyschools.org/central-office-staff",
+    "https://www.shelleyschools.org/departments",
+    "https://www.shelleyschools.org/special-education-contracts",
+    "https://www.shelleyschools.org/special-services"
+   ],
+   "people": [
+    {
+     "name": "Mike Messick",
+     "title": "Special Education Administrator",
+     "where": "district",
+     "source": "https://www.shelleyschools.org/special-education-contracts",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Ben Lemons",
+     "title": "Director of Title 1",
+     "where": "district",
+     "source": "https://www.shelleyschools.org/special-education-contracts",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1603180",
+   "name": "TETON COUNTY DISTRICT",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600001",
+   "name": "WEST BONNER COUNTY DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sd83.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sd83.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1600420",
+   "name": "BOUNDARY COUNTY DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.bcsd101.com/",
+    "https://www.bcsd101.com/page/curriculum",
+    "https://www.bcsd101.com/page/special-services",
+    "https://www.bcsd101.com/staff"
+   ],
+   "people": [
+    {
+     "name": "Andrea Fuentes",
+     "title": "Curriculum, Assessment and Instruction Director",
+     "where": "district",
+     "source": "https://www.bcsd101.com/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Kylee Guthrie",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.bcsd101.com/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1601710",
+   "name": "KIMBERLY DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "http://www.kimberly.edu/"
+   ],
+   "people": [],
+   "note": "title: 'Home | Kimberly School District'; text: 'Skip to main content Landing Kimberly School District Kimberly High School Kimberly Middle School Kimberly Elementary Stricker Elementary Kimberly Pre-Kindergar'"
+  },
+  {
+   "id": "1602130",
+   "name": "MIDDLETON DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.msd134.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.msd134.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "1603090",
+   "name": "SUGAR-SALEM JOINT DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sugarsalem.org/",
+    "https://www.sugarsalem.org/administration6000",
+    "https://www.sugarsalem.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=75854300",
+    "https://www.sugarsalem.org/parentcurriculumguide",
+    "https://www.sugarsalem.org/specialeducation"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600720",
+   "name": "CHALLIS JOINT DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.d181.k12.id.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.d181.k12.id.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1600960",
+   "name": "PRESTON JOINT DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.psd201.org/",
+    "https://www.psd201.org/apps/pages/index.jsp?uREC_ID=4472957&type=d&pREC_ID=2750567",
+    "https://www.psd201.org/apps/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1602030",
+   "name": "MCCALL-DONNELLY JOINT SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mdsd.org/",
+    "https://www.mdsd.org/o/mdsd/page/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1602490",
+   "name": "ONEIDA COUNTY DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oneidaschooldistrict.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1603060",
+   "name": "ST MARIES JOINT DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sd41.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sd41.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1603330",
+   "name": "WEISER DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.weiserschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.weiserschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1600005",
+   "name": "IDAHO VIRTUAL HIGH SCHOOL INC.",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rmckenna.org/",
+    "https://www.rmckenna.org/for-students/student-services/",
+    "https://www.rmckenna.org/our-schools/curriculum-and-assessments/",
+    "https://www.rmckenna.org/about-us/staff-directory/",
+    "https://www.rmckenna.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1601050",
+   "name": "FILER DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://filerschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  }
+ ]
+}

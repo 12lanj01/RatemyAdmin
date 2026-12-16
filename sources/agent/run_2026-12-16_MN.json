@@ -1,0 +1,232 @@
+{
+ "state": "MN",
+ "districts": [
+  {
+   "id": "2742160",
+   "name": "Wayzata Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wayzataschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wayzataschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2742360",
+   "name": "White Bear Lake School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd624.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd624.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2707290",
+   "name": "Burnsville-Eagan-Savage Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd191.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd191.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2707410",
+   "name": "Cambridge-Isanti Public School Dist",
+   "status": "found",
+   "pages": [
+    "https://www.c-ischools.org/",
+    "https://www.c-ischools.org/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Matt Braaten",
+     "title": "Athletics & Activities Dire",
+     "where": "district",
+     "source": "https://www.c-ischools.org/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2702264",
+   "name": "Northeast Metro 916",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.nemetro.k12.mn.us/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "2721420",
+   "name": "Moorhead Area Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd152.org/",
+    "https://www.isd152.org/page/curriculum",
+    "https://www.isd152.org/page/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2733540",
+   "name": "St. Francis Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd15.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700327",
+   "name": "Southern MN Education Consortium",
+   "status": "none_listed",
+   "pages": [
+    "https://www.smec.k12.mn.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2708100",
+   "name": "Centennial Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2714260",
+   "name": "Hopkins Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hopkinsschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hopkinsschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2728050",
+   "name": "Owatonna Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd761.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd761.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2732430",
+   "name": "Roseville Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd623.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd623.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2738190",
+   "name": "Stillwater Area Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.stillwaterschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.stillwaterschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "2700026",
+   "name": "Intermediate School District 917",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd917.org/",
+    "https://www.isd917.org/core-curriculum-and-interventions",
+    "https://www.isd917.org/curriculum-and-instruction",
+    "https://www.isd917.org/departments",
+    "https://www.isd917.org/departments-home"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2704440",
+   "name": "Bemidji Public School District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.bemidji.k12.mn.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2706090",
+   "name": "BRAINERD PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.isd181.org/",
+    "https://www.isd181.org/248352_2",
+    "https://www.isd181.org/70867_1",
+    "https://www.isd181.org/district-leadership",
+    "https://www.isd181.org/"
+   ],
+   "people": [
+    {
+     "name": "Christina Lundgren",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.isd181.org/district-leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2730060",
+   "name": "Prior Lake-Savage Area Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.plsas.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.plsas.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2733330",
+   "name": "Spring Lake Park Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.springlakeparkschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.springlakeparkschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed wh'"
+  },
+  {
+   "id": "2700224",
+   "name": "Northland Learning Center",
+   "status": "thin_page",
+   "pages": [
+    "https://www.northlandsped.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.northlandsped.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2703450",
+   "name": "Austin Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.austin.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.austin.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  }
+ ]
+}

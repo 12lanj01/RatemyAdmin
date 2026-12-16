@@ -1,0 +1,485 @@
+{
+ "state": "KY",
+ "districts": [
+  {
+   "id": "2103030",
+   "name": "Jessamine County",
+   "status": "found",
+   "pages": [
+    "https://www.jessamine.kyschools.us/",
+    "https://www.jessamine.kyschools.us/page/sped",
+    "https://www.jessamine.kyschools.us/page/studentsupportservices"
+   ],
+   "people": [
+    {
+     "name": "Megan McCarty",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.jessamine.kyschools.us/page/sped",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Linton",
+     "title": "Assistant Director of Special Programs",
+     "where": "district",
+     "source": "https://www.jessamine.kyschools.us/page/sped",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Beth Carpenter",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.jessamine.kyschools.us/page/studentsupportservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Amber Bruner",
+     "title": "AWARE Grant Coordinator",
+     "where": "district",
+     "source": "https://www.jessamine.kyschools.us/page/studentsupportservices",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2103150",
+   "name": "Knox County",
+   "status": "found",
+   "pages": [
+    "https://www.knoxkyschools.com/",
+    "https://www.knoxkyschools.com/contact",
+    "https://www.knoxkyschools.com/departments",
+    "https://www.knoxkyschools.com/departments/finance",
+    "https://www.knoxkyschools.com/departments/food-service"
+   ],
+   "people": [
+    {
+     "name": "Bryan Berta",
+     "title": "Director of Pupil Personnel",
+     "where": "district",
+     "source": "https://www.knoxkyschools.com/contact",
+     "confidence": "high"
+    },
+    {
+     "name": "Savannah Blevins",
+     "title": "Director, Special Education and Preschool",
+     "where": "district",
+     "source": "https://www.knoxkyschools.com/contact",
+     "confidence": "high"
+    },
+    {
+     "name": "Tim Melton",
+     "title": "Director, Academics and Principal Growth",
+     "where": "district",
+     "source": "https://www.knoxkyschools.com/contact",
+     "confidence": "high"
+    },
+    {
+     "name": "Marti Partin",
+     "title": "MTSS Coordinator and Math Coach",
+     "where": "district",
+     "source": "https://www.knoxkyschools.com/contact",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Pennington",
+     "title": "Director, Assessment and Academic Programs",
+     "where": "district",
+     "source": "https://www.knoxkyschools.com/contact",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Ray",
+     "title": "Director, Federal Programs and PD",
+     "where": "district",
+     "source": "https://www.knoxkyschools.com/contact",
+     "confidence": "high"
+    },
+    {
+     "name": "Frank Shelton",
+     "title": "Director, Communications/Governance/CTE",
+     "where": "district",
+     "source": "https://www.knoxkyschools.com/contact",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2103960",
+   "name": "McCracken County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mccracken.kyschools.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2104950",
+   "name": "Pulaski County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pulaski.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pulaski.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "2104410",
+   "name": "Nelson County",
+   "status": "found",
+   "pages": [
+    "https://www.nelson.kyschools.us/",
+    "https://www.nelson.kyschools.us/administration",
+    "https://www.nelson.kyschools.us/transportation-team"
+   ],
+   "people": [
+    {
+     "name": "Laura Arnold",
+     "title": "Director of NEXT Generation Schools",
+     "where": "district",
+     "source": "https://www.nelson.kyschools.us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Hope Dougherty",
+     "title": "Director of NEXT Gen Learning P-5",
+     "where": "district",
+     "source": "https://www.nelson.kyschools.us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristin Morgan",
+     "title": "Director of Adult Education for Nelson, Marion, Wa ...",
+     "where": "district",
+     "source": "https://www.nelson.kyschools.us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Courtney Newton",
+     "title": "Director of NEXT Gen Learning 6-12",
+     "where": "district",
+     "source": "https://www.nelson.kyschools.us/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2104590",
+   "name": "Owensboro Independent",
+   "status": "found",
+   "pages": [
+    "https://www.owensboro.kyschools.us/",
+    "https://www.owensboro.kyschools.us/article/3102311",
+    "https://www.owensboro.kyschools.us/documents/departments/administration/comprehensive-district-improvement-plan/428449"
+   ],
+   "people": [
+    {
+     "name": "Lindsey Alvey",
+     "title": "District Math/Science Coordinator",
+     "where": "district",
+     "source": "https://www.owensboro.kyschools.us/article/3102311",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2101020",
+   "name": "Carter County",
+   "status": "found",
+   "pages": [
+    "https://www.cartercountyschools.org/",
+    "https://www.cartercountyschools.org/o/ccs/page/district-police-department",
+    "https://www.cartercountyschools.org/page/district-police-department",
+    "https://www.cartercountyschools.org/page/special-education",
+    "https://www.cartercountyschools.org/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Nicki Hall",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.cartercountyschools.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2103810",
+   "name": "Marshall County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.marshall.kyschools.us/",
+    "https://www.marshall.kyschools.us/o/mcs/page/lets-talk"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2100300",
+   "name": "Barren County",
+   "status": "none_listed",
+   "pages": [
+    "http://www.barrenschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2100620",
+   "name": "Boyd County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.boyd.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.boyd.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2101350",
+   "name": "Covington Independent",
+   "status": "found",
+   "pages": [
+    "https://www.covington.kyschools.us/",
+    "https://www.covington.kyschools.us/page/assistant-superintendent-of-curriculum-instruction",
+    "https://www.covington.kyschools.us/page/assistant-superintendent-student-support-services",
+    "https://www.covington.kyschools.us/page/athletic-department",
+    "https://www.covington.kyschools.us/page/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Ken Ellis",
+     "title": "Athletic Director/Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.covington.kyschools.us/page/athletic-department",
+     "confidence": "high"
+    },
+    {
+     "name": "Sherry Lindberg",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.covington.kyschools.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2102540",
+   "name": "Harlan County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.harlan.kyschools.us/",
+    "https://www.harlan.kyschools.us/article/3128061"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2103060",
+   "name": "Johnson County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.johnson.k12.ky.us/",
+    "https://www.johnson.k12.ky.us/article/3648518"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2105880",
+   "name": "Whitley County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.whitley.kyschools.us/",
+    "https://www.whitley.kyschools.us/curriculum",
+    "https://www.whitley.kyschools.us/departments",
+    "https://www.whitley.kyschools.us/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2100081",
+   "name": "Muhlenberg County",
+   "status": "found",
+   "pages": [
+    "https://www.muhlenberg.kyschools.us/",
+    "https://www.muhlenberg.kyschools.us/staff?page_no=1&filter_ids=210370,210372"
+   ],
+   "people": [
+    {
+     "name": "ALEX WATKINS",
+     "title": "DIRECTOR OF PUPIL PERSONNEL",
+     "where": "district",
+     "source": "https://www.muhlenberg.kyschools.us/staff?page_no=1&filter_ids=210370,210372",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2100570",
+   "name": "Bowling Green Independent",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bgreen.kyschools.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2100900",
+   "name": "Campbell County",
+   "status": "found",
+   "pages": [
+    "https://www.campbell.kyschools.us/",
+    "https://www.campbell.kyschools.us/page/curriculum-instruction-assessment",
+    "https://www.campbell.kyschools.us/page/departments",
+    "https://www.campbell.kyschools.us/page/special-education504preschool",
+    "https://www.campbell.kyschools.us/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Patricia Bernert",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.campbell.kyschools.us/page/special-education504preschool",
+     "confidence": "high"
+    },
+    {
+     "name": "Renee Elsbernd",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.campbell.kyschools.us/page/special-education504preschool",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Johnson",
+     "title": "Preschool Coordinator",
+     "where": "district",
+     "source": "https://www.campbell.kyschools.us/page/special-education504preschool",
+     "confidence": "high"
+    },
+    {
+     "name": "Sam Jones",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.campbell.kyschools.us/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2101230",
+   "name": "Clay County",
+   "status": "found",
+   "pages": [
+    "https://www.claykyschools.com/",
+    "https://www.claykyschools.com/district-school-administration"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Crockett",
+     "title": "Supervisor of Instruction Alternative Education Programs",
+     "where": "district",
+     "source": "https://www.claykyschools.com/district-school-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Justin Gay",
+     "title": "Director of Pupil Personnel",
+     "where": "district",
+     "source": "https://www.claykyschools.com/district-school-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Alene Stivers",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.claykyschools.com/district-school-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristi Woods",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.claykyschools.com/district-school-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dwight Harris",
+     "title": "Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.claykyschools.com/district-school-administration",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Amy Janutolo",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.claykyschools.com/district-school-administration",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Melissa Robinson",
+     "title": "Kindergarten Screener Coordinator",
+     "where": "district",
+     "source": "https://www.claykyschools.com/district-school-administration",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2102280",
+   "name": "Graves County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.graves.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.graves.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2104500",
+   "name": "Ohio County",
+   "status": "found",
+   "pages": [
+    "https://www.ohio.kyschools.us/",
+    "https://www.ohio.kyschools.us/page/departments",
+    "https://www.ohio.kyschools.us/page/elementary-curriculum",
+    "https://www.ohio.kyschools.us/page/secondary-curriculum",
+    "https://www.ohio.kyschools.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Braidy Vance",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.ohio.kyschools.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}
