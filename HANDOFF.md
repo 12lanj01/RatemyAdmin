@@ -181,3 +181,9 @@ Ranking of all states (free file vs records request) is in the project files: `d
 - **MA** (`ma`): DESE Profiles People Search by function, matched by DESE org code. Principals 251 → 1,787, supts 120 → 329, other admins 1,688 → 3,825. (The diradmin list is directory data managers, not leaders: don't use it.)
 - **UT** (`ut`): JSON feed behind the USBE Schools Directory (`cactus.schools.utah.gov/api/legacy/schools`). Principals 194 → 1,038.
 - Still to do: OR (monthly Combined Directory PDF, two-column layout), CT (EdSight Find Contacts is a SAS VA report on edsight-v.ct.gov), WV (directory moved to wveis.k12.wv.us/school-directory), NH (my.doe.nh.gov/profiles blocks non-browser requests), AK, DC, AL (yearly PDF), supt fixes for NE, NV, VT, KY, VA, LA, NC.
+
+## Idaho staff file (Dec 16, 2026)
+- `id_staff.py` loads the Idaho SDE "FY2026 All Employee Info Report" (2025-26, run 2026-07-07). Same pattern as `nj_opra.py`: `extract` keeps only CertStaff rows with Admin = Y assignment codes (41010, 41020, 41050, 42100, 42110, 42300, 43040, 46020, 460600), only district/school codes and names, last name, first given name and code. No salaries, degrees or non-admin staff. The full xlsx is never committed.
+- `load` runs after `nj_opra.py load` in crawl.yml and states.yml. Source 'opra' (site text: "the Idaho education department's staff records for 2025-26"), source_url `records:id-sde-staff-2025-26`. Each records loader only touches its own source_url.
+- Superintendents and principals are added only where no other source lists one; others unless already listed in the district. Principals whose base school is the district office (3xxx) are skipped.
+- Dry run Dec 16: ID 574 -> 1,546 listings (+972), audit flagged 1, change guard passed.
