@@ -464,8 +464,26 @@ NOT_PERSON_WEB = re.compile(r"\b(liaison|liason|liasion|award|winner|choice|comm
 _NICK = None
 
 
-def same_person(a, b):
-    """'Mike Candela' / 'Michael Candela', 'Jess Smith' / 'Jessica Smith', 'Merita Euell' / 'Merita Eull'."""
+def _fold(n):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFKD", n) if not unicodedata.combining(c)).lower()
+
+
+NAME_JUNK = {"cpa", "ba", "sba", "phd", "edd", "esq", "associate", "assistant", "director", "principal", "rsba", "qpa"}
+
+
+def junk_words(n):
+    return sum(x in NAME_JUNK for x in re.findall(r"[a-z]+", n.lower()))
+
+
+def _name_parts(n):
+    """('olga', ['yarmolina']) / ('stacy', ['garvey', 'pennetta']): first name, then every later word
+    (hyphenated surnames split), leaving out initials and suffixes."""
+    w = [x for x in re.findall(r"[a-z']+", _fold(n)) if len(x) > 1 and x not in ("jr", "sr", "ii", "iii", "iv") and x not in NAME_JUNK]
+    return (w[0], w[1:]) if len(w) >= 2 else (None, [])
+
+
+def same_first(f1, f2):
     global _NICK
     if _NICK is None:
         _NICK = defaultdict(set)
@@ -474,16 +492,21 @@ def same_person(a, b):
             for r in csv.DictReader(open(f, encoding="utf-8")):
                 x, y = r["name1"].lower(), r["name2"].lower()
                 _NICK[x].add(y); _NICK[y].add(x)
-    def parts(n):
-        w = [x for x in re.findall(r"[a-z'\-]+", n.lower()) if len(x) > 1 and x not in ("jr", "sr", "ii", "iii")]
-        return (w[0], w[-1]) if len(w) >= 2 else (None, None)
-    (f1, l1), (f2, l2) = parts(a), parts(b)
-    if not f1 or not f2:
+    return f1 == f2 or f2 in _NICK[f1] or (min(len(f1), len(f2)) >= 3 and (f1.startswith(f2) or f2.startswith(f1)))
+
+
+def same_person(a, b):
+    """'Mike Candela' / 'Michael Candela', 'Jess Smith' / 'Jessica Smith', 'Merita Euell' / 'Merita Eull',
+    'Stacy Garvey' / 'Stacy Garvey Pennetta', 'Anthony LoFranco' / 'Anthony Lo Franco', 'Andrea Fonteñez' / 'Andrea Fontenez'."""
+    (f1, r1), (f2, r2) = _name_parts(a), _name_parts(b)
+    if not f1 or not f2 or not same_first(f1, f2):
         return False
-    same_first = f1 == f2 or f2 in _NICK[f1] or (min(len(f1), len(f2)) >= 3 and (f1.startswith(f2) or f2.startswith(f1)))
-    if not same_first:
-        return False
-    if l1 == l2:
+    l1, l2 = r1[-1], r2[-1]
+    if l1 == l2 or "".join(r1) == "".join(r2):
+        return True
+    # a married or maiden name added to the other: the shorter name's surname is one of the longer name's words
+    short, long_ = (r1, r2) if len(r1) < len(r2) else (r2, r1)
+    if len(short) < len(long_) and len(short[-1]) >= 3 and short[-1] in long_:
         return True
     if f1 != f2 or min(len(l1), len(l2)) < 4 or abs(len(l1) - len(l2)) > 1:
         return False
@@ -492,6 +515,37 @@ def same_person(a, b):
     while i < min(len(l1), len(l2)) and l1[i] == l2[i]:
         i += 1
     return l1[i + 1:] == l2[i + 1:] or l1[i + 1:] == l2[i:] or l1[i:] == l2[i + 1:]
+
+
+# jobs one person holds at a time: two listings with the same first name in the same one of these jobs at the
+# same district are the same person after a name change (Olga Yarmolina -> Olga Sico, Alpine NJ) or a successor
+# who happens to share a first name. Either way the newer listing is the one to show.
+ONE_JOB = [("business_admin", re.compile(r"business\s+admin|\bs?ba\b|b\.\s*a\.|board\s+secretary|chief\s+financial|\bcfo\b", re.I)),
+           ("special_ed", re.compile(r"special\s+(education|services|ed\b)|student\s+services|pupil\s+(personnel\s+)?services", re.I)),
+           ("hr", re.compile(r"human\s+resources|\bpersonnel\b", re.I)),
+           ("technology", re.compile(r"technology", re.I))]
+NOT_TOP = re.compile(r"assistant|\basst\b|vice|deputy|associate|coordinator|supervisor|secretary\s+to|clerk", re.I)
+
+
+def one_job(role, title):
+    t = title or ""
+    if NOT_TOP.search(re.sub(r"board\s+secretary", "", t, flags=re.I)):
+        return None
+    if role in ("superintendent", "principal"):
+        return role
+    if role != "central_office":
+        return None
+    hits = [k for k, rx in ONE_JOB if rx.search(t)]
+    return hits[0] if len(hits) == 1 else None
+
+
+def name_changed(ra, rb):
+    """Same first name, different surname, same one-person job at the same place, from different sources."""
+    (f1, r1), (f2, r2) = _name_parts(ra["name"]), _name_parts(rb["name"])
+    if not f1 or not f2 or not same_first(f1, f2) or ra["source"] == rb["source"]:
+        return False
+    j = one_job(ra["role"], ra["title"])
+    return j is not None and j == one_job(rb["role"], rb["title"])
 
 
 def school_mentioned(school, *texts):
@@ -707,11 +761,33 @@ def cmd_export(a):
                 if ka not in best or kb not in best or not same_person(best[ka]["name"], best[kb]["name"]):
                     continue
                 ra, rb = best[ka], best[kb]
-                keep_a = (ra["source"] == "state") > (rb["source"] == "state") or \
-                    ((ra["source"] == "state") == (rb["source"] == "state") and len(ra["name"]) >= len(rb["name"]))
+                # the state's spelling first, then a name without a credential or job word stuck on ("Jenn Pfohl-CPA"), then the longer
+                keep_a = ((ra["source"] == "state"), -junk_words(ra["name"]), len(ra["name"])) >= \
+                    ((rb["source"] == "state"), -junk_words(rb["name"]), len(rb["name"]))
                 del best[kb if keep_a else ka]
                 merged += 1
-    print(f"merged {merged} duplicate listings of the same person")
+    # hand-checked or job-based name changes: keep the newer listing (see name_changed and sources/same_person.csv)
+    renamed, log = 0, []
+    for ks in groups.values():
+        for i, ka in enumerate(ks):
+            for kb in ks[i + 1:]:
+                if ka not in best or kb not in best or not name_changed(best[ka], best[kb]):
+                    continue
+                ra, rb = best[ka], best[kb]
+                keep_a = (ra["scrapedAt"], ra["source"] == "state") >= (rb["scrapedAt"], rb["source"] == "state")
+                keep, drop = (ra, rb) if keep_a else (rb, ra)
+                del best[kb if keep_a else ka]
+                renamed += 1
+                log.append([keep["state"], keep["districtId"], keep["district"], keep["name"], keep["title"], keep["source"],
+                            keep["scrapedAt"], drop["name"], drop["title"], drop["source"], drop["scrapedAt"]])
+    Path(a.out).mkdir(exist_ok=True)
+    with open(Path(a.out, "name_changes.csv"), "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["state", "district_id", "district", "kept", "kept_title", "kept_source", "kept_date",
+                    "hidden", "hidden_title", "hidden_source", "hidden_date"])
+        w.writerows(sorted(log))
+    print(f"merged {merged} duplicate listings of the same person, {renamed} more where the name changed "
+          f"(same first name, same one-person job; list in {a.out}/name_changes.csv)")
     print(f"placed {placed} principals found on district sites at their school (named in the title, or the only school at that level)")
     admins = []
     for (st, did, n), r in best.items():
