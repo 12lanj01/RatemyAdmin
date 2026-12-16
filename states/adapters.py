@@ -662,6 +662,27 @@ def ma(ids):
                 yield org, person(htmllib.unescape(name)), title, role
 ma.url = MA_PEOPLE
 
+UT_SCHOOLS = "https://cactus.schools.utah.gov/api/legacy/schools"
+
+
+def ut(ids):
+    """Utah USBE Schools Directory feed (the JSON behind schools.utah.gov/schoolsdirectory.php): one principal per
+    open public school, with NCES ids. Charter leaders titled Director/Administrator count as the school's head."""
+    data = get(UT_SCHOOLS, params={"overrideCache": "true"}).json()
+    rows = [s for s in data.get("schools", []) if not s.get("isPrivate") and s.get("isOpenThisSchoolYear")]
+    print(f"  UT: {len(rows)} open public schools")
+    for s in rows:
+        title = " ".join((s.get("principalTitle") or "").split())
+        if not re.fullmatch(r"(?i)(assistant |vice )?principal|director|administrator|executive director|head of school", title):
+            continue
+        role = "assistant_principal" if re.match(r"(?i)assistant|vice", title) else "principal"
+        org = None
+        if s.get("ncesAgencyId") and s.get("ncesSchoolId"):
+            org = ids.org(f"{s['ncesAgencyId']}{str(s['ncesSchoolId']).zfill(5)}")
+        org = org or ids.named("UT", "S", s.get("schoolName"), s.get("physicalCity") or s.get("city"))
+        yield org, person(s.get("principalName")), title, role
+ut.url = UT_SCHOOLS
+
 MO_REPORTS = {"district": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=ee8cf509-bf32-455e-b49e-c366a23b37db",
               "building": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=9cebc711-eb02-48bd-ae0e-47f11d8ef9f4"}
 
@@ -786,7 +807,7 @@ def mo(ids):
         yield org, last_first_fix(person(r.get("PRINFN"), r.get("PRINLN")), "MO"), title, role, b_url
 mo.url = MO_REPORTS["building"]
 
-ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "WI-staff": wi_staff, "MO": mo, "MT": mt, "ME": me, "MA": ma}
+ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "WI-staff": wi_staff, "MO": mo, "MT": mt, "ME": me, "MA": ma, "UT": ut}
 
 
 # ---------- load ----------
