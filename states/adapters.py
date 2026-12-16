@@ -454,6 +454,86 @@ def wi(ids):
                 yield org, name, title, role
 wi.url = WI_CONTACTS
 
+WI_STAFF = "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+# DPI position code -> (title, role). Coordinators (09, 64, 92, 93) are left out, as in NJ.
+WI_POSITIONS = {
+    "05": ("Superintendent", "superintendent"),          # WI calls it "District Administrator"
+    "06": ("Assistant Superintendent", "central_office"),
+    "08": ("Business Manager", "central_office"),
+    "10": ("Director of Instruction", "supervisor"),
+    "51": ("Principal", "principal"),
+    "52": ("Assistant Principal", "assistant_principal"),
+    "79": ("Director of Equity", "supervisor"),
+    "80": ("Director of Special Education and Pupil Services", "supervisor"),
+    "83": ("Assistant Director of Special Education", "supervisor"),
+    "90": ("Central Office Administrator", "central_office"),
+    "91": ("Library Media Supervisor", "supervisor"),
+}
+
+
+def wi_staff_download(positions=WI_POSITIONS):
+    """DPI Public Staff Reports, All Staff Report, latest year: pick one Assignment Position, Search, Export to Excel.
+    The export also has salary and demographics; only name, position, area and agency/school codes are read,
+    and nothing is saved to disk."""
+    from playwright.sync_api import sync_playwright
+    out = {}
+    with sync_playwright() as pw:
+        br = pw.chromium.launch()
+        page = br.new_context(user_agent=UA, accept_downloads=True).new_page()
+        page.goto(WI_STAFF, timeout=120000, wait_until="domcontentloaded")
+        page.wait_for_function("() => window.$ && $('#PositionDropdown').data('kendoDropDownList')", timeout=60000)
+        for code in positions:
+            page.evaluate("""async c => { const dd = $('#PositionDropdown').data('kendoDropDownList');
+                                         await dd.dataSource.read(); dd.value(c); dd.trigger('change'); }""", code)
+            with page.expect_response(lambda r: "GetPublicAllStaffReport" in r.url, timeout=180000):
+                page.click("#FilterButton")
+            page.wait_for_timeout(1500)
+            with page.expect_download(timeout=300000) as dl:
+                page.click("#AllStaffReportDownloadButton")
+            out[code] = Path(dl.value.path()).read_bytes()
+        br.close()
+    return out
+
+
+def wi_staff(ids, files=None):
+    """WI DPI All Staff Report: every administrator assignment by name. Adds assistant principals, directors,
+    supervisors and central office. Principals and superintendents only where no other source lists one."""
+    have, last = set(), set()     # what other sources already list: (org, role) and (org, role, last name)
+    db = ROOT / "rma.sqlite"
+    if db.exists():
+        for o, n, r in sqlite3.connect(db).execute(
+                "select a.org_id, a.name, a.role from admins a join orgs o on o.id=a.org_id where o.state='WI' "
+                "and a.gone_at is null and coalesce(a.source_url,'') != ?", (WI_STAFF,)):
+            have.add((o, r)); last.add((o, r, n.split()[-1].lower()))
+    files = files or wi_staff_download()
+    code = lambda v: (v or "").split(" - ")[0].strip()
+    for pos, data in files.items():
+        base, role = WI_POSITIONS[pos]
+        rows = table(data)
+        print(f"  WI staff {pos} {base}: {len(rows)} assignments")
+        for r in rows:
+            if code(r.get("Assignment Position")) != pos:
+                continue
+            lea, sch = code(r.get("Assignment Work Agency")), code(r.get("Assignment Work School"))
+            school = sch and sch.strip("0") != ""
+            if role in ("principal", "assistant_principal"):
+                if not school:
+                    continue
+                org = ids.state("WI", "S", f"{lea}{sch}") or ids.state("WI", "S", sch)
+            else:
+                org = ids.state("WI", "L", lea)
+            if org and role in ("principal", "superintendent") and (org, role) in have:
+                continue
+            fix = lambda s: (s or "").title() if (s or "").isupper() else s    # "EMILY Rodriguez" -> "Emily Rodriguez"
+            name = person(fix(r.get("First Name")), fix(r.get("Last Name")))
+            if org and name and (org, role, name.split()[-1].lower()) in last:
+                continue                         # already listed, maybe as "Josh" for "Joshua"
+            area = r.get("Assignment Area") or ""
+            area = "" if code(area) in ("", "0000") else area.split(" - ", 1)[-1].strip()
+            title = f"{base}, {area}" if area and role in ("supervisor", "central_office") else base
+            yield org, name, title, role
+wi_staff.url = WI_STAFF
+
 MO_REPORTS = {"district": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=ee8cf509-bf32-455e-b49e-c366a23b37db",
               "building": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=9cebc711-eb02-48bd-ae0e-47f11d8ef9f4"}
 
@@ -578,7 +658,7 @@ def mo(ids):
         yield org, last_first_fix(person(r.get("PRINFN"), r.get("PRINLN")), "MO"), title, role, b_url
 mo.url = MO_REPORTS["building"]
 
-ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "MO": mo}
+ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "WI-staff": wi_staff, "MO": mo}
 
 
 # ---------- load ----------
