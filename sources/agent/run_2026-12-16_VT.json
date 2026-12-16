@@ -558,6 +558,346 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.wnesu.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "5005050",
+   "name": "Lake Region Union High School District #24",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lruhs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5005160",
+   "name": "Lincoln Town School District",
+   "status": "found",
+   "pages": [
+    "https://lincolnsd.org/",
+    "https://lincolnsd.org/student-support-services",
+    "https://lincolnsd.org/district-office",
+    "https://lincolnsd.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Elizabeth Maher",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://lincolnsd.org/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Carolyn Brown",
+     "title": "Universal Prek Coordinator/K Transition",
+     "where": "district",
+     "source": "https://lincolnsd.org/district-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Anna Howell",
+     "title": "Lincoln Mentors Coordinator",
+     "where": "district",
+     "source": "https://lincolnsd.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5007650",
+   "name": "Saint Johnsbury School District",
+   "status": "found",
+   "pages": [
+    "https://www.stjsd.org/en-US"
+   ],
+   "people": [
+    {
+     "name": "Heather Mulligan",
+     "title": "Outdoor Education Coordinator",
+     "where": "The St. Johnsbury School",
+     "source": "https://www.stjsd.org/en-US",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5008224",
+   "name": "Blue Mountain Union School District #21",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bmuschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bmuschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "5008225",
+   "name": "Twinfield Union School District #33",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.washnesu.org/twinfield/\", waiting until \"domcon"
+  },
+  {
+   "id": "5008242",
+   "name": "Waits River Union High District #36",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wrvschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wrvschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "5008243",
+   "name": "Hazen Union High School District #26",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hazen.ossu.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5008246",
+   "name": "Bellows Falls Union High School District #27",
+   "status": "thin_page",
+   "pages": [
+    "https://bfuhs.wnesu.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'bfuhs.wnesu.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "5009570",
+   "name": "North Country Union Junior High School District",
+   "status": "found",
+   "pages": [
+    "https://ncujhs.ncsuvt.org/",
+    "https://ncujhs.ncsuvt.org/34754_1"
+   ],
+   "people": [
+    {
+     "name": "Sheila Baraw",
+     "title": "HHB Coordinator",
+     "where": "North Country Union Junior High School",
+     "source": "https://ncujhs.ncsuvt.org/34754_1",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5099962",
+   "name": "Central Vermont Career Center",
+   "status": "found",
+   "pages": [
+    "https://www.cvtcc.org/",
+    "https://www.cvtcc.org/apps/staff",
+    "https://www.cvtcc.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Felicia Allard",
+     "title": "Assistant Director of Adult Education",
+     "where": "district",
+     "source": "https://www.cvtcc.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Abbey Allen",
+     "title": "School Counseling Coordinator",
+     "where": "district",
+     "source": "https://www.cvtcc.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Carrie Cook",
+     "title": "Student Support Coordinator/Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.cvtcc.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Olivia Couture",
+     "title": "Long Term Sub - School Counseling Coordinator",
+     "where": "district",
+     "source": "https://www.cvtcc.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jessica Van Deren",
+     "title": "Work Based Learning Coordinator",
+     "where": "district",
+     "source": "https://www.cvtcc.org/apps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5000007",
+   "name": "Barre Supervisory District",
+   "status": "thin_page",
+   "pages": [
+    "https://bsuvt.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'bsuvt.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website veri'"
+  },
+  {
+   "id": "5000028",
+   "name": "Department of Corrections",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.doc.state.vt.us/\", waiting until \"domcontentloa"
+  },
+  {
+   "id": "5000372",
+   "name": "University of Vermont",
+   "status": "none_listed",
+   "pages": [
+    "https://www.uvm.edu/",
+    "https://www.uvm.edu/uvmnews/social-media-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5000384",
+   "name": "Rivendell Interstate Supervisory District",
+   "status": "found",
+   "pages": [
+    "https://www.rivendellschool.org/",
+    "https://www.rivendellschool.org/",
+    "https://www.rivendellschool.org/specialeducation",
+    "https://www.rivendellschool.org/studentservices",
+    "https://www.rivendellschool.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Lisa Burbach DO",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.rivendellschool.org/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5000385",
+   "name": "Two Rivers Supervisory Union",
+   "status": "none_listed",
+   "pages": [
+    "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/trsu.org/trsu&followup=https://sites.google.com/trsu.org/trsu&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1110135794:1797455802037236"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5000394",
+   "name": "Essex-Westford Supervisory District",
+   "status": "found",
+   "pages": [
+    "https://www.ewsd.org/",
+    "https://www.ewsd.org/article/3648398",
+    "https://www.ewsd.org/page/special-education",
+    "https://www.ewsd.org/page/support-services",
+    "https://www.ewsd.org/page/effective-instruction"
+   ],
+   "people": [
+    {
+     "name": "Erin Maguire",
+     "title": "Executive Director for Secondary Ed",
+     "where": "district",
+     "source": "https://www.ewsd.org/page/support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Dylan McNamara",
+     "title": "Executive Director for Primary Ed",
+     "where": "district",
+     "source": "https://www.ewsd.org/page/support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Christine Sealey",
+     "title": "EWSD ELL/Multilingual Learner Program Coordinator",
+     "where": "district",
+     "source": "https://www.ewsd.org/page/effective-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5000404",
+   "name": "Central Vermont Supervisory Union",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cvsu.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cvsu.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "5000405",
+   "name": "Greater Rutland County Supervisory Union",
+   "status": "thin_page",
+   "pages": [
+    "http://wp.grcsu.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.125:1797457798.559"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'wp.grcsu.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable cooki'"
+  },
+  {
+   "id": "5000406",
+   "name": "Montpelier Roxbury Supervisory District",
+   "status": "found",
+   "pages": [
+    "https://www.mrpsvt.org/",
+    "https://www.mrpsvt.org/departments",
+    "https://www.mrpsvt.org/student-support-services",
+    "https://www.mrpsvt.org/directory",
+    "https://www.mrpsvt.org/district-staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Peggy-Sue Van Nostrand",
+     "title": "DIRECTOR OF STUDENT SUPPORT SERVICES",
+     "where": "district",
+     "source": "https://www.mrpsvt.org/student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5000407",
+   "name": "Kingdom East Supervisory District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kingdomeast.org/",
+    "https://www.kingdomeast.org/curriculum",
+    "https://www.kingdomeast.org/student-services",
+    "https://www.kingdomeast.org/student-services-educators-resources",
+    "https://www.kingdomeast.org/student-services-parent-resources"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

@@ -545,6 +545,467 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1602430",
+   "name": "NORTH GEM DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sd149.com/en-US",
+    "https://www.sd149.com/en-US/pages/6b65e229-1e29-497f-b37c-cd777c2405b2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1602550",
+   "name": "PARMA DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.parmaschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.parmaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1603360",
+   "name": "WENDELL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sd232.k12.id.us/",
+    "https://www.sd232.k12.id.us/",
+    "https://www.sd232.k12.id.us/contactus"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1603420",
+   "name": "WEST SIDE JOINT DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.westside202.com/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human I am human I am human I am human I am human I am human I am\""
+  },
+  {
+   "id": "1600004",
+   "name": "IDAHO VIRTUAL ACADEMY INC.",
+   "status": "found",
+   "pages": [
+    "https://idva.k12.com/",
+    "https://idva.k12.com/academics/special-education-services/",
+    "https://idva.k12.com/academics/special-programs/",
+    "https://idva.k12.com/about-our-school/staff-directory/",
+    "https://idva.k12.com/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Amanda Judd",
+     "title": "Academic Administrator-Special Programs",
+     "where": "district",
+     "source": "https://idva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Alisha Delamarian",
+     "title": "English Learner Coordinator/Special Programs Asst Academic Administrator",
+     "where": "district",
+     "source": "https://idva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Lecertua",
+     "title": "Counseling Administrator/Elementary Counselor",
+     "where": "district",
+     "source": "https://idva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jessica Lecertua",
+     "title": "Section 504 Coordinator",
+     "where": "district",
+     "source": "https://idva.k12.com/academics/special-programs/",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Wells",
+     "title": "College & Career/CTE Administrator",
+     "where": "district",
+     "source": "https://idva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenny Whelan",
+     "title": "Director of Academics",
+     "where": "district",
+     "source": "https://idva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Corrie Munson",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://idva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenny Baranco",
+     "title": "Special Education Compliance Coordinator",
+     "where": "district",
+     "source": "https://idva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Smith",
+     "title": "Testing Coordinator",
+     "where": "district",
+     "source": "https://idva.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1600009",
+   "name": "TROY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.troysd287.org/",
+    "https://www.troysd287.org/specialservices",
+    "https://www.troysd287.org/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Klaire Vogt",
+     "title": "Special Education Director/504 Coordinator",
+     "where": "district",
+     "source": "https://www.troysd287.org/specialservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Nelson",
+     "title": "K-12 Counselor/504 Coordinator",
+     "where": "district",
+     "source": "https://www.troysd287.org/specialservices",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Klaire Vogt",
+     "title": "Federal Programs Coordinator",
+     "where": "district",
+     "source": "https://www.troysd287.org/staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mrs. Cannon",
+     "title": "Administrative Assistant/AP Clerk/Purchasing/Testing Coordinator/Food Service Cashier",
+     "where": "district",
+     "source": "https://www.troysd287.org/staffdirectory",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Mr. Stoner",
+     "title": "Bus. Ed Teacher/BPA Advisor/Drivers Ed/Athletic Director",
+     "where": "Troy Jr/Sr High School",
+     "source": "https://www.troysd287.org/staffdirectory",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1600010",
+   "name": "WHITEPINE JOINT SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.sd288.org/",
+    "https://www.sd288.org/besstaffdirectory",
+    "https://www.sd288.org/contact",
+    "https://www.sd288.org/dearymshsdirectory",
+    "https://www.sd288.org/desstaffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Julia Proctor",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.sd288.org/besstaffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiffany Delphous",
+     "title": "RTI Coordinator",
+     "where": "Deary MS/SR High School",
+     "source": "https://www.sd288.org/dearymshsdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jalen Kirk",
+     "title": "Middle School Teacher/Athletic Director",
+     "where": "Deary MS/SR High School",
+     "source": "https://www.sd288.org/dearymshsdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashleigh Brown",
+     "title": "Librarian/ IDLA Site Coordinator",
+     "where": "district",
+     "source": "https://www.sd288.org/desstaffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1600011",
+   "name": "INSPIRE ACADEMICS INC.",
+   "status": "none_listed",
+   "pages": [
+    "https://www.connectionsacademy.com/?utm_campaign=CA_vanity&utm_medium=direct&utm_source=conectionsacademy.com&utm_content=home&c3ch=direct&c3nid=conectionsacademy.com",
+    "https://www.connectionsacademy.com/?utm_campaign=CA_vanity&utm_medium=direct&utm_source=conectionsacademy.com&utm_content=home&c3ch=direct&c3nid=conectionsacademy.com",
+    "https://www.connectionsacademy.com/program/curriculum/",
+    "https://www.connectionsacademy.com/program/curriculum/online-elementary-school/",
+    "https://www.connectionsacademy.com/program/curriculum/online-high-school/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600014",
+   "name": "THE ACADEMY INC.",
+   "status": "found",
+   "pages": [
+    "https://www.academycharter.net/",
+    "https://www.academycharter.net/page/administration",
+    "https://www.academycharter.net/page/alpine-leadership-day",
+    "https://www.academycharter.net/page/special-education-staff"
+   ],
+   "people": [
+    {
+     "name": "Mindy Steinlicht",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.academycharter.net/page/special-education-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1600138",
+   "name": "SALMON RIVER JOINT SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.jsd243.org/",
+    "https://www.jsd243.org/Departments",
+    "https://www.jsd243.org/curriculum",
+    "https://www.jsd243.org/contact-us",
+    "https://www.jsd243.org/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Mrs Sydney Allred",
+     "title": "IDLA Coordinator",
+     "where": "district",
+     "source": "https://www.jsd243.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr Brandon Ratcliff",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.jsd243.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr Jayce Allred",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.jsd243.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs Lisa Taylor",
+     "title": "Preschool Teacher & SPED Co-Director",
+     "where": "district",
+     "source": "https://www.jsd243.org/staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mrs Anissia Lunceford",
+     "title": "Secretary/ISEE Coordinator",
+     "where": "Riggins Elementary School",
+     "source": "https://www.jsd243.org/staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1600144",
+   "name": "ISUCCEED VIRTUAL HIGH SCHOOL INC.",
+   "status": "none_listed",
+   "pages": [
+    "https://isucceedvhs.net/",
+    "https://isucceedvhs.net/program-details/special-education/",
+    "https://isucceedvhs.net/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600148",
+   "name": "IDAHO VIRTUAL EDUCATION PARTNERS INC.",
+   "status": "none_listed",
+   "pages": [
+    "https://www.iconschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600150",
+   "name": "AVERY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://sd394.com/"
+   ],
+   "people": [
+    {
+     "name": "Megan Sindt",
+     "title": "Principal and Curriculum Director",
+     "where": "Calder School",
+     "source": "https://sd394.com/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1600174",
+   "name": "NORTH STAR CHARTER SCHOOL INC.",
+   "status": "found",
+   "pages": [
+    "https://www.northstarcharter.org/",
+    "https://www.northstarcharter.org/administration/",
+    "https://www.northstarcharter.org/character-and-leadership-north-stars-character/",
+    "https://www.northstarcharter.org/special-education/",
+    "https://www.northstarcharter.org/"
+   ],
+   "people": [
+    {
+     "name": "Nick Hagiperos",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.northstarcharter.org/administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1600180",
+   "name": "BASIN SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.basinschools.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600188",
+   "name": "TREASURE VALLEY CLASSICAL ACADEMY INC.",
+   "status": "found",
+   "pages": [
+    "https://www.tvcacademy.org/",
+    "https://www.tvcacademy.org/curriculum/",
+    "https://www.tvcacademy.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Burke",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.tvcacademy.org/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Bolin",
+     "title": "Literacy Coordinator",
+     "where": "district",
+     "source": "https://www.tvcacademy.org/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Baughman",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.tvcacademy.org/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1600540",
+   "name": "CAMAS COUNTY DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.camascountyschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600630",
+   "name": "CASCADE DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cascadeschools.org/",
+    "https://www.cascadeschools.org/page/technology-department",
+    "https://www.cascadeschools.org/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600750",
+   "name": "CLARK COUNTY DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.clarkcountyschools161.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.clarkcountyschools161.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed wh'"
+  },
+  {
+   "id": "1600810",
+   "name": "COTTONWOOD JOINT DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://sd242.org/",
+    "https://sd242.org/administrative-procedure-2019-2020-2/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

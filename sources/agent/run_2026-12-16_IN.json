@@ -760,6 +760,273 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.munster.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "1807560",
+   "name": "New Prairie United School Corp",
+   "status": "found",
+   "pages": [
+    "https://www.npusc.k12.in.us/",
+    "https://www.npusc.k12.in.us/",
+    "https://www.npusc.k12.in.us/administrative-staff/",
+    "https://www.npusc.k12.in.us/p-s-account-setup-instructions/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Jen Sass",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.npusc.k12.in.us/administrative-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1807900",
+   "name": "North Montgomery Com Sch Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nm.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nm.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "1808100",
+   "name": "North West Hendricks Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hendricks.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1808280",
+   "name": "Shenandoah School Corporation",
+   "status": "thin_page",
+   "pages": [
+    "https://www.shenandoah.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.shenandoah.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "1808340",
+   "name": "Oak Hill United School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ohusc.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1809480",
+   "name": "Richland-Bean Blossom C S C",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1809750",
+   "name": "Rush County Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://rcs.rushville.k12.in.us/\nCall log:\nnavigating to \"http://rcs.rushville.k"
+  },
+  {
+   "id": "1810440",
+   "name": "South Madison Com Sch Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.smadison.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.smadison.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "1810450",
+   "name": "South Montgomery Com Sch Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.southmont.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.southmont.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "1810860",
+   "name": "Southwest School Corporation",
+   "status": "none_listed",
+   "pages": [
+    "https://www.swest.k12.in.us/",
+    "https://www.swest.k12.in.us/page/administration",
+    "https://www.swest.k12.in.us/page/administration-contracts",
+    "https://www.swest.k12.in.us/page/canvas-instruction-video",
+    "https://www.swest.k12.in.us/page/chromebook-instruction-video"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1810870",
+   "name": "Southwest Dubois Co Sch Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.swdubois.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.swdubois.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "1811190",
+   "name": "Sunman-Dearborn Com Sch Corp",
+   "status": "found",
+   "pages": [
+    "https://www.sunmandearborn.k12.in.us/",
+    "https://www.sunmandearborn.k12.in.us/contact/administrative-office",
+    "https://www.sunmandearborn.k12.in.us/contact/administrative-office/1-dr-andrew-jackson"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Kelly Roth",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.sunmandearborn.k12.in.us/contact/administrative-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1811730",
+   "name": "Union School Corporation",
+   "status": "found",
+   "pages": [
+    "https://www.usc.k12.in.us/",
+    "https://www.usc.k12.in.us/",
+    "https://www.usc.k12.in.us/CentralOffice.aspx",
+    "https://www.usc.k12.in.us/TechnologyDepartment.aspx",
+    "https://www.usc.k12.in.us/Directory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Renee Sexton",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.usc.k12.in.us/CentralOffice.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1812240",
+   "name": "Wa-Nee Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wanee.org/",
+    "https://www.wanee.org/",
+    "https://www.wanee.org/Departments.aspx",
+    "https://www.wanee.org/curriculum.aspx",
+    "https://www.wanee.org/StaffDirectory.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1812880",
+   "name": "Frankton-Lapel Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "http://www.frankton-lapel.org/"
+   ],
+   "people": [],
+   "note": "title: 'frankton-lapel.org'; text: 'frankton-lapel.org Find information, resources and relevant links for frankton-lapel.org. This domain may be for sale. Terms of Service | Privacy Policy frankto'"
+  },
+  {
+   "id": "1813110",
+   "name": "Westview School Corporation",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westview.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800016",
+   "name": "Options Charter Schools",
+   "status": "found",
+   "pages": [
+    "https://optionsschools.org/",
+    "https://optionsschools.org/student-services/",
+    "https://optionsschools.org/reach-out/",
+    "https://optionsschools.org/team/"
+   ],
+   "people": [
+    {
+     "name": "Karen Oliver",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://optionsschools.org/student-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Olsen",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://optionsschools.org/student-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Gretchen Taylor",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://optionsschools.org/team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800118",
+   "name": "North Central Parke Comm Schl Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ncp.k12.in.us/",
+    "https://www.ncp.k12.in.us/forms/contact-us-form",
+    "https://www.ncp.k12.in.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800240",
+   "name": "South Dearborn Community Sch Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sdcsc.k12.in.us/",
+    "https://www.sdcsc.k12.in.us/page/special-education",
+    "https://www.sdcsc.k12.in.us/page/contact-us",
+    "https://www.sdcsc.k12.in.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800390",
+   "name": "Batesville Community School Corp",
+   "status": "thin_page",
+   "pages": [
+    "http://batesvilleinschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'batesvilleinschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
   }
  ]
 }

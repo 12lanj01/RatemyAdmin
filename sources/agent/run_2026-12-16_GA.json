@@ -854,6 +854,392 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1304320",
+   "name": "Rabun County",
+   "status": "thin_page",
+   "pages": [
+    "http://www.rabun.k12.ga.us/"
+   ],
+   "people": [],
+   "note": "title: 'Error 404 (Not Found)!!1'; text: '404. That\u2019s an error. The requested URL / was not found on this server. That\u2019s all we know.'"
+  },
+  {
+   "id": "1305340",
+   "name": "Vidalia City",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.vidalia-city.k12.ga.us/\nCall log:\nnavigating to \"http://www.v"
+  },
+  {
+   "id": "1305490",
+   "name": "Washington County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://wchs01.washington.high.washington.k12.ga.us/\nCall log:\nnavigating to \"ht"
+  },
+  {
+   "id": "1305790",
+   "name": "Wilkinson County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wilkinson.k12.ga.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1300750",
+   "name": "Calhoun County",
+   "status": "found",
+   "pages": [
+    "https://www.calhoun.k12.ga.us/",
+    "https://www.calhoun.k12.ga.us/apps/news/article/2261243?categoryId=20410",
+    "https://www.calhoun.k12.ga.us/apps/pages/index.jsp?uREC_ID=3765860&type=d",
+    "https://www.calhoun.k12.ga.us/apps/contact",
+    "https://www.calhoun.k12.ga.us/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Jacqlyn M. Moses",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.calhoun.k12.ga.us/apps/pages/index.jsp?uREC_ID=3765860&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "La Chandra Brundage",
+     "title": "Wraparound Services Coordinator",
+     "where": "district",
+     "source": "https://www.calhoun.k12.ga.us/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Stephanie Paige",
+     "title": "Special Ed. Director",
+     "where": "district",
+     "source": "https://www.calhoun.k12.ga.us/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Marcus Shaw",
+     "title": "Athletic director",
+     "where": "district",
+     "source": "https://www.calhoun.k12.ga.us/apps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1301050",
+   "name": "Chattahoochee County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.chattahoochee.k12.ga.us/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'Too Many Requests'"
+  },
+  {
+   "id": "1301140",
+   "name": "Chickamauga City",
+   "status": "found",
+   "pages": [
+    "https://www.chickamaugacityschools.org/",
+    "https://www.chickamaugacityschools.org/departments",
+    "https://www.chickamaugacityschools.org/special-education",
+    "https://www.chickamaugacityschools.org/student-services",
+    "https://www.chickamaugacityschools.org/96590_1"
+   ],
+   "people": [
+    {
+     "name": "Meghan Dent",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.chickamaugacityschools.org/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen Bradley",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.chickamaugacityschools.org/96590_1",
+     "confidence": "high"
+    },
+    {
+     "name": "Mindy Poindexter",
+     "title": "Title I Director, Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.chickamaugacityschools.org/96590_1",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Elliott",
+     "title": "504 Coordinator, Testing Coordinator, & ESOL Coord ...",
+     "where": "district",
+     "source": "https://www.chickamaugacityschools.org/96590_1",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacy Smith",
+     "title": "Student Information Coordinator",
+     "where": "district",
+     "source": "https://www.chickamaugacityschools.org/96590_1",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1301920",
+   "name": "Early County",
+   "status": "found",
+   "pages": [
+    "https://www.early.k12.ga.us/",
+    "https://www.early.k12.ga.us/campus-directory",
+    "https://www.early.k12.ga.us/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Angela Bell",
+     "title": "Director of MTSS",
+     "where": "district",
+     "source": "https://www.early.k12.ga.us/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Lorie Clenney",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.early.k12.ga.us/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1302640",
+   "name": "Hancock County",
+   "status": "found",
+   "pages": [
+    "https://www.hancock.k12.ga.us/",
+    "https://www.hancock.k12.ga.us/page/exceptional",
+    "https://www.hancock.k12.ga.us/page/student-support-services",
+    "https://www.hancock.k12.ga.us/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Dr. Demetria Haddock",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.hancock.k12.ga.us/page/exceptional",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1302910",
+   "name": "Irwin County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.irwin.k12.ga.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1303120",
+   "name": "Johnson County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.johnson.k12.ga.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.johnson.k12.ga.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1303330",
+   "name": "Lincoln County",
+   "status": "found",
+   "pages": [
+    "https://www.lincolncountyschools.org/",
+    "https://www.lincolncountyschools.org/page/curriculum-and-instruction",
+    "https://www.lincolncountyschools.org/page/special-services",
+    "https://www.lincolncountyschools.org/page/studentsupport",
+    "https://www.lincolncountyschools.org/page/application-instructions"
+   ],
+   "people": [
+    {
+     "name": "Dr. Cassidy Stine",
+     "title": "Director of Special Services and Assessment",
+     "where": "district",
+     "source": "https://www.lincolncountyschools.org/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Carla Matthews",
+     "title": "Special Services Coordinator",
+     "where": "district",
+     "source": "https://www.lincolncountyschools.org/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1303450",
+   "name": "Macon County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.macon.k12.ga.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1303660",
+   "name": "Miller County",
+   "status": "found",
+   "pages": [
+    "https://www.miller.k12.ga.us/",
+    "https://www.miller.k12.ga.us/page/curriculum-instruction",
+    "https://www.miller.k12.ga.us/page/special-education",
+    "https://www.miller.k12.ga.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Kristan Houston",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.miller.k12.ga.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "GAIL LOVERING",
+     "title": "CTAE Director",
+     "where": "district",
+     "source": "https://www.miller.k12.ga.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "LATONYA CRATIC",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.miller.k12.ga.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1303990",
+   "name": "Oglethorpe County",
+   "status": "found",
+   "pages": [
+    "https://www.oglethorpe.k12.ga.us/",
+    "https://www.oglethorpe.k12.ga.us/page/special-education",
+    "https://www.oglethorpe.k12.ga.us/o/ogs/page/alumni-directory",
+    "https://www.oglethorpe.k12.ga.us/o/ogs/page/contact-us",
+    "https://www.oglethorpe.k12.ga.us/page/alumni-directory"
+   ],
+   "people": [
+    {
+     "name": "Karyn Gunter",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.oglethorpe.k12.ga.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1304080",
+   "name": "Pelham City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pelham-city.k12.ga.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pelham-city.k12.ga.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "1304220",
+   "name": "Pulaski County",
+   "status": "found",
+   "pages": [
+    "https://www.pulaskicountyschools.org/",
+    "https://www.pulaskicountyschools.org/apps/news/article/2149684?categoryId=24399",
+    "https://www.pulaskicountyschools.org/apps/pages/index.jsp?uREC_ID=3817519&type=d",
+    "https://www.pulaskicountyschools.org/apps/pages/index.jsp?uREC_ID=4475888&type=d&pREC_ID=2754685",
+    "https://www.pulaskicountyschools.org/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Gini Thompson",
+     "title": "Director of Federal Programs",
+     "where": "district",
+     "source": "https://www.pulaskicountyschools.org/apps/pages/index.jsp?uREC_ID=3817519&type=d",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1304350",
+   "name": "Randolph County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.randolphcountyschools.org/\nCall log:\nnavigating to \"http://www.rando"
+  },
+  {
+   "id": "1304540",
+   "name": "Social Circle City",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://scboe.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "1304590",
+   "name": "Stewart County",
+   "status": "found",
+   "pages": [
+    "https://www.stewart.k12.ga.us/",
+    "https://www.stewart.k12.ga.us/documents/departments/sacs-reports/758746",
+    "https://www.stewart.k12.ga.us/documents/departments/strategic-plans%2F-waiver/758738",
+    "https://www.stewart.k12.ga.us/page/assessment-testing-information",
+    "https://www.stewart.k12.ga.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Ms. Aisha W. Evans, Ed.S.",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://www.stewart.k12.ga.us/page/assessment-testing-information",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Bailee Stovall-Smith",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.stewart.k12.ga.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

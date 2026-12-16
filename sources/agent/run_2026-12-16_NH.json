@@ -713,6 +713,375 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3304560",
+   "name": "Madison School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sau13.org/",
+    "https://www.sau13.org/departments/technology",
+    "https://www.sau13.org/departments/title-ix",
+    "https://www.sau13.org/departments/transportation"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3305460",
+   "name": "Nottingham School District",
+   "status": "found",
+   "pages": [
+    "https://www.nottingham.k12.nh.us/",
+    "https://www.nottingham.k12.nh.us/about/administration",
+    "https://www.nottingham.k12.nh.us/academics/curriculum/index",
+    "https://www.nottingham.k12.nh.us/academics/student-support-services/index",
+    "https://www.nottingham.k12.nh.us/about/contact"
+   ],
+   "people": [
+    {
+     "name": "Kathryn Duncan",
+     "title": "Chief Education Officer & Director of Student Services",
+     "where": "district",
+     "source": "https://www.nottingham.k12.nh.us/about/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Ellen Doherty",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.nottingham.k12.nh.us/about/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Sara Wotton",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.nottingham.k12.nh.us/about/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Sara Wotton",
+     "title": "Director, Title 1 Screening and Intervention for Dyslexia and Related Disorders",
+     "where": "district",
+     "source": "https://www.nottingham.k12.nh.us/academics/student-support-services/index",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3305670",
+   "name": "Piermont School District",
+   "status": "found",
+   "pages": [
+    "https://www.sau23.org/",
+    "https://www.sau23.org/offices/academics/curriculum",
+    "https://www.sau23.org/offices/academics/curriculum/competencies",
+    "https://www.sau23.org/offices/academics/curriculum/competency-based-education",
+    "https://www.sau23.org/offices/academics/curriculum/curriculum-advisory-committee"
+   ],
+   "people": [
+    {
+     "name": "Erik Erickson",
+     "title": "Director of Curriculum, Instruction & Assessment",
+     "where": "district",
+     "source": "https://www.sau23.org/offices/academics/curriculum/curriculum-advisory-committee",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3306330",
+   "name": "Stark School District",
+   "status": "found",
+   "pages": [
+    "https://www.sau58.org/",
+    "https://www.sau58.org/",
+    "https://www.sau58.org/page/child-find-special-education"
+   ],
+   "people": [
+    {
+     "name": "Michelle Mason",
+     "title": "Student Services Administrator",
+     "where": "district",
+     "source": "https://www.sau58.org/page/child-find-special-education",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3306420",
+   "name": "Strafford School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: Navigation to \"http://sites.google.com/strafford.k12.nh.us/straffordsau/strafford-school-district\" is interru"
+  },
+  {
+   "id": "3306450",
+   "name": "Stratford School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: Navigation to \"http://www.sau58.org/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\""
+  },
+  {
+   "id": "3306600",
+   "name": "Tamworth School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sau13.org/",
+    "https://www.sau13.org/departments/technology",
+    "https://www.sau13.org/departments/title-ix",
+    "https://www.sau13.org/departments/transportation"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3306870",
+   "name": "Warren School District",
+   "status": "found",
+   "pages": [
+    "https://www.sau23.org/",
+    "https://www.sau23.org/offices/academics/curriculum",
+    "https://www.sau23.org/offices/academics/curriculum/competencies",
+    "https://www.sau23.org/offices/academics/curriculum/competency-based-education",
+    "https://www.sau23.org/offices/academics/curriculum/curriculum-advisory-committee"
+   ],
+   "people": [
+    {
+     "name": "Erik Erickson",
+     "title": "Director of Curriculum, Instruction & Assessment",
+     "where": "district",
+     "source": "https://www.sau23.org/offices/academics/curriculum/curriculum-advisory-committee",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3306900",
+   "name": "Washington School District",
+   "status": "found",
+   "pages": [
+    "https://sau34.org/en-US",
+    "https://sau34.org/en-US/pages/35a1d88e-786a-4dcc-9829-d75eb8ff4e8a"
+   ],
+   "people": [
+    {
+     "name": "Stacey Vazquez",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://sau34.org/en-US/pages/35a1d88e-786a-4dcc-9829-d75eb8ff4e8a",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3307330",
+   "name": "Coe-Brown Northwood Academy School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.coebrownacademy.com/\nCall log:\nnavigating to \"http://www.coebrownaca"
+  },
+  {
+   "id": "3307360",
+   "name": "Pinkerton Academy School District",
+   "status": "thin_page",
+   "pages": [
+    "https://forsale.godaddy.com/forsale/www.pinkertonacademy.net?utm_source=TDFS_BINNS2&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns2_base&traffic_type=TDFS_BINNS2&traffic_id=binns2&"
+   ],
+   "people": [],
+   "note": "title: 'Access Denied'; text: 'Access Denied You don\\'t have permission to access \"http://forsale.godaddy.com/forsale/www.pinkertonacademy.net?\" on this server. Reference #18.4d0c3417.17974529'"
+  },
+  {
+   "id": "3399972",
+   "name": "Heartwood Public Charter School",
+   "status": "found",
+   "pages": [
+    "https://www.heartwoodeducation.org/",
+    "https://www.heartwoodeducation.org/curriculum",
+    "https://www.heartwoodeducation.org/contact-us",
+    "https://www.heartwoodeducation.org/our-team"
+   ],
+   "people": [
+    {
+     "name": "Sherri Gregory",
+     "title": "DIRECTOR OF STUDENT SUPPORT",
+     "where": "district",
+     "source": "https://www.heartwoodeducation.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelsey Wright",
+     "title": "DIRECTOR OF CURRICULUM & INSTRUCTION & GRADE 2 TEACHER",
+     "where": "district",
+     "source": "https://www.heartwoodeducation.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Julie Despres",
+     "title": "NATURE EDUCATOR / ENRICHMENT COORDINATOR",
+     "where": "district",
+     "source": "https://www.heartwoodeducation.org/our-team",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Genavieve Oliveira",
+     "title": "MIDDLE SCHOOL SCIENCE TEACHER & WELLNESS COORDINATOR",
+     "where": "district",
+     "source": "https://www.heartwoodeducation.org/our-team",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3399974",
+   "name": "Lionheart Classical Academy Chartered Public School",
+   "status": "found",
+   "pages": [
+    "https://lionheartclassical.org/",
+    "https://lionheartclassical.org/contact-us/",
+    "https://lionheartclassical.org/staff/directory/"
+   ],
+   "people": [
+    {
+     "name": "Sarah Bowley",
+     "title": "Asst. Director of Student Services",
+     "where": "district",
+     "source": "https://lionheartclassical.org/staff/directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Fiona Byrne",
+     "title": "Director of Student Services",
+     "where": "Lower School",
+     "source": "https://lionheartclassical.org/staff/directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3399975",
+   "name": "River View Chartered Public School",
+   "status": "none_listed",
+   "pages": [
+    "https://riverviewcps.org/",
+    "https://riverviewcps.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3399978",
+   "name": "Synergy Academy Chartered Public School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.synergynh.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3399979",
+   "name": "Granite Valley Preparatory Chartered Public School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.granitevalleyprep.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3399980",
+   "name": "Wellheart Chartered Public School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wellheartschool.org/",
+    "https://www.wellheartschool.org/families/student-support",
+    "https://www.wellheartschool.org/learning"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3399981",
+   "name": "North Star Academy Chartered Public School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nsnh.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3301350",
+   "name": "Albany School District",
+   "status": "found",
+   "pages": [
+    "https://sau9.org/",
+    "https://sau9.org/271524_2",
+    "https://sau9.org/curriculum",
+    "https://sau9.org/departments",
+    "https://sau9.org/student-services"
+   ],
+   "people": [
+    {
+     "name": "Pam Stimpson",
+     "title": "SAU#9 Student Services Director",
+     "where": "district",
+     "source": "https://sau9.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Neugebauer",
+     "title": "Out of District Coordinator/Court Liaison",
+     "where": "district",
+     "source": "https://sau9.org/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3301830",
+   "name": "Benton School District",
+   "status": "found",
+   "pages": [
+    "https://www.sau23.org/",
+    "https://www.sau23.org/offices/academics/curriculum",
+    "https://www.sau23.org/offices/academics/curriculum/competencies",
+    "https://www.sau23.org/offices/academics/curriculum/competency-based-education",
+    "https://www.sau23.org/offices/academics/curriculum/curriculum-advisory-committee"
+   ],
+   "people": [
+    {
+     "name": "Erik Erickson",
+     "title": "Director of Curriculum, Instruction & Assessment",
+     "where": "district",
+     "source": "https://www.sau23.org/offices/academics/curriculum/curriculum-advisory-committee",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

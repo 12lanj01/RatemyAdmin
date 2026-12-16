@@ -633,6 +633,374 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4500004",
+   "name": "Deaf & Blind School",
+   "status": "thin_page",
+   "pages": [
+    "https://www.scsdb.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.scsdb.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4500840",
+   "name": "Anderson 03",
+   "status": "none_listed",
+   "pages": [
+    "https://www.acsd3.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4503540",
+   "name": "Spartanburg 03",
+   "status": "none_listed",
+   "pages": [
+    "https://www.spartanburg3.org/",
+    "https://www.spartanburg3.org/o/scsd3/page/ssd3instructionalwebsite"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4502400",
+   "name": "Greenwood 52",
+   "status": "found",
+   "pages": [
+    "https://www.greenwood52.org/",
+    "https://www.greenwood52.org/apps/pages/index.jsp?uREC_ID=2725625&type=d&pREC_ID=2292214",
+    "https://www.greenwood52.org/apps/pages/index.jsp?uREC_ID=2725647&type=d&pREC_ID=2292222",
+    "https://www.greenwood52.org/apps/contact/",
+    "https://www.greenwood52.org/apps/pages/index.jsp?uREC_ID=2725631&type=d"
+   ],
+   "people": [
+    {
+     "name": "Kelly Fisher",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.greenwood52.org/apps/pages/index.jsp?uREC_ID=2725647&type=d&pREC_ID=2292222",
+     "confidence": "high"
+    },
+    {
+     "name": "Becky Corbin",
+     "title": "Director of Literacy and Elementary Education",
+     "where": "district",
+     "source": "https://www.greenwood52.org/apps/pages/index.jsp?uREC_ID=2725631&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4502520",
+   "name": "Jasper 01",
+   "status": "found",
+   "pages": [
+    "https://www.jcsd.net/",
+    "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=434859&type=d",
+    "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=435288&type=d",
+    "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=998889&type=d&pREC_ID=links",
+    "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=434763&type=d&pREC_ID=974958"
+   ],
+   "people": [
+    {
+     "name": "Dr. Latila Slay",
+     "title": "Director of Academic Interventions",
+     "where": "district",
+     "source": "https://www.jcsd.net/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shalonda Toomer",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=434859&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Melissa Lane",
+     "title": "Instructional Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=434859&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Senaca Baines",
+     "title": "Administrator of Student Services / Virtual Administrator",
+     "where": "district",
+     "source": "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=435288&type=d",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Corey Burgess",
+     "title": "Director of Secondary Programs",
+     "where": "district",
+     "source": "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=434763&type=d&pREC_ID=974958",
+     "confidence": "high"
+    },
+    {
+     "name": "Bryan Jefferson",
+     "title": "Director of Federal Programs and Elementary Education",
+     "where": "district",
+     "source": "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=434763&type=d&pREC_ID=974958",
+     "confidence": "high"
+    },
+    {
+     "name": "Latila King-Slay",
+     "title": "Coordinator of Academic Interventions",
+     "where": "district",
+     "source": "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=434763&type=d&pREC_ID=974958",
+     "confidence": "high"
+    },
+    {
+     "name": "Jacqueline Murdaugh",
+     "title": "Director Jasper County Alternative Program",
+     "where": "district",
+     "source": "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=434763&type=d&pREC_ID=974958",
+     "confidence": "high"
+    },
+    {
+     "name": "Paula Murphy",
+     "title": "Dual Enrollment Coordinator",
+     "where": "district",
+     "source": "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=434763&type=d&pREC_ID=974958",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Lane",
+     "title": "SPED Coordinator",
+     "where": "district",
+     "source": "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=434763&type=d&pREC_ID=974958",
+     "confidence": "high"
+    },
+    {
+     "name": "Dawn Thayer",
+     "title": "District ML, GT, and Title III Coordinator",
+     "where": "district",
+     "source": "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=434763&type=d&pREC_ID=974958",
+     "confidence": "high"
+    },
+    {
+     "name": "Shalonda Toomer",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=434763&type=d&pREC_ID=974958",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionne Young",
+     "title": "Executive Director of Academics",
+     "where": "district",
+     "source": "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=434763&type=d&pREC_ID=974958",
+     "confidence": "high"
+    },
+    {
+     "name": "Senaca Baines",
+     "title": "Administrator of Student Services / Virtual Administrator",
+     "where": "district",
+     "source": "https://www.jcsd.net/apps/pages/index.jsp?uREC_ID=434763&type=d&pREC_ID=974958",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4502760",
+   "name": "Lexington 03",
+   "status": "thin_page",
+   "pages": [
+    "http://www.lex3.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'Too Many Requests'"
+  },
+  {
+   "id": "4503460",
+   "name": "Saluda 01",
+   "status": "none_listed",
+   "pages": [
+    "https://www.saludaschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4503570",
+   "name": "Spartanburg 04",
+   "status": "thin_page",
+   "pages": [
+    "https://www.spartanburg4.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.spartanburg4.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "4500750",
+   "name": "Allendale 01",
+   "status": "none_listed",
+   "pages": [
+    "https://www.acs.k12.sc.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4501250",
+   "name": "Calhoun 01",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ccpsonline.net/",
+    "https://www.ccpsonline.net/",
+    "https://www.ccpsonline.net/officeofexceptionalchildren",
+    "https://www.ccpsonline.net/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4501950",
+   "name": "Dillon 03",
+   "status": "found",
+   "pages": [
+    "https://www.dillon3.k12.sc.us/",
+    "https://www.dillon3.k12.sc.us/staff"
+   ],
+   "people": [
+    {
+     "name": "KELLY SELLERS",
+     "title": "Director of Exceptional Children",
+     "where": "district",
+     "source": "https://www.dillon3.k12.sc.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4502250",
+   "name": "Florence 05",
+   "status": "found",
+   "pages": [
+    "https://www.fsd5.org/",
+    "https://www.fsd5.org/",
+    "https://www.fsd5.org/specialservices",
+    "https://www.fsd5.org/studentleadership",
+    "https://www.fsd5.org/studentservices"
+   ],
+   "people": [
+    {
+     "name": "Chrissy Shutter",
+     "title": "Special Services Coordinator/ School Psychologist",
+     "where": "district",
+     "source": "https://www.fsd5.org/specialservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Libby Ellison",
+     "title": "Accountability SIS Coordinator",
+     "where": "district",
+     "source": "https://www.fsd5.org/studentservices",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4502370",
+   "name": "Greenwood 51",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gwd51.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4502670",
+   "name": "Lee 01",
+   "status": "none_listed",
+   "pages": [
+    "https://www.leeschooldistrictsc.org/",
+    "https://www.leeschooldistrictsc.org/apps/pages/index.jsp?uREC_ID=1056402&type=d&pREC_ID=1352564",
+    "https://www.leeschooldistrictsc.org/apps/pages/index.jsp?uREC_ID=1354366&type=d&pREC_ID=1543429",
+    "https://www.leeschooldistrictsc.org/apps/pages/index.jsp?uREC_ID=1536798&type=d",
+    "https://www.leeschooldistrictsc.org/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4503000",
+   "name": "McCormick 01",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mccormick.k12.sc.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4502160",
+   "name": "Florence 02",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fsd2.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fsd2.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4503903",
+   "name": "SC Governor's School for Agriculture at John de la Howe Scho",
+   "status": "none_listed",
+   "pages": [
+    "https://www.delahowe.sc.gov/",
+    "https://www.delahowe.sc.gov/page/leadership"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4503904",
+   "name": "Governor's School for the Arts and Humanities",
+   "status": "thin_page",
+   "pages": [
+    "https://www.scgsah.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.scgsah.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "4503907",
+   "name": "Governor's School for Science and Mathematics",
+   "status": "none_listed",
+   "pages": [
+    "https://www.scgssm.org/",
+    "https://www.scgssm.org/faculty-staff?department=14"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4503420",
+   "name": "Dept of Juvenile Justice",
+   "status": "none_listed",
+   "pages": [
+    "https://djj.sc.gov/",
+    "https://djj.sc.gov/about/leadership",
+    "https://djj.sc.gov/families/sick-calls-youth-grievances/sc-department-childrens-advocacy"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

@@ -750,6 +750,422 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.mpsdnow.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "2803210",
+   "name": "North Panola",
+   "status": "found",
+   "pages": [
+    "https://www.northpanolaschools.org/",
+    "https://www.northpanolaschools.org/curriculum-instruction-and-assessme",
+    "https://www.northpanolaschools.org/departments",
+    "https://www.northpanolaschools.org/special-services",
+    "https://www.northpanolaschools.org/270094_3"
+   ],
+   "people": [
+    {
+     "name": "Coretta C. Miller",
+     "title": "Director of Academics & Student Support",
+     "where": "district",
+     "source": "https://www.northpanolaschools.org/curriculum-instruction-and-assessme",
+     "confidence": "high"
+    },
+    {
+     "name": "Timeka Thomas",
+     "title": "District Support Director of Academics and Student Support",
+     "where": "district",
+     "source": "https://www.northpanolaschools.org/curriculum-instruction-and-assessme",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Crystal Carter Harrington",
+     "title": "Section 504 Coordinator",
+     "where": "district",
+     "source": "https://www.northpanolaschools.org/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2803570",
+   "name": "Perry County School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pcsdms.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pcsdms.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2803780",
+   "name": "Quitman School District",
+   "status": "found",
+   "pages": [
+    "https://www.quitmanschools.org/",
+    "https://www.quitmanschools.org/departments/assessment-and-accountability/index",
+    "https://www.quitmanschools.org/departments/athletics/index",
+    "https://www.quitmanschools.org/departments/child-nutrition/index",
+    "https://www.quitmanschools.org/departments/curriculum/index"
+   ],
+   "people": [
+    {
+     "name": "Dr. Shevonda Truman",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.quitmanschools.org/departments/assessment-and-accountability/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Shevonda Truman",
+     "title": "District Test Coordinator",
+     "where": "district",
+     "source": "https://www.quitmanschools.org/departments/assessment-and-accountability/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Shevonda Truman",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.quitmanschools.org/departments/curriculum/index",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2804110",
+   "name": "South Tippah School District",
+   "status": "found",
+   "pages": [
+    "https://southtippahschools.com/",
+    "https://southtippahschools.com/stsd-9-pillars-of-leadership-excellence-training/"
+   ],
+   "people": [
+    {
+     "name": "Shanna Ligon",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://southtippahschools.com/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2804230",
+   "name": "Tate County School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.tatecountyschools.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'Too Many Requests'"
+  },
+  {
+   "id": "2804440",
+   "name": "Walthall County School District",
+   "status": "found",
+   "pages": [
+    "https://www.wcsd.k12.ms.us/",
+    "https://www.wcsd.k12.ms.us/general-4",
+    "https://www.wcsd.k12.ms.us/special-services",
+    "https://www.wcsd.k12.ms.us/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Katie Zehentner",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.wcsd.k12.ms.us/special-services",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Katie Zehentner",
+     "title": "Special Education Supervisor ADA/504",
+     "where": "district",
+     "source": "https://www.wcsd.k12.ms.us/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Stinson",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.wcsd.k12.ms.us/contact-us",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Dawn Seal",
+     "title": "Instructional Supervisor & District Test Coordinator",
+     "where": "district",
+     "source": "https://www.wcsd.k12.ms.us/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800185",
+   "name": "West Bolivar Consolidated School District",
+   "status": "found",
+   "pages": [
+    "https://www.wbcsdk12.org/",
+    "https://www.wbcsdk12.org/administration",
+    "https://www.wbcsdk12.org/childnutrition",
+    "https://www.wbcsdk12.org/curriculumandinstruction",
+    "https://www.wbcsdk12.org/exceptionaleducation"
+   ],
+   "people": [
+    {
+     "name": "Paulette Howze",
+     "title": "Director of Exceptional Ed. Department",
+     "where": "district",
+     "source": "https://www.wbcsdk12.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Precious Person-Redmond",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.wbcsdk12.org/curriculumandinstruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Paulette Howze",
+     "title": "Director of Exceptional Ed. Department",
+     "where": "district",
+     "source": "https://www.wbcsdk12.org/exceptionaleducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800450",
+   "name": "Amory School District",
+   "status": "found",
+   "pages": [
+    "https://www.amoryschools.com/",
+    "https://www.amoryschools.com/article/3646127"
+   ],
+   "people": [
+    {
+     "name": "Nick Hathcock",
+     "title": "Director of Special Populations",
+     "where": "district",
+     "source": "https://www.amoryschools.com/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800510",
+   "name": "Attala County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.attala.k12.ms.us/",
+    "https://www.attala.k12.ms.us/apps/pages/index.jsp?uREC_ID=4428413&type=d&pREC_ID=2665863",
+    "https://www.attala.k12.ms.us/apps/pages/index.jsp?uREC_ID=4428416&type=d&pREC_ID=2665878",
+    "https://www.attala.k12.ms.us/apps/pages/index.jsp?uREC_ID=4428419&type=d&pREC_ID=2665886",
+    "https://www.attala.k12.ms.us/apps/pages/index.jsp?uREC_ID=4428302&type=d&pREC_ID=2665659"
+   ],
+   "people": [
+    {
+     "name": "Joshua Bingham",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.attala.k12.ms.us/apps/pages/index.jsp?uREC_ID=4428419&type=d&pREC_ID=2665886",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800990",
+   "name": "Choctaw County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.choctawsd.ms/"
+   ],
+   "people": [
+    {
+     "name": "Alicia Garner",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.choctawsd.ms/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2801110",
+   "name": "Coahoma County School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.coahoma.k12.ms.us/"
+   ],
+   "people": [],
+   "note": "title: 'Fastly error: unknown domain: www.coahoma.k12.ms.us'; text: 'Fastly error: unknown domain: www.coahoma.k12.ms.us. Details: cache-pao-kpao1770058-PAO (151.101.200.80)'"
+  },
+  {
+   "id": "2801680",
+   "name": "Grenada School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.grenadak12.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.grenadak12.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "2801950",
+   "name": "Holly Springs School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hssdk12.org/",
+    "https://www.hssdk12.org/",
+    "https://www.hssdk12.org/curriculumandinstruction",
+    "https://www.hssdk12.org/specialservices"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2802220",
+   "name": "Jefferson County School District",
+   "status": "found",
+   "pages": [
+    "https://www.jcpsd.net/",
+    "https://www.jcpsd.net/",
+    "https://www.jcpsd.net/instructionalresourcesforstudentsandparents",
+    "https://www.jcpsd.net/officeofcurriculumandinstruction",
+    "https://www.jcpsd.net/specialservices"
+   ],
+   "people": [
+    {
+     "name": "Dr. Cartrell Hammitte",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.jcpsd.net/specialservices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2802250",
+   "name": "Jeff Davis County School District",
+   "status": "found",
+   "pages": [
+    "https://www.jdcsd.com/",
+    "https://www.jdcsd.com/staff"
+   ],
+   "people": [
+    {
+     "name": "DEVONSHAE HARRIEN",
+     "title": "Early Childhood and Literacy Director",
+     "where": "district",
+     "source": "https://www.jdcsd.com/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2802370",
+   "name": "Lafayette County",
+   "status": "found",
+   "pages": [
+    "https://www.gocommodores.org/",
+    "https://www.gocommodores.org/page/curriculum-instruction",
+    "https://www.gocommodores.org/page/finance-department",
+    "https://www.gocommodores.org/page/special-services",
+    "https://www.gocommodores.org/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Leslie Covington",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.gocommodores.org/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Christi Hill",
+     "title": "Child Find Coordinator",
+     "where": "district",
+     "source": "https://www.gocommodores.org/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "April Rowland",
+     "title": "Assistant Special Services Director",
+     "where": "district",
+     "source": "https://www.gocommodores.org/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2802670",
+   "name": "Long Beach School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lbsdk12.com/en-US"
+   ],
+   "people": [],
+   "note": "title: 'Home - Long Beach School District'; text: 'Language Skip to Navigation Login A System of Excellence... View Homepage Main Menu CalendarsDistrict InformationDepartmentsSchoolsAthleticsSuperintendentBids E'"
+  },
+  {
+   "id": "2802940",
+   "name": "Monroe County School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mcsd.us/",
+    "https://www.mcsd.us/about-mcsd/special-education-programs",
+    "https://www.mcsd.us/home/school-administation",
+    "https://www.mcsd.us/contact_find_us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2803120",
+   "name": "NEW ALBANY PUBLIC SCHOOLS",
+   "status": "thin_page",
+   "pages": [
+    "https://newalbanyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'newalbanyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "2803240",
+   "name": "North Pike Schools",
+   "status": "found",
+   "pages": [
+    "https://npsd.k12.ms.us/en-US"
+   ],
+   "people": [
+    {
+     "name": "Ms. Paige Pigott",
+     "title": "Director of Special Services/504 Coordinator",
+     "where": "district",
+     "source": "https://npsd.k12.ms.us/en-US",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

@@ -767,6 +767,301 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2306510",
+   "name": "Hermon Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hsd.hermon.net/",
+    "https://www.hsd.hermon.net/",
+    "https://www.hsd.hermon.net/article/3234560",
+    "https://www.hsd.hermon.net/o/hsd/page/curriculum",
+    "https://www.hsd.hermon.net/page/early-childhood-special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314610",
+   "name": "RSU 53/MSAD 53",
+   "status": "found",
+   "pages": [
+    "https://www.msad53.org/",
+    "https://www.msad53.org/academics/curriculum-instruction",
+    "https://www.msad53.org/academics/special-education",
+    "https://www.msad53.org/departments/athletics",
+    "https://www.msad53.org/departments/buildings-grounds"
+   ],
+   "people": [
+    {
+     "name": "Tracy Hallee",
+     "title": "Director of Curriculum, Gifted/Talented and ESEA Coordinator",
+     "where": "district",
+     "source": "https://www.msad53.org/academics/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Devyn Shorey",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.msad53.org/academics/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2300009",
+   "name": "Long Island Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://sites.google.com/longislandschool.net/long-island-school-maine/newsletter"
+   ],
+   "people": [],
+   "note": "title: 'Long Island School, Casco Bay'; text: 'Skip to main content Skip to navigation Long Island School, Casco Bay HomeScheduleMeet the staffMessage from superintendentSchool HappeningsMore 404 The page yo'"
+  },
+  {
+   "id": "2300049",
+   "name": "ME Sch of Science & Mathematics",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mssm.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mssm.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "2304110",
+   "name": "Caswell Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "http://www.caswellme.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'Too Many Requests'"
+  },
+  {
+   "id": "2305300",
+   "name": "Brunswick-Region 10",
+   "status": "thin_page",
+   "pages": [
+    "https://www.r10tech.org/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human\""
+  },
+  {
+   "id": "2306000",
+   "name": "Glenburn Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.glenburnschool.us/",
+    "https://www.glenburnschool.us/page/curriculum",
+    "https://www.glenburnschool.us/page/special-services",
+    "https://www.glenburnschool.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Kimberly Bennett, M.Ed., C.A.S.",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.glenburnschool.us/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2307180",
+   "name": "Rockland-Region 8",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://midcoast.mainecte.org/\nCall log:\nnavigating to \"http://midcoast.mainecte"
+  },
+  {
+   "id": "2308340",
+   "name": "Monhegan Plt School Dept",
+   "status": "none_listed",
+   "pages": [
+    "https://www.monheganschool.org/",
+    "https://www.monheganschool.org/contact-us.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2309100",
+   "name": "Lincoln-Region 3",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://region3.mainecte.org/\nCall log:\nnavigating to \"http://region3.mainecte.o"
+  },
+  {
+   "id": "2309110",
+   "name": "Rumford-Region 9",
+   "status": "none_listed",
+   "pages": [
+    "https://www.region9school.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2310620",
+   "name": "RSU 82/MSAD 12",
+   "status": "found",
+   "pages": [
+    "https://www.sad12.org/",
+    "https://www.sad12.org/districtoffice",
+    "https://www.sad12.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Chelsea Hall",
+     "title": "School Guidance Director",
+     "where": "district",
+     "source": "https://www.sad12.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Evan Worster",
+     "title": "High School Science / Athletic Director",
+     "where": "High School",
+     "source": "https://www.sad12.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2311820",
+   "name": "RSU 07/MSAD 07",
+   "status": "none_listed",
+   "pages": [
+    "https://www.northhavencommunityschool.org/",
+    "https://www.northhavencommunityschool.org/article/3215728"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2312260",
+   "name": "Houlton-Region 2",
+   "status": "found",
+   "pages": [
+    "https://regiontwo.mainecte.org/",
+    "https://regiontwo.mainecte.org/programs/outdoor-leadership",
+    "https://regiontwo.mainecte.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Alison Britton",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://regiontwo.mainecte.org/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Fox",
+     "title": "CNA / Co-Op Coordinator",
+     "where": "district",
+     "source": "https://regiontwo.mainecte.org/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2312370",
+   "name": "Bangor-Region 4",
+   "status": "none_listed",
+   "pages": [
+    "https://www.utc4me.org/",
+    "https://www.utc4me.org/page/business-leadership-insurance"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2313210",
+   "name": "Waldo-Region 7",
+   "status": "none_listed",
+   "pages": [
+    "https://www.waldotech.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2313530",
+   "name": "West Bath Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://westbathschool.org/",
+    "https://westbathschool.org/board-of-directors/wbsau-policies/section-c-general-school-administration/",
+    "https://westbathschool.org/board-of-directors/wbsau-policies/section-i-instruction/",
+    "https://westbathschool.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314831",
+   "name": "Acadia Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.acadiaacademy.org/",
+    "https://www.acadiaacademy.org/about-acadia/curriculum",
+    "https://www.acadiaacademy.org/about-acadia/u-s-department-of-education-office-of-inspector-general"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2304500",
+   "name": "Coplin Plt Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.coplinplantation.maine.gov/",
+    "https://www.coplinplantation.maine.gov/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2308700",
+   "name": "New Sweden Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.schoolunion122.net/",
+    "https://www.schoolunion122.net/administrator-documents",
+    "https://www.schoolunion122.net/central-office",
+    "https://www.schoolunion122.net/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Karla Michaud",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.schoolunion122.net/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Karla Michaud",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.schoolunion122.net/central-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

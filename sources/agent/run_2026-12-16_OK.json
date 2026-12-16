@@ -657,6 +657,285 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "4002460",
+   "name": "ADAIR",
+   "status": "none_listed",
+   "pages": [
+    "https://www.adair.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4002550",
+   "name": "AGRA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.agra.k12.ok.us/",
+    "https://www.agra.k12.ok.us/article/3643695"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4002910",
+   "name": "AMBER-POCASSET",
+   "status": "none_listed",
+   "pages": [
+    "https://www.amposchools.org/",
+    "https://www.amposchools.org/o/ampo-schools/page/contact-us-here"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4003060",
+   "name": "ANTLERS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.antlers.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4003210",
+   "name": "ARKOMA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.arkoma.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4003570",
+   "name": "BARNSDALL",
+   "status": "thin_page",
+   "pages": [
+    "http://www.barnsdallschools.org/"
+   ],
+   "people": [],
+   "note": "title: '404 Not Found'; text: '404 Not Found openresty/1.27.1.2'"
+  },
+  {
+   "id": "4003810",
+   "name": "BEGGS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.beggs.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4004020",
+   "name": "BERRYHILL",
+   "status": "found",
+   "pages": [
+    "https://www.berryhillschools.org/",
+    "https://www.berryhillschools.org/district/administration-office-staff",
+    "https://www.berryhillschools.org/district/special-services",
+    "https://www.berryhillschools.org/district/student-achievement-and-curriculum-information",
+    "https://www.berryhillschools.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Courtney Jones",
+     "title": "Director of Federal Programs & Curriculum",
+     "where": "district",
+     "source": "https://www.berryhillschools.org/district/administration-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeri McElwee",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.berryhillschools.org/district/administration-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Keith Chronister",
+     "title": "Director of Athletics/Activities",
+     "where": "district",
+     "source": "https://www.berryhillschools.org/district/administration-office-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4004230",
+   "name": "BETHEL",
+   "status": "thin_page",
+   "pages": [
+    "https://bethel.k12.ok.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'bethel.k12.ok.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "4004630",
+   "name": "BLACKWELL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.blackwell.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4004830",
+   "name": "BLUEJACKET",
+   "status": "found",
+   "pages": [
+    "https://www.bluejacket.k12.ok.us/",
+    "https://www.bluejacket.k12.ok.us/administration"
+   ],
+   "people": [
+    {
+     "name": "Chad Ross",
+     "title": "High School Principal and Athletic Director",
+     "where": "High School",
+     "source": "https://www.bluejacket.k12.ok.us/administration",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4005010",
+   "name": "BOONE-APACHE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.apacheps.org/",
+    "https://www.apacheps.org/administrator-directory",
+    "https://www.apacheps.org/elementary-directory",
+    "https://www.apacheps.org/high-school-directory",
+    "https://www.apacheps.org/middle-school-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4005040",
+   "name": "BOSWELL",
+   "status": "found",
+   "pages": [
+    "https://www.boswellschools.org/",
+    "https://www.boswellschools.org/administration",
+    "https://www.boswellschools.org/administrators",
+    "https://www.boswellschools.org/departments",
+    "https://www.boswellschools.org/special-education"
+   ],
+   "people": [
+    {
+     "name": "Susannah Hansmann",
+     "title": "Special Education Child Find Elementary",
+     "where": "district",
+     "source": "https://www.boswellschools.org/special-education",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Ashley Smallwood",
+     "title": "Special Education Child Find Secondary",
+     "where": "district",
+     "source": "https://www.boswellschools.org/special-education",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4005820",
+   "name": "BUFFALO VALLEY",
+   "status": "none_listed",
+   "pages": [
+    "http://www.bvpsd.org/",
+    "http://www.bvpsd.org/",
+    "http://www.bvpsd.org/index.php"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4006120",
+   "name": "CACHE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cacheps.org/",
+    "https://www.cacheps.org/118486_3",
+    "https://www.cacheps.org/118851_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4006630",
+   "name": "CARNEGIE",
+   "status": "found",
+   "pages": [
+    "https://www.carnegieschools.com/",
+    "https://www.carnegieschools.com/26804"
+   ],
+   "people": [
+    {
+     "name": "Connie Leitner",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.carnegieschools.com/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4006810",
+   "name": "CASHION",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cashionps.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4006870",
+   "name": "CATOOSA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.catoosaps.net/",
+    "https://www.catoosaps.net/o/cps/page/enrollment-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4007170",
+   "name": "CENTRAL HIGH",
+   "status": "thin_page",
+   "pages": [
+    "https://www.central.k12.ok.us/index.htm"
+   ],
+   "people": [],
+   "note": "title: '404 Page Not Found'; text: \"404 UH OH... Looks like there's nothing here. Return to Homepage\""
+  },
+  {
+   "id": "4007380",
+   "name": "CHELSEA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.chelseadragons.net/",
+    "https://www.chelseadragons.net/article/2735389"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

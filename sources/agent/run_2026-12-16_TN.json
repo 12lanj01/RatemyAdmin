@@ -1424,6 +1424,556 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.wayne-lea.wayne.k12.tn.us/\nCall log:\nnavigating to \"http://www.wayne"
+  },
+  {
+   "id": "4700240",
+   "name": "Benton County Schools",
+   "status": "thin_page",
+   "pages": [
+    "http://www.bcos.org/"
+   ],
+   "people": [],
+   "note": "title: 'BCOS.ORG \u2013 Welcome to Benton County Schools'; text: 'Skip to content BCOS.ORG Welcome to Benton County Schools Home Benton County Schools Alternate Site Search\u2026 Recent Comments Facebook Twitter YouTube BCOS.ORG Pr'"
+  },
+  {
+   "id": "4701260",
+   "name": "Franklin Special School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fssd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fssd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4701410",
+   "name": "Giles County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gcboe.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gcboe.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4701500",
+   "name": "Greeneville City Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www4.gcschools.net/",
+    "https://www4.gcschools.net/events?id=57197836"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4702160",
+   "name": "Johnson County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jocoed.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jocoed.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "4702490",
+   "name": "Lincoln County Schools",
+   "status": "thin_page",
+   "pages": [
+    "http://www.lcdoe.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'Too Many Requests'"
+  },
+  {
+   "id": "4702550",
+   "name": "Macon County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.maconcountyschools.com/",
+    "https://www.maconcountyschools.com/page/curriculum-and-instruction",
+    "https://www.maconcountyschools.com/page/special-education-programs"
+   ],
+   "people": [
+    {
+     "name": "Amanda Groesbeck",
+     "title": "Supervisor of Instruction K-5",
+     "where": "district",
+     "source": "https://www.maconcountyschools.com/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Vicki Pagan",
+     "title": "Supervisor of Instruction 6-12",
+     "where": "district",
+     "source": "https://www.maconcountyschools.com/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Cathy Stafford",
+     "title": "SPECIAL EDUCATION SUPERVISOR",
+     "where": "district",
+     "source": "https://www.maconcountyschools.com/page/special-education-programs",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4702700",
+   "name": "Maryville City Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.maryville-schools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.maryville-schools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "4703090",
+   "name": "Morgan County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.mcsed.net/",
+    "https://www.mcsed.net/apps/pages/index.jsp?uREC_ID=4321307&type=d",
+    "https://www.mcsed.net/apps/pages/index.jsp?uREC_ID=4321382&type=d",
+    "https://www.mcsed.net/apps/pages/index.jsp?uREC_ID=4321404&type=d",
+    "https://www.mcsed.net/apps/pages/index.jsp?uREC_ID=4392913&type=d&pREC_ID=2610253"
+   ],
+   "people": [
+    {
+     "name": "Matt Murphy",
+     "title": "Student Services Supervisor",
+     "where": "district",
+     "source": "https://www.mcsed.net/apps/pages/index.jsp?uREC_ID=4321382&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Leah Wilson",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.mcsed.net/apps/pages/index.jsp?uREC_ID=4321404&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Guinn",
+     "title": "Special Populations Supervisor",
+     "where": "district",
+     "source": "https://www.mcsed.net/apps/pages/index.jsp?uREC_ID=4321404&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4703240",
+   "name": "Oak Ridge Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ortn.edu/",
+    "https://www.ortn.edu/",
+    "https://www.ortn.edu/central-office/administration/",
+    "https://www.ortn.edu/central-office/administration/administrative-council-2/",
+    "https://www.ortn.edu/central-office/administration/administrative-procedures/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Kelly Williams",
+     "title": "Executive Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.ortn.edu/central-office/administration/administrative-council-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. John Stults",
+     "title": "Executive Director of Student Services",
+     "where": "district",
+     "source": "https://www.ortn.edu/central-office/administration/administrative-council-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Amanda Tinker",
+     "title": "Director of Student Supports",
+     "where": "district",
+     "source": "https://www.ortn.edu/central-office/administration/administrative-council-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Holly Cross",
+     "title": "Director of College, Career, Technical Education",
+     "where": "district",
+     "source": "https://www.ortn.edu/central-office/administration/administrative-council-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Catherine (Amy) Perry",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.ortn.edu/central-office/administration/administrative-council-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Callie Robinson",
+     "title": "Student Success Coordinator",
+     "where": "district",
+     "source": "https://www.ortn.edu/central-office/administration/administrative-council-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jami Garner",
+     "title": "K-8 Math Coordinator",
+     "where": "district",
+     "source": "https://www.ortn.edu/central-office/administration/administrative-council-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Lauren Blair",
+     "title": "PLC Coordinator",
+     "where": "district",
+     "source": "https://www.ortn.edu/central-office/administration/administrative-council-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Melanie Kosko",
+     "title": "Literacy Coordinator",
+     "where": "district",
+     "source": "https://www.ortn.edu/central-office/administration/administrative-council-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Tony Jolly",
+     "title": "Data and Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.ortn.edu/central-office/administration/administrative-council-2/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4704200",
+   "name": "Tullahoma City Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tullahomacityschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tullahomacityschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "4704500",
+   "name": "White County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.whitecoschools.net/",
+    "https://www.whitecoschools.net/departments",
+    "https://www.whitecoschools.net/special-education",
+    "https://www.whitecoschools.net/student-services"
+   ],
+   "people": [
+    {
+     "name": "Dr. Stephanie Davis",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.whitecoschools.net/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4700151",
+   "name": "Germantown Municipal Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gmsdk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gmsdk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "4700990",
+   "name": "DeKalb County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.dekalbschools.net/",
+    "https://www.dekalbschools.net/",
+    "https://www.dekalbschools.net/curriculum",
+    "https://www.dekalbschools.net/specialeducation"
+   ],
+   "people": [
+    {
+     "name": "Michelle Burklow",
+     "title": "Curriculum Supervisor/Primary",
+     "where": "district",
+     "source": "https://www.dekalbschools.net/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Randy Jennings",
+     "title": "Curriculum Supervisor/Secondary",
+     "where": "district",
+     "source": "https://www.dekalbschools.net/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Natasha Vaughn",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.dekalbschools.net/specialeducation",
+     "confidence": "high"
+    },
+    {
+     "name": "Frederick Sanders",
+     "title": "Consulting teacher and District 504 Coordinator",
+     "where": "district",
+     "source": "https://www.dekalbschools.net/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4701050",
+   "name": "Dyer County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dyercs.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4701170",
+   "name": "Fayette County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.fcsk12.net/",
+    "https://www.fcsk12.net/apps/pages/index.jsp?uREC_ID=1425277&type=d",
+    "https://www.fcsk12.net/apps/staff/",
+    "https://www.fcsk12.net/apps/pages/index.jsp?uREC_ID=2641592&type=d&pREC_ID=2272950",
+    "https://www.fcsk12.net/apps/pages/index.jsp?uREC_ID=4413955&type=d&pREC_ID=2646383"
+   ],
+   "people": [
+    {
+     "name": "Suzanne Maher",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.fcsk12.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michele Stuber",
+     "title": "Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.fcsk12.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Phyllis Taylor",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.fcsk12.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jackie Shields",
+     "title": "Director of Coordinated School Health",
+     "where": "district",
+     "source": "https://www.fcsk12.net/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4701680",
+   "name": "Hardin County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://0oo0.si/"
+   ],
+   "people": [],
+   "note": "title: ''; text: '{\"detail\":\"Not Found\"}'"
+  },
+  {
+   "id": "4702310",
+   "name": "Lauderdale County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.lced.net/",
+    "https://www.lced.net/o/lauderdaleschools/browse/25738",
+    "https://www.lced.net/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Nick Stevens",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.lced.net/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4702370",
+   "name": "Lebanon Special School District",
+   "status": "found",
+   "pages": [
+    "https://www.lssd.org/",
+    "https://www.lssd.org/apps/pages/index.jsp?uREC_ID=3771257&type=d&pREC_ID=2444391",
+    "https://www.lssd.org/apps/pages/index.jsp?uREC_ID=3773887&type=d&pREC_ID=2460253",
+    "https://www.lssd.org/apps/staff",
+    "https://www.lssd.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Shelley Armstrong",
+     "title": "Supervisor of Student Support Services",
+     "where": "district",
+     "source": "https://www.lssd.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Julie Beasley",
+     "title": "Instructional Coordinator/Gifted Program Supervisor",
+     "where": "district",
+     "source": "https://www.lssd.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Stan Blades",
+     "title": "Federal Programs Director/Instructional Coordinator",
+     "where": "district",
+     "source": "https://www.lssd.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Joshua Brown",
+     "title": "Instructional Coordinator/Instructional Technology & Student Data",
+     "where": "district",
+     "source": "https://www.lssd.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Burton",
+     "title": "Coordinated School Health Coordinator",
+     "where": "district",
+     "source": "https://www.lssd.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Taylor McElroy",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.lssd.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mandy Pittman",
+     "title": "PreK Supervisor",
+     "where": "district",
+     "source": "https://www.lssd.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Melanie Ray",
+     "title": "S.A.C.C. & Wee Care Program Director",
+     "where": "district",
+     "source": "https://www.lssd.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Cherrye Robertson",
+     "title": "Director of Support Services",
+     "where": "district",
+     "source": "https://www.lssd.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Pam Sampson",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.lssd.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Julie Whitefield",
+     "title": "Instructional Supervisor",
+     "where": "district",
+     "source": "https://www.lssd.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Beth Petty",
+     "title": "Family Resource Center Director/ Community Relations Manager",
+     "where": "district",
+     "source": "https://www.lssd.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4702430",
+   "name": "Lewis County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.lewisk12.org/",
+    "https://www.lewisk12.org/68637_2",
+    "https://www.lewisk12.org/75223_2"
+   ],
+   "people": [
+    {
+     "name": "Dana Davis",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.lewisk12.org/68637_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Rhonda Haygood",
+     "title": "District RTI Supervisor",
+     "where": "district",
+     "source": "https://www.lewisk12.org/68637_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Mylie McKissack",
+     "title": "Supervisor of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.lewisk12.org/68637_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Pennington",
+     "title": "Instructional Supervisor",
+     "where": "district",
+     "source": "https://www.lewisk12.org/68637_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Sasha Powers",
+     "title": "Coordinated School Health Supervisor",
+     "where": "district",
+     "source": "https://www.lewisk12.org/68637_2",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
   }
  ]
 }

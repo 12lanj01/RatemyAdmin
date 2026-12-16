@@ -810,6 +810,570 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3619020",
+   "name": "BELLMORE-MERRICK CENTRAL HIGH SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.bellmore-merrick.k12.ny.us/",
+    "https://www.bellmore-merrick.k12.ny.us/115901_2",
+    "https://www.bellmore-merrick.k12.ny.us/administrative-and-instructional-te",
+    "https://www.bellmore-merrick.k12.ny.us/central-administration",
+    "https://www.bellmore-merrick.k12.ny.us/crime-prevention-information-from-t"
+   ],
+   "people": [
+    {
+     "name": "Cheryl Fontana",
+     "title": "Director of Fine & Performing Arts and Adult Education",
+     "where": "district",
+     "source": "https://www.bellmore-merrick.k12.ny.us/central-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Eric Caballero",
+     "title": "Director of Physical Education, Athletics, Driver Education and Health",
+     "where": "district",
+     "source": "https://www.bellmore-merrick.k12.ny.us/central-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Paluseo",
+     "title": "Director of Special Education and Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.bellmore-merrick.k12.ny.us/central-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Maura Kempton",
+     "title": "Assistant Director of Special Education and Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.bellmore-merrick.k12.ny.us/central-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Eric Arlin",
+     "title": "Executive Director of Alternative Education (Meadowbrook Alternative Learning Program, Prep Academy, Electrical Program and Twilight)",
+     "where": "district",
+     "source": "https://www.bellmore-merrick.k12.ny.us/central-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3619170",
+   "name": "MEXICO CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.mexicocsd.org/",
+    "https://www.mexicocsd.org/108513_2",
+    "https://www.mexicocsd.org/108521_2",
+    "https://www.mexicocsd.org/108529_2",
+    "https://www.mexicocsd.org/32668_1"
+   ],
+   "people": [
+    {
+     "name": "Candace Fitzgerald",
+     "title": "Director of Curriculum, Data & Accountability",
+     "where": "district",
+     "source": "https://www.mexicocsd.org/108521_2",
+     "confidence": "high"
+    },
+    {
+     "name": "James McKenna",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.mexicocsd.org/108529_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3619560",
+   "name": "MINISINK VALLEY CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.minisink.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3619740",
+   "name": "MONTICELLO CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.monticelloschools.net/",
+    "https://www.monticelloschools.net/district-administration/",
+    "https://www.monticelloschools.net/monticello-performing-arts-department-presents-nutcracker-26-on-dec-16/",
+    "https://www.monticelloschools.net/student-services/",
+    "https://www.monticelloschools.net/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Laura Zanrucha",
+     "title": "Director of Secondary Education",
+     "where": "district",
+     "source": "https://www.monticelloschools.net/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Brockner",
+     "title": "Director of Elementary Education",
+     "where": "district",
+     "source": "https://www.monticelloschools.net/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shannon Leaney-Levenson",
+     "title": "Executive Director of Data, Assessment, and Human Resources",
+     "where": "district",
+     "source": "https://www.monticelloschools.net/contact-us/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3620370",
+   "name": "NEW HARTFORD CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.nhart.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "3620640",
+   "name": "NEWARK CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.newarkcsd.org/",
+    "https://www.newarkcsd.org/401711_2",
+    "https://www.newarkcsd.org/curriculum-and-instruction",
+    "https://www.newarkcsd.org/curriculum-and-instruction-home",
+    "https://www.newarkcsd.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Teresa Prinzi",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.newarkcsd.org/401711_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Jon Mastin",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.newarkcsd.org/401711_2",
+     "confidence": "high"
+    },
+    {
+     "name": "John Ginter",
+     "title": "Director of Multi-Tier Support Services",
+     "where": "district",
+     "source": "https://www.newarkcsd.org/401711_2",
+     "confidence": "high"
+    },
+    {
+     "name": "John Ginter",
+     "title": "Director of MTSS (Multi-Tiered Systems of Suppprt)",
+     "where": "district",
+     "source": "https://www.newarkcsd.org/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Rainee Tilkins",
+     "title": "Data Coordinator",
+     "where": "district",
+     "source": "https://www.newarkcsd.org/curriculum-and-instruction",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Will Bean",
+     "title": "TOSA (Teacher on Special Assignment) - Professional Development Coordinator",
+     "where": "district",
+     "source": "https://www.newarkcsd.org/curriculum-and-instruction",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3620940",
+   "name": "NORTH BELLMORE UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.northbellmoreschools.org/",
+    "https://www.northbellmoreschools.org/157974_3",
+    "https://www.northbellmoreschools.org/central-administration",
+    "https://www.northbellmoreschools.org/curriculum-department",
+    "https://www.northbellmoreschools.org/curriculum-department-home"
+   ],
+   "people": [
+    {
+     "name": "Tillie McNamara",
+     "title": "Director of Educational Programs & Staff Development",
+     "where": "district",
+     "source": "https://www.northbellmoreschools.org/curriculum-department",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Stephanie Meehan",
+     "title": "RTI Coordinator",
+     "where": "district",
+     "source": "https://www.northbellmoreschools.org/curriculum-department",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3621480",
+   "name": "NYACK UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nyackschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nyackschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3621780",
+   "name": "ONEONTA CITY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oneontacsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3622170",
+   "name": "OWEGO-APALACHIN CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oacsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3622560",
+   "name": "PEARL RIVER UNION FREE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pearlriver.org/",
+    "https://www.pearlriver.org/232447_2",
+    "https://www.pearlriver.org/232448_2",
+    "https://www.pearlriver.org/232450_2",
+    "https://www.pearlriver.org/276736_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3624960",
+   "name": "RONDOUT VALLEY CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rondout.k12.ny.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rondout.k12.ny.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3624990",
+   "name": "ROOSEVELT UNION FREE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rooseveltufsd.org/",
+    "https://www.rooseveltufsd.org/article/3653584",
+    "https://www.rooseveltufsd.org/o/rufsd/page/curriculum-and-instruction",
+    "https://www.rooseveltufsd.org/page/curriculum-and-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3625050",
+   "name": "ROSLYN UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.roslynschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.roslynschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3625260",
+   "name": "RYE CITY SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ryeschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ryeschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3625800",
+   "name": "SAUGERTIES CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.saugerties.k12.ny.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.saugerties.k12.ny.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3625920",
+   "name": "SAYVILLE UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sayvilleschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sayvilleschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3626370",
+   "name": "NORTH SHORE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.northshoreschools.org/",
+    "https://www.northshoreschools.org/district/administration.html",
+    "https://www.northshoreschools.org/ed-programs/special-education.html",
+    "https://www.northshoreschools.org/educational_programs.html",
+    "https://www.northshoreschools.org/guidance/msguidance-department.htm"
+   ],
+   "people": [
+    {
+     "name": "Dr. Tesfa Stewart",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.northshoreschools.org/ed-programs/special-education.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Iris Goliger",
+     "title": "Assistant Director of Special Education for Elementary Programs",
+     "where": "district",
+     "source": "https://www.northshoreschools.org/ed-programs/special-education.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Joseph Kistinger",
+     "title": "Assistant Director of Special Education for Secondary Programs",
+     "where": "district",
+     "source": "https://www.northshoreschools.org/ed-programs/special-education.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Liberstein",
+     "title": "Psychologist and Chairperson for Preschool Special Education and The Green Vale School",
+     "where": "district",
+     "source": "https://www.northshoreschools.org/ed-programs/special-education.html",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3626520",
+   "name": "SEWANHAKA CENTRAL HIGH SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.sewanhakaschools.org/",
+    "https://www.sewanhakaschools.org/documents/departments/finance-%26-operations/budget-information/192832",
+    "https://www.sewanhakaschools.org/page/central-administration",
+    "https://www.sewanhakaschools.org/page/curriculum",
+    "https://www.sewanhakaschools.org/page/pupil-personnel-services"
+   ],
+   "people": [
+    {
+     "name": "Brian L. Messinger",
+     "title": "Director of Classroom Instructional Technology and Student Achievement",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/central-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mallory Poledro",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/central-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "T.J. Burke",
+     "title": "Director of Athletics, Physical Education, Health, & Driver Education",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/central-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian L. Messinger",
+     "title": "Director of Classroom Instructional Technology & Student Achievement",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "T. J. Burke",
+     "title": "Director of Athletics, Physical Education and Driver Education",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Patrick Dunphy",
+     "title": "Director of Career and Technical Education",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Denise Stevenson",
+     "title": "Director of ENL",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Mallory Poledro",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Lehmann",
+     "title": "Coordinator, Business",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/curriculum",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Dr. Adam Davison",
+     "title": "Coordinator, English",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/curriculum",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Daisy Amaris",
+     "title": "Coordinator, Family & Consumer Sciences",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/curriculum",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Christine Fulgieri",
+     "title": "Coordinator, Libraries",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/curriculum",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Marcella Fini-Jackman",
+     "title": "Coordinator, Mathematics",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/curriculum",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Noel Monat",
+     "title": "Coordinator, Music",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/curriculum",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Dr. Kevin Maser",
+     "title": "Coordinator, Science",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/curriculum",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Dr. Nicholas Simone",
+     "title": "Coordinator, Social Studies",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/curriculum",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Cassandra Papajohn-Shaw",
+     "title": "Coordinator, Visual Arts",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/curriculum",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Katina Price",
+     "title": "Coordinator, World Languages",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/curriculum",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Mallory Poledro",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/pupil-personnel-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Jana Diamond",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.sewanhakaschools.org/page/pupil-personnel-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3626760",
+   "name": "SHERRILL CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.vvsschools.org/",
+    "https://www.vvsschools.org/academics/curriculum-and-instruction/index",
+    "https://www.vvsschools.org/academics/special-education/index",
+    "https://www.vvsschools.org/departments/central-office/index",
+    "https://www.vvsschools.org/departments/communications/index"
+   ],
+   "people": [
+    {
+     "name": "Nicole Collver",
+     "title": "Coordinator of Special Education",
+     "where": "district",
+     "source": "https://www.vvsschools.org/academics/special-education/index",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

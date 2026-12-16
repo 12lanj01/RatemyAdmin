@@ -1036,6 +1036,374 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.bell.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2100630",
+   "name": "Boyle County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.boyle.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.boyle.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2101650",
+   "name": "Elizabethtown Independent",
+   "status": "thin_page",
+   "pages": [
+    "https://www.etown.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.etown.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2102580",
+   "name": "Harrison County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.harrison.kyschools.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2103120",
+   "name": "Knott County",
+   "status": "found",
+   "pages": [
+    "https://www.knott.k12.ky.us/",
+    "https://www.knott.k12.ky.us/Departments.aspx",
+    "https://www.knott.k12.ky.us/PacingGuide.aspx",
+    "https://www.knott.k12.ky.us/MasterStaff.aspx",
+    "https://www.knott.k12.ky.us/Staff.aspx"
+   ],
+   "people": [
+    {
+     "name": "Hall, Mr. Brent",
+     "title": "DPP",
+     "where": "district",
+     "source": "https://www.knott.k12.ky.us/Staff.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Hall, Kelly",
+     "title": "Instructional Supervisor",
+     "where": "district",
+     "source": "https://www.knott.k12.ky.us/Staff.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Honeycutt, Jeff",
+     "title": "Athletic Director/Bus Driver",
+     "where": "district",
+     "source": "https://www.knott.k12.ky.us/Staff.aspx",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Moore, Wesley",
+     "title": "Supervisor of Instruction/Director of Technology/Assistant Finance Officer",
+     "where": "district",
+     "source": "https://www.knott.k12.ky.us/Staff.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Roe, Ashley",
+     "title": "Math Coordinator/Gear Up Coordinator",
+     "where": "district",
+     "source": "https://www.knott.k12.ky.us/Staff.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Sandlin, Karen",
+     "title": "Food Service Coordinator/Certified Evaluation Coordinator/Save the Children District Liaison",
+     "where": "district",
+     "source": "https://www.knott.k12.ky.us/Staff.aspx",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Trent, Cydni",
+     "title": "Director of Special Education/504",
+     "where": "district",
+     "source": "https://www.knott.k12.ky.us/Staff.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Weinberg, Amber",
+     "title": "Gifted and Talented Coordinator",
+     "where": "district",
+     "source": "https://www.knott.k12.ky.us/Staff.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Wetmore, Sarah",
+     "title": "FRYSC Coordinator/Bus Driver",
+     "where": "district",
+     "source": "https://www.knott.k12.ky.us/Staff.aspx",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2103390",
+   "name": "Lewis County",
+   "status": "found",
+   "pages": [
+    "https://www.lewis.kyschools.us/",
+    "https://www.lewis.kyschools.us/InstructionCurriculumSupervisor.aspx",
+    "https://www.lewis.kyschools.us/SpecialEducation.aspx",
+    "https://www.lewis.kyschools.us/DistrictOffice.aspx",
+    "https://www.lewis.kyschools.us/StaffDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Sara Smith",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.lewis.kyschools.us/InstructionCurriculumSupervisor.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Traci Evans",
+     "title": "Director of Special Education/Preschool Coordinator",
+     "where": "district",
+     "source": "https://www.lewis.kyschools.us/SpecialEducation.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Woody Underwood",
+     "title": "Director of Federal Program",
+     "where": "district",
+     "source": "https://www.lewis.kyschools.us/DistrictOffice.aspx",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2103480",
+   "name": "Lincoln County",
+   "status": "thin_page",
+   "pages": [
+    "http://www.lincoln.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'Too Many Requests'"
+  },
+  {
+   "id": "2103540",
+   "name": "Logan County",
+   "status": "found",
+   "pages": [
+    "https://www.logan.kyschools.us/",
+    "https://www.logan.kyschools.us/curriculum-and-instruction",
+    "https://www.logan.kyschools.us/departments",
+    "https://www.logan.kyschools.us/special-education",
+    "https://www.logan.kyschools.us/special-programs"
+   ],
+   "people": [
+    {
+     "name": "Nicole C. Clark",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.logan.kyschools.us/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Rachel Wetton",
+     "title": "Director of Special Education & Preschool",
+     "where": "district",
+     "source": "https://www.logan.kyschools.us/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2104170",
+   "name": "Middlesboro Independent",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mboro.k12.ky.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mboro.k12.ky.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "2104650",
+   "name": "Paducah Independent",
+   "status": "none_listed",
+   "pages": [
+    "https://www.paducah.kyschools.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2105550",
+   "name": "Todd County",
+   "status": "found",
+   "pages": [
+    "https://www.todd.kyschools.us/",
+    "https://www.todd.kyschools.us/apps/pages/index.jsp?uREC_ID=1263449&type=d&pREC_ID=1482834",
+    "https://www.todd.kyschools.us/apps/pages/index.jsp?uREC_ID=1263585&type=d&pREC_ID=1482879",
+    "https://www.todd.kyschools.us/apps/pages/index.jsp?uREC_ID=1277492&type=d&pREC_ID=1490259",
+    "https://www.todd.kyschools.us/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Kim Justice",
+     "title": "Director of Exceptional Children",
+     "where": "district",
+     "source": "https://www.todd.kyschools.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Cherise Williams",
+     "title": "Director of Student Wide Services",
+     "where": "district",
+     "source": "https://www.todd.kyschools.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike Smith",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.todd.kyschools.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiffany Wood",
+     "title": "District Assessment Coordinator (DAC) and Infinite Campus",
+     "where": "district",
+     "source": "https://www.todd.kyschools.us/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2105970",
+   "name": "Wolfe County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wolfe.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wolfe.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2100070",
+   "name": "Allen County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.applitrack.com/allencounty/onlineapp/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2100270",
+   "name": "Bardstown Independent",
+   "status": "none_listed",
+   "pages": [
+    "https://bardstown.kyschools.us/",
+    "https://bardstown.kyschools.us/principal-richae-logan-named-to-2027-kentucky-women-in-education-leadership-cohort/",
+    "https://bardstown.kyschools.us/bcs-legacy-brick-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2100540",
+   "name": "Bourbon County",
+   "status": "found",
+   "pages": [
+    "https://www.bourbon.kyschools.us/",
+    "https://www.bourbon.kyschools.us/article/3640167",
+    "https://www.bourbon.kyschools.us/page/departments",
+    "https://www.bourbon.kyschools.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Christian Ernest",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.bourbon.kyschools.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2100690",
+   "name": "Breathitt County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.breathitt.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.breathitt.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "2100720",
+   "name": "Breckinridge County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.breck.kyschools.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2100810",
+   "name": "Butler County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.butlerschools.net/",
+    "https://www.butlerschools.net/41884_1",
+    "https://www.butlerschools.net/42971_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2100990",
+   "name": "Carroll County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.carroll.kyschools.us/",
+    "https://www.carroll.kyschools.us/article/3664374"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2101440",
+   "name": "Danville Independent",
+   "status": "thin_page",
+   "pages": [
+    "http://www.danville.k12.ky.us/"
+   ],
+   "people": [],
+   "note": "title: 'Not Found'; text: 'Not Found HTTP Error 404. The requested resource is not found.'"
+  },
+  {
+   "id": "2101760",
+   "name": "Estill County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.estill.k12.ky.us/\nCall log:\nnavigating to \"http://www.estill."
   }
  ]
 }

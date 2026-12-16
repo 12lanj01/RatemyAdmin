@@ -933,6 +933,395 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "0903270",
+   "name": "Plainfield School District",
+   "status": "found",
+   "pages": [
+    "https://www.plainfieldschools.org/",
+    "https://www.plainfieldschools.org/TechDept",
+    "https://www.plainfieldschools.org/departments",
+    "https://www.plainfieldschools.org/departments/administrative_assistants",
+    "https://www.plainfieldschools.org/departments/business_office"
+   ],
+   "people": [
+    {
+     "name": "Erin Quinn",
+     "title": "Instructional Technology and Data Coordinator",
+     "where": "district",
+     "source": "https://www.plainfieldschools.org/TechDept",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0903300",
+   "name": "Plainville School District",
+   "status": "found",
+   "pages": [
+    "https://www.plainvilleschools.org/",
+    "https://www.plainvilleschools.org/departments",
+    "https://www.plainvilleschools.org/departments/Athletics",
+    "https://www.plainvilleschools.org/departments/adult_ed",
+    "https://www.plainvilleschools.org/departments/business_office"
+   ],
+   "people": [
+    {
+     "name": "Jill O'Brien",
+     "title": "Coordinator, Plainville Adult & Continuing Education",
+     "where": "district",
+     "source": "https://www.plainvilleschools.org/departments/adult_ed",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Cochrane",
+     "title": "district Elementary Math and Science Instructional Leader",
+     "where": "district",
+     "source": "https://www.plainvilleschools.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sue Bradley",
+     "title": "Plainville Community Schools Volunteer Coordinator",
+     "where": "district",
+     "source": "https://www.plainvilleschools.org/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0903390",
+   "name": "Portland School District",
+   "status": "found",
+   "pages": [
+    "https://www.portlandctschools.org/",
+    "https://www.portlandctschools.org/teachingandlearning",
+    "https://www.portlandctschools.org/personnel-directory",
+    "https://www.portlandctschools.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Sara McLaughlin",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.portlandctschools.org/personnel-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Chuck Hershon",
+     "title": "Director of Teaching and Curriculum",
+     "where": "district",
+     "source": "https://www.portlandctschools.org/personnel-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0903539",
+   "name": "Regional School District 17",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rsd17.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rsd17.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0903840",
+   "name": "Rocky Hill School District",
+   "status": "found",
+   "pages": [
+    "https://www.rockyhillps.com/",
+    "https://www.rockyhillps.com/centralofficedirectory",
+    "https://www.rockyhillps.com/curriculum",
+    "https://www.rockyhillps.com/specialeducationpupilservices",
+    "https://www.rockyhillps.com/contact"
+   ],
+   "people": [
+    {
+     "name": "Jessie Herman",
+     "title": "Director of Special Education and Pupil Services",
+     "where": "district",
+     "source": "https://www.rockyhillps.com/centralofficedirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tom Kennison",
+     "title": "Director of School Residency and Enrollment District Homeless Liaison",
+     "where": "district",
+     "source": "https://www.rockyhillps.com/centralofficedirectory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mary Schaefer",
+     "title": "Language Arts Coordinator",
+     "where": "district",
+     "source": "https://www.rockyhillps.com/centralofficedirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Thomas Cassello",
+     "title": "Assistant Principal/Supervisor of Special Education",
+     "where": "Moser Intermediate School",
+     "source": "https://www.rockyhillps.com/specialeducationpupilservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Cara Faucher",
+     "title": "Assistant Principal/Supervisor of Special Education",
+     "where": "West Hill Elementary School",
+     "source": "https://www.rockyhillps.com/specialeducationpupilservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Charity Smith",
+     "title": "Secondary Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.rockyhillps.com/specialeducationpupilservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah St. Pierre",
+     "title": "Assistant Principal/Supervisor of Special Education",
+     "where": "Myrtle H. Stevens Elementary School",
+     "source": "https://www.rockyhillps.com/specialeducationpupilservices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0904860",
+   "name": "Waterford School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.waterfordschools.org/",
+    "https://www.waterfordschools.org/academics/curriculum_instruction",
+    "https://www.waterfordschools.org/academics/curriculum_instruction/a_i_guidelines",
+    "https://www.waterfordschools.org/academics/curriculum_instruction/assessment",
+    "https://www.waterfordschools.org/academics/curriculum_instruction/curriculum_guides"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0904890",
+   "name": "Watertown School District",
+   "status": "found",
+   "pages": [
+    "https://www.watertownps.org/",
+    "https://www.watertownps.org/central-office-directory",
+    "https://www.watertownps.org/curriculum-and-instruction",
+    "https://www.watertownps.org/curriculum-and-instruction-home",
+    "https://www.watertownps.org/department-of-technology"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Galik",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.watertownps.org/curriculum-and-instruction-home",
+     "confidence": "high"
+    },
+    {
+     "name": "Charlsie Vanderrest",
+     "title": "6-12 Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.watertownps.org/curriculum-and-instruction-home",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0900060",
+   "name": "Ansonia School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ansonia.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ansonia.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0900690",
+   "name": "Canton School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900840",
+   "name": "Colchester School District",
+   "status": "found",
+   "pages": [
+    "https://www.colchesterct.org/",
+    "https://www.colchesterct.org/92508_3",
+    "https://www.colchesterct.org/curriculum",
+    "https://www.colchesterct.org/departments",
+    "https://www.colchesterct.org/pupil-services-and-special-educat-2"
+   ],
+   "people": [
+    {
+     "name": "Eve Hurley",
+     "title": "Director of Pupil Services and Special Education",
+     "where": "district",
+     "source": "https://www.colchesterct.org/departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Tedesco",
+     "title": "Assistant Director",
+     "where": "district",
+     "source": "https://www.colchesterct.org/departments",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0901170",
+   "name": "East Granby School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastgranby.k12.ct.us/",
+    "https://www.eastgranby.k12.ct.us/events?id=56384804",
+    "https://www.eastgranby.k12.ct.us/o/egps/page/curriculum-matters-articles",
+    "https://www.eastgranby.k12.ct.us/o/egps/page/student-support-services",
+    "https://www.eastgranby.k12.ct.us/page/curriculum-administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0901230",
+   "name": "East Hampton School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.easthamptonps.org/",
+    "https://www.easthamptonps.org/page/district-departments",
+    "https://www.easthamptonps.org/events?id=61105391"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0901680",
+   "name": "Granby School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.granbyschools.org/",
+    "https://www.granbyschools.org/events?id=67501940"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0901740",
+   "name": "Griswold School District",
+   "status": "thin_page",
+   "pages": [
+    "https://griswold.k12.ct.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'griswold.k12.ct.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0902070",
+   "name": "Killingly School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.killinglyschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.killinglyschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "0902280",
+   "name": "Madison School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.madison.k12.ct.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.madison.k12.ct.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0902970",
+   "name": "North Branford School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.northbranfordschools.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0903210",
+   "name": "Orange School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oess.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oess.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0903240",
+   "name": "Oxford School District",
+   "status": "found",
+   "pages": [
+    "https://www.oxfordpublicschools.org/",
+    "https://www.oxfordpublicschools.org/",
+    "https://www.oxfordpublicschools.org/curriculumandinstruction",
+    "https://www.oxfordpublicschools.org/finance",
+    "https://www.oxfordpublicschools.org/pupilpersonnel"
+   ],
+   "people": [
+    {
+     "name": "Eric Williams",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.oxfordpublicschools.org/curriculumandinstruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Linda Cascella",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.oxfordpublicschools.org/pupilpersonnel",
+     "confidence": "high"
+    },
+    {
+     "name": "Maria Kennedy",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.oxfordpublicschools.org/pupilpersonnel",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0903330",
+   "name": "Plymouth School District",
+   "status": "thin_page",
+   "pages": [
+    "https://plymouth.k12.ct.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'plymouth.k12.ct.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
   }
  ]
 }

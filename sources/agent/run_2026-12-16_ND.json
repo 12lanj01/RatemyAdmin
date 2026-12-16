@@ -492,6 +492,230 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3800057",
+   "name": "LITCHVILLE-MARION 46",
+   "status": "none_listed",
+   "pages": [
+    "https://www.litchville-marion.k12.nd.us/",
+    "https://www.litchville-marion.k12.nd.us/o/lmsd/page/contact-us",
+    "https://www.litchville-marion.k12.nd.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3800059",
+   "name": "NEW ROCKFORD-SHEYENNE 2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newrockford-sheyenne.k12.nd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3800060",
+   "name": "BARNES COUNTY NORTH 7",
+   "status": "none_listed",
+   "pages": [
+    "https://www.barnescountynorth.k12.nd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3800389",
+   "name": "KIDDER COUNTY 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kiddercounty.k12.nd.us/",
+    "https://www.kiddercounty.k12.nd.us/article/3223181"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3800390",
+   "name": "NORTH STAR 10",
+   "status": "thin_page",
+   "pages": [
+    "http://www.northstar.k12.nd.us/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'Too Many Requests'"
+  },
+  {
+   "id": "3800392",
+   "name": "NEW SALEM-ALMONT 49",
+   "status": "thin_page",
+   "pages": [
+    "http://www.newsalem.k12.nd.us/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'Too Many Requests'"
+  },
+  {
+   "id": "3800401",
+   "name": "PARK RIVER AREA 8",
+   "status": "found",
+   "pages": [
+    "https://www.parkriverk12.com/",
+    "https://www.parkriverk12.com/o/prasd/page/school-contact"
+   ],
+   "people": [
+    {
+     "name": "Heidi Lien",
+     "title": "Childcare Director",
+     "where": "Early Learning Center",
+     "source": "https://www.parkriverk12.com/o/prasd/page/school-contact",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3800404",
+   "name": "HOPE-PAGE 85",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hope-page.k12.nd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hope-page.k12.nd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3800825",
+   "name": "NEWBURG-UNITED 54",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newburg.k12.nd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3801760",
+   "name": "ALEXANDER 2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.alexanderschoolnd.us/",
+    "https://www.alexanderschoolnd.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3802170",
+   "name": "ASHLEY 9",
+   "status": "found",
+   "pages": [
+    "https://www.ashley.k12.nd.us/",
+    "https://www.ashley.k12.nd.us/staff-members/"
+   ],
+   "people": [
+    {
+     "name": "Chris Doane",
+     "title": "High School Principal/Athletic Director",
+     "where": "High School",
+     "source": "https://www.ashley.k12.nd.us/staff-members/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3802840",
+   "name": "BILLINGS CO 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.billingscounty.k12.nd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3803060",
+   "name": "BOTTINEAU 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bottineau.k12.nd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3803090",
+   "name": "BOWBELLS 14",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://bowbells.k12.nd.us/\nCall log:\nnavigating to \"http://bowbells.k12.nd.us/\""
+  },
+  {
+   "id": "3803590",
+   "name": "BURKE CENTRAL 36",
+   "status": "none_listed",
+   "pages": [
+    "https://www.burkecentral.k12.nd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3804140",
+   "name": "CENTRAL VALLEY 3",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.centralvalley.k12.nd.us/\nCall log:\nnavigating to \"http://www.central"
+  },
+  {
+   "id": "3804560",
+   "name": "GRIGGS COUNTY CENTRAL 18",
+   "status": "none_listed",
+   "pages": [
+    "https://www.griggscountycentral.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3805160",
+   "name": "DIVIDE COUNTY 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.divcoschooldistrict.com/",
+    "https://www.divcoschooldistrict.com/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3805340",
+   "name": "DRAYTON 19",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dps19.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3805460",
+   "name": "DUNSEITH 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dunseith.k12.nd.us/",
+    "https://www.dunseith.k12.nd.us/browse/152918",
+    "https://www.dunseith.k12.nd.us/page/contact-us",
+    "https://www.dunseith.k12.nd.us/staff"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

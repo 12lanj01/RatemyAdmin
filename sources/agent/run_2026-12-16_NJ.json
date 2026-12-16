@@ -817,6 +817,410 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3411430",
+   "name": "North Arlington School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.navikings.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.navikings.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3413200",
+   "name": "Pleasantville Public School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.pps-nj.us/pps/\", waiting until \"domcontentloade"
+  },
+  {
+   "id": "3414310",
+   "name": "Roselle Park Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rpsd.org/",
+    "https://www.rpsd.org/240899_2",
+    "https://www.rpsd.org/administration",
+    "https://www.rpsd.org/departmentsservices",
+    "https://www.rpsd.org/special-education-parent-advisory-g"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3417820",
+   "name": "Westwood Regional School District",
+   "status": "found",
+   "pages": [
+    "https://www.wwrsd.org/",
+    "https://www.wwrsd.org/page/curriculumandinstruction",
+    "https://www.wwrsd.org/page/special-services",
+    "https://www.wwrsd.org/page/special-services-department-resources",
+    "https://www.wwrsd.org/page/special-services-special-education-parent-advisory-group"
+   ],
+   "people": [
+    {
+     "name": "Dr. Michael Diamond",
+     "title": "Supervisor of K-12 Language Arts and PreK",
+     "where": "district",
+     "source": "https://www.wwrsd.org/page/curriculumandinstruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Karen Ann Forgione",
+     "title": "Supervisor of K-12 Visual, Performing & Related Arts",
+     "where": "district",
+     "source": "https://www.wwrsd.org/page/curriculumandinstruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Michael Kenduck",
+     "title": "Supervisor of K-12 Humanities Social Studies / World Language / ML / Business",
+     "where": "district",
+     "source": "https://www.wwrsd.org/page/curriculumandinstruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Jin Park",
+     "title": "Supervisor of K-12 Science and Mathematics",
+     "where": "district",
+     "source": "https://www.wwrsd.org/page/curriculumandinstruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Kelly Reidel",
+     "title": "K-12 Supervisor of Counseling & Wellness",
+     "where": "district",
+     "source": "https://www.wwrsd.org/page/curriculumandinstruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Daniel Vivino",
+     "title": "Athletic Director / Supervisor of K-12 Comprehensive Health and Physical Education",
+     "where": "district",
+     "source": "https://www.wwrsd.org/page/curriculumandinstruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Ray Renshaw",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.wwrsd.org/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Kelly Riedel",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.wwrsd.org/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3404920",
+   "name": "Ewing Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ewing.k12.nj.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ewing.k12.nj.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3405940",
+   "name": "Glen Ridge Public School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.glenridge.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'Too Many Requests'"
+  },
+  {
+   "id": "3410720",
+   "name": "Morris County Vocational School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mcvts.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mcvts.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3412960",
+   "name": "Phillipsburg School District",
+   "status": "found",
+   "pages": [
+    "https://www.pburgsd.net/",
+    "https://www.pburgsd.net/apps/pages/index.jsp?uREC_ID=1201491&type=d&pREC_ID=1440955",
+    "https://www.pburgsd.net/apps/pages/index.jsp?uREC_ID=1232245&type=d&pREC_ID=1443576",
+    "https://www.pburgsd.net/apps/pages/index.jsp?uREC_ID=1232245&type=d&pREC_ID=1443588",
+    "https://www.pburgsd.net/apps/pages/index.jsp?uREC_ID=1232245&type=d&pREC_ID=1443593"
+   ],
+   "people": [
+    {
+     "name": "Darlene M. Noel, Ed.D.",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.pburgsd.net/apps/pages/index.jsp?uREC_ID=1232245&type=d&pREC_ID=1443588",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Darlene Noel",
+     "title": "District Anti-bullying Coordinator",
+     "where": "district",
+     "source": "https://www.pburgsd.net/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3415690",
+   "name": "Stafford Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.staffordschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.staffordschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3402460",
+   "name": "Burlington Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.burltwpsch.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.burltwpsch.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3403600",
+   "name": "Cresskill Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cboek12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3407410",
+   "name": "Holmdel Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.holmdelschools.org/",
+    "https://www.holmdelschools.org/146905_3",
+    "https://www.holmdelschools.org/central-office",
+    "https://www.holmdelschools.org/curriculum",
+    "https://www.holmdelschools.org/curriculum-departments"
+   ],
+   "people": [
+    {
+     "name": "Emily Creveling",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.holmdelschools.org/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Kami Goldberg",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.holmdelschools.org/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Paula Ricco",
+     "title": "Coordinator of Community Programs and Facility Usage",
+     "where": "district",
+     "source": "https://www.holmdelschools.org/central-office",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Alicia Killean",
+     "title": "K-12 Supervisor of Science, Technology, & Engineering",
+     "where": "district",
+     "source": "https://www.holmdelschools.org/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Valerie Sorce",
+     "title": "K-12 Supervisor of English/ESL K-12, ELA Interventionists, Library Media Services 7-12",
+     "where": "district",
+     "source": "https://www.holmdelschools.org/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Gwendolyn Lotter",
+     "title": "K-12 Supervisor of Mathematics and Business",
+     "where": "district",
+     "source": "https://www.holmdelschools.org/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Denise Wrubel",
+     "title": "K-12 Supervisor of Social Studies K-12, G&T, Local District Testing, Intervention Coordinator",
+     "where": "district",
+     "source": "https://www.holmdelschools.org/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Casale",
+     "title": "Supervisor of PE 7-12",
+     "where": "district",
+     "source": "https://www.holmdelschools.org/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Sean McCauley",
+     "title": "World Language & PE Supervisor K-6",
+     "where": "district",
+     "source": "https://www.holmdelschools.org/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Kaci Rizzitello",
+     "title": "Supervisor of Counseling Services K-12",
+     "where": "district",
+     "source": "https://www.holmdelschools.org/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Alicia Farese",
+     "title": "Supervisor of VPA & LMS K-6",
+     "where": "district",
+     "source": "https://www.holmdelschools.org/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Christina Requa",
+     "title": "Supervisor VPA 7-12",
+     "where": "district",
+     "source": "https://www.holmdelschools.org/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Nathan Koenig",
+     "title": "Supervisor of World Language 7-12",
+     "where": "district",
+     "source": "https://www.holmdelschools.org/central-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3409630",
+   "name": "Manville School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.manvilleschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.manvilleschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3411280",
+   "name": "New Milford Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nmpsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nmpsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3411310",
+   "name": "New Providence School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.npsd.k12.nj.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.npsd.k12.nj.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3412720",
+   "name": "Paulsboro School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.paulsboro.k12.nj.us/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human I am human I am human I am human I am human I am human I am\""
+  },
+  {
+   "id": "3413860",
+   "name": "Ringwood School District",
+   "status": "found",
+   "pages": [
+    "https://www.njrps.org/",
+    "https://www.njrps.org/o/ringwood-schools/page/special-services"
+   ],
+   "people": [
+    {
+     "name": "Janine Figurelli",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.njrps.org/o/ringwood-schools/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Royce",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.njrps.org/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3415540",
+   "name": "Spotswood Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.spsd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.spsd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "3416860",
+   "name": "Waldwick School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.waldwickschools.org/",
+    "https://www.waldwickschools.org/144305_3",
+    "https://www.waldwickschools.org/144307_3",
+    "https://www.waldwickschools.org/236528_2",
+    "https://www.waldwickschools.org/236530_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3417130",
+   "name": "Washington Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wtschools.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

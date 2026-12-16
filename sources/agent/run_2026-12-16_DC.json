@@ -947,6 +947,186 @@
    ],
    "people": [],
    "note": "title: 'Briya Public Charter School'; text: ''"
+  },
+  {
+   "id": "1100017",
+   "name": "The Next Step/El Proximo Paso PCS",
+   "status": "found",
+   "pages": [
+    "https://www.nextsteppcs.org/",
+    "https://www.nextsteppcs.org/school-leadership",
+    "https://www.nextsteppcs.org/special-education",
+    "https://www.nextsteppcs.org/student-support-services",
+    "https://www.nextsteppcs.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Maria Paz Gatica Riquelme",
+     "title": "Co-Principal and Curriculum Director",
+     "where": "district",
+     "source": "https://www.nextsteppcs.org/school-leadership",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Marquise Anderson",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.nextsteppcs.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100059",
+   "name": "YouthBuild DC PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.youthbuildpcs.org/",
+    "https://www.youthbuildpcs.org/",
+    "https://www.youthbuildpcs.org/academics"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100091",
+   "name": "LAYC Career Academy PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://laycca.org/",
+    "https://laycca.org/student-support-services/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100092",
+   "name": "Community College Preparatory Academy PCS",
+   "status": "found",
+   "pages": [
+    "https://ccprep-academy.org/",
+    "https://ccprep-academy.org/pathways/administrative-technology/",
+    "https://ccprep-academy.org/student-services/",
+    "https://ccprep-academy.org/contact-us/",
+    "https://ccprep-academy.org/home/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Marquita Vaughn",
+     "title": "Recruitment and Retention Coordinator",
+     "where": "district",
+     "source": "https://ccprep-academy.org/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100094",
+   "name": "Academy of Hope Adult PCS",
+   "status": "none_listed",
+   "pages": [
+    "https://aohdc.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1100108",
+   "name": "The Family Place PCS",
+   "status": "found",
+   "pages": [
+    "https://www.thefamilyplacedc.org/",
+    "https://www.thefamilyplacedc.org/board-of-trustees"
+   ],
+   "people": [
+    {
+     "name": "Laurel Kircher",
+     "title": "Parent Complaint/Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.thefamilyplacedc.org/board-of-trustees",
+     "confidence": "high"
+    },
+    {
+     "name": "Lidia Fleitas",
+     "title": "Homeless Coordinator",
+     "where": "district",
+     "source": "https://www.thefamilyplacedc.org/board-of-trustees",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100109",
+   "name": "Digital Pioneers Academy PCS",
+   "status": "found",
+   "pages": [
+    "https://digitalpioneersacademy.org/",
+    "https://digitalpioneersacademy.org/careers/",
+    "https://digitalpioneersacademy.org/our-leadership-team/"
+   ],
+   "people": [
+    {
+     "name": "Chelsea Allen",
+     "title": "Director of College and Career Services, DPA High School",
+     "where": "Digital Pioneers Academy High School",
+     "source": "https://digitalpioneersacademy.org/our-leadership-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alfred Mason",
+     "title": "Director of Enrollment, Athletics & Student Programs",
+     "where": "Digital Pioneers Academy High School",
+     "source": "https://digitalpioneersacademy.org/our-leadership-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100101",
+   "name": "The Children's Guild DC PCS",
+   "status": "found",
+   "pages": [
+    "https://tcgdc.org/",
+    "https://tcgdc.org/our-leadership/"
+   ],
+   "people": [
+    {
+     "name": "Tamara Bobo",
+     "title": "Supervisor/Director of Special Education",
+     "where": "district",
+     "source": "https://tcgdc.org/our-leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1100082",
+   "name": "Richard Wright PCS for Journalism and Media Arts",
+   "status": "found",
+   "pages": [
+    "https://www.richardwrightpcs.org/",
+    "https://www.richardwrightpcs.org/about",
+    "https://www.richardwrightpcs.org/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Leia Harris",
+     "title": "Director of Guidance and Assessments",
+     "where": "district",
+     "source": "https://www.richardwrightpcs.org/about",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

@@ -623,6 +623,267 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.eufaulacityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "0101440",
+   "name": "Fairfield City",
+   "status": "none_listed",
+   "pages": [
+    "http://www.fairfield.cyberschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0101470",
+   "name": "Fayette County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fayette.k12.al.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fayette.k12.al.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0101560",
+   "name": "Fort Payne City",
+   "status": "found",
+   "pages": [
+    "https://www.fpcsk12.com/",
+    "https://www.fpcsk12.com/department",
+    "https://www.fpcsk12.com/department-files",
+    "https://www.fpcsk12.com/department-links",
+    "https://www.fpcsk12.com/special-education"
+   ],
+   "people": [
+    {
+     "name": "Janie McGee",
+     "title": "Department Coordinator",
+     "where": "district",
+     "source": "https://www.fpcsk12.com/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0101730",
+   "name": "Hartselle City",
+   "status": "found",
+   "pages": [
+    "https://www.hartselletigers.org/",
+    "https://www.hartselletigers.org/curriculum-instruction",
+    "https://www.hartselletigers.org/departments",
+    "https://www.hartselletigers.org/pd-curriculum",
+    "https://www.hartselletigers.org/powerschool-student-sign-in-instruc"
+   ],
+   "people": [
+    {
+     "name": "Dr. Josh Swindall",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.hartselletigers.org/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Karissa Lang",
+     "title": "Coordinator of Elementary Teaching & Learning",
+     "where": "district",
+     "source": "https://www.hartselletigers.org/curriculum-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0101740",
+   "name": "Henry County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.henrycountyboe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.henrycountyboe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0102190",
+   "name": "Macon County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.maconk12.org/",
+    "http://www.maconk12.org/District/Department/393-MC-Virtual-School",
+    "http://www.maconk12.org/District/Department/6-Finance/1483-Going-Green.html",
+    "https://www.maconk12.org/",
+    "https://www.maconk12.org/Coithelpdesk@maconk12.org"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0102490",
+   "name": "Mountain Brook City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mtnbrook.k12.al.us/",
+    "https://www.mtnbrook.k12.al.us/11179_4",
+    "https://www.mtnbrook.k12.al.us/32794_3",
+    "https://www.mtnbrook.k12.al.us/33604_3",
+    "https://www.mtnbrook.k12.al.us/43035_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0102640",
+   "name": "Ozark City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ozarkcityschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ozarkcityschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "0103210",
+   "name": "Tallapoosa County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tallapoosak12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tallapoosak12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0103420",
+   "name": "Tuscumbia City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tuscumbia.k12.al.us/",
+    "https://www.tuscumbia.k12.al.us/departments",
+    "https://www.tuscumbia.k12.al.us/departments/child-nutrition-program",
+    "https://www.tuscumbia.k12.al.us/departments/child-nutrition-program/breakfast-outreach",
+    "https://www.tuscumbia.k12.al.us/departments/child-nutrition-program/meal-prices"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0103510",
+   "name": "Wilcox County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.wilcoxboe.org/\nCall log:\nnavigating to \"http://www.wilcoxboe.org/\", "
+  },
+  {
+   "id": "0100009",
+   "name": "Al Inst Deaf And Blind",
+   "status": "thin_page",
+   "pages": [
+    "https://www.aidb.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.aidb.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0100012",
+   "name": "Boaz City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.boazk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.boazk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0100013",
+   "name": "Trussville City",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://trussvillecityschools.com/\", waiting until \"domcont"
+  },
+  {
+   "id": "0100030",
+   "name": "Alexander City",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://375 LEE ST\nCall log:\nnavigating to \"http://375 LEE ST\", waiting until \"d"
+  },
+  {
+   "id": "0100188",
+   "name": "Chickasaw City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.chickasawschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.chickasawschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "0100750",
+   "name": "Clay County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.claycoboe.org/en-US",
+    "https://www.claycoboe.org/en-US/pages/ffe4cb61-4e18-488b-aadc-8ee0b49e94c0"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0100810",
+   "name": "Coffee County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.coffeecountyschools.org/",
+    "https://www.coffeecountyschools.org/alabama-department-of-public-health",
+    "https://www.coffeecountyschools.org/curriculum-and-content-standards",
+    "https://www.coffeecountyschools.org/curriculum-and-content-standards-ho",
+    "https://www.coffeecountyschools.org/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0101680",
+   "name": "Greene County",
+   "status": "thin_page",
+   "pages": [
+    "https://greenecoboe.greene.k12.al.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'greenecoboe.greene.k12.al.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "0101760",
+   "name": "Homewood City",
+   "status": "found",
+   "pages": [
+    "https://www.homewood.k12.al.us/",
+    "https://www.homewood.k12.al.us/161959_2",
+    "https://www.homewood.k12.al.us/36745_1",
+    "https://www.homewood.k12.al.us/432035_2",
+    "https://www.homewood.k12.al.us/257289_3"
+   ],
+   "people": [
+    {
+     "name": "Kathryn Smith",
+     "title": "Director - Counseling & Student Services",
+     "where": "district",
+     "source": "https://www.homewood.k12.al.us/161959_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Tate",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.homewood.k12.al.us/161959_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

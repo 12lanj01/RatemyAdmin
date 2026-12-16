@@ -991,6 +991,365 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.lakeviewspartans.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2620880",
+   "name": "Lakeview Public Schools (Macomb)",
+   "status": "found",
+   "pages": [
+    "https://www.lakeviewpublicschools.org/",
+    "https://www.lakeviewpublicschools.org/apps/pages/index.jsp?uREC_ID=933320&type=d&pREC_ID=1266138",
+    "https://www.lakeviewpublicschools.org/apps/pages/index.jsp?uREC_ID=933371&type=d&pREC_ID=1266156",
+    "https://www.lakeviewpublicschools.org/apps/pages/index.jsp?uREC_ID=935550&type=d",
+    "https://www.lakeviewpublicschools.org/apps/pages/index.jsp?uREC_ID=935617&type=d&pREC_ID=1355859"
+   ],
+   "people": [
+    {
+     "name": "Devon M. DePerro",
+     "title": "Director of Special Education & Student Services",
+     "where": "district",
+     "source": "https://www.lakeviewpublicschools.org/apps/pages/index.jsp?uREC_ID=933320&type=d&pREC_ID=1266138",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Megan Myers",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.lakeviewpublicschools.org/apps/pages/index.jsp?uREC_ID=933320&type=d&pREC_ID=1266138",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Laura Woods",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.lakeviewpublicschools.org/apps/pages/index.jsp?uREC_ID=933371&type=d&pREC_ID=1266156",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2621120",
+   "name": "Lamphere Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.lamphereschools.org/",
+    "https://www.lamphereschools.org/o/lps/page/special-education",
+    "https://www.lamphereschools.org/page/assessments-and-resources",
+    "https://www.lamphereschools.org/page/central-administration",
+    "https://www.lamphereschools.org/page/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Jackie Sosin",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.lamphereschools.org/page/central-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2622050",
+   "name": "Lowell Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lowellschools.com/",
+    "https://www.lowellschools.com/our-district/departments/",
+    "https://www.lowellschools.com/our-district/departments/business-office/",
+    "https://www.lowellschools.com/our-district/departments/transportation/",
+    "https://www.lowellschools.com/our-district/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2624840",
+   "name": "Muskegon Public Schools of the City of",
+   "status": "found",
+   "pages": [
+    "https://muskegonpublicschools.org//",
+    "https://muskegonpublicschools.org/about-us/departments/",
+    "https://muskegonpublicschools.org/about-us/departments/athletics/",
+    "https://muskegonpublicschools.org/about-us/departments/finance/",
+    "https://muskegonpublicschools.org/about-us/departments/finance/non-bond-rfpbids/"
+   ],
+   "people": [
+    {
+     "name": "Keith Guy",
+     "title": "Athletic Director",
+     "where": "Muskegon High School",
+     "source": "https://muskegonpublicschools.org/about-us/departments/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2626190",
+   "name": "Oak Park School District of the City of",
+   "status": "found",
+   "pages": [
+    "https://www.oakparkschools.org//",
+    "https://www.oakparkschools.org/departments/",
+    "https://www.oakparkschools.org/departments/athletics/",
+    "https://www.oakparkschools.org/departments/businessfinance/",
+    "https://www.oakparkschools.org/departments/businessfinance/bids-and-proposals/"
+   ],
+   "people": [
+    {
+     "name": "Greg Carter",
+     "title": "Athletics Director",
+     "where": "Oak Park High School",
+     "source": "https://www.oakparkschools.org/departments/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2626280",
+   "name": "Okemos Public Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://okemosschools.net/\", waiting until \"domcontentloade"
+  },
+  {
+   "id": "2630090",
+   "name": "Romeo Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.romeok12.org/",
+    "https://www.romeok12.org/academic-services",
+    "https://www.romeok12.org/departments",
+    "https://www.romeok12.org/special-services-2",
+    "https://romeok12.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Mary Selden",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.romeok12.org/special-services-2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2632280",
+   "name": "South Redford School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southredford.org/",
+    "https://www.southredford.org/apps/pages/index.jsp?uREC_ID=1194299&type=d&pREC_ID=2712706"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2632820",
+   "name": "St. Johns Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.sjredwings.org//",
+    "https://www.sjredwings.org/our-district/curriculum/",
+    "https://www.sjredwings.org/our-district/specialeducation/",
+    "https://www.sjredwings.org/our-district/technology-services/technology-department-staff/",
+    "https://www.sjredwings.org/our-district/staffdirectory/"
+   ],
+   "people": [
+    {
+     "name": "Mary Garrigus",
+     "title": "Director of Special Education Services",
+     "where": "district",
+     "source": "https://www.sjredwings.org/our-district/specialeducation/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2635550",
+   "name": "Wayland Union Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://waylandunion.org/",
+    "https://waylandunion.org/departments/",
+    "https://waylandunion.org/departments/business-office/",
+    "https://waylandunion.org/departments/communications/",
+    "https://waylandunion.org/departments/communications/key-communicators-network/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2635940",
+   "name": "Western School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wsdpanthers.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wsdpanthers.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "2636570",
+   "name": "Wyoming Public Schools",
+   "status": "found",
+   "pages": [
+    "https://wyomingps.org//",
+    "https://wyomingps.org/district/student-services/",
+    "https://wyomingps.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Jason Maas",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://wyomingps.org/district/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680600",
+   "name": "Kalamazoo RESA",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kresa.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.kresa.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2602550",
+   "name": "Allendale Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.allendale.k12.mi.us/",
+    "https://www.allendale.k12.mi.us/district/administration/",
+    "https://www.allendale.k12.mi.us/district/administration/district-news/",
+    "https://www.allendale.k12.mi.us/district/administration/districtadministrationstaff/",
+    "https://www.allendale.k12.mi.us/district/administration/our-strategic-plan/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2603900",
+   "name": "Bangor Township Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bangorschools.org/",
+    "https://www.bangorschools.org/o/curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2604470",
+   "name": "Bedford Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bedford.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bedford.k12.mi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2604830",
+   "name": "Benton Harbor Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bhas.org/",
+    "https://www.bhas.org/o/bhas/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2604950",
+   "name": "Benzie County Central Schools",
+   "status": "found",
+   "pages": [
+    "https://benzieschools.net/",
+    "https://benzieschools.net/district/administration/",
+    "https://benzieschools.net/district/contact-us/",
+    "https://benzieschools.net/schools/betsie-valley-elementary/betsie-valley-staff-directory/",
+    "https://benzieschools.net/schools/high-school/high-school-staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Melinda Coger",
+     "title": "Early Childhood Director",
+     "where": "Betsie Valley Elementary",
+     "source": "https://benzieschools.net/schools/betsie-valley-elementary/betsie-valley-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Elijah Harris",
+     "title": "Athletic Director",
+     "where": "Benzie Central High School",
+     "source": "https://benzieschools.net/schools/high-school/high-school-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Evelyn Putney",
+     "title": "Michigan College Access Coordinator (MCAN)",
+     "where": "Benzie Central High School",
+     "source": "https://benzieschools.net/schools/high-school/high-school-staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2605780",
+   "name": "Big Rapids Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.brps.org/",
+    "https://www.brps.org/o/brps/page/curriculum",
+    "https://www.brps.org/o/brps/page/student-supports",
+    "https://www.brps.org/page/curriculum",
+    "https://www.brps.org/page/pecial-services"
+   ],
+   "people": [
+    {
+     "name": "Deb Tyson",
+     "title": "Director of Curriculum and Human Resources",
+     "where": "district",
+     "source": "https://www.brps.org/o/brps/page/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2607140",
+   "name": "Buchanan Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.buchananschools.com/",
+    "https://www.buchananschools.com/",
+    "https://www.buchananschools.com/district-curriculum/",
+    "https://www.buchananschools.com/reading-curriculum/",
+    "https://www.buchananschools.com/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Lacy Payne",
+     "title": "Director of Educational Services",
+     "where": "district",
+     "source": "https://www.buchananschools.com/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

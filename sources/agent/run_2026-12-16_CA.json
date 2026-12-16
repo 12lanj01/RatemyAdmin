@@ -851,6 +851,381 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "0641040",
+   "name": "Victor Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.vesd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.vesd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0600013",
+   "name": "Rocklin Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rocklinusd.org/",
+    "https://www.rocklinusd.org/Departments/Business-Services/Business-Operations/index.html",
+    "https://www.rocklinusd.org/Departments/Business-Services/Facilities-Maintenance--Operations/Facilities-Planning/index.html",
+    "https://www.rocklinusd.org/Departments/Business-Services/Facilities-Maintenance--Operations/Use-of-Facilities/index.html",
+    "https://www.rocklinusd.org/Departments/Business-Services/Facilities-Maintenance--Operations/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0604740",
+   "name": "Berkeley Unified",
+   "status": "found",
+   "pages": [
+    "https://www.berkeleyschools.net/",
+    "https://www.berkeleyschools.net/departments/",
+    "https://www.berkeleyschools.net/departments/bea-berkeley-evaluation-assessment/",
+    "https://www.berkeleyschools.net/departments/bea-berkeley-evaluation-assessment/family-guides-to-report-cards/",
+    "https://www.berkeleyschools.net/departments/benefits/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Lena Sweeney",
+     "title": "BREA Director",
+     "where": "district",
+     "source": "https://www.berkeleyschools.net/departments/bea-berkeley-evaluation-assessment/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0610050",
+   "name": "Covina-Valley Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.c-vusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.c-vusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0612960",
+   "name": "Etiwanda Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.etiwanda.k12.ca.us/",
+    "https://www.etiwanda.k12.ca.us/page/curriculum-and-instruction",
+    "https://www.etiwanda.k12.ca.us/page/special-programs",
+    "https://www.etiwanda.k12.ca.us/article/3261170",
+    "https://www.etiwanda.k12.ca.us/events?id=68104556"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0622110",
+   "name": "Livermore Valley Joint Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.livermoreschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.livermoreschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "0624540",
+   "name": "Menifee Union",
+   "status": "none_listed",
+   "pages": [
+    "https://www.menifeeusd.org/",
+    "https://www.menifeeusd.org/",
+    "https://www.menifeeusd.org/District/2469-sepac.html",
+    "https://www.menifeeusd.org/District/3218-Untitled.html",
+    "https://www.menifeeusd.org/District/3312-Deptartment-Fax.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0627810",
+   "name": "Oak Grove Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ogsd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ogsd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0629700",
+   "name": "Palos Verdes Peninsula Unified",
+   "status": "found",
+   "pages": [
+    "https://www.pvpusd.net/",
+    "https://www.pvpusd.net/apps/pages/index.jsp?uREC_ID=361574&type=d&pREC_ID=838203",
+    "https://www.pvpusd.net/apps/pages/index.jsp?uREC_ID=373713&type=d&pREC_ID=845760",
+    "https://www.pvpusd.net/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Kim Taylor",
+     "title": "Executive Director, Special Education Dept.",
+     "where": "district",
+     "source": "https://www.pvpusd.net/apps/pages/index.jsp?uREC_ID=361574&type=d&pREC_ID=838203",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip http://www.pvpusd.net/apps/staff/: TimeoutError; "
+  },
+  {
+   "id": "0629850",
+   "name": "Paramount Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.paramount.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.paramount.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "0639870",
+   "name": "Tulare City",
+   "status": "found",
+   "pages": [
+    "https://www.tcsdk8.org/",
+    "https://www.tcsdk8.org/apps/pages/index.jsp?uREC_ID=1099681&type=d&pREC_ID=1383404",
+    "https://www.tcsdk8.org/apps/pages/index.jsp?uREC_ID=1553278&type=d&pREC_ID=1679308",
+    "https://www.tcsdk8.org/apps/pages/index.jsp?uREC_ID=1101429&type=d&pREC_ID=1384096",
+    "https://www.tcsdk8.org/apps/pages/index.jsp?uREC_ID=1360001&type=d&pREC_ID=1384029"
+   ],
+   "people": [
+    {
+     "name": "Alyssa Baker",
+     "title": "Director of Special Education and Psychological Services",
+     "where": "district",
+     "source": "https://www.tcsdk8.org/apps/pages/index.jsp?uREC_ID=1099681&type=d&pREC_ID=1383404",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicolette Myers",
+     "title": "Coordinator of Special Education Related Services",
+     "where": "district",
+     "source": "https://www.tcsdk8.org/apps/pages/index.jsp?uREC_ID=1099681&type=d&pREC_ID=1383404",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisah Anaya",
+     "title": "Coordinator of Special Education Instruction and Compliance",
+     "where": "district",
+     "source": "https://www.tcsdk8.org/apps/pages/index.jsp?uREC_ID=1099681&type=d&pREC_ID=1383404",
+     "confidence": "high"
+    },
+    {
+     "name": "Debbie Portillo",
+     "title": "Director of Curriculum & Instruction & Professional Development",
+     "where": "district",
+     "source": "https://www.tcsdk8.org/apps/pages/index.jsp?uREC_ID=1553278&type=d&pREC_ID=1679308",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0640590",
+   "name": "Vacaville Unified",
+   "status": "found",
+   "pages": [
+    "https://www.vacavilleusd.org/",
+    "https://www.vacavilleusd.org/departments",
+    "https://www.vacavilleusd.org/departments/Student_Services_And_Supports",
+    "https://www.vacavilleusd.org/departments/Student_Services_And_Supports/children___youth_behavioral_health_initiative",
+    "https://www.vacavilleusd.org/departments/Student_Services_And_Supports/enrollment"
+   ],
+   "people": [
+    {
+     "name": "Aaron Toliver",
+     "title": "Intervention Career Readiness Coordinator II",
+     "where": "district",
+     "source": "https://www.vacavilleusd.org/departments/Student_Services_And_Supports",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Kamman",
+     "title": "Director of Student Attendance & Welfare",
+     "where": "district",
+     "source": "https://www.vacavilleusd.org/departments/Student_Services_And_Supports",
+     "confidence": "high"
+    },
+    {
+     "name": "Annaliese Vasquez",
+     "title": "Educational Services ELOP Program Coordinator",
+     "where": "district",
+     "source": "https://www.vacavilleusd.org/departments/Student_Services_And_Supports",
+     "confidence": "high"
+    },
+    {
+     "name": "Jose Gutierrez",
+     "title": "Student Services Coordinator II/Principal, Shereene Wilkerson Academy of Excellence",
+     "where": "Shereene Wilkerson Academy of Excellence",
+     "source": "https://www.vacavilleusd.org/departments/Student_Services_And_Supports",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0640740",
+   "name": "Vallejo City Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.vcusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.vcusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0643470",
+   "name": "Yuba City Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ycusd.org/",
+    "https://www.ycusd.org/Departments/Business-Services/Accounting/Accounting-Forms/index.html",
+    "https://www.ycusd.org/Departments/Business-Services/Accounting/Business-Downloads/index.html",
+    "https://www.ycusd.org/Departments/Business-Services/Accounting/District-Finances/index.html",
+    "https://www.ycusd.org/Departments/Business-Services/Accounting/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600019",
+   "name": "Dublin Unified",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600020",
+   "name": "Pleasanton Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pleasantonusd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pleasantonusd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0610620",
+   "name": "Davis Joint Unified",
+   "status": "found",
+   "pages": [
+    "https://www.djusd.net/",
+    "http://djusd.net/departments/business_services/tax_exemptions",
+    "https://www.djusd.net/about/governance/administration",
+    "https://www.djusd.net/departments",
+    "https://www.djusd.net/departments/Instructional_Services"
+   ],
+   "people": [
+    {
+     "name": "Matt Duffy",
+     "title": "Executive Director of Secondary Education and Leadership",
+     "where": "district",
+     "source": "https://www.djusd.net/about/governance/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Roseen",
+     "title": "Director of Elementary Education and Leadership",
+     "where": "district",
+     "source": "https://www.djusd.net/about/governance/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Rob Kinder",
+     "title": "Director of Alternative and Adult Education/Principal of King/Adult Ed",
+     "where": "district",
+     "source": "https://www.djusd.net/about/governance/administration",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Maria Luquin",
+     "title": "Director of Multilingual Education and Categorical Programs",
+     "where": "district",
+     "source": "https://www.djusd.net/about/governance/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Dhah",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.djusd.net/about/governance/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Cara Messmore",
+     "title": "Executive Director of Student Services",
+     "where": "district",
+     "source": "https://www.djusd.net/about/governance/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenn Mullin",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.djusd.net/about/governance/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0621000",
+   "name": "Las Virgenes Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lvusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lvusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0622740",
+   "name": "Los Banos Unified",
+   "status": "found",
+   "pages": [
+    "https://www.losbanosusd.k12.ca.us/",
+    "https://www.losbanosusd.k12.ca.us/page/certificated-department",
+    "https://www.losbanosusd.k12.ca.us/page/classified-department",
+    "https://www.losbanosusd.k12.ca.us/page/curriculum",
+    "https://www.losbanosusd.k12.ca.us/page/department-of-rehabilitation-tpp"
+   ],
+   "people": [
+    {
+     "name": "Francine Baker",
+     "title": "Coordinator of Community Schools",
+     "where": "district",
+     "source": "https://www.losbanosusd.k12.ca.us/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0623160",
+   "name": "Lynwood Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://mylusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'mylusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ver'"
   }
  ]
 }

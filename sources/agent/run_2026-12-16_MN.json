@@ -442,6 +442,390 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2700017",
+   "name": "Chisago Lakes School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd2144.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd2144.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "2709510",
+   "name": "Columbia Heights Public School Dist",
+   "status": "thin_page",
+   "pages": [
+    "https://www.colheights.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.colheights.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2714970",
+   "name": "HUTCHINSON PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd423.org/",
+    "http://isd423.org/district-directory/",
+    "https://www.isd423.org/district-contact-us/",
+    "https://www.isd423.org/district-directory/",
+    "https://www.isd423.org/district-directory/isd-foundation/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2730510",
+   "name": "RED LAKE PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.redlake.k12.mn.us/",
+    "https://www.redlake.k12.mn.us/page/it-department",
+    "https://www.redlake.k12.mn.us/page/special-services"
+   ],
+   "people": [
+    {
+     "name": "Dr. Dustin Hinckley",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.redlake.k12.mn.us/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2731750",
+   "name": "RICHFIELD PUBLIC SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.richfieldschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.richfieldschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2733870",
+   "name": "St. Peter Public School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.stpeterschools.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'Too Many Requests'"
+  },
+  {
+   "id": "2741460",
+   "name": "WACONIA PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://isd110.org/",
+    "https://isd110.org/about-us/district-leadership",
+    "https://isd110.org/community-education/wildcat-preschool/wildcat-preschool-curriculum",
+    "https://isd110.org/departments/buildings-grounds",
+    "https://isd110.org/departments/business-finance"
+   ],
+   "people": [
+    {
+     "name": "Erika Nesvig",
+     "title": "Director of Educational Services",
+     "where": "district",
+     "source": "https://isd110.org/about-us/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Paul Tordoff",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://isd110.org/about-us/district-leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700008",
+   "name": "ST. LOUIS COUNTY SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://isd2142.net/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "2700045",
+   "name": "Meeker and Wright Special Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mawseco.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mawseco.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2700117",
+   "name": "Minnesota Transitions Charter Sch",
+   "status": "found",
+   "pages": [
+    "https://mtcs.org/",
+    "https://mtcs.org/special-services/",
+    "https://mtcs.org/mtcs-staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Erin Copeland",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://mtcs.org/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Gross",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://mtcs.org/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mat Coderre",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://mtcs.org/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Hailey Spiros",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://mtcs.org/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Wollak",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://mtcs.org/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Brandi Kreuger",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://mtcs.org/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nancy Buselmeier",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://mtcs.org/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sheila Rahn",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://mtcs.org/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Traci Gray",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://mtcs.org/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Erla Cable",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://mtcs.org/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelsey Bennett",
+     "title": "Director of Curriculum, Instruction, and Compliance",
+     "where": "district",
+     "source": "https://mtcs.org/mtcs-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Copeland",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://mtcs.org/mtcs-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Miller",
+     "title": "Assistant Director & Director of ELL",
+     "where": "district",
+     "source": "https://mtcs.org/mtcs-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Maggie Holbeck",
+     "title": "MTSS Coordinator",
+     "where": "district",
+     "source": "https://mtcs.org/mtcs-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lindsey Hammerschmidt",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://mtcs.org/mtcs-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Leah Busse",
+     "title": "Assistant Director of Technology and Assessment",
+     "where": "district",
+     "source": "https://mtcs.org/mtcs-staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700413",
+   "name": "Sherburne and Northern Wright Speci",
+   "status": "thin_page",
+   "pages": [
+    "https://snwsec.monticello.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'snwsec.monticello.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "2702970",
+   "name": "Albert Lea Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.alschools.org/",
+    "https://www.alschools.org/page/curriculum",
+    "https://www.alschools.org/page/early-childhood-special-education-ecse",
+    "https://www.alschools.org/page/special-education",
+    "https://www.alschools.org/page/special-education-advisory-council-seac"
+   ],
+   "people": [
+    {
+     "name": "Heather Harms",
+     "title": "Assistant Director of Student Services",
+     "where": "district",
+     "source": "https://www.alschools.org/page/early-childhood-special-education-ecse",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2711820",
+   "name": "Farmington Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.farmington.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.farmington.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2744070",
+   "name": "Winona Area Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.winona.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.winona.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2709420",
+   "name": "Cloquet Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd94.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2715030",
+   "name": "Inver Grove Heights Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd199.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd199.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2721390",
+   "name": "Monticello Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.monticello.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.monticello.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2722920",
+   "name": "Westonka Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.westonka.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.westonka.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2791353",
+   "name": "RIVER BEND EDUCATION DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.rbed6049.org/",
+    "https://www.rbed6049.org/special-education-2-0/",
+    "https://www.rbed6049.org/directory/doug-hazen/",
+    "https://www.rbed6049.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Doug Hazen",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.rbed6049.org/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700073",
+   "name": "Mid-State Education District",
+   "status": "found",
+   "pages": [
+    "https://www.midstate.k12.mn.us/",
+    "https://www.midstate.k12.mn.us/business-office",
+    "https://www.midstate.k12.mn.us/family-resources",
+    "https://www.midstate.k12.mn.us/special-education",
+    "https://www.midstate.k12.mn.us/contact"
+   ],
+   "people": [
+    {
+     "name": "Elizabeth Kabus",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.midstate.k12.mn.us/contact",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

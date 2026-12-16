@@ -864,6 +864,364 @@
    ],
    "people": [],
    "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500068",
+   "name": "EMERSON TAYLOR BRADLEY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.etbsd.org/",
+    "https://www.etbsd.org/apps/departments/index.jsp?show=SEC",
+    "https://www.etbsd.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "April Whitlock",
+     "title": "Federal Programs/Testing Coordinator",
+     "where": "district",
+     "source": "https://www.etbsd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Henderson",
+     "title": "Literacy Specialist/ESOL Coordinator",
+     "where": "district",
+     "source": "https://www.etbsd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Micah Roberts",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.etbsd.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500409",
+   "name": "COLLEGE PREPARATORY ACADEMIES OF ARKANSAS",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.responsiveedar.com/\nCall log:\nnavigating to \"http://www.responsiveed"
+  },
+  {
+   "id": "0504380",
+   "name": "CLARKSVILLE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.csdar.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0505680",
+   "name": "EL DORADO SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.eldoradopublicschools.org/",
+    "https://www.eldoradopublicschools.org/page/administration"
+   ],
+   "people": [
+    {
+     "name": "SHERRY FLOSS",
+     "title": "Director Federal Programs",
+     "where": "district",
+     "source": "https://www.eldoradopublicschools.org/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "JENNIFER LEE",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.eldoradopublicschools.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "AMY SANCHEZ",
+     "title": "Director of Special Programs and School Improvement",
+     "where": "district",
+     "source": "https://www.eldoradopublicschools.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "KATIE KING",
+     "title": "G.T. Coordinator",
+     "where": "district",
+     "source": "https://www.eldoradopublicschools.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "SHAWN LAMKIN",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.eldoradopublicschools.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "ELLIOT JACOBS",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.eldoradopublicschools.org/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0506090",
+   "name": "FARMINGTON SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.farmcards.org/",
+    "https://www.farmcards.org/page/transportationdepartment"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0507890",
+   "name": "HOT SPRINGS SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.hssd.net/",
+    "https://www.hssd.net/67072_3",
+    "https://www.hssd.net/91165_3",
+    "https://www.hssd.net/98898_2"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Vashanti Williams",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.hssd.net/91165_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Sandra Billie",
+     "title": "Director of School Based Mental Health, Admin",
+     "where": "Langston Elementary Leadership Academy",
+     "source": "https://www.hssd.net/98898_2",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0508130",
+   "name": "HUNTSVILLE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.huntsvilleschooldistrict.org/",
+    "https://www.huntsvilleschooldistrict.org/o/hsd/page/district-leadership",
+    "https://www.huntsvilleschooldistrict.org/staff"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0508240",
+   "name": "JASPER SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jasper.k12.ar.us/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0508610",
+   "name": "LAKE HAMILTON SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.lhwolves.net/",
+    "https://www.lhwolves.net/events?id=64125773",
+    "https://www.lhwolves.net/page/special-services",
+    "https://www.lhwolves.net/staff"
+   ],
+   "people": [
+    {
+     "name": "Lisa Huffmaster",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.lhwolves.net/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Monya Clifton",
+     "title": "Assistant Director of Special Services and 504 Coordinator",
+     "where": "district",
+     "source": "https://www.lhwolves.net/page/special-services",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jane Balgavy",
+     "title": "Director of Educator Effectiveness & Fine Arts",
+     "where": "district",
+     "source": "https://www.lhwolves.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Frankie Glover",
+     "title": "Director of Instruction (K - 5th Grade) & Federal Programs",
+     "where": "district",
+     "source": "https://www.lhwolves.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Kiley Hill",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.lhwolves.net/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0509390",
+   "name": "MARION SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.msd3.org/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Latoya Beale",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.msd3.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0512210",
+   "name": "SEARCY SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.searcyschools.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; title: 'Just a moment...'; text: 'www.searcyschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0513080",
+   "name": "GREENE COUNTY TECH SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gctsd.k12.ar.us/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0513530",
+   "name": "VILONIA SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.viloniaschools.org/"
+   ],
+   "people": [
+    {
+     "name": "John Sweeney",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.viloniaschools.org/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0514140",
+   "name": "WHITE HALL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.whitehallsd.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500006",
+   "name": "WARREN SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.warrensd.org/",
+    "https://www.warrensd.org/departments",
+    "https://www.warrensd.org/special-services",
+    "https://www.warrensd.org/technology-department"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500019",
+   "name": "BATESVILLE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.batesvilleschools.com/",
+    "https://www.batesvilleschools.com/325318_2",
+    "https://www.batesvilleschools.com/88825_1",
+    "https://www.batesvilleschools.com/departments"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500042",
+   "name": "HAMBURG SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://hsdlions.org/",
+    "https://hsdlions.org/administration-office",
+    "https://hsdlions.org/departments",
+    "https://hsdlions.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=95557593"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500044",
+   "name": "MAGNOLIA SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.magnoliaschools.net/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500049",
+   "name": "DE QUEEN SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dequeenleopards.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500078",
+   "name": "HAAS HALL ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://haashall.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
   }
  ]
 }
