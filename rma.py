@@ -15,7 +15,7 @@ import argparse, asyncio, csv, json, os, re, sqlite3, sys, time, urllib.parse, u
 from collections import defaultdict
 from pathlib import Path
 
-from roles import classify, looks_like_name, clean_name, clean_title, fix_split_name, name_key
+from roles import classify, looks_like_name, clean_name, clean_title, fix_split_name, name_key, NONADMIN
 
 DB = Path(os.environ.get("RMA_DB") or Path(__file__).with_name("rma.sqlite"))   # RMA_DB: test on a copy
 UA = "RateMyAdminBot/0.1 (+contact: claudelanks@gmail.com)"
@@ -161,6 +161,8 @@ def extract_people(html, base_url):
                 if looks_like_name(lines[j]):
                     break               # hit another person before finding a title
                 role = classify(lines[j])
+                if not role and NONADMIN.search(lines[j]):
+                    break               # their own title or heading says office staff (Bayonne, Dec 2026)
                 if role:
                     nm = clean_name(l)
                     named.add(nm); seen.add((nm, role))
