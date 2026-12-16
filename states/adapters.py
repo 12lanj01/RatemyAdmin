@@ -632,6 +632,36 @@ def me(ids):
             "Superintendent", "superintendent", ME_SUPTS
 me.url = ME_STAFF
 
+MA_PEOPLE = "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+# DESE Profiles People Search function code -> (role, title)
+MA_FUNCTIONS = {"01": ("superintendent", "Superintendent"), "02": ("central_office", "Assistant Superintendent"),
+                "11": ("central_office", "School Business Official"), "82": ("central_office", "Human Resources Director"),
+                "22": ("principal", "Principal"), "03": ("supervisor", "Curriculum Director"),
+                "05": ("supervisor", "Special Education Director"), "07": ("supervisor", "Career and Technical Education Director"),
+                "09": ("supervisor", "Guidance Director")}
+
+
+def ma(ids):
+    """Massachusetts DESE School and District Profiles, People Search by function (all results on one page).
+    Each result names the organization with its 8-digit DESE code: ....0000 is a district, anything else a school."""
+    import html as htmllib
+    for fn, (role, title) in MA_FUNCTIONS.items():
+        r, _ = aspnet_post(MA_PEOPLE, {"ctl00$ContentPlaceHolder1$functions": fn},
+                           {"ctl00$ContentPlaceHolder1$peopleOrgBtn": "Get Results"})
+        blocks = re.split(r"<a href='/home\.aspx\?orgTypeCode=", r.text)[1:]
+        print(f"  MA {title}: {len(blocks)} organizations")
+        for b in blocks:
+            m = re.match(r"(\d+)&orgCode=(\d{8})", b)
+            if not m:
+                continue
+            code = m.group(2)
+            org = ids.state("MA", "L", code[:4]) if code.endswith("0000") else ids.state("MA", "S", code)
+            for label, name in re.findall(r"<span class='bold'>([^<:]+):</span>&#160;([^<]+)", b):
+                if label.strip().lower() != title.lower():
+                    continue
+                yield org, person(htmllib.unescape(name)), title, role
+ma.url = MA_PEOPLE
+
 MO_REPORTS = {"district": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=ee8cf509-bf32-455e-b49e-c366a23b37db",
               "building": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=9cebc711-eb02-48bd-ae0e-47f11d8ef9f4"}
 
@@ -756,7 +786,7 @@ def mo(ids):
         yield org, last_first_fix(person(r.get("PRINFN"), r.get("PRINLN")), "MO"), title, role, b_url
 mo.url = MO_REPORTS["building"]
 
-ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "WI-staff": wi_staff, "MO": mo, "MT": mt, "ME": me}
+ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "WI-staff": wi_staff, "MO": mo, "MT": mt, "ME": me, "MA": ma}
 
 
 # ---------- load ----------
