@@ -409,6 +409,326 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "5604450",
+   "name": "Fremont County School District #14",
+   "status": "found",
+   "pages": [
+    "https://www.wyomingindianschools.com/",
+    "https://www.wyomingindianschools.com/page/central-office-staff",
+    "https://www.wyomingindianschools.com/page/culture-department",
+    "https://www.wyomingindianschools.com/page/curriculum-instruction-assessment2",
+    "https://www.wyomingindianschools.com/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Daryl Michael",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.wyomingindianschools.com/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5605700",
+   "name": "Fremont County School District #24",
+   "status": "found",
+   "pages": [
+    "https://www.shoshonischools.org/"
+   ],
+   "people": [
+    {
+     "name": "Matt Mason",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.shoshonischools.org/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5606090",
+   "name": "Weston County School District #7",
+   "status": "found",
+   "pages": [
+    "https://www.weston7.org/",
+    "https://www.weston7.org/staff"
+   ],
+   "people": [
+    {
+     "name": "ERIN BRINSON",
+     "title": "Special Education Director/ Teacher",
+     "where": "district",
+     "source": "https://www.weston7.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5600960",
+   "name": "Fremont County School District #38",
+   "status": "none_listed",
+   "pages": [
+    "https://www.arapahoeschools.com/",
+    "http://arapahoeschools.com/46025",
+    "https://www.arapahoeschools.com/158332_3",
+    "https://www.arapahoeschools.com/business-department",
+    "https://www.arapahoeschools.com/business-department-home"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5601090",
+   "name": "Big Horn County School District #4",
+   "status": "found",
+   "pages": [
+    "https://www.bgh4.org/",
+    "https://www.bgh4.org/page/administration",
+    "https://www.bgh4.org/page/departments",
+    "https://www.bgh4.org/page/special-education",
+    "https://www.bgh4.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Katie Seeley",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.bgh4.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Dawn Thur",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.bgh4.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "NOVAREE CHRISTOPHERSON",
+     "title": "21st CCLC Program Coordinator",
+     "where": "district",
+     "source": "https://www.bgh4.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5604500",
+   "name": "Uinta County School District #4",
+   "status": "none_listed",
+   "pages": [
+    "https://www.uinta4.com/",
+    "https://www.uinta4.com/departments",
+    "https://www.uinta4.com/departments/business_office",
+    "https://www.uinta4.com/departments/business_office/district_faculty",
+    "https://www.uinta4.com/departments/business_office/job_opportunities"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5680251",
+   "name": "Wyoming Department of Family Services",
+   "status": "none_listed",
+   "pages": [
+    "https://dfs.wyo.gov/",
+    "https://dfs.wyo.gov/",
+    "https://dfs.wyo.gov/about/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5600005",
+   "name": "Wyoming Department of Health",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://wdh.state.wy.us/\nCall log:\nnavigating to \"http://wdh.state.wy.us/\", wait"
+  },
+  {
+   "id": "5600009",
+   "name": "Cathedral Home for Children - Administration Office",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cathedralhome.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5600015",
+   "name": "Red Top Meadows - Administration Office",
+   "status": "none_listed",
+   "pages": [
+    "https://tetonyouthandfamilyservices.org/",
+    "https://tetonyouthandfamilyservices.org/jackson-hole-leadership-program/",
+    "https://tetonyouthandfamilyservices.org/contact-tyfs/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5604380",
+   "name": "Park County School District #16",
+   "status": "none_listed",
+   "pages": [
+    "https://www.park16.k12.wy.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5605680",
+   "name": "Sheridan County School District #3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sheridan3.com/",
+    "https://www.sheridan3.com/page/curriculum",
+    "https://www.sheridan3.com/page/student-services-and-counseling"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5680252",
+   "name": "Youth Emergency Services Inc. - Administration Office",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_EMPTY_RESPONSE at http://www.youthemergencyservices.org/\nCall log:\nnavigating to \"http://www.youthem"
+  },
+  {
+   "id": "5680253",
+   "name": "Wyoming Behavioral Institute - Administration Office",
+   "status": "none_listed",
+   "pages": [
+    "https://wbihelp.com/",
+    "https://wbihelp.com/about-us/leadership-team/",
+    "https://wbihelp.com/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5680255",
+   "name": "Rite of Passage",
+   "status": "found",
+   "pages": [
+    "https://riteofpassage.com/",
+    "https://riteofpassage.com/leadership/"
+   ],
+   "people": [
+    {
+     "name": "DR. TRACY BENNETT",
+     "title": "Director of Education",
+     "where": "district",
+     "source": "https://riteofpassage.com/leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5680257",
+   "name": "Cheyenne Classical Academy",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5680258",
+   "name": "Wyoming Classical Academy",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5680259",
+   "name": "Prairie View Community School",
+   "status": "found",
+   "pages": [
+    "https://prairieviewschool.org/",
+    "https://prairieviewschool.org/activities/ctsos",
+    "https://prairieviewschool.org/about/team",
+    "https://prairieviewschool.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Brittany West",
+     "title": "ASSISTANT ADMINISTRATOR / PBL COORDINATOR",
+     "where": "district",
+     "source": "https://prairieviewschool.org/about/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Alisha Rafael",
+     "title": "SPED COORDINATOR",
+     "where": "district",
+     "source": "https://prairieviewschool.org/about/team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5680260",
+   "name": "Wyoming Classical Academy Alpine",
+   "status": "none_listed",
+   "pages": [
+    "https://academica.org/",
+    "https://academica.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5601260",
+   "name": "Sublette County School District #9",
+   "status": "found",
+   "pages": [
+    "https://www.sublette9.org/",
+    "https://www.sublette9.org/apps/staff/",
+    "https://www.sublette9.org/apps/pages/index.jsp?uREC_ID=4445750&type=d&pREC_ID=2686117",
+    "https://www.sublette9.org/apps/pages/index.jsp?uREC_ID=4446242&type=d&pREC_ID=2687124",
+    "https://www.sublette9.org/apps/pages/index.jsp?uREC_ID=4446242&type=d&pREC_ID=2687126"
+   ],
+   "people": [
+    {
+     "name": "Scott Jolley",
+     "title": "Special Education Director / McKinney Vento Homeless Liaison",
+     "where": "district",
+     "source": "https://www.sublette9.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Jolley",
+     "title": "Special Education Director / McKinney Vento Homeless Liaison",
+     "where": "district",
+     "source": "https://www.sublette9.org/apps/pages/index.jsp?uREC_ID=4445750&type=d&pREC_ID=2686117",
+     "confidence": "high"
+    },
+    {
+     "name": "Natalie Sims",
+     "title": "21st Century Grant Coordinator",
+     "where": "district",
+     "source": "https://www.sublette9.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

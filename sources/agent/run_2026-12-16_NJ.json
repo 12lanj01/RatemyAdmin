@@ -351,6 +351,472 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3405640",
+   "name": "Freehold Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.freeholdtwp.k12.nj.us/",
+    "https://www.freeholdtwp.k12.nj.us/apps/pages/index.jsp?uREC_ID=3722002&type=d&pREC_ID=2429743",
+    "https://www.freeholdtwp.k12.nj.us/apps/pages/index.jsp?uREC_ID=3722002&type=d&pREC_ID=2429769"
+   ],
+   "people": [
+    {
+     "name": "Christine Cleffi",
+     "title": "Director of Educational Services",
+     "where": "district",
+     "source": "https://www.freeholdtwp.k12.nj.us/apps/pages/index.jsp?uREC_ID=3722002&type=d&pREC_ID=2429743",
+     "confidence": "high"
+    },
+    {
+     "name": "Christine Tattoli-Rising",
+     "title": "Supervisor of English Language Arts and Social Studies",
+     "where": "district",
+     "source": "https://www.freeholdtwp.k12.nj.us/apps/pages/index.jsp?uREC_ID=3722002&type=d&pREC_ID=2429769",
+     "confidence": "high"
+    },
+    {
+     "name": "Bonnie Hohenshilt",
+     "title": "Supervisor of Mathematics and Science",
+     "where": "district",
+     "source": "https://www.freeholdtwp.k12.nj.us/apps/pages/index.jsp?uREC_ID=3722002&type=d&pREC_ID=2429769",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Lawlor",
+     "title": "Supervisor of Educational Services & Intervention",
+     "where": "district",
+     "source": "https://www.freeholdtwp.k12.nj.us/apps/pages/index.jsp?uREC_ID=3722002&type=d&pREC_ID=2429769",
+     "confidence": "high"
+    },
+    {
+     "name": "Jaclyn Doyle",
+     "title": "Instructional Coordinators - Elementary",
+     "where": "district",
+     "source": "https://www.freeholdtwp.k12.nj.us/apps/pages/index.jsp?uREC_ID=3722002&type=d&pREC_ID=2429769",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Angela Romanowski",
+     "title": "Instructional Coordinators - Elementary",
+     "where": "district",
+     "source": "https://www.freeholdtwp.k12.nj.us/apps/pages/index.jsp?uREC_ID=3722002&type=d&pREC_ID=2429769",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Karen Nightingale",
+     "title": "Instructional Coordinators - Middle School",
+     "where": "district",
+     "source": "https://www.freeholdtwp.k12.nj.us/apps/pages/index.jsp?uREC_ID=3722002&type=d&pREC_ID=2429769",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Jennifer Sahlin",
+     "title": "Instructional Coordinators - Middle School",
+     "where": "district",
+     "source": "https://www.freeholdtwp.k12.nj.us/apps/pages/index.jsp?uREC_ID=3722002&type=d&pREC_ID=2429769",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3407570",
+   "name": "Hudson County Schools of Technology School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.hcstonline.org/\", waiting until \"domcontentload"
+  },
+  {
+   "id": "3409390",
+   "name": "Manalapan-Englishtown Regional School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mersnj.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mersnj.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3410950",
+   "name": "Mount Laurel Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.mtlaurelschools.org/",
+    "https://www.mtlaurelschools.org/",
+    "https://www.mtlaurelschools.org/ChildStudyTeam.aspx",
+    "https://www.mtlaurelschools.org/Controls/SchoolBusinessAdministratorStaff1.aspx",
+    "https://www.mtlaurelschools.org/CurriculumAssessment.aspx"
+   ],
+   "people": [
+    {
+     "name": "Patricia Piserchia",
+     "title": "Interim Director of Special Education and Student Services",
+     "where": "district",
+     "source": "https://www.mtlaurelschools.org/ChildStudyTeam.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3411460",
+   "name": "North Bergen School District",
+   "status": "found",
+   "pages": [
+    "https://www.northbergen.k12.nj.us/",
+    "https://www.northbergen.k12.nj.us/apps/pages/index.jsp?uREC_ID=1211803&type=d&pREC_ID=1770420",
+    "https://www.northbergen.k12.nj.us/apps/pages/index.jsp?uREC_ID=1211821&type=d&pREC_ID=1770442",
+    "https://www.northbergen.k12.nj.us/apps/pages/index.jsp?uREC_ID=1475237&type=d",
+    "https://www.northbergen.k12.nj.us/apps/pages/index.jsp?uREC_ID=1475237&type=d&pREC_ID=1627351"
+   ],
+   "people": [
+    {
+     "name": "Frances Clavero",
+     "title": "Director of Special Services",
+     "where": "Lincoln School",
+     "source": "https://www.northbergen.k12.nj.us/apps/pages/index.jsp?uREC_ID=1475237&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Miller",
+     "title": "District Supervisor of Special Services",
+     "where": "Lincoln School",
+     "source": "https://www.northbergen.k12.nj.us/apps/pages/index.jsp?uREC_ID=1475237&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Imane Doukali",
+     "title": "District Supervisor of Special Services",
+     "where": "McKinley School",
+     "source": "https://www.northbergen.k12.nj.us/apps/pages/index.jsp?uREC_ID=1475237&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3413680",
+   "name": "Hazlet Township Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hazlet.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3414280",
+   "name": "Roselle Public School District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.roselleschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3417500",
+   "name": "Monmouth County Vocational School District",
+   "status": "found",
+   "pages": [
+    "https://www.mcvsd.org/",
+    "https://www.mcvsd.org/page/administration",
+    "https://www.mcvsd.org/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Dr. Deborah E. Bleisnick",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.mcvsd.org/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3418000",
+   "name": "Willingboro Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.willingboroschools.org/",
+    "https://www.willingboroschools.org/page/guidance-department-page",
+    "https://www.willingboroschools.org/page/human-resources-department",
+    "https://www.willingboroschools.org/page/office-of-curriculum-instruction",
+    "https://www.willingboroschools.org/page/office-of-operations"
+   ],
+   "people": [
+    {
+     "name": "Teresa-Anne Lucas",
+     "title": "Director of Guidance and School Counseling Services",
+     "where": "district",
+     "source": "https://www.willingboroschools.org/page/guidance-department-page",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. ShaSharaa Blackshear",
+     "title": "Director of Early Childhood Education",
+     "where": "district",
+     "source": "https://www.willingboroschools.org/page/office-of-curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle-Anne Spring",
+     "title": "Senior Lead Educator of Mathematics & World Language",
+     "where": "district",
+     "source": "https://www.willingboroschools.org/page/office-of-curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Malissa Farrish",
+     "title": "Senior Lead Educator of Humanities, English as a Second Language, & Intervention",
+     "where": "district",
+     "source": "https://www.willingboroschools.org/page/office-of-curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Brandon",
+     "title": "Senior Lead Educator of Science, Gifted & Talented, and State Testing",
+     "where": "district",
+     "source": "https://www.willingboroschools.org/page/office-of-curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Jaqueline Howard",
+     "title": "Director of Career & Technical Education (C.T.E) and Secondary Programs",
+     "where": "district",
+     "source": "https://www.willingboroschools.org/page/office-of-operations",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Ellis Brown",
+     "title": "Director of Athletics, Health, & PE",
+     "where": "district",
+     "source": "https://www.willingboroschools.org/page/office-of-operations",
+     "confidence": "high"
+    },
+    {
+     "name": "Tahiyyah Callaway",
+     "title": "McKinney-Vento, Transition Coordinator, & Attendance & Truancy Officer",
+     "where": "district",
+     "source": "https://www.willingboroschools.org/page/office-of-operations",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3407290",
+   "name": "Hillside Public School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3408400",
+   "name": "Lawrence Township Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ltps.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ltps.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "3409750",
+   "name": "Matawan-Aberdeen Regional School District",
+   "status": "found",
+   "pages": [
+    "https://www.marsd.org/",
+    "https://www.marsd.org/article/3648577",
+    "https://www.marsd.org/page/administration",
+    "https://www.marsd.org/page/curriculum-instruction",
+    "https://www.marsd.org/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Ms. Maggie Lazur",
+     "title": "Director of Early Childhood",
+     "where": "district",
+     "source": "https://www.marsd.org/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Sean Cronin",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.marsd.org/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Jessie Zitarosa",
+     "title": "Director of Assessment & Evaluation",
+     "where": "district",
+     "source": "https://www.marsd.org/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Steffich",
+     "title": "Director of Student Services & Programs",
+     "where": "district",
+     "source": "https://www.marsd.org/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Annie Trezza",
+     "title": "Supervisor of Student Services & Programs",
+     "where": "district",
+     "source": "https://www.marsd.org/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3410650",
+   "name": "Montville Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.montville.net/",
+    "https://www.montville.net/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3411160",
+   "name": "Neptune Township School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3414340",
+   "name": "Roxbury Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.roxbury.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.roxbury.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "3417520",
+   "name": "West Milford Township Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.wmtps.org/",
+    "https://www.wmtps.org/documents/our-district/business-administrator/document-library/719218",
+    "https://www.wmtps.org/documents/special-services/parent-resources/p.r.i.s.e.-(parental-rights-in-special-education)/718872",
+    "https://www.wmtps.org/page/administrative-teams",
+    "https://www.wmtps.org/page/business-administrator"
+   ],
+   "people": [
+    {
+     "name": "Oliver Pruksarnukul",
+     "title": "Anti-Bullying Coordinator",
+     "where": "West Milford High School",
+     "source": "https://www.wmtps.org/",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3401450",
+   "name": "Bergen County Special Services School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bergen.org/site/Defaultda12.html?PageID=11"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3401650",
+   "name": "Bernards Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bernardsboe.com/",
+    "https://www.bernardsboe.com/events?id=62604793"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3402820",
+   "name": "Carteret Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.carteretschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.carteretschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3403150",
+   "name": "Clark Township Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.clarkschools.org/",
+    "https://www.clarkschools.org/page/curriculum-technology-and-assessment",
+    "https://www.clarkschools.org/page/special-services",
+    "https://www.clarkschools.org/page/our-team",
+    "https://www.clarkschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Andrew Amendola",
+     "title": "Director of School Counseling Services and Assessment",
+     "where": "district",
+     "source": "https://www.clarkschools.org/page/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Heather Austin",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.clarkschools.org/page/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Gus Kalikas",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.clarkschools.org/page/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Kevin Tenpenny",
+     "title": "Director of Instructional Operations",
+     "where": "district",
+     "source": "https://www.clarkschools.org/page/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Christine Casale Broski",
+     "title": "Superv. of Ed. Initiatives",
+     "where": "district",
+     "source": "https://www.clarkschools.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

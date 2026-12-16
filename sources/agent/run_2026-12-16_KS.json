@@ -286,6 +286,286 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2007560",
+   "name": "Hugoton Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd210.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2007590",
+   "name": "Humboldt",
+   "status": "found",
+   "pages": [
+    "https://www.usd258.net/",
+    "https://www.usd258.net/documents/curriculum/mathematics/622534",
+    "https://www.usd258.net/documents/curriculum/physical-education/622536",
+    "https://www.usd258.net/documents/curriculum/practical-arts%2Ffine-arts/622537",
+    "https://www.usd258.net/documents/curriculum/reading/622542"
+   ],
+   "people": [
+    {
+     "name": "Mr. Meadows",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.usd258.net/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2007740",
+   "name": "Iola",
+   "status": "found",
+   "pages": [
+    "https://www.usd257.org/",
+    "https://www.usd257.org/administration",
+    "https://www.usd257.org/business-department",
+    "https://www.usd257.org/business-department-home",
+    "https://www.usd257.org/central-office-staff"
+   ],
+   "people": [
+    {
+     "name": "Jenna Higginbotham",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.usd257.org/central-office-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2007970",
+   "name": "Kaw Valley",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd321.com/",
+    "https://www.usd321.com/article/981659"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2008250",
+   "name": "Prairie View",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pv362.org/",
+    "https://www.pv362.org/page/district-office"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2009030",
+   "name": "Lyons",
+   "status": "found",
+   "pages": [
+    "https://www.usd405.com/",
+    "https://www.usd405.com/page/contact-us",
+    "https://www.usd405.com/page/frisbie-education-center"
+   ],
+   "people": [
+    {
+     "name": "Brandt Rogers",
+     "title": "Asst. Principal/Athletic Director",
+     "where": "Lyons High School",
+     "source": "https://www.usd405.com/page/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Amber Pflughoeft",
+     "title": "Asst. Principal/Athletic Director",
+     "where": "Lyons Middle School",
+     "source": "https://www.usd405.com/page/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2009510",
+   "name": "Jefferson West",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd340.org/",
+    "https://www.usd340.org/page/administrative-office",
+    "https://www.usd340.org/page/jf-county-health-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2010500",
+   "name": "Paola",
+   "status": "found",
+   "pages": [
+    "https://www.usd368.org/",
+    "https://www.usd368.org/vnews/display.v/SEC/District%7CAdministration",
+    "https://www.usd368.org/vnews/display.v/SEC/District%7CAdministration%3E%3ECentral%20Services%20Building%20Staff",
+    "https://www.usd368.org/vnews/display.v/SEC/District%7CAdministration%3E%3ESchool%20Closings",
+    "https://www.usd368.org/vnews/display.v/SEC/District%7CAdministration%3E%3EWelcome%20to%20the%20Paola%20School%20District"
+   ],
+   "people": [
+    {
+     "name": "Amy Wright",
+     "title": "Director of Curriculum, Instruction and Assessment",
+     "where": "district",
+     "source": "https://www.usd368.org/vnews/display.v/SEC/District%7CAdministration%3E%3ECentral%20Services%20Building%20Staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2010620",
+   "name": "Perry Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd343.net/",
+    "https://www.usd343.net/page/curriculum-information"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2010800",
+   "name": "West Franklin",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://usd287.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "2011220",
+   "name": "Flinthills",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd492.org/",
+    "https://www.usd492.org/page/counseling-student-support",
+    "https://www.usd492.org/page/student-support-information",
+    "https://www.usd492.org/page/contact-us",
+    "https://www.usd492.org/page/usd-492-district-offices"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2011250",
+   "name": "Rose Hill Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd394.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2012390",
+   "name": "Udall",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd463.org/",
+    "https://www.usd463.org/curriculum",
+    "https://www.usd463.org/curriculum-2",
+    "https://www.usd463.org/departments",
+    "https://www.usd463.org/preschool"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2012810",
+   "name": "Lebo-Waverly",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd243ks.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000006",
+   "name": "Hiawatha",
+   "status": "none_listed",
+   "pages": [
+    "https://www.trio-ri.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000017",
+   "name": "Scott County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd466.com/",
+    "https://www.usd466.com/68304_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000020",
+   "name": "Western Plains",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd106.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000346",
+   "name": "Thunder Ridge Schools",
+   "status": "found",
+   "pages": [
+    "https://usd110.net/",
+    "https://usd110.net/district-office-info/",
+    "https://usd110.net/district-office/"
+   ],
+   "people": [
+    {
+     "name": "Don Wiens",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://usd110.net/district-office/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2003240",
+   "name": "Wabaunsee",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd329.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2003270",
+   "name": "Northern Valley",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nvhuskies.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

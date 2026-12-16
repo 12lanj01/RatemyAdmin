@@ -506,6 +506,354 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.greene.k12.ga.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1302790",
+   "name": "Heard County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.heard.k12.ga.us/",
+    "https://www.heard.k12.ga.us/forms/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1303060",
+   "name": "Jefferson County",
+   "status": "thin_page",
+   "pages": [
+    "https://jefferson.k12.ga.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'jefferson.k12.ga.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "1303570",
+   "name": "McDuffie County",
+   "status": "found",
+   "pages": [
+    "https://www.mcduffie.k12.ga.us/",
+    "https://www.mcduffie.k12.ga.us/apps/news/article/2256675?categoryId=8640",
+    "https://www.mcduffie.k12.ga.us/apps/pages/index.jsp?uREC_ID=1006441&type=d&pREC_ID=1321120",
+    "https://www.mcduffie.k12.ga.us/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Lynn Cato",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.mcduffie.k12.ga.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Harold Sturgis",
+     "title": "Alternative Education Coordinator",
+     "where": "district",
+     "source": "https://www.mcduffie.k12.ga.us/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1303720",
+   "name": "Monroe County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.monroe.k12.ga.us/",
+    "https://www.monroe.k12.ga.us/page/student-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1304140",
+   "name": "Pierce County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pierce.k12.ga.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pierce.k12.ga.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1304620",
+   "name": "Sumter County",
+   "status": "found",
+   "pages": [
+    "https://www.sumterschools.org/",
+    "https://www.sumterschools.org/",
+    "https://www.sumterschools.org/curriculum",
+    "https://www.sumterschools.org/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Arnold, Rachel",
+     "title": "ELA Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.sumterschools.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Cummings, Phoenecia",
+     "title": "Math Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.sumterschools.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Dutcher, Marnie",
+     "title": "Director of Professional Learning and Assessment",
+     "where": "district",
+     "source": "https://www.sumterschools.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Holloway, Elizabeth",
+     "title": "SPED Coordinator",
+     "where": "district",
+     "source": "https://www.sumterschools.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mallineni, Vamsee",
+     "title": "Director of Special Programs & Gifted",
+     "where": "district",
+     "source": "https://www.sumterschools.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Robinson, Brooks",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.sumterschools.org/staffdirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1304770",
+   "name": "Tattnall County",
+   "status": "none_listed",
+   "pages": [
+    "https://adobsikabpekalongan.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1304950",
+   "name": "Thomasville City",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://home.rose.net/~tcschool/\", waiting until \"domconten"
+  },
+  {
+   "id": "1305040",
+   "name": "Toombs County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.toombscountyschools.org/",
+    "https://www.toombscountyschools.org/page/central-office",
+    "https://www.toombscountyschools.org/page/curriculum-instruction-and-assessment",
+    "https://www.toombscountyschools.org/page/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1300180",
+   "name": "Baker County",
+   "status": "none_listed",
+   "pages": [
+    "https://bakerdistrict.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1300510",
+   "name": "Bremen City",
+   "status": "found",
+   "pages": [
+    "https://www.bremencs.com/",
+    "https://www.bremencs.com/staff"
+   ],
+   "people": [
+    {
+     "name": "Jennifer McGukin",
+     "title": "Coordinator of Intervening Services",
+     "where": "district",
+     "source": "https://www.bremencs.com/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1300990",
+   "name": "Charlton County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.charlton.k12.ga.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1301440",
+   "name": "Commerce City",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.commerce-city.k12.ga.us/\", waiting until \"domco"
+  },
+  {
+   "id": "1301530",
+   "name": "Crawford County",
+   "status": "none_listed",
+   "pages": [
+    "https://crawfordcountyschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1301800",
+   "name": "Dooly County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dooly.k12.ga.us/",
+    "https://www.dooly.k12.ga.us/article/2752091"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1302070",
+   "name": "Evans County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.evans.k12.ga.us/",
+    "https://www.evans.k12.ga.us/article/2036792",
+    "https://www.evans.k12.ga.us/article/2209499",
+    "https://www.evans.k12.ga.us/page/information-technology-department",
+    "https://www.evans.k12.ga.us/page/parents-bill-of-rights-and-instructional-materials"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1302970",
+   "name": "Jasper County",
+   "status": "thin_page",
+   "pages": [
+    "https://jaspercountyschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Photos and history of the schools in Jasper County, Mo.'; text: ''"
+  },
+  {
+   "id": "1303210",
+   "name": "Lamar County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lamar.k12.ga.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1303690",
+   "name": "Mitchell County",
+   "status": "found",
+   "pages": [
+    "https://www.mitchell.k12.ga.us/",
+    "https://www.mitchell.k12.ga.us/apps/pages/index.jsp?uREC_ID=709939&type=d&pREC_ID=1139557",
+    "https://www.mitchell.k12.ga.us/apps/pages/index.jsp?uREC_ID=711893&type=d&pREC_ID=1140988",
+    "https://www.mitchell.k12.ga.us/apps/staff",
+    "https://www.mitchell.k12.ga.us/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Ashlee Haynes",
+     "title": "Director Curriculum and Instruction PreK-8th",
+     "where": "district",
+     "source": "https://www.mitchell.k12.ga.us/apps/pages/index.jsp?uREC_ID=709939&type=d&pREC_ID=1139557",
+     "confidence": "high"
+    },
+    {
+     "name": "Donna Johnson",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.mitchell.k12.ga.us/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Shalanda Quimbley",
+     "title": "Special Ed Coordinator",
+     "where": "district",
+     "source": "https://www.mitchell.k12.ga.us/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Bridget Still",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.mitchell.k12.ga.us/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Tina Sharp",
+     "title": "Federal Programs and Grants Coordinator",
+     "where": "district",
+     "source": "https://www.mitchell.k12.ga.us/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1304260",
+   "name": "Putnam County",
+   "status": "found",
+   "pages": [
+    "https://www.putnam.k12.ga.us/",
+    "https://www.putnam.k12.ga.us/page/curriculum-instruction-assessment",
+    "https://www.putnam.k12.ga.us/page/special-programs",
+    "https://www.putnam.k12.ga.us/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Charlotte Griffin",
+     "title": "Student Data Coordinator",
+     "where": "district",
+     "source": "https://www.putnam.k12.ga.us/page/curriculum-instruction-assessment",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sonya Banks",
+     "title": "Instructional Coordinator",
+     "where": "district",
+     "source": "https://www.putnam.k12.ga.us/page/curriculum-instruction-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiera Bowen",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.putnam.k12.ga.us/page/special-programs",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

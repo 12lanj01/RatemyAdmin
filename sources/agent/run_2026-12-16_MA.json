@@ -370,6 +370,464 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2511580",
+   "name": "Tewksbury",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tewksbury.k12.ma.us/",
+    "https://www.tewksbury.k12.ma.us/curriculum-2/",
+    "https://www.tewksbury.k12.ma.us/curriculum-2/14760-2/",
+    "https://www.tewksbury.k12.ma.us/curriculum-2/curriculum-by-grade-level/",
+    "https://www.tewksbury.k12.ma.us/curriculum-2/k-4-standard-based-report-card/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2512210",
+   "name": "Wayland",
+   "status": "found",
+   "pages": [
+    "https://www.waylandps.org/",
+    "https://www.waylandps.org/227208_3",
+    "https://www.waylandps.org/curriculum",
+    "https://www.waylandps.org/departments",
+    "https://www.waylandps.org/student-services"
+   ],
+   "people": [
+    {
+     "name": "Ronnie Kessler",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.waylandps.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Naomi O'Brien",
+     "title": "Special Education Administrator",
+     "where": "Claypit Hill School",
+     "source": "https://www.waylandps.org/student-services",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Debbie Dixson",
+     "title": "Special Education Administrator",
+     "where": "Happy Hollow School",
+     "source": "https://www.waylandps.org/student-services",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Debbie Dixson",
+     "title": "Special Education Administrator",
+     "where": "Loker School",
+     "source": "https://www.waylandps.org/student-services",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Rebecca Speicher",
+     "title": "Special Education Administrator",
+     "where": "Wayland Middle School",
+     "source": "https://www.waylandps.org/student-services",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "JoAnne Spagnuolo",
+     "title": "Special Education Administrator",
+     "where": "Wayland High School",
+     "source": "https://www.waylandps.org/student-services",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2512600",
+   "name": "Westborough",
+   "status": "thin_page",
+   "pages": [
+    "https://www.westboroughk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.westboroughk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2513080",
+   "name": "Winchendon",
+   "status": "found",
+   "pages": [
+    "https://www.winchendonk12.org/",
+    "https://www.winchendonk12.org/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Kelsey Garcia",
+     "title": "Head of Student Services & Director of Special Education",
+     "where": "district",
+     "source": "https://www.winchendonk12.org/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2501650",
+   "name": "Abington",
+   "status": "found",
+   "pages": [
+    "https://www.abingtonps.org/",
+    "https://www.abingtonps.org/o/aps/page/central-office-staff",
+    "https://www.abingtonps.org/page/curriculum",
+    "https://www.abingtonps.org/page/curriculum-instruction-and-assessment",
+    "https://www.abingtonps.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "James Robbins, Ed.D.",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.abingtonps.org/o/aps/page/central-office-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2501860",
+   "name": "Amesbury",
+   "status": "thin_page",
+   "pages": [
+    "https://schools.amesburyma.gov/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'schools.amesburyma.gov Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2502040",
+   "name": "Ashburnham-Westminster",
+   "status": "none_listed",
+   "pages": [
+    "https://www.awrsd.org/",
+    "http://www.awrsd.org/121061_2",
+    "https://www.awrsd.org/aw-special-education-parent-advisor",
+    "https://www.awrsd.org/awrsd-strategic-plan-administratort",
+    "https://www.awrsd.org/awrsd-strategic-plan-universal-so-2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2502100",
+   "name": "Ashland",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ashland.k12.ma.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ashland.k12.ma.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2502220",
+   "name": "Auburn",
+   "status": "found",
+   "pages": [
+    "https://www.auburn.k12.ma.us/",
+    "https://www.auburn.k12.ma.us/curriculum-guides",
+    "https://www.auburn.k12.ma.us/departments",
+    "https://www.auburn.k12.ma.us/leadership-team",
+    "https://www.auburn.k12.ma.us/pupil-services"
+   ],
+   "people": [
+    {
+     "name": "Dr. Kristin M. Campione",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.auburn.k12.ma.us/pupil-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2502430",
+   "name": "Belchertown",
+   "status": "none_listed",
+   "pages": [
+    "https://www.belchertownps.org/",
+    "https://www.belchertownps.org/",
+    "https://www.belchertownps.org/belchertown-special-education-parent-advisory-council/",
+    "https://www.belchertownps.org/central-office/",
+    "https://www.belchertownps.org/curriculum-frameworks/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2502460",
+   "name": "Bellingham",
+   "status": "found",
+   "pages": [
+    "https://www.bellinghamk12.org/",
+    "https://www.bellinghamk12.org/421944_2",
+    "https://www.bellinghamk12.org/academics",
+    "https://www.bellinghamk12.org/administrative-contacts",
+    "https://www.bellinghamk12.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Dr. Emily Luuri",
+     "title": "Out of District Coordinator",
+     "where": "district",
+     "source": "https://www.bellinghamk12.org/421944_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2503390",
+   "name": "Central Berkshire",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cbrsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cbrsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2504200",
+   "name": "Dighton-Rehoboth",
+   "status": "none_listed",
+   "pages": [
+    "https://www.drregional.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2504500",
+   "name": "East Longmeadow",
+   "status": "found",
+   "pages": [
+    "https://www.eastlongmeadowma.gov/378/Schools",
+    "https://www.eastlongmeadowma.gov/1067/School-Department",
+    "https://www.eastlongmeadowma.gov/391/Central-Office",
+    "https://www.eastlongmeadowma.gov/707/Departments",
+    "https://www.eastlongmeadowma.gov/425/Staff-Email-Directory"
+   ],
+   "people": [
+    {
+     "name": "Jenny Sullivan",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.eastlongmeadowma.gov/391/Central-Office",
+     "confidence": "high"
+    },
+    {
+     "name": "Shandria McCoy",
+     "title": "Coordinator of METCO, Family Engagement and Student Belonging",
+     "where": "district",
+     "source": "https://www.eastlongmeadowma.gov/391/Central-Office",
+     "confidence": "high"
+    },
+    {
+     "name": "Kevin Magee",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.eastlongmeadowma.gov/391/Central-Office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2505070",
+   "name": "Freetown-Lakeville",
+   "status": "found",
+   "pages": [
+    "https://www.freelake.org/",
+    "https://www.freelake.org/district-departments",
+    "https://www.freelake.org/student-services",
+    "https://www.freelake.org/student-services-home"
+   ],
+   "people": [
+    {
+     "name": "Kelly Steele",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.freelake.org/student-services-home",
+     "confidence": "high"
+    },
+    {
+     "name": "Meredith Foye",
+     "title": "Special Education Administrator",
+     "where": "FES",
+     "source": "https://www.freelake.org/student-services-home",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Donna Hillary",
+     "title": "Special Education Administrator",
+     "where": "AES",
+     "source": "https://www.freelake.org/student-services-home",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Justin Smith",
+     "title": "Special Education Administrator",
+     "where": "FLMS / ARHS",
+     "source": "https://www.freelake.org/student-services-home",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2505270",
+   "name": "Gill-Montague",
+   "status": "found",
+   "pages": [
+    "https://www.gmrsd.org/",
+    "https://www.gmrsd.org/departments",
+    "https://www.gmrsd.org/departments/business-and-operations",
+    "https://www.gmrsd.org/departments/school-health-wellness-information",
+    "https://www.gmrsd.org/departments/student-services-family-engagement"
+   ],
+   "people": [
+    {
+     "name": "Kristin Dietz",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.gmrsd.org/departments/student-services-family-engagement",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2505500",
+   "name": "Groton-Dunstable",
+   "status": "found",
+   "pages": [
+    "https://www.gdrsd.org/",
+    "https://www.gdrsd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Jess Durling",
+     "title": "MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.gdrsd.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Greene",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.gdrsd.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2505670",
+   "name": "Hamilton-Wenham",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hwschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hwschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "2506390",
+   "name": "Hudson",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hudson.k12.ma.us/",
+    "https://www.hudson.k12.ma.us/departments",
+    "https://www.hudson.k12.ma.us/departments/facilities",
+    "https://www.hudson.k12.ma.us/departments/finance",
+    "https://www.hudson.k12.ma.us/departments/food_services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2507080",
+   "name": "Lunenburg",
+   "status": "found",
+   "pages": [
+    "https://www.lunenburgschools.net/",
+    "https://www.lunenburgschools.net/department-directory",
+    "https://www.lunenburgschools.net/department-directory/bus-routes",
+    "https://www.lunenburgschools.net/department-directory/extended-daycare-program",
+    "https://www.lunenburgschools.net/department-directory/food-services"
+   ],
+   "people": [
+    {
+     "name": "Julianna Hanscom",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.lunenburgschools.net/department-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Kimberly Sarfde",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.lunenburgschools.net/department-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Natalie Marabello",
+     "title": "Director of Community School Programs",
+     "where": "district",
+     "source": "https://www.lunenburgschools.net/department-directory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Meredith Weiss",
+     "title": "District ELL Teacher/Coordinator",
+     "where": "district",
+     "source": "https://www.lunenburgschools.net/department-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Duggan",
+     "title": "ACE Coordinator",
+     "where": "district",
+     "source": "https://www.lunenburgschools.net/department-directory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Katie McGuire",
+     "title": "Health Services Coordinator",
+     "where": "district",
+     "source": "https://www.lunenburgschools.net/department-directory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

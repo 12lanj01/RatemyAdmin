@@ -480,6 +480,562 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2105100",
+   "name": "Rowan County",
+   "status": "found",
+   "pages": [
+    "https://www.rowan.kyschools.us/",
+    "https://www.rowan.kyschools.us/events?id=61009643",
+    "https://www.rowan.kyschools.us/events?id=61009659",
+    "https://www.rowan.kyschools.us/page/central-office-departments",
+    "https://www.rowan.kyschools.us/page/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Denine Sergent",
+     "title": "Director of Federal Programs; Title I Coordinator; KECSAC",
+     "where": "district",
+     "source": "https://www.rowan.kyschools.us/page/central-office-departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Moseley",
+     "title": "Director of Special Education/504",
+     "where": "district",
+     "source": "https://www.rowan.kyschools.us/page/central-office-departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Shawne Wells",
+     "title": "District Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.rowan.kyschools.us/page/central-office-departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Kellyn Gussler",
+     "title": "Director of Pupil Personnel; Director of Family Resource Centers",
+     "where": "district",
+     "source": "https://www.rowan.kyschools.us/page/central-office-departments",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2100150",
+   "name": "Ashland Independent",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.ashland.k12.ky.us/\nCall log:\nnavigating to \"http://www.ashlan"
+  },
+  {
+   "id": "2101200",
+   "name": "Clark County",
+   "status": "found",
+   "pages": [
+    "https://clarkschools.net/en-US"
+   ],
+   "people": [
+    {
+     "name": "Abby McCormick",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://clarkschools.net/en-US",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2101320",
+   "name": "Corbin Independent",
+   "status": "found",
+   "pages": [
+    "https://www.corbinschools.org/",
+    "https://www.corbinschools.org/departments",
+    "https://www.corbinschools.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Jane Chandler",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.corbinschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mollie Siler",
+     "title": "ELL Coordinator",
+     "where": "district",
+     "source": "https://www.corbinschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Liford-Hibbard",
+     "title": "MS/HS Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.corbinschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Jones",
+     "title": "Special Education Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.corbinschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Kilburn",
+     "title": "Gifted & Talented Coordinator",
+     "where": "district",
+     "source": "https://www.corbinschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Suzanne Gibbs",
+     "title": "District Counselor Coordinator",
+     "where": "district",
+     "source": "https://www.corbinschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Niki Cecil",
+     "title": "Student Well Being Coordinator",
+     "where": "district",
+     "source": "https://www.corbinschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Woods",
+     "title": "Coordinator (School Health)",
+     "where": "district",
+     "source": "https://www.corbinschools.org/departments",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Melinda Wynn",
+     "title": "FRYSC Coordinator",
+     "where": "Corbin Primary School",
+     "source": "https://www.corbinschools.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ashley Hart",
+     "title": "FRYSC Coordinator",
+     "where": "Corbin Elementary School",
+     "source": "https://www.corbinschools.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2102300",
+   "name": "Grayson County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.graysoncountyschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2104050",
+   "name": "Meade County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.meade.kyschools.us/",
+    "https://www.meade.kyschools.us/o/mcsd/page/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2104290",
+   "name": "Morgan County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.morgan.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.morgan.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2104770",
+   "name": "Perry County",
+   "status": "found",
+   "pages": [
+    "https://www.perry.kyschools.us/",
+    "https://www.perry.kyschools.us/",
+    "https://www.perry.kyschools.us/curriculum",
+    "https://www.perry.kyschools.us/pcspolicedept",
+    "https://www.perry.kyschools.us/specialeducation"
+   ],
+   "people": [
+    {
+     "name": "Josh Baker",
+     "title": "Instructional Supervisor",
+     "where": "district",
+     "source": "https://www.perry.kyschools.us/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Harvey Colwell",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.perry.kyschools.us/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2100120",
+   "name": "Anderson County",
+   "status": "found",
+   "pages": [
+    "https://www.anderson.k12.ky.us/",
+    "https://www.anderson.k12.ky.us/CurriculumandAssessment.aspx",
+    "https://www.anderson.k12.ky.us/SpecialEducation.aspx",
+    "https://www.anderson.k12.ky.us/StudentServices.aspx",
+    "https://www.anderson.k12.ky.us/Staff.aspx"
+   ],
+   "people": [
+    {
+     "name": "Bobby Murphy",
+     "title": "Instructional Supervisor",
+     "where": "district",
+     "source": "https://www.anderson.k12.ky.us/CurriculumandAssessment.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Beth Morgan-Cook",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.anderson.k12.ky.us/SpecialEducation.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Travis Harley",
+     "title": "Assistant Superintendent, Director of Student Services, Pupil Personnel, Homeless Liaison and Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.anderson.k12.ky.us/StudentServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelli Hume",
+     "title": "Bearcat Youth Service Center Coordinator",
+     "where": "Anderson County High School",
+     "source": "https://www.anderson.k12.ky.us/StudentServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Riley",
+     "title": "Family Resource Center Coordinator",
+     "where": "district",
+     "source": "https://www.anderson.k12.ky.us/StudentServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Bolen",
+     "title": "Youth Service Center Coordinator",
+     "where": "Anderson County Middle School",
+     "source": "https://www.anderson.k12.ky.us/StudentServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "McKenzie Beasley",
+     "title": "Family Youth Resource Center Coordinator",
+     "where": "district",
+     "source": "https://www.anderson.k12.ky.us/StudentServices.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2100870",
+   "name": "Calloway County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.calloway.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.calloway.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "2101740",
+   "name": "Erlanger-Elsmere Independent",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.erlanger.k12.ky.us/\nCall log:\nnavigating to \"http://www.erlan"
+  },
+  {
+   "id": "2102220",
+   "name": "Glasgow Independent",
+   "status": "found",
+   "pages": [
+    "https://www.glasgow.kyschools.us/",
+    "https://www.glasgow.kyschools.us/page/instruction",
+    "https://www.glasgow.kyschools.us/o/gis/page/instruction"
+   ],
+   "people": [
+    {
+     "name": "Tara A. Martin, Ed.D.",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.glasgow.kyschools.us/page/instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2102940",
+   "name": "Jackson County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.jackson.k12.ky.us/\nCall log:\nnavigating to \"http://www.jackso"
+  },
+  {
+   "id": "2103360",
+   "name": "Letcher County",
+   "status": "found",
+   "pages": [
+    "https://www.letcher.kyschools.us/",
+    "https://www.letcher.kyschools.us/356226_2",
+    "https://www.letcher.kyschools.us/99169_1",
+    "https://www.letcher.kyschools.us/356223_2"
+   ],
+   "people": [
+    {
+     "name": "Regina Brown",
+     "title": "Director (Special Education)",
+     "where": "district",
+     "source": "https://www.letcher.kyschools.us/356226_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2103780",
+   "name": "Marion County",
+   "status": "found",
+   "pages": [
+    "https://www.marion.kyschools.us/",
+    "https://www.marion.kyschools.us/documents/departments/finance/current-bids/137493",
+    "https://www.marion.kyschools.us/staff"
+   ],
+   "people": [
+    {
+     "name": "ANGIE AKERS",
+     "title": "Director of Pupil Personnel",
+     "where": "district",
+     "source": "https://www.marion.kyschools.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2104250",
+   "name": "Montgomery County",
+   "status": "found",
+   "pages": [
+    "https://www.montgomery.kyschools.us/",
+    "https://www.montgomery.kyschools.us/curriculum",
+    "https://www.montgomery.kyschools.us/departments",
+    "https://www.montgomery.kyschools.us/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=75029686",
+    "https://www.montgomery.kyschools.us/special-education"
+   ],
+   "people": [
+    {
+     "name": "Stacy Linn",
+     "title": "Director of Curriculum, Instruction & Assessment",
+     "where": "district",
+     "source": "https://www.montgomery.kyschools.us/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=75029686",
+     "confidence": "high"
+    },
+    {
+     "name": "Marti Escalante",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.montgomery.kyschools.us/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=75029686",
+     "confidence": "high"
+    },
+    {
+     "name": "Sierra Martin",
+     "title": "Assistant DoSE",
+     "where": "district",
+     "source": "https://www.montgomery.kyschools.us/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=75029686",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Taria Booker",
+     "title": "MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.montgomery.kyschools.us/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=75029686",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2105640",
+   "name": "Union County",
+   "status": "found",
+   "pages": [
+    "https://www.union.kyschools.us/",
+    "https://www.union.kyschools.us/apps/news/article/2214127?categoryId=6499",
+    "https://www.union.kyschools.us/apps/news/article/2215069?categoryId=6499",
+    "https://www.union.kyschools.us/apps/news/article/2258076?categoryId=6499",
+    "https://www.union.kyschools.us/apps/pages/index.jsp?uREC_ID=488318&type=d&pREC_ID=1021040"
+   ],
+   "people": [
+    {
+     "name": "Blaine Hunter",
+     "title": "Director of Personnel and Intermediate Instruction",
+     "where": "district",
+     "source": "https://www.union.kyschools.us/apps/pages/index.jsp?uREC_ID=488318&type=d&pREC_ID=1021040",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michelle Hall",
+     "title": "Assistant Superintendent of Secondary Instruction and Director of Pupil Personnel",
+     "where": "district",
+     "source": "https://www.union.kyschools.us/apps/pages/index.jsp?uREC_ID=488318&type=d&pREC_ID=1021040",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Turner",
+     "title": "Director of Special Education/Section 504 Coordinator",
+     "where": "district",
+     "source": "https://www.union.kyschools.us/apps/news/article/2214127?categoryId=6499",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2105790",
+   "name": "Wayne County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.wayne.kyschools.us/\", waiting until \"domcontent"
+  },
+  {
+   "id": "2106000",
+   "name": "Woodford County",
+   "status": "found",
+   "pages": [
+    "https://www.woodford.kyschools.us/",
+    "https://www.woodford.kyschools.us/136483_3",
+    "https://www.woodford.kyschools.us/224290_2",
+    "https://www.woodford.kyschools.us/26246_1",
+    "https://www.woodford.kyschools.us/87188_2"
+   ],
+   "people": [
+    {
+     "name": "Scott Hundley",
+     "title": "Coordinator of Curriculum, Instruction and Assessment",
+     "where": "district",
+     "source": "https://www.woodford.kyschools.us/136483_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Tracy",
+     "title": "Director of Student Achievement",
+     "where": "district",
+     "source": "https://www.woodford.kyschools.us/136483_3",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tracey Francis",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.woodford.kyschools.us/136483_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Oates",
+     "title": "MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.woodford.kyschools.us/136483_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Logan Culbertson",
+     "title": "Director of Student Services, DPP, District Safety Coordinator",
+     "where": "district",
+     "source": "https://www.woodford.kyschools.us/87188_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Celine Galvan",
+     "title": "Family Resource Coordinator - Northside and Simmons",
+     "where": "district",
+     "source": "https://www.woodford.kyschools.us/87188_2",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Deann Watts",
+     "title": "Family Resource Coordinator - Huntertown and Southside",
+     "where": "district",
+     "source": "https://www.woodford.kyschools.us/87188_2",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Zoe Zamora",
+     "title": "Family Resource Coordinator \u2013 WCMS and Safe Harbor Academy",
+     "where": "district",
+     "source": "https://www.woodford.kyschools.us/87188_2",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Torie Hundley",
+     "title": "Youth Services Coordinator - WCHS",
+     "where": "WCHS",
+     "source": "https://www.woodford.kyschools.us/87188_2",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2100390",
+   "name": "Bell County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bell.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bell.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
   }
  ]
 }

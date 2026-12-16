@@ -336,6 +336,327 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4023580",
+   "name": "PAWHUSKA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pawhuskadistrict.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4023800",
+   "name": "PERKINS-TRYON",
+   "status": "none_listed",
+   "pages": [
+    "https://www.p-t.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4024240",
+   "name": "PLAINVIEW",
+   "status": "none_listed",
+   "pages": [
+    "https://www.plainview.k12.ok.us/",
+    "https://www.plainview.k12.ok.us/departments",
+    "https://www.plainview.k12.ok.us/departments/activities_and_athletics",
+    "https://www.plainview.k12.ok.us/departments/activities_and_athletics/Swim",
+    "https://www.plainview.k12.ok.us/departments/activities_and_athletics/Swim/band"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4024930",
+   "name": "PRAGUE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.prague.k12.ok.us/",
+    "https://www.prague.k12.ok.us/page/administration-office"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4025230",
+   "name": "PURCELL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.purcellps.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4026790",
+   "name": "SALLISAW",
+   "status": "found",
+   "pages": [
+    "https://www.sallisawps.org/",
+    "https://www.sallisawps.org/district-administration",
+    "https://www.sallisawps.org/directory",
+    "https://www.sallisawps.org/directory-2",
+    "https://www.sallisawps.org/directory-3"
+   ],
+   "people": [
+    {
+     "name": "Scott Mosby",
+     "title": "Director of Curriculum and Technology",
+     "where": "district",
+     "source": "https://www.sallisawps.org/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeff Streun",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.sallisawps.org/district-administration",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Toni Jasna",
+     "title": "Director of Elementary Education",
+     "where": "district",
+     "source": "https://www.sallisawps.org/district-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4027640",
+   "name": "SILO",
+   "status": "none_listed",
+   "pages": [
+    "https://www.siloisd.org/",
+    "https://www.siloisd.org/333696_2",
+    "https://www.siloisd.org/administration-2",
+    "https://www.siloisd.org/administrationstaff-directory",
+    "https://www.siloisd.org/administrative-intervention"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4029160",
+   "name": "SULPHUR",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sulphurk12.org/",
+    "https://www.sulphurk12.org/10503_1",
+    "https://www.sulphurk12.org/directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4031110",
+   "name": "VERDIGRIS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.vps.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4031350",
+   "name": "WAGONER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wagonerps.org/",
+    "https://www.wagonerps.org/page/schools"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000015",
+   "name": "THOMAS-FAY-CUSTER UNIFIED DIST",
+   "status": "found",
+   "pages": [
+    "https://www.thomas.k12.ok.us/",
+    "https://www.thomas.k12.ok.us/30309_1",
+    "https://www.thomas.k12.ok.us/73172_1",
+    "https://www.thomas.k12.ok.us/99202_2",
+    "http://thomas.k12.ok.us/99203_2"
+   ],
+   "people": [
+    {
+     "name": "Billie Crispin",
+     "title": "Tiny Terriers Daycare Director",
+     "where": "district",
+     "source": "https://www.thomas.k12.ok.us/99202_2",
+     "confidence": "high",
+     "checked": "2026-12-16",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4000021",
+   "name": "OKLAHOMA UNION",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://okunion.k12.ok.us/\nCall log:\nnavigating to \"http://okunion.k12.ok.us/\", "
+  },
+  {
+   "id": "4000032",
+   "name": "HYDRO-EAKLY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hydroeakly.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000076",
+   "name": "OKLAHOMA SCHOOL FOR THE BLIND",
+   "status": "found",
+   "pages": [
+    "https://www.osb.k12.ok.us/",
+    "https://www.osb.k12.ok.us/125212_2",
+    "http://www.osb.k12.ok.us/140435_2",
+    "https://www.osb.k12.ok.us/125154_2",
+    "https://www.osb.k12.ok.us/140435_2"
+   ],
+   "people": [
+    {
+     "name": "Laci Goins",
+     "title": "Transition Supervisor",
+     "where": "district",
+     "source": "http://www.osb.k12.ok.us/140435_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4000753",
+   "name": "DOVE SCHOOLS OF TULSA (CHARTER)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.doveschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.doveschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "4000778",
+   "name": "OKLAHOMA VIRTUAL CHARTER ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://ovca.k12.com/",
+    "https://ovca.k12.com/academics/special-services/",
+    "https://ovca.k12.com/about-our-school/staff-directory/",
+    "https://ovca.k12.com/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Cory Vance",
+     "title": "Identification of English Language Learners (ELL) Coordinator",
+     "where": "district",
+     "source": "https://ovca.k12.com/academics/special-services/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    },
+    {
+     "name": "Lori North",
+     "title": "SPED Manager/504 Coordinator",
+     "where": "district",
+     "source": "https://ovca.k12.com/academics/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kaylynn Watts",
+     "title": "Student Family Resource Coordinator",
+     "where": "district",
+     "source": "https://ovca.k12.com/academics/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Cat Heenan",
+     "title": "Special Education School Leadership Manager",
+     "where": "district",
+     "source": "https://ovca.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lori North",
+     "title": "Special Education Manager",
+     "where": "district",
+     "source": "https://ovca.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nancy Johnson",
+     "title": "FLEX Coordinator",
+     "where": "district",
+     "source": "https://ovca.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Phillip Przybylo",
+     "title": "Gifted & Talented Coordinator",
+     "where": "district",
+     "source": "https://ovca.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4000783",
+   "name": "ASTEC CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.asteccharterschools.com/",
+    "https://www.asteccharterschools.com/departments",
+    "https://www.asteccharterschools.com/departments/Academics",
+    "https://www.asteccharterschools.com/departments/Counselingandstudentservices",
+    "https://www.asteccharterschools.com/departments/administration__faculty___staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000786",
+   "name": "OKLAHOMA CONNECTIONS ACADEMY (CHARTER)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at http://www.connectionseducation.com/okca\nCall log:\nnavigating to \"http://www.c"
+  },
+  {
+   "id": "4000792",
+   "name": "TULSA HONOR CHARTER ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tulsahonoracademy.org/",
+    "https://www.tulsahonoracademy.org/about-us/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000809",
+   "name": "HARDING INDEPENDENCE (CHARTER)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hardingcharterprep.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

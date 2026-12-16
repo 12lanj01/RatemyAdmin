@@ -360,6 +360,387 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.oakwoodschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3904464",
+   "name": "Piqua City",
+   "status": "found",
+   "pages": [
+    "https://www.piqua.org/",
+    "https://www.piqua.org/curriculum",
+    "https://www.piqua.org/curriculum-2",
+    "https://www.piqua.org/departments",
+    "https://www.piqua.org/special-education"
+   ],
+   "people": [
+    {
+     "name": "Scott Bloom",
+     "title": "Director of Curriculum 6-12",
+     "where": "district",
+     "source": "https://www.piqua.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Kiara Williams",
+     "title": "Director of Curriculum Pre-K - 5",
+     "where": "district",
+     "source": "https://www.piqua.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Todd",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.piqua.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904468",
+   "name": "Ravenna City",
+   "status": "found",
+   "pages": [
+    "https://www.ravennaschools.us/",
+    "https://www.ravennaschools.us/departments/",
+    "https://www.ravennaschools.us/departments/athletics/",
+    "https://www.ravennaschools.us/departments/business-operations/",
+    "https://www.ravennaschools.us/departments/business-operations/transcript-requests/"
+   ],
+   "people": [
+    {
+     "name": "Jim Lunardi",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.ravennaschools.us/departments/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904470",
+   "name": "Rocky River City",
+   "status": "found",
+   "pages": [
+    "https://www.rrcs.org/",
+    "https://www.rrcs.org/CurriculumInstruction.aspx",
+    "https://www.rrcs.org/pupilServices1.aspx",
+    "https://www.rrcs.org//ContactUs.aspx",
+    "https://www.rrcs.org/HS_Staff.aspx"
+   ],
+   "people": [
+    {
+     "name": "Elizabeth Anderson",
+     "title": "Assistant Superintendent",
+     "where": "district",
+     "source": "https://www.rrcs.org/CurriculumInstruction.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904474",
+   "name": "Sandusky City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.scs-k12.net/",
+    "https://www.scs-k12.net/",
+    "https://www.scs-k12.net/CurriculumInstruction7-11.aspx",
+    "https://www.scs-k12.net/StudentServices.aspx",
+    "https://www.scs-k12.net/Directory.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904476",
+   "name": "Sheffield-Sheffield Lake City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sheffieldschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sheffieldschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904498",
+   "name": "Wapakoneta City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wapak.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904505",
+   "name": "West Carrollton City",
+   "status": "found",
+   "pages": [
+    "https://www.westcarrolltonschools.com/",
+    "https://www.westcarrolltonschools.com/article/3638829",
+    "https://www.westcarrolltonschools.com/page/curriculum",
+    "https://www.westcarrolltonschools.com/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Yerman",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.westcarrolltonschools.com/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904507",
+   "name": "Whitehall City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.whitehallcityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Not Found'; text: 'Not Found HTTP Error 404. The requested resource is not found.'"
+  },
+  {
+   "id": "3904514",
+   "name": "Wyoming City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wyomingcityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wyomingcityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "3904540",
+   "name": "Greenfield Exempted Village",
+   "status": "none_listed",
+   "pages": [
+    "https://www.greenfield.k12.oh.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904614",
+   "name": "Ross Local",
+   "status": "found",
+   "pages": [
+    "https://www.rossrams.com/",
+    "https://www.rossrams.com/43009_1",
+    "https://www.rossrams.com/athleticdirectory",
+    "https://www.rossrams.com/curriculum",
+    "https://www.rossrams.com/specialservices"
+   ],
+   "people": [
+    {
+     "name": "Justin Beck",
+     "title": "District Athletic Director",
+     "where": "district",
+     "source": "https://www.rossrams.com/athleticdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Emily Doblinger",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.rossrams.com/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Becky Morgan",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.rossrams.com/specialservices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904615",
+   "name": "Talawanda City",
+   "status": "found",
+   "pages": [
+    "http://www.talawanda.org/",
+    "http://www.talawanda.org/departments/",
+    "http://www.talawanda.org/departments/board-of-education/",
+    "http://www.talawanda.org/contact-directions/",
+    "http://www.talawanda.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Aerni Stephanie",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "http://www.talawanda.org/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Chenoweth Catherine",
+     "title": "Data & Gifted Coordinator",
+     "where": "district",
+     "source": "http://www.talawanda.org/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Fuechsl Beth",
+     "title": "Preschool Coordinator",
+     "where": "district",
+     "source": "http://www.talawanda.org/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Macechko Amy",
+     "title": "Wellness Coordinator",
+     "where": "district",
+     "source": "http://www.talawanda.org/staff-directory/",
+     "confidence": "medium",
+     "checked": "2026-12-16"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904657",
+   "name": "Olmsted Falls City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ofcs.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ofcs.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "3904694",
+   "name": "Canal Winchester Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cwschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cwschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3904695",
+   "name": "Hamilton Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hamilton-local.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hamilton-local.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "3904699",
+   "name": "New Albany-Plain Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.napls.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.napls.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "3904718",
+   "name": "Chardon Local",
+   "status": "found",
+   "pages": [
+    "https://www.chardon.k12.oh.us/",
+    "https://www.chardon.k12.oh.us/CurriculumInstruction.aspx",
+    "https://www.chardon.k12.oh.us/Departments.aspx",
+    "https://www.chardon.k12.oh.us/StudentServices.aspx",
+    "https://www.chardon.k12.oh.us/"
+   ],
+   "people": [
+    {
+     "name": "Lindsay Baar",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.chardon.k12.oh.us/StudentServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Alanna Hruska",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.chardon.k12.oh.us/StudentServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Lindsay Williams",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.chardon.k12.oh.us/StudentServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Jaina Gandolfi",
+     "title": "Vocational / Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.chardon.k12.oh.us/StudentServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan O'Hara",
+     "title": "Gifted Coordinator via Educational Services Center (ESC)",
+     "where": "district",
+     "source": "https://www.chardon.k12.oh.us/StudentServices.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904778",
+   "name": "Buckeye Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.buckeyelocal.net/",
+    "https://www.buckeyelocal.net/",
+    "https://www.buckeyelocal.net/apps/pages/index.jsp?uREC_ID=4415228&type=d&pREC_ID=2648313",
+    "https://www.buckeyelocal.net/apps/pages/index.jsp?uREC_ID=4415228&type=d&pREC_ID=2698512",
+    "https://www.buckeyelocal.net/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904780",
+   "name": "Indian Creek Local",
+   "status": "found",
+   "pages": [
+    "https://www.iclsd.org/",
+    "https://www.iclsd.org/149128_3",
+    "https://www.iclsd.org/149131_3",
+    "https://www.iclsd.org/specialeducation",
+    "http://www.iclsd.org/242720_2"
+   ],
+   "people": [
+    {
+     "name": "John Rocchi",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.iclsd.org/149128_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904788",
+   "name": "Madison Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.madisonschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.madisonschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
   }
  ]
 }
