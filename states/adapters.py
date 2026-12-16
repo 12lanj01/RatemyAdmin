@@ -534,6 +534,45 @@ def wi_staff(ids, files=None):
             yield org, name, title, role
 wi_staff.url = WI_STAFF
 
+MT_OPI = "https://apps.opi.mt.gov/OPIReportingCenter/frmCentralDirectory.aspx?"
+MT_SCHOOLS = MT_OPI + ("ProcName=procCentralDirectorySchoolStaffByDistrict&ScreenTitle=Principal%20Database&SelectDistrict=1"
+                       "&SelectSector=1&Sector=PUBLIC&SelectRole=1&ShowReport=1")
+MT_SYSTEMS = MT_OPI + ("ProcName=procCentralDirectorySystemStaffBySystem&ScreenTitle=Central%20Office%20Staff%20by%20System"
+                       "&SelectSystem=1&SelectRole=1&ShowReport=1")
+
+
+def mt_excel(url):
+    r, _ = aspnet_post(url, {}, {"ctl00$ContentPlaceHolder1$btnExcel": "Create Excel Spreadsheet"})
+    return table(r.content, find="Last")
+
+
+def mt(ids):
+    """Montana OPI Central Directory: the Principal Database (one row per public school) and Central Office Staff by
+    System (superintendents). A system is one or more districts (LEs) sharing a central office, so its superintendent
+    is listed on each of them. 'Supervising Teacher' (head teacher of a small rural school) is a teacher: skipped."""
+    schools = mt_excel(MT_SCHOOLS)
+    print(f"  MT: {len(schools)} schools")
+    les = {}
+    for r in schools:
+        ss, le, sc = [(r.get(k) or "").strip() for k in ("SS", "LE", "SC")]
+        if ss and le:
+            les.setdefault(ss, set()).add(le)
+        title = " ".join((r.get("Title") or "").split())
+        if classify(title) not in ("principal", "assistant_principal"):
+            continue
+        org = (ids.state("MT", "S", f"{le}{sc}") or ids.state("MT", "S", sc)) if sc else None
+        yield org, person(r.get("First"), r.get("Last")), title, classify(title), MT_SCHOOLS
+    staff = mt_excel(MT_SYSTEMS)
+    print(f"  MT: {len(staff)} central office rows")
+    for r in staff:
+        title = " ".join((r.get("Title") or "").split())
+        if not re.match(r"(?i)superintendent", title):
+            continue
+        name = person(r.get("First"), r.get("Last"))
+        for le in sorted(les.get((r.get("SS") or "").strip(), ())):
+            yield ids.state("MT", "L", le), name, "Superintendent", "superintendent", MT_SYSTEMS
+mt.url = MT_SCHOOLS
+
 MO_REPORTS = {"district": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=ee8cf509-bf32-455e-b49e-c366a23b37db",
               "building": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=9cebc711-eb02-48bd-ae0e-47f11d8ef9f4"}
 
@@ -658,7 +697,7 @@ def mo(ids):
         yield org, last_first_fix(person(r.get("PRINFN"), r.get("PRINLN")), "MO"), title, role, b_url
 mo.url = MO_REPORTS["building"]
 
-ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "WI-staff": wi_staff, "MO": mo}
+ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "WI-staff": wi_staff, "MO": mo, "MT": mt}
 
 
 # ---------- load ----------
