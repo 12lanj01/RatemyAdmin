@@ -296,7 +296,8 @@ def load(con, dry=False):
     recs, _, _ = records(con)
     listed = site_people(con)
     want = {(r["org"], r["name"], r["role"]): r for r in recs if classify(r, listed[r["lid"]])[0] == "new"}
-    have = {(o, n, ro): i for i, o, n, ro in con.execute("select id, org_id, name, role from admins where source='opra'")}
+    have = {(o, n, ro): i for i, o, n, ro in con.execute(
+        "select id, org_id, name, role from admins where source='opra' and source_url=?", (SOURCE_URL,))}
     drop = [i for k, i in have.items() if k not in want]
     add = [r for k, r in want.items() if k not in have]
     if dry:

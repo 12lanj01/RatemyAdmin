@@ -19,7 +19,7 @@ jobs:
         with: {ref: main}   # latest main when the job starts, not when it was queued
       - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
-      - run: sudo apt-get install -y poppler-utils && pip install -r requirements.txt openpyxl xlrd && python -m playwright install --with-deps chromium
+      - run: sudo apt-get install -y poppler-utils && pip install -r requirements.txt openpyxl xlrd pdfplumber && python -m playwright install --with-deps chromium
       - name: load state directories
         run: python states/adapters.py "${{ inputs.states || 'all' }}" | tee states-report.txt
       - name: load official county directories
@@ -28,8 +28,8 @@ jobs:
             [ "$state" = state ] && continue
             python county_pdf.py "sources/$file" --county "$county" --url "$url" --lea sources/ccd_lea_nj.csv
           done < sources/county_directories.csv
-      - name: NJ staff records (2025-26, records request)
-        run: python nj_opra.py load
+      - name: NJ + Idaho staff records (2025-26)
+        run: python nj_opra.py load && python id_staff.py load
       - run: python rma.py export --out out
         env: {RMA_ACCEPT_DROP: "${{ inputs.accept }}"}
       - name: build the map's per-state data
