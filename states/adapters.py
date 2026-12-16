@@ -683,6 +683,73 @@ def ut(ids):
         yield org, person(s.get("principalName")), title, role
 ut.url = UT_SCHOOLS
 
+OR_PAGE = "https://www.oregon.gov/ode/about-us/Pages/School-Directory.aspx"
+OR_ADDR = re.compile(r"(^\d)|(^P\.? ?O\.? Box)|(, ?OR \d{5})|(^HC )|(^Rt )", re.I)
+OR_PHONE = re.compile(r"^(Fax|\d{3}-\d{3}-\d{4}|x\d+|\(\d{3}\)|https?:|www\.|\S+@\S+)")
+OR_LABELS = {"principal", "director", "head teacher", "technology", "activities", "career", "special", "business",
+             "human", "administrative", "cte regional", "coordinator", "assistant", "media/library", "curriculum"}
+
+
+def or_lines(pdf_bytes):
+    """ODE Combined Directory PDF -> the 'Public Schools' pages as one stream of lines, left column then right
+    column of each page; each line is [(x from the column's left edge, word), ...]."""
+    import pdfplumber
+    from collections import defaultdict
+    out = []
+    with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
+        for p in pdf.pages:
+            ws = p.extract_words(x_tolerance=1.5)
+            if " ".join(w["text"] for w in ws if w["top"] < 45) != "Public Schools":
+                continue
+            for left, lo, hi in ((30, 0, 300), (311, 300, 700)):
+                lines = defaultdict(list)
+                for w in ws:
+                    if 45 <= w["top"] <= 750 and lo <= w["x0"] < hi and not (150 < w["x0"] < 170 and w["top"] < 250):
+                        lines[round(w["top"] / 2.5)].append((w["x0"] - left, w["text"]))
+                out += [sorted(v) for _, v in sorted(lines.items())]
+    return out
+
+
+def or_(ids):
+    """Oregon ODE Combined Directory (monthly PDF, two columns). District blocks: 'Superintendent  Name' rows.
+    School blocks ('Institution ID: n  Grades: ..'): the role column names the Principal / Director / Head Teacher.
+    Institution ids are the state ids in NCES, so every match is by id. Other district contacts (Facilities,
+    Technology, Special Education...) are function labels, not titles, so they aren't used."""
+    html = get(OR_PAGE).text
+    href = re.search(r'href="([^"]*CombinedDirectory[^"]*\.pdf)"', html).group(1)
+    url = httpx.URL(OR_PAGE).join(href)
+    lines = or_lines(get(str(url)).content)
+    seg = lambda ln, a, b: " ".join(t for x, t in ln if a <= x < b).strip()
+    starts = [i for i, ln in enumerate(lines) if seg(ln, -5, 999).startswith("Institution ID:")]
+    print(f"  OR: {url.path.rsplit('/', 1)[-1]}, {len(starts)} districts and schools")
+    for n, i in enumerate(starts):
+        m = re.search(r"Institution ID: (\d+)", seg(lines[i], -5, 999))
+        body = lines[i + 1:starts[n + 1] if n + 1 < len(starts) else len(lines)]
+        if "Grades:" not in seg(lines[i], -5, 999):
+            org = ids.state("OR", "L", m.group(1))
+            for ln in body:
+                role, name = seg(ln, -5, 105), seg(ln, 105, 215)
+                name = re.sub(r"\s+(Project|Interim|Acting)\b.*$", "", name)   # "Laura Thomas Project Di[rector]"
+                if role in ("Superintendent", "Assistant Superintendent") and name:
+                    yield org, person(name), role, "superintendent" if role == "Superintendent" else "central_office"
+            continue
+        org = ids.state("OR", "S", m.group(1))
+        col = [seg(ln, 95, 200) for ln in body]
+        col = [t for t in col if t and not OR_PHONE.match(t)]
+        has_principal = "Principal" in col
+        for k, t in enumerate(col):
+            if t not in ("Principal", "Director", "Head Teacher"):
+                continue
+            name = []
+            for u in col[k + 1:k + 3]:
+                if u.lower() in OR_LABELS or u.split()[0].lower() in OR_LABELS or len(name) and len(" ".join(name).split()) >= 2:
+                    break
+                name.append(u)
+            if name:   # a charter's Director next to its Principal runs the charter, not the building
+                yield org, person(" ".join(name)), t, "supervisor" if t == "Director" and has_principal else "principal"
+or_.url = OR_PAGE
+
+
 MO_REPORTS = {"district": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=ee8cf509-bf32-455e-b49e-c366a23b37db",
               "building": "https://apps.dese.mo.gov/MCDS/Reports/SSRS_Print.aspx?ReportId=9cebc711-eb02-48bd-ae0e-47f11d8ef9f4"}
 
@@ -807,7 +874,7 @@ def mo(ids):
         yield org, last_first_fix(person(r.get("PRINFN"), r.get("PRINLN")), "MO"), title, role, b_url
 mo.url = MO_REPORTS["building"]
 
-ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "WI-staff": wi_staff, "MO": mo, "MT": mt, "ME": me, "MA": ma, "UT": ut}
+ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri, "SC": sc, "GA": ga, "WI": wi, "WI-staff": wi_staff, "MO": mo, "MT": mt, "ME": me, "MA": ma, "UT": ut, "OR": or_}
 
 
 # ---------- load ----------
