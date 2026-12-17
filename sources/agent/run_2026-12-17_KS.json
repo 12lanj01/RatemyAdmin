@@ -897,6 +897,335 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2003430",
+   "name": "Argonia Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.usd359.org/",
+    "https://www.usd359.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Cole Griffin",
+     "title": "K-8 Principal / Athletic Director",
+     "where": "district",
+     "source": "https://www.usd359.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2003570",
+   "name": "Attica",
+   "status": "found",
+   "pages": [
+    "https://www.usd511.net/",
+    "https://www.usd511.net/vnews/display.v/SEC/USD%20511%7CAdministration",
+    "https://www.usd511.net/vnews/display.v/SEC/USD%20511%7CTechnology%20Department",
+    "https://www.usd511.net/vnews/display.v/SEC/USD%20511%7CStaff%20Directory"
+   ],
+   "people": [
+    {
+     "name": "Corissa Capps",
+     "title": "Student Success Coordinator",
+     "where": "Attica High School",
+     "source": "https://www.usd511.net/vnews/display.v/SEC/USD%20511%7CAdministration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kaitlin Tatro",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.usd511.net/vnews/display.v/SEC/USD%20511%7CAdministration",
+     "confidence": "high"
+    },
+    {
+     "name": "Scotty McCartney",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.usd511.net/vnews/display.v/SEC/USD%20511%7CAdministration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2003870",
+   "name": "Beloit",
+   "status": "found",
+   "pages": [
+    "https://www.usd273.org/",
+    "https://www.usd273.org/department-contacts",
+    "https://www.usd273.org/leadership-staff",
+    "https://www.usd273.org/post/usd-273-board-of-education-names-new-director-of-the-beloit-special-education-cooperative",
+    "https://www.usd273.org/special-ed-coop"
+   ],
+   "people": [
+    {
+     "name": "Christie Gerdes",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.usd273.org/special-ed-coop",
+     "confidence": "high"
+    },
+    {
+     "name": "Cassie Kopsa",
+     "title": "Assistant Director",
+     "where": "district",
+     "source": "https://www.usd273.org/special-ed-coop",
+     "confidence": "high"
+    },
+    {
+     "name": "Charissa Brummer",
+     "title": "Director MCELC",
+     "where": "district",
+     "source": "https://www.usd273.org/department-contacts",
+     "confidence": "high"
+    },
+    {
+     "name": "Brady Dean",
+     "title": "Co-Director/Social Emotional Provider",
+     "where": "district",
+     "source": "https://www.usd273.org/department-contacts",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Karen MacCrory",
+     "title": "Co-Director/School Readiness Parents as Teachers",
+     "where": "district",
+     "source": "https://www.usd273.org/department-contacts",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2004080",
+   "name": "Brewster",
+   "status": "none_listed",
+   "pages": [
+    "http://usd314.weebly.com/",
+    "http://usd314.weebly.com/staff-directory.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2004140",
+   "name": "Bucklin",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bucklinschools.com/",
+    "https://www.bucklinschools.com/61626_2",
+    "https://www.bucklinschools.com/58472_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2004170",
+   "name": "Altoona-Midway",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd387.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2004230",
+   "name": "Central",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd462.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2004260",
+   "name": "Burlingame Public School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd454.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2004350",
+   "name": "Burrton",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd369.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2004440",
+   "name": "Canton-Galva",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd419.org/",
+    "https://www.usd419.org/home/documents"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2004500",
+   "name": "Cedar Vale",
+   "status": "thin_page",
+   "pages": [
+    "http://www.cvs285.org/"
+   ],
+   "people": [],
+   "note": "title: 'Error 404 (Not Found)!!1'; text: '404. That\u2019s an error. The requested URL / was not found on this server. That\u2019s all we know.'"
+  },
+  {
+   "id": "2004650",
+   "name": "Chase-Raymond",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd401.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2004790",
+   "name": "Cheylin",
+   "status": "found",
+   "pages": [
+    "https://www.cheylin.com/",
+    "https://www.cheylin.com/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Blanca Ponce Rodriguez",
+     "title": "Migrant Director; ESL Paraprofessional",
+     "where": "district",
+     "source": "https://www.cheylin.com/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Adam Wiginton",
+     "title": "7-12 Principal & Athletic Director",
+     "where": "district",
+     "source": "https://www.cheylin.com/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2004800",
+   "name": "Cimarron-Ensign",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cimarronschools.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2004830",
+   "name": "North Jackson",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jhcobras.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2005190",
+   "name": "Copeland",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://usd476.org/\nCall log:\nnavigating to \"http://usd476.org/\", waiting until "
+  },
+  {
+   "id": "2005250",
+   "name": "Chase County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd284.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2005370",
+   "name": "Cunningham",
+   "status": "found",
+   "pages": [
+    "https://www.usd332.org/",
+    "https://www.usd332.org/vnews/display.v/ContactUs",
+    "https://www.usd332.org/vnews/display.v/SEC/District%20Information%7CContact%20Us",
+    "https://www.usd332.org/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Bart Ricke",
+     "title": "Athletic Director/Science Teacher",
+     "where": "district",
+     "source": "https://www.usd332.org/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2005520",
+   "name": "Dexter",
+   "status": "found",
+   "pages": [
+    "https://www.usd471.org/",
+    "https://www.usd471.org/staff"
+   ],
+   "people": [
+    {
+     "name": "GINA ANDERSON",
+     "title": "Instructional Coach/Director of Curriculum",
+     "where": "district",
+     "source": "https://www.usd471.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2005550",
+   "name": "Dighton",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd482.org/",
+    "https://www.usd482.org/administrator-directory",
+    "https://www.usd482.org/i-policies-instructional-program",
+    "https://www.usd482.org/safe-return-in-person-instruction",
+    "https://www.usd482.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

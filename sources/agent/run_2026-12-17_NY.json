@@ -1075,6 +1075,405 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.onteora.k12.ny.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3622380",
+   "name": "PALMYRA-MACEDON CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.palmaccsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.palmaccsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3623520",
+   "name": "PORT JERVIS CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.pjschools.org/",
+    "https://www.pjschools.org/about-us/leadership/",
+    "https://www.pjschools.org/academics/curriculum-instruction/",
+    "https://www.pjschools.org/academics/student-support-services/",
+    "https://www.pjschools.org/departments-services/"
+   ],
+   "people": [
+    {
+     "name": "Andrew Marotta",
+     "title": "Director of Communications & Academic Services",
+     "where": "district",
+     "source": "https://www.pjschools.org/about-us/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Peggy Fitzgerald",
+     "title": "Assistant Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.pjschools.org/academics/student-support-services/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3624030",
+   "name": "QUEENSBURY UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.queensburyschool.org/",
+    "https://www.queensburyschool.org/page/curriculum-guide",
+    "https://www.queensburyschool.org/page/student-support-services",
+    "https://www.queensburyschool.org/page/homeschool"
+   ],
+   "people": [
+    {
+     "name": "Robyn Scotland",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.queensburyschool.org/page/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Pamela Bordas",
+     "title": "Associate Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.queensburyschool.org/page/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Christine Delaney",
+     "title": "Director of Social and Emotional Learning and Universal Prekindergarten",
+     "where": "district",
+     "source": "https://www.queensburyschool.org/page/student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3624150",
+   "name": "RAVENA-COEYMANS-SELKIRK CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.rcscsd.org/",
+    "https://www.rcscsd.org/o/rcscsd/page/district-office"
+   ],
+   "people": [
+    {
+     "name": "Colleen Agostinoni",
+     "title": "Director for Student Support Services",
+     "where": "district",
+     "source": "https://www.rcscsd.org/o/rcscsd/page/district-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Timothy King",
+     "title": "Assistant Director for Student Support Services",
+     "where": "district",
+     "source": "https://www.rcscsd.org/o/rcscsd/page/district-office",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Zachary Tacelli",
+     "title": "Director of Athletics, Physical Education, Health & Wellness",
+     "where": "district",
+     "source": "https://www.rcscsd.org/o/rcscsd/page/district-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3624840",
+   "name": "ROCKY POINT UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "http://www.rockypointschools.org/"
+   ],
+   "people": [],
+   "note": "title: '404 Not Found'; text: '404 Not Found openresty/1.27.1.2'"
+  },
+  {
+   "id": "3625290",
+   "name": "RYE NECK UNION FREE SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.ryeneck.k12.ny.us/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "3625440",
+   "name": "SALAMANCA CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.salamancany.org/",
+    "https://www.salamancany.org/o/nasc",
+    "https://www.salamancany.org/o/sccsd/staff",
+    "https://www.salamancany.org/page/contact"
+   ],
+   "people": [
+    {
+     "name": "Chad Bartoszek",
+     "title": "Director of Health, Physical Education and Recreation",
+     "where": "district",
+     "source": "https://www.salamancany.org/o/sccsd/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jerry Parisi",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.salamancany.org/page/contact",
+     "confidence": "high"
+    },
+    {
+     "name": "Alyssa Simon",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.salamancany.org/page/contact",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3625500",
+   "name": "SALMON RIVER CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.srk12.org/",
+    "https://www.srk12.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Shawn Miller",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.srk12.org/contact-us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3625740",
+   "name": "SARANAC LAKE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.slcs.org/",
+    "https://www.slcs.org/departments",
+    "https://www.slcs.org/departments/athletics",
+    "https://www.slcs.org/departments/board-of-education",
+    "https://www.slcs.org/departments/budget"
+   ],
+   "people": [
+    {
+     "name": "Mr. Forrest Morgan",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.slcs.org/departments/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3626400",
+   "name": "SEAFORD UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.seaford.k12.ny.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.seaford.k12.ny.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3626430",
+   "name": "SENECA FALLS CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.senecafallscsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.senecafallscsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3626840",
+   "name": "SHOREHAM-WADING RIVER CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.swrschools.org/",
+    "https://www.swrschools.org/38786?articleID=88824",
+    "https://www.swrschools.org/administration",
+    "https://www.swrschools.org/curriculum-instruction-assessment",
+    "https://www.swrschools.org/programs"
+   ],
+   "people": [
+    {
+     "name": "Nicole Waldbauer",
+     "title": "Director of Humanities",
+     "where": "district",
+     "source": "https://www.swrschools.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Joseph Paolicelli",
+     "title": "Director of STEM",
+     "where": "district",
+     "source": "https://www.swrschools.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Tracy Von Eschen",
+     "title": "Director of Special Education and PPS",
+     "where": "district",
+     "source": "https://www.swrschools.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Debra Ferry",
+     "title": "Director of P.E., Health & Athletics",
+     "where": "district",
+     "source": "https://www.swrschools.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3626940",
+   "name": "SKANEATELES CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.skanschools.org/",
+    "https://www.skanschools.org/",
+    "https://www.skanschools.org/districtpage.cfm?pageid=279",
+    "https://www.skanschools.org/districtpage.cfm?pageid=4252",
+    "https://www.skanschools.org/districtpage.cfm?pageid=286"
+   ],
+   "people": [
+    {
+     "name": "Stephen Musso",
+     "title": "Director of Student Wellness, Activities and Athletics",
+     "where": "district",
+     "source": "https://www.skanschools.org/districtpage.cfm?pageid=279",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Whipple",
+     "title": "Director of Learning/CSE Chair",
+     "where": "district",
+     "source": "https://www.skanschools.org/districtpage.cfm?pageid=279",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristin Moses",
+     "title": "Coordinator of Student Support Services and Family Engagement",
+     "where": "district",
+     "source": "https://www.skanschools.org/districtpage.cfm?pageid=279",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Francine Grannell",
+     "title": "K-12 Humanities Coordinator",
+     "where": "district",
+     "source": "https://www.skanschools.org/districtpage.cfm?pageid=279",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Cohen",
+     "title": "K-12 Science, Technology, Engineering, and Math Coordinator",
+     "where": "district",
+     "source": "https://www.skanschools.org/districtpage.cfm?pageid=279",
+     "confidence": "high"
+    },
+    {
+     "name": "DeAnn Sears",
+     "title": "Athletic Coordinator",
+     "where": "district",
+     "source": "https://www.skanschools.org/districtpage.cfm?pageid=286",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3627000",
+   "name": "CHEEKTOWAGA-SLOAN UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cheektowagasloan.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cheektowagasloan.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3627180",
+   "name": "SOMERS CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.somersschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.somersschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3627450",
+   "name": "SOUTH ORANGETOWN CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.socsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.socsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3627980",
+   "name": "GREENBURGH-NORTH CASTLE UNION FREE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gncufsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3628050",
+   "name": "STARPOINT CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.starpointcsd.org/",
+    "https://www.starpointcsd.org/o/scsd/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3628380",
+   "name": "SUSQUEHANNA VALLEY CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.svsabers.org/",
+    "https://www.svsabers.org/",
+    "https://www.svsabers.org/CurriculumandInstruction.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3629400",
+   "name": "VALHALLA UNION FREE SCHOOL DISTRICT",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
   }
  ]
 }

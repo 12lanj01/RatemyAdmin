@@ -1157,6 +1157,279 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0900216",
+   "name": "Elm City Montessori School District",
+   "status": "thin_page",
+   "pages": [
+    "http://elmcitymontessori.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "0900217",
+   "name": "Booker T. Washington Academy District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900219",
+   "name": "Great Oaks Charter School District",
+   "status": "none_listed",
+   "pages": [
+    "https://gobpt.org/",
+    "https://gobpt.org/student-backpack/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900220",
+   "name": "Stamford Charter School for Excellence District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.stamfordexcellence.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.stamfordexcellence.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "0900221",
+   "name": "Capital Preparatory Harbor School District",
+   "status": "thin_page",
+   "pages": [
+    "https://capitalprepharbor.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'capitalprepharbor.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0900240",
+   "name": "Bethany School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bethany-ed.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bethany-ed.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0900390",
+   "name": "Bozrah School District",
+   "status": "found",
+   "pages": [
+    "https://www.fmsbozrah.org/",
+    "https://www.fmsbozrah.org/about-our-school/curriculum-information",
+    "https://www.fmsbozrah.org/information-for-families/student-services",
+    "https://www.fmsbozrah.org/about-our-school/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Tracy Zurowski",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.fmsbozrah.org/information-for-families/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Tracy Cramer",
+     "title": "Director of Student Services, Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.fmsbozrah.org/about-our-school/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0900720",
+   "name": "Chaplin School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://chaplinschool.org/\", waiting until \"domcontentloade"
+  },
+  {
+   "id": "0900870",
+   "name": "Colebrook School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.colebrookschool.org/",
+    "https://www.colebrookschool.org/administration",
+    "https://www.colebrookschool.org/administration/board-of-education",
+    "https://www.colebrookschool.org/administration/board-of-education/boe-agendas",
+    "https://www.colebrookschool.org/administration/board-of-education/boe-minutes"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900900",
+   "name": "Columbia School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hwporter.org/",
+    "https://www.hwporter.org/curriculum",
+    "https://www.hwporter.org/curriculum/englishlanguage-arts",
+    "https://www.hwporter.org/curriculum/mathematics",
+    "https://www.hwporter.org/curriculum/pbis"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900930",
+   "name": "Cornwall School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cornwallconsolidatedschool.com/",
+    "https://www.cornwallconsolidatedschool.com/contact-us",
+    "https://www.cornwallconsolidatedschool.com/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0901380",
+   "name": "Eastford School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastfordct.org/",
+    "https://www.eastfordct.org/board/committees/curriculum-committee/",
+    "https://www.eastfordct.org/board/committees/curriculum-committee/common-core-state-standards-and-smarter-balanced-assessment/",
+    "https://www.eastfordct.org/board/committees/curriculum-committee/language-arts/",
+    "https://www.eastfordct.org/board/committees/curriculum-committee/mathematics/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0901590",
+   "name": "Franklin School District",
+   "status": "found",
+   "pages": [
+    "https://franklinschoolct.com/",
+    "https://franklinschoolct.com/curriculum/",
+    "https://franklinschoolct.com/welcome-message-2/",
+    "https://franklinschoolct.com/",
+    "https://franklinschoolct.com/our-staff/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Lori Goldstein",
+     "title": "Director of Student Services",
+     "where": "Franklin Elementary School",
+     "source": "https://franklinschoolct.com/our-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0901890",
+   "name": "Hampton School District",
+   "status": "found",
+   "pages": [
+    "https://www.hamptonschool.org/",
+    "https://www.hamptonschool.org/student-services/"
+   ],
+   "people": [
+    {
+     "name": "Mary Jo Chretien",
+     "title": "Director of Special Education",
+     "where": "Hampton Elementary School",
+     "source": "https://www.hamptonschool.org/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0901950",
+   "name": "Hartland School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hartlandschool.com/",
+    "https://www.hartlandschool.com/documents/curriculum-%26-instruction/eighth-grade/570562",
+    "https://www.hartlandschool.com/documents/curriculum-%26-instruction/fifth-grade/570554",
+    "https://www.hartlandschool.com/documents/curriculum-%26-instruction/first-grade/570547",
+    "https://www.hartlandschool.com/documents/curriculum-%26-instruction/fourth-grade/570552"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0902040",
+   "name": "Kent School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kentcenterschool.org/",
+    "https://www.kentcenterschool.org/apps/staff",
+    "https://www.kentcenterschool.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0902190",
+   "name": "Lisbon School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lisbonschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lisbonschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0902370",
+   "name": "Marlborough School District",
+   "status": "thin_page",
+   "pages": [
+    "https://marlborough.k12.ct.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'marlborough.k12.ct.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0903000",
+   "name": "North Canaan School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nceschool.org/",
+    "https://www.nceschool.org/ncescurriculum",
+    "https://www.nceschool.org/studentsupport",
+    "https://www.nceschool.org/Staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0903360",
+   "name": "Pomfret School District",
+   "status": "found",
+   "pages": [
+    "https://www.pomfretcommunityschool.org/",
+    "https://www.pomfretcommunityschool.org/",
+    "https://www.pomfretcommunityschool.org/about/administration",
+    "https://www.pomfretcommunityschool.org/academics/pupil-personnel-services/special-education-documents",
+    "https://www.pomfretcommunityschool.org/academics/pupil-personnel-services/special-education-program"
+   ],
+   "people": [
+    {
+     "name": "Jodi Davis",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.pomfretcommunityschool.org/about/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

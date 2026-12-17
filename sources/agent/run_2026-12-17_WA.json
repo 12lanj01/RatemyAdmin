@@ -1200,6 +1200,284 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "5309510",
+   "name": "Warden School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.warden.wednet.edu/",
+    "https://www.warden.wednet.edu/departments",
+    "https://www.warden.wednet.edu/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5300007",
+   "name": "Olympic Educational Service District 114",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.oesd.wednet.edu/\nCall log:\nnavigating to \"http://www.oesd.wednet.edu"
+  },
+  {
+   "id": "5300060",
+   "name": "Adna School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.adnaschools.org/",
+    "https://www.adnaschools.org/page/special-education",
+    "https://www.adnaschools.org/page/district-office"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5300313",
+   "name": "Lake Washington Institute of Technology",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://www.lwtech.edu/academics/high-school/\nCall log:\nnavigating to \"http://w"
+  },
+  {
+   "id": "5300325",
+   "name": "Renton Technical College",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rtc.edu/",
+    "https://www.rtc.edu/about-rtc/department-directory/index.php",
+    "https://www.rtc.edu/student-life/student-services/",
+    "https://www.rtc.edu/about-rtc/employee-directory.php"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5300630",
+   "name": "Boistfort School District",
+   "status": "none_listed",
+   "pages": [
+    "https://boistfortschool.org/",
+    "https://boistfortschool.org/about-us/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5301440",
+   "name": "Colfax School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.csd300.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5301830",
+   "name": "Crescent School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.csd313.org/",
+    "https://www.csd313.org/student-support",
+    "https://www.csd313.org/132429_3",
+    "https://www.csd313.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5301980",
+   "name": "Darrington School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.darringtonschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5302550",
+   "name": "Entiat School District",
+   "status": "found",
+   "pages": [
+    "https://www.entiatschools.org/",
+    "https://www.entiatschools.org/page/curriculum-review-and-adoption",
+    "https://www.entiatschools.org/page/elementary-curriculum-physical-fitness",
+    "https://www.entiatschools.org/page/special-education",
+    "https://www.entiatschools.org/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Michelle Arnold",
+     "title": "PK- 12 Special Education Teacher/Director",
+     "where": "district",
+     "source": "https://www.entiatschools.org/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5303360",
+   "name": "Harrington School District",
+   "status": "found",
+   "pages": [
+    "https://www.harringtonsd.org/",
+    "https://www.harringtonsd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "TRENTON BRINEY",
+     "title": "Special Eduction Director/Teacher",
+     "where": "district",
+     "source": "https://www.harringtonsd.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5304150",
+   "name": "LaCrosse School District",
+   "status": "found",
+   "pages": [
+    "https://lacrossesd.k12.wa.us/en-US",
+    "https://lacrossesd.k12.wa.us/en-US/pages/068e3868-7de6-4345-b5e0-0405ff127763"
+   ],
+   "people": [
+    {
+     "name": "Wendy Fleming",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://lacrossesd.k12.wa.us/en-US/pages/068e3868-7de6-4345-b5e0-0405ff127763",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeff Gates",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://lacrossesd.k12.wa.us/en-US/pages/068e3868-7de6-4345-b5e0-0405ff127763",
+     "confidence": "high"
+    },
+    {
+     "name": "Codi Titus",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://lacrossesd.k12.wa.us/en-US",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5304800",
+   "name": "Mary M Knight School District",
+   "status": "found",
+   "pages": [
+    "https://www.marymknight.com/",
+    "https://www.marymknight.com/documents/departments/financial/667959",
+    "https://www.marymknight.com/page/transportation-department",
+    "https://www.marymknight.com/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Tom Kerr",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.marymknight.com/page/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5305040",
+   "name": "Mill A School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.milla.k12.wa.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5305490",
+   "name": "Napavine School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.napavineschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5305520",
+   "name": "Naselle-Grays River Valley School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.naselle.wednet.edu/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5306090",
+   "name": "Ocosta School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ocosta.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5306420",
+   "name": "Oroville School District",
+   "status": "found",
+   "pages": [
+    "https://oroville.wednet.edu/",
+    "https://oroville.wednet.edu/departments",
+    "https://oroville.wednet.edu/departments/athletics",
+    "https://oroville.wednet.edu/departments/career_and_technical_education_-_c_t_e",
+    "https://oroville.wednet.edu/departments/facilities"
+   ],
+   "people": [
+    {
+     "name": "Jay Thacker",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://oroville.wednet.edu/departments/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5306750",
+   "name": "Pioneer School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.psd402.org/",
+    "https://psd402.org/75710_2",
+    "https://www.psd402.org/o/psd/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5306780",
+   "name": "Pomeroy School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.psd.wedne.edu/\nCall log:\nnavigating to \"http://www.psd.wedne.edu/\", "
   }
  ]
 }

@@ -803,6 +803,281 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0804620",
+   "name": "Hinsdale County School District No. Re-1",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lakecityschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lakecityschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0804650",
+   "name": "Hoehne Reorganized School District No. 3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hoehnesd.org/",
+    "https://www.hoehnesd.org/108387_2",
+    "https://www.hoehnesd.org/108388_2",
+    "https://www.hoehnesd.org/108389_2",
+    "https://www.hoehnesd.org/32636_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0806360",
+   "name": "Centennial School District No. R-1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.centennial.k12.co.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0806510",
+   "name": "Hi-Plains R-23",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hp-patriots.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0807050",
+   "name": "North Park School District R-1",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/northpark.k12.co.us/home/our-district",
+    "https://sites.google.com/northpark.k12.co.us/home/classroomsprograms/special-education",
+    "https://sites.google.com/northpark.k12.co.us/home/departments",
+    "https://sites.google.com/northpark.k12.co.us/home/departments/food-service",
+    "https://sites.google.com/northpark.k12.co.us/home/departments/library"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0800009",
+   "name": "Adams County BOCES",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.adamsboces.org/\nCall log:\nnavigating to \"http://www.adamsboces.org/\""
+  },
+  {
+   "id": "0800012",
+   "name": "Blue Sky BOCES",
+   "status": "none_listed",
+   "pages": [
+    "https://blueskyboces.com/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0800013",
+   "name": "Uncompahgre BOCES",
+   "status": "none_listed",
+   "pages": [
+    "http://www.unboces.org/",
+    "http://www.unboces.org/special-education-services",
+    "http://www.unboces.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0800014",
+   "name": "Santa Fe Trail BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.sftboces.org/",
+    "https://www.sftboces.org/administrator-resources.html",
+    "https://www.sftboces.org/staff-directory-department.html",
+    "https://www.sftboces.org/staff-directory-alphabetical.html"
+   ],
+   "people": [
+    {
+     "name": "Toby Melster",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.sftboces.org/staff-directory-department.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Natalie Brown",
+     "title": "Gifted Director",
+     "where": "district",
+     "source": "https://www.sftboces.org/staff-directory-department.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Blomme",
+     "title": "Child Find Coordinator - Infant & Preschool",
+     "where": "district",
+     "source": "https://www.sftboces.org/staff-directory-department.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Becky Fraker",
+     "title": "Preschool Coordinator / Preschool Special Education Teacher",
+     "where": "district",
+     "source": "https://www.sftboces.org/staff-directory-department.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Royce Miller",
+     "title": "Postsecondary Coordinator",
+     "where": "district",
+     "source": "https://www.sftboces.org/staff-directory-department.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Kali Proctor",
+     "title": "SHP Grant Coordinator",
+     "where": "district",
+     "source": "https://www.sftboces.org/staff-directory-department.html",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0800015",
+   "name": "Front Range BOCES",
+   "status": "none_listed",
+   "pages": [
+    "https://www.frboces.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0800022",
+   "name": "Ute Pass BOCES",
+   "status": "none_listed",
+   "pages": [
+    "https://www.upboces.org/",
+    "https://www.upboces.org/departments_and_services",
+    "https://www.upboces.org/departments_and_services/assistive_technology",
+    "https://www.upboces.org/departments_and_services/autism__behavioral",
+    "https://www.upboces.org/departments_and_services/bussiness_services__h_r"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0800220",
+   "name": "El Paso 8 Fountain AU",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ffc8.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ffc8.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0800221",
+   "name": "Pueblo 60 Urban AU",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://pueblocityschools.us/\nCall log:\nnavigating to \"http://pueblocityschools."
+  },
+  {
+   "id": "0800222",
+   "name": "Jefferson R-1 AU",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jeffcopublicschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jeffcopublicschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "0800223",
+   "name": "El Paso 3 Widefield AU",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wsd3.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wsd3.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0800224",
+   "name": "Arapahoe 6 Littleton AU",
+   "status": "none_listed",
+   "pages": [
+    "https://www.littletonpublicschools.net/",
+    "https://www.littletonpublicschools.net/o/lps/page/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0800225",
+   "name": "El Paso 20 Academy AU",
+   "status": "none_listed",
+   "pages": [
+    "https://www.asd20.org/",
+    "https://www.asd20.org/help-desk/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0800226",
+   "name": "Centennial BOCES AU",
+   "status": "found",
+   "pages": [
+    "https://www.cboces.org/",
+    "https://www.cboces.org/apps/pages/index.jsp?uREC_ID=4431659&type=d&pREC_ID=2670438",
+    "https://www.cboces.org/apps/pages/index.jsp?uREC_ID=4431695&type=d&pREC_ID=2670570",
+    "https://www.cboces.org/apps/pages/index.jsp?uREC_ID=4431699&type=d&pREC_ID=2670582",
+    "https://www.cboces.org/apps/pages/index.jsp?uREC_ID=4431667&type=d&pREC_ID=2670483"
+   ],
+   "people": [
+    {
+     "name": "Jocelyn Aldridge",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.cboces.org/apps/pages/index.jsp?uREC_ID=4431699&type=d&pREC_ID=2670582",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0800227",
+   "name": "Boulder Re-2 Boulder AU",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bvsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bvsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0800228",
+   "name": "Arapahoe 2 Sheridan AU",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ssd2.org/",
+    "https://www.ssd2.org/apps/pages/index.jsp?uREC_ID=4428291&type=d&pREC_ID=2665619",
+    "https://www.ssd2.org/apps/pages/index.jsp?uREC_ID=4428675&type=d&pREC_ID=2780178",
+    "https://www.ssd2.org/apps/pages/index.jsp?uREC_ID=4449105&type=d&pREC_ID=2730314"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

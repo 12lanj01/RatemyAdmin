@@ -916,6 +916,232 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4680439",
+   "name": "Irene - Wakonda School District 13-3",
+   "status": "found",
+   "pages": [
+    "https://www.irene-wakonda.k12.sd.us/",
+    "https://www.irene-wakonda.k12.sd.us/vnews/display.v/SEC/District%7CPersonnel%3E%3EAdministration",
+    "https://www.irene-wakonda.k12.sd.us/vnews/display.v/ContactUs",
+    "https://www.irene-wakonda.k12.sd.us/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Josh Arlt",
+     "title": "Activities Director, Business, JH/HS PE",
+     "where": "district",
+     "source": "https://www.irene-wakonda.k12.sd.us/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4680440",
+   "name": "Highmore-Harrold School District 34-2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.highmore-harrold.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4680445",
+   "name": "Corsica-Stickney 21-3",
+   "status": "none_listed",
+   "pages": [
+    "https://corsica-stickney.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4600029",
+   "name": "SD SCH FOR THE BLIND & VISUALLY IMPAIRED",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://sdsbvi.northern.edu/\", waiting until \"domcontentloa"
+  },
+  {
+   "id": "4607670",
+   "name": "South Central School District 26-5",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southcentral.k12.sd.us/",
+    "https://www.southcentral.k12.sd.us/copy-of-tech-instructions"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4607800",
+   "name": "Bowdle School District 22-1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bowdle.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4620850",
+   "name": "Edgemont School District 23-1",
+   "status": "found",
+   "pages": [
+    "https://www.edgemont.k12.sd.us/",
+    "https://www.edgemont.k12.sd.us/page/special-services",
+    "https://www.edgemont.k12.sd.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Connie Gorsuch",
+     "title": "Co-Special Education Director/504 Coordinator/Case Manager",
+     "where": "district",
+     "source": "https://www.edgemont.k12.sd.us/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Ferley",
+     "title": "Superintendent/Co-Special Education Director",
+     "where": "district",
+     "source": "https://www.edgemont.k12.sd.us/page/special-services",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4670140",
+   "name": "Summit School District 54-6",
+   "status": "none_listed",
+   "pages": [
+    "https://www.summit.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4680190",
+   "name": "Woonsocket School District 55-4",
+   "status": "none_listed",
+   "pages": [
+    "https://www.woonsocket.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4600032",
+   "name": "North Central Special Ed Cooperative",
+   "status": "none_listed",
+   "pages": [
+    "https://ncsec.k12.sd.us/",
+    "https://ncsec.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4616150",
+   "name": "Cornbelt Educational Cooperative",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cornbeltcoop.k12.sd.us/",
+    "https://www.cornbeltcoop.k12.sd.us/administrators",
+    "https://www.cornbeltcoop.k12.sd.us/u-s-department-of-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4651730",
+   "name": "NE Ed Services Cooperative",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nesc.k12.sd.us/",
+    "https://www.nesc.k12.sd.us/page/departments",
+    "https://www.nesc.k12.sd.us/page/early-childhood-special-education-teachers",
+    "https://www.nesc.k12.sd.us/page/special-education-compliance-support"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4664300",
+   "name": "Southeast Area Cooperative",
+   "status": "thin_page",
+   "pages": [
+    "http://southeastareacoop.org/"
+   ],
+   "people": [],
+   "note": "title: 'Southeast Area Cooperative'; text: ''"
+  },
+  {
+   "id": "4670000",
+   "name": "Oahe Special Education Cooperative",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.oahespecialeducation.org/\nCall log:\nnavigating to \"http://www.oahesp"
+  },
+  {
+   "id": "4680170",
+   "name": "NORTHEAST TECHNICAL HIGH SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://northeasttechnicalhighschool.k12.sd.us/SitePages/Home.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4680280",
+   "name": "Northwest Area Schools ED Cooperative",
+   "status": "found",
+   "pages": [
+    "https://www.nwascoop.org/",
+    "https://www.nwascoop.org/administration-staff.html",
+    "https://www.nwascoop.org/administration.html"
+   ],
+   "people": [
+    {
+     "name": "Monica Mayer",
+     "title": "Business Manager, 504 Coordinator & Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.nwascoop.org/administration-staff.html",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4680431",
+   "name": "South Central Cooperative",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southcentralcoop.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4680446",
+   "name": "CORE Educational Cooperative",
+   "status": "none_listed",
+   "pages": [
+    "https://core.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

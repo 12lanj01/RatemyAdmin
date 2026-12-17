@@ -913,6 +913,273 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.mylila.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2700367",
+   "name": "STEP Academy",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.stepacademymn.org/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "2700382",
+   "name": "BRANDON-EVANSVILLE PUBLIC SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.b-e.k12.mn.us/",
+    "https://www.b-e.k12.mn.us/article/2979676"
+   ],
+   "people": [
+    {
+     "name": "Trent Hintermeister",
+     "title": "Activities Director and Dean of Students",
+     "where": "district",
+     "source": "https://www.b-e.k12.mn.us/article/2979676",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700393",
+   "name": "Universal Academy Charter School",
+   "status": "found",
+   "pages": [
+    "https://www.uacsmn.org/",
+    "https://www.uacsmn.org/index.php/about-us/administration",
+    "https://www.uacsmn.org/index.php/about-us/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Abdikarim Moallim",
+     "title": "Data + Testing Coordinator",
+     "where": "district",
+     "source": "https://www.uacsmn.org/index.php/about-us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Rachel Essler",
+     "title": "ELL Coordinator",
+     "where": "district",
+     "source": "https://www.uacsmn.org/index.php/about-us/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700404",
+   "name": "Success Academy",
+   "status": "found",
+   "pages": [
+    "https://www.successacademymn.org/",
+    "https://www.successacademymn.org/administrators-bios",
+    "https://www.successacademymn.org/policies-plans-handbook-1"
+   ],
+   "people": [
+    {
+     "name": "John Waters",
+     "title": "Director of Academics",
+     "where": "district",
+     "source": "https://www.successacademymn.org/administrators-bios",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2702730",
+   "name": "ADRIAN PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd511.net/",
+    "https://www.isd511.net/special-services-title-special-educ",
+    "https://www.isd511.net/contact",
+    "https://www.isd511.net/district-faculty-directory-2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2703150",
+   "name": "ANNANDALE PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "http://www.annandale.k12.mn.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2704470",
+   "name": "Benson Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.benson.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.benson.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2707350",
+   "name": "Byron Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bears.byron.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bears.byron.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "2707380",
+   "name": "CALEDONIA PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cps.k12.mn.us/",
+    "https://www.cps.k12.mn.us/",
+    "https://www.cps.k12.mn.us/middle-school-high-school/high-school/special-education/",
+    "https://www.cps.k12.mn.us/middle-school-high-school/middle-school/special-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2708910",
+   "name": "CHISHOLM PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.chisholm.k12.mn.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2709480",
+   "name": "Greenway Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd316.org/en-US"
+   ],
+   "people": [],
+   "note": "title: 'Home - Independent School District 316'; text: 'Language Skip to Navigation Login Community.Pride.Success View Homepage Main Menu District InformationDepartmentsSchoolsCalendarsStaff ListingContact End of mai'"
+  },
+  {
+   "id": "2710140",
+   "name": "DEER RIVER PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd317.org/en-US",
+    "https://www.isd317.org/en-US/pages/828d42bd-6747-43fc-abc1-076755f8043e"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2710260",
+   "name": "Dilworth-Glyndon-Felton",
+   "status": "found",
+   "pages": [
+    "https://www.dgf.k12.mn.us/",
+    "https://www.dgf.k12.mn.us/dgf-departments/activities-and-athletics",
+    "https://www.dgf.k12.mn.us/dgf-departments/activities-and-athletics/baseball",
+    "https://www.dgf.k12.mn.us/dgf-departments/activities-and-athletics/boys-basketball",
+    "https://www.dgf.k12.mn.us/dgf-departments/activities-and-athletics/boys-golf"
+   ],
+   "people": [
+    {
+     "name": "Jesse Barnacle",
+     "title": "Activities Director/Assistant Principal",
+     "where": "district",
+     "source": "https://www.dgf.k12.mn.us/dgf-departments/activities-and-athletics",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2711085",
+   "name": "EAST CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastcentral.k12.mn.us/",
+    "https://www.eastcentral.k12.mn.us/directory",
+    "https://www.eastcentral.k12.mn.us/district/district_home/SCRED_LIEP",
+    "https://www.eastcentral.k12.mn.us/district/district_home/minnesota_department_of_education",
+    "https://www.eastcentral.k12.mn.us/district/staff_directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2711190",
+   "name": "Eden Valley-Watkins School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.evw.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.evw.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "2713560",
+   "name": "HAWLEY PUBLIC SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hawley.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hawley.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2715750",
+   "name": "JORDAN PUBLIC SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jordan.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jordan.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2717250",
+   "name": "La Crescent-Hokah School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd300.k12.mn.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2718960",
+   "name": "Martin County West School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.martin.k12.mn.us/district"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.martin.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2720670",
+   "name": "MILACA PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.milaca.k12.mn.us/",
+    "https://www.milaca.k12.mn.us/",
+    "https://www.milaca.k12.mn.us/curriculum/",
+    "https://www.milaca.k12.mn.us/departments/1st-grade/",
+    "https://www.milaca.k12.mn.us/departments/2nd-grade/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

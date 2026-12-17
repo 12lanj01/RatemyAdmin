@@ -978,6 +978,296 @@
    "pages": [],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0400746",
+   "name": "EDUPRIZE Schools Inc. (89412)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eduprize.com/",
+    "https://www.eduprize.com/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400877",
+   "name": "Empower College Prep (91277)",
+   "status": "found",
+   "pages": [
+    "https://empowercollegeprep.org/",
+    "https://empowercollegeprep.org/special-education/",
+    "http://empowercollegeprep.org/contact-us/",
+    "https://empowercollegeprep.org/meet-the-empower-college-prep-staff/"
+   ],
+   "people": [
+    {
+     "name": "Natalina Mariscal, MA",
+     "title": "Director of Student Social Services",
+     "where": "district",
+     "source": "https://empowercollegeprep.org/meet-the-empower-college-prep-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Lezama",
+     "title": "Manager of ELs, Instructional Coach, District Test Coordinator",
+     "where": "Colter \u2013 Elementary & Middle School",
+     "source": "https://empowercollegeprep.org/meet-the-empower-college-prep-staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0401000",
+   "name": "Bagdad Unified District (4468)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bagdadschools.org/",
+    "https://www.bagdadschools.org/budgetbusiness-department",
+    "https://www.bagdadschools.org/budgetbusiness-department/average-teacher-salaries",
+    "https://www.bagdadschools.org/budgetbusiness-department/financial-reports-district",
+    "https://www.bagdadschools.org/budgetbusiness-department/financial-reports-district/annual-financial-report"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0402790",
+   "name": "Eloy Elementary District (4448)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eloyesd.org/",
+    "https://www.eloyesd.org/administration",
+    "https://www.eloyesd.org/departments",
+    "https://www.eloyesd.org/health-department",
+    "https://www.eloyesd.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0403150",
+   "name": "Fort Huachuca Accommodation District (4167)",
+   "status": "found",
+   "pages": [
+    "https://www.fhasd.org/",
+    "https://www.fhasd.org/apps/pages/index.jsp?uREC_ID=1522167&type=d&pREC_ID=1658469",
+    "https://www.fhasd.org/apps/pages/index.jsp?uREC_ID=1522172&type=d&pREC_ID=1658471",
+    "https://www.fhasd.org/apps/pages/index.jsp?uREC_ID=1522159&type=d&pREC_ID=1658458",
+    "https://www.fhasd.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Sandy Larson",
+     "title": "Executive Director of Instruction and Achievement",
+     "where": "district",
+     "source": "https://www.fhasd.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0403860",
+   "name": "Maricopa County Regional School District (4234)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mcrsd.org/",
+    "https://www.mcrsd.org/admin",
+    "https://www.mcrsd.org/special-education",
+    "https://www.mcrsd.org/apply",
+    "https://www.mcrsd.org/inspiration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0404010",
+   "name": "Joseph City Unified District (4388)",
+   "status": "thin_page",
+   "pages": [
+    "http://schools.jcusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "0405320",
+   "name": "Morenci Unified District (4230)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.morenci.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0405400",
+   "name": "Murphy Elementary District (4265)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.msdaz.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.msdaz.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0405880",
+   "name": "Palominas Elementary School District 49 (4180)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.psd49.net/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0406850",
+   "name": "Ray Unified District (4438)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rayusd.org/",
+    "https://www.rayusd.org/o/rusd/page/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0408550",
+   "name": "Toltec School District (4450)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.toltec.k12.az.us/Page/1\nCall log:\nnavigating to \"http://www.toltec.k"
+  },
+  {
+   "id": "0408600",
+   "name": "Tombstone Unified District (4168)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tombstoneschools.org/en-US"
+   ],
+   "people": [],
+   "note": "title: 'Home - Tombstone Unified School District #1'; text: 'Language Skip to Navigation Login Students First, Growing Legends View Homepage Main Menu District InformationDepartmentsSchoolsCalendarsContact End of main men'"
+  },
+  {
+   "id": "0409250",
+   "name": "Willcox Unified District (4170)",
+   "status": "found",
+   "pages": [
+    "https://www.wusd13.org/",
+    "https://www.wusd13.org/administration",
+    "https://www.wusd13.org/departments",
+    "https://www.wusd13.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Farbod Safavi",
+     "title": "Special Education Director / Grants Management",
+     "where": "district",
+     "source": "https://www.wusd13.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0409733",
+   "name": "Sedona-Oak Creek JUSD #9 (4467)",
+   "status": "found",
+   "pages": [
+    "https://www.sedonak12.org/",
+    "https://www.sedonak12.org/administration",
+    "https://www.sedonak12.org/curriculum-instruction-and-assessments",
+    "https://www.sedonak12.org/departments",
+    "https://www.sedonak12.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Kelly Freudenthal",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.sedonak12.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400004",
+   "name": "Clarkdale-Jerome Elementary District (4486)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cjsd.k12.az.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400021",
+   "name": "Colorado City Unified District (4370)",
+   "status": "found",
+   "pages": [
+    "https://www.ccschools.us/",
+    "https://www.ccschools.us/District/91-Untitled.html",
+    "https://www.ccschools.us/District/Department/10-ESS",
+    "https://www.ccschools.us/District/Portal/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Jeff Bertuzzi",
+     "title": "ESS Director",
+     "where": "district",
+     "source": "https://www.ccschools.us/District/Department/10-ESS",
+     "confidence": "high"
+    },
+    {
+     "name": "Vicki Timpson",
+     "title": "Title I Director",
+     "where": "district",
+     "source": "https://www.ccschools.us/District/91-Untitled.html",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400037",
+   "name": "Twenty First Century Charter School Inc. Bennett  (4310)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.bennettacademy.com/\", waiting until \"domcontent"
+  },
+  {
+   "id": "0400053",
+   "name": "Heritage Academy Inc. (4336)",
+   "status": "none_listed",
+   "pages": [
+    "https://hamesa.com/",
+    "https://hamesa.com/curriculum-academics/",
+    "https://hamesa.com/departments/",
+    "https://hamesa.com/special-services/",
+    "https://hamesa.com/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400061",
+   "name": "Intelli-School Inc. (4352)",
+   "status": "none_listed",
+   "pages": [
+    "https://intellischool.org/",
+    "https://intellischool.org/contact/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

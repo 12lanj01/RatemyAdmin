@@ -1034,6 +1034,358 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1736600",
+   "name": "County of Winnebago SD 320",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sb320.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sb320.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1738220",
+   "name": "Summit Hill SD 161",
+   "status": "found",
+   "pages": [
+    "https://www.summithill.org/",
+    "https://www.summithill.org/apps/pages/index.jsp?uREC_ID=3829477&type=d&pREC_ID=2472997",
+    "https://www.summithill.org/apps/pages/index.jsp?uREC_ID=3840034&type=d",
+    "https://www.summithill.org/apps/pages/index.jsp?uREC_ID=3844294&type=d",
+    "https://www.summithill.org/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Leslie DeBoer",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.summithill.org/apps/pages/index.jsp?uREC_ID=3829477&type=d&pREC_ID=2472997",
+     "confidence": "high"
+    },
+    {
+     "name": "Deniz Aslan",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.summithill.org/apps/pages/index.jsp?uREC_ID=3829477&type=d&pREC_ID=2472997",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1738970",
+   "name": "Thornton Twp HSD 205",
+   "status": "thin_page",
+   "pages": [
+    "https://www.district205.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.district205.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "1739030",
+   "name": "CCSD 146",
+   "status": "found",
+   "pages": [
+    "https://www.district146.org/",
+    "https://www.district146.org/150983_3",
+    "https://www.district146.org/151844_3",
+    "https://www.district146.org/160849_3",
+    "https://www.district146.org/162458_3"
+   ],
+   "people": [
+    {
+     "name": "Carey Radke",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.district146.org/151844_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1741070",
+   "name": "Waterloo CUSD 5",
+   "status": "found",
+   "pages": [
+    "https://www.wcusd5.net/",
+    "https://www.wcusd5.net/415767_2",
+    "http://wcusd5.net/127453_3",
+    "https://www.wcusd5.net/contact-us",
+    "https://www.wcusd5.net/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Vicky Mudd",
+     "title": "Special Education Coordinator (Grades PK-5)",
+     "where": "district",
+     "source": "https://www.wcusd5.net/415767_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Christy Osterhage",
+     "title": "Special Education Coordinator (Grades 6-12; District 504 Coordinator)",
+     "where": "district",
+     "source": "https://www.wcusd5.net/415767_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Victoria Mudd",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "http://wcusd5.net/127453_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Christy Osterhage",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "http://wcusd5.net/127453_3",
+     "confidence": "high"
+    },
+    {
+     "name": "John Schmieg",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "http://wcusd5.net/127453_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Washausen",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "http://wcusd5.net/127453_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Brooks Demijan",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "http://wcusd5.net/127453_3",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Andrew Mayer",
+     "title": "Library Media Specialist/WJHS Athletic Director",
+     "where": "Waterloo Junior High School",
+     "source": "http://wcusd5.net/127453_3",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1741980",
+   "name": "CUSD 201",
+   "status": "found",
+   "pages": [
+    "https://www.cusd201.org/",
+    "https://www.cusd201.org/departments/buildings-grounds",
+    "https://www.cusd201.org/departments/finance-operations/foia",
+    "https://www.cusd201.org/departments/finance-operations/index",
+    "https://www.cusd201.org/departments/food-service"
+   ],
+   "people": [
+    {
+     "name": "Ms. Tiffanie Torrisi",
+     "title": "Director of Student Services",
+     "where": "South Early Childhood Center",
+     "source": "https://www.cusd201.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1742840",
+   "name": "Winnetka SD 36",
+   "status": "thin_page",
+   "pages": [
+    "https://www.winnetka36.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.winnetka36.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1700113",
+   "name": "Illini Central CUSD 189",
+   "status": "none_listed",
+   "pages": [
+    "https://www.illinicentral.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700125",
+   "name": "Bureau Valley CUSD 340",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bv340.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700203",
+   "name": "Peoria ROE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.peoriaroe.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700206",
+   "name": "Menard/Sangamon ROE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roe51.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700209",
+   "name": "Mason/Tazewell/Woodford ROE",
+   "status": "none_listed",
+   "pages": [
+    "https://roe53.net/",
+    "https://roe53.net/about/region-directory",
+    "https://roe53.net/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700314",
+   "name": "West Prairie CUSD 103",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wp103.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700319",
+   "name": "West Central CUSD 235",
+   "status": "found",
+   "pages": [
+    "https://www.wc235.k12.il.us/",
+    "https://www.wc235.k12.il.us/vnews/display.v/SEC/District%7CCurriculum",
+    "https://www.wc235.k12.il.us/vnews/display.v/SEC/District%7CCurriculum%3E%3ESpecial%20Education",
+    "https://www.wc235.k12.il.us/vnews/display.v/StaffDirectory?sd=5c339c601cfbf",
+    "https://www.wc235.k12.il.us/vnews/display.v/StaffDirectory?sd=5c339c64d389c"
+   ],
+   "people": [
+    {
+     "name": "Mallory Allen",
+     "title": "District Special Education Coordinator/School Psychologist",
+     "where": "district",
+     "source": "https://www.wc235.k12.il.us/vnews/display.v/StaffDirectory?sd=5c339c601cfbf",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Westfall",
+     "title": "WCMS ALOP Coordinator",
+     "where": "West Central Middle School",
+     "source": "https://www.wc235.k12.il.us/vnews/display.v/StaffDirectory?sd=5c339c601cfbf",
+     "confidence": "high"
+    },
+    {
+     "name": "Jena Goff",
+     "title": "WCMS Athletic Director",
+     "where": "West Central Middle School",
+     "source": "https://www.wc235.k12.il.us/vnews/display.v/StaffDirectory?sd=5c339c601cfbf",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700321",
+   "name": "United CUSD 304",
+   "status": "none_listed",
+   "pages": [
+    "https://www.u304.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700324",
+   "name": "Sangamon Valley CUSD 9",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sangamonvalley.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700326",
+   "name": "El Paso-Gridley CUSD 11",
+   "status": "none_listed",
+   "pages": [
+    "https://www.unit11.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1701403",
+   "name": "North Mac CUSD 34",
+   "status": "none_listed",
+   "pages": [
+    "https://www.northmacschools.org/",
+    "https://www.northmacschools.org/336337_2",
+    "https://www.northmacschools.org/staffdirectory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1703900",
+   "name": "Aptakisic-Tripp CCSD 102",
+   "status": "found",
+   "pages": [
+    "https://www.d102.org/",
+    "https://www.d102.org/page/student-services",
+    "https://www.d102.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Michael Scaletta, Ph.D.",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.d102.org/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1703930",
+   "name": "Arbor Park SD 145",
+   "status": "none_listed",
+   "pages": [
+    "https://arbor145.org/",
+    "https://arbor145.org/departments",
+    "https://arbor145.org/multilingual-department",
+    "https://arbor145.org/special-education",
+    "https://arbor145.org/student-services"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

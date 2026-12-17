@@ -1102,6 +1102,312 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.southpoint.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904798",
+   "name": "Johnstown-Monroe Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.johnstown.k12.oh.us/",
+    "https://www.johnstown.k12.oh.us/Departments.aspx",
+    "https://www.johnstown.k12.oh.us/StudentServicesResources.aspx",
+    "https://www.johnstown.k12.oh.us/DistrictDirectoryByBuilding.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904799",
+   "name": "Lakewood Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lakewoodlocal.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lakewoodlocal.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "3904801",
+   "name": "Licking Valley Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lvschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lvschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "3904802",
+   "name": "North Fork Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.northfork.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.northfork.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3904827",
+   "name": "Madison-Plains Local",
+   "status": "found",
+   "pages": [
+    "https://www.mplsd.org/",
+    "https://www.mplsd.org/",
+    "https://www.mplsd.org/Curriculum.aspx",
+    "https://www.mplsd.org/SpecialEdESLGifted.aspx",
+    "https://www.mplsd.org/contact.aspx"
+   ],
+   "people": [
+    {
+     "name": "Meredith Ford",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.mplsd.org/SpecialEdESLGifted.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "FORD, MEREDITH",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.mplsd.org/contact.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "PANNELL, BRIANNE",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.mplsd.org/contact.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "FINNEY, CHRISTINA",
+     "title": "Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.mplsd.org/contact.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "BRICKNER, SCOTT",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.mplsd.org/contact.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904829",
+   "name": "Austintown Local Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.austintownschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.austintownschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3904831",
+   "name": "Canfield Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.canfield.access-k12.org/\nCall log:\nnavigating to \"http://www.canfiel"
+  },
+  {
+   "id": "3904834",
+   "name": "Poland Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.polandbulldogs.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.polandbulldogs.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3904838",
+   "name": "West Branch Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.westbranch.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.westbranch.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904844",
+   "name": "River Valley Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rvk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rvk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3904847",
+   "name": "Buckeye Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.buckeyeschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.buckeyeschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3904852",
+   "name": "Meigs Local",
+   "status": "none_listed",
+   "pages": [
+    "http://www.ml.k12.oh.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904867",
+   "name": "Brookville Local",
+   "status": "found",
+   "pages": [
+    "https://www.brookvilleschools.org/",
+    "https://www.brookvilleschools.org/218720_2",
+    "https://www.brookvilleschools.org/221030_2",
+    "https://www.brookvilleschools.org/238429_2",
+    "https://www.brookvilleschools.org/64065_1"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Hinds",
+     "title": "Director of Curriculum, Professional Development & Instructional Technology",
+     "where": "district",
+     "source": "https://www.brookvilleschools.org/221030_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904873",
+   "name": "Northridge Local",
+   "status": "found",
+   "pages": [
+    "https://www.northridgeschools.org/",
+    "https://www.northridgeschools.org/curriculum-instruction",
+    "https://www.northridgeschools.org/special-education-department"
+   ],
+   "people": [
+    {
+     "name": "Kim Harnett",
+     "title": "State & District Testing Coordinator",
+     "where": "district",
+     "source": "https://www.northridgeschools.org/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Karen Cigrang",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.northridgeschools.org/special-education-department",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904874",
+   "name": "Valley View Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.valleyview.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.valleyview.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904914",
+   "name": "Waverly City",
+   "status": "found",
+   "pages": [
+    "https://www.waverly.k12.oh.us/"
+   ],
+   "people": [
+    {
+     "name": "Ashlee Stulley",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.waverly.k12.oh.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904919",
+   "name": "Field Local",
+   "status": "found",
+   "pages": [
+    "https://www.fieldlocalschools.org/",
+    "https://www.fieldlocalschools.org/departments/administrative-services/index",
+    "https://www.fieldlocalschools.org/departments/curriculum-services/index",
+    "https://www.fieldlocalschools.org/departments/food-services/free-and-reduced-portal",
+    "https://www.fieldlocalschools.org/departments/food-services/index"
+   ],
+   "people": [
+    {
+     "name": "Bethany Hudson",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.fieldlocalschools.org/departments/administrative-services/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Longfellow",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.fieldlocalschools.org/departments/administrative-services/index",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904922",
+   "name": "Southeast Local",
+   "status": "found",
+   "pages": [
+    "https://www.sepirates.org/"
+   ],
+   "people": [
+    {
+     "name": "Tammy Hager",
+     "title": "Director Of Special Services",
+     "where": "district",
+     "source": "https://www.sepirates.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904944",
+   "name": "Lucas Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lucascubs.org/",
+    "https://www.lucascubs.org/Staff.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904987",
+   "name": "Louisville City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.louisvillecityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.louisvillecityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed wh'"
   }
  ]
 }

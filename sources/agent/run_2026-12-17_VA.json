@@ -1515,6 +1515,342 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "5100011",
+   "name": "Rowanty Vocational-Technical Center",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rowanty.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100013",
+   "name": "Amelia-Nottoway Vocational-Technical Center",
+   "status": "none_listed",
+   "pages": [
+    "https://antc.org/",
+    "https://antc.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100018",
+   "name": "Piedmont Regional Education Program",
+   "status": "none_listed",
+   "pages": [
+    "https://piedmonteducation.org/",
+    "https://piedmonteducation.org/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100024",
+   "name": "Laurel Regional Special Education Center",
+   "status": "found",
+   "pages": [
+    "https://www.lcsedu.net/schools/laurel/about",
+    "https://www.lcsedu.net/departments",
+    "https://www.lcsedu.net/departments/communications"
+   ],
+   "people": [
+    {
+     "name": "Dr. Nick Pontius",
+     "title": "Special Education Directors (Amherst)",
+     "where": "district",
+     "source": "https://www.lcsedu.net/schools/laurel/about",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Mary Sherry",
+     "title": "Special Education Directors (Appomattox)",
+     "where": "district",
+     "source": "https://www.lcsedu.net/schools/laurel/about",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Kelly Jennings",
+     "title": "Special Education Directors (Bedford)",
+     "where": "district",
+     "source": "https://www.lcsedu.net/schools/laurel/about",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jennifer McCormick",
+     "title": "Special Education Directors (Campbell)",
+     "where": "district",
+     "source": "https://www.lcsedu.net/schools/laurel/about",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Kenya Fowler",
+     "title": "Special Education Directors (Lynchburg)",
+     "where": "district",
+     "source": "https://www.lcsedu.net/schools/laurel/about",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip http://www.lcsedu.net/departments/it/lcs-technology-plan: Error; skip http://www.lcsedu.net/departments/superintendent/intent-to-provide-home-instruction-form: Error; "
+  },
+  {
+   "id": "5100025",
+   "name": "Northwestern Regional Education Program",
+   "status": "thin_page",
+   "pages": [
+    "https://www.frederickcountyschoolsva.net/nrep"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.frederickcountyschoolsva.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed'"
+  },
+  {
+   "id": "5100026",
+   "name": "Northern Virginia Regional Special Education Pgm",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pwcs.edu/academics___programs/special_education/index"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pwcs.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "5100028",
+   "name": "Shenandoah Valley Governor's School",
+   "status": "thin_page",
+   "pages": [
+    "https://svgs.k12.va.us/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human\""
+  },
+  {
+   "id": "5100029",
+   "name": "Governor's School of Southside Virginia",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gssvsouthside.org/",
+    "https://www.gssvsouthside.org/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100032",
+   "name": "Appomattox Regional Governor's School",
+   "status": "thin_page",
+   "pages": [
+    "https://www.args.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.args.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "5100033",
+   "name": "A. Linwood Holton Governor's School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hgs.k12.va.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100034",
+   "name": "Chesapeake Bay Governor's School",
+   "status": "thin_page",
+   "pages": [
+    "http://www.cbgs.k12.va.us/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "5100035",
+   "name": "Commonwealth Governor's School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cgsva.org/",
+    "https://www.cgsva.org/administration-and-governance"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100058",
+   "name": "Virginia School for the Deaf and Blind-Staunton",
+   "status": "found",
+   "pages": [
+    "https://www.vsdb.k12.va.us/",
+    "https://www.vsdb.k12.va.us/page/audiology-department",
+    "https://www.vsdb.k12.va.us/page/our-departments",
+    "https://www.vsdb.k12.va.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Becky Watson",
+     "title": "Director of Student Life",
+     "where": "district",
+     "source": "https://www.vsdb.k12.va.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kathy Campbell",
+     "title": "Interpreter/Intervener Coordinator",
+     "where": "district",
+     "source": "https://www.vsdb.k12.va.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brian Otto",
+     "title": "Teacher Assistant Supervisor",
+     "where": "district",
+     "source": "https://www.vsdb.k12.va.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5100061",
+   "name": "Maggie L. Walker Governor's School",
+   "status": "none_listed",
+   "pages": [
+    "https://mlwgs.com/",
+    "https://mlwgs.com/the-mlwgs-music-departments-annual-winter-concerts-dec-14-and-16/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100062",
+   "name": "Blue Ridge Governor's School",
+   "status": "found",
+   "pages": [
+    "https://brvgs.k12.va.us/",
+    "https://brvgs.k12.va.us/student-leadership",
+    "https://brvgs.k12.va.us/student-services-support",
+    "https://brvgs.k12.va.us/student-support-coordinators",
+    "https://brvgs.k12.va.us/directory"
+   ],
+   "people": [
+    {
+     "name": "Kristi Bunovich",
+     "title": "Virtual Coordinator",
+     "where": "district",
+     "source": "https://brvgs.k12.va.us/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Sherry Esch",
+     "title": "Student Support Coordinator (Fluvanna)",
+     "where": "district",
+     "source": "https://brvgs.k12.va.us/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Renee Ferrell",
+     "title": "Student Support Coordinator (Goochland)",
+     "where": "district",
+     "source": "https://brvgs.k12.va.us/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Isabella Mercado",
+     "title": "Student Support Coordinator (Greene)",
+     "where": "district",
+     "source": "https://brvgs.k12.va.us/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Todd Ryan",
+     "title": "Student Support Coordinator (Louisa)",
+     "where": "district",
+     "source": "https://brvgs.k12.va.us/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Valerie Miller",
+     "title": "Student Support Coordinator (Madison)",
+     "where": "district",
+     "source": "https://brvgs.k12.va.us/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth Knight",
+     "title": "Student Support Coordinator (Nelson)",
+     "where": "district",
+     "source": "https://brvgs.k12.va.us/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Porter",
+     "title": "Student Support Coordinator (Orange)",
+     "where": "district",
+     "source": "https://brvgs.k12.va.us/directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5100063",
+   "name": "Jackson River Governor's School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://jrgs.mgcc.edu/\nCall log:\nnavigating to \"http://jrgs.mgcc.edu/\", waiting "
+  },
+  {
+   "id": "5100070",
+   "name": "Department of Juvenile Justice",
+   "status": "thin_page",
+   "pages": [
+    "https://www.djj.virginia.gov/"
+   ],
+   "people": [],
+   "note": "title: 'Error Page'; text: 'The requested URL was rejected. Please consult with your administrator. Your support ID is 83b40d2f-ff4d-4be6-95b9-072bbc40e452 Error 403 - Forbidden F5 site: w'"
+  },
+  {
+   "id": "5100072",
+   "name": "Fort Hill Community School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lcsedu.net/schools/fhcs",
+    "https://www.lcsedu.net/departments",
+    "https://www.lcsedu.net/departments/communications"
+   ],
+   "people": [],
+   "note": "skip http://www.lcsedu.net/departments/it/lcs-technology-plan: Error; skip http://www.lcsedu.net/departments/superintendent/intent-to-provide-home-instruction-form: Error; "
+  },
+  {
+   "id": "5100073",
+   "name": "Enterprise Academy/Newport News City",
+   "status": "none_listed",
+   "pages": [
+    "http://enterprise.nn.k12.va.us/",
+    "http://enterprise.nn.k12.va.us/contact.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100074",
+   "name": "Tidewater Regional Alternative Ed Project",
+   "status": "thin_page",
+   "pages": [
+    "https://www.secep.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.secep.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
   }
  ]
 }

@@ -860,6 +860,493 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "5500990",
+   "name": "Belleville School District",
+   "status": "found",
+   "pages": [
+    "https://www.belleville.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.belleville.k12.wi.us/417518_2",
+    "https://www.belleville.k12.wi.us/departments",
+    "https://www.belleville.k12.wi.us/district-administrator-message"
+   ],
+   "people": [
+    {
+     "name": "Nicole Ruegsegger",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.belleville.k12.wi.us/417518_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Marsha Rear",
+     "title": "Backpack Club and Wildcat Closet Coordinator",
+     "where": "district",
+     "source": "https://www.belleville.k12.wi.us/417518_2",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Kristine Killerlain",
+     "title": "Advanced Learning Coordinator",
+     "where": "district",
+     "source": "https://www.belleville.k12.wi.us/417518_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5501110",
+   "name": "Benton School District",
+   "status": "found",
+   "pages": [
+    "https://www.benton.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.benton.k12.wi.us/district/pupil-services.cfm",
+    "https://www.benton.k12.wi.us/district/data.cfm"
+   ],
+   "people": [
+    {
+     "name": "Lawrence, Lisa",
+     "title": "K-12 Principal/Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.benton.k12.wi.us/district/data.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Strong, Katherine",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.benton.k12.wi.us/district/data.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Ward, Susan",
+     "title": "Title 1, Testing Coordinator",
+     "where": "district",
+     "source": "https://www.benton.k12.wi.us/district/data.cfm",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5501140",
+   "name": "Berlin Area School District",
+   "status": "found",
+   "pages": [
+    "https://www.berlin.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.berlin.k12.wi.us/staff"
+   ],
+   "people": [
+    {
+     "name": "COURTNEY ATHORP",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.berlin.k12.wi.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5501500",
+   "name": "Boscobel Area School District",
+   "status": "found",
+   "pages": [
+    "https://www.boscobel.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.boscobel.k12.wi.us/168906_2",
+    "https://www.boscobel.k12.wi.us/168977_2",
+    "https://www.boscobel.k12.wi.us/pupil-services"
+   ],
+   "people": [
+    {
+     "name": "Jordan Wood",
+     "title": "Director of Special Education and Pupil Services",
+     "where": "district",
+     "source": "https://www.boscobel.k12.wi.us/pupil-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5501590",
+   "name": "Boyceville Community School District",
+   "status": "found",
+   "pages": [
+    "https://www.boyceville.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.boyceville.k12.wi.us/families/pupil-services.cfm",
+    "https://www.boyceville.k12.wi.us/families/student-services.cfm",
+    "https://www.boyceville.k12.wi.us/district/staff-directory.cfm"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Hanestad",
+     "title": "Pupil Services Director, Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.boyceville.k12.wi.us/families/pupil-services.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Teralyn Buss",
+     "title": "Pupil Service Coordinator",
+     "where": "district",
+     "source": "https://www.boyceville.k12.wi.us/families/pupil-services.cfm",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Shannon Bignell",
+     "title": "Title One Coordinator/Reading Interventionist",
+     "where": "district",
+     "source": "https://www.boyceville.k12.wi.us/district/staff-directory.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Tim Engel",
+     "title": "GED Option 2 Coordinator",
+     "where": "district",
+     "source": "https://www.boyceville.k12.wi.us/district/staff-directory.cfm",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5501830",
+   "name": "Bruce School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bruce.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.bruce.k12.wi.us/district/schools-departments.cfm",
+    "https://www.bruce.k12.wi.us/district/elementary-staff-directory.cfm",
+    "https://www.bruce.k12.wi.us/district/hs-ms-staff-directory.cfm"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5502040",
+   "name": "Cadott Community School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cadott.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5502580",
+   "name": "Clayton School District",
+   "status": "found",
+   "pages": [
+    "https://www.claytonsd.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [
+    {
+     "name": "Jordan LaBlanc",
+     "title": "PFC Athletic Directors",
+     "where": "district",
+     "source": "https://www.claytonsd.k12.wi.us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alethea Seeger",
+     "title": "PFC Athletic Directors",
+     "where": "district",
+     "source": "https://www.claytonsd.k12.wi.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5502610",
+   "name": "Clear Lake School District",
+   "status": "found",
+   "pages": [
+    "https://www.clwarriors.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.clwarriors.org/staff"
+   ],
+   "people": [
+    {
+     "name": "NICHOLAS CRAWFORD",
+     "title": "High School Social Studies & Technology Coordinator",
+     "where": "Jr Sr High",
+     "source": "https://www.clwarriors.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5502760",
+   "name": "Coleman School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.coleman.k12.wi.us/en-US",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5502880",
+   "name": "Cornell School District",
+   "status": "found",
+   "pages": [
+    "https://cornell.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://cornell.k12.wi.us/index.php/elementary-staff-directory/",
+    "https://cornell.k12.wi.us/index.php/middle-high-school-staff-directory/",
+    "https://cornell.k12.wi.us/index.php/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Paul M. Schley",
+     "title": "Elementary Principal/Director of Special Education",
+     "where": "district",
+     "source": "https://cornell.k12.wi.us/index.php/elementary-staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mr. Craig Braaten",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://cornell.k12.wi.us/index.php/middle-high-school-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Nick Peters",
+     "title": "Choir/Band & Athletic Director",
+     "where": "district",
+     "source": "https://cornell.k12.wi.us/index.php/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mrs. Andrea Hakes",
+     "title": "MS/HS Administrative Assistant/Sub Coordinator/Social Media & College Courses Coordinator",
+     "where": "Middle & High School",
+     "source": "https://cornell.k12.wi.us/index.php/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5502970",
+   "name": "Crivitz School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.crivitz.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5503030",
+   "name": "Cuba City School District",
+   "status": "found",
+   "pages": [
+    "https://www.cubacity.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.cubacity.k12.wi.us/district/district-staff.cfm"
+   ],
+   "people": [
+    {
+     "name": "Casper, Whitney",
+     "title": "Director of Special Ed",
+     "where": "district",
+     "source": "https://www.cubacity.k12.wi.us/district/district-staff.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Glennon, Elle",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.cubacity.k12.wi.us/district/district-staff.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Glennon, Jacob",
+     "title": "Activities Director",
+     "where": "district",
+     "source": "https://www.cubacity.k12.wi.us/district/district-staff.cfm",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5503270",
+   "name": "Deerfield Community School District",
+   "status": "found",
+   "pages": [
+    "https://www.deerfield.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.deerfield.k12.wi.us/district/administrative-departments.cfm",
+    "https://www.deerfield.k12.wi.us/district/curriculum.cfm",
+    "https://www.deerfield.k12.wi.us/district/curriculumandlearning.cfm"
+   ],
+   "people": [
+    {
+     "name": "Karen Frey",
+     "title": "Director of Special Education & Pupil Services",
+     "where": "district",
+     "source": "https://www.deerfield.k12.wi.us/district/administrative-departments.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Fleming",
+     "title": "Director of Curriculum & Learning",
+     "where": "district",
+     "source": "https://www.deerfield.k12.wi.us/district/administrative-departments.cfm",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5503690",
+   "name": "Dodgeville School District",
+   "status": "found",
+   "pages": [
+    "https://dodgevilleschools.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.dodgevilleschools.org/district/administration-district-office-staff.cfm",
+    "https://www.dodgevilleschools.org/district/curriculum-and-instruction.cfm",
+    "https://www.dodgevilleschools.org/district/departments.cfm"
+   ],
+   "people": [
+    {
+     "name": "Heather Zizis",
+     "title": "Director of Learning and Instruction",
+     "where": "district",
+     "source": "https://www.dodgevilleschools.org/district/administration-district-office-staff.cfm",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Spadafore",
+     "title": "Director of Student Services & Homeless Liaison",
+     "where": "district",
+     "source": "https://www.dodgevilleschools.org/district/administration-district-office-staff.cfm",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5504080",
+   "name": "Edgar School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.edgar.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.edgar.k12.wi.us/families/curriculum.cfm",
+    "https://www.edgar.k12.wi.us/staff/curriculum.cfm",
+    "https://www.edgar.k12.wi.us/district/district-personnel.cfm"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5504200",
+   "name": "Eleva-Strum School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.esschools.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.esschools.k12.wi.us/page/purpose-of-special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5504230",
+   "name": "Elk Mound Area School District",
+   "status": "found",
+   "pages": [
+    "https://www.elkmound.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.elkmound.k12.wi.us/district/specialeducation.cfm",
+    "https://www.elkmound.k12.wi.us/schools/high/clubsdepartments.cfm",
+    "https://www.elkmound.k12.wi.us/contactus/"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Olson",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.elkmound.k12.wi.us/district/specialeducation.cfm",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5504260",
+   "name": "Elkhart Lake-Glenbeulah School District",
+   "status": "found",
+   "pages": [
+    "https://www.goresorters.com//",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.goresorters.com/about-us/student-services/",
+    "https://www.goresorters.com/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Alicia Schwinn",
+     "title": "Director of Pupil Services/Special Education",
+     "where": "district",
+     "source": "https://www.goresorters.com/about-us/student-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Glynn",
+     "title": "Art Teacher/Gifted and Talented Coordinator",
+     "where": "district",
+     "source": "https://www.goresorters.com/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5504320",
+   "name": "Ellsworth Community School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ellsworth.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
