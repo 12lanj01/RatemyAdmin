@@ -879,6 +879,7 @@ ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": r
 
 # ---------- load ----------
 RETIRED_SOURCES = [   # addresses no adapter reads any more: their rows are removed on every run
+    "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",   # MN superintendents page; now the contacts extract
 ]
 
 

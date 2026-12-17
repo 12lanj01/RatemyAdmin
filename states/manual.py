@@ -3,7 +3,7 @@ The files live in sources/manual/; replace them with newer downloads and the mon
 
   NC  EDDIE "Custom Report - School" CSV          -> principals (with federal school ids)
   WV  WVDE County Superintendent List (xlsx)       -> superintendents
-  MN  MDE-ORG "District Superintendents" page (saved as text) -> superintendents and charter directors
+  MN  MDE-ORG "MDE Active" contacts extract (CSV)  -> superintendents, principals, APs, charter directors
   FL  FDOE superintendents page + district virtual-school contacts (saved as text)
       FDOE Master School ID file, all schools (tab-separated text)  -> principals (with federal school ids)
   NY  NYSED SEDREF reports (CSV)                   -> superintendents and principals
@@ -149,16 +149,38 @@ co.url = CO_URL
 MN_URL = "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList"
 
 
+MN_EXTRACT_URL = "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description="
+CHARTER_HEAD = re.compile(r"^(interim |co-)?(executive )?director$|^head of school$|^administrator$|^director/principal$", re.I)
+
+
 def mn(ids):
-    """MDE-ORG 'District Superintendents' page, saved as text: name, district number (e.g. 2396-01), district name."""
-    for line in (MANUAL / "mn_superintendents.txt").read_text(errors="replace").splitlines():
-        parts = line.split("\t")
-        if len(parts) < 3 or not re.fullmatch(r"\d{4}-\d{2}", parts[1].strip()):
+    """MDE-ORG "MDE Active" contacts extract (CSV, one row per organization's main contact, with NCES ids), saved by
+    hand because the site blocks automated downloads: principals and assistant principals of public schools,
+    superintendents and central office of districts, and the director of each charter school (its head)."""
+    f = MANUAL / "mn_mde_active_contacts.csv"
+    best = {}
+    for r in csv.DictReader(io.StringIO(f.read_text(encoding="utf-8-sig", errors="replace"))):
+        org = ids.org(re.sub(r"\D", "", r.get("NCES ID") or ""))
+        if not org:
+            continue                                   # private and non-school organizations have no federal id
+        title = " ".join((r.get("Title") or "").split())
+        role = classify(title)
+        charter = (r.get("District Type") or "").strip() == "7"
+        dtype = (r.get("District Type") or "").strip()
+        if not role and CHARTER_HEAD.match(title) and (charter or (org[0] == "L" and dtype not in ("1", "2", "3"))):
+            role = "principal" if org[0] == "S" else "superintendent"   # a charter's or education district's / co-op's head
+        if role not in ("superintendent", "central_office", "principal", "assistant_principal"):
             continue
-        num, typ = parts[1].strip().split("-")
-        org = ids.state("MN", "L", typ + num) or ids.named("MN", "L", parts[2])
-        yield org, person(parts[0]), "Superintendent" if typ in ("01", "03") else "Director", "superintendent"
-mn.url = MN_URL
+        name = person(r.get("First Name"), r.get("Last Name")) or person(r.get("Name"))
+        if not name:
+            continue
+        # the extract lists some people twice (one row per contact type), sometimes with a short first name:
+        # keep one row per person, with the fuller name ("Stefanie Youngberg" over "Stef Youngberg")
+        k = (org, role, name.split()[-1].lower())
+        if k not in best or len(name) > len(best[k][1]):
+            best[k] = (org, name, title, role)
+    yield from best.values()
+mn.url = MN_EXTRACT_URL
 
 
 OH_URL = "https://oeds.education.ohio.gov/dataextract"
