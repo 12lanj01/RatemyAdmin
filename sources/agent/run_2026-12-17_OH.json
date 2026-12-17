@@ -2392,6 +2392,410 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.mgschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3904560",
+   "name": "Rossford Exempted Village",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rossfordschools.org/",
+    "https://www.rossfordschools.org/Departments.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904563",
+   "name": "Versailles Exempted Village",
+   "status": "none_listed",
+   "pages": [
+    "https://www.versailles.k12.oh.us/",
+    "https://www.versailles.k12.oh.us/page/central-office",
+    "https://www.versailles.k12.oh.us/page/special-education",
+    "https://www.versailles.k12.oh.us/page/contact-us",
+    "https://www.versailles.k12.oh.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904565",
+   "name": "Wellington Exempted Village",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wellingtonvillageschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wellingtonvillageschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed'"
+  },
+  {
+   "id": "3904566",
+   "name": "Windham Exempted Village",
+   "status": "thin_page",
+   "pages": [
+    "https://www.windham-schools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.windham-schools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3904575",
+   "name": "Allen East Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ae.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ae.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "3904577",
+   "name": "Elida Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.home.elida.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.home.elida.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904580",
+   "name": "Spencerville Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.noacsc.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "3904583",
+   "name": "Mapleton Local",
+   "status": "none_listed",
+   "pages": [
+    "https://mapletonmounties.org/",
+    "https://mapletonmounties.org/11218_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904586",
+   "name": "Grand Valley Local",
+   "status": "found",
+   "pages": [
+    "https://www.grand-valley.k12.oh.us/",
+    "https://www.grand-valley.k12.oh.us/page/grand-valley-athletics-deparment",
+    "https://www.grand-valley.k12.oh.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Frank Hall",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.grand-valley.k12.oh.us/page/grand-valley-athletics-deparment",
+     "confidence": "high"
+    },
+    {
+     "name": "Roberta Leehan",
+     "title": "Director of Special Programs and Special Ed",
+     "where": "High School",
+     "source": "https://www.grand-valley.k12.oh.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904599",
+   "name": "St Clairsville-Richland City",
+   "status": "found",
+   "pages": [
+    "https://www.stcschools.com/",
+    "https://www.stcschools.com/page/administration",
+    "https://www.stcschools.com/page/doe-v-ohio-department-of-education",
+    "https://www.stcschools.com/page/student-services",
+    "https://www.stcschools.com/page/theatre-music-hometown-tickets"
+   ],
+   "people": [
+    {
+     "name": "Ms. Amber Marshall",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.stcschools.com/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904600",
+   "name": "Shadyside Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.shadyside.k12.oh.us/\", waiting until \"domconten"
+  },
+  {
+   "id": "3904601",
+   "name": "Union Local",
+   "status": "found",
+   "pages": [
+    "https://www.ulschools.com/",
+    "https://www.ulschools.com/Transportationdepartment.aspx",
+    "https://www.ulschools.com/transportationdepartment.aspx",
+    "https://www.ulschools.com/staff.aspx"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Kelsey Wise",
+     "title": "School Psychologist/ Gifted Coord.",
+     "where": "district",
+     "source": "https://www.ulschools.com/staff.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Matteson Roberts",
+     "title": "Curriculum & Instruction Coordinator",
+     "where": "district",
+     "source": "https://www.ulschools.com/staff.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Jayme Yonak",
+     "title": "Assistant Administrator/ Special Education Director",
+     "where": "district",
+     "source": "https://www.ulschools.com/staff.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Drew Greenwood",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.ulschools.com/staff.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904604",
+   "name": "Fayetteville-Perry Local",
+   "status": "found",
+   "pages": [
+    "https://www.fpls.us/",
+    "https://www.fpls.us/page/administration",
+    "https://www.fpls.us/page/director-curriculum-instruction",
+    "https://www.fpls.us/page/special-education-coordinator",
+    "https://www.fpls.us/page/special-education-eligibility"
+   ],
+   "people": [
+    {
+     "name": "Joe Stewart",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.fpls.us/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "AMANDA CALVERT",
+     "title": "40 Developmental Assets Coordinator",
+     "where": "district",
+     "source": "https://www.fpls.us/page/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "AMANDA CALVERT",
+     "title": "Sources of Strength Coordinator",
+     "where": "district",
+     "source": "https://www.fpls.us/page/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "AMANDA CALVERT",
+     "title": "HERO League Supervisor",
+     "where": "district",
+     "source": "https://www.fpls.us/page/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "AMANDA CALVERT",
+     "title": "Whole Child Coordinator",
+     "where": "district",
+     "source": "https://www.fpls.us/page/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "AMANDA CALVERT",
+     "title": "District Testing Coordinator",
+     "where": "district",
+     "source": "https://www.fpls.us/page/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "JENNIFER MULLIS",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.fpls.us/page/director-curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "JENNIFER MULLIS",
+     "title": "Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.fpls.us/page/director-curriculum-instruction",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "PAULA WIEDERHOLD",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.fpls.us/page/special-education-coordinator",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904607",
+   "name": "Ripley-Union-Lewis-Huntington Local",
+   "status": "found",
+   "pages": [
+    "https://www.rulh.us/en-US",
+    "https://www.rulh.us/en-US/pages/d118b82c-ddbd-4e5e-82b0-03463dc8737e"
+   ],
+   "people": [
+    {
+     "name": "Amanda McFarland",
+     "title": "District Curriculum Director",
+     "where": "district",
+     "source": "https://www.rulh.us/en-US/pages/d118b82c-ddbd-4e5e-82b0-03463dc8737e",
+     "confidence": "high"
+    },
+    {
+     "name": "Kara Williams",
+     "title": "District Special Services Coordinator",
+     "where": "district",
+     "source": "https://www.rulh.us/en-US/pages/d118b82c-ddbd-4e5e-82b0-03463dc8737e",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike Cooper",
+     "title": "College Credit Plus/Credit Recovery Monitor & HS Athletic Director",
+     "where": "Jr./Sr. High School",
+     "source": "https://www.rulh.us/en-US/pages/d118b82c-ddbd-4e5e-82b0-03463dc8737e",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904612",
+   "name": "Madison Local",
+   "status": "found",
+   "pages": [
+    "https://www.madisonmohawks.org/",
+    "http://www.madisonmohawks.org/departments/enrollment/",
+    "https://www.madisonmohawks.org/departments/",
+    "https://www.madisonmohawks.org/contact-directions/",
+    "https://www.madisonmohawks.org/directory/"
+   ],
+   "people": [
+    {
+     "name": "Kevin Casey",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.madisonmohawks.org/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Charity Smith",
+     "title": "Curriculum/Gifted Director",
+     "where": "district",
+     "source": "https://www.madisonmohawks.org/directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904613",
+   "name": "New Miami Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.new-miami.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.new-miami.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3904617",
+   "name": "Brown Local",
+   "status": "found",
+   "pages": [
+    "https://www.brownlocalschools.com/",
+    "https://www.brownlocalschools.com/page/curriculum-department",
+    "https://www.brownlocalschools.com/staff"
+   ],
+   "people": [
+    {
+     "name": "Dawn Kaufman",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.brownlocalschools.com/page/curriculum-department",
+     "confidence": "high"
+    },
+    {
+     "name": "DAWN KAUFMAN",
+     "title": "Director of Curriculum and Special Services",
+     "where": "district",
+     "source": "https://www.brownlocalschools.com/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "DAVE TUCCI",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.brownlocalschools.com/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904619",
+   "name": "Graham Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.grahamlocalschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904620",
+   "name": "Triad Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.triadk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.triadk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "3904621",
+   "name": "West Liberty-Salem Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wlstigers.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

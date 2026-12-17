@@ -2698,6 +2698,334 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2619920",
+   "name": "Jonesville Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jonesvilleschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2620050",
+   "name": "Kalkaska Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kpschools.com/",
+    "https://www.kpschools.com/vnews/display.v/SEC/About%20Us%7CCentral%20Office",
+    "https://www.kpschools.com/vnews/display.v/SEC/About%20Us%7CDistrict%20Information%3E%3ECurriculum",
+    "https://www.kpschools.com/vnews/display.v/SEC/Staff%20Resources%7CPowerSchool%20Administrator%20from%20Home"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2620310",
+   "name": "Kent City Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kentcityschools.org//",
+    "https://www.kentcityschools.org/curriculum--instruction/",
+    "https://www.kentcityschools.org/curriculum--instruction/elementary/",
+    "https://www.kentcityschools.org/curriculum--instruction/elementary/title-i-information/",
+    "https://www.kentcityschools.org/curriculum--instruction/elementary/visual-and-performing-arts/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2620670",
+   "name": "Lake Fenton Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lakefentonschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2620980",
+   "name": "Lakewood Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.lakewoodps.org/",
+    "https://www.lakewoodps.org/o/lps/page/athletic-department",
+    "https://www.lakewoodps.org/o/lps/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Lauren Christensen",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.lakewoodps.org/o/lps/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenny Richardson",
+     "title": "Director of Special Education and Compliance",
+     "where": "district",
+     "source": "https://www.lakewoodps.org/o/lps/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Matt Aldrich",
+     "title": "Assistant Principal & Athletic Director",
+     "where": "Lakewood High School",
+     "source": "https://www.lakewoodps.org/o/lps/page/athletic-department",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brie Guiles",
+     "title": "Assistant Principal & Athletic Director",
+     "where": "Lakewood Middle School",
+     "source": "https://www.lakewoodps.org/o/lps/page/athletic-department",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2621240",
+   "name": "Lawton Community School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lawtoncs.org/",
+    "https://www.lawtoncs.org/o/lcs/page/administration",
+    "https://www.lawtoncs.org/page/administration",
+    "https://www.lawtoncs.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2621450",
+   "name": "Leslie Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.lesliek12.net//",
+    "https://www.lesliek12.net/our-district/curriculum-maps/",
+    "https://www.lesliek12.net/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Ms. Andrea Redman",
+     "title": "High School Principal / Curriculum Director",
+     "where": "district",
+     "source": "https://www.lesliek12.net/our-district/curriculum-maps/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2622620",
+   "name": "Maple Valley Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://mvs.k12.mi.us//",
+    "https://mvs.k12.mi.us/departments/",
+    "https://mvs.k12.mi.us/departments/budgettransparency/",
+    "https://mvs.k12.mi.us/departments/counseling/",
+    "https://mvs.k12.mi.us/departments/counseling/elementary-counseling/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2622740",
+   "name": "Marcellus Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://marcelluscs.org/",
+    "https://marcelluscs.org/departments/",
+    "https://marcelluscs.org/departments/athletics/",
+    "https://marcelluscs.org/departments/dining-services/",
+    "https://marcelluscs.org/departments/dining-services/special-diet-statement/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2623100",
+   "name": "Mason Consolidated Schools (Monroe)",
+   "status": "found",
+   "pages": [
+    "https://eriemason.k12.mi.us/",
+    "https://eriemason.k12.mi.us/curriculum",
+    "https://eriemason.k12.mi.us/student-services"
+   ],
+   "people": [
+    {
+     "name": "Dr. Mahailey Albain",
+     "title": "Student Advancement Coordinator",
+     "where": "district",
+     "source": "https://eriemason.k12.mi.us/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2624180",
+   "name": "Montague Area Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.mapsk12.org//",
+    "https://www.mapsk12.org/departments/",
+    "https://www.mapsk12.org/departments/business-and-finance/",
+    "https://www.mapsk12.org/departments/central-office/",
+    "https://www.mapsk12.org/departments/food-service/"
+   ],
+   "people": [
+    {
+     "name": "Denise Sheffer",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.mapsk12.org/departments/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2624420",
+   "name": "Montrose Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.montroseschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.montroseschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2624960",
+   "name": "Napoleon Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.napoleonschools.org/",
+    "https://www.napoleonschools.org/page/administration-office"
+   ],
+   "people": [
+    {
+     "name": "Jeff Conway",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.napoleonschools.org/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2625230",
+   "name": "New Haven Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newhaven.misd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2625680",
+   "name": "North Branch Area Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nbbroncos.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nbbroncos.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "2626220",
+   "name": "Oakridge Public Schools",
+   "status": "found",
+   "pages": [
+    "https://oakridgeschools.org/",
+    "https://oakridgeschools.org/our-district/academics/curriculum-maps--units/",
+    "https://oakridgeschools.org/our-district/departments/",
+    "https://oakridgeschools.org/our-district/departments/facilities/",
+    "https://oakridgeschools.org/our-district/departments/finance/"
+   ],
+   "people": [
+    {
+     "name": "Carla Kevern Ph.D",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://oakridgeschools.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2627810",
+   "name": "Pennfield Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pennfield.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2628170",
+   "name": "Pinconning Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pasd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2629120",
+   "name": "Portland Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.portlandk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.portlandk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "2629490",
+   "name": "Reed City Area Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.reedcityschools.org/",
+    "https://www.reedcityschools.org/page/special-education",
+    "https://www.reedcityschools.org/page/student-support-services",
+    "https://www.reedcityschools.org/o/rcaps/staff",
+    "https://www.reedcityschools.org/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "NATASHA BANCROFT",
+     "title": "Director of Social Emotional Wellness",
+     "where": "district",
+     "source": "https://www.reedcityschools.org/o/rcaps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "JAMIE DENSLOW",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.reedcityschools.org/o/rcaps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

@@ -2128,6 +2128,237 @@
    "pages": [],
    "people": [],
    "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.lyle.k12.mn.us/\", waiting until \"domcontentload"
+  },
+  {
+   "id": "2718660",
+   "name": "Mahnomen Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mahnomen.k12.mn.us/",
+    "https://www.mahnomen.k12.mn.us/forms/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2720550",
+   "name": "MELROSE PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd740.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2723370",
+   "name": "NEVIS PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nevis308.org/",
+    "https://www.nevis308.org/district/administration",
+    "https://www.nevis308.org/district/special_education",
+    "https://www.nevis308.org/elementary/special_education"
+   ],
+   "people": [],
+   "note": "skip https://www.nevis308.org/district/special_education/nevis_total_special_education_system: Error; "
+  },
+  {
+   "id": "2723580",
+   "name": "Nicollet Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd507.k12.mn.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2723910",
+   "name": "CENTRAL PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd108.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2723970",
+   "name": "Ogilvie Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ogilvie.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ogilvie.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2728200",
+   "name": "PEQUOT LAKES PUBLIC SCHOOLS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd186.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd186.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2728290",
+   "name": "Rushford-Peterson Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.r-pschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Home | Rushford Peterson Sc'; text: \"Skip to Main Content Rushford-Peterson Schools Directory District Early Childhood Elementary MS/HS Staff Employment New Student \ud83d\udcf8: Nora Kammerer '30 2/12 Stay C\""
+  },
+  {
+   "id": "2728320",
+   "name": "PIERZ PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pierzschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2728350",
+   "name": "PILLAGER PUBLIC SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd116.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd116.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2730870",
+   "name": "NORTHLAND COMMUNITY SCHOOLS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd118.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd118.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2732070",
+   "name": "ROCKFORD PUBLIC SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rockford.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rockford.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2732250",
+   "name": "ROSEAU PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roseau.k12.mn.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2732850",
+   "name": "SAUK CENTRE PUBLIC SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd743.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd743.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2732970",
+   "name": "SEBEKA PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.sebeka.k12.mn.us/",
+    "https://www.sebeka.k12.mn.us/node/2",
+    "https://www.sebeka.k12.mn.us/node/221",
+    "https://www.sebeka.k12.mn.us/node/41",
+    "https://www.sebeka.k12.mn.us/node/6"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Heidi Huotari",
+     "title": "School Readiness Teacher/Coordinator",
+     "where": "district",
+     "source": "https://www.sebeka.k12.mn.us/node/6",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mrs. Annette Lillquist",
+     "title": "ECFE/Coordinator",
+     "where": "district",
+     "source": "https://www.sebeka.k12.mn.us/node/6",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2733900",
+   "name": "Staples-Motley School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd2170.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd2170.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "2700001",
+   "name": "MOUNTAIN IRON-BUHL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.mib.k12.mn.us/\", waiting until \"domcontentloade"
+  },
+  {
+   "id": "2700005",
+   "name": "United South Central Schools",
+   "status": "found",
+   "pages": [
+    "https://www.unitedsouthcentral.org/"
+   ],
+   "people": [
+    {
+     "name": "Joe Kuechenmeister",
+     "title": "Activities Director",
+     "where": "district",
+     "source": "https://www.unitedsouthcentral.org/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700007",
+   "name": "Kingsland Public School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.kingsland.k12.mn.us/\", waiting until \"domconten"
+  },
+  {
+   "id": "2700024",
+   "name": "Warren-Alvarado-Oslo School Dist.",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wao.k12.mn.us/",
+    "https://www.wao.k12.mn.us/contact"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

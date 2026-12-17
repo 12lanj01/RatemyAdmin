@@ -2587,6 +2587,314 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "1730660",
+   "name": "Panhandle CUSD 2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.panhandleschools.com/",
+    "https://www.panhandleschools.com/district/staff-directory",
+    "https://www.panhandleschools.com/unit-office/unit-office-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1732160",
+   "name": "Pontiac CCSD 429",
+   "status": "found",
+   "pages": [
+    "https://www.pontiac429.org/",
+    "https://www.pontiac429.org/page/early-learning",
+    "https://www.pontiac429.org/page/transportation-department"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Debra Honegger",
+     "title": "Early Learning Program/ Curriculum & Instruction Director",
+     "where": "district",
+     "source": "https://www.pontiac429.org/page/early-learning",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1732830",
+   "name": "Prophetstown-Lyndon-Tampico CUSD3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.plt3.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1732850",
+   "name": "Prospect Heights SD 23",
+   "status": "found",
+   "pages": [
+    "https://www.d23.org/",
+    "https://www.d23.org/Departments.aspx",
+    "https://www.d23.org/StaffDirectory.aspx",
+    "https://www.d23.org/protected/EventView.aspx?id=8AGUAG02B",
+    "https://www.d23.org/protected/EventView.aspx?id=8AGUAG0YY"
+   ],
+   "people": [
+    {
+     "name": "Guza, Dominique",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.d23.org/StaffDirectory.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1732970",
+   "name": "Queen Bee SD 16",
+   "status": "thin_page",
+   "pages": [
+    "https://www.queenbee16.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.queenbee16.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1733950",
+   "name": "River Bend CUSD 2",
+   "status": "found",
+   "pages": [
+    "https://www.riverbendschools.org/",
+    "https://www.riverbendschools.org/vnews/display.v/SEC/Fulton%20High%20School%7CFHS%20Counselor%27s%20Corner%3E%3EFHS%20Counseling%20Department",
+    "https://www.riverbendschools.org/vnews/display.v/ContactUs",
+    "https://www.riverbendschools.org/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Jeff Parsons",
+     "title": "Principal / Athletic Director",
+     "where": "district",
+     "source": "https://www.riverbendschools.org/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1734230",
+   "name": "Robinson CUSD 2",
+   "status": "found",
+   "pages": [
+    "https://www.robinsonschools.com/unit2/",
+    "https://www.robinsonschools.com/unit2/",
+    "https://www.robinsonschools.com/unit2/index.php/non-certified-positions/special-education-paraprofessional-lgs",
+    "https://www.robinsonschools.com/unit2/index.php/services-departments/mental-health-services",
+    "https://www.robinsonschools.com/unit2/index.php/services-departments/resource-officers"
+   ],
+   "people": [
+    {
+     "name": "Jamie Rains",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.robinsonschools.com/unit2/index.php/non-certified-positions/special-education-paraprofessional-lgs",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1734350",
+   "name": "Rock Falls ESD 13",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rfsd13.org/",
+    "https://www.rfsd13.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1735010",
+   "name": "Roxana CUSD 1",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.rcusd.org/\nCall log:\nnavigating to \"http://www.rcusd.org/\", waiting "
+  },
+  {
+   "id": "1736450",
+   "name": "Skokie SD 68",
+   "status": "found",
+   "pages": [
+    "https://www.skokie68.org/",
+    "https://www.skokie68.org/departments",
+    "https://www.skokie68.org/student-services",
+    "https://www.skokie68.org/teaching-and-learning",
+    "http://www.skokie68.org/73428"
+   ],
+   "people": [
+    {
+     "name": "Elisa Leporini",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.skokie68.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "John Siegler",
+     "title": "Coordinator of Student Services and Early Learning",
+     "where": "district",
+     "source": "https://www.skokie68.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Diana Tarant Schmidt, Ed.D",
+     "title": "Director of Curriculum, Instruction and Assessment",
+     "where": "district",
+     "source": "https://www.skokie68.org/teaching-and-learning",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1736750",
+   "name": "South Holland SD 151",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shsd151.org//",
+    "https://www.shsd151.org/departments/",
+    "https://www.shsd151.org/departments/business-finance--operations/",
+    "https://www.shsd151.org/departments/business-finance--operations/buildings-and-grounds/",
+    "https://www.shsd151.org/departments/esl--bilingual-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1738700",
+   "name": "Taylorville CUSD 3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tcusd3.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1738940",
+   "name": "Thornton Fractional Twp HSD 215",
+   "status": "found",
+   "pages": [
+    "https://www.tfd215.org//",
+    "https://www.tfd215.org/departments/",
+    "https://www.tfd215.org/departments/career-development/",
+    "https://www.tfd215.org/departments/career-development/about-us/",
+    "https://www.tfd215.org/departments/career-development/barbering--cosmetology-cohort/"
+   ],
+   "people": [
+    {
+     "name": "Michael Zimmerman",
+     "title": "Director of Career & Technical Education",
+     "where": "district",
+     "source": "https://www.tfd215.org/departments/career-development/",
+     "confidence": "high"
+    },
+    {
+     "name": "Wendy Bivins",
+     "title": "Career Development Coordinator/Counselor",
+     "where": "district",
+     "source": "https://www.tfd215.org/departments/career-development/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rosalind Scaife",
+     "title": "Early College & Career Coordinator",
+     "where": "district",
+     "source": "https://www.tfd215.org/departments/career-development/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1739120",
+   "name": "Tolono CUSD 7",
+   "status": "none_listed",
+   "pages": [
+    "https://www.unitsevenschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1739420",
+   "name": "Wesclin CUSD 3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wesclin.org/",
+    "https://www.wesclin.org/vnews/display.v/ART/5ede4c0032dd8",
+    "https://www.wesclin.org/vnews/display.v/SEC/District%20Office%7CSpecial%20Services",
+    "https://www.wesclin.org/vnews/display.v/SEC/District%20Office%7CStudent%20Data%20Privacy",
+    "https://www.wesclin.org/vnews/display.v/SEC/High%20School%7CCurriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1740470",
+   "name": "Wabash CUSD 348",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wabash348.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1741580",
+   "name": "Frankfort CUSD 168",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wfschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1742630",
+   "name": "Wilmington CUSD 209U",
+   "status": "none_listed",
+   "pages": [
+    "https://www.209u.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1742790",
+   "name": "Winnebago CUSD 323",
+   "status": "thin_page",
+   "pages": [
+    "https://www.winnebagoschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.winnebagoschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "1743020",
+   "name": "Wood Dale SD 7",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wd7.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wd7.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
   }
  ]
 }

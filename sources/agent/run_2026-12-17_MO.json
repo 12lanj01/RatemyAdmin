@@ -2458,6 +2458,443 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2921750",
+   "name": "NEELYVILLE R-IV",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://neelyville.k12.mo.us/\nCall log:\nnavigating to \"http://neelyville.k12.mo."
+  },
+  {
+   "id": "2921960",
+   "name": "NEW HAVEN",
+   "status": "found",
+   "pages": [
+    "https://www.newhavenschools.org/",
+    "https://www.newhavenschools.org/central-office",
+    "https://www.newhavenschools.org/central-office-home",
+    "https://www.newhavenschools.org/departments",
+    "https://www.newhavenschools.org/special-services"
+   ],
+   "people": [
+    {
+     "name": "Danielle Anderson",
+     "title": "Director of Special Educ\u00adation",
+     "where": "district",
+     "source": "https://www.newhavenschools.org/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2923490",
+   "name": "PALMYRA R-I",
+   "status": "none_listed",
+   "pages": [
+    "https://www.palmyra.k12.mo.us/",
+    "https://www.palmyra.k12.mo.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2923530",
+   "name": "PARIS R-II",
+   "status": "found",
+   "pages": [
+    "https://www.pariscoyotes.com/",
+    "https://www.pariscoyotes.com/district/administration",
+    "https://www.pariscoyotes.com/district/special-services",
+    "https://www.pariscoyotes.com/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Ashley Crow",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.pariscoyotes.com/district/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2923640",
+   "name": "MEADOW HEIGHTS R-II",
+   "status": "none_listed",
+   "pages": [
+    "https://www.meadowheights.k12.mo.us/",
+    "https://www.meadowheights.k12.mo.us/Administration",
+    "https://www.meadowheights.k12.mo.us/Administration/district_documents",
+    "https://www.meadowheights.k12.mo.us/Administration/searchable_expenditure_and_revenue_documents",
+    "https://www.meadowheights.k12.mo.us/special_education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2923780",
+   "name": "PEMISCOT CO. SPEC. SCH. DIST.",
+   "status": "found",
+   "pages": [
+    "https://pcssd.k12.mo.us/",
+    "https://pcssd.k12.mo.us/Web%20Pages/Admin/Admin.html",
+    "https://pcssd.k12.mo.us/Web%20Pages/Special%20Sevices/SpecServ.html",
+    "https://pcssd.k12.mo.us/Web%20Pages/Contacts/Contacts.html"
+   ],
+   "people": [
+    {
+     "name": "Traci Franklin",
+     "title": "Director of Special Education Services",
+     "where": "district",
+     "source": "https://pcssd.k12.mo.us/Web%20Pages/Contacts/Contacts.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike Huckelbery",
+     "title": "Dir.",
+     "where": "Career and Technology Center",
+     "source": "https://pcssd.k12.mo.us/Web%20Pages/Contacts/Contacts.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Lacy",
+     "title": "Director",
+     "where": "Oak View Learning Center",
+     "source": "https://pcssd.k12.mo.us/Web%20Pages/Contacts/Contacts.html",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2925110",
+   "name": "PIERCE CITY R-VI",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pcschools.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2925290",
+   "name": "CLINTON CO. R-III",
+   "status": "found",
+   "pages": [
+    "https://ccr3.k12.mo.us/",
+    "https://ccr3.k12.mo.us/directory/"
+   ],
+   "people": [
+    {
+     "name": "Bethany Clark",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://ccr3.k12.mo.us/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Hunter Adkins",
+     "title": "Athletic Director",
+     "where": "Plattsburg High School",
+     "source": "https://ccr3.k12.mo.us/directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2925410",
+   "name": "POLO R-VII",
+   "status": "found",
+   "pages": [
+    "https://www.polo.k12.mo.us/",
+    "https://www.polo.k12.mo.us/special-education-information",
+    "https://www.polo.k12.mo.us/general-information/district-directory",
+    "https://www.polo.k12.mo.us/high-school/sports-information/grc-directory"
+   ],
+   "people": [
+    {
+     "name": "Ms. Missy Madison",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.polo.k12.mo.us/general-information/district-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Braya Qualman",
+     "title": "PK-6 Principal Federal Programs Coordinator",
+     "where": "district",
+     "source": "https://www.polo.k12.mo.us/general-information/district-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Keaton Hawkins",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.polo.k12.mo.us/high-school/sports-information/grc-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2925620",
+   "name": "PURDY R-II",
+   "status": "none_listed",
+   "pages": [
+    "https://www.purdyk12.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2925640",
+   "name": "PUTNAM CO. R-I",
+   "status": "found",
+   "pages": [
+    "https://www.putnamcountyr1.net/",
+    "https://www.putnamcountyr1.net/19570_3",
+    "https://www.putnamcountyr1.net/22271_2",
+    "https://www.putnamcountyr1.net/28799_2",
+    "https://www.putnamcountyr1.net/5837_1"
+   ],
+   "people": [
+    {
+     "name": "Jeremy Watt",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.putnamcountyr1.net/22271_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2926970",
+   "name": "COLE CO. R-I",
+   "status": "thin_page",
+   "pages": [
+    "https://coler1indians.socs.net/"
+   ],
+   "people": [],
+   "note": "title: '401 Unauthorized'; text: 'Unauthorized This server could not verify that you are authorized to access the document requested. Either you supplied the wrong credentials (e.g., bad passwor'"
+  },
+  {
+   "id": "2927870",
+   "name": "SENATH-HORNERSVILLE C-8",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shslions.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2927930",
+   "name": "SEYMOUR R-II",
+   "status": "thin_page",
+   "pages": [
+    "https://www.seymourschool.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.seymourschool.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2928110",
+   "name": "SHELBY CO. R-IV",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cardinals.k12.mo.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2928530",
+   "name": "SOUTH PEMISCOT CO. R-V",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southpemiscot.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2928710",
+   "name": "SOUTHWEST R-V",
+   "status": "found",
+   "pages": [
+    "https://www.swr5.net/",
+    "https://www.swr5.net/page/administrative-information",
+    "https://www.swr5.net/page/special-services",
+    "https://www.swr5.net/page/annual-notification-of-directory-information"
+   ],
+   "people": [
+    {
+     "name": "Lauren Forste",
+     "title": "Special Services Administrator",
+     "where": "district",
+     "source": "https://www.swr5.net/page/special-services",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lauren Forste",
+     "title": "Federal Programs Director",
+     "where": "district",
+     "source": "https://www.swr5.net/page/special-services",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lauren Forste",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.swr5.net/page/special-services",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lauren Forste",
+     "title": "English Language Learners Coordinator",
+     "where": "district",
+     "source": "https://www.swr5.net/page/special-services",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2928800",
+   "name": "SPOKANE R-VII",
+   "status": "found",
+   "pages": [
+    "https://www.spokane.k12.mo.us/",
+    "https://www.spokane.k12.mo.us/curriculum",
+    "https://www.spokane.k12.mo.us/special-education",
+    "https://spokane.k12.mo.us/63504",
+    "https://www.spokane.k12.mo.us/428937_2"
+   ],
+   "people": [
+    {
+     "name": "Sherry Aten",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.spokane.k12.mo.us/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Sherry Aten",
+     "title": "Process Coordinator",
+     "where": "district",
+     "source": "https://www.spokane.k12.mo.us/special-education",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2929430",
+   "name": "STEELVILLE R-III",
+   "status": "found",
+   "pages": [
+    "https://www.steelville.k12.mo.us/",
+    "https://www.steelville.k12.mo.us/costaff",
+    "https://www.steelville.k12.mo.us/curriculum",
+    "https://www.steelville.k12.mo.us/departmentheads",
+    "https://www.steelville.k12.mo.us/departments"
+   ],
+   "people": [
+    {
+     "name": "Matt Hammonds",
+     "title": "Assistant Superintendent/Director of Learning",
+     "where": "district",
+     "source": "https://www.steelville.k12.mo.us/costaff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Christina Cornick",
+     "title": "Special Education Director/504 Coordinator",
+     "where": "district",
+     "source": "https://www.steelville.k12.mo.us/departmentheads",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan Weber",
+     "title": "Athletics and Activities Director",
+     "where": "district",
+     "source": "https://www.steelville.k12.mo.us/departmentheads",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2929610",
+   "name": "MORGAN CO. R-I",
+   "status": "found",
+   "pages": [
+    "https://www.mcr1.us/",
+    "https://www.mcr1.us/administration-support-staff",
+    "https://www.mcr1.us/special-services-staff"
+   ],
+   "people": [
+    {
+     "name": "Jon Jarvis",
+     "title": "Assistant Special Service Director",
+     "where": "district",
+     "source": "https://www.mcr1.us/administration-support-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Molly Roe",
+     "title": "Curriculum and Instruction Director",
+     "where": "district",
+     "source": "https://www.mcr1.us/administration-support-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Oelrichs",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.mcr1.us/administration-support-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike Edinger",
+     "title": "Online Learning Director",
+     "where": "district",
+     "source": "https://www.mcr1.us/administration-support-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Lesley Marshall",
+     "title": "Testing and Process Coordinator",
+     "where": "district",
+     "source": "https://www.mcr1.us/special-services-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

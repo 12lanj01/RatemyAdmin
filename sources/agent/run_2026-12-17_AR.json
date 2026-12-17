@@ -2451,6 +2451,327 @@
     }
    ],
    "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0506690",
+   "name": "CENTERPOINT SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.goknights.us/",
+    "https://www.goknights.us/article/2942940"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: TimeoutError; "
+  },
+  {
+   "id": "0507110",
+   "name": "GURDON SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.go-devils.net/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0507140",
+   "name": "GUY PERKINS SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://gptbirds.org/\nCall log:\nnavigating to \"http://gptbirds.org/\", waiting un"
+  },
+  {
+   "id": "0507170",
+   "name": "HACKETT SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hackettschools.org/",
+    "https://www.hackettschools.org/administration",
+    "https://www.hackettschools.org/administrator-directory",
+    "https://www.hackettschools.org/elementary-faculty-directory"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0507230",
+   "name": "HAMPTON SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hamptonbulldogs.school/",
+    "https://www.hamptonbulldogs.school/page/ami-alternative-methods-of-instruction",
+    "https://www.hamptonbulldogs.school/page/contact-us",
+    "https://www.hamptonbulldogs.school/page/hac-instructions"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0507290",
+   "name": "HARMONY GROVE SCHOOL DISTRICT (Ouachita)",
+   "status": "found",
+   "pages": [
+    "https://hgsd1.com/",
+    "http://www.hgsd1.com/311327_2"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Cheatham",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "http://www.hgsd1.com/311327_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Misty Fraser",
+     "title": "Parent and Family Engagement Coordinator",
+     "where": "district",
+     "source": "https://hgsd1.com/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0507530",
+   "name": "HAZEN SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hazen.k12.ar.us/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0507680",
+   "name": "HELENA WEST HELENA SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hwhschools.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0507710",
+   "name": "HERMITAGE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hermitageschools.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0507740",
+   "name": "CROSS COUNTY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.crosscountyschools.com/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0507860",
+   "name": "HORATIO SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.horatioschools.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0507990",
+   "name": "HOXIE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.hoxieschools.com/",
+    "https://www.hoxieschools.com/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Michael Hemme",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.hoxieschools.com/page/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0508340",
+   "name": "JUNCTION CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.junctioncity.k12.ar.us/",
+    "https://www.junctioncity.k12.ar.us/page/administration"
+   ],
+   "people": [
+    {
+     "name": "Ellen Lowe",
+     "title": "Special Programs Director Title 9 Coordinator",
+     "where": "district",
+     "source": "https://www.junctioncity.k12.ar.us/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Taylor Mason",
+     "title": "LEA Supervisor",
+     "where": "district",
+     "source": "https://www.junctioncity.k12.ar.us/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0508490",
+   "name": "KIRBY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kirbytrojans.net/",
+    "https://www.kirbytrojans.net/page/links-curriculum"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0509150",
+   "name": "MAGAZINE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.magazinek12.com/",
+    "https://www.magazinek12.com/page/curriculum-federal-programs"
+   ],
+   "people": [
+    {
+     "name": "Karen Gipson",
+     "title": "District Curriculum and Federal Programs Administrator",
+     "where": "district",
+     "source": "https://www.magazinek12.com/page/curriculum-federal-programs",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0509190",
+   "name": "MAGNET COVE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://magnetcove.k12.ar.us/",
+    "https://magnetcove.k12.ar.us/administration",
+    "https://magnetcove.k12.ar.us/centraloffice",
+    "https://magnetcove.k12.ar.us/specialeducation"
+   ],
+   "people": [
+    {
+     "name": "Ms. Karen Harris",
+     "title": "Special Programs Coordinator",
+     "where": "district",
+     "source": "https://magnetcove.k12.ar.us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Lori McJunkins",
+     "title": "Director of Academic Services",
+     "where": "district",
+     "source": "https://magnetcove.k12.ar.us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Robert Webb",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://magnetcove.k12.ar.us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Karen Harris",
+     "title": "Special Programs Director/Section 504 Coordinator",
+     "where": "district",
+     "source": "https://magnetcove.k12.ar.us/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0509330",
+   "name": "MANSFIELD SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.mansfieldtigers.org/",
+    "https://www.mansfieldtigers.org/administration",
+    "https://www.mansfieldtigers.org/administrator-and-teacher-salary-an",
+    "https://www.mansfieldtigers.org/administrators"
+   ],
+   "people": [
+    {
+     "name": "Kimberly Arnold",
+     "title": "Director of Instruction & Federal Programs",
+     "where": "district",
+     "source": "https://www.mansfieldtigers.org/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Jane Brewer",
+     "title": "School Based Health Center Coordinator",
+     "where": "district",
+     "source": "https://www.mansfieldtigers.org/administrators",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Karon Sterling",
+     "title": "LEA Supervisor",
+     "where": "district",
+     "source": "https://www.mansfieldtigers.org/administrators",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0509360",
+   "name": "LEE COUNTY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lcsdtrojans.net/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0509420",
+   "name": "MARKED TREE SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://mtree.k12.ar.us/\", waiting until \"domcontentloaded\""
+  },
+  {
+   "id": "0509510",
+   "name": "MARVELL ELAINE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mesd1.org/",
+    "https://www.mesd1.org/article/3149362"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
   }
  ]
 }

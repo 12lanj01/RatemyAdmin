@@ -2451,6 +2451,444 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_EMPTY_RESPONSE at http://www.greenburghgraham.org/\nCall log:\nnavigating to \"http://www.greenburghgra"
+  },
+  {
+   "id": "3612450",
+   "name": "GRANVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.granvillecsd.org/",
+    "https://www.granvillecsd.org/page/departments",
+    "https://www.granvillecsd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "CARA TALMADGE",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.granvillecsd.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3612870",
+   "name": "GREENVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.greenvillecsd.org/",
+    "https://www.greenvillecsd.org/o/greenville-csd/staff",
+    "https://www.greenvillecsd.org/page/district-office"
+   ],
+   "people": [
+    {
+     "name": "MATTHEW BERKSHIRE",
+     "title": "Director of Curriculum, Instruction and Assessment",
+     "where": "district",
+     "source": "https://www.greenvillecsd.org/o/greenville-csd/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3613230",
+   "name": "HALDANE CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.haldaneschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.haldaneschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3613530",
+   "name": "HAMPTON BAYS UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.hbschools.us/",
+    "https://www.hbschools.us/232759_3",
+    "https://www.hbschools.us/administration",
+    "https://www.hbschools.us/counseling-department",
+    "https://www.hbschools.us/counseling-department-2"
+   ],
+   "people": [
+    {
+     "name": "Eric Ferraro",
+     "title": "Exec. Director for Educational Services & School Safety",
+     "where": "district",
+     "source": "https://www.hbschools.us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Diane Fox",
+     "title": "Director of Bilingual & Special Education",
+     "where": "district",
+     "source": "https://www.hbschools.us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Rich Triandafils",
+     "title": "Director of Alternative High School",
+     "where": "district",
+     "source": "https://www.hbschools.us/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "John Foster",
+     "title": "Director of Health, Phys. Ed., Athletics & Transportation",
+     "where": "district",
+     "source": "https://www.hbschools.us/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Helen Fotopoulos",
+     "title": "Continuing Educ\u00adation Director",
+     "where": "district",
+     "source": "https://www.hbschools.us/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3613590",
+   "name": "HANNIBAL CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.hannibalcsd.org/",
+    "https://www.hannibalcsd.org/departments",
+    "https://www.hannibalcsd.org/pupil-services",
+    "https://www.hannibalcsd.org/special-education",
+    "https://www.hannibalcsd.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Joseph Musa",
+     "title": "Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.hannibalcsd.org/pupil-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3613950",
+   "name": "HASTINGS-ON-HUDSON UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hohschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hohschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3614220",
+   "name": "HERKIMER CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.herkimercsd.org/",
+    "https://www.herkimercsd.org/departments-services/",
+    "https://www.herkimercsd.org/departments-services/health-services/",
+    "https://www.herkimercsd.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Michelle Ploss",
+     "title": "Director of Student Programs & Curriculum",
+     "where": "district",
+     "source": "https://www.herkimercsd.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Correne Holmes",
+     "title": "Director of Special Education and K-8 Curriculum",
+     "where": "district",
+     "source": "https://www.herkimercsd.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristi Paragi",
+     "title": "Assistant Elementary Principal and Athletic Director",
+     "where": "district",
+     "source": "https://www.herkimercsd.org/contact-us/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Crystal Gerhardt",
+     "title": "Prevention Coordinator",
+     "where": "district",
+     "source": "https://www.herkimercsd.org/contact-us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3614400",
+   "name": "HIGHLAND CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.highland-k12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.highland-k12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3614430",
+   "name": "HIGHLAND FALLS CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hffmcsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hffmcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "3614550",
+   "name": "HOLLAND CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hollandcsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hollandcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3614760",
+   "name": "HOOSICK FALLS CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.hoosickfallscsd.org/",
+    "https://www.hoosickfallscsd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "MICHAEL LILAC",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.hoosickfallscsd.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3614820",
+   "name": "HORNELL CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://hornellcityschools.com/",
+    "https://hornellcityschools.com/central-office/",
+    "https://hornellcityschools.com/departments-services/",
+    "https://hornellcityschools.com/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "John Cardamone",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://hornellcityschools.com/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Feeley",
+     "title": "Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://hornellcityschools.com/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ted Illi",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://hornellcityschools.com/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Erica Siebert",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://hornellcityschools.com/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Sorochin",
+     "title": "Director of Elementary STEM",
+     "where": "district",
+     "source": "https://hornellcityschools.com/contact-us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3614940",
+   "name": "HUDSON CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.hudsoncsd.org/",
+    "https://www.hudsoncsd.org/",
+    "https://www.hudsoncsd.org/curriculum-instruction-and-technology/",
+    "https://www.hudsoncsd.org/departments-programs/academics/",
+    "https://www.hudsoncsd.org/departments-programs/afterschool/"
+   ],
+   "people": [
+    {
+     "name": "Cheryl Rabinowitz",
+     "title": "Executive Director of Curriculum, Instruction and Technology and Data Privacy Officer",
+     "where": "district",
+     "source": "https://www.hudsoncsd.org/curriculum-instruction-and-technology/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3615210",
+   "name": "KINDERHOOK CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.ichabodcrane.org/",
+    "https://www.ichabodcrane.org/departments/",
+    "https://www.ichabodcrane.org/departments/adult-education/",
+    "https://www.ichabodcrane.org/departments/art-department/",
+    "https://www.ichabodcrane.org/departments/facilities-and-operations/"
+   ],
+   "people": [
+    {
+     "name": "Amy Kneller",
+     "title": "Adult Education Coordinator",
+     "where": "district",
+     "source": "https://www.ichabodcrane.org/departments/adult-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3615990",
+   "name": "JORDAN-ELBRIDGE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.jecsd.org/",
+    "https://www.jecsd.org/",
+    "https://www.jecsd.org/districtpage.cfm?pageid=1498",
+    "https://www.jecsd.org/districtpage.cfm?pageid=1536",
+    "https://www.jecsd.org/districtpage.cfm?pageid=3571"
+   ],
+   "people": [
+    {
+     "name": "Colleen Frawley",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.jecsd.org/districtpage.cfm?pageid=1536",
+     "confidence": "high"
+    },
+    {
+     "name": "Nina Baker",
+     "title": "Director of Curriculum, Instruction and Assessment",
+     "where": "district",
+     "source": "https://www.jecsd.org/districtpage.cfm?pageid=3571",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3616410",
+   "name": "LAFAYETTE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.lafayetteschools.org/",
+    "https://www.lafayetteschools.org/449498_2",
+    "https://www.lafayetteschools.org/departments",
+    "https://www.lafayetteschools.org/studentspecial-education-services",
+    "https://www.lafayetteschools.org/269584_3"
+   ],
+   "people": [
+    {
+     "name": "Abigail Lerch",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.lafayetteschools.org/studentspecial-education-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3616710",
+   "name": "LANSING CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "http://www.lcsd.k12.ny.us/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'This question is for testing whether you are a human visitor and to prevent automated spam submission. What code is in the image? submit Your support ID is: 142'"
+  },
+  {
+   "id": "3616980",
+   "name": "NORTH ROSE-WOLCOTT CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nrwcs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nrwcs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3617130",
+   "name": "LETCHWORTH CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.letchworth.k12.ny.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.letchworth.k12.ny.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3617220",
+   "name": "LIBERTY CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.libertyk12.org/",
+    "https://www.libertyk12.org/about-us/administration/",
+    "https://www.libertyk12.org/academics/curriculum/",
+    "https://www.libertyk12.org/departments-services/",
+    "https://www.libertyk12.org/departments-services/buildings-grounds/"
+   ],
+   "people": [
+    {
+     "name": "Deborah DeGraw",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.libertyk12.org/about-us/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Lynne Black",
+     "title": "Assistant Director of Student Services",
+     "where": "district",
+     "source": "https://www.libertyk12.org/about-us/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Carman",
+     "title": "Interim Athletic Director",
+     "where": "district",
+     "source": "https://www.libertyk12.org/about-us/administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

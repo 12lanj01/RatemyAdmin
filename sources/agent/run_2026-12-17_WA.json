@@ -2413,6 +2413,114 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "5310172",
+   "name": "Impact | Black River Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.impactps.org/",
+    "https://www.impactps.org/about/contact/",
+    "https://www.impactps.org/join-our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5300016",
+   "name": "Centralia College",
+   "status": "none_listed",
+   "pages": [
+    "http://www.centralia.edu/",
+    "http://www.centralia.edu/about/leadership/accreditation.aspx",
+    "http://www.centralia.edu/about/leadership/admin-services.aspx",
+    "http://www.centralia.edu/about/leadership/default.aspx",
+    "http://www.centralia.edu/about/leadership/hr.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5300314",
+   "name": "Everett Community College",
+   "status": "found",
+   "pages": [
+    "https://www.everettcc.edu/",
+    "https://www.everettcc.edu/2026/11/06/evcc-athletics-director-earns-governors-outstanding-leadership-award/",
+    "https://www.everettcc.edu/campus-life/student-leadership-opportunities/",
+    "https://www.everettcc.edu/departments-and-offices",
+    "https://www.everettcc.edu/departments-and-offices/campus-operations/safety-and-security-office/"
+   ],
+   "people": [
+    {
+     "name": "Garet Studer",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.everettcc.edu/2026/11/06/evcc-athletics-director-earns-governors-outstanding-leadership-award/",
+     "confidence": "high"
+    },
+    {
+     "name": "Samantha Morris",
+     "title": "Writing Center Coordinator",
+     "where": "district",
+     "source": "https://www.everettcc.edu/departments-and-offices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5300319",
+   "name": "Western Washington University",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wwu.edu/",
+    "https://www.wwu.edu/majors/business-administration",
+    "https://www.wwu.edu/majors/recreation",
+    "https://www.wwu.edu/directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5300321",
+   "name": "South Seattle Community College",
+   "status": "none_listed",
+   "pages": [
+    "https://southseattle.edu/",
+    "https://southseattle.edu/",
+    "https://southseattle.edu/administrative-support",
+    "https://southseattle.edu/leadership-organization",
+    "https://southseattle.edu/student-life/student-leadership"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5300322",
+   "name": "Community Colleges of Spokane",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.ccs.spokane.edu/\", waiting until \"domcontentloa"
+  },
+  {
+   "id": "5300323",
+   "name": "Seattle Central Community College",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.sccd.ctc.edu/\nCall log:\nnavigating to \"http://www.sccd.ctc.edu/\", wa"
+  },
+  {
+   "id": "5300326",
+   "name": "Green River College",
+   "status": "thin_page",
+   "pages": [
+    "http://grcc.greenriver.edu/"
+   ],
+   "people": [],
+   "note": "title: '403 - Forbidden: Access is denied.'; text: 'Server Error 403 - Forbidden: Access is denied. You do not have permission to view this directory or page using the credentials that you supplied.'"
   }
  ]
 }

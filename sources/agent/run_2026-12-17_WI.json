@@ -2447,6 +2447,258 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "5500180",
+   "name": "Alma School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.alma.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5501020",
+   "name": "Belmont Community School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.belmont.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5501310",
+   "name": "Pecatonica Area School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pecatonica.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5501560",
+   "name": "Bowler School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bowler.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5501920",
+   "name": "Butternut School District",
+   "status": "none_listed",
+   "pages": [
+    "https://lightatorch.info/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://lightatorch.info/home/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5502070",
+   "name": "Cambria-Friesland School District",
+   "status": "none_listed",
+   "pages": [
+    "https://cfsdwi.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5502340",
+   "name": "Cashton School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cashton.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5502790",
+   "name": "Colfax School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.colfax.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5503150",
+   "name": "Darlington Community School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.darlington.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5504530",
+   "name": "Fall River School District",
+   "status": "found",
+   "pages": [
+    "https://www.fallriver.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.fallriver.k12.wi.us/o/fall-river/page/mrs-jennifer-treptow",
+    "https://www.fallriver.k12.wi.us/page/fall-river-special-education",
+    "https://www.fallriver.k12.wi.us/page/recreation-department"
+   ],
+   "people": [
+    {
+     "name": "Ryan Verrier",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.fallriver.k12.wi.us/page/fall-river-special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5504770",
+   "name": "Maple Dale-Indian Hill School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mapledale.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5504860",
+   "name": "Frederic School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fredericsd.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5504980",
+   "name": "North Crawford School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.northcrawford.com/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5505130",
+   "name": "Genoa City J2 School District",
+   "status": "found",
+   "pages": [
+    "https://www.genoacityschools.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.genoacityschools.org/page/district-story-and-administrators",
+    "https://www.genoacityschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Kylie Perez",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.genoacityschools.org/page/district-story-and-administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeremy Lubus",
+     "title": "District Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.genoacityschools.org/page/district-story-and-administrators",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5505880",
+   "name": "Green Lake School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.glsd.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5505970",
+   "name": "Greenwood School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.greenwood.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5506480",
+   "name": "Hillsboro School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hillsboroschools.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5506780",
+   "name": "Hustisford School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hustisford.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5506840",
+   "name": "Iola-Scandinavia School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.iola.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.iola.k12.wi.us/page/district-administrator"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5507230",
+   "name": "Juda School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.judaschool.com/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

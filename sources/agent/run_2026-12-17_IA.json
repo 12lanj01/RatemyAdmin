@@ -2490,6 +2490,320 @@
    ],
    "people": [],
    "note": "title: 'Reconnect Your Domain | Wix.com'; text: \"Create a Website This domain isn't connected to a site If this domain is yours, head to the Domains page in your Wix dashboard. Dreaming of your own domain? Cla\""
+  },
+  {
+   "id": "1919740",
+   "name": "Mormon Trail Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mormontrailcsdk12.org/",
+    "https://www.mormontrailcsdk12.org/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1919800",
+   "name": "Moulton-Udell Comm School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.moulton-udell.k12.ia.us/\", waiting until \"domco"
+  },
+  {
+   "id": "1920100",
+   "name": "Murray Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.murraycsd.org/",
+    "https://www.murraycsd.org/district/staff-directory/",
+    "https://www.murraycsd.org/parents/contact/"
+   ],
+   "people": [
+    {
+     "name": "Chase Tennant",
+     "title": "Athletic Director/ Associate",
+     "where": "district",
+     "source": "https://www.murraycsd.org/district/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1920190",
+   "name": "Nashua-Plainfield Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nashua-plainfield.k12.ia.us/",
+    "https://www.nashua-plainfield.k12.ia.us/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1920460",
+   "name": "New London Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nlcsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1920830",
+   "name": "North Kossuth Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://nuwarriors.org/",
+    "https://nuwarriors.org/contact-us/",
+    "https://nuwarriors.org/district/highly-qualified-instructional-materials/",
+    "https://nuwarriors.org/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1920850",
+   "name": "North Mahaska Comm School District",
+   "status": "found",
+   "pages": [
+    "https://nmwarhawks.org/",
+    "https://nmwarhawks.org/",
+    "https://nmwarhawks.org/administration/",
+    "https://nmwarhawks.org/administration/education-foundation/",
+    "https://nmwarhawks.org/administration/equity-statement/"
+   ],
+   "people": [
+    {
+     "name": "Nichole Deboef",
+     "title": "Elementary At-Risk Coordinator",
+     "where": "Elementary",
+     "source": "https://nmwarhawks.org/administration/equity-statement/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Roger Gay",
+     "title": "Jr./Sr. High 504 Coordinator",
+     "where": "Jr./Sr. High",
+     "source": "https://nmwarhawks.org/administration/equity-statement/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nicole DeBoef",
+     "title": "Elementary 504 Coordinator",
+     "where": "Elementary",
+     "source": "https://nmwarhawks.org/administration/equity-statement/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1921000",
+   "name": "North Tama County Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.n-tama.k12.ia.us/en-US",
+    "https://www.n-tama.k12.ia.us/en-US/pages/5d79b964-50f5-4844-a758-8723edf6eb3b"
+   ],
+   "people": [
+    {
+     "name": "Samuel Rogers",
+     "title": "Curriculum Director (Part-Time, Shared with Gladbrook-Reinbeck)",
+     "where": "district",
+     "source": "https://www.n-tama.k12.ia.us/en-US/pages/5d79b964-50f5-4844-a758-8723edf6eb3b",
+     "confidence": "high"
+    },
+    {
+     "name": "Trish Kennedy",
+     "title": "PK-12 Office Manager, PowerSchool Administrator, ELL Coordinator",
+     "where": "district",
+     "source": "https://www.n-tama.k12.ia.us/en-US/pages/5d79b964-50f5-4844-a758-8723edf6eb3b",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrew Knaack",
+     "title": "Activities Director, Secondary PE, Football & Wrestling Coach",
+     "where": "district",
+     "source": "https://www.n-tama.k12.ia.us/en-US/pages/5d79b964-50f5-4844-a758-8723edf6eb3b",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1921090",
+   "name": "Northeast Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.northeastcsd.org/",
+    "https://www.northeastcsd.org/page/administration",
+    "https://www.northeastcsd.org/page/curriculum",
+    "https://www.northeastcsd.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1921210",
+   "name": "Northwood-Kensett Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nwood-kensett.k12.ia.us/",
+    "https://www.nwood-kensett.k12.ia.us/vnews/display.v/SEC/Departments",
+    "https://www.nwood-kensett.k12.ia.us/vnews/display.v/SEC/Departments%7CBusiness%20%26%20Finance",
+    "https://www.nwood-kensett.k12.ia.us/vnews/display.v/SEC/Departments%7CBusiness%20%26%20Finance%3E%3ELabor%20Contract",
+    "https://www.nwood-kensett.k12.ia.us/vnews/display.v/SEC/Departments%7CBusiness%20%26%20Finance%3E%3EProperty%20Tax%20Notices"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1922380",
+   "name": "Paton-Churdan Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.paton-churdan.k12.ia.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1922440",
+   "name": "Pekin Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pekincsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1924120",
+   "name": "Remsen-Union Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mmcruroyals.org/",
+    "https://www.mmcruroyals.org/article/1642922",
+    "https://www.mmcruroyals.org/page/curriculum",
+    "https://www.mmcruroyals.org/page/teacher-leadership",
+    "https://www.mmcruroyals.org/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1924150",
+   "name": "Riceville Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.riceville.k12.ia.us/",
+    "https://www.riceville.k12.ia.us/curriculum/",
+    "https://www.riceville.k12.ia.us/district-info/departments/",
+    "https://www.riceville.k12.ia.us/district-info/departments/food-services/",
+    "https://www.riceville.k12.ia.us/district-info/departments/health-nutrition/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1924960",
+   "name": "Rudd-Rockford-Marble Rk Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://rockford.k12.ia.us/",
+    "https://rockford.k12.ia.us/administration/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1925050",
+   "name": "Ruthven-Ayrshire Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.ruthven.k12.ia.us/",
+    "https://www.ruthven.k12.ia.us/o/racs/staff"
+   ],
+   "people": [
+    {
+     "name": "CHAD FRANCIS",
+     "title": "GTRA Director of Student Services",
+     "where": "district",
+     "source": "https://www.ruthven.k12.ia.us/o/racs/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "ANITA HELMICH",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.ruthven.k12.ia.us/o/racs/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1925380",
+   "name": "Schaller-Crestland Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rvraptors.org/",
+    "https://www.rvraptors.org/o/rv/page/ridge-view-administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1925410",
+   "name": "Schleswig Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.schleswig.k12.ia.us/",
+    "https://www.schleswig.k12.ia.us/faculty_directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1925620",
+   "name": "Seymour Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.seymourcsd.org/",
+    "https://www.seymourcsd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "ANGIE COUCHMAN",
+     "title": "K-12 P.E./ Athletic Director MS.HS",
+     "where": "district",
+     "source": "https://www.seymourcsd.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1926280",
+   "name": "Sigourney Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sigourneyschools.com/",
+    "https://www.sigourneyschools.com/article/3668374"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
