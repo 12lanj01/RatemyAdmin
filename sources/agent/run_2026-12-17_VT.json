@@ -554,6 +554,133 @@
    "pages": [],
    "people": [],
    "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.wssu.k12.vt.us/\", waiting until \"domcontentload"
+  },
+  {
+   "id": "5099949",
+   "name": "Windham Southwest Supervisory Union",
+   "status": "thin_page",
+   "pages": [
+    "http://www.windhamsw.k12.vt.us/"
+   ],
+   "people": [],
+   "note": "title: 'Error 404 (Not Found)!!1'; text: '404. That\u2019s an error. The requested URL / was not found on this server. That\u2019s all we know.'"
+  },
+  {
+   "id": "5099951",
+   "name": "Mountain Views Supervisory Union",
+   "status": "found",
+   "pages": [
+    "https://mtnviews.org/",
+    "https://mtnviews.org/about-us",
+    "https://mtnviews.org/curriculum-instruction-and-assessment"
+   ],
+   "people": [
+    {
+     "name": "Shayna Kalnitsky",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://mtnviews.org/about-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jennifer Settle",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://mtnviews.org/about-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5099952",
+   "name": "Windsor Southeast Supervisory Union",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wsesu.net/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5099954",
+   "name": "Hartford Supervisory District",
+   "status": "found",
+   "pages": [
+    "https://www.hsdvt.com/",
+    "https://hsdvt.com/213277_3",
+    "https://www.hsdvt.com/curriculum",
+    "https://www.hsdvt.com/roles-of-special-education-provider",
+    "https://www.hsdvt.com/student-support-services"
+   ],
+   "people": [
+    {
+     "name": "Sarah Hisman, M.Ed.",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://www.hsdvt.com/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5099955",
+   "name": "School Administrative Unit #70",
+   "status": "none_listed",
+   "pages": [
+    "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/a/hanovernorwichschools.org/school-administrative-unit-70//&followup=https://sites.google.com/a/hanovernorwichschools.org/school-administrative-unit-70//&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S822737082:1797491305832072",
+    "https://accounts.google.com/lifecycle/flows/signup?continue=https://sites.google.com/a/hanovernorwichschools.org/school-administrative-unit-70//&dsh=S822737082:1797491305832072&flowEntry=SignUp&flowName=GlifWebSignIn&followup=https://sites.google.com/a/hanovernorwichschools.org/school-administrative-unit-70//&osid=1&service=wise"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5099956",
+   "name": "Springfield Supervisory District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ssdvt.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ssdvt.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "5099963",
+   "name": "Lincoln Supervisory District",
+   "status": "found",
+   "pages": [
+    "https://lincolnsd.org/",
+    "https://lincolnsd.org/student-support-services",
+    "https://lincolnsd.org/district-office",
+    "https://lincolnsd.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Elizabeth Maher",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://lincolnsd.org/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Carolyn Brown",
+     "title": "Universal Prek Coordinator/K Transition",
+     "where": "district",
+     "source": "https://lincolnsd.org/district-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Anna Howell",
+     "title": "Lincoln Mentors Coordinator",
+     "where": "district",
+     "source": "https://lincolnsd.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

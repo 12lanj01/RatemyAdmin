@@ -849,6 +849,314 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0900005",
+   "name": "Regional School District 19",
+   "status": "found",
+   "pages": [
+    "https://www.eosmith.org/#/",
+    "https://www.eosmith.org/academics/Curriculum",
+    "https://www.eosmith.org/academics/visual_and_performing_arts/music",
+    "https://www.eosmith.org/support_services/special_services",
+    "https://www.eosmith.org/about/contact_us"
+   ],
+   "people": [
+    {
+     "name": "Steven Bayne",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.eosmith.org/support_services/special_services",
+     "confidence": "high"
+    },
+    {
+     "name": "Steve Bayne",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.eosmith.org/#/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0900007",
+   "name": "Jumoke Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://jumokeacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'jumokeacademy.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0900009",
+   "name": "Odyssey Community School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.odysseyschool.org/",
+    "https://www.odysseyschool.org/439346_2",
+    "https://www.odysseyschool.org/and-curriculum",
+    "https://www.odysseyschool.org/curriculum",
+    "https://www.odysseyschool.org/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900010",
+   "name": "Integrated Day Charter School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.idcs.org/",
+    "https://www.idcs.org/critical-curriculum",
+    "https://www.idcs.org/curriculum",
+    "https://www.idcs.org/curriculum-and-instruction",
+    "https://www.idcs.org/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900011",
+   "name": "Interdistrict School for Arts and Comm District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isaacschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isaacschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0900015",
+   "name": "The Bridge Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://bridgeacademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900016",
+   "name": "Side By Side Charter School District",
+   "status": "found",
+   "pages": [
+    "https://www.sbscharter.org/",
+    "https://www.sbscharter.org/join-us/contact-us/",
+    "https://www.sbscharter.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Beatriz Abreu",
+     "title": "FRC Coordinator",
+     "where": "district",
+     "source": "https://www.sbscharter.org/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0900018",
+   "name": "Explorations District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.explorationscs.com/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900024",
+   "name": "Amistad Academy District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.achievementfirst.org/schools/connecticut/",
+    "https://www.achievementfirst.org/about-us/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900027",
+   "name": "Department of Mental Health and Addiction Services",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://portal.ct.gov/dmhas\", waiting until \"domcontentload"
+  },
+  {
+   "id": "0900028",
+   "name": "New Beginnings Inc Family Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.nbfacademy.org/",
+    "https://www.nbfacademy.org/apps/news/article/2220781?categoryId=12184",
+    "https://www.nbfacademy.org/apps/directory/",
+    "https://www.nbfacademy.org/apps/pages/index.jsp?uREC_ID=1256527&type=d",
+    "https://www.nbfacademy.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Irene Logan",
+     "title": "Director of the Early Learning Center and Student Support",
+     "where": "district",
+     "source": "https://www.nbfacademy.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0900030",
+   "name": "Andover School District",
+   "status": "found",
+   "pages": [
+    "http://www.andoverelementaryct.org/",
+    "http://www.andoverelementaryct.org/index.php/about/administration-and-staff",
+    "http://www.andoverelementaryct.org/index.php/pre-k/curriculum",
+    "http://www.andoverelementaryct.org/index.php/students-parents/k-6-curriculum",
+    "http://www.andoverelementaryct.org/index.php/students-parents/special-education"
+   ],
+   "people": [
+    {
+     "name": "Darona Hersh",
+     "title": "Director Of Special Education",
+     "where": "Andover Elementary School",
+     "source": "http://www.andoverelementaryct.org/index.php/about/administration-and-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0900033",
+   "name": "Park City Prep Charter School District",
+   "status": "found",
+   "pages": [
+    "https://www.parkcityprep.org/",
+    "https://www.parkcityprep.org/apps/pages/index.jsp?uREC_ID=278312&type=d&pREC_ID=625021",
+    "https://www.parkcityprep.org/apps/contact",
+    "https://www.parkcityprep.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Rochele Park",
+     "title": "TESOL Instructor & ELAC Coordinator",
+     "where": "district",
+     "source": "https://www.parkcityprep.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0900090",
+   "name": "Ashford School District",
+   "status": "found",
+   "pages": [
+    "https://ashfordct.org/",
+    "https://ashfordct.org/",
+    "https://ashfordct.org/administration/director-of-pupil-personnel/",
+    "https://ashfordct.org/administration/goals/",
+    "https://ashfordct.org/administration/superintendent/"
+   ],
+   "people": [
+    {
+     "name": "Cynthia Ford",
+     "title": "Director of Pupil Personnel",
+     "where": "district",
+     "source": "https://ashfordct.org/administration/director-of-pupil-personnel/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0900150",
+   "name": "Barkhamsted School District",
+   "status": "found",
+   "pages": [
+    "https://www.barkhamstedschool.org/",
+    "https://www.barkhamstedschool.org/page/curriculum-and-instruction",
+    "https://www.barkhamstedschool.org/page/curriculum-resources",
+    "https://www.barkhamstedschool.org/page/school-administration",
+    "https://www.barkhamstedschool.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Erika Sacharko",
+     "title": "Superintendent also serving as Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.barkhamstedschool.org/page/school-administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Daniela Belanger",
+     "title": "Director of Student Services, Shared Services",
+     "where": "district",
+     "source": "https://www.barkhamstedschool.org/page/school-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0900207",
+   "name": "Highville Charter School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900208",
+   "name": "Achievement First Bridgeport Academy District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.achievementfirst.org/schools/connecticut/",
+    "https://www.achievementfirst.org/about-us/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900212",
+   "name": "Achievement First Hartford Academy District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.achievementfirst.org/schools/connecticut/",
+    "https://www.achievementfirst.org/about-us/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900214",
+   "name": "Elm City College Preparatory School District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.achievementfirst.org/schools/connecticut/",
+    "https://www.achievementfirst.org/about-us/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900215",
+   "name": "Brass City Charter School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brasscitycharter.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

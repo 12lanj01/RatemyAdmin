@@ -1,103 +1,75 @@
-# Changes in this export (2026-12-17 06:16)
+# Changes in this export (2026-12-17 09:45)
 
 ## By state
 
 | State | Before | After | Added | Removed | Superintendents changed |
 |---|---|---|---|---|---|
-| AL | 1738 | 1739 | +8 | -7 | 1 |
-| AR | 3078 | 3088 | +10 | -0 | 0 |
-| AZ | 1792 | 1784 | +10 | -18 | 14 |
-| BI | 40 | 44 | +4 | -0 | 0 |
-| CA | 10486 | 10504 | +18 | -0 | 0 |
-| CO | 1769 | 1774 | +5 | -0 | 0 |
-| CT | 602 | 623 | +21 | -0 | 0 |
-| DC | 428 | 425 | +0 | -3 | 0 |
-| FL | 5186 | 5184 | +0 | -2 | 1 |
-| GA | 1060 | 1085 | +33 | -8 | 6 |
-| IA | 1591 | 1601 | +10 | -0 | 0 |
-| ID | 1554 | 1549 | +6 | -11 | 1 |
-| IL | 4539 | 4551 | +12 | -0 | 0 |
-| IN | 2362 | 2373 | +11 | -0 | 0 |
-| KS | 1319 | 1321 | +2 | -0 | 0 |
-| KY | 1648 | 1658 | +10 | -0 | 0 |
-| MA | 3983 | 3998 | +15 | -0 | 0 |
-| ME | 1719 | 1721 | +2 | -0 | 0 |
-| MI | 3582 | 3600 | +18 | -0 | 0 |
-| MN | 2746 | 2747 | +16 | -15 | 18 |
-| MO | 3410 | 3426 | +19 | -3 | 1 |
-| MS | 443 | 458 | +15 | -0 | 0 |
-| MT | 962 | 963 | +2 | -1 | 0 |
-| NC | 3419 | 3406 | +7 | -20 | 1 |
-| ND | 132 | 132 | +1 | -1 | 1 |
-| NH | 423 | 422 | +0 | -1 | 0 |
-| NJ | 10716 | 10719 | +5 | -2 | 0 |
-| NM | 953 | 961 | +10 | -2 | 0 |
-| NY | 7906 | 7861 | +12 | -57 | 6 |
-| OH | 5178 | 5169 | +12 | -21 | 1 |
-| OK | 2085 | 2093 | +8 | -0 | 0 |
-| OR | 1618 | 1618 | +6 | -6 | 2 |
-| PA | 3909 | 3926 | +17 | -0 | 0 |
-| SD | 784 | 786 | +2 | -0 | 0 |
-| TN | 1921 | 1959 | +38 | -0 | 0 |
-| TX | 11983 | 12016 | +33 | -0 | 0 |
-| UT | 1443 | 1450 | +24 | -17 | 0 |
-| VA | 2154 | 2180 | +26 | -0 | 0 |
-| VT | 396 | 407 | +11 | -0 | 0 |
-| WA | 2515 | 2532 | +17 | -0 | 0 |
-| WI | 4499 | 4496 | +4 | -7 | 1 |
-| WV | 137 | 136 | +0 | -1 | 0 |
-| WY | 191 | 188 | +0 | -3 | 0 |
+| AL | 1739 | 1749 | +10 | -0 | 0 |
+| AR | 3088 | 3097 | +9 | -0 | 0 |
+| AZ | 1784 | 1788 | +11 | -7 | 5 |
+| BI | 44 | 45 | +1 | -0 | 0 |
+| CA | 10504 | 10529 | +25 | -0 | 0 |
+| CO | 1774 | 1780 | +7 | -1 | 0 |
+| CT | 623 | 617 | +6 | -12 | 6 |
+| DC | 425 | 417 | +0 | -8 | 1 |
+| DE | 126 | 124 | +0 | -2 | 0 |
+| FL | 5184 | 5150 | +0 | -34 | 2 |
+| GA | 1085 | 1087 | +8 | -6 | 0 |
+| IA | 1601 | 1613 | +12 | -0 | 0 |
+| ID | 1549 | 1549 | +2 | -2 | 1 |
+| IL | 4551 | 4570 | +19 | -0 | 0 |
+| IN | 2373 | 2384 | +11 | -0 | 0 |
+| KS | 1321 | 1338 | +17 | -0 | 0 |
+| KY | 1658 | 1679 | +21 | -0 | 0 |
+| MA | 3998 | 3999 | +7 | -6 | 0 |
+| MD | 1578 | 1561 | +0 | -17 | 0 |
+| ME | 1721 | 1724 | +5 | -2 | 0 |
+| MI | 3600 | 3605 | +5 | -0 | 0 |
+| MN | 2747 | 2749 | +7 | -5 | 0 |
+| MO | 3426 | 3429 | +10 | -7 | 1 |
+| MS | 458 | 467 | +11 | -2 | 1 |
+| MT | 963 | 958 | +3 | -8 | 0 |
+| NC | 3406 | 3429 | +23 | -0 | 0 |
+| ND | 132 | 134 | +2 | -0 | 0 |
+| NH | 422 | 410 | +0 | -12 | 1 |
+| NJ | 10719 | 10723 | +4 | -0 | 0 |
+| NM | 961 | 954 | +3 | -10 | 5 |
+| NY | 7861 | 7860 | +22 | -23 | 0 |
+| OH | 5169 | 5180 | +11 | -0 | 0 |
+| OK | 2093 | 2104 | +11 | -0 | 0 |
+| OR | 1618 | 1623 | +5 | -0 | 0 |
+| PA | 3926 | 3942 | +16 | -0 | 0 |
+| SD | 786 | 790 | +4 | -0 | 0 |
+| TN | 1959 | 1974 | +15 | -0 | 0 |
+| TX | 12016 | 12026 | +10 | -0 | 0 |
+| UT | 1450 | 1474 | +24 | -0 | 0 |
+| VA | 2180 | 2197 | +17 | -0 | 0 |
+| VT | 407 | 413 | +6 | -0 | 0 |
+| WA | 2532 | 2541 | +9 | -0 | 0 |
+| WI | 4496 | 4498 | +2 | -0 | 0 |
 
 ## Superintendent changes (up to 15 per state)
 
-- AL Limestone County: Chery Campbell → (none listed)
-- AZ Tucson Youth Development/ACE Charter High School (4422): Tucson Youth Development → (none listed)
-- AZ Shonto Governing Board of Education Inc. (6353): SPS Webmaster → (none listed)
-- AZ Cottonwood-Oak Creek Elementary District (4487): Camp Innovation → (none listed)
-- AZ Litchfield Elementary District (4281): Sara Clawson → (none listed)
-- AZ McNeal Elementary District (4181): Site Translator → (none listed)
-- AZ Pearce Elementary District (4186): Pearce Miners → (none listed)
-- AZ Somerton Elementary District (4500): Vianey Alvarado → (none listed)
-- AZ Tucson Unified District (4403): Arcadia Region → (none listed)
-- AZ Tucson Unified District (4403): Arroyo Chico Region → (none listed)
-- AZ Tucson Unified District (4403): Jimena Taub → (none listed)
-- AZ Tucson Unified District (4403): Marisol Karn → (none listed)
-- AZ Tucson Unified District (4403): Naveah Murrillo → (none listed)
-- AZ Tucson Unified District (4403): Pantano Region → (none listed)
-- AZ Tucson Unified District (4403): Silverbell Region → (none listed)
-- FL IDEA PUBLIC SCHOOLS: Rio Grande Valley → (none listed)
-- GA Barrow County: Executive Cabinet → (none listed)
-- GA Brooks County: Deputy Superintendents → (none listed)
-- GA Chattahoochee County: Open Records Request → (none listed)
-- GA Chickamauga City: Open Records Request → (none listed)
-- GA Colquitt County: Open Records Request → (none listed)
-- GA Wilkinson County: Say Something → (none listed)
-- ID NAMPA SCHOOL DISTRICT: Waylon Yarbrough → (none listed)
-- MN BEMIDJI REGIONAL INTERDIST. COUNCIL: Renae Donaghue → Renae L. Donaghue
-- MN Murray County Central Schools: Joe Meyer → Joe W. Meyer
-- MN Pipestone Area School District: Klint Willert → Klint W. Willert
-- MN Long Prairie-Grey Eagle School Dist: Daniel Ludvigson → Daniel R Ludvigson
-- MN HOWARD LAKE-WAVERLY-WINSTED: Dan Edwards → Dan Edwards Ed. D.
-- MN Renville County West Schools: Peyton Mills → Peyton Edward Mills
-- MN KIPP Minnesota Charter School: Isreal Moses → Isreal Moses IV
-- MN Harvest Best Academy: Emily Peterson → Emily Matter Peterson
-- MN PIM Arts High School: Matthew McFarlane → Matthew E McFarlane
-- MN Innovation Sci & Tech Academy: Omotoke Olatoye → Omotoke A Olatoye
-- MN ADRIAN PUBLIC SCHOOL DISTRICT: Molly Schilling → Molly R Schilling
-- MN BERTHA-HEWITT PUBLIC SCHOOL DIST.: David Fjeldheim → David G Fjeldheim
-- MN FOLEY PUBLIC SCHOOL DISTRICT: Daniel Posthumus → Daniel W. Posthumus
-- MN LEROY-OSTRANDER PUBLIC SCHOOLS: Jefferson Tietje → Jefferson Gerald Tietje
-- MN NEW HEIGHTS SCHOOL INC.: Thomas Kearney → Thomas M. Kearney
-- MO KIRKSVILLE R-III: Drew Randolph → (none listed)
-- NC Lakeside Charter Academy: Mo Green → (none listed)
-- ND TURTLE LAKE-MERCER 72: Turtle Lake-Mercer → (none listed)
-- NY ELMWOOD VILLAGE CHARTER SCHOOL DAYS PARK: Winter Break → (none listed)
-- NY ELMWOOD VILLAGE CHARTER SCHOOL HERTEL: Winter Break → (none listed)
-- NY MERRICK UNION FREE SCHOOL DISTRICT: Accounts Payable → (none listed)
-- NY ALBANY-SCHOHARIE-SCHENECTADY-SARATOGA BOCES: Capital Region BOCES → (none listed)
-- NY HAMILTON-FULTON-MONTGOMERY BOCES: Hfm Boces → (none listed)
-- NY TOMPKINS-SENECA-TIOGA BOCES: Tst Boces → (none listed)
-- OH IDEA Greater Cincinnati Inc: Rio Grande Valley → (none listed)
-- OR Coos Bay SD 9: You're Invited → (none listed)
-- OR Ontario SD 8C: Belief Statements → (none listed)
-- WI Platteville School District: Reunification Drill → (none listed)
+- AZ Bagdad Unified District (4468): Sped Clerk → (none listed)
+- AZ Bisbee Unified District (4169): Professional Roles → (none listed)
+- AZ Phoenix Union High School District (4286): Based Pay → (none listed)
+- AZ Tanque Verde Unified District (4408): Tanque Verde → (none listed)
+- AZ Tolleson Union High School District (4288): Accounts Payable → (none listed)
+- CT Branford School District: Sacred Heart University → (none listed)
+- CT Canaan School District: Melony Brady-Shanley → (none listed)
+- CT Eastford School District: Shaping Futures Together → (none listed)
+- CT New Haven School District: Let's Connect → (none listed)
+- CT Thomaston School District: Non-Union Agreements → (none listed)
+- CT West Haven School District: Fun Fact → (none listed)
+- DC DC Scholars PCS: Zoe Jensen → (none listed)
+- FL MARION: Area Superintendents → (none listed)
+- FL MARION: Executive Cabinet → (none listed)
+- ID PRESTON JOINT DISTRICT: Certified Positions → (none listed)
+- MO MORGAN CO. R-II: Becki Kempf → (none listed)
+- MS Western Line Schools: Accounts Payable → (none listed)
+- NH Pelham School District: Tech Tips → (none listed)
+- NM WALATOWA CHARTER HIGH: Arrow Wilkinson → (none listed)
+- NM PORTALES MUNICIPAL SCHOOLS: IPRA Request → (none listed)
+- NM PORTALES MUNICIPAL SCHOOLS: Margret Gomez → (none listed)
+- NM ROSWELL INDEPENDENT SCHOOLS: Class Reunions → (none listed)
+- NM ROSWELL INDEPENDENT SCHOOLS: President James Edwards → (none listed)

@@ -1188,6 +1188,379 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4703360",
+   "name": "Paris Special School District",
+   "status": "found",
+   "pages": [
+    "https://www.parisssd.org/",
+    "https://www.parisssd.org/194270_2",
+    "https://www.parisssd.org/84655_3",
+    "https://www.parisssd.org/84657_3",
+    "https://www.parisssd.org/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Joey Brush",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.parisssd.org/curriculum-and-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4703750",
+   "name": "Sequatchie County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sequatchieschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sequatchieschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "4703900",
+   "name": "South Carroll Special School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rocketsonline.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4704170",
+   "name": "Trousdale County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tcschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tcschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "4704260",
+   "name": "Union City Schools",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4704490",
+   "name": "West Carroll Special School District",
+   "status": "found",
+   "pages": [
+    "https://www.wcssd.org/",
+    "https://www.wcssd.org/page/curriculum-assessments",
+    "https://www.wcssd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Kellie Medina",
+     "title": "Supervior of Instruction",
+     "where": "district",
+     "source": "https://www.wcssd.org/page/curriculum-assessments",
+     "confidence": "high"
+    },
+    {
+     "name": "Crystal Polinski",
+     "title": "Supervior of Special Programs",
+     "where": "district",
+     "source": "https://www.wcssd.org/page/curriculum-assessments",
+     "confidence": "high"
+    },
+    {
+     "name": "CRYSTAL POLINSKI",
+     "title": "Supervisor of Instruction, Special Populations",
+     "where": "district",
+     "source": "https://www.wcssd.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "KELLIE MEDINA",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.wcssd.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4700147",
+   "name": "Achievement School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tn.gov/achievementschooldistrict.html",
+    "https://www.tn.gov/directory.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4700154",
+   "name": "Lakeland School System",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lakelandk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lakelandk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "4701890",
+   "name": "Hollow Rock - Bruceton Special School District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.hrbk12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4702460",
+   "name": "Lexington City Schools",
+   "status": "found",
+   "pages": [
+    "https://www.caywood.org/",
+    "https://www.caywood.org/central-office-staff",
+    "https://www.caywood.org/departments",
+    "https://www.caywood.org/special-education",
+    "https://www.caywood.org/special-education-home"
+   ],
+   "people": [
+    {
+     "name": "Beth Deere",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.caywood.org/special-education-home",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4703060",
+   "name": "Moore County Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://moore.k12.tn.us/\", waiting until \"domcontentloaded\""
+  },
+  {
+   "id": "4703420",
+   "name": "Pickett County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.pickettk12.net/",
+    "https://www.pickettk12.net/255368_3",
+    "https://www.pickettk12.net/department-directory",
+    "https://www.pickettk12.net/departments-and-services",
+    "https://pickettk12.net/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Elizabeth Johnson",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.pickettk12.net/255368_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4704320",
+   "name": "Van Buren County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.vanburenschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4700030",
+   "name": "Alamo City School",
+   "status": "found",
+   "pages": [
+    "https://www.alamoschool.org/en-US",
+    "https://www.alamoschool.org/en-US/pages/8001a4ae-9060-4128-ba05-2a1b2c106c38"
+   ],
+   "people": [
+    {
+     "name": "Amy Hutchison",
+     "title": "Supervisor of Instruction/ELL/PreK",
+     "where": "district",
+     "source": "https://www.alamoschool.org/en-US/pages/8001a4ae-9060-4128-ba05-2a1b2c106c38",
+     "confidence": "high"
+    },
+    {
+     "name": "Benjamin Duffey",
+     "title": "Technology/Federal Programs Director",
+     "where": "district",
+     "source": "https://www.alamoschool.org/en-US/pages/8001a4ae-9060-4128-ba05-2a1b2c106c38",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4700143",
+   "name": "West Tennessee School for the Deaf",
+   "status": "found",
+   "pages": [
+    "https://www.tsdeaf.org/",
+    "https://www.tsdeaf.org/apps/pages/index.jsp?uREC_ID=1287791&type=d&pREC_ID=1496445",
+    "https://www.tsdeaf.org/apps/form/form.TENSFTD.s68JxpF.UF",
+    "https://www.tsdeaf.org/apps/pages/index.jsp?uREC_ID=1290431&type=d&pREC_ID=1498198",
+    "https://www.tsdeaf.org/apps/pages/index.jsp?uREC_ID=4482508&type=d"
+   ],
+   "people": [
+    {
+     "name": "Laura Bledsoe",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tsdeaf.org/apps/pages/index.jsp?uREC_ID=1290431&type=d&pREC_ID=1498198",
+     "confidence": "high"
+    },
+    {
+     "name": "Carrie Crittendon",
+     "title": "Director of Hearing and Speech",
+     "where": "district",
+     "source": "https://www.tsdeaf.org/apps/pages/index.jsp?uREC_ID=1290431&type=d&pREC_ID=1498198",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Chris Dorn",
+     "title": "Interim Athletic Director",
+     "where": "district",
+     "source": "https://www.tsdeaf.org/apps/pages/index.jsp?uREC_ID=1290431&type=d&pREC_ID=1498198",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4700144",
+   "name": "Alvin C. York Institute",
+   "status": "found",
+   "pages": [
+    "https://www.yaidragons.com/",
+    "https://www.yaidragons.com/apps/pages/index.jsp?uREC_ID=1681110&type=d",
+    "https://www.yaidragons.com/apps/pages/index.jsp?uREC_ID=1734074&type=d&pREC_ID=1912276",
+    "https://www.yaidragons.com/apps/contact",
+    "https://www.yaidragons.com/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Stacie Pile",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.yaidragons.com/apps/pages/index.jsp?uREC_ID=1681110&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "William Bilbrey",
+     "title": "Instructional Supervisor",
+     "where": "district",
+     "source": "https://www.yaidragons.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacie Pile",
+     "title": "SPED Director",
+     "where": "district",
+     "source": "https://www.yaidragons.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Marissa Wright",
+     "title": "CTE Director",
+     "where": "district",
+     "source": "https://www.yaidragons.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rodney Pile",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.yaidragons.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kaylie Monday",
+     "title": "Family Resource Coordinator",
+     "where": "district",
+     "source": "https://www.yaidragons.com/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4700145",
+   "name": "Tennessee School for the Blind",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tsbtigers.org/TSB/Admin2020Contact/contact_information.htm"
+   ],
+   "people": [],
+   "note": "title: 'Page Not Found'; text: '404 - Page Not Found The page you are looking for might have been removed, had its name changed, or is temporarily unavailable. Visit the Homepage'"
+  },
+  {
+   "id": "4700156",
+   "name": "Department of Children's Services",
+   "status": "found",
+   "pages": [
+    "https://www.tn.gov/dcs/program-areas/education.html",
+    "https://www.tn.gov/dcs/about-us/staff.html",
+    "https://www.tn.gov/dcs/program-areas/qi/doe-vs-dcs.html",
+    "https://www.tn.gov/dcs/about-us/contact-us.html",
+    "https://www.tn.gov/dcs/program-areas/prevention/resource-linkage-staff-directory.html"
+   ],
+   "people": [
+    {
+     "name": "Ronya Faulkner",
+     "title": "Executive Director of Training",
+     "where": "district",
+     "source": "https://www.tn.gov/dcs/about-us/staff.html",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4701140",
+   "name": "Etowah City Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.etowahcityschool.com/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4703660",
+   "name": "Rogersville City Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rcschool.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rcschool.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
   }
  ]
 }

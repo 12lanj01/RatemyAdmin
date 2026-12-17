@@ -551,6 +551,225 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1600183",
+   "name": "PATHWAYS IN EDUCATION - NAMPA INC.",
+   "status": "none_listed",
+   "pages": [
+    "https://id.pathwaysineducation.org/",
+    "https://id.pathwaysineducation.org/leadership",
+    "https://id.pathwaysineducation.org/special-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600184",
+   "name": "HAYDEN CANYON CHARTER SCHOOL INC.",
+   "status": "none_listed",
+   "pages": [
+    "https://haydencanyoncharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600186",
+   "name": "FERN-WATERS PUBLIC CHARTER SCHOOL INC.",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fernwaters.org/",
+    "https://www.fernwaters.org/administration-governance/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600189",
+   "name": "ELEVATE ACADEMY INC.",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://www.elevate2c.org/\", waiting until \"domcontentload"
+  },
+  {
+   "id": "1600191",
+   "name": "MOSAICS PUBLIC SCHOOL INC.",
+   "status": "found",
+   "pages": [
+    "https://www.mosaicsps.org/",
+    "https://www.mosaicsps.org/team/"
+   ],
+   "people": [
+    {
+     "name": "Christina Sherwood",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.mosaicsps.org/team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1600192",
+   "name": "ISLAND PARK CHARTER SCHOOL INC.",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')\n    at eval (eval at evaluate (:234:30), "
+  },
+  {
+   "id": "1600193",
+   "name": "MCCALL COMMUNITY SCHOOL INC",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mtncommunityschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600194",
+   "name": "THOMAS JEFFERSON CHARTER SCHOOL INC.",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tjcs.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600195",
+   "name": "ANSER OF IDAHO INC.",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ansercharterschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600197",
+   "name": "DORAL ACADEMY OF IDAHO INC.",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600198",
+   "name": "PINECREST ACADEMY OF IDAHO INC.",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600200",
+   "name": "CARDINAL ACADEMY INCORPORATED",
+   "status": "none_listed",
+   "pages": [
+    "https://cardinalacademycharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600202",
+   "name": "ELEVATE ACADEMY NORTH LLC",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.elevate-north.org/\nCall log:\nnavigating to \"https://www.elev"
+  },
+  {
+   "id": "1600203",
+   "name": "ELEVATE ACADEMY NAMPA LLC",
+   "status": "none_listed",
+   "pages": [
+    "https://www.elevate208.org/nampa/",
+    "https://www.elevate208.org/child-find/",
+    "https://elevate208.org/nampa/contact/",
+    "https://www.elevate208.org/caldwell/join-our-team/",
+    "https://www.elevate208.org/idaho-falls/join-our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600204",
+   "name": "IDAHO ARTS CHARTER SCHOOL INC.",
+   "status": "none_listed",
+   "pages": [
+    "https://www.idahoartscharter.org/",
+    "https://www.idahoartscharter.org/for_parents/PhoenixMusic",
+    "https://www.idahoartscharter.org/for_students/HSAcademicSupport",
+    "https://www.idahoartscharter.org/for_students/MusicDepartment",
+    "https://www.idahoartscharter.org/our_school/student_services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600205",
+   "name": "GEM PREP: NAMPA LLC",
+   "status": "none_listed",
+   "pages": [
+    "https://gemprep.org/nampa/",
+    "https://gemprep.org/nampa/student-services/",
+    "https://gemprep.org/nampa/student-services/gem-prep-nampa-special-services/",
+    "https://gemprep.org/nampa/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600330",
+   "name": "BLISS JOINT DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://bliss234.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600690",
+   "name": "CASTLEFORD DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://castlefordschools.wordpress.com/"
+   ],
+   "people": [
+    {
+     "name": "Danielle Richardson",
+     "title": "McKinney-Vento Coordinator",
+     "where": "district",
+     "source": "https://castlefordschools.wordpress.com/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1600870",
+   "name": "CULDESAC JOINT DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://www.culsch.org/\nCall log:\nnavigating to \"https://www.culsch.org/\","
+  },
+  {
+   "id": "1601200",
+   "name": "GENESEE JOINT DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sd282.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sd282.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
   }
  ]
 }

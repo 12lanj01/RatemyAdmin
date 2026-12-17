@@ -767,6 +767,369 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2508640",
+   "name": "Norfolk",
+   "status": "none_listed",
+   "pages": [
+    "https://www.norfolk.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2509150",
+   "name": "Old Rochester",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oldrochester.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2509690",
+   "name": "Plainville",
+   "status": "none_listed",
+   "pages": [
+    "https://www.plainville.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2513290",
+   "name": "Wrentham",
+   "status": "found",
+   "pages": [
+    "https://www.wrentham.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.wrentham.k12.ma.us/Curriculum/Home-Education-Process/index.html",
+    "https://www.wrentham.k12.ma.us/Curriculum/Special-Subjects/index.html",
+    "https://www.wrentham.k12.ma.us/Curriculum/index.html"
+   ],
+   "people": [
+    {
+     "name": "Samantha Hinnant",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.wrentham.k12.ma.us/Curriculum/Home-Education-Process/index.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500025",
+   "name": "Innovation Academy Charter (District)",
+   "status": "found",
+   "pages": [
+    "https://www.innovationcharter.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.innovationcharter.org/",
+    "https://www.innovationcharter.org/special-education/",
+    "https://www.innovationcharter.org/student-services/"
+   ],
+   "people": [
+    {
+     "name": "Leanne Barnes",
+     "title": "DIRECTOR OF SPECIAL EDUCATION",
+     "where": "district",
+     "source": "https://www.innovationcharter.org/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie O'Brien-MacKinnon",
+     "title": "SPECIAL EDUCATION ADMINISTRATIVE COORDINATOR",
+     "where": "district",
+     "source": "https://www.innovationcharter.org/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Bergeron",
+     "title": "DIRECTOR OF STUDENT SERVICES",
+     "where": "district",
+     "source": "https://www.innovationcharter.org/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500027",
+   "name": "Community Day Charter Public School (District)",
+   "status": "found",
+   "pages": [
+    "https://www.thecommunitygroupinc.org/community-day-charter-public-school/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.thecommunitygroupinc.org/community-day-charter-public-school/curriculum/",
+    "https://www.thecommunitygroupinc.org/community-day-charter-public-school/contact/",
+    "https://www.thecommunitygroupinc.org/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Rhonda Russell-Henderson",
+     "title": "Director of Early Learning",
+     "where": "district",
+     "source": "https://www.thecommunitygroupinc.org/community-day-charter-public-school/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Carin Moriarty",
+     "title": "Director of Academics (LS & US)",
+     "where": "district",
+     "source": "https://www.thecommunitygroupinc.org/community-day-charter-public-school/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan English",
+     "title": "Director of School & Student Supports",
+     "where": "district",
+     "source": "https://www.thecommunitygroupinc.org/community-day-charter-public-school/contact/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kristi-Lynn Kurczy",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.thecommunitygroupinc.org/community-day-charter-public-school/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Yashira Robles",
+     "title": "Director of High School Placement and Financial Aid",
+     "where": "district",
+     "source": "https://www.thecommunitygroupinc.org/community-day-charter-public-school/contact/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500030",
+   "name": "Benjamin Franklin Classical Charter Public (District)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500032",
+   "name": "Lawrence Family Development Charter (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://lfdcs.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://lfdcs.org/",
+    "https://lfdcs.org/programs-partnerships",
+    "https://lfdcs.org/programs-partnerships/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500033",
+   "name": "Lowell Middlesex Academy Charter (District)",
+   "status": "found",
+   "pages": [
+    "http://www.lmacs.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.lmacs.org/special-education/",
+    "https://www.lmacs.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Sarah Goucher",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.lmacs.org/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500036",
+   "name": "Ma Academy for Math and Science",
+   "status": "none_listed",
+   "pages": [
+    "https://www.massacademy.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500039",
+   "name": "Boston Renaissance Charter Public (District)",
+   "status": "found",
+   "pages": [
+    "https://www.bostonrenaissance.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.bostonrenaissance.org/",
+    "https://www.bostonrenaissance.org/curriculum-instruction/",
+    "https://www.bostonrenaissance.org/interventions-services/"
+   ],
+   "people": [
+    {
+     "name": "Sarah O'Connor",
+     "title": "Director Student Services",
+     "where": "district",
+     "source": "https://www.bostonrenaissance.org/interventions-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500049",
+   "name": "Boston Day and Evening Academy Charter (District)",
+   "status": "found",
+   "pages": [
+    "https://bdea.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://bdea.org/special-education/",
+    "https://bdea.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Anita Ivarson",
+     "title": "Special Education Program Leader",
+     "where": "Boston Day and Evening Academy",
+     "source": "https://bdea.org/special-education/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500054",
+   "name": "Edward M. Kennedy Academy for Health Careers: A Horace Mann",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500055",
+   "name": "Mystic Valley Regional Charter (District)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500063",
+   "name": "Roxbury Preparatory Charter (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://roxburyprep.uncommonschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500084",
+   "name": "Salem Academy Charter (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.salemacademycs.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.salemacademycs.org/academics/special-education/",
+    "http://www.salemacademycs.org/about/contact/",
+    "https://www.salemacademycs.org/about/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500537",
+   "name": "KIPP Academy Boston Charter School (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://kippma.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://kippma.org/curriculum-corner/",
+    "https://kippma.org/contact-us/",
+    "https://kippma.org/join-our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500543",
+   "name": "Dudley Street Neighborhood Charter School (District)",
+   "status": "found",
+   "pages": [
+    "https://www.bpe.org/dudley-street-neighborhood-charter-school",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.bpe.org/our-community",
+    "https://www.bpe.org/team"
+   ],
+   "people": [
+    {
+     "name": "Samuel Campbell",
+     "title": "Dean of Students and Director of Student Culture and Climate",
+     "where": "district",
+     "source": "https://www.bpe.org/our-community",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500587",
+   "name": "Old Sturbridge Academy Charter Public School (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.osacps.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2503060",
+   "name": "Brimfield",
+   "status": "found",
+   "pages": [
+    "https://www.tantasqua.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2408852",
+    "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2497280",
+    "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3618308&type=d&pREC_ID=2408942"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jessica Bolduc",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2408852",
+     "confidence": "high"
+    },
+    {
+     "name": "Coleen DeBari",
+     "title": "Compliance and Equity Coordinator/Support Services",
+     "where": "district",
+     "source": "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2408852",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

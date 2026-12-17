@@ -670,6 +670,286 @@
    "pages": [],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3500156",
+   "name": "NEW AMERICA SCHOOL - LAS CRUCES",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lcnas.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500158",
+   "name": "WALATOWA CHARTER HIGH",
+   "status": "found",
+   "pages": [
+    "https://walatowahcs.org/",
+    "https://walatowahcs.org/programs/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Arrow Wilkinson",
+     "title": "WHCS Executive Director/Special Education Director",
+     "where": "district",
+     "source": "https://walatowahcs.org/programs/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Francine Garcia",
+     "title": "McKinney-Vento Coordinator/Special Education Assistant",
+     "where": "district",
+     "source": "https://walatowahcs.org/programs/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shelly Chinana",
+     "title": "WHCS Executive Assistant/STARS/NOVA Coordinator",
+     "where": "district",
+     "source": "https://walatowahcs.org/programs/special-education/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500166",
+   "name": "LA ACADEMIA DOLORES HUERTA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ladh.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500167",
+   "name": "EXPLORE ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.explore.academy/abq"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500168",
+   "name": "SENDERO SCHOOL OF ACADEMICS AND CAREER PREPARATION",
+   "status": "none_listed",
+   "pages": [
+    "https://senderoprep.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500171",
+   "name": "TURQUOISE TRAIL CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.turquoisetrailcharterschool.org/",
+    "https://www.turquoisetrailcharterschool.org/new-page-93",
+    "https://www.turquoisetrailcharterschool.org/contact-us-1"
+   ],
+   "people": [
+    {
+     "name": "Kathleen Moore, LCSW",
+     "title": "Director of Student Support",
+     "where": "district",
+     "source": "https://www.turquoisetrailcharterschool.org/new-page-93",
+     "confidence": "high"
+    },
+    {
+     "name": "Zach Chavez",
+     "title": "Director of Student Success and External Affairs",
+     "where": "district",
+     "source": "https://www.turquoisetrailcharterschool.org/contact-us-1",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Michelle Mitchell",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.turquoisetrailcharterschool.org/contact-us-1",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500172",
+   "name": "SANDOVAL ACADEMY OF BILINGUAL EDUCATION",
+   "status": "found",
+   "pages": [
+    "https://nmsabe.org/",
+    "https://nmsabe.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Felicitas Reyes",
+     "title": "Principal | Special Service Director",
+     "where": "district",
+     "source": "https://nmsabe.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500173",
+   "name": "TIERRA ENCANTADA CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.gotecs.org/",
+    "https://www.gotecs.org/apps/departments/index.jsp?show=TDE",
+    "https://www.gotecs.org/apps/pages/index.jsp?uREC_ID=2030907&type=d&pREC_ID=2774355",
+    "https://www.gotecs.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Carrie Barron",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.gotecs.org/apps/pages/index.jsp?uREC_ID=2030907&type=d&pREC_ID=2774355",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500174",
+   "name": "DZIT DIT LOOL SCHOOL OF EMPOWERMENT ACTION AND PERSEVERANCE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.deapschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500176",
+   "name": "ROOTS & WINGS COMMUNITY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rootsandwingscommunityschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500177",
+   "name": "SIX DIRECTIONS INDIGENOUS SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.sixdirectionsschool.org/\nCall log:\nnavigating to \"http://www.sixdire"
+  },
+  {
+   "id": "3500178",
+   "name": "ALTURA PREPARATORY SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.alturaprep.org/",
+    "https://www.alturaprep.org/apps/pages/index.jsp?uREC_ID=1591773&type=d&pREC_ID=1719094",
+    "https://www.alturaprep.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500179",
+   "name": "HOZHO ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hozhoacademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500181",
+   "name": "ALBUQUERQUE COLLEGIATE CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.albuquerquecollegiate.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500183",
+   "name": "SOLARE COLLEGIATE CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://solarecollegiate.org/",
+    "https://solarecollegiate.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500184",
+   "name": "RAICES DEL SABER XINACHTLI COMMUNITY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.raicesdelsaber.org/",
+    "https://www.raicesdelsaber.org/principal-s-corner"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500185",
+   "name": "ACES TECHNICAL CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.acespublicschools.org/",
+    "https://www.acespublicschools.org/apps/pages/index.jsp?uREC_ID=1656026&type=d&pREC_ID=1802798",
+    "https://www.acespublicschools.org/apps/pages/index.jsp?uREC_ID=1669751&type=d&pREC_ID=1825708",
+    "http://www.acespublicschools.org/apps/contact/",
+    "https://www.acespublicschools.org/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500186",
+   "name": "MIDDLE COLLEGE HIGH SCHOOL CHARTER - GALLUP",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mchsgallup.com/",
+    "https://www.mchsgallup.com/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500188",
+   "name": "EXPLORE ACADEMY LAS CRUCES",
+   "status": "thin_page",
+   "pages": [
+    "https://www.explore.academy/lcs"
+   ],
+   "people": [],
+   "note": "title: '404 Error: Page Not Found'; text: 'ERROR: PAGE NOT FOUND 404 This page isn\u2019t available. Go to Homepage'"
+  },
+  {
+   "id": "3500189",
+   "name": "THRIVE COMMUNITY SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.thriveschoolsf.org/",
+    "https://www.thriveschoolsf.org/apps/pages/index.jsp?uREC_ID=2551301&type=d&pREC_ID=2254819",
+    "https://www.thriveschoolsf.org/",
+    "https://www.thriveschoolsf.org/apps/contact/",
+    "https://www.thriveschoolsf.org/apps/events/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

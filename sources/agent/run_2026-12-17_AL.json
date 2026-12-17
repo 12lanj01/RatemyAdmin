@@ -643,6 +643,355 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.ivyclassical.com/\nCall log:\nnavigating to \"http://www.ivyclassical.c"
+  },
+  {
+   "id": "0100300",
+   "name": "Barbour County",
+   "status": "found",
+   "pages": [
+    "https://www.barbourcountyschools.org/",
+    "https://www.barbourcountyschools.org/documents/departments/business-information/accountability-reports/16528138",
+    "https://www.barbourcountyschools.org/documents/departments/website-employee-forms/16576151",
+    "https://www.barbourcountyschools.org/page/curriculum-and-instruction",
+    "https://www.barbourcountyschools.org/page/district-leadership"
+   ],
+   "people": [
+    {
+     "name": "Pate Harrison",
+     "title": "Director of Student Services & Transportation",
+     "where": "district",
+     "source": "https://www.barbourcountyschools.org/page/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Kala Morris",
+     "title": "Director of Special Education and Elementary Curriculum",
+     "where": "district",
+     "source": "https://www.barbourcountyschools.org/page/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Dorette Thornton",
+     "title": "Mental Health Services Coordinator",
+     "where": "district",
+     "source": "https://www.barbourcountyschools.org/page/district-leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0100900",
+   "name": "Coosa County",
+   "status": "thin_page",
+   "pages": [
+    "https://coosaschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'coosaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "0102670",
+   "name": "Perry County",
+   "status": "found",
+   "pages": [
+    "https://www.perrycountyal.org/",
+    "https://www.perrycountyal.org/page/special-services"
+   ],
+   "people": [
+    {
+     "name": "Dr. Theresa King",
+     "title": "Special Education Coordinator/Testing Coordinator",
+     "where": "district",
+     "source": "https://www.perrycountyal.org/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0103581",
+   "name": "Orange Beach City",
+   "status": "found",
+   "pages": [
+    "https://orangebeachboe.org/",
+    "https://orangebeachboe.org/central-office-staff",
+    "https://orangebeachboe.org/departments",
+    "https://orangebeachboe.org/special-services",
+    "https://orangebeachboe.org/directory"
+   ],
+   "people": [
+    {
+     "name": "Kylie Burleson",
+     "title": "Director of Federal Programs and Special Services",
+     "where": "district",
+     "source": "https://orangebeachboe.org/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Kylie Burleson",
+     "title": "Director of Federal Programs and Special Services",
+     "where": "district",
+     "source": "https://orangebeachboe.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Courtney",
+     "title": "Director of Curriculum & Instruction, Student Affa ...",
+     "where": "district",
+     "source": "https://orangebeachboe.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Joe Blevins",
+     "title": "Director of Personnel, Operations, and Student Ser ...",
+     "where": "district",
+     "source": "https://orangebeachboe.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0100207",
+   "name": "LIFE Academy",
+   "status": "found",
+   "pages": [
+    "https://www.life3academy.com/",
+    "https://www.life3academy.com/staff"
+   ],
+   "people": [
+    {
+     "name": "Alexis Holley",
+     "title": "Student and Family Engagement Coordinator",
+     "where": "district",
+     "source": "https://www.life3academy.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0100208",
+   "name": "Breakthrough Charter School",
+   "status": "found",
+   "pages": [
+    "https://breakthroughcharterschool.org/",
+    "https://breakthroughcharterschool.org/",
+    "https://breakthroughcharterschool.org/academics/leadership/",
+    "https://breakthroughcharterschool.org/academics/meet-the-special-services-team/",
+    "https://breakthroughcharterschool.org/academics/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Christy Morrison",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://breakthroughcharterschool.org/academics/meet-the-special-services-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rhonda Brown",
+     "title": "ELL Coordinator",
+     "where": "district",
+     "source": "https://breakthroughcharterschool.org/academics/meet-the-special-services-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Angie Thomas",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://breakthroughcharterschool.org/academics/meet-the-special-services-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0100211",
+   "name": "Magic City Acceptance Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.magiccityacceptanceacademy.org/",
+    "https://www.magiccityacceptanceacademy.org/copy-of-faculty-staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0100213",
+   "name": "Alabama Aerospace and Aviation",
+   "status": "thin_page",
+   "pages": [
+    "https://alaahs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'alaahs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ver'"
+  },
+  {
+   "id": "0103583",
+   "name": "Covenant Academy of Mobile",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0103586",
+   "name": "Floretta P Carson Visual and Performing Arts",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fpcvpaa.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fpcvpaa.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0103587",
+   "name": "Independence Preparatory Academy",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://4411 Lloyd Noland Parkway\nCall log:\nnavigating to \"http://4411 Lloyd Nol"
+  },
+  {
+   "id": "0103588",
+   "name": "I Dream Big Charter Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.idreambigacademy.org/\nCall log:\nnavigating to \"http://www.idreambiga"
+  },
+  {
+   "id": "0100002",
+   "name": "Alabama Youth Services",
+   "status": "found",
+   "pages": [
+    "https://dys.alabama.gov/school-district.html",
+    "https://dys.alabama.gov/dys-central-office-contacts/",
+    "https://dys.alabama.gov/sitemap-for-alabama-department-of-youth-services/"
+   ],
+   "people": [
+    {
+     "name": "VICTORIA SEWELL",
+     "title": "Director of Training and Staff Development",
+     "where": "district",
+     "source": "https://dys.alabama.gov/dys-central-office-contacts/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0100018",
+   "name": "Alabama School of Fine Arts",
+   "status": "thin_page",
+   "pages": [
+    "https://www.asfa.k12.al.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.asfa.k12.al.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0100212",
+   "name": "Alabama School of Cyber Technology and Engineering",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ascte.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ascte.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0103589",
+   "name": "Alabama School of Healthcare Sciences",
+   "status": "thin_page",
+   "pages": [
+    "https://www.alhealthcarehs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.alhealthcarehs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0101020",
+   "name": "Cullman County",
+   "status": "found",
+   "pages": [
+    "https://www.ccboe.org/",
+    "https://www.ccboe.org/staff",
+    "https://www.ccboe.org/events?id=52662704"
+   ],
+   "people": [
+    {
+     "name": "TONYA CUPP",
+     "title": "Instructional Programs Director",
+     "where": "district",
+     "source": "https://www.ccboe.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "ALAN DUNKLING",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.ccboe.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0103062",
+   "name": "St Clair County",
+   "status": "found",
+   "pages": [
+    "https://www.sccboe.org/",
+    "https://www.sccboe.org/255122_3",
+    "https://www.sccboe.org/154370_3",
+    "https://www.sccboe.org/154371_3",
+    "https://www.sccboe.org/161813_3"
+   ],
+   "people": [
+    {
+     "name": "Autumn Russell, RN",
+     "title": "Student Health Services Supervisor",
+     "where": "district",
+     "source": "https://www.sccboe.org/255122_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0100007",
+   "name": "Hoover City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hoovercityschools.net/",
+    "https://www.hoovercityschools.net/63561_3",
+    "https://www.hoovercityschools.net/18177_4",
+    "https://www.hoovercityschools.net/25058_1",
+    "https://www.hoovercityschools.net/57003_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0101290",
+   "name": "Elmore County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.elmoreco.com/",
+    "https://www.elmoreco.com/staff-4",
+    "https://elmoreco.com/201841_3",
+    "https://www.elmoreco.com/administrative-services",
+    "https://www.elmoreco.com/administrative-services-home"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

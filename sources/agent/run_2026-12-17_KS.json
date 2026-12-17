@@ -544,6 +544,359 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2011130",
+   "name": "Riverton",
+   "status": "found",
+   "pages": [
+    "https://www.usd404.org/",
+    "https://www.usd404.org/41966_3",
+    "https://www.usd404.org/18005_1"
+   ],
+   "people": [
+    {
+     "name": "Greg Kubler",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.usd404.org/41966_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2011310",
+   "name": "Russell County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd407.org/",
+    "https://www.usd407.org/o/russell-usd-407/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2012090",
+   "name": "Sublette",
+   "status": "found",
+   "pages": [
+    "https://www.usd374.org/",
+    "https://www.usd374.org/District",
+    "https://www.usd374.org/vnews/display.v/SEC/Counseling%20Department",
+    "https://www.usd374.org/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Michelle Avritt",
+     "title": "B.E.S.T. Director",
+     "where": "district",
+     "source": "https://www.usd374.org/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lyle Befort",
+     "title": "MS/HS - Activities Dir.",
+     "where": "district",
+     "source": "https://www.usd374.org/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Juanita Chavarria",
+     "title": "LLN - Director",
+     "where": "district",
+     "source": "https://www.usd374.org/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2012210",
+   "name": "Tonganoxie",
+   "status": "found",
+   "pages": [
+    "https://www.tong464.org/",
+    "https://www.tong464.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Tracy Barnett",
+     "title": "THS, TMS & TES ESOL Coordinator",
+     "where": "district",
+     "source": "https://www.tong464.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2012780",
+   "name": "Valley Heights",
+   "status": "none_listed",
+   "pages": [
+    "https://www.valleyheights.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2012870",
+   "name": "Wellsville",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wellsville-usd289.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000001",
+   "name": "Southeast Of Saline",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd306.org/",
+    "https://www.usd306.org/page/powerschool-parent-portal",
+    "https://www.usd306.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000007",
+   "name": "Smith Center",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd237.org/",
+    "https://www.usd237.org/vnews/display.v/SEC/District%7CSpecial%20Services",
+    "https://www.usd237.org/vnews/display.v/SEC/District%7CSpecial%20Services%3E%3EBrown%2C%20Shari",
+    "https://www.usd237.org/vnews/display.v/SEC/District%7CSpecial%20Services%3E%3EHanson%2C%20Deb",
+    "https://www.usd237.org/vnews/display.v/SEC/District%7CSpecial%20Services%3E%3ERielie%2C%20Kelsie"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000013",
+   "name": "Triplains",
+   "status": "none_listed",
+   "pages": [
+    "http://triplains.weebly.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000014",
+   "name": "Central Heights",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd288.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000016",
+   "name": "Marysville",
+   "status": "thin_page",
+   "pages": [
+    "https://www.usd364.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'Request timed out'"
+  },
+  {
+   "id": "2000018",
+   "name": "School for Blind",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.kansasblind.org/\nCall log:\nnavigating to \"http://www.kansasblind.org"
+  },
+  {
+   "id": "2000019",
+   "name": "School for Deaf",
+   "status": "found",
+   "pages": [
+    "https://www.kansasdeaf.gov/",
+    "https://www.kansasdeaf.gov/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Joan Macy",
+     "title": "Director of Outreach and Related Services",
+     "where": "district",
+     "source": "https://www.kansasdeaf.gov/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Benjamin Cardon",
+     "title": "Curriculum and Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.kansasdeaf.gov/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Grove",
+     "title": "Transition and Dual Placement Coordinator",
+     "where": "district",
+     "source": "https://www.kansasdeaf.gov/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Justin Cleere",
+     "title": "K-STAR Apt Coordinator",
+     "where": "district",
+     "source": "https://www.kansasdeaf.gov/staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Julie Bustos",
+     "title": "LAP-DHH Coordinator and Education Consultant",
+     "where": "district",
+     "source": "https://www.kansasdeaf.gov/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Schuweiler",
+     "title": "Sound START Coordinator",
+     "where": "district",
+     "source": "https://www.kansasdeaf.gov/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Whalen",
+     "title": "Audiologist and HAT Program Coordinator",
+     "where": "district",
+     "source": "https://www.kansasdeaf.gov/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Carol Lounsbury",
+     "title": "FSK Coordinator",
+     "where": "district",
+     "source": "https://www.kansasdeaf.gov/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Esplund",
+     "title": "Consultant Coordinator / SLP",
+     "where": "district",
+     "source": "https://www.kansasdeaf.gov/staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2000023",
+   "name": "Rawlins County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd105.org/",
+    "https://www.usd105.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000028",
+   "name": "Washington Co. Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd108.org/",
+    "https://www.usd108.org/page/district-office"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000029",
+   "name": "Rock Hills",
+   "status": "found",
+   "pages": [
+    "https://www.usd107.org/",
+    "https://www.usd107.org/vnews/display.v/ContactUs",
+    "https://www.usd107.org/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Suzanne Eckhardt",
+     "title": "MTSS Coordinator, IPS, Work Based Learning, 6-12 Librarian, JH Cheer",
+     "where": "district",
+     "source": "https://www.usd107.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Warne",
+     "title": "K-5 MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.usd107.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Samuel Flinn",
+     "title": "6-8 English Teacher, HS Athletic Director, JH Football/Girls Basketball Coach",
+     "where": "district",
+     "source": "https://www.usd107.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2000030",
+   "name": "Republic County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd109.org/",
+    "https://www.usd109.org/o/usd-109/page/district-office"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000348",
+   "name": "Doniphan West Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd111.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000353",
+   "name": "Nemaha Central",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd115.org/",
+    "https://www.usd115.org/",
+    "https://www.usd115.org/o/mnesc"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2003210",
+   "name": "North Lyon County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd251.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

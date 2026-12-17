@@ -812,6 +812,327 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2801830",
+   "name": "Hazlehurst City School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hazlehurst.k12.ms.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hazlehurst.k12.ms.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2801890",
+   "name": "Hollandale School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hollandalesd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hollandalesd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2803060",
+   "name": "Neshoba County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.neshobacentral.com/",
+    "https://www.neshobacentral.com/104704_2",
+    "https://www.neshobacentral.com/24183_1",
+    "https://www.neshobacentral.com/24187",
+    "https://www.neshobacentral.com/55008_3"
+   ],
+   "people": [
+    {
+     "name": "Susan Bowen",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.neshobacentral.com/104704_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2803270",
+   "name": "North Tippah School District",
+   "status": "found",
+   "pages": [
+    "https://www.northtippah.org/",
+    "https://www.northtippah.org/about-us/administration",
+    "https://www.northtippah.org/departments",
+    "https://www.northtippah.org/departments/business-office/index",
+    "https://www.northtippah.org/departments/child-nutrition/index"
+   ],
+   "people": [
+    {
+     "name": "Whitney Wooten",
+     "title": "Professional Development Coordinator",
+     "where": "district",
+     "source": "https://www.northtippah.org/about-us/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2803600",
+   "name": "Philadelphia Public School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2804380",
+   "name": "Union Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.unionyellowjackets.org/",
+    "https://www.unionyellowjackets.org/district/administration",
+    "https://www.unionyellowjackets.org/elementary/special-services",
+    "https://www.unionyellowjackets.org/high-school/special-services",
+    "https://www.unionyellowjackets.org/middle-school/special-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2804650",
+   "name": "West Tallahatchie School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www2.mde.k12.ms.us/6812/index.htm\", waiting until \""
+  },
+  {
+   "id": "2804710",
+   "name": "Wilkinson County School District",
+   "status": "found",
+   "pages": [
+    "https://www.wilkinson.k12.ms.us/",
+    "https://www.wilkinson.k12.ms.us/Departments"
+   ],
+   "people": [
+    {
+     "name": "Herrington, LaTanya",
+     "title": "WCSD Special Service Director",
+     "where": "district",
+     "source": "https://www.wilkinson.k12.ms.us/Departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott, Carmella",
+     "title": "District Federal Program Director",
+     "where": "district",
+     "source": "https://www.wilkinson.k12.ms.us/Departments",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2801140",
+   "name": "Coffeeville School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.coffeevilleschools.org/",
+    "https://www.coffeevilleschools.org/",
+    "https://www.coffeevilleschools.org/specialservices",
+    "https://www.coffeevilleschools.org/contact",
+    "https://www.coffeevilleschools.org/staffdirectory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2801189",
+   "name": "MS Schools For The Blind And Deaf",
+   "status": "none_listed",
+   "pages": [
+    "https://msdbk12.org/",
+    "https://msdbk12.org/37292_2",
+    "http://msdbk12.org/10009"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2803870",
+   "name": "Richton School District",
+   "status": "found",
+   "pages": [
+    "https://www.richtonschools.com/",
+    "https://www.richtonschools.com/district-info/human-resources/",
+    "https://www.richtonschools.com/district-info/special-education/",
+    "https://www.richtonschools.com/?page_id=79",
+    "https://www.richtonschools.com/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Chelsea Blackledge",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.richtonschools.com/district-info/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Megan Walley",
+     "title": "District Test Coordinator",
+     "where": "district",
+     "source": "https://www.richtonschools.com/district-info/human-resources/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2804500",
+   "name": "Water Valley School District",
+   "status": "found",
+   "pages": [
+    "https://www.wvsdonline.com/",
+    "https://www.wvsdonline.com/article/2789471"
+   ],
+   "people": [
+    {
+     "name": "Dr. Kellie Logan",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.wvsdonline.com/article/2789471",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800188",
+   "name": "Reimagine Prep",
+   "status": "none_listed",
+   "pages": [
+    "https://republiccharterschools.org/our-schools/reimagine-prep/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2800190",
+   "name": "Midtown Public Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.midtownpublic.org/",
+    "https://www.midtownpublic.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2800192",
+   "name": "Joel E. Smilow Prep",
+   "status": "none_listed",
+   "pages": [
+    "https://republiccharterschools.org/our-schools/smilow-prep/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2800193",
+   "name": "Joel E. Smilow Collegiate",
+   "status": "none_listed",
+   "pages": [
+    "https://republiccharterschools.org/our-schools/smilow-collegiate/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2800194",
+   "name": "Clarksdale Collegiate",
+   "status": "none_listed",
+   "pages": [
+    "https://www.clarksdalecollegiate.org/",
+    "https://www.clarksdalecollegiate.org/joinourteam"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2800197",
+   "name": "Ambition Preparatory Charter School",
+   "status": "found",
+   "pages": [
+    "https://www.ambitionprep.org/",
+    "https://www.ambitionprep.org/leadership"
+   ],
+   "people": [
+    {
+     "name": "Quita Breland",
+     "title": "Managing Director of Academics",
+     "where": "district",
+     "source": "https://www.ambitionprep.org/leadership",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800199",
+   "name": "LEFLORE LEGACY ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://leflorelegacyacademy.org/",
+    "https://leflorelegacyacademy.org/leadership-support-team/",
+    "https://leflorelegacyacademy.org/founding-instructional-team/",
+    "https://leflorelegacyacademy.org/join-our-team/"
+   ],
+   "people": [
+    {
+     "name": "LAKIMA ROSS",
+     "title": "Schoolwide Instructional and Assessment Coordinator",
+     "where": "district",
+     "source": "https://leflorelegacyacademy.org/leadership-support-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "MAKEDA CHANDLER",
+     "title": "Scholar Health & Engagement Coordinator",
+     "where": "district",
+     "source": "https://leflorelegacyacademy.org/leadership-support-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "MARKITA SMITH",
+     "title": "Enrollment, Family and Community Engagement Coordinator",
+     "where": "district",
+     "source": "https://leflorelegacyacademy.org/leadership-support-team/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2801191",
+   "name": "MDHS Division Of Youth Services",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mdhs.ms.gov/",
+    "https://www.mdhs.ms.gov/contact/"
+   ],
+   "people": [],
+   "note": "skip https://www.mdhs.ms.gov/leadership/: Error; skip https://www.mdhs.ms.gov/partner-resources/administrative-codes/: Error; skip https://www.mdhs.ms.gov/support/inspector/hearings/: Error; "
   }
  ]
 }

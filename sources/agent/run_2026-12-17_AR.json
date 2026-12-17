@@ -757,6 +757,333 @@
     }
    ],
    "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500009",
+   "name": "CORNING SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.corningschools.k12.ar.us/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500012",
+   "name": "RIVERSIDE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.riversiderebels.net/",
+    "https://www.riversiderebels.net/apps/maps/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500021",
+   "name": "IZARD COUNTY CONSOLIDATED SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.icc.k12.ar.us/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500023",
+   "name": "NEWPORT SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newportschools.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500028",
+   "name": "STAR CITY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.starcityschools.com/",
+    "https://www.starcityschools.com/staff"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500048",
+   "name": "EAST POINSETT COUNTY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.epc.k12.ar.us/",
+    "https://www.epc.k12.ar.us/page/administration"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500073",
+   "name": "OUACHITA RIVER SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.ouachitariversd.org/",
+    "https://www.ouachitariversd.org/page/orsd-administration"
+   ],
+   "people": [
+    {
+     "name": "Davelynn Lane",
+     "title": "ORSD Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.ouachitariversd.org/page/orsd-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kathy Medford",
+     "title": "ORSD Federal Coordinator",
+     "where": "district",
+     "source": "https://www.ouachitariversd.org/page/orsd-administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500398",
+   "name": "ESTEM PUBLIC CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.estemschools.org/",
+    "https://www.estemschools.org/staff"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500402",
+   "name": "ARKANSAS LIGHTHOUSE CHARTER SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.arlcs.org/",
+    "https://www.arlcs.org/page/meet-our-team"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500405",
+   "name": "COSSATOT RIVER SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.cossatot.us/",
+    "https://www.cossatot.us/page/contact-us",
+    "https://www.cossatot.us/page/curriculum",
+    "https://www.cossatot.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Brad Lyle",
+     "title": "Athletic Director",
+     "where": "Cossatot River High School",
+     "source": "https://www.cossatot.us/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Brittany Price",
+     "title": "ABC Pre-K coordinator (coordinated by)",
+     "where": "Cossatot River Elementary",
+     "source": "https://www.cossatot.us/page/contact-us",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Bethany Brantley",
+     "title": "GT/AP Coordinator",
+     "where": "district",
+     "source": "https://www.cossatot.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0502430",
+   "name": "ARKADELPHIA SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://arkadelphiaschools.org/\", waiting until \"domcontent"
+  },
+  {
+   "id": "0502580",
+   "name": "ASHDOWN SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.ashdownschools.org/",
+    "https://www.ashdownschools.org/apps/maps/",
+    "https://www.ashdownschools.org/apps/pages/index.jsp?uREC_ID=1520750&type=d&pREC_ID=1657207",
+    "https://www.ashdownschools.org/apps/pages/index.jsp?uREC_ID=1534042&type=d"
+   ],
+   "people": [
+    {
+     "name": "Teri Lynn Day",
+     "title": "Curriculum & Instructional Coordinator",
+     "where": "district",
+     "source": "https://www.ashdownschools.org/apps/pages/index.jsp?uREC_ID=1534042&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Scarborough",
+     "title": "Federal Programs Coordinator/Title IX Coordinator - Interim Superintendent",
+     "where": "district",
+     "source": "https://www.ashdownschools.org/apps/pages/index.jsp?uREC_ID=1534042&type=d",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Elisha Stone",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.ashdownschools.org/apps/pages/index.jsp?uREC_ID=1534042&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0502610",
+   "name": "ATKINS SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.atkinsschools.org/",
+    "https://www.atkinsschools.org/page/administration-office-staff",
+    "https://www.atkinsschools.org/page/elementary-curriculum",
+    "https://www.atkinsschools.org/page/secondary-curriculum"
+   ],
+   "people": [
+    {
+     "name": "Tyger Sims",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.atkinsschools.org/page/administration-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Linda Newby",
+     "title": "Federal Programs Coordinator",
+     "where": "district",
+     "source": "https://www.atkinsschools.org/page/administration-office-staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0502700",
+   "name": "BALD KNOB SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.baldknobschools.org/",
+    "https://www.baldknobschools.org/o/bald-knob-public-schools/staff"
+   ],
+   "people": [
+    {
+     "name": "LISA MOORE",
+     "title": "High School Principal/Director of Special Education",
+     "where": "Bald Knob High School",
+     "source": "https://www.baldknobschools.org/o/bald-knob-public-schools/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "JERROD BARNHILL",
+     "title": "Athletic Director/Head Football Coach/Dean of Students",
+     "where": "Bald Knob High School",
+     "source": "https://www.baldknobschools.org/o/bald-knob-public-schools/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0503090",
+   "name": "BERGMAN SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bergman.k12.ar.us/",
+    "https://www.bergman.k12.ar.us/forms/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0503240",
+   "name": "BISMARCK SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.bismarcklions.net/",
+    "https://www.bismarcklions.net/295590_2",
+    "https://www.bismarcklions.net/66609_1",
+    "https://www.bismarcklions.net/106827_2"
+   ],
+   "people": [
+    {
+     "name": "Ashley Ashcraft",
+     "title": "Virtual Arkansas Coordinator",
+     "where": "Bismarck High School",
+     "source": "https://www.bismarcklions.net/106827_2",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0503320",
+   "name": "BLYTHEVILLE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.blythevilleschools.com/",
+    "https://www.blythevilleschools.com/article/3174845"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0503450",
+   "name": "BOONEVILLE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.booneville.k12.ar.us/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0504020",
+   "name": "WESTSIDE CONSOLIDATED SCHOOL DISTRICT (Craighead)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westsideschools.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0504050",
+   "name": "CAVE CITY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cavecity.k12.ar.us/",
+    "https://www.cavecity.k12.ar.us/page/contact",
+    "https://www.cavecity.k12.ar.us/staff"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
   }
  ]
 }

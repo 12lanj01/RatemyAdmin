@@ -824,6 +824,459 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.wpusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0643560",
+   "name": "Yucaipa-Calimesa Joint Unified",
+   "status": "found",
+   "pages": [
+    "https://www.yucaipaschools.com/",
+    "https://www.yucaipaschools.com/article/3664870",
+    "https://www.yucaipaschools.com/documents/departments/superintendent's-office/public-notices/669814",
+    "https://www.yucaipaschools.com/page/board-policies-administrative-regulations",
+    "https://www.yucaipaschools.com/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Cathy Pearson",
+     "title": "Executive Director of Student Services",
+     "where": "district",
+     "source": "https://www.yucaipaschools.com/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0600032",
+   "name": "Redondo Beach Unified",
+   "status": "found",
+   "pages": [
+    "https://www.rbusd.org/",
+    "https://www.rbusd.org/apps/pages/index.jsp?uREC_ID=853143&type=d&pREC_ID=1218866",
+    "https://www.rbusd.org/apps/pages/index.jsp?uREC_ID=858122&type=d&pREC_ID=1221387",
+    "https://www.rbusd.org/apps/pages/index.jsp?uREC_ID=858151&type=d&pREC_ID=1221443"
+   ],
+   "people": [
+    {
+     "name": "Melissa Coughlin",
+     "title": "Executive Director of Special Education",
+     "where": "district",
+     "source": "https://www.rbusd.org/apps/pages/index.jsp?uREC_ID=858122&type=d&pREC_ID=1221387",
+     "confidence": "high"
+    },
+    {
+     "name": "Allegra Johnson",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.rbusd.org/apps/pages/index.jsp?uREC_ID=858122&type=d&pREC_ID=1221387",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Aimee Spector",
+     "title": "School to Career/Workability Program Coordinator",
+     "where": "district",
+     "source": "https://www.rbusd.org/apps/pages/index.jsp?uREC_ID=858122&type=d&pREC_ID=1221387",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601950",
+   "name": "Alisal Union",
+   "status": "found",
+   "pages": [
+    "https://www.alisal.org/",
+    "https://www.alisal.org/apps/pages/index.jsp?uREC_ID=4378316&type=d&pREC_ID=2581887",
+    "https://www.alisal.org/apps/pages/index.jsp?uREC_ID=4401756&type=d&pREC_ID=2625869",
+    "https://www.alisal.org/apps/pages/index.jsp?uREC_ID=4476419&type=d&pREC_ID=2755358",
+    "https://www.alisal.org/apps/pages/index.jsp?uREC_ID=4378318&type=d"
+   ],
+   "people": [
+    {
+     "name": "Satwat Rais",
+     "title": "DIRECTOR II",
+     "where": "district",
+     "source": "https://www.alisal.org/apps/pages/index.jsp?uREC_ID=4378316&type=d&pREC_ID=2581887",
+     "confidence": "high"
+    },
+    {
+     "name": "Edi Porter",
+     "title": "DIRECTOR II",
+     "where": "district",
+     "source": "https://www.alisal.org/apps/pages/index.jsp?uREC_ID=4401756&type=d&pREC_ID=2625869",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Abercrombie",
+     "title": "Director of Leadership Development",
+     "where": "district",
+     "source": "https://www.alisal.org/apps/pages/index.jsp?uREC_ID=4476419&type=d&pREC_ID=2755358",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602820",
+   "name": "Antelope Valley Union High",
+   "status": "thin_page",
+   "pages": [
+    "https://www.avdistrict.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.avdistrict.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0609940",
+   "name": "Cotati-Rohnert Park Unified",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.crpusd.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "0611850",
+   "name": "East Whittier City Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.ewcsd.org/",
+    "https://www.ewcsd.org/apps/pages/index.jsp?uREC_ID=375363&type=d&pREC_ID=846173",
+    "https://www.ewcsd.org/apps/pages/index.jsp?uREC_ID=375366&type=d&pREC_ID=846203",
+    "https://www.ewcsd.org/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Elisa Thomas",
+     "title": "Director, Special Education",
+     "where": "district",
+     "source": "https://www.ewcsd.org/apps/pages/index.jsp?uREC_ID=375363&type=d&pREC_ID=846173",
+     "confidence": "high"
+    },
+    {
+     "name": "Charm Johnson",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.ewcsd.org/apps/pages/index.jsp?uREC_ID=375363&type=d&pREC_ID=846173",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Skarlette Torres",
+     "title": "Director, Student Services",
+     "where": "district",
+     "source": "https://www.ewcsd.org/apps/pages/index.jsp?uREC_ID=375366&type=d&pREC_ID=846203",
+     "confidence": "high"
+    },
+    {
+     "name": "David Renteria",
+     "title": "Program Coordinator",
+     "where": "district",
+     "source": "https://www.ewcsd.org/apps/pages/index.jsp?uREC_ID=375366&type=d&pREC_ID=846203",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0612030",
+   "name": "El Centro Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ecesd.org/",
+    "https://www.ecesd.org/apps/pages/index.jsp?uREC_ID=1499962&type=d&pREC_ID=2334143",
+    "https://www.ecesd.org/apps/pages/index.jsp?uREC_ID=1619376&type=d",
+    "https://www.ecesd.org/apps/pages/index.jsp?uREC_ID=412575&type=d&pREC_ID=924554",
+    "https://www.ecesd.org/apps/pages/index.jsp?uREC_ID=424806&type=d&pREC_ID=2763652"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0614370",
+   "name": "Franklin-McKinley Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fmsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fmsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0616050",
+   "name": "Greenfield Union",
+   "status": "found",
+   "pages": [
+    "https://www.gfusd.net/",
+    "https://www.gfusd.net/apps/pages/index.jsp?uREC_ID=444295&type=d&pREC_ID=957766",
+    "https://www.gfusd.net/apps/contact/",
+    "https://www.gfusd.net/apps/pages/district-office-directory"
+   ],
+   "people": [
+    {
+     "name": "Herrera Olea, Juan",
+     "title": "Director of Categorical Programs",
+     "where": "district",
+     "source": "https://www.gfusd.net/apps/pages/district-office-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Wilson, Charles",
+     "title": "Director of Assessment LCAP",
+     "where": "district",
+     "source": "https://www.gfusd.net/apps/pages/district-office-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Richter, Heather",
+     "title": "Director of Behavioral Health",
+     "where": "district",
+     "source": "https://www.gfusd.net/apps/pages/district-office-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Reedy, Kimberly",
+     "title": "Director of Extended Day Programs",
+     "where": "district",
+     "source": "https://www.gfusd.net/apps/pages/district-office-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Earls, Matt",
+     "title": "Attendance Supervisor",
+     "where": "district",
+     "source": "https://www.gfusd.net/apps/pages/district-office-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Olague, Teresa",
+     "title": "Administrator of School Safety & Student Support",
+     "where": "district",
+     "source": "https://www.gfusd.net/apps/pages/district-office-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0616470",
+   "name": "Hanford Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hanfordesd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hanfordesd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0625830",
+   "name": "Morgan Hill Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mhusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mhusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0626910",
+   "name": "New Haven Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://mynhusd.org/",
+    "https://mynhusd.org/departments/",
+    "https://mynhusd.org/departments/business/",
+    "https://mynhusd.org/departments/business/bond-information-facilities-and-construction-department/",
+    "https://mynhusd.org/departments/business/fiscal-services/payroll-general-information/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0628140",
+   "name": "Ocean View",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ovsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ovsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0630600",
+   "name": "Pittsburg Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://pittsburgusd.net/",
+    "https://pittsburgusd.net/Departments/Business-Services/Accounts-Payable--Receivable/index.html",
+    "https://pittsburgusd.net/Departments/Business-Services/Business-Services-Home/Budget-Information/index.html",
+    "https://pittsburgusd.net/Departments/Business-Services/Business-Services-Home/Budget-Reduction/index.html",
+    "https://pittsburgusd.net/Departments/Business-Services/Business-Services-Home/Budget-Subcommittee/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0634680",
+   "name": "San Leandro Unified",
+   "status": "found",
+   "pages": [
+    "https://www.slusd.us/",
+    "https://www.slusd.us/index.php?page_id=1160",
+    "https://www.slusd.us/slusd/district-divisions-departments/administrative-services-division-2/family-student-support-services/",
+    "https://www.slusd.us/slusd/district-divisions-departments/administrative-services-division-2/personnel-services/",
+    "https://www.slusd.us/slusd/district-divisions-departments/business-operations-division/construction-projects/"
+   ],
+   "people": [
+    {
+     "name": "Gary Middleton",
+     "title": "Director of Family and Student Support Services",
+     "where": "district",
+     "source": "https://www.slusd.us/slusd/district-divisions-departments/administrative-services-division-2/family-student-support-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0638670",
+   "name": "Sylvan Union Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sylvan.k12.ca.us/",
+    "http://www.sylvan.k12.ca.us/departments/educational-services/enrollment/enrollment-documents",
+    "https://www.sylvan.k12.ca.us/departments/business/fiscal-services/mello-roos",
+    "https://www.sylvan.k12.ca.us/departments/business/index",
+    "https://www.sylvan.k12.ca.us/departments/business/transportation"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0642450",
+   "name": "Whittier City",
+   "status": "found",
+   "pages": [
+    "https://www.whittiercity.net/",
+    "https://www.whittiercity.net/apps/departments/index.jsp?show=TDE",
+    "https://www.whittiercity.net/apps/pages/index.jsp?uREC_ID=766713&type=d&pREC_ID=1170613",
+    "https://www.whittiercity.net/apps/pages/index.jsp?uREC_ID=821036&type=d&pREC_ID=1205533"
+   ],
+   "people": [
+    {
+     "name": "Dr. Sarah Payne",
+     "title": "Coordinator, Student Services",
+     "where": "district",
+     "source": "https://www.whittiercity.net/apps/pages/index.jsp?uREC_ID=766713&type=d&pREC_ID=1170613",
+     "confidence": "high"
+    },
+    {
+     "name": "Geoff Smith",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.whittiercity.net/apps/pages/index.jsp?uREC_ID=821036&type=d&pREC_ID=1205533",
+     "confidence": "high"
+    },
+    {
+     "name": "Azucena Gomez",
+     "title": "Coordinator I - Special Education",
+     "where": "district",
+     "source": "https://www.whittiercity.net/apps/pages/index.jsp?uREC_ID=821036&type=d&pREC_ID=1205533",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0600048",
+   "name": "Paso Robles Joint Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pasoschools.org/",
+    "https://www.pasoschools.org/200741_3",
+    "https://www.pasoschools.org/200742_3",
+    "https://www.pasoschools.org/adopted-curriculum-resources",
+    "https://www.pasoschools.org/curriculum-and-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600065",
+   "name": "Dinuba Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dinuba.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.dinuba.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0602450",
+   "name": "Amador County Unified",
+   "status": "found",
+   "pages": [
+    "https://www.amadorcoe.org/",
+    "https://www.amadorcoe.org/departments",
+    "https://www.amadorcoe.org/specialeducation",
+    "https://amadorcoe.org/79028_2",
+    "https://www.amadorcoe.org/dodirectory"
+   ],
+   "people": [
+    {
+     "name": "Jan Johnson",
+     "title": "Director of Special Education, ACUSD",
+     "where": "district",
+     "source": "https://www.amadorcoe.org/specialeducation",
+     "confidence": "high"
+    },
+    {
+     "name": "Joshua Brock",
+     "title": "Director of Special Education, ACOE",
+     "where": "district",
+     "source": "https://www.amadorcoe.org/specialeducation",
+     "confidence": "high"
+    },
+    {
+     "name": "Steve Russell",
+     "title": "Director of Alternative Special Education",
+     "where": "district",
+     "source": "https://www.amadorcoe.org/specialeducation",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeni DeWalt",
+     "title": "Director of Child Development",
+     "where": "district",
+     "source": "https://www.amadorcoe.org/departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Gravette",
+     "title": "Career Technical Education Coordinator",
+     "where": "district",
+     "source": "https://amadorcoe.org/79028_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Hess",
+     "title": "Health & Wellness Coordinator",
+     "where": "district",
+     "source": "https://amadorcoe.org/79028_2",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

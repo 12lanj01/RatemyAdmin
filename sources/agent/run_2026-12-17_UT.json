@@ -886,6 +886,528 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4900168",
+   "name": "Winter Sports School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wintersportsschool.org/",
+    "https://www.wintersportsschool.org/academics/",
+    "https://www.wintersportsschool.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900169",
+   "name": "Mountain View Montessori",
+   "status": "found",
+   "pages": [
+    "https://www.mvmutah.org/",
+    "https://www.mvmutah.org/",
+    "https://www.mvmutah.org/administration",
+    "https://www.mvmutah.org/curiosity-driven-curriculum",
+    "https://www.mvmutah.org/special-education"
+   ],
+   "people": [
+    {
+     "name": "Kevin Garrett",
+     "title": "SPED Director",
+     "where": "district",
+     "source": "https://www.mvmutah.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900170",
+   "name": "Scholar Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.scholarcharter.org/",
+    "https://www.scholarcharter.org/curriculum",
+    "https://www.scholarcharter.org/our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900171",
+   "name": "Utah Career Path High School",
+   "status": "found",
+   "pages": [
+    "https://www.careerpathhigh.org/",
+    "https://www.careerpathhigh.org/special-education",
+    "https://www.careerpathhigh.org/contact-us",
+    "https://www.careerpathhigh.org/cph-our-team"
+   ],
+   "people": [
+    {
+     "name": "Josh Epperson",
+     "title": "Interim Director",
+     "where": "district",
+     "source": "https://www.careerpathhigh.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900175",
+   "name": "Mountain West Montessori Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://mwmacademy.org/",
+    "https://mwmacademy.org/special_education",
+    "https://mwmacademy.org/contact_us",
+    "https://mwmacademy.org/our_team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900178",
+   "name": "Roots Charter High School",
+   "status": "found",
+   "pages": [
+    "https://www.rootshigh.org/",
+    "https://www.rootshigh.org/student-services",
+    "https://www.rootshigh.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Mark Gardner",
+     "title": "SPECIAL EDUCATION DIRECTOR",
+     "where": "district",
+     "source": "https://www.rootshigh.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Emma Thomas",
+     "title": "SPED COORDINATOR",
+     "where": "district",
+     "source": "https://www.rootshigh.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Wendy Ballard",
+     "title": "ASSESSMENT DIRECTOR",
+     "where": "district",
+     "source": "https://www.rootshigh.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900186",
+   "name": "American Academy of Innovation",
+   "status": "found",
+   "pages": [
+    "https://aaiutah.org/",
+    "https://aaiutah.org/about/administration-staff/"
+   ],
+   "people": [
+    {
+     "name": "Lorelee Ingles",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://aaiutah.org/about/administration-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Crista Little",
+     "title": "Assessment Coordinator",
+     "where": "district",
+     "source": "https://aaiutah.org/about/administration-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900187",
+   "name": "Franklin Discovery Academy",
+   "status": "found",
+   "pages": [
+    "https://www.franklindiscovery.org/",
+    "https://www.franklindiscovery.org/administration",
+    "https://www.franklindiscovery.org/student-services",
+    "https://www.franklindiscovery.org/"
+   ],
+   "people": [
+    {
+     "name": "SARAH NIELSEN",
+     "title": "Director of Teaching",
+     "where": "district",
+     "source": "https://www.franklindiscovery.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "EMILY JORGENSEN",
+     "title": "Director of K/1",
+     "where": "district",
+     "source": "https://www.franklindiscovery.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "DELANEE GILBERT",
+     "title": "Special Education Co-Director",
+     "where": "district",
+     "source": "https://www.franklindiscovery.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "ANDY PYPER",
+     "title": "Special Education Co-Director",
+     "where": "district",
+     "source": "https://www.franklindiscovery.org/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900188",
+   "name": "St. George Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://stgacademy.org/",
+    "https://stgacademy.org/student-services/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900192",
+   "name": "Treeside Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://treesidecharterschool.org/",
+    "https://treesidecharterschool.org/core-curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900193",
+   "name": "The Center for Creativity Innovation and Discovery",
+   "status": "found",
+   "pages": [
+    "https://www.ccidschool.org/",
+    "https://www.ccidschool.org/administration-office",
+    "https://www.ccidschool.org/curriculum",
+    "https://www.ccidschool.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Megan McGrath",
+     "title": "Director of Curriculum, Assessment & Instruction",
+     "where": "district",
+     "source": "https://www.ccidschool.org/administration-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900195",
+   "name": "Bonneville Academy",
+   "status": "found",
+   "pages": [
+    "https://www.bonnevilleacademy.org/",
+    "https://www.bonnevilleacademy.org/Stem-Curriculum",
+    "https://www.bonnevilleacademy.org/administration",
+    "https://www.bonnevilleacademy.org/special-education",
+    "https://www.bonnevilleacademy.org/stem-curriculum"
+   ],
+   "people": [
+    {
+     "name": "Michael Spendlove",
+     "title": "SPED/Academic Director",
+     "where": "district",
+     "source": "https://www.bonnevilleacademy.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900196",
+   "name": "Leadership Academy of Utah",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lautah.org/",
+    "https://www.lautah.org/",
+    "https://www.lautah.org/curriculum",
+    "https://www.lautah.org/curriculum?hsLang=en",
+    "https://www.lautah.org/summit-leadership-adventure"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900203",
+   "name": "Mountain Sunrise Academy",
+   "status": "found",
+   "pages": [
+    "https://www.mountainsunriseacademy.org/",
+    "https://www.mountainsunriseacademy.org/a-typical-day-at-school",
+    "https://www.mountainsunriseacademy.org/administration",
+    "https://www.mountainsunriseacademy.org/leadership-leadership",
+    "https://www.mountainsunriseacademy.org/special-education-student-success"
+   ],
+   "people": [
+    {
+     "name": "Laura Sage",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.mountainsunriseacademy.org/special-education-student-success",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4901201",
+   "name": "Elevated Charter School",
+   "status": "found",
+   "pages": [
+    "https://www.elevatedcharterschool.org/",
+    "https://www.elevatedcharterschool.org/a-virtual-classroom-in-your-home-or-on-the-go",
+    "https://www.elevatedcharterschool.org/administration",
+    "https://www.elevatedcharterschool.org/innovative-courses-curriculum",
+    "https://www.elevatedcharterschool.org/"
+   ],
+   "people": [
+    {
+     "name": "Kendra Dominguez, EdD",
+     "title": "Head of Assessment & Intervention",
+     "where": "district",
+     "source": "https://www.elevatedcharterschool.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tara Pearce",
+     "title": "SPED Coordinator & Teacher",
+     "where": "district",
+     "source": "https://www.elevatedcharterschool.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Celeste Foreman",
+     "title": "SPED Coordinator & Teacher",
+     "where": "district",
+     "source": "https://www.elevatedcharterschool.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Brenda Link, ME.d",
+     "title": "Education Coordinator, North Region (Logan)",
+     "where": "district",
+     "source": "https://www.elevatedcharterschool.org/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Cheyenne Gregory, ME.d",
+     "title": "Education Coordinator, North-Central Region (Sandy)",
+     "where": "district",
+     "source": "https://www.elevatedcharterschool.org/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Cheyenne Tucker",
+     "title": "Education Coordinator, North-East Region (Vernal)",
+     "where": "district",
+     "source": "https://www.elevatedcharterschool.org/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Elizabeth Van Dyke",
+     "title": "Education Coordinator, North Region (Ogden)",
+     "where": "district",
+     "source": "https://www.elevatedcharterschool.org/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Holly Clegg",
+     "title": "Education Coordinator, Central Region (Eagle Mountain)",
+     "where": "district",
+     "source": "https://www.elevatedcharterschool.org/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Lindsay Young",
+     "title": "Education Coordinator, Central Region (Eagle Mountain)",
+     "where": "district",
+     "source": "https://www.elevatedcharterschool.org/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Stacie Wilder",
+     "title": "Education Coordinator, North-Central Region (Sandy)",
+     "where": "district",
+     "source": "https://www.elevatedcharterschool.org/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Sydney Prisbrey",
+     "title": "Education Coordinator, South Region (St George)",
+     "where": "district",
+     "source": "https://www.elevatedcharterschool.org/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4901203",
+   "name": "Virtual Horizons Charter School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.virtualhorizonsutha.org/\nCall log:\nnavigating to \"http://www.virtual"
+  },
+  {
+   "id": "4901204",
+   "name": "ThrivePoint Academy",
+   "status": "found",
+   "pages": [
+    "https://thrivepointutah.com/",
+    "https://thrivepointutah.com/about-us/our-curriculum",
+    "https://thrivepointutah.com/about-us/locations/detail",
+    "https://thrivepointutah.com/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Taylor Smith",
+     "title": "Learning Center Coordinator (LCC)",
+     "where": "ThrivePoint Academy \u2013 West Jordan Campus",
+     "source": "https://thrivepointutah.com/about-us/locations/detail",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4901208",
+   "name": "Custom Class Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://customclass.org/",
+    "https://customclass.org/about/",
+    "https://customclass.org/board-leadership/",
+    "https://customclass.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4901209",
+   "name": "Azure Fields Charter High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.azurefields.org/",
+    "https://www.azurefields.org/apps/pages/index.jsp?uREC_ID=4454810&type=d&pREC_ID=2713079",
+    "https://www.azurefields.org/apps/contact",
+    "https://www.azurefields.org/apps/pages/index.jsp?uREC_ID=4459991&type=d",
+    "https://www.azurefields.org/apps/pages/index.jsp?uREC_ID=4459994&type=d&pREC_ID=2713082"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4901205",
+   "name": "Aspen Peaks District",
+   "status": "found",
+   "pages": [
+    "https://www.alpineschools.org/o/aspen-peaks-district/",
+    "https://www.alpineschools.org/o/aspen-peaks-district/page/administration"
+   ],
+   "people": [
+    {
+     "name": "Adam Dajany",
+     "title": "Director of Educational Support",
+     "where": "district",
+     "source": "https://www.alpineschools.org/o/aspen-peaks-district/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Matt Dias",
+     "title": "Director of Teaching, Learning, and Innovation K-12",
+     "where": "district",
+     "source": "https://www.alpineschools.org/o/aspen-peaks-district/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kirk Johnson",
+     "title": "Director of Assessment, Accountability & Federal Programs",
+     "where": "district",
+     "source": "https://www.alpineschools.org/o/aspen-peaks-district/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Matt Killpack",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.alpineschools.org/o/aspen-peaks-district/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dave Lund",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.alpineschools.org/o/aspen-peaks-district/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan Nield",
+     "title": "Director of CTE",
+     "where": "district",
+     "source": "https://www.alpineschools.org/o/aspen-peaks-district/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Tim Pead",
+     "title": "Special Education Director, PK-6",
+     "where": "district",
+     "source": "https://www.alpineschools.org/o/aspen-peaks-district/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Sam Rencher",
+     "title": "Executive Director of Elementary Schools & Curriculum",
+     "where": "district",
+     "source": "https://www.alpineschools.org/o/aspen-peaks-district/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Shari Taylor",
+     "title": "Director of Accelerated Learning & Next-Level Readiness",
+     "where": "district",
+     "source": "https://www.alpineschools.org/o/aspen-peaks-district/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

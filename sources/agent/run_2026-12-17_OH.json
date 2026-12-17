@@ -774,6 +774,334 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3904632",
+   "name": "Clermont Northeastern Local",
+   "status": "found",
+   "pages": [
+    "https://www.cneschools.org/",
+    "https://www.cneschools.org/article/3090802",
+    "https://www.cneschools.org/o/clermont-northeastern-schools/staff"
+   ],
+   "people": [
+    {
+     "name": "BERNADETTE WAYNE",
+     "title": "MTSS & Career Connected Coordinator",
+     "where": "CNE High School",
+     "source": "https://www.cneschools.org/o/clermont-northeastern-schools/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904633",
+   "name": "Felicity-Franklin Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.felicityschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904634",
+   "name": "Goshen Local",
+   "status": "found",
+   "pages": [
+    "https://www.goshenlocalschools.org/",
+    "https://www.goshenlocalschools.org/page/curriculum-instruction",
+    "https://www.goshenlocalschools.org/page/special-education",
+    "https://www.goshenlocalschools.org/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Theresa Scherzinger",
+     "title": "Assistant Superintendent/Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.goshenlocalschools.org/page/curriculum-instruction",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Stephanie Walker",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.goshenlocalschools.org/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904640",
+   "name": "East Clinton Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.east-clinton.k12.oh.us/\nCall log:\nnavigating to \"http://www.east-cli"
+  },
+  {
+   "id": "3904651",
+   "name": "Colonel Crawford Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cck12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904663",
+   "name": "Arcanum-Butler Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.arcanum-butler.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.arcanum-butler.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "3904675",
+   "name": "Buckeye Valley Local Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mybvls.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mybvls.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3904681",
+   "name": "Perkins Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.perkinsschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.perkinsschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3904684",
+   "name": "Amanda-Clearcreek Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.amanda.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.amanda.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3904686",
+   "name": "Bloom-Carroll Local",
+   "status": "found",
+   "pages": [
+    "https://www.bloom-carroll.k12.oh.us/",
+    "https://www.bloom-carroll.k12.oh.us/Departments.aspx",
+    "https://www.bloom-carroll.k12.oh.us/specialeducation.aspx",
+    "https://www.bloom-carroll.k12.oh.us/StaffDirectory_district.aspx"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Harrison",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.bloom-carroll.k12.oh.us/specialeducation.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Barry Ward",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.bloom-carroll.k12.oh.us/specialeducation.aspx",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904687",
+   "name": "Fairfield Union Local",
+   "status": "found",
+   "pages": [
+    "https://www.fairfieldunion.org/",
+    "https://www.fairfieldunion.org/DistrictSearch.aspx"
+   ],
+   "people": [
+    {
+     "name": "DESTADIO, MATTHEW",
+     "title": "Director of Educational Services",
+     "where": "district",
+     "source": "https://www.fairfieldunion.org/DistrictSearch.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "NOTT, ROGER",
+     "title": "Director of Elementary Education",
+     "where": "district",
+     "source": "https://www.fairfieldunion.org/DistrictSearch.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "SCHILLING, EYDIE",
+     "title": "Curriculum/Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.fairfieldunion.org/DistrictSearch.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "TURNBULL, JOHN",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.fairfieldunion.org/DistrictSearch.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904716",
+   "name": "Berkshire Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.berkshireschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.berkshireschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904717",
+   "name": "Cardinal Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cardinalschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904722",
+   "name": "West Geauga Local",
+   "status": "found",
+   "pages": [
+    "https://www.westg.org/",
+    "https://www.westg.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Meagan Bellan",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.westg.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904727",
+   "name": "Bellbrook-Sugarcreek Local",
+   "status": "found",
+   "pages": [
+    "https://www.sugarcreek.k12.oh.us/",
+    "https://sugarcreek.k12.oh.us/415980_2",
+    "https://www.sugarcreek.k12.oh.us/central-office-administration",
+    "https://www.sugarcreek.k12.oh.us/curriculum",
+    "https://www.sugarcreek.k12.oh.us/curriculumgifted"
+   ],
+   "people": [
+    {
+     "name": "Betsy Gann",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.sugarcreek.k12.oh.us/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904744",
+   "name": "Liberty-Benton Local",
+   "status": "found",
+   "pages": [
+    "https://www.liberty-benton.org/",
+    "https://www.liberty-benton.org/ES-Curriculum.aspx",
+    "https://www.liberty-benton.org/ES-StaffDirectory.aspx",
+    "https://www.liberty-benton.org/HS-StaffDirectory.aspx",
+    "https://www.liberty-benton.org/MS-StaffDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Irwin, Nate",
+     "title": "Math/Athletic Director",
+     "where": "Liberty-Benton High School",
+     "source": "https://www.liberty-benton.org/HS-StaffDirectory.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Allen, Susan",
+     "title": "Career Network Coordinator",
+     "where": "Liberty-Benton High School",
+     "source": "https://www.liberty-benton.org/HS-StaffDirectory.aspx",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "King, Heather",
+     "title": "NEST Co-director",
+     "where": "Liberty-Benton Elementary School",
+     "source": "https://www.liberty-benton.org/ES-StaffDirectory.aspx",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904751",
+   "name": "Riverdale Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.riverdalefalcons.org/",
+    "https://www.riverdalefalcons.org/o/riverdale-local-schools/page/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904779",
+   "name": "Edison Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.edisonlocal.k12.oh.us/\", waiting until \"domcont"
+  },
+  {
+   "id": "3904793",
+   "name": "Fairland Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fairland.k12.oh.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904795",
+   "name": "South Point Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.southpoint.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.southpoint.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
   }
  ]
 }

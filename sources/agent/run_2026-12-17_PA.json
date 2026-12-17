@@ -716,6 +716,394 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4206860",
+   "name": "Corry Area SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.corrysd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4207200",
+   "name": "Dallas SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dsdhs.com/"
+   ],
+   "people": [],
+   "note": "title: 'District'; text: 'Skip to main content Skip to navigation District DALLAS SCHOOL DISTRICT Report abuse'"
+  },
+  {
+   "id": "4207290",
+   "name": "Daniel Boone Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.dboone.org/",
+    "https://www.dboone.org/documents/departments/administrative-services/grant-information/454988",
+    "https://www.dboone.org/documents/departments/business-and-finance/district-budgets/454698",
+    "https://www.dboone.org/page/curriculum-instruction",
+    "https://www.dboone.org/page/curriculum-maps"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Rochelle Towne",
+     "title": "Instructional Supervisor, K-12",
+     "where": "district",
+     "source": "https://www.dboone.org/page/curriculum-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4207320",
+   "name": "Danville Area SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.danvillesd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.danvillesd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "4207540",
+   "name": "Deer Lakes SD",
+   "status": "found",
+   "pages": [
+    "https://www.deerlakes.net/",
+    "https://www.deerlakes.net/24613_1",
+    "https://www.deerlakes.net/60792_3",
+    "https://www.deerlakes.net/82273_2",
+    "https://www.deerlakes.net/82283_2"
+   ],
+   "people": [
+    {
+     "name": "Lindsay McGaughey",
+     "title": "Director, Student Support Svcs.",
+     "where": "district",
+     "source": "https://www.deerlakes.net/82283_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4207650",
+   "name": "Donegal SD",
+   "status": "found",
+   "pages": [
+    "https://www.donegalsd.org/",
+    "https://www.donegalsd.org/administration",
+    "https://www.donegalsd.org/departments",
+    "https://www.donegalsd.org/office-of-curriculum-and-instructio",
+    "https://www.donegalsd.org/pupil-services"
+   ],
+   "people": [
+    {
+     "name": "Matthew Glennon",
+     "title": "Director of Athletics/Extra-Curricular Activities",
+     "where": "district",
+     "source": "https://www.donegalsd.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Todd Travitz",
+     "title": "Director of Special Education and Pupil Services",
+     "where": "district",
+     "source": "https://www.donegalsd.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "William Rosengrant",
+     "title": "Coordinator",
+     "where": "Donegal High School",
+     "source": "https://www.donegalsd.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Julie Whitney",
+     "title": "Coordinator",
+     "where": "Donegal Junior High School",
+     "source": "https://www.donegalsd.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Cara Haines",
+     "title": "Coordinator",
+     "where": "Donegal Intermediate School",
+     "source": "https://www.donegalsd.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sarita Tevethia",
+     "title": "Coordinator",
+     "where": "Donegal Primary School",
+     "source": "https://www.donegalsd.org/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Lyndsay Kieffer",
+     "title": "Coordinator",
+     "where": "Donegal Primary School",
+     "source": "https://www.donegalsd.org/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4208280",
+   "name": "Forest Area SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.forestareaschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4208490",
+   "name": "East Lycoming SD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.eastlycoming.net/\", waiting until \"domcontentlo"
+  },
+  {
+   "id": "4208580",
+   "name": "East Pennsboro Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.epasd.org/",
+    "https://www.epasd.org/apps/pages/index.jsp?uREC_ID=2165731&type=d&pREC_ID=2174947",
+    "https://www.epasd.org/apps/pages/index.jsp?uREC_ID=2167412&type=d",
+    "https://www.epasd.org/apps/pages/index.jsp?uREC_ID=2167522&type=d&pREC_ID=2176054",
+    "https://www.epasd.org/apps/pages/index.jsp?uREC_ID=2168821&type=d"
+   ],
+   "people": [
+    {
+     "name": "Brian Moore",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://www.epasd.org/apps/pages/index.jsp?uREC_ID=2167522&type=d&pREC_ID=2176054",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Jones",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.epasd.org/apps/pages/index.jsp?uREC_ID=2168821&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Clare Harris",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.epasd.org/apps/pages/index.jsp?uREC_ID=2168821&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4209240",
+   "name": "Ellwood City Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.ecasdk12.org/",
+    "https://www.ecasdk12.org/departments-services",
+    "https://www.ecasdk12.org/district-administration",
+    "https://www.ecasdk12.org/special-education",
+    "https://www.ecasdk12.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Curt Agostinelli",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.ecasdk12.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jaimie Rennie, Psy. D",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.ecasdk12.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4209780",
+   "name": "Fleetwood Area SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fleetwoodasd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fleetwoodasd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "4210200",
+   "name": "Franklin Area SD",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/students.fasd.k12.pa.us/franklin-area-school-district/home",
+    "https://sites.google.com/students.fasd.k12.pa.us/franklin-area-school-district/contact-us",
+    "https://sites.google.com/students.fasd.k12.pa.us/franklin-area-school-district/departments",
+    "https://sites.google.com/students.fasd.k12.pa.us/franklin-area-school-district/departments/buildings-grounds",
+    "https://sites.google.com/students.fasd.k12.pa.us/franklin-area-school-district/departments/cafeteria"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4210230",
+   "name": "Franklin Regional SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.franklinregional.k12.pa.us/",
+    "https://www.franklinregional.k12.pa.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4210440",
+   "name": "Freeport Area SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.freeport.k12.pa.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.freeport.k12.pa.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "4210650",
+   "name": "General McLane SD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.generalmclane.org/\nCall log:\nnavigating to \"http://www.genera"
+  },
+  {
+   "id": "4210950",
+   "name": "Greater Johnstown SD",
+   "status": "found",
+   "pages": [
+    "https://www.gjsd.net/",
+    "https://www.gjsd.net/apps/departments/index.jsp?show=ATH",
+    "https://www.gjsd.net/apps/departments/index.jsp?show=ESD",
+    "https://www.gjsd.net/apps/departments/index.jsp?show=TDE",
+    "https://www.gjsd.net/apps/pages/index.jsp?uREC_ID=309257&type=d"
+   ],
+   "people": [
+    {
+     "name": "Amie Lumadue",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.gjsd.net/apps/pages/index.jsp?uREC_ID=309257&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Janelle McCoy",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.gjsd.net/apps/pages/index.jsp?uREC_ID=309257&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Maderia",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.gjsd.net/apps/pages/index.jsp?uREC_ID=309257&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4211010",
+   "name": "Greencastle-Antrim SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gcasd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4211340",
+   "name": "Hamburg Area SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hasdhawks.org/",
+    "https://www.hasdhawks.org/documents/departments/business-office/annual-budget/804201",
+    "https://www.hasdhawks.org/documents/departments/business-office/annual-financial-report/16087871",
+    "https://www.hasdhawks.org/documents/departments/business-office/independent-audit-report/804205",
+    "https://www.hasdhawks.org/documents/departments/health-services/chip/19096737"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4211820",
+   "name": "Hermitage SD",
+   "status": "found",
+   "pages": [
+    "https://www.hermitagesd.net/",
+    "https://www.hermitagesd.net/special-services",
+    "https://www.hermitagesd.net/434470_2",
+    "https://www.hermitagesd.net/aes-staff-directory",
+    "https://www.hermitagesd.net/cao-staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Dr. Andrew Kemper",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.hermitagesd.net/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Nanci Hosick",
+     "title": "Director of Curriculum/Instruction",
+     "where": "district",
+     "source": "https://www.hermitagesd.net/cao-staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrew Kemper",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.hermitagesd.net/cao-staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4211880",
+   "name": "Highlands SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.goldenrams.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.goldenrams.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
   }
  ]
 }

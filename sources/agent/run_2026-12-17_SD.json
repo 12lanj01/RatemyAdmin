@@ -491,6 +491,431 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "4646380",
+   "name": "McLaughlin School District 15-2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mclaughlin.k12.sd.us/",
+    "https://www.mclaughlin.k12.sd.us/special_services",
+    "https://www.mclaughlin.k12.sd.us/special_services/mc_laughlin_special_services_staff",
+    "https://www.mclaughlin.k12.sd.us/district/contact_us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4649650",
+   "name": "Mount Vernon School District 17-3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mtvernon.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4650670",
+   "name": "New Underwood School District 51-3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newunderwood.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4650850",
+   "name": "Newell School District 09-2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newell.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4652770",
+   "name": "Oelrichs School District 23-3",
+   "status": "none_listed",
+   "pages": [
+    "https://oelrichs.k12.sd.us/default.aspx",
+    "https://oelrichs.k12.sd.us/Pages/Administration-Policies.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4654270",
+   "name": "Parker School District 60-4",
+   "status": "thin_page",
+   "pages": [
+    "https://www.parker.k12.sd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.parker.k12.sd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "4665180",
+   "name": "Scotland School District 04-3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.scotland.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4666300",
+   "name": "Sioux Valley School District 05-5",
+   "status": "found",
+   "pages": [
+    "https://www.svs.k12.sd.us/",
+    "https://www.svs.k12.sd.us/browse/256481",
+    "https://www.svs.k12.sd.us/page/admindirectory",
+    "https://www.svs.k12.sd.us/page/section-c-general-school-administration",
+    "https://www.svs.k12.sd.us/staff?filter_ids=97041"
+   ],
+   "people": [
+    {
+     "name": "Monica Jorgenson",
+     "title": "Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Monica Jorgenson",
+     "title": "Dual Credit Coordinator",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Hiltunen",
+     "title": "Curriculum Director (K-5)",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tyler Bolstad",
+     "title": "Curriculum Director (6-12)",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Hiltunen",
+     "title": "Foster Care Coordinator",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Laura Schuster",
+     "title": "Migrant Education Coordinator",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Hiltunen",
+     "title": "504 Director (K-5)",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tyler Bolstad",
+     "title": "504 Director (6-12)",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Heather Hiltunen",
+     "title": "Special Education Director (K-5)",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tyler Bolstad",
+     "title": "Special Education Director (6-12)",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tyler Bolstad",
+     "title": "Perkins Coordinator",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Monica Jorgenson",
+     "title": "SD MyLife Coordinator",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Heather Hiltunen",
+     "title": "Title I Coordinator",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Hiltunen",
+     "title": "Title II Coordinator",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Hiltunen",
+     "title": "Title III/ELL Coordinator",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Hiltunen",
+     "title": "WIDA Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.svs.k12.sd.us/page/admindirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4671880",
+   "name": "Timber Lake School District 20-3",
+   "status": "found",
+   "pages": [
+    "https://www.timberlakeschool.org/",
+    "https://www.timberlakeschool.org/",
+    "https://www.timberlakeschool.org/District/Department/48-Counseling"
+   ],
+   "people": [
+    {
+     "name": "Sarah Schweitzer",
+     "title": "Timber Lake School District Special Education Director",
+     "where": "district",
+     "source": "https://www.timberlakeschool.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4674370",
+   "name": "Vermillion School District 13-1",
+   "status": "found",
+   "pages": [
+    "https://www.vermillion.k12.sd.us/",
+    "https://www.vermillion.k12.sd.us/special-education",
+    "https://www.vermillion.k12.sd.us/student-services"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Olafson",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.vermillion.k12.sd.us/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4675600",
+   "name": "Wakpala School District 15-3",
+   "status": "none_listed",
+   "pages": [
+    "https://wakpala.k12.sd.us/",
+    "https://wakpala.k12.sd.us/apps/pages/index.jsp?uREC_ID=1581678&type=d&pREC_ID=1709109",
+    "https://wakpala.k12.sd.us/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4675660",
+   "name": "Wall School District 51-5",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wall.k12.sd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wall.k12.sd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "4676020",
+   "name": "Warner School District 06-5",
+   "status": "none_listed",
+   "pages": [
+    "https://www.warner.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4676680",
+   "name": "Waubay School District 18-3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.waubay.k12.sd.us/",
+    "https://www.waubay.k12.sd.us/documents/administration%2Fschool-board/school-board-agenda%2Fminutes/school-board-archives/383296"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4676740",
+   "name": "Waverly School District 14-5",
+   "status": "none_listed",
+   "pages": [
+    "https://www.waverly.k12.sd.us/",
+    "https://www.waverly.k12.sd.us/article/3012020",
+    "https://www.waverly.k12.sd.us/browse/801153"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4676990",
+   "name": "Webster Area School District 18-5",
+   "status": "none_listed",
+   "pages": [
+    "https://www.webster.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4678510",
+   "name": "White Lake School District 01-3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.whitelake.k12.sd.us/en-US",
+    "https://www.whitelake.k12.sd.us/en-US/pages/f4996911-ce5b-4b75-8fd2-af2436933201"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4679710",
+   "name": "Winner School District 59-2",
+   "status": "found",
+   "pages": [
+    "https://www.winner.k12.sd.us/",
+    "https://www.winner.k12.sd.us/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Diane Kludt",
+     "title": "Title/Curric. Director/Preschool Director",
+     "where": "district",
+     "source": "https://www.winner.k12.sd.us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Taggart",
+     "title": "Attendance Coord",
+     "where": "district",
+     "source": "https://www.winner.k12.sd.us/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Marilyn Herman",
+     "title": "ATTENDANCE COORDINATOR",
+     "where": "district",
+     "source": "https://www.winner.k12.sd.us/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "KIMBERLY DEMERS",
+     "title": "TITLE I/CURRICULUM DIRECTOR",
+     "where": "district",
+     "source": "https://www.winner.k12.sd.us/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "STEPHANIE SCHUYLER",
+     "title": "SPECIAL EDUACTION/SPED DIRECTOR",
+     "where": "district",
+     "source": "https://www.winner.k12.sd.us/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "BRIAN NAASZ",
+     "title": "HS PRINCIPAL/ATHLETIC DIRECTOR",
+     "where": "district",
+     "source": "https://www.winner.k12.sd.us/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4680100",
+   "name": "Wolsey Wessington School District 02-6",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wolsey-wessington.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4680120",
+   "name": "Black Hills Special Services Cooperative",
+   "status": "found",
+   "pages": [
+    "https://bhssc.org/",
+    "https://bhssc.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Kelly Frye",
+     "title": "Developmental Disabilities Director",
+     "where": "district",
+     "source": "https://bhssc.org/contact-us",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Jeanne McKenna",
+     "title": "Education & Workforce Development Director",
+     "where": "district",
+     "source": "https://bhssc.org/contact-us",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Dr. Kyle Laughlin",
+     "title": "Compass Partners in Learning Director",
+     "where": "district",
+     "source": "https://bhssc.org/contact-us",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
   }
  ]
 }
