@@ -305,6 +305,343 @@
    "pages": [],
    "people": [],
    "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.campverdeschools.org/\", waiting until \"domconte"
+  },
+  {
+   "id": "0403040",
+   "name": "Fountain Hills Unified District (4247)",
+   "status": "thin_page",
+   "pages": [
+    "http://www.fountainhillsschools.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: '403 Forbidden Request forbidden by administrative rules.'"
+  },
+  {
+   "id": "0403820",
+   "name": "Holbrook Unified District (4389)",
+   "status": "found",
+   "pages": [
+    "https://www.holbrook.k12.az.us/",
+    "https://www.holbrook.k12.az.us/page/special-education",
+    "https://www.holbrook.k12.az.us/page/special-education-student-resources",
+    "https://www.holbrook.k12.az.us/page/contact-us",
+    "https://www.holbrook.k12.az.us/page/transportation-directory"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jeff Meeks",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.holbrook.k12.az.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0405030",
+   "name": "Miami Unified District (4211)",
+   "status": "found",
+   "pages": [
+    "https://www.miamiusd40.org/",
+    "http://www.miamiusd40.org/apps/pages/index.jsp?uREC_ID=1711343&type=d",
+    "https://www.miamiusd40.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Gina Lee",
+     "title": "Exceptional Student Services Director",
+     "where": "district",
+     "source": "https://www.miamiusd40.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0406580",
+   "name": "Blue Ridge Unified School District No. 32 (4397)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.brusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.brusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0406870",
+   "name": "Red Mesa Unified District (4159)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0408410",
+   "name": "Thatcher Unified District (4219)",
+   "status": "found",
+   "pages": [
+    "https://www.thatcherud.org/",
+    "https://www.thatcherud.org/",
+    "https://www.thatcherud.org/counselingdepartment",
+    "https://www.thatcherud.org/special-services",
+    "https://www.thatcherud.org/contact-district-office"
+   ],
+   "people": [
+    {
+     "name": "Ashlee Griffin",
+     "title": "District Director of Special Services",
+     "where": "district",
+     "source": "https://www.thatcherud.org/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Angie Adams",
+     "title": "District Director of Educational Services",
+     "where": "district",
+     "source": "https://www.thatcherud.org/contact-district-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashlee Griffin",
+     "title": "District Director of Special Services",
+     "where": "district",
+     "source": "https://www.thatcherud.org/contact-district-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0408490",
+   "name": "Tolleson Elementary District (4264)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tollesonschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tollesonschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "0409160",
+   "name": "Whiteriver Unified District (4394)",
+   "status": "found",
+   "pages": [
+    "https://www.wusd.us/",
+    "https://www.wusd.us/",
+    "https://www.wusd.us/page/dis.curriculum",
+    "https://www.wusd.us/page/spec.ed",
+    "https://www.wusd.us/page/dis.contactus"
+   ],
+   "people": [
+    {
+     "name": "Virginia Feliz Jimenez Warwick",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.wusd.us/page/dis.curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0409190",
+   "name": "Wickenburg Unified District (4236)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wickenburgschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wickenburgschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "0400003",
+   "name": "Chino Valley Unified District (4474)",
+   "status": "found",
+   "pages": [
+    "https://www.chinovalleyschools.com/",
+    "https://www.chinovalleyschools.com/apps/pages/index.jsp?uREC_ID=4426563&type=d&pREC_ID=2662933",
+    "https://www.chinovalleyschools.com/apps/pages/index.jsp?uREC_ID=4426563&type=d&pREC_ID=2662934",
+    "https://www.chinovalleyschools.com/apps/pages/index.jsp?uREC_ID=4426628&type=d",
+    "https://www.chinovalleyschools.com/apps/pages/index.jsp?uREC_ID=4429834&type=d"
+   ],
+   "people": [
+    {
+     "name": "Dr. Nicole Burdett",
+     "title": "ESS Director",
+     "where": "district",
+     "source": "https://www.chinovalleyschools.com/apps/pages/index.jsp?uREC_ID=4426628&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Christine Felton",
+     "title": "ESS Assistant Director",
+     "where": "district",
+     "source": "https://www.chinovalleyschools.com/apps/pages/index.jsp?uREC_ID=4426628&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400023",
+   "name": "Pinon Unified District (4390)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pusdatsa.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400026",
+   "name": "Heber-Overgaard Unified District (4392)",
+   "status": "found",
+   "pages": [
+    "https://www.heberovergaardschools.org/",
+    "https://www.heberovergaardschools.org/administration-staff",
+    "https://www.heberovergaardschools.org/departments",
+    "https://www.heberovergaardschools.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Theresa Kelton",
+     "title": "Vocational Director",
+     "where": "district",
+     "source": "https://www.heberovergaardschools.org/administration-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400065",
+   "name": "Benjamin Franklin Charter School - Queen Creek (4355)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bfcsaz.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bfcsaz.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0400074",
+   "name": "Kingman Academy Of Learning (4383)",
+   "status": "found",
+   "pages": [
+    "https://www.kaolaz.org/",
+    "https://www.kaolaz.org/apps/news/article/2201027?categoryId=18795",
+    "https://www.kaolaz.org/apps/pages/index.jsp?uREC_ID=2677413&type=d",
+    "https://www.kaolaz.org/apps/pages/index.jsp?uREC_ID=2677423&type=d",
+    "https://www.kaolaz.org/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Cecilia Langford",
+     "title": "Director of Exceptional Student Services",
+     "where": "district",
+     "source": "https://www.kaolaz.org/apps/pages/index.jsp?uREC_ID=2677423&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400190",
+   "name": "Liberty Traditional Charter School (10968)",
+   "status": "none_listed",
+   "pages": [
+    "https://lpaarizona.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400219",
+   "name": "Career Success Schools (79047)",
+   "status": "thin_page",
+   "pages": [
+    "http://www.csschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "0400273",
+   "name": "GAR LLC dba Student Choice High School (78997)",
+   "status": "found",
+   "pages": [
+    "https://www.studentchoicehighschool.com/",
+    "https://www.studentchoicehighschool.com/contact-us",
+    "https://www.studentchoicehighschool.com/curriculum-assessment",
+    "https://www.studentchoicehighschool.com/district-leadership-team"
+   ],
+   "people": [
+    {
+     "name": "Carolyn Erdelji",
+     "title": "Administrator for Academic Services",
+     "where": "district",
+     "source": "https://www.studentchoicehighschool.com/district-leadership-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sandra Flood",
+     "title": "Administrator for Student Services",
+     "where": "district",
+     "source": "https://www.studentchoicehighschool.com/district-leadership-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Norma Sanchez",
+     "title": "Data and Assessment Analyst Coordinator",
+     "where": "district",
+     "source": "https://www.studentchoicehighschool.com/district-leadership-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400395",
+   "name": "LEAD Charter Schools (79967)",
+   "status": "none_listed",
+   "pages": [
+    "https://leadingedgeacademy.com/",
+    "https://leadingedgeacademy.com/online-instruction-it-support/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400800",
+   "name": "The Odyssey Preparatory Academy Inc. (90287)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.odyprep.com/",
+    "https://www.odyprep.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0401180",
+   "name": "Bisbee Unified District (4169)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.busd.k12.az.us/",
+    "http://busd.k12.az.us/food-service-department",
+    "https://www.busd.k12.az.us/business-department",
+    "https://www.busd.k12.az.us/departments",
+    "https://www.busd.k12.az.us/facilities-and-transportation-depar"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

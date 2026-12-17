@@ -371,6 +371,392 @@
    ],
    "people": [],
    "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0504930",
+   "name": "DARDANELLE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dardanellepublicschools.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0505760",
+   "name": "ELKINS SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.elkinsdistrict.org/",
+    "https://www.elkinsdistrict.org/page/administration",
+    "https://www.elkinsdistrict.org/page/special-services",
+    "https://www.elkinsdistrict.org/page/technology-department"
+   ],
+   "people": [
+    {
+     "name": "Paula Wheeler",
+     "title": "District Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.elkinsdistrict.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "David Stepp",
+     "title": "Federal Programs Coordinator",
+     "where": "district",
+     "source": "https://www.elkinsdistrict.org/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Leann Rogers",
+     "title": "District Director of Special Education",
+     "where": "district",
+     "source": "https://www.elkinsdistrict.org/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: TimeoutError; "
+  },
+  {
+   "id": "0506540",
+   "name": "GENTRY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.gentrypioneers.com/",
+    "https://www.gentrypioneers.com/events?id=58082592",
+    "https://www.gentrypioneers.com/page/administration",
+    "https://www.gentrypioneers.com/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Tahmara Coones",
+     "title": "Director of Special Education/ LEA",
+     "where": "district",
+     "source": "https://www.gentrypioneers.com/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Brent Hester",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.gentrypioneers.com/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Addison Payne",
+     "title": "ESOL Coordinator",
+     "where": "district",
+     "source": "https://www.gentrypioneers.com/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Anthony Herbaugh",
+     "title": "Gifted & Talented Coordinator",
+     "where": "district",
+     "source": "https://www.gentrypioneers.com/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Brae Harper",
+     "title": "Federal Programs Director",
+     "where": "district",
+     "source": "https://www.gentrypioneers.com/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sydney Pitts",
+     "title": "eSchool Coordinator/Federal Programs Secretary / Payroll",
+     "where": "district",
+     "source": "https://www.gentrypioneers.com/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0506840",
+   "name": "GRAVETTE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gravetteschools.net/",
+    "https://www.gravetteschools.net/article/3663836"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0507320",
+   "name": "HARMONY GROVE SCHOOL DISTRICT (Saline)",
+   "status": "found",
+   "pages": [
+    "https://www.harmonygrovesd.org/",
+    "https://www.harmonygrovesd.org/102532_2",
+    "https://www.harmonygrovesd.org/102536_2",
+    "https://www.harmonygrovesd.org/31191?articleID=60655"
+   ],
+   "people": [
+    {
+     "name": "Amanda Huey",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.harmonygrovesd.org/102536_2",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0508400",
+   "name": "RIVERVIEW SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.riverviewsd.org/",
+    "https://www.riverviewsd.org/article/1862455"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0508640",
+   "name": "LAKESIDE SCHOOL DISTRICT (Chicot)",
+   "status": "found",
+   "pages": [
+    "https://www.lsschool.org/",
+    "https://www.lsschool.org/home/administration",
+    "https://www.lsschool.org/home/state-required-information/district-policies/2024-2025/2024-2025-section-2-administration",
+    "https://www.lsschool.org/home/state-required-information/district-policies/2024-2025/2024-2025-section-5-curriculum"
+   ],
+   "people": [
+    {
+     "name": "LaNiece Edwards",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.lsschool.org/home/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Audrey Brown",
+     "title": "Federal Programs Coordinator",
+     "where": "district",
+     "source": "https://www.lsschool.org/home/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0509060",
+   "name": "LONOKE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://lonokeschools.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; title: 'Just a moment...'; text: 'lonokeschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0509240",
+   "name": "MALVERN SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.malvernleopards.org/",
+    "https://www.malvernleopards.org/o/msd/page/human-resources-department"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0509840",
+   "name": "MONTICELLO SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.billies.org/",
+    "https://www.billies.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Heather M. Cox, Ed.S.",
+     "title": "LEA/Special Education Director",
+     "where": "district",
+     "source": "https://www.billies.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0510380",
+   "name": "NASHVILLE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nashvillesd.com/",
+    "https://www.nashvillesd.com/page/food-services",
+    "https://www.nashvillesd.com/page/special-education",
+    "https://www.nashvillesd.com/page/special-services"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0510950",
+   "name": "OSCEOLA SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.osd1.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0511010",
+   "name": "OZARK SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ozarkhillbillies.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0511610",
+   "name": "POCAHONTAS SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.pocahontaspsd.com/"
+   ],
+   "people": [
+    {
+     "name": "Anthony Brewington",
+     "title": "Athletic Administrator",
+     "where": "district",
+     "source": "https://www.pocahontaspsd.com/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0511700",
+   "name": "POTTSVILLE SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_EMPTY_RESPONSE at http://pottsvilleschools.org/\nCall log:\nnavigating to \"http://pottsvilleschools.or"
+  },
+  {
+   "id": "0511760",
+   "name": "PRAIRIE GROVE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pgtigers.org/",
+    "https://www.pgtigers.org/article/2690876"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0512540",
+   "name": "SOUTHSIDE SCHOOL DISTRICT (Independence)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southsideschools.org/",
+    "https://www.southsideschools.org/page/administration",
+    "https://www.southsideschools.org/page/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0512960",
+   "name": "STUTTGART SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.stuttgartschools.org/",
+    "https://www.stuttgartschools.org/o/district/staff",
+    "https://www.stuttgartschools.org/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "LEONDRA WILLIAMS",
+     "title": "Asst. Supt. /Federal Programs/Curriculum Director",
+     "where": "district",
+     "source": "https://www.stuttgartschools.org/o/district/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "ANN JOHNSON",
+     "title": "Director of Special Education/504",
+     "where": "district",
+     "source": "https://www.stuttgartschools.org/o/district/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "JESSICA MILLERD",
+     "title": "Director of Food Service/eSchool Coordinator",
+     "where": "district",
+     "source": "https://www.stuttgartschools.org/o/district/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "JOSH PRICE",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.stuttgartschools.org/o/district/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0514430",
+   "name": "WYNNE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wynneschools.org/",
+    "https://www.wynneschools.org/page/administration",
+    "https://www.wynneschools.org/page/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500001",
+   "name": "DEWITT SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.dewittdragons.net/",
+    "https://www.dewittdragons.net/page/special-educationa"
+   ],
+   "people": [
+    {
+     "name": "Paige Gunnell",
+     "title": "LEA Special Education Supervisor",
+     "where": "DeWitt Middle School",
+     "source": "https://www.dewittdragons.net/page/special-educationa",
+     "confidence": "high"
+    },
+    {
+     "name": "Michele Sadler",
+     "title": "Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.dewittdragons.net/page/special-educationa",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
   }
  ]
 }

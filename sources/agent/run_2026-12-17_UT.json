@@ -448,6 +448,444 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "4900132",
+   "name": "Quest Academy",
+   "status": "found",
+   "pages": [
+    "https://www.questac.org/",
+    "https://www.questac.org/administration-support",
+    "https://www.questac.org/main/administration-support",
+    "https://www.questac.org/main/special-education",
+    "https://www.questac.org/main/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Susan Goldsberry",
+     "title": "Title I & Curriculum Director",
+     "where": "district",
+     "source": "https://www.questac.org/administration-support",
+     "confidence": "high"
+    },
+    {
+     "name": "Tammy Mindrum",
+     "title": "Network/Database Manager Assessment Director",
+     "where": "district",
+     "source": "https://www.questac.org/administration-support",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Leigh Hobson",
+     "title": "SPED Director",
+     "where": "district",
+     "source": "https://www.questac.org/main/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Maxfield",
+     "title": "SPED Coordinator",
+     "where": "district",
+     "source": "https://www.questac.org/main/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900133",
+   "name": "Venture Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.venturelearning.org/",
+    "https://www.venturelearning.org/administration-office-hs",
+    "https://www.venturelearning.org/administration-office-k8",
+    "https://www.venturelearning.org/curriculum-instruction-k8",
+    "https://www.venturelearning.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900136",
+   "name": "Excelsior Academy",
+   "status": "found",
+   "pages": [
+    "https://www.excelsior-academy.org/",
+    "https://www.excelsior-academy.org/administration",
+    "https://www.excelsior-academy.org/contact-us",
+    "https://www.excelsior-academy.org/educational-model"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Eva Wayman",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.excelsior-academy.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Robyn Kartchner",
+     "title": "Assistant Special Education Director",
+     "where": "district",
+     "source": "https://www.excelsior-academy.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Aaron Kartchner",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.excelsior-academy.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900138",
+   "name": "Mountain Heights Academy",
+   "status": "thin_page",
+   "pages": [
+    "http://www.mountainheightsacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "4900139",
+   "name": "Jefferson Academy",
+   "status": "found",
+   "pages": [
+    "https://jeffersonacademy.org/",
+    "https://jeffersonacademy.org/admin-and-support",
+    "https://jeffersonacademy.org/special-education",
+    "https://jeffersonacademy.org/special-education-personnel",
+    "https://jeffersonacademy.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Amelia Hale",
+     "title": "Assistant Director-Language Arts, Instructional Specialist",
+     "where": "district",
+     "source": "https://jeffersonacademy.org/admin-and-support",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Amelia Hale",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://jeffersonacademy.org/special-education-personnel",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900140",
+   "name": "Early Light Academy at Daybreak",
+   "status": "found",
+   "pages": [
+    "https://www.earlylightacademy.org/",
+    "https://www.earlylightacademy.org/curriculum",
+    "https://www.earlylightacademy.org/leadership",
+    "https://www.earlylightacademy.org/special-education",
+    "https://www.earlylightacademy.org/special-education-team"
+   ],
+   "people": [
+    {
+     "name": "Anna Lynn",
+     "title": "Assessment and Literacy Director",
+     "where": "district",
+     "source": "https://www.earlylightacademy.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Anne Trout",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.earlylightacademy.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "David Stone",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.earlylightacademy.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Keith Phinney",
+     "title": "Assessment Assistant/Math Coordinator",
+     "where": "district",
+     "source": "https://www.earlylightacademy.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Halle Tucker",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.earlylightacademy.org/leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900141",
+   "name": "Vista School",
+   "status": "found",
+   "pages": [
+    "https://www.vistautah.com/",
+    "https://www.vistautah.com/administration",
+    "https://www.vistautah.com/curriculu",
+    "https://www.vistautah.com/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Christine Giles",
+     "title": "Deputy Director/Title 1 Director",
+     "where": "district",
+     "source": "https://www.vistautah.com/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Bruce Hatch",
+     "title": "Assessment Director IT Specialist",
+     "where": "district",
+     "source": "https://www.vistautah.com/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Cori Fix",
+     "title": "SPED Director",
+     "where": "district",
+     "source": "https://www.vistautah.com/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Tara Boyer",
+     "title": "Title 1 Coordinator and Literacy Specialist",
+     "where": "district",
+     "source": "https://www.vistautah.com/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900144",
+   "name": "Maria Montessori Academy",
+   "status": "found",
+   "pages": [
+    "https://www.mariamontessoriacademy.org/",
+    "https://www.mariamontessoriacademy.org/administration",
+    "https://www.mariamontessoriacademy.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Ms. Brigette Robb",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.mariamontessoriacademy.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900145",
+   "name": "Weilenmann School of Discovery",
+   "status": "none_listed",
+   "pages": [
+    "https://wsdpc.org/",
+    "https://wsdpc.org/academics/student-services/",
+    "https://wsdpc.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900146",
+   "name": "Bear River Charter School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.brcs-logan.org/\", waiting until \"domcontentload"
+  },
+  {
+   "id": "4900147",
+   "name": "Good Foundations Academy",
+   "status": "found",
+   "pages": [
+    "https://www.gfautah.org/",
+    "https://www.gfautah.org/",
+    "https://www.gfautah.org/administration",
+    "https://www.gfautah.org/curriculum-in-action",
+    "https://www.gfautah.org/special-education-teachers"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Prieto",
+     "title": "Special Education Coordinator & 4-6 Student Services",
+     "where": "district",
+     "source": "https://www.gfautah.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900151",
+   "name": "Utah Connections Academy",
+   "status": "found",
+   "pages": [
+    "https://www.connectionsacademy.com/utah-online-school/",
+    "https://www.connectionsacademy.com/utah-online-school/academics/",
+    "https://www.connectionsacademy.com/utah-online-school/academics/curriculum/",
+    "https://www.connectionsacademy.com/utah-online-school/academics/special-education/",
+    "https://www.connectionsacademy.com/about/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Mariah Scott",
+     "title": "Manager of Special Populations",
+     "where": "district",
+     "source": "https://www.connectionsacademy.com/utah-online-school/academics/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900155",
+   "name": "Endeavor Hall",
+   "status": "none_listed",
+   "pages": [
+    "https://www.endeavorhall.org/",
+    "https://www.endeavorhall.org/special-education-support",
+    "https://www.endeavorhall.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900156",
+   "name": "Highmark Charter School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.hmcharterschool.org/\", waiting until \"domconten"
+  },
+  {
+   "id": "4900157",
+   "name": "Promontory School of Expeditionary Learning",
+   "status": "found",
+   "pages": [
+    "https://www.promontoryschool.org/",
+    "https://www.promontoryschool.org/special-education-documents",
+    "https://promontoryschool.org/faculty-and-staff-directory-home",
+    "https://www.promontoryschool.org/contact-us",
+    "https://www.promontoryschool.org/faculty-and-staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Delaney",
+     "title": "SPED Coordinator",
+     "where": "district",
+     "source": "https://promontoryschool.org/faculty-and-staff-directory-home",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900159",
+   "name": "Pacific Heritage Academy",
+   "status": "found",
+   "pages": [
+    "https://phlearning.org/",
+    "https://phlearning.org/academics-curriculum/",
+    "https://phlearning.org/administration-staff/",
+    "https://phlearning.org/registration/"
+   ],
+   "people": [
+    {
+     "name": "Kumu Leah",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://phlearning.org/administration-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kumu Lala",
+     "title": "MTSS Director",
+     "where": "district",
+     "source": "https://phlearning.org/administration-staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900161",
+   "name": "Esperanza School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.esperanzaelementary.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900165",
+   "name": "Mana Academy Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.themanaacademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900166",
+   "name": "Utah International Charter School",
+   "status": "thin_page",
+   "pages": [
+    "http://utahinternational.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "4900167",
+   "name": "Weber State University Charter Academy",
+   "status": "found",
+   "pages": [
+    "https://www.weber.edu/charteracademy/",
+    "https://www.weber.edu/academics/colleges-and-departments.html",
+    "https://www.weber.edu/charteracademy/curriculum.html",
+    "https://www.weber.edu/charteracademy/special-education.html"
+   ],
+   "people": [
+    {
+     "name": "Lindsay Baird",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.weber.edu/charteracademy/special-education.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

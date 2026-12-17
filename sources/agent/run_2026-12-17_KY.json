@@ -404,6 +404,300 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2101050",
+   "name": "Casey County",
+   "status": "found",
+   "pages": [
+    "https://www.casey.kyschools.us/",
+    "https://www.casey.kyschools.us/curriculum-instruction",
+    "https://www.casey.kyschools.us/departments",
+    "https://www.casey.kyschools.us/special-education",
+    "https://www.casey.kyschools.us/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Luann Williams",
+     "title": "Director of District Wide Programs",
+     "where": "district",
+     "source": "https://www.casey.kyschools.us/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Shawn Pierce",
+     "title": "Director of District Wide Programs",
+     "where": "district",
+     "source": "https://www.casey.kyschools.us/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Angel Stephens",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.casey.kyschools.us/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2101620",
+   "name": "Edmonson County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.edmonson.k12.ky.us/\", waiting until \"domcontent"
+  },
+  {
+   "id": "2101920",
+   "name": "Fleming County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fleming.kyschools.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2102040",
+   "name": "Fort Thomas Independent",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fortthomas.kyschools.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2102160",
+   "name": "Garrard County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.garrard.kyschools.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2102340",
+   "name": "Green County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.green.kyschools.us/\", waiting until \"domcontent"
+  },
+  {
+   "id": "2102460",
+   "name": "Hancock County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hancock.k12.ky.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hancock.k12.ky.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2102670",
+   "name": "Hazard Independent",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hazard.kyschools.us/",
+    "https://www.hazard.kyschools.us/documents/curriculum/hazard-high-school-curriculum/830554",
+    "https://www.hazard.kyschools.us/documents/curriculum/hazard-middle-school-curriculum/830536",
+    "https://www.hazard.kyschools.us/documents/curriculum/roy-g.-eversole-elementary-curriculum/830542",
+    "https://www.hazard.kyschools.us/page/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2103330",
+   "name": "Leslie County",
+   "status": "none_listed",
+   "pages": [
+    "http://www.leslie.k12.ky.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2103690",
+   "name": "Lyon County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lyon.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lyon.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2103750",
+   "name": "Magoffin County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.magoffin.kyschools.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2103840",
+   "name": "Martin County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.martin.kyschools.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2103990",
+   "name": "McCreary County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mccreary.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mccreary.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "2104440",
+   "name": "Newport Independent",
+   "status": "found",
+   "pages": [
+    "https://www.newportwildcats.org/",
+    "https://www.newportwildcats.org/page/curriculum-and-instruction",
+    "https://www.newportwildcats.org/page/enrollment-and-student-services"
+   ],
+   "people": [
+    {
+     "name": "Autumn Slankard",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.newportwildcats.org/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Melissa Hemmerle",
+     "title": "District EL and GT Coordinator",
+     "where": "district",
+     "source": "https://www.newportwildcats.org/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Stewart",
+     "title": "Director of Pupil Personnel and Student Services",
+     "where": "district",
+     "source": "https://www.newportwildcats.org/page/enrollment-and-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristy McNally",
+     "title": "McKinney Vento Coordinator",
+     "where": "district",
+     "source": "https://www.newportwildcats.org/page/enrollment-and-student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2104980",
+   "name": "Raceland-Worthington Independent",
+   "status": "found",
+   "pages": [
+    "https://www.raceland.kyschools.us/",
+    "https://www.raceland.kyschools.us/page/curriculum-instruction",
+    "https://www.raceland.kyschools.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Carrie Salmons",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.raceland.kyschools.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2105130",
+   "name": "Russell Independent",
+   "status": "none_listed",
+   "pages": [
+    "https://www.russellind.kyschools.us/",
+    "https://www.russellind.kyschools.us/o/ris/page/district-departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2105160",
+   "name": "Russell County",
+   "status": "thin_page",
+   "pages": [
+    "https://www.russell.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.russell.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2105700",
+   "name": "Walton-Verona Independent",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wv.kyschools.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2100840",
+   "name": "Caldwell County",
+   "status": "found",
+   "pages": [
+    "https://www.caldwell.kyschools.us/",
+    "https://www.caldwell.kyschools.us/11979_2",
+    "https://www.caldwell.kyschools.us/12097_2",
+    "https://www.caldwell.kyschools.us/3077_1",
+    "https://www.caldwell.kyschools.us/8704_2"
+   ],
+   "people": [
+    {
+     "name": "Malissa Thomas",
+     "title": "Assistant Superintendent/Director of Instruction/CTE Coordinator",
+     "where": "district",
+     "source": "https://www.caldwell.kyschools.us/11979_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Byrd",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.caldwell.kyschools.us/11979_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura White",
+     "title": "Director of Pupil Personnel",
+     "where": "district",
+     "source": "https://www.caldwell.kyschools.us/12097_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2100930",
+   "name": "Campbellsville Independent",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cville.kyschools.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cville.kyschools.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
   }
  ]
 }

@@ -529,6 +529,403 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2623070",
+   "name": "Mason Public Schools (Ingham)",
+   "status": "found",
+   "pages": [
+    "https://www.masonk12.net/",
+    "https://www.masonk12.net/academics/curriculum--instruction/",
+    "https://www.masonk12.net/academics/special-education/",
+    "https://www.masonk12.net/buildings/james-c-harvey-educational-center/early-childhood-special-education/",
+    "https://www.masonk12.net/buildings/mason-high-school/tiers-of-student-support/"
+   ],
+   "people": [
+    {
+     "name": "Melissa Netzel",
+     "title": "Director of Instruction",
+     "where": "district",
+     "source": "https://www.masonk12.net/academics/curriculum--instruction/",
+     "confidence": "high"
+    },
+    {
+     "name": "Krista Voss",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.masonk12.net/academics/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2623850",
+   "name": "Milan Area Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.milanareaschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.milanareaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2624120",
+   "name": "Mona Shores Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.monashores.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2627060",
+   "name": "Otsego Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.otsegops.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.otsegops.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "2627210",
+   "name": "Owosso Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.owosso.k12.mi.us/",
+    "https://www.owosso.k12.mi.us/",
+    "https://www.owosso.k12.mi.us/adminteam",
+    "https://www.owosso.k12.mi.us/curriculum",
+    "https://www.owosso.k12.mi.us/curriculumlinks"
+   ],
+   "people": [
+    {
+     "name": "Alexandra Eskew",
+     "title": "Early Childhood Director",
+     "where": "Bentley Bright Beginnings",
+     "source": "https://www.owosso.k12.mi.us/adminteam",
+     "confidence": "high"
+    },
+    {
+     "name": "Zebulon Perrin",
+     "title": "Dean of Students/Athletic Director",
+     "where": "Owosso Middle Schools",
+     "source": "https://www.owosso.k12.mi.us/adminteam",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nick VanDuser",
+     "title": "Assistant Principal & Athletic Director",
+     "where": "Owosso High School",
+     "source": "https://www.owosso.k12.mi.us/adminteam",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2627420",
+   "name": "Parchment School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.parchmentschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2627930",
+   "name": "Public Schools of Petoskey",
+   "status": "none_listed",
+   "pages": [
+    "https://www.petoskeyschools.org//",
+    "https://www.petoskeyschools.org/departments/",
+    "https://www.petoskeyschools.org/departments/behavioral-health-therapists/",
+    "https://www.petoskeyschools.org/departments/business-office/",
+    "https://www.petoskeyschools.org/departments/business-office/health-care-benefits-plans/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2628140",
+   "name": "Pinckney Community Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.pinckneyschools.org/\nCall log:\nnavigating to \"http://www.pinckneysch"
+  },
+  {
+   "id": "2628530",
+   "name": "Plainwell Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.plainwellschools.org/",
+    "https://www.plainwellschools.org/page/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2632300",
+   "name": "South Haven Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shps.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2632550",
+   "name": "Spring Lake Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://springlakeschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'springlakeschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2632670",
+   "name": "Lake Shore Public Schools (Macomb)",
+   "status": "found",
+   "pages": [
+    "https://www.lakeshoreschools.org/",
+    "https://www.lakeshoreschools.org/departments",
+    "https://www.lakeshoreschools.org/departments/academic_and_student_services",
+    "https://www.lakeshoreschools.org/departments/academic_and_student_services/elementary",
+    "https://www.lakeshoreschools.org/departments/academic_and_student_services/high_school"
+   ],
+   "people": [
+    {
+     "name": "Lori Farr",
+     "title": "Executive Director of State and Federal Programs",
+     "where": "district",
+     "source": "https://www.lakeshoreschools.org/departments/academic_and_student_services",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jeff Lip",
+     "title": "Director of Behavioral Health & Alternative Student Services",
+     "where": "district",
+     "source": "https://www.lakeshoreschools.org/departments/academic_and_student_services",
+     "confidence": "high"
+    },
+    {
+     "name": "Cindy Sam",
+     "title": "MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.lakeshoreschools.org/departments/academic_and_student_services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2633090",
+   "name": "Sturgis Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sturgisps.org/",
+    "https://www.sturgisps.org/249402_3",
+    "https://www.sturgisps.org/curriculum",
+    "https://www.sturgisps.org/curriculumhome",
+    "https://www.sturgisps.org/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2633810",
+   "name": "Thornapple Kellogg School District",
+   "status": "found",
+   "pages": [
+    "https://www.tkschools.org/",
+    "https://www.tkschools.org/apps/pages/index.jsp?uREC_ID=299917&type=d",
+    "https://www.tkschools.org/apps/pages/index.jsp?uREC_ID=307705&type=d&pREC_ID=710619",
+    "https://www.tkschools.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Sarah Hammer",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.tkschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Wonders",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.tkschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mackenzie Baumgardner",
+     "title": "School Counselor & 504 Coordinator",
+     "where": "district",
+     "source": "https://www.tkschools.org/apps/pages/index.jsp?uREC_ID=299917&type=d",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jill Funk",
+     "title": "School Counselor & 504 Coordinator",
+     "where": "Page Elementary",
+     "source": "https://www.tkschools.org/apps/pages/index.jsp?uREC_ID=299917&type=d",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Isabella Tjapkes",
+     "title": "School Counselor & 504 Coordinator (A-LE)",
+     "where": "Middle School",
+     "source": "https://www.tkschools.org/apps/pages/index.jsp?uREC_ID=299917&type=d",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ashley Eveleth",
+     "title": "School Counselor & 504 Coordinator (LI-Z)",
+     "where": "Middle School",
+     "source": "https://www.tkschools.org/apps/pages/index.jsp?uREC_ID=299917&type=d",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2633840",
+   "name": "Three Rivers Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.trschools.org//",
+    "https://www.trschools.org/departments/",
+    "https://www.trschools.org/departments/athletics/",
+    "https://www.trschools.org/departments/business-office/",
+    "https://www.trschools.org/departments/curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Lauren McDonald",
+     "title": "ML Coordinator",
+     "where": "district",
+     "source": "https://www.trschools.org/departments/curriculum/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2634680",
+   "name": "Van Dyke Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.vdps.net/",
+    "https://www.vdps.net/page/administration",
+    "https://www.vdps.net/page/curriculum",
+    "https://www.vdps.net/page/special-services"
+   ],
+   "people": [
+    {
+     "name": "Wendy Cusic",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.vdps.net/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Dawn Bruley",
+     "title": "Department Director",
+     "where": "district",
+     "source": "https://www.vdps.net/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2634950",
+   "name": "Vicksburg Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.vicksburgschools.org//",
+    "https://www.vicksburgschools.org/departments/",
+    "https://www.vicksburgschools.org/departments/community-education/",
+    "https://www.vicksburgschools.org/departments/curriculum/",
+    "https://www.vicksburgschools.org/departments/food-service/"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Teall",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.vicksburgschools.org/departments/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth Eves",
+     "title": "Educational Supports & Intervention Supervisor",
+     "where": "district",
+     "source": "https://www.vicksburgschools.org/departments/curriculum/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2635520",
+   "name": "Waverly Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.waverlycommunityschools.net/",
+    "https://www.waverlycommunityschools.net/departments/",
+    "https://www.waverlycommunityschools.net/departments/business-office/",
+    "https://www.waverlycommunityschools.net/departments/business-office/budget-reporting/",
+    "https://www.waverlycommunityschools.net/departments/facilities/"
+   ],
+   "people": [
+    {
+     "name": "Tiffany Wright",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.waverlycommunityschools.net/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2636600",
+   "name": "Yale Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ypsd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ypsd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "2680400",
+   "name": "Genesee ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.geneseeisd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.geneseeisd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
   }
  ]
 }

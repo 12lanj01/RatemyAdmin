@@ -418,6 +418,464 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "5302040",
+   "name": "Dayton School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.daytonsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5303180",
+   "name": "Granger School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gsd.wednet.edu/",
+    "https://www.gsd.wednet.edu/page/student-support-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5304170",
+   "name": "La Center School District",
+   "status": "found",
+   "pages": [
+    "https://lacenterschools.org/",
+    "https://lacenterschools.org/special-education/",
+    "https://lacenterschools.org/studentservices/",
+    "https://lacenterschools.org/district-office/"
+   ],
+   "people": [
+    {
+     "name": "Michelle O'Neil",
+     "title": "Executive Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://lacenterschools.org/district-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jami Phelps",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://lacenterschools.org/district-office/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5304740",
+   "name": "Manson School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.manson.org/",
+    "https://www.manson.org/page/district-departments",
+    "https://www.manson.org/page/leadership"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5304830",
+   "name": "Mary Walker School District",
+   "status": "found",
+   "pages": [
+    "https://marywalker.org/",
+    "https://marywalker.org/apps/pages/index.jsp?uREC_ID=1922543&type=d&pREC_ID=2060495",
+    "https://marywalker.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Mary Sulgrove",
+     "title": "Sped Director",
+     "where": "district",
+     "source": "https://marywalker.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jaymi Stricker",
+     "title": "Secondary Student Success and Program Coordinator",
+     "where": "district",
+     "source": "https://marywalker.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tammy Ward",
+     "title": "Coordinator and Student Programs",
+     "where": "district",
+     "source": "https://marywalker.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Cameron Baker",
+     "title": "Athletic Director/HS PE Teacher",
+     "where": "Mary Walker High School",
+     "source": "https://marywalker.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5304950",
+   "name": "Medical Lake School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mlsd.org/",
+    "https://www.mlsd.org/apps/pages/index.jsp?uREC_ID=596153&type=d&pREC_ID=2682086",
+    "https://www.mlsd.org/apps/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5305020",
+   "name": "Methow Valley School District",
+   "status": "found",
+   "pages": [
+    "https://methow.org/en-US",
+    "https://methow.org/en-US/pages/22191752-2e60-4482-bb88-560e86fbac1b"
+   ],
+   "people": [
+    {
+     "name": "Laurel Carlton",
+     "title": "MVSD After School Activities and Family Engagement Coordinator",
+     "where": "district",
+     "source": "https://methow.org/en-US/pages/22191752-2e60-4482-bb88-560e86fbac1b",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michaela Query",
+     "title": "MVSD Multilingual Coordinator",
+     "where": "district",
+     "source": "https://methow.org/en-US/pages/22191752-2e60-4482-bb88-560e86fbac1b",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Nilson",
+     "title": "R.E.A.C.H. Coordinator",
+     "where": "district",
+     "source": "https://methow.org/en-US/pages/22191752-2e60-4482-bb88-560e86fbac1b",
+     "confidence": "high"
+    },
+    {
+     "name": "Sydney Schuler",
+     "title": "LBHS WIN Coordinator",
+     "where": "Liberty Bell Junior/Senior High School",
+     "source": "https://methow.org/en-US/pages/22191752-2e60-4482-bb88-560e86fbac1b",
+     "confidence": "high"
+    },
+    {
+     "name": "James Mitchell",
+     "title": "District Test Coordinator",
+     "where": "district",
+     "source": "https://methow.org/en-US/pages/22191752-2e60-4482-bb88-560e86fbac1b",
+     "confidence": "high"
+    },
+    {
+     "name": "Grant Storey",
+     "title": "Superintendent, CTE Director",
+     "where": "district",
+     "source": "https://methow.org/en-US/pages/22191752-2e60-4482-bb88-560e86fbac1b",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Wilbur",
+     "title": "Assistant Principal & Athletic Director",
+     "where": "Liberty Bell Junior/Senior High School",
+     "source": "https://methow.org/en-US/pages/22191752-2e60-4482-bb88-560e86fbac1b",
+     "confidence": "high"
+    },
+    {
+     "name": "Annelisa Tornberg",
+     "title": "MVSD School Nurse and Health Coordinator",
+     "where": "district",
+     "source": "https://methow.org/en-US/pages/22191752-2e60-4482-bb88-560e86fbac1b",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5305700",
+   "name": "North Beach School District No. 64",
+   "status": "thin_page",
+   "pages": [
+    "https://www.northbeachschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.northbeachschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "5307260",
+   "name": "Republic School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.republic309.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5307620",
+   "name": "Royal School District",
+   "status": "found",
+   "pages": [
+    "https://www.royalsd.org/",
+    "https://www.royalsd.org/departments",
+    "https://www.royalsd.org/departments-home",
+    "https://www.royalsd.org/special-education"
+   ],
+   "people": [
+    {
+     "name": "Heather Quigley",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.royalsd.org/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Andra/Miller",
+     "title": "RTI Team Coordinator",
+     "where": "district",
+     "source": "https://www.royalsd.org/special-education",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Sandy Jones",
+     "title": "Section 504 Coordinator",
+     "where": "Intermediate and Elementary School",
+     "source": "https://www.royalsd.org/special-education",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Rebecca Freeman",
+     "title": "Section 504 Coordinator",
+     "where": "Middle School",
+     "source": "https://www.royalsd.org/special-education",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Matt Whitmire",
+     "title": "Section 504 Coordinator",
+     "where": "high school",
+     "source": "https://www.royalsd.org/special-education",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Kaiden Quigley",
+     "title": "Section 504 Coordinator",
+     "where": "high school",
+     "source": "https://www.royalsd.org/special-education",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": "skip https://www.royalsd.org/155978_3: Error; "
+  },
+  {
+   "id": "5308520",
+   "name": "Stevenson-Carson School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.scsd303.org/",
+    "https://www.scsd303.org/25329_1",
+    "https://www.scsd303.org/84410_2",
+    "https://www.scsd303.org/84441_2",
+    "https://www.scsd303.org/84446_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5309240",
+   "name": "Valley School District",
+   "status": "found",
+   "pages": [
+    "https://www.valleysd.org/",
+    "https://www.valleysd.org/1814_4",
+    "https://www.valleysd.org/specialeducation",
+    "https://www.valleysd.org/specialeducation-resources",
+    "https://www.valleysd.org/specialservices"
+   ],
+   "people": [
+    {
+     "name": "Katherine Blair",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.valleysd.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5309630",
+   "name": "Wellpinit School District #49",
+   "status": "found",
+   "pages": [
+    "https://www.wellpinit.org/en-US"
+   ],
+   "people": [
+    {
+     "name": "Julie Filer",
+     "title": "Section 504 Coordinator",
+     "where": "district",
+     "source": "https://www.wellpinit.org/en-US",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Deb Peone",
+     "title": "Section 504 Coordinator",
+     "where": "district",
+     "source": "https://www.wellpinit.org/en-US",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5310170",
+   "name": "Zillah School District",
+   "status": "found",
+   "pages": [
+    "https://www.zillahschools.org/",
+    "https://www.zillahschools.org/apps/departments/",
+    "https://www.zillahschools.org/apps/pages/index.jsp?uREC_ID=1819782&type=d",
+    "https://www.zillahschools.org/apps/pages/index.jsp?uREC_ID=2582846&type=d&pREC_ID=2263393",
+    "https://www.zillahschools.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Justin Irion",
+     "title": "Assistant Superintendent/Special Programs Director",
+     "where": "district",
+     "source": "https://www.zillahschools.org/apps/pages/index.jsp?uREC_ID=1819782&type=d",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5300005",
+   "name": "Educational Service District 112",
+   "status": "thin_page",
+   "pages": [
+    "https://www.esd112.org/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human I am human I am human I am human I am human I am human I am\""
+  },
+  {
+   "id": "5300960",
+   "name": "CASHMERE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cashmere.wednet.edu/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cashmere.wednet.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "5301470",
+   "name": "College Place School District",
+   "status": "found",
+   "pages": [
+    "https://www.cpps.org/",
+    "https://www.cpps.org/page/administration",
+    "https://www.cpps.org/page/curriculum",
+    "https://www.cpps.org/page/special-education",
+    "https://www.cpps.org/"
+   ],
+   "people": [
+    {
+     "name": "Chuck Fleming",
+     "title": "Director of Special Education & Student Services",
+     "where": "district",
+     "source": "https://www.cpps.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Chuck Fleming",
+     "title": "Director Special Services: Multi-Tiered Systems of Support",
+     "where": "district",
+     "source": "https://www.cpps.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Marissa Waddell",
+     "title": "Executive Director of Education & School Operations",
+     "where": "district",
+     "source": "https://www.cpps.org/page/curriculum",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5301590",
+   "name": "Columbia (Walla Walla) School District",
+   "status": "found",
+   "pages": [
+    "https://www.csd400.org/",
+    "https://www.csd400.org/departments-services",
+    "https://www.csd400.org/family-student-support",
+    "https://www.csd400.org/special-education",
+    "https://www.csd400.org/do-staff"
+   ],
+   "people": [
+    {
+     "name": "Brenda Olivera",
+     "title": "Homeless/Foster Coordinator",
+     "where": "district",
+     "source": "https://www.csd400.org/special-education",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5302130",
+   "name": "Dieringer School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dieringer.wednet.edu/Domain/4"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.dieringer.wednet.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "5302970",
+   "name": "Freeman School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.freemansd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.freemansd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
   }
  ]
 }

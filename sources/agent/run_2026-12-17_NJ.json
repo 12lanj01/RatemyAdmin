@@ -228,6 +228,395 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://nj02210961.schoolwires.net/\nCall log:\nnavigating to \"http://nj02210961.s"
+  },
+  {
+   "id": "3480200",
+   "name": "Mercer County Special Services School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mcsssd.info/",
+    "https://www.mcsssd.info/ci",
+    "https://www.mcsssd.info/ss-sepag",
+    "https://www.mcsssd.info/team-4",
+    "https://www.mcsssd.info/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3400005",
+   "name": "Morris-Union Jointure Commission School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mujc.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mujc.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "3400008",
+   "name": "Great Meadows Regional School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gmrsd.com/",
+    "https://www.gmrsd.com/apps/pages/index.jsp?uREC_ID=4469839&type=d",
+    "https://www.gmrsd.com/apps/pages/index.jsp?uREC_ID=4469841&type=d",
+    "https://www.gmrsd.com/apps/pages/index.jsp?uREC_ID=4471552&type=d",
+    "https://www.gmrsd.com/apps/pages/index.jsp?uREC_ID=4448457&type=d&pREC_ID=2693881"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3400660",
+   "name": "Absecon Public Schools District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.abseconschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.abseconschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3400750",
+   "name": "Allendale Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.allendalek8.com/",
+    "https://www.allendalek8.com/11399_4",
+    "https://www.allendalek8.com/11400_4",
+    "https://www.allendalek8.com/12363_1",
+    "https://www.allendalek8.com/31118_3"
+   ],
+   "people": [
+    {
+     "name": "Ms. Jennifer Zeoli",
+     "title": "Anti-Bullying Coordinator (District)",
+     "where": "district",
+     "source": "https://www.allendalek8.com/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3401170",
+   "name": "Barrington School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3401440",
+   "name": "Belvidere School District",
+   "status": "found",
+   "pages": [
+    "https://www.belvideresd.org/",
+    "https://www.belvideresd.org/apps/pages/index.jsp?uREC_ID=3802782&type=d&pREC_ID=2462346",
+    "https://www.belvideresd.org/apps/pages/index.jsp?uREC_ID=3808265&type=d",
+    "https://www.belvideresd.org/apps/pages/index.jsp?uREC_ID=3802782&type=d&pREC_ID=2749991",
+    "https://www.belvideresd.org/apps/pages/index.jsp?uREC_ID=3811148&type=d&pREC_ID=2464519"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jessica McKinney",
+     "title": "Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.belvideresd.org/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Dr. Jessica Garcia",
+     "title": "Superintendent / Director of Special Services",
+     "where": "district",
+     "source": "https://www.belvideresd.org/apps/pages/index.jsp?uREC_ID=3802782&type=d&pREC_ID=2462346",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Jessica McKinney",
+     "title": "PreK - 5 Principal / Director of Guidance / Preschool Director",
+     "where": "district",
+     "source": "https://www.belvideresd.org/apps/pages/index.jsp?uREC_ID=3802782&type=d&pREC_ID=2462346",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Christopher Karabinus",
+     "title": "6 - 12 Principal / Athletic Director",
+     "where": "district",
+     "source": "https://www.belvideresd.org/apps/pages/index.jsp?uREC_ID=3802782&type=d&pREC_ID=2462346",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mrs. Erin Tierney",
+     "title": "Special Services Coordinator & Guidance Counselor",
+     "where": "district",
+     "source": "https://www.belvideresd.org/apps/pages/index.jsp?uREC_ID=3808265&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3401710",
+   "name": "Bethlehem Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.btschools.org/",
+    "https://www.btschools.org/curriculum/",
+    "https://www.btschools.org/contact/",
+    "https://www.btschools.org/faculty/",
+    "https://www.btschools.org/school-messenger-instructions-parents/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Sally Klemm",
+     "title": "Director of Special Services, District McKinney- Vento Liaison",
+     "where": "district",
+     "source": "https://www.btschools.org/faculty/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3402440",
+   "name": "Burlington County Special Services School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bcsssd.k12.nj.us/",
+    "https://www.bcsssd.k12.nj.us/",
+    "https://www.bcsssd.k12.nj.us/page/bcsssd-curr",
+    "https://www.bcsssd.k12.nj.us/page/curriculum-council",
+    "https://www.bcsssd.k12.nj.us/page/curriculum-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3403210",
+   "name": "Clearview Regional High School District",
+   "status": "found",
+   "pages": [
+    "https://www.clearviewregional.edu/",
+    "https://www.clearviewregional.edu/page/child-study-team",
+    "https://www.clearviewregional.edu/page/curriculum-office",
+    "https://www.clearviewregional.edu/page/emergency-plan-for-remote-instruction",
+    "https://www.clearviewregional.edu/staff"
+   ],
+   "people": [
+    {
+     "name": "Nathan Barnes",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.clearviewregional.edu/page/child-study-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Firkser",
+     "title": "Special Services Supervisor",
+     "where": "district",
+     "source": "https://www.clearviewregional.edu/page/child-study-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Diane Bernstein",
+     "title": "English & Social Studies Department Supervisor",
+     "where": "district",
+     "source": "https://www.clearviewregional.edu/page/curriculum-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Cheryl Catts",
+     "title": "Math & Science Department Supervisor",
+     "where": "district",
+     "source": "https://www.clearviewregional.edu/page/curriculum-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephen Asay",
+     "title": "HS Athletic Director",
+     "where": "Clearview Regional High School",
+     "source": "https://www.clearviewregional.edu/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3403690",
+   "name": "Delanco Township School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3404140",
+   "name": "East Greenwich Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.eastgreenwich.k12.nj.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.eastgreenwich.k12.nj.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "3404440",
+   "name": "Edgewater School District",
+   "status": "found",
+   "pages": [
+    "https://www.edgewaterschools.org/",
+    "https://www.edgewaterschools.org/o/esd/page/child-study-team",
+    "https://www.edgewaterschools.org/o/esd/page/curriculum-home",
+    "https://www.edgewaterschools.org/o/esd/staff",
+    "https://www.edgewaterschools.org/page/child-study-team"
+   ],
+   "people": [
+    {
+     "name": "Mr. Joseph Tramutolo",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.edgewaterschools.org/o/esd/page/child-study-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Dana Marciani",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.edgewaterschools.org/o/esd/page/curriculum-home",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3404470",
+   "name": "Edgewater Park Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.edgewaterparksd.org/",
+    "https://www.edgewaterparksd.org/272148_3",
+    "https://www.edgewaterparksd.org/272309_3",
+    "https://www.edgewaterparksd.org/272320_3",
+    "https://www.edgewaterparksd.org/curriculum-for-families"
+   ],
+   "people": [
+    {
+     "name": "Dr. Nicole Inverso Vogt",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.edgewaterparksd.org/272148_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Alexis Drummond",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.edgewaterparksd.org/272148_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Florencia Girman",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.edgewaterparksd.org/272148_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Kimberly Lucas",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "https://www.edgewaterparksd.org/272148_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3405010",
+   "name": "Fairfield Public School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.fpsk6.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "3406180",
+   "name": "Greenwich Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.gtsdk8.us/",
+    "https://www.gtsdk8.us/",
+    "https://www.gtsdk8.us/administration",
+    "https://www.gtsdk8.us/curriculum"
+   ],
+   "people": [
+    {
+     "name": "John Tirico",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.gtsdk8.us/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3406210",
+   "name": "Greenwich Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gtsd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3406660",
+   "name": "Hanover Park Regional High School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hpreg.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3406900",
+   "name": "Harrison Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.harrisontwp.k12.nj.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.harrisontwp.k12.nj.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3407110",
+   "name": "High Bridge Borough School District",
+   "status": "found",
+   "pages": [
+    "https://www.hbschools.org/",
+    "https://www.hbschools.org/page/administration"
+   ],
+   "people": [
+    {
+     "name": "Emma Alparone",
+     "title": "Director of Special Services / Director of Preschool",
+     "where": "district",
+     "source": "https://www.hbschools.org/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

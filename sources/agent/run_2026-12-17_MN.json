@@ -211,6 +211,371 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'nls.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2725050",
+   "name": "Onamia Public School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.onamia.k12.mn.us/\", waiting until \"domcontentlo"
+  },
+  {
+   "id": "2732820",
+   "name": "Sartell-St. Stephen School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd748.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd748.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2733420",
+   "name": "St. Anthony-New Brighton Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd282.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd282.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "2741910",
+   "name": "Watertown-Mayer Public School Dist",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wm.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wm.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "2700015",
+   "name": "ST. CROIX RIVER EDUCATION DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.scred.k12.mn.us/",
+    "https://www.scred.k12.mn.us/cms/one.aspx?portalId=3022526&pageId=5266877",
+    "https://www.scred.k12.mn.us/community_programs/special_education_advisory_council___s_e_a_c_",
+    "https://www.scred.k12.mn.us/services/special_education",
+    "https://www.scred.k12.mn.us/our_district/contact_us"
+   ],
+   "people": [
+    {
+     "name": "Jennifer DuFresne",
+     "title": "Special Services Supervisor: CL, PTC, Wolf Creek",
+     "where": "district",
+     "source": "https://www.scred.k12.mn.us/cms/one.aspx?portalId=3022526&pageId=5266877",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Krzenski",
+     "title": "Special Services Supervisor: EC, HF, Pine County Transition Program",
+     "where": "district",
+     "source": "https://www.scred.k12.mn.us/cms/one.aspx?portalId=3022526&pageId=5266877",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristin Orton",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.scred.k12.mn.us/cms/one.aspx?portalId=3022526&pageId=5266877",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Dexter",
+     "title": "Special Services Supervisor: NB, Life Work Center (LWC)",
+     "where": "district",
+     "source": "https://www.scred.k12.mn.us/cms/one.aspx?portalId=3022526&pageId=5266877",
+     "confidence": "high"
+    },
+    {
+     "name": "Tia Ellis",
+     "title": "Special Services Supervisor: PC, RC, Vision",
+     "where": "district",
+     "source": "https://www.scred.k12.mn.us/cms/one.aspx?portalId=3022526&pageId=5266877",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer DuFresne",
+     "title": "Special Services Supervisor: CL, PTC, Wolf Creek",
+     "where": "district",
+     "source": "https://www.scred.k12.mn.us/community_programs/special_education_advisory_council___s_e_a_c_",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Krzenski",
+     "title": "Special Services Supervisor: EC, HF, Pine County Transition Program",
+     "where": "district",
+     "source": "https://www.scred.k12.mn.us/community_programs/special_education_advisory_council___s_e_a_c_",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristin Orton",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.scred.k12.mn.us/community_programs/special_education_advisory_council___s_e_a_c_",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Dexter",
+     "title": "Special Services Supervisor: NB, Life Work Center (LWC)",
+     "where": "district",
+     "source": "https://www.scred.k12.mn.us/community_programs/special_education_advisory_council___s_e_a_c_",
+     "confidence": "high"
+    },
+    {
+     "name": "Tia Ellis",
+     "title": "Special Services Supervisor: PC, RC, Vision",
+     "where": "district",
+     "source": "https://www.scred.k12.mn.us/community_programs/special_education_advisory_council___s_e_a_c_",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer DuFresne",
+     "title": "Special Services Supervisor: CL, PTC, Wolf Creek",
+     "where": "district",
+     "source": "https://www.scred.k12.mn.us/services/special_education",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Krzenski",
+     "title": "Special Services Supervisor: EC, HF, Pine County Transition Program",
+     "where": "district",
+     "source": "https://www.scred.k12.mn.us/services/special_education",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristin Orton",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.scred.k12.mn.us/services/special_education",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Dexter",
+     "title": "Special Services Supervisor: NB, Life Work Center (LWC)",
+     "where": "district",
+     "source": "https://www.scred.k12.mn.us/services/special_education",
+     "confidence": "high"
+    },
+    {
+     "name": "Tia Ellis",
+     "title": "Special Services Supervisor: PC, RC, Vision",
+     "where": "district",
+     "source": "https://www.scred.k12.mn.us/services/special_education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700138",
+   "name": "Cyber Village Academy",
+   "status": "thin_page",
+   "pages": [
+    "http://www.cybervillageacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "2700410",
+   "name": "New Century School",
+   "status": "found",
+   "pages": [
+    "https://newcenturyschool.net/",
+    "https://newcenturyschool.net/academics/",
+    "https://newcenturyschool.net/our-school/school-directory/"
+   ],
+   "people": [
+    {
+     "name": "Alexandra Butler",
+     "title": "Director of Curriculum, Licensing, PD",
+     "where": "district",
+     "source": "https://newcenturyschool.net/our-school/school-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexandra Butler",
+     "title": "Director of Data and Assessment",
+     "where": "district",
+     "source": "https://newcenturyschool.net/our-school/school-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700466",
+   "name": "Rock Ridge Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "http://rrps.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "2702930",
+   "name": "ALBANY PUBLIC SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "http://www.district745.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "2703870",
+   "name": "Becker Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.becker.k12.mn.us/",
+    "https://www.becker.k12.mn.us/",
+    "https://www.becker.k12.mn.us/departments",
+    "https://www.becker.k12.mn.us/departments/building-and-grounds",
+    "https://www.becker.k12.mn.us/departments/business-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2709720",
+   "name": "Crookston Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.crookston.k12.mn.us/",
+    "https://www.crookston.k12.mn.us/chscmsschool",
+    "https://www.crookston.k12.mn.us/hes-school"
+   ],
+   "people": [
+    {
+     "name": "Kathy Stronstad",
+     "title": "Special Education Services Director",
+     "where": "district",
+     "source": "https://www.crookston.k12.mn.us/chscmsschool",
+     "confidence": "high"
+    },
+    {
+     "name": "Sue Erickson",
+     "title": "Testing Coordinator",
+     "where": "district",
+     "source": "https://www.crookston.k12.mn.us/chscmsschool",
+     "confidence": "high"
+    },
+    {
+     "name": "Gina Gunderson",
+     "title": "Early Childhood Coordinator , ECFE Teacher, Parent Educator",
+     "where": "Highland Elementary School",
+     "source": "https://www.crookston.k12.mn.us/hes-school",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2714070",
+   "name": "HINCKLEY-FINLAYSON SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hf.k12.mn.us/",
+    "https://www.hf.k12.mn.us/curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2718210",
+   "name": "Litchfield Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.litchfield.k12.mn.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2718330",
+   "name": "Luverne Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd2184.net/",
+    "https://www.isd2184.net/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2721320",
+   "name": "MONTEVIDEO PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.montevideoschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2721480",
+   "name": "Mora Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.moraschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2728380",
+   "name": "Pine City Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd578.org/",
+    "https://www.isd578.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2728950",
+   "name": "Pine Island Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.pineisland.k12.mn.us/"
+   ],
+   "people": [
+    {
+     "name": "Mr. Menk",
+     "title": "Activities Director",
+     "where": "district",
+     "source": "https://www.pineisland.k12.mn.us/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2738850",
+   "name": "THIEF RIVER FALLS SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.trf.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.trf.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "2741060",
+   "name": "Wabasha-Kellogg School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wabasha-kellogg.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wabasha-kellogg.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed wh'"
   }
  ]
 }

@@ -429,6 +429,389 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2802640",
+   "name": "Lincoln County School District",
+   "status": "none_listed",
+   "pages": [
+    "https://lcsd.k12.ms.us/",
+    "https://lcsd.k12.ms.us/apps/departments/index.jsp?show=CLU",
+    "https://lcsd.k12.ms.us/apps/pages/index.jsp?uREC_ID=1568909&type=d&pREC_ID=1697775"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2803090",
+   "name": "Nettleton School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nettletonschools.com/",
+    "https://www.nettletonschools.com/documents/departments/faculty/resources/files-and-documents/282754",
+    "https://www.nettletonschools.com/documents/departments/federal-programs/english-learners/23820613",
+    "https://www.nettletonschools.com/documents/departments/federal-programs/homeless/26187606"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2803150",
+   "name": "NEWTON COUNTY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.newton.k12.ms.us/",
+    "https://www.newton.k12.ms.us/20651_1",
+    "https://www.newton.k12.ms.us/69784_2",
+    "https://www.newton.k12.ms.us/72091_2",
+    "https://www.newton.k12.ms.us/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Stacy Shields Jackson",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.newton.k12.ms.us/69784_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2803180",
+   "name": "NEWTON MUNICIPAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nmsd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nmsd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "2803390",
+   "name": "Okolona School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.okolona.k12.ms.us/",
+    "https://www.okolona.k12.ms.us/apps/departments/index.jsp?show=ATH",
+    "https://www.okolona.k12.ms.us/apps/pages/index.jsp?uREC_ID=1625482&type=d",
+    "https://www.okolona.k12.ms.us/apps/pages/index.jsp?uREC_ID=2353482&type=d",
+    "https://www.okolona.k12.ms.us/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2803510",
+   "name": "Pass Christian School District",
+   "status": "thin_page",
+   "pages": [
+    "http://pc.k12.ms.us/"
+   ],
+   "people": [],
+   "note": "title: 'Fastly error: unknown domain: pc.k12.ms.us'; text: 'Fastly error: unknown domain: pc.k12.ms.us. Details: cache-iad-kiad7000166-IAD (151.101.192.80)'"
+  },
+  {
+   "id": "2803540",
+   "name": "Pearl River County School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.prc.k12.ms.us/",
+    "https://www.prc.k12.ms.us/departments",
+    "https://www.prc.k12.ms.us/departments/assistant-superintendents",
+    "https://www.prc.k12.ms.us/departments/business-services",
+    "https://www.prc.k12.ms.us/departments/campus-police"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2803810",
+   "name": "Quitman County School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.qcsd.k12.ms.us/\", waiting until \"domcontentload"
+  },
+  {
+   "id": "2803930",
+   "name": "Senatobia Municipal School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.senatobia.k12.ms.us/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "2803960",
+   "name": "South Delta School District",
+   "status": "found",
+   "pages": [
+    "http://www.sdelta.org/",
+    "http://www.sdelta.org/divisions/curriculum-office/",
+    "http://www.sdelta.org/divisions/special-education/",
+    "http://www.sdelta.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Mr. Daniel Williams",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "http://www.sdelta.org/divisions/curriculum-office/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Monica Jackson",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "http://www.sdelta.org/divisions/curriculum-office/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Mrs. LaDonna Sias, Ed.S.",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "http://www.sdelta.org/divisions/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2804350",
+   "name": "Union County School District",
+   "status": "found",
+   "pages": [
+    "https://www.union.k12.ms.us/",
+    "https://www.union.k12.ms.us/",
+    "https://www.union.k12.ms.us/administrativesecretary",
+    "https://www.union.k12.ms.us/curriculum",
+    "https://www.union.k12.ms.us/specialeducation"
+   ],
+   "people": [
+    {
+     "name": "Matt Thompson",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.union.k12.ms.us/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Lee Bruce",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.union.k12.ms.us/specialeducation",
+     "confidence": "high"
+    },
+    {
+     "name": "Dee Ann Doom",
+     "title": "CCEIS Director",
+     "where": "district",
+     "source": "https://www.union.k12.ms.us/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2804680",
+   "name": "Western Line Schools",
+   "status": "found",
+   "pages": [
+    "https://www.westernline.org/",
+    "https://www.westernline.org/district-secretary",
+    "https://www.westernline.org/programs",
+    "https://www.westernline.org/specialeducation",
+    "https://www.westernline.org/"
+   ],
+   "people": [
+    {
+     "name": "Wanda Leslie",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.westernline.org/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2804800",
+   "name": "Yazoo County School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.yazook12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.yazook12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "2800186",
+   "name": "North Bolivar Consolidated School District",
+   "status": "found",
+   "pages": [
+    "https://www.nbcsd.k12.ms.us/",
+    "http://www.nbcsd.k12.ms.us/departments/school-safety",
+    "https://www.nbcsd.k12.ms.us/departments/business-office-clone",
+    "https://www.nbcsd.k12.ms.us/departments/child-nutrition",
+    "https://www.nbcsd.k12.ms.us/departments/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Tracy Y. Dunn, Ed.S",
+     "title": "Director of Curriculum and Assessment",
+     "where": "district",
+     "source": "https://www.nbcsd.k12.ms.us/departments/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Sylvester Cannon",
+     "title": "Student Services Coordinator/CTE Contact Person",
+     "where": "district",
+     "source": "https://www.nbcsd.k12.ms.us/departments/business-office-clone",
+     "confidence": "high"
+    },
+    {
+     "name": "Adera Thornton",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.nbcsd.k12.ms.us/departments/business-office-clone",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800360",
+   "name": "Aberdeen School District",
+   "status": "found",
+   "pages": [
+    "https://www.asdms.us/",
+    "https://www.asdms.us/o/asd/staff?filter=34543",
+    "https://www.asdms.us/page/contact-information-se",
+    "https://www.asdms.us/page/curriculum",
+    "https://www.asdms.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "DR. KEILA GLENN",
+     "title": "Director of Federal Programs",
+     "where": "district",
+     "source": "https://www.asdms.us/o/asd/staff?filter=34543",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "DR. ANTWAUNETTE JONES-TAYLOR",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.asdms.us/o/asd/staff?filter=34543",
+     "confidence": "high"
+    },
+    {
+     "name": "Candi Moore-Saul, Ed.S.",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.asdms.us/page/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800540",
+   "name": "Baldwyn School District",
+   "status": "none_listed",
+   "pages": [
+    "https://baldwynschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2801260",
+   "name": "Corinth School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.corinth.k12.ms.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.corinth.k12.ms.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2801380",
+   "name": "East Jasper School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastjasper.k12.ms.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2801440",
+   "name": "Enterprise",
+   "status": "found",
+   "pages": [
+    "https://www.esd.k12.ms.us/en-US",
+    "https://www.esd.k12.ms.us/en-US/pages/2149d92a-fcf9-4d54-9fe6-063584c04daa"
+   ],
+   "people": [
+    {
+     "name": "AMIE BAXLEY",
+     "title": "Federal Programs/SPED Director",
+     "where": "district",
+     "source": "https://www.esd.k12.ms.us/en-US/pages/2149d92a-fcf9-4d54-9fe6-063584c04daa",
+     "confidence": "high"
+    },
+    {
+     "name": "KERRI WEAVER",
+     "title": "District Test Coordinator/Teacher",
+     "where": "district",
+     "source": "https://www.esd.k12.ms.us/en-US/pages/2149d92a-fcf9-4d54-9fe6-063584c04daa",
+     "confidence": "high"
+    },
+    {
+     "name": "AMANDA RANDALL",
+     "title": "School Psychometrist, Positive Behavior Specialist, Elementary School Test Coordinator, SIP Lead",
+     "where": "EES",
+     "source": "https://www.esd.k12.ms.us/en-US/pages/2149d92a-fcf9-4d54-9fe6-063584c04daa",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2801470",
+   "name": "Forest Municipal School District",
+   "status": "found",
+   "pages": [
+    "https://www.forest.k12.ms.us/",
+    "https://www.forest.k12.ms.us/page/curriculum",
+    "https://www.forest.k12.ms.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Dr. Reagan Shoemaker",
+     "title": "Executive Director of School Improvement",
+     "where": "district",
+     "source": "https://www.forest.k12.ms.us/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "ShaTerria Warren",
+     "title": "Exceptional Services Director",
+     "where": "district",
+     "source": "https://www.forest.k12.ms.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

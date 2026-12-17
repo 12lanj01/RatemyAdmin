@@ -222,6 +222,275 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.estellinek12.sd.us/\nCall log:\nnavigating to \"http://www.estellinek12"
+  },
+  {
+   "id": "4622500",
+   "name": "Ethan School District 17-1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ethan.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4622560",
+   "name": "Eureka School District 44-1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eureka.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4624540",
+   "name": "Florence School District 14-1",
+   "status": "found",
+   "pages": [
+    "https://www.florence.k12.sd.us/en-US",
+    "https://www.florence.k12.sd.us/en-US/pages/57b582ba-42ce-4a25-8d25-5afed7e0d714"
+   ],
+   "people": [
+    {
+     "name": "Mitchell Reed",
+     "title": "Superintendent/Elementary Principal/SPED Director",
+     "where": "district",
+     "source": "https://www.florence.k12.sd.us/en-US/pages/57b582ba-42ce-4a25-8d25-5afed7e0d714",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Travis Schmidt",
+     "title": "MS/HS Principal/Athletic Director",
+     "where": "district",
+     "source": "https://www.florence.k12.sd.us/en-US/pages/57b582ba-42ce-4a25-8d25-5afed7e0d714",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4626370",
+   "name": "Garretson School District 49-4",
+   "status": "none_listed",
+   "pages": [
+    "https://www.garretson.k12.sd.us/",
+    "https://www.garretson.k12.sd.us/events?id=53978310"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4626490",
+   "name": "Gayville-Volin School District 63-1",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gayvillevolin.k12.sd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gayvillevolin.k12.sd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "4626970",
+   "name": "Gettysburg School District 53-1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gettysburg.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4629880",
+   "name": "Gregory School District 26-4",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gregory.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4630800",
+   "name": "Hamlin School District 28-3",
+   "status": "found",
+   "pages": [
+    "https://hamlinchargers.com/",
+    "https://hamlinchargers.com/contact/"
+   ],
+   "people": [
+    {
+     "name": "Courtney Haug",
+     "title": "HS Principal/CTE Title I Director",
+     "where": "district",
+     "source": "https://hamlinchargers.com/contact/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4632340",
+   "name": "Henry School District 14-2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.henry.k12.sd.us/",
+    "https://www.henry.k12.sd.us/page/alternative-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4632430",
+   "name": "Herreid School District 10-1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.herreid.k12.sd.us/",
+    "https://www.herreid.k12.sd.us/article/3238625"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4633360",
+   "name": "Hill City School District 51-2",
+   "status": "found",
+   "pages": [
+    "https://www.hillcity.k12.sd.us/",
+    "https://www.hillcity.k12.sd.us/apps/pages/index.jsp?uREC_ID=438073&type=d&pREC_ID=948619",
+    "https://www.hillcity.k12.sd.us/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Breanna Lende-Hanson",
+     "title": "Special Education Director & 504 Coordinator",
+     "where": "district",
+     "source": "https://www.hillcity.k12.sd.us/apps/pages/index.jsp?uREC_ID=438073&type=d&pREC_ID=948619",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4634480",
+   "name": "Hot Springs School District 23-2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hssd.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4634600",
+   "name": "Hoven School District 53-2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hoven.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4636150",
+   "name": "Iroquois School District 02-3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.iroquois.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4639600",
+   "name": "Madison Central School District 39-2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.madison.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4639990",
+   "name": "Lake Preston School District 38-3",
+   "status": "found",
+   "pages": [
+    "https://www.lakepreston.k12.sd.us/",
+    "https://www.lakepreston.k12.sd.us/o/lpsd/page/departments",
+    "https://www.lakepreston.k12.sd.us/o/lpsd/page/eltitle-i"
+   ],
+   "people": [
+    {
+     "name": "Mr. Dana Felderman",
+     "title": "Title I Director & EL Contact",
+     "where": "district",
+     "source": "https://www.lakepreston.k12.sd.us/o/lpsd/page/eltitle-i",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristi Odegaard",
+     "title": "EL Coordinator & WIDA Contact",
+     "where": "district",
+     "source": "https://www.lakepreston.k12.sd.us/o/lpsd/page/eltitle-i",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Gunner Haug",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.lakepreston.k12.sd.us/o/lpsd/page/eltitle-i",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4641520",
+   "name": "Lemmon School District 52-4",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lemmon.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4644770",
+   "name": "Lyman School District 42-1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lyman.k12.sd.us/",
+    "https://www.lyman.k12.sd.us/page/district-office-superintendent",
+    "https://www.lyman.k12.sd.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4645450",
+   "name": "Marion School District 60-3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.marion.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4646260",
+   "name": "McIntosh School District 15-1",
+   "status": "none_listed",
+   "pages": [
+    "https://mcintosh.k12.sd.us/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

@@ -368,6 +368,308 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3500118",
+   "name": "TAOS ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://taosacademy.org/",
+    "https://taosacademy.org/21st-century-curriculum/",
+    "https://taosacademy.org/curriculum-features/",
+    "https://taosacademy.org/special-education/",
+    "https://taosacademy.org/unique-curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Mr. van Willigen",
+     "title": "STEM Coordinator",
+     "where": "district",
+     "source": "https://taosacademy.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500119",
+   "name": "NM SCHOOL FOR THE ARTS",
+   "status": "thin_page",
+   "pages": [
+    "http://www.nmschoolforthearts.org/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nmschoolforthearts.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "3500121",
+   "name": "SOUTH VALLEY PREP",
+   "status": "found",
+   "pages": [
+    "https://southvalleyprep.org/",
+    "https://southvalleyprep.org/contact-us/",
+    "https://southvalleyprep.org/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Gabe Maldonado",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://southvalleyprep.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nora Chavez-de Montano",
+     "title": "21st Century Coordinator",
+     "where": "district",
+     "source": "https://southvalleyprep.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500122",
+   "name": "ABQ SCHOOL OF EXCELLENCE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.abqse.org/",
+    "https://www.abqse.org/o/abqse/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500123",
+   "name": "ABQ SIGN LANGUAGE ACADEMY",
+   "status": "thin_page",
+   "pages": [
+    "https://www.aslacademy.com/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human\""
+  },
+  {
+   "id": "3500124",
+   "name": "TIERRA ADENTRO",
+   "status": "found",
+   "pages": [
+    "https://www.tierraadentronm.org/",
+    "https://www.tierraadentronm.org/apps/pages/index.jsp?uREC_ID=1777988&type=d&pREC_ID=1955618",
+    "https://www.tierraadentronm.org/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Genevieve Lopez",
+     "title": "Executive Director, Bilingual Director, Title IX Coordinator, Special Education Director",
+     "where": "district",
+     "source": "https://www.tierraadentronm.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Ismaylia Loya",
+     "title": "Registrar/Nova Coordinator",
+     "where": "district",
+     "source": "https://www.tierraadentronm.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500125",
+   "name": "THE MASTERS PROGRAM",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation"
+  },
+  {
+   "id": "3500126",
+   "name": "THE ASK ACADEMY",
+   "status": "thin_page",
+   "pages": [
+    "https://theaskacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'theaskacademy.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3500127",
+   "name": "TAOS INTEGRATED SCHOOL OF ARTS",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500131",
+   "name": "AMY BIEHL CHARTER HIGH SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://amybiehlhighschool.org/",
+    "https://amybiehlhighschool.org/faculty/"
+   ],
+   "people": [
+    {
+     "name": "Jessica Carlton",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://amybiehlhighschool.org/faculty/",
+     "confidence": "high"
+    },
+    {
+     "name": "Maribeth Dvorak",
+     "title": "Senior Instructor/ Athletic Director/ Physical Education & Health",
+     "where": "district",
+     "source": "https://amybiehlhighschool.org/faculty/",
+     "confidence": "high"
+    },
+    {
+     "name": "Caroline Goodman",
+     "title": "Director of College Engagement/ Humanities Instructor",
+     "where": "district",
+     "source": "https://amybiehlhighschool.org/faculty/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Bret Aaker",
+     "title": "Director of Community Engagement/ Art Instructor",
+     "where": "district",
+     "source": "https://amybiehlhighschool.org/faculty/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sandra Mack",
+     "title": "Math/Science instructional Leader & Science instructor",
+     "where": "district",
+     "source": "https://amybiehlhighschool.org/faculty/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500134",
+   "name": "ALBUQUERQUE BILINGUAL ACADEMY",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lpelc.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lpelc.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3500135",
+   "name": "THE MONTESSORI ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://tmesnm.com/",
+    "https://tmesnm.com/about-us/curriculum-philosophy-objectives",
+    "https://tmesnm.com/about-us/curriculum-philosophy-objectives/common-core",
+    "https://tmesnm.com/about-us/curriculum-philosophy-objectives/major-points-of-the-montessori-method",
+    "https://tmesnm.com/about-us/curriculum-philosophy-objectives/montessori-resource-lists"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500137",
+   "name": "NORTHPOINT CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.northpointcharter.com/",
+    "https://www.northpointcharter.com/about-us/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Elizabeth Schrum",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.northpointcharter.com/about-us/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3500138",
+   "name": "ALDO LEOPOLD CHARTER",
+   "status": "thin_page",
+   "pages": [
+    "http://www.aldocs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.aldocs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3500141",
+   "name": "J PAUL TAYLOR ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jpaultayloracademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500142",
+   "name": "THE GREAT ACADEMY",
+   "status": "thin_page",
+   "pages": [
+    "https://thegreatacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Deployment Paused'; text: 'This deployment is temporarily paused iad1::845zc-1797484690569-7aadd197e5f7'"
+  },
+  {
+   "id": "3500143",
+   "name": "RED RIVER VALLEY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.redrivervalleycs.org/",
+    "https://www.redrivervalleycs.org/contactus"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3500151",
+   "name": "ALBUQUERQUE AVIATION ACADEMY",
+   "status": "thin_page",
+   "pages": [
+    "https://www.samsacademy.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.samsacademy.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3500152",
+   "name": "ESTANCIA VALLEY CLASSICAL ACADEMY",
+   "status": "thin_page",
+   "pages": [
+    "http://theevca.com/.well-known/sgcaptcha/?r=%2F&y=ipr:3.41.210.68:1797486498.674"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'theevca.com Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable cookie'"
+  },
+  {
+   "id": "3500153",
+   "name": "MCCURDY CHARTER SCHOOL",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
   }
  ]
 }

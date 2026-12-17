@@ -600,6 +600,114 @@
 "hasSup": false
 },
 {
+"st": "AL",
+"lid": "0100202",
+"name": "Gulf Shores City",
+"web": "http://www.gsboe.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AL",
+"lid": "0100204",
+"name": "i3 Academy",
+"web": "http://www.i3academy.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AL",
+"lid": "0101080",
+"name": "Daleville City",
+"web": "http://www.daleville.k12.al.us",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AL",
+"lid": "0101860",
+"name": "Jacksonville City",
+"web": "http://www.jcsboe.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AL",
+"lid": "0102250",
+"name": "Marengo County",
+"web": "http://marengo.k12.al.us",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AL",
+"lid": "0102760",
+"name": "Piedmont City",
+"web": "http://www.piedmont.k12.al.us/websites/PiedmontCitySchools/PiedmontCityDistrict/",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AL",
+"lid": "0103270",
+"name": "Tarrant City",
+"web": "http://www.tarrant.k12.al.us",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AL",
+"lid": "0100189",
+"name": "Satsuma City",
+"web": "http://www.satsumaschools.com",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AL",
+"lid": "0100199",
+"name": "University Charter School",
+"web": "http://www.universitycharterschool.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "AR",
 "lid": "0506330",
 "name": "FORT SMITH SCHOOL DISTRICT",
@@ -656,6 +764,18 @@
 "ai"
 ],
 "schools": 6,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "AR",
+"lid": "0509060",
+"name": "LONOKE SCHOOL DISTRICT",
+"web": "http://lonokeschools.org",
+"why": [
+"ai"
+],
+"schools": 4,
 "blockedSchools": 0,
 "hasSup": true
 },
@@ -1212,6 +1332,78 @@
 "hasSup": false
 },
 {
+"st": "AZ",
+"lid": "0403040",
+"name": "Fountain Hills Unified District (4247)",
+"web": "http://www.fountainhillsschools.org/",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0406580",
+"name": "Blue Ridge Unified School District No. 32 (4397)",
+"web": "http://www.brusd.org",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0408490",
+"name": "Tolleson Elementary District (4264)",
+"web": "http://www.tollesonschools.com/",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0409190",
+"name": "Wickenburg Unified District (4236)",
+"web": "http://www.wickenburgschools.org/",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400065",
+"name": "Benjamin Franklin Charter School - Queen Creek (4355)",
+"web": "http://www.bfcsaz.com",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400219",
+"name": "Career Success Schools (79047)",
+"web": "http://www.csschools.com",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "BI",
 "lid": "5900027",
 "name": "Flandreau Indian Boarding School",
@@ -1312,6 +1504,42 @@
 "lid": "5900126",
 "name": "Northwest High School",
 "web": "http://www.sasischools.net",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "BI",
+"lid": "5900127",
+"name": "Quileute Tribal School",
+"web": "http://www.quileutetribalschool.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "BI",
+"lid": "5900130",
+"name": "Santa Fe Indian School",
+"web": "http://www.sfis.k12.nm.us",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "BI",
+"lid": "5900132",
+"name": "Theodore Roosevelt School",
+"web": "http://www.theodorerooseveltschool.net",
 "why": [
 "ai"
 ],
@@ -2256,6 +2484,90 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0604440",
+"name": "Bellflower Unified",
+"web": "http://www.busd.k12.ca.us",
+"why": [
+"ai"
+],
+"schools": 15,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0615180",
+"name": "Gilroy Unified",
+"web": "http://www.gilroyunified.org",
+"why": [
+"ai"
+],
+"schools": 15,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0633930",
+"name": "Salinas City Elementary",
+"web": "http://www.salinascityesd.org/",
+"why": [
+"ai"
+],
+"schools": 15,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0642000",
+"name": "West Covina Unified",
+"web": "http://www.wcusd.org",
+"why": [
+"ai"
+],
+"schools": 15,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0600158",
+"name": "Turlock Unified",
+"web": "http://www.turlock.k12.ca.us",
+"why": [
+"ai"
+],
+"schools": 14,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0621690",
+"name": "Lincoln Unified",
+"web": "http://www.lusd.net",
+"why": [
+"ai"
+],
+"schools": 14,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0642140",
+"name": "Western Placer Unified",
+"web": "http://www.wpusd.org/",
+"why": [
+"ai"
+],
+"schools": 14,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
@@ -2608,6 +2920,30 @@
 "lid": "0803180",
 "name": "Cripple Creek-Victor School District No. Re-1",
 "web": "http://ccvschools.com/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CO",
+"lid": "0804500",
+"name": "Hanover School District No. 28 in the county of El Paso an",
+"web": "http://www.hanoverhornets.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CO",
+"lid": "0805700",
+"name": "Moffat School District No. 2 in the county of Saguache and",
+"web": "http://www.moffatschools.org",
 "why": [
 "ai"
 ],
@@ -3044,6 +3380,54 @@
 "ai"
 ],
 "schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CT",
+"lid": "0902760",
+"name": "New Hartford School District",
+"web": "http://www.newhtfd.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CT",
+"lid": "0903660",
+"name": "Regional School District 05",
+"web": "http://www.amityregion5.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CT",
+"lid": "0903420",
+"name": "Preston School District",
+"web": "http://www.prestonschools.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CT",
+"lid": "0903720",
+"name": "Regional School District 07",
+"web": "http://www.nwr7.com/",
+"why": [
+"ai"
+],
+"schools": 2,
 "blockedSchools": 0,
 "hasSup": false
 },
@@ -3612,6 +3996,30 @@
 "hasSup": false
 },
 {
+"st": "GA",
+"lid": "1300009",
+"name": "Metro RESA",
+"web": "http://www.mresa.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "GA",
+"lid": "1300017",
+"name": "Heart of Georgia RESA",
+"web": "http://www.hgresa.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "IA",
 "lid": "1908970",
 "name": "Des Moines Independent Comm School District",
@@ -3912,6 +4320,18 @@
 "hasSup": false
 },
 {
+"st": "IA",
+"lid": "1912480",
+"name": "George-Little Rock Comm School District",
+"web": "http://www.george-littlerock.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "ID",
 "lid": "1601530",
 "name": "IDAHO FALLS DISTRICT",
@@ -4168,6 +4588,30 @@
 "lid": "1600012",
 "name": "LIBERTY CHARTER SCHOOL INC.",
 "web": "https://www.libertycharterschool.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "ID",
+"lid": "1600158",
+"name": "LEGACY PUBLIC CHARTER SCHOOL INC.",
+"web": "https://www.legacycharterschool.net/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "ID",
+"lid": "1600173",
+"name": "COEUR D'ALENE CHARTER ACADEMY INC.",
+"web": "https://www.cdacharter.org/newweb/",
 "why": [
 "ai"
 ],
@@ -4860,6 +5304,42 @@
 "hasSup": false
 },
 {
+"st": "IL",
+"lid": "1708280",
+"name": "Canton Union SD 66",
+"web": "http://www.cantonusd.org",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1714550",
+"name": "Evergreen Park ESD 124",
+"web": "http://www.d124.org",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1718270",
+"name": "Harrisburg CUSD 3",
+"web": "http://www.hbg.saline.k12.il.us",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "IN",
 "lid": "1803630",
 "name": "Fort Wayne Community Schools",
@@ -5472,6 +5952,42 @@
 "hasSup": false
 },
 {
+"st": "IN",
+"lid": "1806660",
+"name": "Mill Creek Community Sch Corp",
+"web": "http://mccsc.k12.in.us",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IN",
+"lid": "1806870",
+"name": "Mississinewa Community School Corp",
+"web": "http://www.olemiss.k12.in.us/",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IN",
+"lid": "1809630",
+"name": "Rochester Community School Corp",
+"web": "http://www.zebras.net",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "KS",
 "lid": "2012990",
 "name": "Wichita",
@@ -5796,6 +6312,30 @@
 "hasSup": false
 },
 {
+"st": "KS",
+"lid": "2009660",
+"name": "Marmaton Valley",
+"web": "http://www.usd256.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "KS",
+"lid": "2009780",
+"name": "Moundridge",
+"web": "http://www.usd423.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "KY",
 "lid": "2101860",
 "name": "Fayette County",
@@ -6092,6 +6632,66 @@
 "ai"
 ],
 "schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "KY",
+"lid": "2102460",
+"name": "Hancock County",
+"web": "http://www.hancock.k12.ky.us/",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "KY",
+"lid": "2103690",
+"name": "Lyon County",
+"web": "http://www.lyon.kyschools.us/",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "KY",
+"lid": "2103990",
+"name": "McCreary County",
+"web": "http://www.mccreary.kyschools.us/",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "KY",
+"lid": "2105160",
+"name": "Russell County",
+"web": "http://www.russell.kyschools.us/",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "KY",
+"lid": "2100930",
+"name": "Campbellsville Independent",
+"web": "http://www.cville.kyschools.us/",
+"why": [
+"ai"
+],
+"schools": 4,
 "blockedSchools": 0,
 "hasSup": false
 },
@@ -7152,6 +7752,66 @@
 "hasSup": false
 },
 {
+"st": "MI",
+"lid": "2623850",
+"name": "Milan Area Schools",
+"web": "http://www.milanareaschools.org",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2627060",
+"name": "Otsego Public Schools",
+"web": "http://www.otsegops.org",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2632550",
+"name": "Spring Lake Public Schools",
+"web": "http://Springlakeschools.org",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2636600",
+"name": "Yale Public Schools",
+"web": "http://www.ypsd.us",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2680400",
+"name": "Genesee ISD",
+"web": "http://www.geneseeisd.org",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "MN",
 "lid": "2721240",
 "name": "Minneapolis Public School District",
@@ -7985,7 +8645,7 @@
 "name": "Sartell-St. Stephen School District",
 "web": "http://www.isd748.org/",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 6,
 "blockedSchools": 1,
@@ -7997,7 +8657,7 @@
 "name": "St. Anthony-New Brighton Schools",
 "web": "http://www.isd282.org/",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 6,
 "blockedSchools": 4,
@@ -8009,10 +8669,46 @@
 "name": "Watertown-Mayer Public School Dist",
 "web": "http://www.wm.k12.mn.us/",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 6,
 "blockedSchools": 1,
+"hasSup": false
+},
+{
+"st": "MN",
+"lid": "2700138",
+"name": "Cyber Village Academy",
+"web": "http://www.cybervillageacademy.org/",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MN",
+"lid": "2700466",
+"name": "Rock Ridge Public Schools",
+"web": "http://rrps.org/",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MN",
+"lid": "2702930",
+"name": "ALBANY PUBLIC SCHOOL DISTRICT",
+"web": "http://www.district745.org/",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
 "hasSup": false
 },
 {
@@ -8021,7 +8717,7 @@
 "name": "THIEF RIVER FALLS SCHOOL DISTRICT",
 "web": "http://www.trf.k12.mn.us",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 5,
 "blockedSchools": 5,
@@ -8033,7 +8729,7 @@
 "name": "Wabasha-Kellogg School District",
 "web": "http://www.wabasha-kellogg.k12.mn.us/",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 5,
 "blockedSchools": 2,
@@ -9265,6 +9961,78 @@
 },
 {
 "st": "MO",
+"lid": "2919410",
+"name": "MACON CO. R-I",
+"web": "http://WWW.MACON.K12.MO.US/",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MO",
+"lid": "2921510",
+"name": "MOUNTAIN GROVE R-III",
+"web": "http://www.mg.k12.mo.us",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MO",
+"lid": "2929100",
+"name": "ST. CLAIR R-XIII",
+"web": "http://www.stcmo.org",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MO",
+"lid": "2931680",
+"name": "WEST PLAINS R-VII",
+"web": "http://www.zizzers.org",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MO",
+"lid": "2932310",
+"name": "WRIGHT CITY R-II OF WARREN CO.",
+"web": "http://www.wrightcity.k12.mo.us/",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MO",
+"lid": "2900017",
+"name": "ACADEMIE LAFAYETTE",
+"web": "http://WWW.ACADEMIELAFAYETTE.ORG",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MO",
 "lid": "2900014",
 "name": "HOGAN PREPARATORY ACADEMY",
 "web": "http://www.hoganprep.net/",
@@ -9804,6 +10572,66 @@
 "hasSup": false
 },
 {
+"st": "MS",
+"lid": "2803180",
+"name": "NEWTON MUNICIPAL SCHOOL DISTRICT",
+"web": "http://www.nmsd.us/",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MS",
+"lid": "2803510",
+"name": "Pass Christian School District",
+"web": "http://pc.k12.ms.us",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "MS",
+"lid": "2803930",
+"name": "Senatobia Municipal School District",
+"web": "http://www.senatobia.k12.ms.us",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MS",
+"lid": "2804800",
+"name": "Yazoo County School District",
+"web": "http://www.yazook12.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MS",
+"lid": "2801260",
+"name": "Corinth School District",
+"web": "http://www.corinth.k12.ms.us",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "MT",
 "lid": "3003870",
 "name": "Billings Elem",
@@ -10052,6 +10880,54 @@
 "ai"
 ],
 "schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MT",
+"lid": "3000096",
+"name": "North Star Elem",
+"web": "http://sites.google.com/nsschools.org/home/home-",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MT",
+"lid": "3001710",
+"name": "Absarokee Elem",
+"web": "http://hgunderson6.wixsite.com/absarokee-schools",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MT",
+"lid": "3002070",
+"name": "Anderson Elem",
+"web": "http://www.andersonmt.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MT",
+"lid": "3002300",
+"name": "Arrowhead Elem",
+"web": "http://www.arrowheadk8.com",
+"why": [
+"ai"
+],
+"schools": 2,
 "blockedSchools": 0,
 "hasSup": false
 },
@@ -10656,6 +11532,42 @@
 "hasSup": false
 },
 {
+"st": "NC",
+"lid": "3700102",
+"name": "Classical Charter Schools of Leland",
+"web": "http://ccsleland.net/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NC",
+"lid": "3700104",
+"name": "Piedmont Community Charter",
+"web": "http://www.pccharter.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NC",
+"lid": "3700110",
+"name": "Bethany Community School",
+"web": "http://www.bcswolves.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "ND",
 "lid": "3800014",
 "name": "BISMARCK 1",
@@ -10792,6 +11704,18 @@
 "lid": "3800404",
 "name": "HOPE-PAGE 85",
 "web": "http://www.hope-page.k12.nd.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "ND",
+"lid": "3814500",
+"name": "OAKES 41",
+"web": "http://www.oakes.k12.nd.us",
 "why": [
 "ai"
 ],
@@ -11340,6 +12264,54 @@
 "hasSup": false
 },
 {
+"st": "NJ",
+"lid": "3400005",
+"name": "Morris-Union Jointure Commission School District",
+"web": "http://www.mujc.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3400660",
+"name": "Absecon Public Schools District",
+"web": "http://www.abseconschools.org/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3404140",
+"name": "East Greenwich Township School District",
+"web": "http://www.eastgreenwich.k12.nj.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3406900",
+"name": "Harrison Township School District",
+"web": "http://www.harrisontwp.k12.nj.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
 "st": "NM",
 "lid": "3501680",
 "name": "LOS LUNAS PUBLIC SCHOOLS",
@@ -11416,6 +12388,102 @@
 "lid": "3500106",
 "name": "NORTH VALLEY ACADEMY",
 "web": "http://www.nvanm.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NM",
+"lid": "3500119",
+"name": "NM SCHOOL FOR THE ARTS",
+"web": "http://www.nmschoolforthearts.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NM",
+"lid": "3500123",
+"name": "ABQ SIGN LANGUAGE ACADEMY",
+"web": "http://www.aslacademy.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NM",
+"lid": "3500126",
+"name": "THE ASK ACADEMY",
+"web": "http://theaskacademy.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NM",
+"lid": "3500134",
+"name": "ALBUQUERQUE BILINGUAL ACADEMY",
+"web": "http://www.lpelc.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NM",
+"lid": "3500138",
+"name": "ALDO LEOPOLD CHARTER",
+"web": "http://www.aldocs.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NM",
+"lid": "3500142",
+"name": "THE GREAT ACADEMY",
+"web": "http://thegreatacademy.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NM",
+"lid": "3500151",
+"name": "ALBUQUERQUE AVIATION ACADEMY",
+"web": "http://www.samsacademy.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NM",
+"lid": "3500152",
+"name": "ESTANCIA VALLEY CLASSICAL ACADEMY",
+"web": "http://theevca.com",
 "why": [
 "ai"
 ],
@@ -12432,6 +13500,54 @@
 "hasSup": false
 },
 {
+"st": "NY",
+"lid": "3608010",
+"name": "COLD SPRING HARBOR CENTRAL SCHOOL DISTRICT",
+"web": "http://www.csh.k12.ny.us",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3611970",
+"name": "GENEVA CITY SCHOOL DISTRICT",
+"web": "http://www.genevacsd.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3612300",
+"name": "GORHAM-MIDDLESEX CENTRAL SCHOOL DISTRICT (MARCUS WHITMAN)",
+"web": "http://www.mwcsd.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3614580",
+"name": "HOLLAND PATENT CENTRAL SCHOOL DISTRICT",
+"web": "http://www.hpschools.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OH",
 "lid": "3904380",
 "name": "Columbus City Schools District",
@@ -13416,6 +14532,54 @@
 "hasSup": false
 },
 {
+"st": "OH",
+"lid": "3904539",
+"name": "Granville Exempted Village",
+"web": "http://www.granvilleschools.org/",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904543",
+"name": "Indian Hill Exempted Village",
+"web": "http://indianhillschools.org/",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904557",
+"name": "Paulding Exempted Village",
+"web": "http://www.pauldingschools.org/",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904625",
+"name": "Northeastern Local",
+"web": "http://www.nelsd.org/",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OK",
 "lid": "4030240",
 "name": "TULSA",
@@ -13624,6 +14788,18 @@
 "lid": "4007170",
 "name": "CENTRAL HIGH",
 "web": "http://www.central.k12.ok.us/index.htm",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OK",
+"lid": "4014790",
+"name": "HOLDENVILLE",
+"web": "http://www.holdenville.k12.ok.us",
 "why": [
 "ai"
 ],
@@ -14032,6 +15208,54 @@
 "lid": "4100016",
 "name": "Yamhill Carlton SD 1",
 "web": "http://www.ycsd.k12.or.us",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OR",
+"lid": "4103990",
+"name": "Dayton SD 8",
+"web": "http://www.daytonk12.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OR",
+"lid": "4106710",
+"name": "Jefferson SD 14J",
+"web": "http://www.jefferson14j.com",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OR",
+"lid": "4106780",
+"name": "John Day SD 3",
+"web": "http://grantsd3.schoolinsites.com",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OR",
+"lid": "4108550",
+"name": "Mt Angel SD 91",
+"web": "http://www.masd91.org",
 "why": [
 "ai"
 ],
@@ -15120,6 +16344,78 @@
 "hasSup": false
 },
 {
+"st": "PA",
+"lid": "4202790",
+"name": "Avon Grove SD",
+"web": "http://www.avongrove.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4202820",
+"name": "Avonworth SD",
+"web": "http://www.avonworth.k12.pa.us",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4203630",
+"name": "Big Beaver Falls Area SD",
+"web": "http://www.tigerweb.org/",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4203750",
+"name": "River Valley SD",
+"web": "http://www.rvsdpa.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4204860",
+"name": "Camp Hill SD",
+"web": "http://www.camphillsd.k12.pa.us/",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4206590",
+"name": "Conneaut SD",
+"web": "http://www.conneautsd.org/",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "SC",
 "lid": "4501440",
 "name": "Charleston 01",
@@ -15612,6 +16908,18 @@
 "hasSup": false
 },
 {
+"st": "SD",
+"lid": "4626490",
+"name": "Gayville-Volin School District 63-1",
+"web": "http://www.gayvillevolin.k12.sd.us",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "TN",
 "lid": "4703180",
 "name": "Metro Nashville Public Schools",
@@ -15944,6 +17252,54 @@
 "ai"
 ],
 "schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TN",
+"lid": "4700152",
+"name": "Arlington Community Schools",
+"web": "http://www.acsk-12.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TN",
+"lid": "4701200",
+"name": "Fayetteville City Schools",
+"web": "http://www.fcsboe.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TN",
+"lid": "4701950",
+"name": "Humboldt City Schools",
+"web": "http://www.hcsvikings.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TN",
+"lid": "4702280",
+"name": "Lake County Schools",
+"web": "http://www.lcfalcons.net",
+"why": [
+"ai"
+],
+"schools": 3,
 "blockedSchools": 0,
 "hasSup": false
 },
@@ -17196,6 +18552,54 @@
 "hasSup": false
 },
 {
+"st": "TX",
+"lid": "4820960",
+"name": "GODLEY ISD",
+"web": "http://www.godleyisd.net",
+"why": [
+"ai"
+],
+"schools": 7,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4836970",
+"name": "RICE CISD",
+"web": "http://www.ricecisd.org",
+"why": [
+"ai"
+],
+"schools": 7,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4838850",
+"name": "SAN ELIZARIO ISD",
+"web": "http://www.seisd.net",
+"why": [
+"ai"
+],
+"schools": 7,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4841350",
+"name": "STAFFORD MSD",
+"web": "http://www.staffordmsd.org",
+"why": [
+"ai"
+],
+"schools": 7,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "UT",
 "lid": "4900120",
 "name": "Cache District",
@@ -17320,6 +18724,30 @@
 "lid": "4900122",
 "name": "Gateway Preparatory Academy",
 "web": "http://gpacharter.org/home/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "UT",
+"lid": "4900138",
+"name": "Mountain Heights Academy",
+"web": "http://www.mountainheightsacademy.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "UT",
+"lid": "4900166",
+"name": "Utah International Charter School",
+"web": "http://utahinternational.org",
 "why": [
 "ai"
 ],
@@ -17628,6 +19056,30 @@
 "hasSup": false
 },
 {
+"st": "VA",
+"lid": "5102980",
+"name": "Poquoson City Public Schools",
+"web": "http://www.poquoson.k12.va.us/",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "VA",
+"lid": "5100009",
+"name": "New Horizons Career and Technical Center",
+"web": "http://nhrec.org/ctec/about-us-ctec/",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "VI",
 "lid": "7800002",
 "name": "Saint Croix School District",
@@ -17908,6 +19360,54 @@
 "lid": "5099917",
 "name": "Winooski Supervisory District",
 "web": "http://www.wsdschools.org/",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "VT",
+"lid": "5099927",
+"name": "Orange East Supervisory Union",
+"web": "http://www.oesu.org/",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "VT",
+"lid": "5099928",
+"name": "Orange Southwest Supervisory Union",
+"web": "http://www.orangesouthwest.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "VT",
+"lid": "5099940",
+"name": "Rutland City Supervisory District",
+"web": "http://rutlandcitypublicschools.org/",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "VT",
+"lid": "5099947",
+"name": "Windham Northeast Supervisory Union",
+"web": "http://www.wnesu.org/Pages/index",
 "why": [
 "ai"
 ],
@@ -18332,6 +19832,66 @@
 "ai"
 ],
 "schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "WA",
+"lid": "5305700",
+"name": "North Beach School District No. 64",
+"web": "http://www.northbeachschools.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "WA",
+"lid": "5300005",
+"name": "Educational Service District 112",
+"web": "http://www.esd112.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "WA",
+"lid": "5300960",
+"name": "CASHMERE SCHOOL DISTRICT",
+"web": "http://www.cashmere.wednet.edu",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "WA",
+"lid": "5302130",
+"name": "Dieringer School District",
+"web": "http://www.dieringer.wednet.edu/Domain/4",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "WA",
+"lid": "5302970",
+"name": "Freeman School District",
+"web": "http://www.freemansd.org",
+"why": [
+"ai"
+],
+"schools": 3,
 "blockedSchools": 0,
 "hasSup": false
 },
@@ -19168,6 +20728,18 @@
 "lid": "5507170",
 "name": "Johnson Creek School District",
 "web": "http://www.johnsoncreek.k12.wi.us",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "WI",
+"lid": "5508040",
+"name": "Linn J4 School District",
+"web": "http://www.traverschool.org",
 "why": [
 "ai"
 ],

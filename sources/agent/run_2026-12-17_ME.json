@@ -362,6 +362,316 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2314794",
+   "name": "RSU 39",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rsu39.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314807",
+   "name": "Community Regional Charter School",
+   "status": "none_listed",
+   "pages": [
+    "http://www.crcsme.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314844",
+   "name": "Richmond Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.richmondpk12.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.richmondpk12.org/",
+    "https://www.richmondpk12.org/page/special-services"
+   ],
+   "people": [
+    {
+     "name": "Bonnie Violette",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.richmondpk12.org/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2302730",
+   "name": "Baileyville Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/su107.org/aos90/WES?authuser=0",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://sites.google.com/su107.org/aos90/PES/classrooms/special-education",
+    "https://sites.google.com/su107.org/aos90/PES/curriculum",
+    "https://sites.google.com/su107.org/aos90/district-offices/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2303290",
+   "name": "Boothbay-Boothbay Hbr CSD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aos98schools.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2304895",
+   "name": "Deer Isle-Stonington CSD",
+   "status": "found",
+   "pages": [
+    "https://sites.google.com/su76.org/su76-org",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://sites.google.com/su76.org/su76-org/school-resources/administration"
+   ],
+   "people": [
+    {
+     "name": "Andrea Stolar",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://sites.google.com/su76.org/su76-org/school-resources/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2305280",
+   "name": "East Millinocket Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.eastmillinocketschools.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.eastmillinocketschools.org/browse/268575",
+    "https://www.eastmillinocketschools.org/o/ems/page/administration-main",
+    "https://www.eastmillinocketschools.org/page/administration"
+   ],
+   "people": [
+    {
+     "name": "Jan Neureuther",
+     "title": "Special Education Director",
+     "where": "Schenck",
+     "source": "https://www.eastmillinocketschools.org/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "F. John Montgomery",
+     "title": "Athletic Director",
+     "where": "Schenck",
+     "source": "https://www.eastmillinocketschools.org/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2305310",
+   "name": "Easton Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastonschools.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.eastonschools.org/",
+    "https://www.eastonschools.org/page/technology-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2305360",
+   "name": "Eastport Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eespanthers.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2307800",
+   "name": "Madawaska Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.madawaskaschools.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://madawaskaschools.org/o/msd",
+    "https://www.madawaskaschools.org/o/msd",
+    "https://www.madawaskaschools.org/o/msd/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Lise Pelletier",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.madawaskaschools.org/o/msd/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2308280",
+   "name": "Millinocket Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.millinocketschools.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.millinocketschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2310650",
+   "name": "RSU 83/MSAD 13",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sad13.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2310890",
+   "name": "RSU 86/MSAD 20",
+   "status": "found",
+   "pages": [
+    "https://www.msad20.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.msad20.org/curriculum",
+    "https://www.msad20.org/curriculum-instruction-and-assessme",
+    "https://www.msad20.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Melanie Blais",
+     "title": "Superintendent of Schools and Curriculum Coordinator MSAD 20",
+     "where": "district",
+     "source": "https://www.msad20.org/curriculum",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2311220",
+   "name": "RSU 30/MSAD 30",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/su107.org/aos90",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://sites.google.com/su107.org/aos90/PES/classrooms/special-education",
+    "https://sites.google.com/su107.org/aos90/PES/curriculum",
+    "https://sites.google.com/su107.org/aos90/district-offices/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2311610",
+   "name": "RSU 42/MSAD 42",
+   "status": "none_listed",
+   "pages": [
+    "http://www.msad42.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2311700",
+   "name": "RSU 45/MSAD 45",
+   "status": "none_listed",
+   "pages": [
+    "https://www.msad45.net/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2311730",
+   "name": "RSU 80/MSAD 04",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sad4.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.sad4.org/",
+    "https://www.sad4.org/page/under-construction-pchs-curriculum-and-grading"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2313980",
+   "name": "Wiscasset Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wiscassetschools.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.wiscassetschools.org/",
+    "https://www.wiscassetschools.org/events?id=66308893",
+    "https://www.wiscassetschools.org/o/wiscasset-school-department/page/budgets"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314762",
+   "name": "RSU 70/MSAD 70",
+   "status": "none_listed",
+   "pages": [
+    "https://msad70.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://msad70.org/contacts/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314838",
+   "name": "RSU 89",
+   "status": "found",
+   "pages": [
+    "https://www.rsu89.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.rsu89.org/page/special-education-services",
+    "https://www.rsu89.org/page/district-office"
+   ],
+   "people": [
+    {
+     "name": "Michelle Russell",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.rsu89.org/page/special-education-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

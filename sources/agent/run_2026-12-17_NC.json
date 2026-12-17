@@ -451,6 +451,286 @@
    "pages": [],
    "people": [],
    "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.williamsacademy.org/\", waiting until \"domconten"
+  },
+  {
+   "id": "3700078",
+   "name": "Evergreen Community Charter",
+   "status": "none_listed",
+   "pages": [
+    "https://www.evergreenccs.org/",
+    "https://www.evergreenccs.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700081",
+   "name": "Research Triangle Charter",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/research-triangle-charter-academy",
+    "https://www.nhaschools.com/schools/research-triangle-charter-academy/leadership",
+    "https://www.nhaschools.com/schools/research-triangle-charter-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700083",
+   "name": "Forsyth Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/forsyth-academy",
+    "https://www.nhaschools.com/schools/forsyth-academy/blog/lori-hill-celebrating-three-decades-of-heart",
+    "https://www.nhaschools.com/schools/forsyth-academy/leadership",
+    "https://www.nhaschools.com/schools/forsyth-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700084",
+   "name": "Greensboro Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/greensboro-academy",
+    "https://www.nhaschools.com/schools/greensboro-academy/leadership",
+    "https://www.nhaschools.com/schools/greensboro-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700086",
+   "name": "American Renaissance School",
+   "status": "none_listed",
+   "pages": [
+    "https://arsnc.org/",
+    "https://arsnc.org/curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700089",
+   "name": "Sugar Creek Charter",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700093",
+   "name": "Thomas Jefferson Classical Academy",
+   "status": "found",
+   "pages": [
+    "https://www.tjca.org/",
+    "https://www.tjca.org/apps/pages/index.jsp?uREC_ID=1903598&type=d&pREC_ID=2336649",
+    "https://www.tjca.org/apps/contact/",
+    "https://www.tjca.org/apps/pages/index.jsp?uREC_ID=1977976&type=d&pREC_ID=2125878"
+   ],
+   "people": [
+    {
+     "name": "Steven Jones",
+     "title": "Senior Director of Business and Athletics",
+     "where": "district",
+     "source": "https://www.tjca.org/apps/pages/index.jsp?uREC_ID=1903598&type=d&pREC_ID=2336649",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Thomas Andrews",
+     "title": "Academic Technology Coordinator and LEA Testing Coordinator",
+     "where": "district",
+     "source": "https://www.tjca.org/apps/pages/index.jsp?uREC_ID=1903598&type=d&pREC_ID=2336649",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700096",
+   "name": "Vance Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.vancecharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700097",
+   "name": "Raleigh Charter High School",
+   "status": "found",
+   "pages": [
+    "https://www.raleighcharterhs.org/",
+    "https://www.raleighcharterhs.org/adminteam",
+    "https://www.raleighcharterhs.org/curriculum",
+    "https://www.raleighcharterhs.org/spteam/special-programs",
+    "https://www.raleighcharterhs.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Ashley Anderson",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.raleighcharterhs.org/spteam/special-programs",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700099",
+   "name": "Quest Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.questcharter.org/",
+    "https://www.questcharter.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700101",
+   "name": "Washington Montessori",
+   "status": "found",
+   "pages": [
+    "https://www.wmpcs.org/",
+    "https://www.wmpcs.org/about_us/adminstration",
+    "https://www.wmpcs.org/schools_and_programs/special_services",
+    "https://www.wmpcs.org/contact_us"
+   ],
+   "people": [
+    {
+     "name": "Damon Walcott",
+     "title": "Assistant Director of Academics",
+     "where": "district",
+     "source": "https://www.wmpcs.org/about_us/adminstration",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Holton",
+     "title": "EC Coordinator",
+     "where": "district",
+     "source": "https://www.wmpcs.org/schools_and_programs/special_services",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700102",
+   "name": "Classical Charter Schools of Leland",
+   "status": "thin_page",
+   "pages": [
+    "http://ccsleland.net/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "3700103",
+   "name": "Alpha Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.alphaacademy.education/",
+    "https://www.alphaacademy.education/",
+    "https://www.alphaacademy.education/athletics/events/ascend-leadership/",
+    "https://www.alphaacademy.education/fayetteville-sea-cadets-october-2026-newsletter-leadership-service-and-community-engagement/",
+    "https://www.alphaacademy.education/student-support/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700104",
+   "name": "Piedmont Community Charter",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pccharter.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pccharter.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3700105",
+   "name": "Phoenix Academy Inc",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/phoenix-academy",
+    "https://www.nhaschools.com/schools/phoenix-academy/leadership",
+    "https://www.nhaschools.com/schools/phoenix-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700106",
+   "name": "Success Institute Charter School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://successinstitutecharter.com/\nCall log:\nnavigating to \"http://successinst"
+  },
+  {
+   "id": "3700107",
+   "name": "Metrolina Regional Scholars Academy",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700108",
+   "name": "Cape Fear Center for Inquiry",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700109",
+   "name": "Bethel Hill Charter",
+   "status": "found",
+   "pages": [
+    "https://www.bethelhill.net/",
+    "https://www.bethelhill.net/article/3231118",
+    "https://www.bethelhill.net/page/local-exceptional-children-department-contacts",
+    "https://www.bethelhill.net/staff"
+   ],
+   "people": [
+    {
+     "name": "Janet Mayo",
+     "title": "Director of Exceptional Children",
+     "where": "district",
+     "source": "https://www.bethelhill.net/page/local-exceptional-children-department-contacts",
+     "confidence": "high"
+    },
+    {
+     "name": "Suzanne Boyette",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.bethelhill.net/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700110",
+   "name": "Bethany Community School",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bcswolves.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bcswolves.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
   }
  ]
 }

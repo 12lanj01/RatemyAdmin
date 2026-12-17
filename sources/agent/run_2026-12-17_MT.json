@@ -210,6 +210,245 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3028590",
+   "name": "Wolf Point Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wolfpointschools.org/",
+    "https://www.wolfpointschools.org/page/publishedcurriculummaps"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3028770",
+   "name": "White Sulphur Spgs K-12",
+   "status": "none_listed",
+   "pages": [
+    "https://www.whitesulphur.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3000002",
+   "name": "Somers Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.somersdist29.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3000006",
+   "name": "Broadus Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.broadus.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3000008",
+   "name": "Ashland Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/ashlandpublicschool.com/aps-district-site/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3000090",
+   "name": "Noxon Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.noxonschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3000096",
+   "name": "North Star Elem",
+   "status": "thin_page",
+   "pages": [
+    "https://sites.google.com/nsschools.org/home/home-"
+   ],
+   "people": [],
+   "note": "title: 'Home of the Knights!'; text: 'Skip to main content Skip to navigation Home of the Knights! Home PageOur DistrictSchool Board & PolicySchools & AcademicsMore 404 The page you have entered doe'"
+  },
+  {
+   "id": "3000100",
+   "name": "Mont Sch for Deaf Blind",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://msdb.mt.gov/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "3000932",
+   "name": "Shields Valley Elem",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.shieldsvalleyschools.com/\nCall log:\nnavigating to \"http://www.shield"
+  },
+  {
+   "id": "3001710",
+   "name": "Absarokee Elem",
+   "status": "thin_page",
+   "pages": [
+    "https://hgunderson6.wixsite.com/absarokee-schools"
+   ],
+   "people": [],
+   "note": "title: '404 Error: Page Not Found | Wix.com'; text: 'Product Solutions Resources Domains Pricing Wix Studio Enterprise Start for free ERROR: PAGE NOT FOUND 404 This page isn\u2019t available. Go to Wix.com'"
+  },
+  {
+   "id": "3002070",
+   "name": "Anderson Elem",
+   "status": "thin_page",
+   "pages": [
+    "http://www.andersonmt.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'NGINX Proxy - Ready'"
+  },
+  {
+   "id": "3002220",
+   "name": "Arlee Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.arleeschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3002300",
+   "name": "Arrowhead Elem",
+   "status": "thin_page",
+   "pages": [
+    "http://www.arrowheadk8.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.41.210.68:1797482197.382"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'arrowheadk8.com Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable co'"
+  },
+  {
+   "id": "3002430",
+   "name": "Augusta Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.augustaschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3002850",
+   "name": "Smith Valley Elem",
+   "status": "found",
+   "pages": [
+    "https://www.smithvalleyschool.org/",
+    "https://www.smithvalleyschool.org/about-svs/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Ms. Evenson",
+     "title": "Special Education - Title I / Test Coordinator",
+     "where": "district",
+     "source": "https://www.smithvalleyschool.org/about-svs/staff-directory",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3003820",
+   "name": "Bigfork Elem",
+   "status": "found",
+   "pages": [
+    "https://bigforkschools.org/",
+    "https://bigforkschools.org/athletics-department/",
+    "https://bigforkschools.org/departments/",
+    "https://bigforkschools.org/departments/child-nutrition-food-services/",
+    "https://bigforkschools.org/departments/maintenance/"
+   ],
+   "people": [
+    {
+     "name": "Matt Porrovecchio",
+     "title": "Activities Coordinator and Athletics Director",
+     "where": "district",
+     "source": "https://bigforkschools.org/athletics-department/",
+     "confidence": "high"
+    },
+    {
+     "name": "Carol Venegas",
+     "title": "Middle School Activities Coordinator",
+     "where": "Bigfork Middle School",
+     "source": "https://bigforkschools.org/athletics-department/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3004260",
+   "name": "Bonner Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bonner.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3004380",
+   "name": "Boulder Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bgs.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3004440",
+   "name": "Box Elder Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.boxelderbears.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3005010",
+   "name": "Brockton Elem",
+   "status": "found",
+   "pages": [
+    "https://www.brockton.k12.mt.us/",
+    "https://www.brockton.k12.mt.us/contact",
+    "https://www.brockton.k12.mt.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Emerson Young",
+     "title": "Activities Director",
+     "where": "district",
+     "source": "https://www.brockton.k12.mt.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

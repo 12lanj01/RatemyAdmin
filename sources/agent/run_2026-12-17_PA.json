@@ -306,6 +306,416 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "4202670",
+   "name": "Athens Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.athensasd.k12.pa.us/",
+    "https://www.athensasd.k12.pa.us/Administration.aspx",
+    "https://www.athensasd.k12.pa.us/BuildingsandGroundsDepartment.aspx",
+    "https://www.athensasd.k12.pa.us/CurriculumandInstruction.aspx",
+    "https://www.athensasd.k12.pa.us/SpecialEducation.aspx"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Maryellen Rhodes",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.athensasd.k12.pa.us/Administration.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Corey Mosher",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.athensasd.k12.pa.us/Administration.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Cody White",
+     "title": "Athletic Supervisor",
+     "where": "Athens Area High School",
+     "source": "https://www.athensasd.k12.pa.us/Administration.aspx",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jodi McDaniel",
+     "title": "Student Services Coordinators",
+     "where": "district",
+     "source": "https://www.athensasd.k12.pa.us/SpecialEducation.aspx",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Katie Coe",
+     "title": "Student Services Coordinators",
+     "where": "district",
+     "source": "https://www.athensasd.k12.pa.us/SpecialEducation.aspx",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4202790",
+   "name": "Avon Grove SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.avongrove.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.avongrove.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "4202820",
+   "name": "Avonworth SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.avonworth.k12.pa.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.avonworth.k12.pa.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "4203120",
+   "name": "Beaver Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.basd.k12.pa.us/",
+    "https://www.basd.k12.pa.us/Administration.aspx",
+    "https://www.basd.k12.pa.us/BusinessOffice.aspx",
+    "https://www.basd.k12.pa.us/StudentServices.aspx",
+    "https://www.basd.k12.pa.us/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Elizabeth Altenhof",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.basd.k12.pa.us/Administration.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4203210",
+   "name": "Belle Vernon Area SD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.bellevernonarea.net/bvasd/site/default.asp\nCall log:\nnavigating to \""
+  },
+  {
+   "id": "4203480",
+   "name": "Berwick Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.berwicksd.org/",
+    "https://www.berwicksd.org/page/curriculum-maps-resources",
+    "https://www.berwicksd.org/page/special-education",
+    "https://www.berwicksd.org/page/student-services",
+    "https://www.berwicksd.org/page/teaching-learning"
+   ],
+   "people": [
+    {
+     "name": "Dr. Elizabeth Shotwell",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.berwicksd.org/page/teaching-learning",
+     "confidence": "high"
+    },
+    {
+     "name": "Pamela N. Hegland",
+     "title": "Director of Student Services and Special Education",
+     "where": "district",
+     "source": "https://www.berwicksd.org/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Pamela N. Hegland",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.berwicksd.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4203630",
+   "name": "Big Beaver Falls Area SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tigerweb.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tigerweb.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "4203688",
+   "name": "Blackhawk SD",
+   "status": "found",
+   "pages": [
+    "https://www.bsd.k12.pa.us/",
+    "https://www.bsd.k12.pa.us/",
+    "https://www.bsd.k12.pa.us/CurriculumandAssessment.aspx",
+    "https://www.bsd.k12.pa.us/DistrictAdministration.aspx",
+    "https://www.bsd.k12.pa.us/StudentServices.aspx"
+   ],
+   "people": [
+    {
+     "name": "Dr. Trisha Huston",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.bsd.k12.pa.us/DistrictAdministration.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Jim Riggio",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.bsd.k12.pa.us/DistrictAdministration.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Trisha Huston",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.bsd.k12.pa.us/StudentServices.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4203750",
+   "name": "River Valley SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rivervalleysd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rivervalleysd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "4203870",
+   "name": "Blue Mountain SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bmsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4204020",
+   "name": "Bradford Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.bradfordareaschools.org/"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Morgan",
+     "title": "Director of Special Education for Section 504 of the Rehabilitation Act of 1973",
+     "where": "district",
+     "source": "https://www.bradfordareaschools.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4204140",
+   "name": "Brentwood Borough SD",
+   "status": "found",
+   "pages": [
+    "https://www.bb-sd.com/",
+    "https://www.bb-sd.com/",
+    "https://www.bb-sd.com/BusinessOffice.aspx",
+    "https://www.bb-sd.com/SpecialEducation.aspx",
+    "https://www.bb-sd.com/ContactUs.aspx"
+   ],
+   "people": [
+    {
+     "name": "Alexandra Rendulic",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.bb-sd.com/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ali Rendulic",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.bb-sd.com/BusinessOffice.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4204320",
+   "name": "Brookville Area SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.basd.us/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4204710",
+   "name": "California Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.calsd.org/",
+    "https://calsd.org/admin-directory",
+    "https://www.calsd.org/departments",
+    "https://www.calsd.org/student-services",
+    "https://calsd.org/caes-staff"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Hoesly",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://calsd.org/admin-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Darwin Manges",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://calsd.org/admin-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4204860",
+   "name": "Camp Hill SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.camphillsd.k12.pa.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.camphillsd.k12.pa.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "4205340",
+   "name": "Central Cambria SD",
+   "status": "found",
+   "pages": [
+    "https://www.cencam.org/",
+    "https://www.cencam.org/apps/pages/index.jsp?uREC_ID=1073038&type=d&pREC_ID=1364575",
+    "https://www.cencam.org/apps/pages/index.jsp?uREC_ID=1074371&type=d&pREC_ID=1365383",
+    "https://www.cencam.org/apps/staff/",
+    "https://www.cencam.org/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Melissa Shaffer",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.cencam.org/apps/pages/index.jsp?uREC_ID=1074371&type=d&pREC_ID=1365383",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4205700",
+   "name": "Chartiers Valley SD",
+   "status": "found",
+   "pages": [
+    "https://www.cvsd.net/",
+    "https://www.cvsd.net/apps/pages/index.jsp?uREC_ID=4472745&type=d&pREC_ID=2750275",
+    "https://www.cvsd.net/apps/pages/index.jsp?uREC_ID=4472749&type=d&pREC_ID=2750289",
+    "https://www.cvsd.net/apps/pages/index.jsp?uREC_ID=4472749&type=d&pREC_ID=2750298",
+    "https://www.cvsd.net/apps/pages/index.jsp?uREC_ID=4473500&type=d&pREC_ID=2750278"
+   ],
+   "people": [
+    {
+     "name": "Leah Sylvis",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.cvsd.net/apps/pages/index.jsp?uREC_ID=4472749&type=d&pREC_ID=2750289",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4206360",
+   "name": "Columbia Borough SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.columbiabsd.org/",
+    "https://www.columbiabsd.org/page/cbsd-curriculum",
+    "https://www.columbiabsd.org/page/curriculum",
+    "https://www.columbiabsd.org/page/pupil-services",
+    "https://www.columbiabsd.org/page/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4206590",
+   "name": "Conneaut SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.conneautsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.conneautsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "4206780",
+   "name": "Conrad Weiser Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.conradweiser.org/",
+    "https://www.conradweiser.org/o/cwasd/page/leadership-team",
+    "https://www.conradweiser.org/page/district-administration",
+    "https://www.conradweiser.org/page/information-technology-department-page",
+    "https://www.conradweiser.org/page/special-education-services"
+   ],
+   "people": [
+    {
+     "name": "Dr. Robin Romero",
+     "title": "Director of Special Education Services",
+     "where": "district",
+     "source": "https://www.conradweiser.org/page/special-education-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Chris Kline",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.conradweiser.org/o/cwasd/page/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Alissa Sweigart",
+     "title": "Director of Accountability & Innovation",
+     "where": "district",
+     "source": "https://www.conradweiser.org/o/cwasd/page/leadership-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

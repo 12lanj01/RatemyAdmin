@@ -258,6 +258,302 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "5099921",
+   "name": "Missisquoi Valley School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.fnwsu.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "5099922",
+   "name": "Franklin West Supervisory Union",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_EMPTY_RESPONSE at http://www.franklinwestsu.org/\nCall log:\nnavigating to \"http://www.franklinwestsu."
+  },
+  {
+   "id": "5099923",
+   "name": "Maple Run Supervisory District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.fcsuvt.org/\nCall log:\nnavigating to \"http://www.fcsuvt.org/\", waitin"
+  },
+  {
+   "id": "5099924",
+   "name": "Grand Isle Supervisory Union",
+   "status": "found",
+   "pages": [
+    "https://www.gisu.org/",
+    "https://www.gisu.org/staff"
+   ],
+   "people": [
+    {
+     "name": "NICK DEVITA",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.gisu.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "JENNIFER O'NEIL",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.gisu.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5099925",
+   "name": "Lamoille North Supervisory Union",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://lnsu.cloudaccess.net/\nCall log:\nnavigating to \"http://lnsu.cloudaccess.n"
+  },
+  {
+   "id": "5099926",
+   "name": "Lamoille South Supervisory Union",
+   "status": "found",
+   "pages": [
+    "https://www.lamoillesouth.org/",
+    "https://www.lamoillesouth.org/central-office"
+   ],
+   "people": [
+    {
+     "name": "Karen Fredericks",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.lamoillesouth.org/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Hudak",
+     "title": "Director of Student Services & Homeless Liaison",
+     "where": "district",
+     "source": "https://www.lamoillesouth.org/central-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5099927",
+   "name": "Orange East Supervisory Union",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oesu.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oesu.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "5099928",
+   "name": "Orange Southwest Supervisory Union",
+   "status": "thin_page",
+   "pages": [
+    "https://www.orangesouthwest.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.orangesouthwest.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "5099930",
+   "name": "White River Valley Supervisory Union",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.owsu.org/\nCall log:\nnavigating to \"http://www.owsu.org/\", waiting un"
+  },
+  {
+   "id": "5099931",
+   "name": "North Country Supervisory Union",
+   "status": "found",
+   "pages": [
+    "https://www.ncsuvt.org/",
+    "http://www.ncsuvt.org/115931_2",
+    "https://www.ncsuvt.org/13272_1",
+    "https://www.ncsuvt.org/47203_2",
+    "https://www.ncsuvt.org/13266_1"
+   ],
+   "people": [
+    {
+     "name": "Celine Cote",
+     "title": "Special Education Coordinator",
+     "where": "North Country Union High School",
+     "source": "http://www.ncsuvt.org/13266_1",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Damato",
+     "title": "Assistant Director for Adult Education",
+     "where": "North Country Career Center",
+     "source": "http://www.ncsuvt.org/13266_1",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5099932",
+   "name": "Washington Central Supervisory District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.wcsuonline.org/\nCall log:\nnavigating to \"http://www.wcsuonline.org/\""
+  },
+  {
+   "id": "5099933",
+   "name": "Mill River Unified Union Supervisory District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.rssu.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5099934",
+   "name": "Orleans Central Supervisory Union",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ocsu.org/",
+    "https://www.ocsu.org/page/ocsu-curric-map"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5099935",
+   "name": "Orleans Southwest Supervisory Union",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ossu.org/en-US",
+    "https://www.ossu.org/board-administration-including-reports-59954fc1",
+    "https://www.ossu.org/en-US/human-resources-department-108d680c/current-job-openings-904bcbc1",
+    "https://www.ossu.org/en-US/human-resources-department-108d680c/volunteer-opportunities-01a31545"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5099936",
+   "name": "Rutland Northeast Supervisory Union",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rnesu.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5099940",
+   "name": "Rutland City Supervisory District",
+   "status": "thin_page",
+   "pages": [
+    "https://rutlandcitypublicschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'rutlandcitypublicschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "5099942",
+   "name": "Harwood Unified Union Supervisory District",
+   "status": "found",
+   "pages": [
+    "https://huusd.org/",
+    "https://huusd.org/curriculum",
+    "https://huusd.org/student-support-services",
+    "https://huusd.org/contact",
+    "https://huusd.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Jon Berliner",
+     "title": "Director of Special Ed. and Student Svcs",
+     "where": "district",
+     "source": "https://huusd.org/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Mandy Couturier",
+     "title": "Director of MTSS",
+     "where": "district",
+     "source": "https://huusd.org/student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5099946",
+   "name": "Windham Central Supervisory Union",
+   "status": "found",
+   "pages": [
+    "https://www.windhamcentral.org/",
+    "https://www.windhamcentral.org/central-office",
+    "https://www.windhamcentral.org/central-office-staff-directory",
+    "https://www.windhamcentral.org/curriculum-and-instruction",
+    "https://www.windhamcentral.org/it-department"
+   ],
+   "people": [
+    {
+     "name": "David Cohn",
+     "title": "Director of SEL, Equity and Wellness",
+     "where": "district",
+     "source": "https://www.windhamcentral.org/central-office-staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michele Hartje",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.windhamcentral.org/central-office-staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jen McKusick",
+     "title": "Executive Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.windhamcentral.org/central-office-staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Renee Merluzzi",
+     "title": "Curriculum Coordinator, Director of Curriculum",
+     "where": "district",
+     "source": "https://www.windhamcentral.org/central-office-staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5099947",
+   "name": "Windham Northeast Supervisory Union",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wnesu.org/Pages/index"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wnesu.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "5099948",
+   "name": "Windham Southeast Supervisory Union",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.wssu.k12.vt.us/\", waiting until \"domcontentload"
   }
  ]
 }

@@ -434,6 +434,346 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.wlake.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3904511",
+   "name": "Wilmington City",
+   "status": "found",
+   "pages": [
+    "https://www.wilmingtoncityschools.com/",
+    "https://www.wilmingtoncityschools.com/departments/administration/index",
+    "https://www.wilmingtoncityschools.com/departments/communication/index",
+    "https://www.wilmingtoncityschools.com/departments/curriculum/index",
+    "https://www.wilmingtoncityschools.com/departments/enrollment/index"
+   ],
+   "people": [
+    {
+     "name": "Nicole Quallen",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.wilmingtoncityschools.com/departments/curriculum/index",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904519",
+   "name": "Amherst Exempted Village",
+   "status": "none_listed",
+   "pages": [
+    "https://www.amherstk12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904528",
+   "name": "Chagrin Falls Exempted Village",
+   "status": "found",
+   "pages": [
+    "https://www.chagrinschools.org/",
+    "https://www.chagrinschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Zack Simchon",
+     "title": "Year Long Substitute /MS Athletic Director",
+     "where": "Chagrin Falls Middle School",
+     "source": "https://www.chagrinschools.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904539",
+   "name": "Granville Exempted Village",
+   "status": "thin_page",
+   "pages": [
+    "https://www.granvilleschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.granvilleschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904543",
+   "name": "Indian Hill Exempted Village",
+   "status": "thin_page",
+   "pages": [
+    "http://indianhillschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Indian Hill Exempted Village School District'; text: 'INDIAN HILL EXEMPTED VILLAGE SCHOOL DISTRICT Leaders as Doers \u00b7 Learners as Individuals \u00b7 Learners as Whole Child beINFORMED TUESDAY, MAY 4, 2027 $50 MILLION BO'"
+  },
+  {
+   "id": "3904554",
+   "name": "Newcomerstown Exempted Village",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nctschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904555",
+   "name": "New Richmond Exempted Village",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nrschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904556",
+   "name": "Newton Falls Exempted Village",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.newton-falls.k12.oh.us/\", waiting until \"domcon"
+  },
+  {
+   "id": "3904557",
+   "name": "Paulding Exempted Village",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pauldingschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pauldingschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3904561",
+   "name": "Tipp City Exempted Village",
+   "status": "found",
+   "pages": [
+    "https://www.tippcityschools.com/",
+    "https://www.tippcityschools.com/page/curriculum-home",
+    "https://www.tippcityschools.com/page/curriculum-maps",
+    "https://www.tippcityschools.com/page/office-for-exceptional-children-copy",
+    "https://www.tippcityschools.com/staff"
+   ],
+   "people": [
+    {
+     "name": "Megan Campbell",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.tippcityschools.com/page/office-for-exceptional-children-copy",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904564",
+   "name": "Wauseon Exempted Village",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/wauseonindians.org/wevs/home",
+    "https://sites.google.com/wauseonindians.org/wevs/departments",
+    "https://sites.google.com/wauseonindians.org/wevs/departments/operations",
+    "https://sites.google.com/wauseonindians.org/wevs/departments/superintendent"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904576",
+   "name": "Bath Local",
+   "status": "found",
+   "pages": [
+    "https://www.bathwildcats.org/",
+    "https://www.bathwildcats.org/article/3231621",
+    "https://www.bathwildcats.org/o/bls/page/music-department",
+    "https://www.bathwildcats.org/o/bls/page/student-services",
+    "https://www.bathwildcats.org/page/music-department"
+   ],
+   "people": [
+    {
+     "name": "Jeremy Clark",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.bathwildcats.org/o/bls/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904579",
+   "name": "Shawnee Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.limashawnee.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904585",
+   "name": "Buckeye Local",
+   "status": "found",
+   "pages": [
+    "https://www.buckeyeschools.info/",
+    "https://www.buckeyeschools.info/Our-District/Central-Office/Pupil-Services/Special-Education/index.html",
+    "https://www.buckeyeschools.info/Our-District/Central-Office/Pupil-Services/index.html",
+    "https://www.buckeyeschools.info/Contact-Info/Staff-Directory/index.html",
+    "https://www.buckeyeschools.info/Staff/Laptop-Power-Save-Instructions/index.html"
+   ],
+   "people": [
+    {
+     "name": "Jenny Riedel",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.buckeyeschools.info/Our-District/Central-Office/Pupil-Services/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Danyel Ryan",
+     "title": "Director of Pupil Services and Personnel",
+     "where": "district",
+     "source": "https://www.buckeyeschools.info/Our-District/Central-Office/Pupil-Services/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Sally Bradley",
+     "title": "BMS LINKAGE COORDINATOR",
+     "where": "Braden Middle School",
+     "source": "https://www.buckeyeschools.info/Contact-Info/Staff-Directory/index.html",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904591",
+   "name": "Federal Hocking Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fedhock.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904592",
+   "name": "Trimble Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.trimble.k12.oh.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904603",
+   "name": "Eastern Local School District",
+   "status": "found",
+   "pages": [
+    "https://www.elsd.us/",
+    "https://www.elsd.us/CentralOfficeStaff.aspx",
+    "https://www.elsd.us/MaintenanceDepartment.aspx",
+    "https://www.elsd.us/SpecialEducation.aspx",
+    "https://www.elsd.us/"
+   ],
+   "people": [
+    {
+     "name": "Brandy Pitzer",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.elsd.us/SpecialEducation.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904606",
+   "name": "Western Brown Local",
+   "status": "found",
+   "pages": [
+    "https://www.wb.k12.oh.us/",
+    "https://www.wb.k12.oh.us/",
+    "https://www.wb.k12.oh.us/Curriculum.aspx",
+    "https://www.wb.k12.oh.us/SpecialEducation.aspx",
+    "https://www.wb.k12.oh.us/DistrictWideDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Mr. Greg Barlow",
+     "title": "Federal Programs Coordinator",
+     "where": "district",
+     "source": "https://www.wb.k12.oh.us/Curriculum.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Armstrong, Mrs Sabrina",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.wb.k12.oh.us/DistrictWideDirectory.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Perry, Andrea",
+     "title": "Assistant Special Ed Director",
+     "where": "district",
+     "source": "https://www.wb.k12.oh.us/DistrictWideDirectory.aspx",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Osborne, Vicky",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.wb.k12.oh.us/DistrictWideDirectory.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904625",
+   "name": "Northeastern Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nelsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nelsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3904631",
+   "name": "Bethel-Tate Local",
+   "status": "found",
+   "pages": [
+    "https://www.betheltate.org/",
+    "https://www.betheltate.org/article/3215545",
+    "https://www.betheltate.org/o/btls/page/contact-us",
+    "https://www.betheltate.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Mary Tucker",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.betheltate.org/article/3215545",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Beth Tucker",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.betheltate.org/o/btls/page/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }
