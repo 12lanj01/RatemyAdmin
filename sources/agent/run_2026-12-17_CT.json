@@ -1430,6 +1430,289 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "0903570",
+   "name": "Regional School District 11",
+   "status": "found",
+   "pages": [
+    "https://www.parishhill.org/",
+    "https://www.parishhill.org/acedamics/curriculum-maps/",
+    "https://www.parishhill.org/curriculum-2/",
+    "https://www.parishhill.org/departments/guidance/",
+    "https://www.parishhill.org/departments/guidance/financial-aid/"
+   ],
+   "people": [
+    {
+     "name": "Darcy Baran",
+     "title": "Director of School Counseling",
+     "where": "Parish Hill Middle/High School",
+     "source": "https://www.parishhill.org/departments/guidance/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0903780",
+   "name": "Regional School District 09",
+   "status": "found",
+   "pages": [
+    "https://www.er9.org/",
+    "https://www.er9.org/282417_2",
+    "https://www.er9.org/administrationcentraloffice",
+    "https://www.er9.org/departments",
+    "https://www.er9.org/specialservices"
+   ],
+   "people": [
+    {
+     "name": "Elizabeth Stewart",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.er9.org/administrationcentraloffice",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacia Piskura",
+     "title": "ER9 IEP Coordinator",
+     "where": "district",
+     "source": "https://www.er9.org/specialservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelli Pollock",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.er9.org/specialservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Hankla",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.er9.org/specialservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Chrissy Martinez",
+     "title": "Supervisor of Special Education",
+     "where": "Joel Barlow High School",
+     "source": "https://www.er9.org/specialservices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0903900",
+   "name": "Salem School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.salemschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.salemschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0903930",
+   "name": "Salisbury School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.salisburycentral.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0903960",
+   "name": "Scotland School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0904020",
+   "name": "Sharon School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sharoncenterschool.org/",
+    "https://www.sharoncenterschool.org/apps/pages/index.jsp?uREC_ID=4460651&type=d&pREC_ID=2727805",
+    "https://www.sharoncenterschool.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0904080",
+   "name": "Sherman School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.shermanschool.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.shermanschool.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0904260",
+   "name": "Sprague School District",
+   "status": "found",
+   "pages": [
+    "https://saylesschool.org/",
+    "https://saylesschool.org/resources/curriculum-and-programs",
+    "https://saylesschool.org/contact-us",
+    "https://saylesschool.org/contact-us/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Ms. Farley",
+     "title": "Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://saylesschool.org/contact-us/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0904650",
+   "name": "Union School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.union.k12.ct.us/"
+   ],
+   "people": [],
+   "note": "title: 'Error 403 - Forbidden'; text: \"Error 403 - Forbidden You don't have permission to access the requested resource. Please contact the web site owner for further assistance.\""
+  },
+  {
+   "id": "0904710",
+   "name": "Voluntown School District",
+   "status": "found",
+   "pages": [
+    "https://www.voluntownct.org/",
+    "https://www.voluntownct.org/student_services",
+    "https://www.voluntownct.org/directory"
+   ],
+   "people": [
+    {
+     "name": "Dr. Lloyd Johnson",
+     "title": "Director of Special Education",
+     "where": "Voluntown Elementary School",
+     "source": "https://www.voluntownct.org/student_services",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Kelly",
+     "title": "MTSS Coordinator and Interventionist",
+     "where": "Voluntown Elementary School",
+     "source": "https://www.voluntownct.org/student_services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0905310",
+   "name": "Woodbridge School District",
+   "status": "none_listed",
+   "pages": [
+    "https://connecticutschools.us/districts/woodbridge-public-schools/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0905371",
+   "name": "Norwich Free Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nfaschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nfaschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0905372",
+   "name": "The Gilbert School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gilbertschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gilbertschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0905373",
+   "name": "The Woodstock Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.woodstockacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.woodstockacademy.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "0905375",
+   "name": "Edmonds Cofield Preparatory Academy for Young Men Inc. Distr",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www./\nCall log:\nnavigating to \"http://www./\", waiting until \"domcontentl"
+  },
+  {
+   "id": "0905376",
+   "name": "Stamford Big Picture Learning Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sbpla.org/",
+    "https://www.sbpla.org/curriculum",
+    "https://www.sbpla.org/appointments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900004",
+   "name": "Unified School District #2",
+   "status": "none_listed",
+   "pages": [
+    "https://portal.ct.gov/dcf?language=en_US",
+    "https://portal.ct.gov/dcf/knowledge-base/articles/internal-offices-and-departments/office-of-community-relations/office-of-community-relations",
+    "https://portal.ct.gov/dcf/knowledge-base/articles/training/medication-administration-certification-training-directions",
+    "https://portal.ct.gov/dcf/contact-us",
+    "https://portal.ct.gov/dcf/contact-us/contact-us-form"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900026",
+   "name": "Department of Social Services",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_ADDRESS_UNREACHABLE at http://www.dss.state.ct.us/\nCall log:\nnavigating to \"http://www.dss.state.ct."
+  },
+  {
+   "id": "0900225",
+   "name": "Office of Higher Education",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ctohe.org/",
+    "https://www.ctohe.org/ContactUs.shtml"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900227",
+   "name": "Department of Aging and Disability Services",
+   "status": "thin_page",
+   "pages": [
+    "http://www.ct.gov/dors/site/default.asp"
+   ],
+   "people": [],
+   "note": "title: 'Information Page'; text: 'The URL is invalid or the pointer does not exist, Clear browser cache and try again.'"
   }
  ]
 }

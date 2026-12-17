@@ -1226,6 +1226,306 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2005700",
+   "name": "Atchison Co Comm Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd377.org/",
+    "https://www.usd377.org/administration",
+    "https://www.usd377.org/administration-district-leadership",
+    "https://www.usd377.org/curriculum-resources-use-multiple-l",
+    "https://www.usd377.org/department-heads-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2005800",
+   "name": "Ell-Saline",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ellsaline.org/",
+    "https://www.ellsaline.org/vnews/display.v/ContactUs",
+    "https://www.ellsaline.org/vnews/display.v/SEC/District%20Office",
+    "https://www.ellsaline.org/vnews/display.v/SEC/District%20Office%7CBOE",
+    "https://www.ellsaline.org/vnews/display.v/SEC/District%20Office%7CBOE%3E%3EBOE%20Minutes"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2005850",
+   "name": "Ellis",
+   "status": "found",
+   "pages": [
+    "https://www.usd388.com/",
+    "https://www.usd388.com/page/district-office",
+    "https://www.usd388.com/staff"
+   ],
+   "people": [
+    {
+     "name": "BRANDON ARMBRUSTER",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.usd388.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2006060",
+   "name": "Mission Valley",
+   "status": "found",
+   "pages": [
+    "https://www.mv330.org/",
+    "https://www.mv330.org/o/district/page/special-services-updates",
+    "https://www.mv330.org/staff"
+   ],
+   "people": [
+    {
+     "name": "SEAN COCHRAN",
+     "title": "Director of Special Services/MIS Clerk",
+     "where": "district",
+     "source": "https://www.mv330.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2006120",
+   "name": "Eureka",
+   "status": "found",
+   "pages": [
+    "https://www.usd389.net/",
+    "https://www.usd389.net/vnews/display.v/SEC/District%7CDistrict%20Curriculum",
+    "https://www.usd389.net/vnews/display.v/SEC/District%7CDistrict%20Special%20Education",
+    "https://www.usd389.net/vnews/display.v/SEC/EJSHS%7CAdministration",
+    "https://www.usd389.net/vnews/display.v/SEC/Marshall%20Elementary%7CAdministration"
+   ],
+   "people": [
+    {
+     "name": "Stacy Coulter",
+     "title": "K-12 District Curriculum Director",
+     "where": "district",
+     "source": "https://www.usd389.net/vnews/display.v/SEC/Marshall%20Elementary%7CAdministration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2006210",
+   "name": "Fowler",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd225.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2006510",
+   "name": "Southern Cloud",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_RESET at http://www.sc334.org/\nCall log:\nnavigating to \"http://www.sc334.org/\", waiting u"
+  },
+  {
+   "id": "2006570",
+   "name": "Goessel",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd411.org/",
+    "https://www.usd411.org/vnews/display.v/SEC/District%20Office",
+    "https://www.usd411.org/vnews/display.v/SEC/District%20Office%7CAccountability%20Report",
+    "https://www.usd411.org/vnews/display.v/SEC/District%20Office%7CAlumni",
+    "https://www.usd411.org/vnews/display.v/SEC/District%20Office%7CAlumni%3E%3EAlumni%20News"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2006630",
+   "name": "Wheatland",
+   "status": "none_listed",
+   "pages": [
+    "https://www.thunderhawks.net/",
+    "https://www.thunderhawks.net/district-office"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2006690",
+   "name": "Greeley County Schools",
+   "status": "thin_page",
+   "pages": [
+    "http://www.tribuneschools.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'NGINX Proxy - Ready'"
+  },
+  {
+   "id": "2006720",
+   "name": "Kiowa County",
+   "status": "found",
+   "pages": [
+    "https://www.usd422.org/",
+    "https://www.usd422.org/vnews/display.v/SEC/KCJH%7CCounselor%20Page%3E%3EGuidance%20Curriculum",
+    "https://www.usd422.org/vnews/display.v/SEC/KCES%7CStaff%20Directory",
+    "https://www.usd422.org/vnews/display.v/SEC/KCHS%7CStaff%20Directory",
+    "https://www.usd422.org/vnews/display.v/SEC/KCJH%7CStaff%20Directory"
+   ],
+   "people": [
+    {
+     "name": "Nikki Powell",
+     "title": "ITV Supervisor",
+     "where": "KCHS",
+     "source": "https://www.usd422.org/vnews/display.v/SEC/KCHS%7CStaff%20Directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Peter Blanton",
+     "title": "Activities/Transportation Director",
+     "where": "KCHS",
+     "source": "https://www.usd422.org/vnews/display.v/SEC/KCHS%7CStaff%20Directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Peter Blanton",
+     "title": "Activities/Transportation Director",
+     "where": "KCJH",
+     "source": "https://www.usd422.org/vnews/display.v/SEC/KCJH%7CStaff%20Directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2006780",
+   "name": "Grinnell Public Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.usd291.com/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "2006870",
+   "name": "Hamilton",
+   "status": "thin_page",
+   "pages": [
+    "http://www.hamilton390.net/"
+   ],
+   "people": [],
+   "note": "title: ''; text: '403 Forbidden Request forbidden by administrative rules.'"
+  },
+  {
+   "id": "2007260",
+   "name": "Graham County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd281.com/",
+    "https://www.usd281.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2007290",
+   "name": "Durham-Hillsboro-Lehigh",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd410.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2007500",
+   "name": "West Elk",
+   "status": "none_listed",
+   "pages": [
+    "https://westelk.us/",
+    "https://westelk.us/administrator-directory",
+    "https://westelk.us/district-directory",
+    "https://westelk.us/elementary-faculty-directory"
+   ],
+   "people": [],
+   "note": "skip https://westelk.us/312017_2: Error; "
+  },
+  {
+   "id": "2007530",
+   "name": "Hoxie Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.hoxie.org/",
+    "https://www.hoxie.org/vnews/display.v/SEC/Grade%20School%7CTeachers%3E%3ETice%2C%20Kellie%20-%20SEL/Instructional%20Coach",
+    "https://www.hoxie.org/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Kellie Tice",
+     "title": "5th and 6th Grade ELA/District Test Coordinator",
+     "where": "district",
+     "source": "https://www.hoxie.org/vnews/display.v/SEC/Grade%20School%7CTeachers%3E%3ETice%2C%20Kellie%20-%20SEL/Instructional%20Coach",
+     "confidence": "high"
+    },
+    {
+     "name": "Tennille Giancola",
+     "title": "CTE/IPS/Testing Coordinator",
+     "where": "district",
+     "source": "https://www.hoxie.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Lance Baar",
+     "title": "JH/HS Athletic Director",
+     "where": "district",
+     "source": "https://www.hoxie.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2007680",
+   "name": "Ingalls",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://ingallsusd477.com/\nCall log:\nnavigating to \"http://ingallsusd477.com/\", "
+  },
+  {
+   "id": "2007710",
+   "name": "Inman",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd448.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2007750",
+   "name": "Jayhawk",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usd346.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

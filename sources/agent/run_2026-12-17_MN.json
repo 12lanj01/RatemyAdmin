@@ -1180,6 +1180,247 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2723550",
+   "name": "MARSHALL COUNTY CENTRAL SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newfolden.k12.mn.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2728170",
+   "name": "Pelican Rapids Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pelicanrapids.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pelicanrapids.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "2728970",
+   "name": "Pine River-Backus School District",
+   "status": "thin_page",
+   "pages": [
+    "http://prbschools.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.137:1797513755.907"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'prbschools.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable coo'"
+  },
+  {
+   "id": "2733600",
+   "name": "ST. JAMES PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.stjames.k12.mn.us/"
+   ],
+   "people": [
+    {
+     "name": "Jared Schwanz",
+     "title": "Activities Director",
+     "where": "district",
+     "source": "https://www.stjames.k12.mn.us/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2740740",
+   "name": "LAKE SUPERIOR PUBLIC SCHOOL DIST.",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd381.k12.mn.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2742120",
+   "name": "Waubun-Ogema-White Earth Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.waubun.k12.mn.us/",
+    "https://www.waubun.k12.mn.us/page/curriculum-and-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2745735",
+   "name": "Zumbrota-Mazeppa School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.zmschools.us/",
+    "https://www.zmschools.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2791445",
+   "name": "LAKE CRYSTAL-WELLCOME MEMORIAL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd2071.k12.mn.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700006",
+   "name": "MAPLE RIVER SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd2135.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd2135.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2700023",
+   "name": "Buffalo Lake-Hector-Stewart",
+   "status": "thin_page",
+   "pages": [
+    "https://www.blhsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.blhsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2700036",
+   "name": "Wright Technical Center",
+   "status": "none_listed",
+   "pages": [
+    "https://wtc.k12.mn.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700040",
+   "name": "Lake Agassiz Education Cooperative",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lagassiz.com/",
+    "https://www.lagassiz.com/early-childhood-special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700058",
+   "name": "MN River Valley Education District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mrved.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mrved.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2700063",
+   "name": "Minnesota Valley Education District",
+   "status": "found",
+   "pages": [
+    "https://www.mnved.org/",
+    "https://www.mnved.org/administration",
+    "https://www.mnved.org/special-education-services",
+    "https://www.mnved.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Sara Kral",
+     "title": "Executive Director of Special Education",
+     "where": "district",
+     "source": "https://www.mnved.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700100",
+   "name": "FILLMORE CENTRAL",
+   "status": "found",
+   "pages": [
+    "https://www.fillmorecentral.k12.mn.us/",
+    "https://www.fillmorecentral.k12.mn.us/administration",
+    "https://www.fillmorecentral.k12.mn.us/special-education-services"
+   ],
+   "people": [
+    {
+     "name": "Micki Breitsprecher",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.fillmorecentral.k12.mn.us/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700102",
+   "name": "SIBLEY EAST SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sibleyeast.org/",
+    "https://www.sibleyeast.org/departments-homepage/buildings-and-grounds/",
+    "https://www.sibleyeast.org/member-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700106",
+   "name": "A.C.G.C. Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.acgc.k12.mn.us/",
+    "https://www.acgc.k12.mn.us/article/3260450"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700129",
+   "name": "Minnesota State Academies",
+   "status": "thin_page",
+   "pages": [
+    "https://www.msa.state.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.msa.state.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "2700140",
+   "name": "Higher Ground Academy",
+   "status": "none_listed",
+   "pages": [
+    "http://www.hgacademy.org/",
+    "http://www.hgacademy.org/about/leadership-staff",
+    "http://www.hgacademy.org/academics/student-support",
+    "http://www.hgacademy.org/contact/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700162",
+   "name": "LAKE PARK AUDUBON SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lakeparkaudubon.com/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

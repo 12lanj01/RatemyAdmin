@@ -1492,6 +1492,336 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "1903090",
+   "name": "Adair-Casey Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.acgcschools.org/"
+   ],
+   "people": [
+    {
+     "name": "Taylor Tiernan",
+     "title": "Activities Director & At-Risk Coordinator",
+     "where": "AC/GC High School",
+     "source": "https://www.acgcschools.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1903450",
+   "name": "North Butler Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.northbutler.org/",
+    "https://www.northbutler.org/vnews/display.v/SEC/District%7CAdministration",
+    "https://www.northbutler.org/vnews/display.v/SEC/Schools%7CJr./Sr.%20High%3E%3EStudent%20Services%20and%20Counseling",
+    "https://www.northbutler.org/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Kristianna Salge",
+     "title": "Student Success Coordinator (Elementary)",
+     "where": "North Butler Elementary",
+     "source": "https://www.northbutler.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tim Schuring",
+     "title": "Athletic Director, Head Boys Basketball",
+     "where": "district",
+     "source": "https://www.northbutler.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1903630",
+   "name": "Andrew Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.andrew.k12.ia.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1903780",
+   "name": "Ar-We-Va Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ar-we-va.k12.ia.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1903850",
+   "name": "North Union Comm School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_ADDRESS_UNREACHABLE at http://nuwarriors.org/\nCall log:\nnavigating to \"http://nuwarriors.org/\", wait"
+  },
+  {
+   "id": "1903960",
+   "name": "Audubon Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.audubon.k12.ia.us/",
+    "https://www.audubon.k12.ia.us/staff"
+   ],
+   "people": [
+    {
+     "name": "SEAN BIRKS",
+     "title": "7th-12th Activities Director / 5-12 assistant principal",
+     "where": "district",
+     "source": "https://www.audubon.k12.ia.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1904380",
+   "name": "Baxter Comm School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.baxter.k12.ia.us/\", waiting until \"domcontentlo"
+  },
+  {
+   "id": "1904620",
+   "name": "Belle Plaine Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.belle-plaine.k12.ia.us/",
+    "https://www.belle-plaine.k12.ia.us/vnews/display.v/SEC/Curriculum%2C%20Instruction%20%26%20Assessment",
+    "https://www.belle-plaine.k12.ia.us/vnews/display.v/SEC/District%20Information%7CStaff%20Directory",
+    "https://www.belle-plaine.k12.ia.us/vnews/display.v/SEC/District%20Information%7CStaff%20Directory%3E%3EArey%2C%20Jenna",
+    "https://www.belle-plaine.k12.ia.us/vnews/display.v/SEC/District%20Information%7CStaff%20Directory%3E%3EBaburek%2C%20Chance"
+   ],
+   "people": [
+    {
+     "name": "Mantz, Julie",
+     "title": "7-12 Special Education / Activities Director",
+     "where": "district",
+     "source": "https://www.belle-plaine.k12.ia.us/vnews/display.v/SEC/District%20Information%7CStaff%20Directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kressley, April",
+     "title": "Associate Activities Director",
+     "where": "district",
+     "source": "https://www.belle-plaine.k12.ia.us/vnews/display.v/SEC/District%20Information%7CStaff%20Directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1904650",
+   "name": "Bellevue Comm School District",
+   "status": "found",
+   "pages": [
+    "http://www.bellevue.k12.ia.us/",
+    "http://www.bellevue.k12.ia.us/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Pete Bonifas",
+     "title": "Athletic Director & MS/HS Associate",
+     "where": "district",
+     "source": "http://www.bellevue.k12.ia.us/staffdirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1904680",
+   "name": "Belmond-Klemme Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.bkcsd.org/",
+    "https://www.bkcsd.org/departments",
+    "https://www.bkcsd.org/studentservices",
+    "http://bkcsd.org/staff",
+    "https://bkcsd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Victoria Ballantyne",
+     "title": "Work Experience Coordinator",
+     "where": "Belmond-Klemme Jr/Sr High School",
+     "source": "https://bkcsd.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1905190",
+   "name": "Boyden-Hull Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bhcomets.com/en-US",
+    "https://www.bhcomets.com/en-US/pages/3b66f67f-d53a-4cea-b746-9774376d5b8d"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1905490",
+   "name": "Brooklyn-Guernsey-Malcom Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.brooklyn.k12.ia.us/",
+    "https://www.brooklyn.k12.ia.us/district/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Jerod Burns",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.brooklyn.k12.ia.us/district/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1906000",
+   "name": "Calamus-Wheatland Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cal-wheat.k12.ia.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1906780",
+   "name": "Central City Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.centralcitycsd.org/",
+    "https://www.centralcitycsd.org/cms/One.aspx?portalId=4245768&pageId=4245797",
+    "https://www.centralcitycsd.org/directory",
+    "https://www.centralcitycsd.org/directory/staff_directory",
+    "https://www.centralcitycsd.org/directory/staff_portal"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1906840",
+   "name": "Central Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.central.k12.ia.us/",
+    "https://www.central.k12.ia.us/page/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1906960",
+   "name": "Central Lyon Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.centrallyon.org/",
+    "https://www.centrallyon.org/vnews/display.v/SEC/District%7CAdministration",
+    "https://www.centrallyon.org/vnews/display.v/SEC/District%7CAdministration%3E%3E7-12%20Principal%20-%20Mr.%20Engleman",
+    "https://www.centrallyon.org/vnews/display.v/SEC/District%7CAdministration%3E%3EPS-6%20Principal%20-%20Mr.%20Harman",
+    "https://www.centrallyon.org/vnews/display.v/SEC/District%7CAdministration%3E%3ESchool%20Business%20Official%20-%20Jackie%20Wells"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1907110",
+   "name": "Charter Oak-Ute Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.co-u.net/",
+    "https://www.co-u.net/o/charter-oak-ute/staff?filter=35146"
+   ],
+   "people": [
+    {
+     "name": "MICHELLE HELT",
+     "title": "Coordinator - Math",
+     "where": "district",
+     "source": "https://www.co-u.net/o/charter-oak-ute/staff?filter=35146",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1907440",
+   "name": "Clarksville Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.clarksville.k12.ia.us/",
+    "https://www.clarksville.k12.ia.us/vnews/display.v/SEC/District%7CStaff%20Directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1907900",
+   "name": "Collins-Maxwell Comm School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.collins-maxwell.k12.ia.us/\nCall log:\nnavigating to \"http://ww"
+  },
+  {
+   "id": "1907920",
+   "name": "Colo-NESCO  Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.colonesco.org/",
+    "https://colonesco.org/district/curriculum/",
+    "https://www.colonesco.org/directory/"
+   ],
+   "people": [
+    {
+     "name": "Beth Heller",
+     "title": "Director of School Improvement",
+     "where": "district",
+     "source": "https://colonesco.org/district/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Beth Heller",
+     "title": "Instructional Coach/ Director of School Improvement",
+     "where": "district",
+     "source": "https://www.colonesco.org/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Janeal Penning",
+     "title": "ESL Coordinator",
+     "where": "district",
+     "source": "https://www.colonesco.org/directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

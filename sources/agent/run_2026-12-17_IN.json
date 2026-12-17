@@ -1227,6 +1227,273 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "1806060",
+   "name": "Loogootee Community Sch Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.loogootee.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.loogootee.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "1806270",
+   "name": "Manchester Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.mcs.k12.in.us/en-US",
+    "https://www.mcs.k12.in.us/en-US/pages/1f85ac02-f052-4470-bf3a-3298d1a6aa7c"
+   ],
+   "people": [
+    {
+     "name": "Sue Gnagy",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.mcs.k12.in.us/en-US/pages/1f85ac02-f052-4470-bf3a-3298d1a6aa7c",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Quirindongo",
+     "title": "EL Coordinator/Teacher",
+     "where": "district",
+     "source": "https://www.mcs.k12.in.us/en-US/pages/1f85ac02-f052-4470-bf3a-3298d1a6aa7c",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Rice",
+     "title": "High Ability Coordinator",
+     "where": "district",
+     "source": "https://www.mcs.k12.in.us/en-US/pages/1f85ac02-f052-4470-bf3a-3298d1a6aa7c",
+     "confidence": "high"
+    },
+    {
+     "name": "Tyson Silveus",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.mcs.k12.in.us/en-US/pages/1f85ac02-f052-4470-bf3a-3298d1a6aa7c",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1806480",
+   "name": "Sheridan Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.scs.k12.in.us/",
+    "http://www.scs.k12.in.us/"
+   ],
+   "people": [],
+   "note": "skip https://www.scs.k12.in.us/contact/central-office-staff: TimeoutError; skip https://www.scs.k12.in.us/information-center/technology: TimeoutError; skip https://www.scs.k12.in.us/services/curriculum: TimeoutError; "
+  },
+  {
+   "id": "1807110",
+   "name": "Eastern Pulaski Community Sch Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.epulaski.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1807680",
+   "name": "North Adams Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nadams.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nadams.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1807800",
+   "name": "North Judson-San Pierre Sch Corp",
+   "status": "found",
+   "pages": [
+    "https://www.njsp.k12.in.us/",
+    "https://www.njsp.k12.in.us/about/academics/special-education",
+    "https://www.njsp.k12.in.us/start-here/students-and-parents/notice-of-directory-information",
+    "https://www.njsp.k12.in.us/"
+   ],
+   "people": [
+    {
+     "name": "Heather Reese",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.njsp.k12.in.us/about/academics/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://www.njsp.k12.in.us/services/food-services/2025-2026-parent-guardian-instructions: Error; "
+  },
+  {
+   "id": "1807830",
+   "name": "North Knox School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nknox.k12.in.us/",
+    "https://www.nknox.k12.in.us/intermediate/n_k_i_curriculum",
+    "https://www.nknox.k12.in.us/primary/n_k_p_curriculum",
+    "https://www.nknox.k12.in.us/nksc/nksc_email_directory"
+   ],
+   "people": [],
+   "note": "skip https://www.nknox.k12.in.us/nksc/nksc_personnel/legislative_requirements/administrative: Error; "
+  },
+  {
+   "id": "1808120",
+   "name": "Northeast Dubois Co Sch Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nedubois.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nedubois.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "1808130",
+   "name": "North White School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nwhite.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1808160",
+   "name": "Northeast School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nesc.k12.in.us/",
+    "https://www.nesc.k12.in.us/staff_directory",
+    "https://www.nesc.k12.in.us/staff_directory/media_center",
+    "https://www.nesc.k12.in.us/staff_directory/media_center/contact_me",
+    "https://www.nesc.k12.in.us/staff_directory/media_center/photo_gallery"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1808190",
+   "name": "Northeastern Wayne Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nws.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1808310",
+   "name": "Triton Central Schools",
+   "status": "found",
+   "pages": [
+    "https://www.nwshelbyschools.org/",
+    "https://www.nwshelbyschools.org/page/special-education",
+    "https://www.nwshelbyschools.org/o/ncsd/staff"
+   ],
+   "people": [
+    {
+     "name": "Joanna Mulligan",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.nwshelbyschools.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1809300",
+   "name": "Prairie Heights Community Sch Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ph.k12.in.us/",
+    "https://www.ph.k12.in.us/contact-corp",
+    "https://www.ph.k12.in.us/elem-contact"
+   ],
+   "people": [],
+   "note": "skip https://www.ph.k12.in.us/community/reading-writing-curriculum-2024-2025: Error; skip https://www.ph.k12.in.us/handouts-forms-and-flyers/human-resources/1078-instructional-assistant-middle-school-1: Error; "
+  },
+  {
+   "id": "1809360",
+   "name": "West Central School Corp",
+   "status": "none_listed",
+   "pages": [
+    "http://www.wcsc.k12.in.us/",
+    "http://www.wcsc.k12.in.us/",
+    "http://www.wcsc.k12.in.us/wces/wces-home/faculty-staff-directory",
+    "http://www.wcsc.k12.in.us/wcmshs/wcmshs-home/faculty-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1809600",
+   "name": "Rising Sun-Ohio Co Com",
+   "status": "none_listed",
+   "pages": [
+    "https://www.risingsun.k12.in.us/",
+    "https://www.risingsun.k12.in.us/contact-us/administration",
+    "https://www.risingsun.k12.in.us/document-library-tree-view/rsocs-documents-and-information/curriculum-and-testing"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1809810",
+   "name": "Salem Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.salemschools.com/",
+    "https://www.salemschools.com/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1809990",
+   "name": "Scott County School District 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.scsd1.com/",
+    "https://www.scsd1.com/CentralOffice.aspx",
+    "https://www.scsd1.com/StaffDirectory.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1810170",
+   "name": "Shoals Community School Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://shoals.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'shoals.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "1810260",
+   "name": "South Adams Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.southadams.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.southadams.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "1810470",
+   "name": "South Newton School Corp",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.newton.k12.in.us/\nCall log:\nnavigating to \"http://www.newton.k12.in."
   }
  ]
 }

@@ -1454,6 +1454,317 @@
    "pages": [],
    "people": [],
    "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://lavacapublicschools.k12.ar.us/\", waiting until \"dom"
+  },
+  {
+   "id": "0508940",
+   "name": "LINCOLN SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lincolncsd.com/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0509540",
+   "name": "MAYFLOWER SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.mayflower.school/",
+    "https://www.mayflower.school/page/health-services-department",
+    "https://www.mayflower.school/page/special-education",
+    "https://www.mayflower.school/page/student-services-plan"
+   ],
+   "people": [
+    {
+     "name": "Mollie Teas",
+     "title": "504 Coordinator and Special Education LEA",
+     "where": "district",
+     "source": "https://www.mayflower.school/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0509630",
+   "name": "MCGEHEE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.mcgeheeschools.org/",
+    "https://www.mcgeheeschools.org/administration",
+    "https://www.mcgeheeschools.org/departments",
+    "https://www.mcgeheeschools.org/departments/child-nutrition"
+   ],
+   "people": [
+    {
+     "name": "Amanda Bittle",
+     "title": "District Federal Programs / Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.mcgeheeschools.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Krista Fortenberry",
+     "title": "Director of Special Services / Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.mcgeheeschools.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Marcus Haddock",
+     "title": "High School Dean of Students / Athletic Director (Grades 9-12)",
+     "where": "McGehee High School",
+     "source": "https://www.mcgeheeschools.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0510260",
+   "name": "MOUNTAINBURG SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mountainburg.org/",
+    "https://www.mountainburg.org/page/student-services",
+    "https://www.mountainburg.org/o/mountainburgps/page/job-description",
+    "https://www.mountainburg.org/page/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: TimeoutError; "
+  },
+  {
+   "id": "0510290",
+   "name": "MULBERRY PLEASANT VIEW BI COUNTY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mpvschools.com/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0510410",
+   "name": "NEMO VISTA SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://socs.nemo.k12.ar.us/",
+    "https://socs.nemo.k12.ar.us/vnews/display.v/SEC/State%20Required%20Information%7CCurrent%20Comprehensive%20Financial%20Data%20Reports%3E%3EAdministrator%20and%20Teacher%20Salary%20Data%20and%20Benefit"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0511130",
+   "name": "PARIS SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.parisschools.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0511820",
+   "name": "PRESCOTT SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.curleywolves.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0512510",
+   "name": "SMACKOVER NORPHLET SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.smackover.net/",
+    "https://www.smackover.net/156404_3",
+    "https://www.smackover.net/263241_2",
+    "https://www.smackover.net/266239_2"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0513230",
+   "name": "JACKSON COUNTY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bulldogs.k12.ar.us/",
+    "https://www.bulldogs.k12.ar.us/page/transportation-department",
+    "https://www.bulldogs.k12.ar.us/page/contact"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0513350",
+   "name": "VALLEY SPRINGS SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.valley.k12.ar.us/",
+    "https://www.valley.k12.ar.us/o/vssd/page/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0513680",
+   "name": "WALDRON SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at http://waldronschools.org/\nCall log:\nnavigating to \"http://waldronschools.org/\""
+  },
+  {
+   "id": "0514010",
+   "name": "WEST FORK SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.westforkschools.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; title: 'Just a moment...'; text: 'www.westforkschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "0514490",
+   "name": "YELLVILLE SUMMIT SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.yellvillesummitschools.com/",
+    "https://www.yellvillesummitschools.com/page/athletic-department-mission-statement",
+    "https://www.yellvillesummitschools.com/page/special-education",
+    "https://www.yellvillesummitschools.com/staff"
+   ],
+   "people": [
+    {
+     "name": "Tayler Lynch",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.yellvillesummitschools.com/page/athletic-department-mission-statement",
+     "confidence": "high"
+    },
+    {
+     "name": "Chaseton McCarthy",
+     "title": "Assistant Athletic Director",
+     "where": "district",
+     "source": "https://www.yellvillesummitschools.com/page/athletic-department-mission-statement",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500016",
+   "name": "MARMADUKE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mhs.nesc.k12.ar.us/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500020",
+   "name": "MIDLAND SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://midlandschools.org/",
+    "https://midlandschools.org/central-office-directory/",
+    "https://midlandschools.org/contact-us-01/",
+    "https://midlandschools.org/early-childhood-directory/"
+   ],
+   "people": [
+    {
+     "name": "Jessica Gilmer",
+     "title": "Special Services Coordinator",
+     "where": "district",
+     "source": "https://midlandschools.org/central-office-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Valerie Hibbitts",
+     "title": "Early Childhood Director",
+     "where": "district",
+     "source": "https://midlandschools.org/early-childhood-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500029",
+   "name": "GOSNELL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gosnellschool.net/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500030",
+   "name": "NEVADA SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nevadaschooldistrict.net/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; title: 'Home | Nevada School District'; text: 'Skip to content Nevada School District MENU TRANSLATE Skip Gallery End of Gallery SCHOOL BOARD STATE REQUIRED INFORMATION LUNCH MENU SCHOOL CALENDAR FOOD BANK R'"
+  },
+  {
+   "id": "0500032",
+   "name": "BEARDEN SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.beardenschools.org/",
+    "https://www.beardenschools.org/274434_2",
+    "https://www.beardenschools.org/administration",
+    "https://www.beardenschools.org/student-services-plan"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500041",
+   "name": "WESTERN YELL COUNTY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.wycschools.com/",
+    "https://www.wycschools.com/administration",
+    "https://www.wycschools.com/district-directory",
+    "https://www.wycschools.com/elementary-staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Curtis, Wendi",
+     "title": "Director of Federal Programs and Curriculum/ High School Principal",
+     "where": "district",
+     "source": "https://www.wycschools.com/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Brock, Aimee",
+     "title": "Dyslexia Coordinator/GT",
+     "where": "district",
+     "source": "https://www.wycschools.com/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott, Daryl",
+     "title": "Dean of Students/ Athletic Director",
+     "where": "district",
+     "source": "https://www.wycschools.com/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
   }
  ]
 }

@@ -1587,6 +1587,516 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2510530",
+   "name": "Savoy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.savoyelementary.com/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.savoyelementary.com/o/elm/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2510800",
+   "name": "Shutesbury",
+   "status": "found",
+   "pages": [
+    "https://www.union28.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.union28.org/for_families/student_support_services",
+    "https://www.union28.org/for_families/u28_staff_directory"
+   ],
+   "people": [
+    {
+     "name": "Amy Langdon",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.union28.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lindsay Rodriguez",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.union28.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Spofford",
+     "title": "Student Support Services & Grants Coordinator",
+     "where": "district",
+     "source": "https://www.union28.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2511310",
+   "name": "Sturbridge",
+   "status": "found",
+   "pages": [
+    "https://www.tantasqua.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2408852",
+    "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2497280",
+    "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3618308&type=d&pREC_ID=2408942"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jessica Bolduc",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2408852",
+     "confidence": "high"
+    },
+    {
+     "name": "Coleen DeBari",
+     "title": "Compliance and Equity Coordinator/Support Services",
+     "where": "district",
+     "source": "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2408852",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jessica R. Bolduc",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3618308&type=d&pREC_ID=2408942",
+     "confidence": "high"
+    },
+    {
+     "name": "Coleen DeBari",
+     "title": "Compliance & Equity Coordinator / Support Services",
+     "where": "district",
+     "source": "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3618308&type=d&pREC_ID=2408942",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2511730",
+   "name": "Truro",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2511940",
+   "name": "Wales",
+   "status": "found",
+   "pages": [
+    "https://www.tantasqua.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2408852",
+    "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2497280",
+    "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3618308&type=d&pREC_ID=2408942"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jessica Bolduc",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2408852",
+     "confidence": "high"
+    },
+    {
+     "name": "Coleen DeBari",
+     "title": "Compliance and Equity Coordinator/Support Services",
+     "where": "district",
+     "source": "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2408852",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jessica R. Bolduc",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3618308&type=d&pREC_ID=2408942",
+     "confidence": "high"
+    },
+    {
+     "name": "Coleen DeBari",
+     "title": "Compliance & Equity Coordinator / Support Services",
+     "where": "district",
+     "source": "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3618308&type=d&pREC_ID=2408942",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2512300",
+   "name": "Wellfleet",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nausetschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.nausetschools.org/page/curriculum-instruction-and-assessment",
+    "https://www.nausetschools.org/page/student-services-and-special-education",
+    "https://www.nausetschools.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2512570",
+   "name": "Tisbury",
+   "status": "found",
+   "pages": [
+    "https://mvyps.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://mvyps.org/student-services/",
+    "https://mvyps.org/student-services/directors-of-student-services/",
+    "https://mvyps.org/student-services/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Hope T. MacLeod, M.Ed., BCBA",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://mvyps.org/student-services/directors-of-student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2513260",
+   "name": "Worthington",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rhconwell.org/en-US",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.rhconwell.org/pages/ae5d4547-7a73-4457-8366-8b3d33f43486"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2513322",
+   "name": "Worcester Cultural Academy Charter Public School (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wcacps.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500563",
+   "name": "Cape Cod Collaborative",
+   "status": "found",
+   "pages": [
+    "https://capecodcollaborative.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://capecodcollaborative.org/about-us/leadership-team/",
+    "https://capecodcollaborative.org/contact/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Joan Woodward",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://capecodcollaborative.org/about-us/leadership-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Sonia Tellier",
+     "title": "Director of Professional Growth & Innovation",
+     "where": "district",
+     "source": "https://capecodcollaborative.org/about-us/leadership-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Julia Bryant",
+     "title": "STAR Program Director",
+     "where": "STAR Program",
+     "source": "https://capecodcollaborative.org/about-us/leadership-team/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Chris Oliva",
+     "title": "Waypoint Academy Program Director",
+     "where": "Waypoint Academy",
+     "source": "https://capecodcollaborative.org/about-us/leadership-team/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500565",
+   "name": "Central Massachusetts SPED Collaborative",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cmassc.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500566",
+   "name": "The Education Cooperative (TEC)",
+   "status": "found",
+   "pages": [
+    "https://tec-coop.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://tec-coop.org/about/",
+    "https://tec-coop.org/contact/"
+   ],
+   "people": [
+    {
+     "name": "Zachary Abrams",
+     "title": "DIRECTOR OF STUDENT SERVICES",
+     "where": "district",
+     "source": "https://tec-coop.org/about/",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Mayer",
+     "title": "DIRECTOR PROFESSIONAL LEARNING AND LEADERSHIP",
+     "where": "district",
+     "source": "https://tec-coop.org/about/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500568",
+   "name": "Pilgrim Area Collaborative (PAC)",
+   "status": "found",
+   "pages": [
+    "https://www.pilgrimac.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.pilgrimac.org/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Deb Booth, M.Ed.",
+     "title": "PACES Director",
+     "where": "district",
+     "source": "https://www.pilgrimac.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jamie Sousa, M.Ed., BCBA",
+     "title": "PACES Coordinator Licensed Behavior Analyst",
+     "where": "district",
+     "source": "https://www.pilgrimac.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Joanna Silverman, M.Ed., CHHC",
+     "title": "PACES Coordinator",
+     "where": "district",
+     "source": "https://www.pilgrimac.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Irene Volpe Barry, M.S. Ed.",
+     "title": "PACES Program Coordinator",
+     "where": "district",
+     "source": "https://www.pilgrimac.org/staffdirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500569",
+   "name": "Valley Collaborative",
+   "status": "none_listed",
+   "pages": [
+    "https://www.valleycollaborative.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500570",
+   "name": "CAPS Education Collaborative",
+   "status": "none_listed",
+   "pages": [
+    "https://www.capsed.net/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.capsed.net/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500571",
+   "name": "Southern Worcester County Educational Collaborative",
+   "status": "none_listed",
+   "pages": [
+    "https://www.swcec.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.swcec.org/special-education-programs",
+    "https://www.swcec.org/new-page",
+    "https://www.swcec.org/program-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500578",
+   "name": "ACCEPT Education Collaborative",
+   "status": "found",
+   "pages": [
+    "https://www.accept.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.accept.org/eli-course/",
+    "https://www.accept.org/leadership-team/",
+    "https://www.accept.org/leadershipinstitute/"
+   ],
+   "people": [
+    {
+     "name": "Annica Scott",
+     "title": "Deputy Director for Curriculum, Instruction, Assessment and Professional Development",
+     "where": "district",
+     "source": "https://www.accept.org/leadership-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jacqueline LeSage",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.accept.org/leadership-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Borges",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.accept.org/leadership-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lee Drown",
+     "title": "Assistant Director Special of Education",
+     "where": "district",
+     "source": "https://www.accept.org/leadership-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500579",
+   "name": "South Coast Educational Collaborative",
+   "status": "found",
+   "pages": [
+    "https://www.scecoll.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "http://www.scecoll.org/administration",
+    "http://www.scecoll.org/leadership_team",
+    "http://www.scecoll.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Jeffrey Booker, MS",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "http://www.scecoll.org/leadership_team",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Fournier, EdD",
+     "title": "Special Education Administrator, LIFE Academy",
+     "where": "LIFE Academy",
+     "source": "http://www.scecoll.org/leadership_team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Frank Gallishaw, Jr., MSEd",
+     "title": "Special Education Administrator",
+     "where": "district",
+     "source": "http://www.scecoll.org/leadership_team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kate Murphy MA, CAGS",
+     "title": "Special Education Administrator",
+     "where": "district",
+     "source": "http://www.scecoll.org/leadership_team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500582",
+   "name": "Bi-County Collaborative (BICO)",
+   "status": "none_listed",
+   "pages": [
+    "http://www.bicounty.org/?ki-cf-botcl=1",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500584",
+   "name": "Lower Pioneer Valley Educational Collaborative",
+   "status": "found",
+   "pages": [
+    "https://www.lpvec.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.lpvec.org/?page_id=3261",
+    "https://www.lpvec.org/?page_id=3289",
+    "https://www.lpvec.org/?page_id=8363"
+   ],
+   "people": [
+    {
+     "name": "Ms. Carrie Auffrey",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://www.lpvec.org/?page_id=3261",
+     "confidence": "high"
+    },
+    {
+     "name": "MARTHA VON MERING",
+     "title": "DIRECTOR OF SPECIAL AND ALTERNATIVE EDUCATION",
+     "where": "district",
+     "source": "https://www.lpvec.org/?page_id=8363",
+     "confidence": "high"
+    },
+    {
+     "name": "DONALD JARVIS",
+     "title": "DIRECTOR OF OCCUPATIONAL EDUCATION",
+     "where": "district",
+     "source": "https://www.lpvec.org/?page_id=8363",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

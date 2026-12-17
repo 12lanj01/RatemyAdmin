@@ -1288,6 +1288,305 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2310680",
+   "name": "RSU 84/MSAD 14",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastgrandschool.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2310830",
+   "name": "RSU 85/MSAD 19",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/lubecschool.com/lubecelementaryschool/home",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2311280",
+   "name": "RSU 32/MSAD 32",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sad32.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.sad32.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2311850",
+   "name": "RSU 08/MSAD 08",
+   "status": "found",
+   "pages": [
+    "https://www.vinalhavenschool.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.vinalhavenschool.org/leadership",
+    "https://www.vinalhavenschool.org/contactus"
+   ],
+   "people": [
+    {
+     "name": "Darcey Comean",
+     "title": "Director Special Education",
+     "where": "Vinalhaven School",
+     "source": "https://www.vinalhavenschool.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Deja Doughty",
+     "title": "Athletic Director",
+     "where": "Vinalhaven School",
+     "source": "https://www.vinalhavenschool.org/contactus",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2312140",
+   "name": "Sedgwick Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sedgwickschool.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.sedgwickschool.org/departments",
+    "https://www.sedgwickschool.org/departments/adult-education",
+    "https://www.sedgwickschool.org/departments/after-school-program"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2312300",
+   "name": "South Bristol Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aos93.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2312360",
+   "name": "Southport Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aos98schools.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2312750",
+   "name": "Surry Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.schoolunion93.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2313110",
+   "name": "Vassalboro Public Schools",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314010",
+   "name": "Woodland Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.schoolunion122.net/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.schoolunion122.net/administrator-documents",
+    "https://www.schoolunion122.net/central-office",
+    "https://www.schoolunion122.net/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Karla Michaud",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.schoolunion122.net/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Karla Michaud",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.schoolunion122.net/central-office",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2314771",
+   "name": "Chebeague Island Public Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.chebeagueislandschool.net/\", waiting until \"dom"
+  },
+  {
+   "id": "2314803",
+   "name": "RSU 78",
+   "status": "found",
+   "pages": [
+    "https://www.rangeleyschool.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.rangeleyschool.org/staff"
+   ],
+   "people": [
+    {
+     "name": "SETH LALIBERTE",
+     "title": "6-12 Principal / Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.rangeleyschool.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "HEIDI DEERY",
+     "title": "9-12 Career Education Coordinator",
+     "where": "district",
+     "source": "https://www.rangeleyschool.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "JEFF LAROCHELLE",
+     "title": "Director of Facilities and Maintenance / Athletic Director",
+     "where": "district",
+     "source": "https://www.rangeleyschool.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2314806",
+   "name": "RSU 50",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rsu50.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314808",
+   "name": "Maine Academy of Natural Sciences",
+   "status": "none_listed",
+   "pages": [
+    "https://maineacademy.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314812",
+   "name": "Baxter Academy for Technology and Science",
+   "status": "found",
+   "pages": [
+    "https://baxter-academy.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://baxter-academy.org/administration"
+   ],
+   "people": [
+    {
+     "name": "Laura Parks",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://baxter-academy.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2314813",
+   "name": "Fiddlehead School of Arts and Sciences",
+   "status": "none_listed",
+   "pages": [
+    "https://fiddleheadschool.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314817",
+   "name": "Athens Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/a/athenscs.org/athens-community-school/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://sites.google.com/a/athenscs.org/athens-community-school/administration",
+    "https://sites.google.com/a/athenscs.org/athens-community-school/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314818",
+   "name": "Eustis Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.strattonschool.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.strattonschool.org/curriculum-2",
+    "https://www.strattonschool.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314820",
+   "name": "St George Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stgeorgemsu.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314823",
+   "name": "Andover Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://andoverschooldepartment.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://andoverschooldepartment.org/",
+    "https://andoverschooldepartment.org/?p=1431",
+    "https://andoverschooldepartment.org/?p=1471"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

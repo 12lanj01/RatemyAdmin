@@ -1474,6 +1474,354 @@
    "pages": [],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3629430",
+   "name": "VALLEY STREAM 13 UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "http://valleystream13.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.137:1797512676.407"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'valleystream13.com Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable'"
+  },
+  {
+   "id": "3629520",
+   "name": "VALLEY STREAM CENTRAL HIGH SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "http://www.vschsd.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.137:1797513146.067"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'vschsd.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable cookies'"
+  },
+  {
+   "id": "3629970",
+   "name": "WARWICK VALLEY CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.warwickvalleyschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.warwickvalleyschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "3630270",
+   "name": "WAVERLY CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.waverlyschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3630660",
+   "name": "WEST HEMPSTEAD UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.whufsd.com/",
+    "https://www.whufsd.com/page/central-administration-staff",
+    "https://www.whufsd.com/page/curriculum-and-instruction",
+    "https://www.whufsd.com/page/humanities-department",
+    "https://www.whufsd.com/page/stem-and-business-department"
+   ],
+   "people": [
+    {
+     "name": "Dawn Sachs",
+     "title": "Director of Phys. Ed., Health and Athletics",
+     "where": "district",
+     "source": "https://www.whufsd.com/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Byrne",
+     "title": "Coordinator of Behavioral Support Services",
+     "where": "district",
+     "source": "https://www.whufsd.com/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicola Lynch",
+     "title": "Director of Learning - K-12",
+     "where": "district",
+     "source": "https://www.whufsd.com/",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Azar",
+     "title": "Director of STEM and Business",
+     "where": "West Hempstead Secondary School",
+     "source": "https://www.whufsd.com/",
+     "confidence": "high"
+    },
+    {
+     "name": "Bridget Karis",
+     "title": "Executive Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.whufsd.com/page/central-administration-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Dina Reilly",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.whufsd.com/page/curriculum-and-instruction",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Maureen Gegerson",
+     "title": "Director of Humanities and Literacy",
+     "where": "district",
+     "source": "https://www.whufsd.com/page/humanities-department",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Scott Azar",
+     "title": "Director of Learning: Science, Technology, Enterprise, Math (STEM), and Innovation",
+     "where": "district",
+     "source": "https://www.whufsd.com/page/stem-and-business-department",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3631800",
+   "name": "WYANDANCH UNION FREE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wyandanch.k12.ny.us/",
+    "https://www.wyandanch.k12.ny.us/123428_2",
+    "https://www.wyandanch.k12.ny.us/30199_1",
+    "https://www.wyandanch.k12.ny.us/98861_2",
+    "https://www.wyandanch.k12.ny.us/98972_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600002",
+   "name": "SAUQUOIT VALLEY CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.svcsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.svcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3600012",
+   "name": "BOLIVAR-RICHBURG CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.brcs.wnyric.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.brcs.wnyric.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3600018",
+   "name": "CHAUTAUQUA LAKE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.clake.org/",
+    "https://www.clake.org/District/Department/13-Departments",
+    "https://www.clake.org/District/Department/14-Instructional-Technology",
+    "https://www.clake.org/District/Department/15-Student-Services",
+    "https://www.clake.org/District/Department/16-Parents"
+   ],
+   "people": [
+    {
+     "name": "Sarah Graham",
+     "title": "Director of Student Services / Special Education",
+     "where": "district",
+     "source": "https://www.clake.org/District/Department/15-Student-Services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3602370",
+   "name": "ADDISON CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.addisoncsd.org/",
+    "https://www.addisoncsd.org/curriculum-instruction",
+    "https://www.addisoncsd.org/departments",
+    "https://www.addisoncsd.org/student-services",
+    "https://www.addisoncsd.org/237298_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3602430",
+   "name": "AKRON CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.akronschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.akronschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3602520",
+   "name": "ALBION CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.albionk12.org/",
+    "https://www.albionk12.org/events?id=58025577",
+    "https://www.albionk12.org/page/special-education",
+    "https://www.albionk12.org/o/acsd/page/staff-directory",
+    "https://www.albionk12.org/page/instruction"
+   ],
+   "people": [
+    {
+     "name": "Bradley Lehman",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.albionk12.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3603180",
+   "name": "ARDSLEY UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ardsleyschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ardsleyschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3603420",
+   "name": "ATTICA CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.atticacsd.org/",
+    "https://www.atticacsd.org/article/3654435"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3603660",
+   "name": "AVON CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.avoncsd.org/",
+    "https://www.avoncsd.org/29998_1",
+    "https://www.avoncsd.org/97979_2",
+    "https://www.avoncsd.org/97985_2",
+    "https://www.avoncsd.org/97987_2"
+   ],
+   "people": [
+    {
+     "name": "Andy Englert",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.avoncsd.org/97979_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3603720",
+   "name": "BABYLON UNION FREE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.babylon.k12.ny.us/",
+    "https://www.babylon.k12.ny.us/10190_1",
+    "https://www.babylon.k12.ny.us/26148_3",
+    "https://www.babylon.k12.ny.us/26156_3",
+    "https://www.babylon.k12.ny.us/26158_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3603810",
+   "name": "BAINBRIDGE-GUILFORD CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.bgcsd.org/",
+    "https://www.bgcsd.org/administration",
+    "https://www.bgcsd.org/departments",
+    "https://www.bgcsd.org/special-education",
+    "https://www.bgcsd.org/coach-staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Colleen Head",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.bgcsd.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Gregory Winn",
+     "title": "Director of PE & Athletics",
+     "where": "district",
+     "source": "https://www.bgcsd.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3604050",
+   "name": "BATH CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bathcsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3604200",
+   "name": "BEAVER RIVER CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brcsd.org/",
+    "https://www.brcsd.org/49747_2",
+    "https://www.brcsd.org/49772_2",
+    "https://www.brcsd.org/49784_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3604410",
+   "name": "BELLMORE UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.bellmoreschools.org/",
+    "https://www.bellmoreschools.org/o/bufsd/page/bellmore-stars-leadership-in-action",
+    "https://www.bellmoreschools.org/o/bufsd/page/office-of-instructional-services-curriculumspecial-education",
+    "https://www.bellmoreschools.org/page/administration",
+    "https://www.bellmoreschools.org/page/bellmore-stars-leadership-in-action"
+   ],
+   "people": [
+    {
+     "name": "Dr. Caron Cesa",
+     "title": "Coordinator For Student Services",
+     "where": "district",
+     "source": "https://www.bellmoreschools.org/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

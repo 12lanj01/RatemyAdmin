@@ -1520,6 +1520,281 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.paintsville.k12.ky.us/\nCall log:\nnavigating to \"http://www.pa"
+  },
+  {
+   "id": "2104830",
+   "name": "Pikeville Independent",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.pikeville.k12.ky.us/\nCall log:\nnavigating to \"http://www.pike"
+  },
+  {
+   "id": "2100090",
+   "name": "Anchorage Independent",
+   "status": "thin_page",
+   "pages": [
+    "https://www.anchorage-school.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.anchorage-school.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2100094",
+   "name": "Kentucky School for the Blind District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ksb.k12.ky.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ksb.k12.ky.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "2100095",
+   "name": "Kentucky School for the Deaf District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ksd.k12.ky.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ksd.k12.ky.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "2100180",
+   "name": "Augusta Independent",
+   "status": "found",
+   "pages": [
+    "https://www.augusta.kyschools.us/",
+    "https://www.augusta.kyschools.us/",
+    "https://www.augusta.kyschools.us/athletics",
+    "https://www.augusta.kyschools.us/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Brewer, Brandi",
+     "title": "Director of Guidance Counseling, Instruction, & Food Service",
+     "where": "Augusta Independent School",
+     "source": "https://www.augusta.kyschools.us/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelsch, Todd",
+     "title": "FRYSC / Community Education Director",
+     "where": "Augusta Independent School",
+     "source": "https://www.augusta.kyschools.us/staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Miller, Amy",
+     "title": "Speech Therapist / Special Education Coordinator",
+     "where": "Augusta Independent School",
+     "source": "https://www.augusta.kyschools.us/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Hinson, Jason",
+     "title": "Athletic Director / Instructor",
+     "where": "district",
+     "source": "https://www.augusta.kyschools.us/staffdirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2100780",
+   "name": "Burgin Independent",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2101590",
+   "name": "East Bernstadt Independent",
+   "status": "thin_page",
+   "pages": [
+    "https://www.e-bernstadt.k12.ky.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.e-bernstadt.k12.ky.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "2102070",
+   "name": "Fulton Independent",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.fulton-ind.k12.ky.us/\nCall log:\nnavigating to \"http://www.ful"
+  },
+  {
+   "id": "2102910",
+   "name": "Jackson Independent",
+   "status": "found",
+   "pages": [
+    "https://www.jacksonind.net/",
+    "https://www.jacksonind.net/maintenance-department",
+    "https://www.jacksonind.net/technology-department",
+    "https://www.jacksonind.net/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Anjanette Davidson",
+     "title": "Instructional Supervisor/Federal & State Programs/CDIP/Safe Schools/PD Coordinator/DAC/Director of Pupil Personnel",
+     "where": "district",
+     "source": "https://www.jacksonind.net/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Wayne Sizemore",
+     "title": "DoSE/Preschool",
+     "where": "district",
+     "source": "https://www.jacksonind.net/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Combs",
+     "title": "Family Resource/Youth Service Center Director",
+     "where": "district",
+     "source": "https://www.jacksonind.net/contact-us",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2103000",
+   "name": "Jenkins Independent",
+   "status": "found",
+   "pages": [
+    "https://www.jenkins.k12.ky.us/"
+   ],
+   "people": [
+    {
+     "name": "Ashley Addington",
+     "title": "Athletic Director",
+     "where": "Jenkins Middle High School",
+     "source": "https://www.jenkins.k12.ky.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2105040",
+   "name": "Robertson County",
+   "status": "thin_page",
+   "pages": [
+    "https://school.robertson.k12.ky.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'school.robertson.k12.ky.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "2105220",
+   "name": "Science Hill Independent",
+   "status": "thin_page",
+   "pages": [
+    "https://www.science.k12.ky.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.science.k12.ky.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2105460",
+   "name": "Southgate Independent",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southgate.k12.ky.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2105910",
+   "name": "Williamsburg Independent",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wburg.k12.ky.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2100290",
+   "name": "Craft Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.moreheadstate.edu/academics/colleges/craft-academy/index/",
+    "https://www.moreheadstate.edu/about-msu/leadership/administration/communications-marketing/website-accessibility",
+    "https://www.moreheadstate.edu/about-msu/leadership/administration/facilities/projects/index",
+    "https://www.moreheadstate.edu/about-msu/leadership/administration/human-resources/employees/index",
+    "https://www.moreheadstate.edu/about-msu/leadership/administration/police/campus-safety"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2100291",
+   "name": "Model Laboratory Schools at EKU",
+   "status": "found",
+   "pages": [
+    "https://www.model.eku.edu/",
+    "https://www.model.eku.edu/page/administration-team",
+    "https://www.model.eku.edu/page/curriculum",
+    "https://www.model.eku.edu/page/special-education",
+    "https://www.model.eku.edu/page/composites"
+   ],
+   "people": [
+    {
+     "name": "Kim Puckett, Ph.D.",
+     "title": "Assistant Superintendent for Student Services & Director of Special Education",
+     "where": "district",
+     "source": "https://www.model.eku.edu/page/administration-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Diana McGhee",
+     "title": "Director of Pupil Personnel",
+     "where": "district",
+     "source": "https://www.model.eku.edu/page/administration-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Scotty Sutton",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.model.eku.edu/page/administration-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Keeley Gadd",
+     "title": "Director of Center for Educator Excellence and P-12 Projects",
+     "where": "district",
+     "source": "https://www.model.eku.edu/page/administration-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Morgan Campbell",
+     "title": "Coordinator for Extended Learning",
+     "where": "district",
+     "source": "https://www.model.eku.edu/page/administration-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Blakeman",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.model.eku.edu/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

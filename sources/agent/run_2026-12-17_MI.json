@@ -1589,6 +1589,442 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2623910",
+   "name": "Millington Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.mcsdistrict.net/",
+    "https://www.mcsdistrict.net/page/athletics",
+    "https://www.mcsdistrict.net/page/maintenance-department",
+    "https://www.mcsdistrict.net/page/special-education",
+    "https://www.mcsdistrict.net/page/contact-directory"
+   ],
+   "people": [
+    {
+     "name": "Christian Selich",
+     "title": "Athletic Director / District Communications Coordinator",
+     "where": "Junior/Senior High School",
+     "source": "https://www.mcsdistrict.net/page/athletics",
+     "confidence": "high"
+    },
+    {
+     "name": "Theron Nesbitt",
+     "title": "Instructional Technology Director",
+     "where": "district",
+     "source": "https://www.mcsdistrict.net/page/contact-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2626010",
+   "name": "Northwest Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://nwschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'nwschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2626760",
+   "name": "Orchard View Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.orchardview.org//",
+    "https://www.orchardview.org/our-district/departments/",
+    "https://www.orchardview.org/our-district/departments/academics/",
+    "https://www.orchardview.org/our-district/departments/food-service/",
+    "https://www.orchardview.org/our-district/departments/ov-technology-department/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2627150",
+   "name": "Ovid-Elsie Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ovidelsie.org/",
+    "https://www.ovidelsie.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2627660",
+   "name": "Paw Paw Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ppps.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2629760",
+   "name": "River Rouge School District of the City of",
+   "status": "thin_page",
+   "pages": [
+    "https://riverrougeschools.org/home/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'riverrougeschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2630990",
+   "name": "Sault Ste. Marie Area Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.saultschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.saultschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2631380",
+   "name": "Shepherd Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.shepherdschools.net/",
+    "https://www.shepherdschools.net/page/central-office",
+    "https://www.shepherdschools.net/page/special-education",
+    "https://www.shepherdschools.net/staff",
+    "https://www.shepherdschools.net/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Taylor Bryant",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.shepherdschools.net/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2632850",
+   "name": "St. Joseph Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sjschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2633410",
+   "name": "Swan Valley School District",
+   "status": "found",
+   "pages": [
+    "https://www.swanvalleyschools.com/",
+    "https://www.swanvalleyschools.com/events?id=51220692",
+    "https://www.swanvalleyschools.com/page/athletics-department"
+   ],
+   "people": [
+    {
+     "name": "Ryan Stephens",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.swanvalleyschools.com/page/athletics-department",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2633720",
+   "name": "Tecumseh Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.tps.k12.mi.us/",
+    "https://www.tps.k12.mi.us/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Shawn Ellison",
+     "title": "Director of Student Services/Special Education",
+     "where": "district",
+     "source": "https://www.tps.k12.mi.us/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Meghan Way",
+     "title": "Director of Curriculum, Instruction, & Assessment",
+     "where": "district",
+     "source": "https://www.tps.k12.mi.us/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Shirk",
+     "title": "4th & 5th Grade Principal & District 504 Coordinator",
+     "where": "Tecumseh Middle School",
+     "source": "https://www.tps.k12.mi.us/page/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Deidra Sanchez",
+     "title": "Director",
+     "where": "Tecumseh Preschool Center",
+     "source": "https://www.tps.k12.mi.us/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Bird",
+     "title": "Director",
+     "where": "Tecumseh Childcare Program",
+     "source": "https://www.tps.k12.mi.us/page/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2635460",
+   "name": "Watervliet School District",
+   "status": "found",
+   "pages": [
+    "https://www.watervlietps.org/",
+    "https://www.watervlietps.org/article/3651540",
+    "https://www.watervlietps.org/page/athletics",
+    "https://www.watervlietps.org/page/curriculum",
+    "https://www.watervlietps.org/page/special-education-services"
+   ],
+   "people": [
+    {
+     "name": "Brandon Waggoner",
+     "title": "WPS Director of Curriculum",
+     "where": "district",
+     "source": "https://www.watervlietps.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Cram",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.watervlietps.org/page/special-education-services",
+     "confidence": "high"
+    },
+    {
+     "name": "John Guillean",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.watervlietps.org/page/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2635970",
+   "name": "Westwood Heights Schools",
+   "status": "found",
+   "pages": [
+    "https://www.hamadyhawks.net/",
+    "https://www.hamadyhawks.net/administration",
+    "https://www.hamadyhawks.net/administration/annual_notices",
+    "https://www.hamadyhawks.net/administration/annual_notices/annual_education_report___a_e_r_",
+    "https://www.hamadyhawks.net/administration/annual_notices/emergency__safety_drills"
+   ],
+   "people": [
+    {
+     "name": "Diane Richards",
+     "title": "Federal and State Grant Director/ MICIP & Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.hamadyhawks.net/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kela Geisert",
+     "title": "Executive Director Student Support Services",
+     "where": "district",
+     "source": "https://www.hamadyhawks.net/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Clifford \"Gary\" Lee",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.hamadyhawks.net/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2636300",
+   "name": "Whitehall District Schools",
+   "status": "found",
+   "pages": [
+    "https://www.whitehallschools.net//",
+    "https://www.whitehallschools.net/academics/curriculum-and-instruction/",
+    "https://www.whitehallschools.net/academics/specialeducationdepartment/",
+    "https://www.whitehallschools.net/ourdistrict/foodservicedepartment/",
+    "https://www.whitehallschools.net/ourschools/highschool/studentservices/"
+   ],
+   "people": [
+    {
+     "name": "Kara Vanderweele",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.whitehallschools.net/academics/specialeducationdepartment/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680440",
+   "name": "Northwest Education Services",
+   "status": "found",
+   "pages": [
+    "https://www.northwested.org/",
+    "https://www.northwested.org/page/curriculum-instructional-services",
+    "https://www.northwested.org/page/departments",
+    "https://www.northwested.org/page/isd-administration",
+    "https://www.northwested.org/page/personal-curriculum"
+   ],
+   "people": [
+    {
+     "name": "Rachel White",
+     "title": "Supervisor of Department of Continuous Improvement",
+     "where": "district",
+     "source": "https://www.northwested.org/page/personal-curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680580",
+   "name": "Jackson ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jcisd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jcisd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2680830",
+   "name": "Montcalm Area ISD",
+   "status": "found",
+   "pages": [
+    "https://www.maisd.com//",
+    "https://www.maisd.com/administrative-services/",
+    "https://www.maisd.com/administrative-services/about/",
+    "https://www.maisd.com/administrative-services/administration/",
+    "https://www.maisd.com/administrative-services/board-of-education/"
+   ],
+   "people": [
+    {
+     "name": "John Mimranek",
+     "title": "Supervisor of Program Accountability and Improvement",
+     "where": "district",
+     "source": "https://www.maisd.com/administrative-services/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Cindy DeYoung",
+     "title": "Special Education Program Supervisor",
+     "where": "district",
+     "source": "https://www.maisd.com/administrative-services/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Hutchins",
+     "title": "Special Education Program Supervisor",
+     "where": "district",
+     "source": "https://www.maisd.com/administrative-services/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Deborah Koepke",
+     "title": "Special Education Program Supervisor",
+     "where": "district",
+     "source": "https://www.maisd.com/administrative-services/administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600017",
+   "name": "Bad Axe Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.badaxeps.org/",
+    "https://www.badaxeps.org/staff"
+   ],
+   "people": [
+    {
+     "name": "RUSS CLARK",
+     "title": "Athletic Director/JH Principal",
+     "where": "district",
+     "source": "https://www.badaxeps.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600139",
+   "name": "Cesar Chavez Academy",
+   "status": "found",
+   "pages": [
+    "https://www.azteceaglesk12.com/",
+    "https://www.azteceaglesk12.com/special-education",
+    "https://www.azteceaglesk12.com/contact",
+    "https://www.azteceaglesk12.com/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Jessica Rice",
+     "title": "Executive Director of Primary Academics & District Compliance",
+     "where": "district",
+     "source": "https://www.azteceaglesk12.com/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mr. Geraldo Vazquez",
+     "title": "Executive Director of Secondary Academics & District Operations",
+     "where": "district",
+     "source": "https://www.azteceaglesk12.com/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600322",
+   "name": "Covenant Schools Detroit",
+   "status": "none_listed",
+   "pages": [
+    "https://royaltotoaktif.com/",
+    "https://royaltotoaktif.com/",
+    "https://royaltotoaktif.com/contact",
+    "https://royaltotoaktif.com/tag-directory"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

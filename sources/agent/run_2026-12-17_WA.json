@@ -1478,6 +1478,292 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.psd.wedne.edu/\nCall log:\nnavigating to \"http://www.psd.wedne.edu/\", "
+  },
+  {
+   "id": "5306990",
+   "name": "Quilcene School District",
+   "status": "found",
+   "pages": [
+    "https://www.qsd48.org/",
+    "https://www.qsd48.org/124817_3",
+    "https://www.qsd48.org/202188_2",
+    "https://www.qsd48.org/administration-organization-chart",
+    "https://www.qsd48.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Tiffiny Jaber",
+     "title": "Section 504/ADA Coordinator, K-12 School",
+     "where": "district",
+     "source": "https://www.qsd48.org/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "LaShae Lee",
+     "title": "Section 504/ADA Coordinator, PEARL",
+     "where": "district",
+     "source": "https://www.qsd48.org/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5308070",
+   "name": "Soap Lake School District",
+   "status": "found",
+   "pages": [
+    "https://www.slschools.org/",
+    "https://www.slschools.org/106702_3",
+    "https://www.slschools.org/135981_2",
+    "https://www.slschools.org/39199_1",
+    "https://www.slschools.org/85753_3"
+   ],
+   "people": [
+    {
+     "name": "Angela Rolfe",
+     "title": "Special Education Director / Superintendent",
+     "where": "district",
+     "source": "https://www.slschools.org/106702_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5308280",
+   "name": "Sprague School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.spraguelamont.org/",
+    "https://www.spraguelamont.org/district-information/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5308400",
+   "name": "Starbuck School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://starbuck.k12.wa.us/wordpress\", waiting until \"domco"
+  },
+  {
+   "id": "5308730",
+   "name": "Taholah School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.taholah.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5308790",
+   "name": "Tekoa School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tekoasd.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5309030",
+   "name": "Toutle Lake School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.toutlesd.k12.wa.us/\", waiting until \"domcontent"
+  },
+  {
+   "id": "5309060",
+   "name": "Trout Lake School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.troutlake.k12.wa.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.troutlake.k12.wa.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "5309330",
+   "name": "Wahkiakum School District",
+   "status": "found",
+   "pages": [
+    "https://wahksd.k12.wa.us/",
+    "https://wahksd.k12.wa.us/",
+    "https://wahksd.k12.wa.us/district/Department/10-Board-of-Directors",
+    "https://wahksd.k12.wa.us/district/Department/11-Levy-2026",
+    "https://wahksd.k12.wa.us/district/Department/12-Athletics"
+   ],
+   "people": [
+    {
+     "name": "Rob Garrett",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://wahksd.k12.wa.us/district/Department/12-Athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5309390",
+   "name": "Waitsburg School District",
+   "status": "found",
+   "pages": [
+    "https://www.waitsburgsd.org/",
+    "https://www.waitsburgsd.org/page/special-services"
+   ],
+   "people": [
+    {
+     "name": "Hilary Wheeler",
+     "title": "Assistant Special Education Director",
+     "where": "district",
+     "source": "https://www.waitsburgsd.org/page/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Rosy Nechodom",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.waitsburgsd.org/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5309750",
+   "name": "White Pass School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.whitepass.k12.wa.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5309870",
+   "name": "Willapa Valley School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.willapavalley.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5300006",
+   "name": "Puget Sound Educational Service District 121",
+   "status": "thin_page",
+   "pages": [
+    "https://www.psesd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.psesd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "5300011",
+   "name": "Capital Region ESD 113",
+   "status": "thin_page",
+   "pages": [
+    "https://esd113.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'esd113.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ver'"
+  },
+  {
+   "id": "5300012",
+   "name": "Educational Service District 123",
+   "status": "found",
+   "pages": [
+    "https://www.esd123.org/",
+    "https://www.esd123.org/services/LAD",
+    "https://www.esd123.org/services/lad",
+    "https://www.esd123.org/services/special_services",
+    "https://www.esd123.org/services/student-support"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jennifer Cowgill",
+     "title": "Director of Multilingual Learning",
+     "where": "district",
+     "source": "https://www.esd123.org/services/LAD",
+     "confidence": "high"
+    },
+    {
+     "name": "Justin Bradford",
+     "title": "Executive Director of Special Services",
+     "where": "district",
+     "source": "https://www.esd123.org/services/special_services",
+     "confidence": "high"
+    },
+    {
+     "name": "Dana Camarena",
+     "title": "Director of Student Support",
+     "where": "district",
+     "source": "https://www.esd123.org/services/student-support",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5300013",
+   "name": "Educational Service District 105",
+   "status": "thin_page",
+   "pages": [
+    "https://www.esd105.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.esd105.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "5300014",
+   "name": "Bates Technical College",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.bates.ctc.edu/\nCall log:\nnavigating to \"http://www.bates.ctc.edu/\", "
+  },
+  {
+   "id": "5300015",
+   "name": "Washington Center for Deaf and Hard of Hearing Youth",
+   "status": "thin_page",
+   "pages": [
+    "https://cdhy.wa.gov/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human\""
+  },
+  {
+   "id": "5300017",
+   "name": "Clover Park Technical College",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cptc.edu/",
+    "https://www.cptc.edu/about/directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5300090",
+   "name": "Almira School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.almirasd.org/",
+    "https://www.almirasd.org/documents/district-information/board-policies-and-procedures/2000-instruction/550399",
+    "https://www.almirasd.org/staff"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

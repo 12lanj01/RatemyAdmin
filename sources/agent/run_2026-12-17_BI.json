@@ -1136,6 +1136,148 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "5900189",
+   "name": "Mandaree Day School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mandaree.k12.nd.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900190",
+   "name": "Tiospaye Topa School",
+   "status": "found",
+   "pages": [
+    "https://www.tiospayetopa.org/",
+    "https://www.tiospayetopa.org/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Shelby Gray",
+     "title": "9-12 Social Studies Teacher - SPED Director",
+     "where": "district",
+     "source": "https://www.tiospayetopa.org/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jeremiah Whalen",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.tiospayetopa.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5900191",
+   "name": "To'hajiilee Day School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tohajiileeschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900192",
+   "name": "Gila Crossing Community School",
+   "status": "found",
+   "pages": [
+    "https://www.gccseagles.org/",
+    "https://www.gccseagles.org/page/administration-staff",
+    "https://www.gccseagles.org/page/exceptional-student-services",
+    "https://www.gccseagles.org/staff"
+   ],
+   "people": [
+    {
+     "name": "LESLIE RYCHEL",
+     "title": "CURRICULUM DIRECTOR",
+     "where": "district",
+     "source": "https://www.gccseagles.org/page/administration-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "DALE O'DONNELL",
+     "title": "EXCEPTIONAL STUDENT SERVICES DIRECTOR",
+     "where": "district",
+     "source": "https://www.gccseagles.org/page/administration-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5900193",
+   "name": "Seba Dalkai Boarding School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://sdbs.bie.edu/\nCall log:\nnavigating to \"http://sdbs.bie.edu/\", waiting un"
+  },
+  {
+   "id": "5900194",
+   "name": "Bogue Chitto Elementary School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.choctawtribalschools.com/",
+    "https://www.choctawtribalschools.com/",
+    "https://www.choctawtribalschools.com/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900195",
+   "name": "Haak'u Community Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://haakuacademy.org/",
+    "https://haakuacademy.org/Home",
+    "https://haakuacademy.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900196",
+   "name": "Meskwaki Settlement School",
+   "status": "none_listed",
+   "pages": [
+    "https://msswarriors.org/",
+    "https://msswarriors.org/administration/about/bie-mckinney-vento-homeless-assistance-act/",
+    "https://msswarriors.org/administration/about/demographics/",
+    "https://msswarriors.org/administration/about/graduation/",
+    "https://msswarriors.org/administration/about/history/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900197",
+   "name": "Noli School",
+   "status": "none_listed",
+   "pages": [
+    "https://noliindianschool.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5900200",
+   "name": "Jones Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jonesacademy.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

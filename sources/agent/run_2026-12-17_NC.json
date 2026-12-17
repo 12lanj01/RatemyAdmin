@@ -1402,6 +1402,322 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3700328",
+   "name": "Cornerstone Charter Academy",
+   "status": "found",
+   "pages": [
+    "https://cornerstone.cfacademy.school/",
+    "https://cornerstone.cfacademy.school/our-program/our-curriculum/",
+    "https://cornerstone.cfacademy.school/directory/",
+    "https://cornerstone.cfacademy.school/school-profile/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Courtney Evans",
+     "title": "K-12th Math Curriculum Coordinator",
+     "where": "district",
+     "source": "https://cornerstone.cfacademy.school/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jade Nix",
+     "title": "High School Counselor and 6th-12th Curriculum Coordinator",
+     "where": "district",
+     "source": "https://cornerstone.cfacademy.school/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Shoemaker",
+     "title": "K-5th Curriculum Coordinator",
+     "where": "district",
+     "source": "https://cornerstone.cfacademy.school/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "John Lawrence",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://cornerstone.cfacademy.school/directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700329",
+   "name": "Water's Edge Village School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.watersedgevillageschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700331",
+   "name": "Langtree Charter Academy",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700332",
+   "name": "Island Montessori Charter",
+   "status": "none_listed",
+   "pages": [
+    "https://www.im.school/",
+    "https://www.im.school/curriculum",
+    "https://www.im.school/primary-curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700336",
+   "name": "Falls Lake Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://fallslakeacademy.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'fallslakeacademy.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3700338",
+   "name": "Oxford Preparatory School",
+   "status": "found",
+   "pages": [
+    "https://www.oxfordprep.org/",
+    "https://www.oxfordprep.org/academics",
+    "https://www.oxfordprep.org/administration-and-staff",
+    "https://www.oxfordprep.org/athletics",
+    "https://www.oxfordprep.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jade Gingue",
+     "title": "Lower School Student Services Coordinator",
+     "where": "Oxford Preparatory School",
+     "source": "https://www.oxfordprep.org/administration-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Allison Satterfield",
+     "title": "Upper School Student Services Coordinator",
+     "where": "Oxford Preparatory School",
+     "source": "https://www.oxfordprep.org/administration-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jon Juntunen",
+     "title": "Athletics Director & Upper School Health/P.E. Teacher",
+     "where": "district",
+     "source": "https://www.oxfordprep.org/administration-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Keenan Coley",
+     "title": "College Success Advisor & Alumni Engagement Coordinator",
+     "where": "district",
+     "source": "https://www.oxfordprep.org/administration-and-staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700340",
+   "name": "Classical Charter Schools of Wilmington",
+   "status": "none_listed",
+   "pages": [
+    "https://ccsam.net/schools/wilmington.html",
+    "https://ccsam.net/families/student-support.html",
+    "https://ccsam.net/why/curriculum.html",
+    "https://ccsam.net/why/direct-instruction.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700343",
+   "name": "NC Leadership Charter Academy",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://w.thencla.org/\nCall log:\nnavigating to \"http://w.thencla.org/\", waiting "
+  },
+  {
+   "id": "3700346",
+   "name": "Southeastern Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southeasternacademy.org/",
+    "https://www.southeasternacademy.org/studentservices",
+    "https://www.southeasternacademy.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700348",
+   "name": "Z.E.C.A. School of Arts and Technology",
+   "status": "found",
+   "pages": [
+    "https://www.zecaschoolofthearts.com/",
+    "https://www.zecaschoolofthearts.com/contact-us",
+    "https://www.zecaschoolofthearts.com/faculty-directory"
+   ],
+   "people": [
+    {
+     "name": "Aileen McKinney",
+     "title": "EC Director",
+     "where": "district",
+     "source": "https://www.zecaschoolofthearts.com/faculty-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Bianca McElroy",
+     "title": "Student Service Coordinator",
+     "where": "district",
+     "source": "https://www.zecaschoolofthearts.com/faculty-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700350",
+   "name": "ALA Charlotte",
+   "status": "thin_page",
+   "pages": [
+    "https://www.alaschools.org/nc/charlotte-k-8"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.alaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3700351",
+   "name": "Paul R Brown Leadership Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pbla2.com/",
+    "https://www.pbla2.com/copy-of-board-members-2",
+    "https://www.pbla2.com/copy-of-curriculum",
+    "https://www.pbla2.com/copy-of-curriculum-1",
+    "https://www.pbla2.com/copy-of-curriculum-2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700352",
+   "name": "The Institute for the Development of You",
+   "status": "none_listed",
+   "pages": [
+    "https://www.theidylschool.org/",
+    "https://www.theidylschool.org/curriculum-overview/",
+    "https://www.theidylschool.org/meet-our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700354",
+   "name": "The Expedition School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.theexpeditionschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700355",
+   "name": "North Carolina Virtual Public School",
+   "status": "none_listed",
+   "pages": [
+    "https://ncvps.org/",
+    "https://ncvps.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700356",
+   "name": "Bradford Preparatory School",
+   "status": "found",
+   "pages": [
+    "https://www.bradfordprep.org/",
+    "https://www.bradfordprep.org/apps/pages/index.jsp?uREC_ID=1695835&type=d&pREC_ID=2252866",
+    "https://www.bradfordprep.org/apps/pages/index.jsp?uREC_ID=844731&type=d&pREC_ID=1215582",
+    "https://www.bradfordprep.org/apps/pages/index.jsp?uREC_ID=849382&type=d&pREC_ID=1217058",
+    "https://www.bradfordprep.org/apps/pages/index.jsp?uREC_ID=849383&type=d&pREC_ID=2298193"
+   ],
+   "people": [
+    {
+     "name": "Kelly Painter",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.bradfordprep.org/apps/pages/index.jsp?uREC_ID=844731&type=d&pREC_ID=1215582",
+     "confidence": "high"
+    },
+    {
+     "name": "Mia England",
+     "title": "EC Director",
+     "where": "district",
+     "source": "https://www.bradfordprep.org/apps/pages/index.jsp?uREC_ID=844731&type=d&pREC_ID=1215582",
+     "confidence": "high"
+    },
+    {
+     "name": "Taylor Lindsay",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.bradfordprep.org/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700358",
+   "name": "Cardinal Charter",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700359",
+   "name": "Pioneer Springs Community School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://w.pioneersprings.org/\nCall log:\nnavigating to \"http://w.pioneersprings.o"
+  },
+  {
+   "id": "3700361",
+   "name": "The Franklin School of Innovation",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://Innovation Drive\nCall log:\nnavigating to \"http://Innovation Drive\", wait"
+  },
+  {
+   "id": "3700362",
+   "name": "Envision Science Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://www.esaeagles.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.esaeagles.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
   }
  ]
 }

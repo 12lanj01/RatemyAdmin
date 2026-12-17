@@ -1753,6 +1753,332 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0602970",
+   "name": "Arcadia Unified",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.ausd.k12.ca.us/\nCall log:\nnavigating to \"http://www.ausd.k12.ca.us/\""
+  },
+  {
+   "id": "0603420",
+   "name": "Atwater Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aesd.edu/",
+    "https://www.aesd.edu/apps/departments/index.jsp?show=TDE",
+    "https://www.aesd.edu/apps/pages/index.jsp?uREC_ID=2884091&type=d",
+    "https://www.aesd.edu/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0603600",
+   "name": "Azusa Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.azusa.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.azusa.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0604800",
+   "name": "Berryessa Union Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.berryessa.k12.ca.us/",
+    "https://www.berryessa.k12.ca.us/Departments/Business-Services/7-11-District-Advisory-Committee/index.html",
+    "https://www.berryessa.k12.ca.us/Departments/Business-Services/Budget-Information/Budget-Stabilization-Committee/index.html",
+    "https://www.berryessa.k12.ca.us/Departments/Business-Services/Budget-Information/index.html",
+    "https://www.berryessa.k12.ca.us/Departments/Business-Services/Forms/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0608160",
+   "name": "Chaffey Joint Union High",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cjuhsd.net/",
+    "https://www.cjuhsd.net/businessadminasst",
+    "https://www.cjuhsd.net/instructionadminasst",
+    "https://www.cjuhsd.net/personneladminasst",
+    "https://www.cjuhsd.net/personnelservicesdepartment"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0608760",
+   "name": "Claremont Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cusd.claremont.edu/",
+    "https://www.cusd.claremont.edu/documents/departments/business-services/fiscal-services/prop-28-fiscal-report/684499",
+    "https://www.cusd.claremont.edu/o/cusd/page/departments",
+    "https://www.cusd.claremont.edu/events?id=62665699",
+    "https://www.cusd.claremont.edu/events?id=62704819"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0609120",
+   "name": "Coalinga-Huron Unified",
+   "status": "found",
+   "pages": [
+    "https://www.chusd.org/",
+    "https://www.chusd.org/page/special-education",
+    "https://www.chusd.org/page/student-services-and-family-supports"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Pinto",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.chusd.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Johnny Garza",
+     "title": "Executive Director of Student Services & Family Supports",
+     "where": "district",
+     "source": "https://www.chusd.org/page/student-services-and-family-supports",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0610770",
+   "name": "Del Norte County Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dnusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.dnusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0613500",
+   "name": "Fallbrook Union Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.fuesd.org/",
+    "https://www.fuesd.org/curriculum-and-instruction/",
+    "https://www.fuesd.org/fuesd-learning-walks-place-an-increased-focus-on-mathematics-instruction-and-student-achievement/",
+    "https://www.fuesd.org/special-education/",
+    "https://www.fuesd.org/student-services/"
+   ],
+   "people": [
+    {
+     "name": "Lea Curcio, Ed.D.",
+     "title": "Director, Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.fuesd.org/curriculum-and-instruction/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephenie Blinco-Martinez",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.fuesd.org/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Leonard Rodriguez",
+     "title": "Senior Director, Student Services",
+     "where": "district",
+     "source": "https://www.fuesd.org/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0616680",
+   "name": "Hawthorne",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hawthorne.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hawthorne.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "0617850",
+   "name": "Hueneme Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.hueneme.org/",
+    "https://www.hueneme.org/business-services-home",
+    "https://www.hueneme.org/curriculum-and-instruction",
+    "https://www.hueneme.org/departments",
+    "https://www.hueneme.org/educational-services-home"
+   ],
+   "people": [
+    {
+     "name": "Irma Melgoza-Vasquez",
+     "title": "Senior Director, Student Support Services",
+     "where": "district",
+     "source": "https://www.hueneme.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0620070",
+   "name": "Konocti Unified",
+   "status": "found",
+   "pages": [
+    "https://www.konoctiusd.org/",
+    "https://www.konoctiusd.org/departments/early-childhood-education/index",
+    "https://www.konoctiusd.org/departments/index",
+    "https://www.konoctiusd.org/departments/maintenance-operations/index",
+    "https://www.konoctiusd.org/departments/student-services/enrollment"
+   ],
+   "people": [
+    {
+     "name": "Kim Harris",
+     "title": "Coordinator Student Services",
+     "where": "district",
+     "source": "https://www.konoctiusd.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Angel Coppa",
+     "title": "Director Early Childhood Education",
+     "where": "district",
+     "source": "https://www.konoctiusd.org/departments/early-childhood-education/index",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0621870",
+   "name": "Lindsay Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lindsay.k12.ca.us/en-US",
+    "https://www.lindsay.k12.ca.us/en-US/curriculum-and-instruction-f25cc982/prop-28-a6318fc0"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0623940",
+   "name": "Mariposa County Unified",
+   "status": "found",
+   "pages": [
+    "https://www.mcusd.org/",
+    "https://mcusd.org/District/Department/3-Educational-Services",
+    "https://www.mcusd.org/",
+    "https://www.mcusd.org/District/Department/1-Business-Services",
+    "https://www.mcusd.org/District/Department/18-School-Board"
+   ],
+   "people": [
+    {
+     "name": "Stormi Smith",
+     "title": "Educational Services Coordinator",
+     "where": "district",
+     "source": "https://mcusd.org/District/Department/3-Educational-Services",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lori Vegely",
+     "title": "TUPE Coordinator / Student Attendance and Welfare TOSA",
+     "where": "district",
+     "source": "https://mcusd.org/District/Department/3-Educational-Services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0625320",
+   "name": "Monrovia Unified",
+   "status": "found",
+   "pages": [
+    "https://www.monroviaschools.net/",
+    "https://www.monroviaschools.net/apps/pages/index.jsp?uREC_ID=348684&type=d&pREC_ID=757659",
+    "https://www.monroviaschools.net/apps/pages/index.jsp?uREC_ID=348738&type=d&pREC_ID=757785",
+    "https://www.monroviaschools.net/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Tania Cabeza, Ed.D.",
+     "title": "Director, Student Support Services Department",
+     "where": "district",
+     "source": "https://www.monroviaschools.net/apps/pages/index.jsp?uREC_ID=348684&type=d&pREC_ID=757659",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0626670",
+   "name": "National Elementary",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0629820",
+   "name": "Paradise Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pusdk12.org/",
+    "https://www.pusdk12.org/Departments/District-Services/Financial-Services/index.html",
+    "https://www.pusdk12.org/Departments/District-Services/Food-Services/Classroom-Party-Information/index.html",
+    "https://www.pusdk12.org/Departments/District-Services/Food-Services/Healthy-Fundraisers/index.html",
+    "https://www.pusdk12.org/Departments/District-Services/Food-Services/Nutrition-Resources/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0630030",
+   "name": "Patterson Joint Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.patterson.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.patterson.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "0630250",
+   "name": "Petaluma Joint Union High",
+   "status": "none_listed",
+   "pages": [
+    "https://www.petalumacityschools.org/",
+    "https://petalumacityschools.org/departments",
+    "https://petalumacityschools.org/departments/business-services",
+    "https://petalumacityschools.org/departments/business-services/bond-information",
+    "https://petalumacityschools.org/departments/business-services/budget-advisory-committee"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0631710",
+   "name": "Ramona City Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ramonausd.net/en-US"
+   ],
+   "people": [],
+   "note": "title: 'Home - Ramona Unified School District'; text: 'Language Skip to Navigation Login View Homepage Main Menu District InformationDepartmentsSchoolsCalendarContact End of main menu'"
   }
  ]
 }

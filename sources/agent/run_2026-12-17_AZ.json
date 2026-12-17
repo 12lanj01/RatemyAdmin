@@ -1268,6 +1268,282 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0400072",
+   "name": "Montessori Education Centre Charter School (4363)",
+   "status": "thin_page",
+   "pages": [
+    "http://www.montessorictr.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.137:1797512781.800"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'montessorictr.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable '"
+  },
+  {
+   "id": "0400078",
+   "name": "Edge School Inc. The (4421)",
+   "status": "found",
+   "pages": [
+    "https://edgehighschool.org/",
+    "https://edgehighschool.org/contact-us/",
+    "https://edgehighschool.org/our-staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Wendi Miller",
+     "title": "EXCEPTIONAL SERVICES TEACHER @ HIMMEL PARK & DISTRICT EXCEPTIONAL SERVICES DIRECTOR",
+     "where": "district",
+     "source": "https://edgehighschool.org/our-staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400079",
+   "name": "Tucson Youth Development/ACE Charter High School (4422)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tucsonyouth.org/",
+    "https://www.tucsonyouth.org/leadership.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400130",
+   "name": "Edkey Inc. dba American Heritage Academy  (6365)",
+   "status": "none_listed",
+   "pages": [
+    "https://ahacottonwood.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400149",
+   "name": "Kaizen Education Foundation dba El Dorado High Sch (4342)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.edhswolverines.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.edhswolverines.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0400157",
+   "name": "Edkey Inc. - Sequoia Choice Schools (4329)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400182",
+   "name": "Cambridge Academy  East  Inc (78888)",
+   "status": "found",
+   "pages": [
+    "https://www.cambridgeacademyaz.org/",
+    "https://www.cambridgeacademyaz.org/Curriculum",
+    "https://www.cambridgeacademyaz.org/board-of-directors"
+   ],
+   "people": [
+    {
+     "name": "Cindi Wilson",
+     "title": "Director",
+     "where": "Cambridge Academy East",
+     "source": "https://www.cambridgeacademyaz.org/Curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400209",
+   "name": "Park View School Inc. (10970)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.parkviewschool.org/\nCall log:\nnavigating to \"http://www.parkviewscho"
+  },
+  {
+   "id": "0400223",
+   "name": "Daisy Education Corporation dba Sonoran Science Ac (79049)",
+   "status": "none_listed",
+   "pages": [
+    "https://sonoranschools.org/school/ssa-tucson-k-12"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400232",
+   "name": "Self Development Charter School (79072)",
+   "status": "thin_page",
+   "pages": [
+    "http://www.selfdevelopmentcharterschool.com/"
+   ],
+   "people": [],
+   "note": "title: ''; text: '403 Forbidden Request forbidden by administrative rules.'"
+  },
+  {
+   "id": "0400246",
+   "name": "Edkey Inc. - Sequoia Village School (79211)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400248",
+   "name": "Telesis Center for Learning Inc. (79218)",
+   "status": "found",
+   "pages": [
+    "https://www.telesis-academy.org/",
+    "https://www.telesis-academy.org/apps/pages/index.jsp?uREC_ID=3481515&type=d&pREC_ID=2391657",
+    "https://www.telesis-academy.org/apps/contact/",
+    "https://www.telesis-academy.org/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Padmaja Chava",
+     "title": "Dean of Students/District Testing Coordinator",
+     "where": "district",
+     "source": "https://www.telesis-academy.org/apps/pages/index.jsp?uREC_ID=3481515&type=d&pREC_ID=2391657",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mr. Dan Kuch",
+     "title": "Academy 9th-12th Athletic Director / PE / Social Studies",
+     "where": "Telesis Preparatory Academy",
+     "source": "https://www.telesis-academy.org/apps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400254",
+   "name": "Southern Arizona Community Academy Inc. (79000)",
+   "status": "found",
+   "pages": [
+    "https://www.sacaeagles.com/",
+    "https://www.sacaeagles.com/contact",
+    "https://www.sacaeagles.com/our-team"
+   ],
+   "people": [
+    {
+     "name": "Terrie Cubillas",
+     "title": "Gifted Specialist Admin",
+     "where": "district",
+     "source": "https://www.sacaeagles.com/our-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tony West",
+     "title": "Science + Math Adminstrator",
+     "where": "district",
+     "source": "https://www.sacaeagles.com/our-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400315",
+   "name": "Yavapai Accommodation School District (79379)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.yavapaicountyhighschool.com/",
+    "https://www.yavapaicountyhighschool.com/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400320",
+   "name": "Acorn Montessori Charter School (79437)",
+   "status": "found",
+   "pages": [
+    "https://acornmontessori.com/",
+    "https://acornmontessori.com/administration-staff/"
+   ],
+   "people": [
+    {
+     "name": "Sara Chadwick",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://acornmontessori.com/administration-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeanette Martinez",
+     "title": "ELL Coordinator",
+     "where": "district",
+     "source": "https://acornmontessori.com/administration-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400321",
+   "name": "Pinnacle Education-WMCB Inc. (79439)",
+   "status": "none_listed",
+   "pages": [
+    "https://tempeeast.pinnacleeducation.com/",
+    "https://tempeeast.pinnacleeducation.com/academics/special-education.html",
+    "https://tempeeast.pinnacleeducation.com/resources/student-services.html",
+    "https://tempeeast.pinnacleeducation.com/contact.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400343",
+   "name": "Griffin Foundation Inc. The (79500)",
+   "status": "none_listed",
+   "pages": [
+    "https://sbobet.ws/",
+    "https://sbobet.ws/pages/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400363",
+   "name": "SC Jensen Corporation Inc. dba Intelli-School (79951)",
+   "status": "none_listed",
+   "pages": [
+    "https://intellischool.org/",
+    "https://intellischool.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400367",
+   "name": "Pima Prevention Partnership dba Pima Partnership S (79959)",
+   "status": "none_listed",
+   "pages": [
+    "https://partnershipschools.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400381",
+   "name": "Carpe Diem Collegiate High School (80001)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.desertviewms.com/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
