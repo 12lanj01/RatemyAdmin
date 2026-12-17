@@ -449,4 +449,29 @@ def al(ids):
 al.url = AL_URL
 
 
-MANUAL_STATES = {"AL": al, "NV-supts": nv, "MD-supts": md, "NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh, "NY": ny, "FL": fl, "FL-msid": fl_msid, "LA": la, "HI": hi}
+def nd(ids):
+    """ND DPI 2026-27 staff list (records request, dated 12/9/2026), administrators only (nd_staff.py extract).
+    District and school by name; superintendents and district staff go on the district, principals on their school."""
+    for r in csv.DictReader(open(MANUAL / "nd_dpi_admins_2026-27.csv")):
+        lea = ids.named("ND", "L", r["district"])
+        if r["role"] in ("principal", "assistant_principal"):
+            org = school_in_district(ids, "ND", lea[1:] if lea else None, r["school"])
+            sch = district_schools("ND").get(lea[1:], []) if lea else []
+            if not org and len(sch) == 1:
+                org = "S" + sch[0][0]                                # a one-school district
+            if not org and sch:
+                # "Alexander Public School" is the whole K-12 building; federal data splits it into Alexander
+                # Elementary and Alexander Secondary, so the principal's level picks the school
+                level = {"Elementary": r"elem", "Secondary": r"high|secondary|\bhs\b|jr[-/ ]?sr",
+                         "Junior High/Middle School": r"middle|junior|jr\b"}
+                lv = next((v for k, v in level.items() if r["title"].startswith(k)), None)
+                fits = [i for i, n in sch if lv and re.search(lv, n, re.I)]
+                if len(fits) == 1:
+                    org = "S" + fits[0]
+        else:
+            org = lea
+        yield org, person(r["first"], r["last"]), r["title"], r["role"]
+nd.url = "records:nd-dpi-staff-2026-27"
+
+
+MANUAL_STATES = {"AL": al, "ND": nd, "NV-supts": nv, "MD-supts": md, "NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh, "NY": ny, "FL": fl, "FL-msid": fl_msid, "LA": la, "HI": hi}

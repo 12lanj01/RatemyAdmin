@@ -103,6 +103,8 @@ def person(first, last=None):
     n = clean_name(n)
     if n.isupper() or n.islower():
         n = n.title()
+        n = re.sub(r"\b(Mc)([a-z])", lambda m: m.group(1) + m.group(2).upper(), n)   # MCDONALD -> McDonald
+        n = re.sub(r"'S\b", "'s", n)
     return n if len(n) >= 4 and not re.search(r"\d|@", n) else ""
 
 

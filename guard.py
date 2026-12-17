@@ -34,8 +34,8 @@ def guard(admins, prev_path):
     for st in sorted(set(old_by) | set(new_by)):
         old, new = old_by.get(st, {}), new_by.get(st, {})
         added, removed = new.keys() - old.keys(), old.keys() - new.keys()
-        sup_old = {(r["districtId"], r["name"]) for r in old.values() if r["role"] == "superintendent" and not r.get("school")}
-        sup_new = {(r["districtId"], r["name"]) for r in new.values() if r["role"] == "superintendent" and not r.get("school")}
+        sup_old = {(r["districtId"], r["name"].lower()) for r in old.values() if r["role"] == "superintendent" and not r.get("school")}
+        sup_new = {(r["districtId"], r["name"].lower()) for r in new.values() if r["role"] == "superintendent" and not r.get("school")}
         sup_changed = len(sup_old - sup_new)
         drop = len(old) - len(new)
         big = (drop >= DROP_MIN and drop > DROP_SHARE * len(old)) or \
