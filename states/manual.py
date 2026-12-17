@@ -324,11 +324,17 @@ hi.url = HI_URL
 NV_URL = "https://doe.nv.gov/school-and-district-information"   # "State of Nevada Local School District Superintendents" PDF, rev. 08/27/2025
 
 
-def nv(ids):
-    """The 17 county district superintendents, copied from NDE's administrators list (a short PDF)."""
-    for r in csv.DictReader(open(MANUAL / "nv_superintendents.csv")):
-        yield ids.org(r["nces"]), person(r["superintendent"]), "Superintendent", "superintendent"
-nv.url = NV_URL
+def supts_csv(fname, url):
+    """A short official superintendent list copied by hand into sources/manual/<fname> (nces, district, superintendent[, title])."""
+    def fn(ids):
+        for r in csv.DictReader(open(MANUAL / fname)):
+            yield ids.org(r["nces"]), person(r["superintendent"]), r.get("title") or "Superintendent", "superintendent"
+    fn.url = url
+    return fn
 
 
-MANUAL_STATES = {"NV-supts": nv, "NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh, "NY": ny, "FL": fl, "FL-msid": fl_msid, "LA": la, "HI": hi}
+nv = supts_csv("nv_superintendents.csv", NV_URL)   # the 17 county districts, from NDE's administrators list
+md = supts_csv("md_superintendents.csv", "https://msde.maryland.gov/media/17501")   # MSDE Local Education Agency Superintendents, updated July 1, 2026
+
+
+MANUAL_STATES = {"NV-supts": nv, "MD-supts": md, "NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh, "NY": ny, "FL": fl, "FL-msid": fl_msid, "LA": la, "HI": hi}

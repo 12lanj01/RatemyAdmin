@@ -52,7 +52,7 @@ JUNK_NAME = re.compile(
     r"hudl|references|extension|conservation|districts|enroll|enrolling|now|tuesday|monday|wednesday|thursday|friday|"
     r"eighth|seventh|sixth|fifth|fourth|kindergarten|basketball|football|volleyball|soccer|baseball|softball|lacrosse|"
     r"coach|disabilities|today|contract|calendar|menu|portal|testimonials|chromebook|collector|collection|preschool|"
-    r"bio|hslt|flacs|happening|spotlight|slides|visitation|virtually)\b"
+    r"bio|hslt|flacs|happening|spotlight|slides|visitation|virtually|facts|website|structure|process|admissions|organizational)\b"
     r"|\b(es|ms|hs|jhs|ies|dc|ex)$", re.I)
 # Claude's second look at odd crawled names (name_review.py): hide what it says isn't a person, or isn't in that job
 _NR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources", "name_review.csv")
