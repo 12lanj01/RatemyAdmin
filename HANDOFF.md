@@ -196,3 +196,13 @@ Ranking of all states (free file vs records request) is in the project files: `d
 - **name_review.py:** Claude (Haiku) takes a second look at crawled names that don't start with a known first name, or whose title reads like an award, quote or message (about 4,500 now). Verdicts are kept in `sources/name_review.csv`; audit.py hides `not_person` and `not_role`. Runs inside supervisors-ai after the reader, only on names not asked about before.
 - **Placement by school section:** on a shared district site (MCPS: montgomeryschoolsmd.org/schools/sevenlockses/...), a page inside one school's own section counts for that school. Maryland schools with a principal 318 -> 582 in a test export; unplaced principals/APs nationally 3,811 -> 3,196.
 - Accuracy audit (400 people, Dec 16): of the people hand-checked, every one that could be verified was at the right place; titles were the weak spot (NJ records, fixed above).
+- **Applied Dec 16 night:** KY, VA, VT, NV, MD superintendent lists are live (KY 31->175 districts, VA 30->126, VT 19->68, NV 4->19, MD 6->24). MD from `sources/manual/md_superintendents.csv` (MSDE "Local Education Agency Superintendents", updated July 1, 2026); re-copy it each July. Generic loader: `manual.supts_csv(file, url)`.
+- **KY principals** had silently stopped loading (the Open House page dropped DataTables): `datatable()` now reads the plain table when DataTables isn't there. Lesson: a source that fails keeps its old rows, so check each states run's log for "could not fetch".
+- **Official superintendent lists** hide only other *head* superintendents a district's site lists (usually former ones); assistant, deputy, area, regional and community superintendents stay (745 had been hidden).
+- **Change guard** holds a state whose superintendents change a lot; when the change is expected (junk names removed, spelling now from the state), rerun states with `accept: <ST>`.
+
+## How we keep getting better (read this before each data session)
+1. Measure: Console > Data or `site/data/index.json` (`withPrin`, `withSupt` by state); `spotcheck.yml` with `audit: true` checks 400 random people (out/accuracy_audit.csv).
+2. Every error found becomes a rule, not a one-off fix: junk names -> `audit.JUNK_NAME`; wrong school -> rma.py export placement rules; hand-checked non-admins -> `sources/not_admins.csv`; same person two names -> `sources/same_person.csv`; AI verdicts -> `sources/name_review.csv`.
+3. New state source: add it in states/auto.py (or manual.py for hand-saved files), dry run with probe `p12:<ST>`, check the match rate and the sample, then run states for that state.
+4. Write what changed and why here, with before/after numbers.
