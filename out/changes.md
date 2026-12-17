@@ -1,35 +1,27 @@
-# Changes in this export (2026-12-17 21:09)
+# Changes in this export (2026-12-17 22:09)
 
 ## By state
 
 | State | Before | After | Added | Removed | Superintendents changed |
 |---|---|---|---|---|---|
-| AR | 3120 | 3127 | +7 | -0 | 0 |
-| AZ | 1783 | 1794 | +11 | -0 | 0 |
-| CA | 10585 | 10600 | +15 | -0 | 0 |
-| CO | 1818 | 1832 | +14 | -0 | 0 |
-| IA | 1650 | 1658 | +8 | -0 | 0 |
-| IL | 4612 | 4638 | +26 | -0 | 0 |
-| IN | 2408 | 2417 | +9 | -0 | 0 |
-| KS | 1360 | 1366 | +6 | -0 | 0 |
-| MA | 4033 | 4041 | +8 | -0 | 0 |
-| ME | 1732 | 1739 | +7 | -0 | 0 |
-| MI | 3642 | 3657 | +15 | -0 | 0 |
-| MN | 2767 | 2776 | +9 | -0 | 0 |
-| MO | 3454 | 3459 | +5 | -0 | 0 |
-| MT | 964 | 971 | +7 | -0 | 0 |
-| NC | 3457 | 3465 | +8 | -0 | 0 |
-| ND | 856 | 861 | +5 | -0 | 0 |
-| NJ | 10701 | 10708 | +8 | -1 | 0 |
-| NY | 7902 | 7906 | +4 | -0 | 0 |
-| OH | 5213 | 5220 | +7 | -0 | 0 |
-| OK | 2130 | 2139 | +9 | -0 | 0 |
-| OR | 1648 | 1661 | +13 | -0 | 0 |
-| PA | 3983 | 3995 | +12 | -0 | 0 |
-| TX | 12087 | 12104 | +17 | -0 | 0 |
-| WA | 2563 | 2573 | +10 | -0 | 1 |
-| WI | 4529 | 4534 | +5 | -0 | 0 |
+| ID | 1566 | 1562 | +0 | -4 | 0 |
+| MN | 2776 | 2774 | +6 | -8 | 20 |
+| NJ | 10708 | 10706 | +0 | -2 | 0 |
 
 ## Superintendent changes (up to 15 per state)
 
-- WA Orondo School District: stephanie andler → (none listed)
+- MN BEMIDJI REGIONAL INTERDIST. COUNCIL: renae l. donaghue → renae donaghue
+- MN Murray County Central Schools: joe w. meyer → joe meyer
+- MN Pipestone Area School District: klint w. willert → klint willert
+- MN Long Prairie-Grey Eagle School Dist: daniel r ludvigson → daniel ludvigson
+- MN HOWARD LAKE-WAVERLY-WINSTED: dan edwards ed. d. → dan edwards
+- MN DULUTH PUBLIC SCHOOLS ACADEMY: melissa peterson → (none listed)
+- MN Renville County West Schools: peyton edward mills → peyton mills
+- MN KIPP Minnesota Charter School: isreal moses iv → isreal moses
+- MN Harvest Best Academy: emily matter peterson → emily peterson
+- MN PIM Arts High School: matthew e mcfarlane → matthew mcfarlane
+- MN Innovation Sci & Tech Academy: omotoke a olatoye → omotoke olatoye
+- MN ADRIAN PUBLIC SCHOOL DISTRICT: molly r schilling → molly schilling
+- MN BERTHA-HEWITT PUBLIC SCHOOL DIST.: david g fjeldheim → david fjeldheim
+- MN EAST CENTRAL SCHOOL DISTRICT: stef youngberg → (none listed)
+- MN FOLEY PUBLIC SCHOOL DISTRICT: daniel w. posthumus → daniel posthumus
