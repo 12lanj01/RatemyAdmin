@@ -1,14 +1,24 @@
-# Changes in this export (2026-12-17 02:46)
-
-## Held back (previous listings kept)
-
-These states changed too much at once, which usually means a broken source rather than real turnover.
-Check the source; if the change is real, rerun the export with RMA_ACCEPT_DROP=<state>.
-
-- NC: 3325 → 3419 people, 14 superintendents changed
+# Changes in this export (2026-12-17 02:48)
 
 ## By state
 
 | State | Before | After | Added | Removed | Superintendents changed |
 |---|---|---|---|---|---|
-| AL | 418 | 1738 | +1324 | -4 | 0 |
+| NC | 3325 | 3419 | +157 | -63 | 14 |
+
+## Superintendent changes (up to 15 per state)
+
+- NC Burke County Schools: Deputy Superintendant → Michael Swan
+- NC Cabarrus County Schools: Dustin Shoe → (none listed)
+- NC Catawba County Schools: Matthew W. Stover → Matthew Stover
+- NC Chatham County Schools: Pole Vault State Champion → Colin Kelly Batten Jr
+- NC Cherokee County Schools: Angel Owens → Angel C. Owens
+- NC Davie County Schools: Heath Belcher → Aaron Heath Belcher
+- NC Jackson County Public Schools: Cora Fields → Dana Ayers
+- NC Mitchell County Schools: Mike Massey → Chad Calhoun
+- NC Moore County Schools: Jenny Purvis → Jennifer Purvis
+- NC Perquimans County Schools: Shawn Wilson → Shawn G Wilson
+- NC Polk County Schools: Jan Crump → (none listed)
+- NC Rutherford County Schools: David M. Sutton → David Sutton
+- NC Tyrrell County Schools: Brianna S. Williams → Brianna Williams
+- NC Washington County Schools: Superintendents Cabinet → David O. White
