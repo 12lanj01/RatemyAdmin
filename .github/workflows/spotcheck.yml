@@ -22,7 +22,8 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt zipcodes
       - if: ${{ inputs.audit }}
-        run: python -m playwright install --with-deps chromium
+        # the runner's Microsoft package list can fail to load and break apt: drop it, and fall back to the browser alone
+        run: sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list; python -m playwright install --with-deps chromium || python -m playwright install chromium
       - run: python spotcheck.py --n "${{ inputs.n || 200 }}" ${{ inputs.audit && '--audit --browser' || '' }} && cat out/spotcheck.md >> "$GITHUB_STEP_SUMMARY"
       - run: python rma.py export --out out && python build_site_data.py out/admins.json site/data && python build_search.py
       - name: save results
