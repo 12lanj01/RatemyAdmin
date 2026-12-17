@@ -1,7 +1,8 @@
 """Fold one rma.sqlite into another, so a long crawl's results survive someone else committing first.
   python merge_db.py OURS.sqlite INTO.sqlite
 Organisations and pages take whichever copy was crawled more recently; administrators are added when missing.
-State-directory rows always come from INTO (the newer upstream load decides who is on the state's list)."""
+State-directory rows: for each state list (source_url), whichever copy loaded that list more recently wins, so a
+states run that saves after someone else (e.g. the AI reader) still keeps the lists it just loaded."""
 import sqlite3, sys
 
 ours, into = sys.argv[1], sys.argv[2]
@@ -31,6 +32,17 @@ c.execute("""insert or replace into pages select x.* from o.pages x left join pa
 c.execute("""insert or ignore into admins (org_id, name, title, role, email_domain, source_url, found_at, source)
              select org_id, name, title, role, email_domain, source_url, found_at, coalesce(source, 'scrape')
              from o.admins where coalesce(source, 'scrape') != 'state'""")
+# state lists: per list address, the copy that loaded it more recently replaces the other's rows for that list
+newer = [u for (u,) in c.execute("""select x.source_url from o.admins x where x.source = 'state' group by x.source_url
+                                     having max(x.found_at) > coalesce((select max(y.found_at) from admins y
+                                                where y.source = 'state' and y.source_url = x.source_url), 0)""")]
+for u in newer:
+    c.execute("delete from admins where source = 'state' and source_url = ?", (u,))
+    c.execute("""insert or ignore into admins (org_id, name, title, role, email_domain, source_url, found_at, source)
+                 select org_id, name, title, role, email_domain, source_url, found_at, source
+                 from o.admins where source = 'state' and source_url = ?""", (u,))
+if newer:
+    print(f"merged: {len(newer)} state lists taken from this run (loaded more recently)")
 # re-check results: the later look at a person wins (confirmed again, or found gone)
 for db_ in ("main", "o"):
     for col in ("seen_at", "gone_at"):
