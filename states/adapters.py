@@ -18,7 +18,7 @@ from roles import classify, clean_name, looks_like_name  # noqa: E402
 
 UA = "RateMyAdminBot/0.1 (+https://github.com/lancasterj1-ai/RatemyAdmin)"
 ROOT = Path(__file__).resolve().parent.parent
-BLANK = re.compile(r"^(no data|n/?a|none|tbd|vacant|open|-+|0)$", re.I)
+BLANK = re.compile(r"^(no data|n/?a|none|tbd|vacant|open|-+|0|position vacant|vacant position|vacancy)$", re.I)
 
 
 # ---------- shared helpers ----------

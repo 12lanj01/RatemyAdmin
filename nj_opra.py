@@ -209,10 +209,22 @@ def records(con):
         name = fix_case(f"{r['first']} {r['last']}")
         k = (org, name_key(name), role)
         old = out.get(k)
-        if not old or r["job"] < old["job"]:
-            out[k] = {"org": org, "lid": lid, "name": name, "title": title, "role": role, "job": r["job"],
+        if old and role == "supervisor":
+            old["jobs"].add(r["job"])               # one person can hold several supervisor codes (Art + English + Music)
+            old["title"] = supervisor_title(old["jobs"])
+        elif not old or r["job"] < old["job"]:
+            out[k] = {"org": org, "lid": lid, "name": name, "title": title, "role": role, "job": r["job"], "jobs": {r["job"]},
                       "district": r["district_name"], "school": r["school_name"] if org.startswith("S") else ""}
     return list(out.values()), unmatched, unplaced
+
+
+def supervisor_title(jobs):
+    """'Supervisor of Art, English and Music' from codes 0312, 0314, 0321; the plain 'Supervisor' code adds nothing."""
+    subj = [JOBS[j][0].removeprefix("Supervisor of ").removeprefix("Supervisor") for j in sorted(jobs)]
+    subj = [s for s in subj if s]
+    if not subj:
+        return "Supervisor"
+    return "Supervisor of " + (subj[0] if len(subj) == 1 else ", ".join(subj[:-1]) + " and " + subj[-1])
 
 
 def site_people(con):
@@ -300,15 +312,18 @@ def load(con, dry=False):
         "select id, org_id, name, role from admins where source='opra' and source_url=?", (SOURCE_URL,))}
     drop = [i for k, i in have.items() if k not in want]
     add = [r for k, r in want.items() if k not in have]
+    titles = {i: t for i, t in con.execute("select id, title from admins where source='opra' and source_url=?", (SOURCE_URL,))}
+    retitle = [(want[k]["title"], i) for k, i in have.items() if k in want and titles.get(i) != want[k]["title"]]
     if dry:
-        print(f"NJ OPRA: would add {len(add)}, remove {len(drop)}, keep {len(have) - len(drop)}")
+        print(f"NJ OPRA: would add {len(add)}, remove {len(drop)}, retitle {len(retitle)}, keep {len(have) - len(drop)}")
         return
     con.executemany("delete from admins where id=?", [(i,) for i in drop])
+    con.executemany("update admins set title=? where id=?", retitle)
     for r in add:
         con.execute("""insert or ignore into admins(org_id,name,title,role,email_domain,source_url,found_at,source)
                        values(?,?,?,?,?,?,?,?)""", (r["org"], r["name"], r["title"], r["role"], "", SOURCE_URL, AS_OF, "opra"))
     con.commit()
-    print(f"NJ OPRA: added {len(add)}, removed {len(drop)} that a newer source now covers (source 'opra', as of 2025-10-15)")
+    print(f"NJ OPRA: added {len(add)}, retitled {len(retitle)}, removed {len(drop)} that a newer source now covers (source 'opra', as of 2025-10-15)")
 
 
 if __name__ == "__main__":

@@ -222,7 +222,7 @@ def html_rows(html, min_cols=3):
     out = []
     for tr in trs[1:]:
         cells = [" ".join(c.get_text(" ").split()) for c in tr.find_all(["td", "th"])]
-        if len(cells) >= min_cols:
+        if len(cells) >= min_cols and cells[:len(head)] != head:     # some pages repeat the header row (VA: before each letter)
             out.append(dict(zip(head, cells)))
     return out
 
@@ -389,6 +389,25 @@ def mn_contacts(word):
     return f
 
 
+def va_divisions(url):
+    """VDOE names a city division plainly ("Alexandria"); federal data says "Alexandria City Public Schools"."""
+    def f():
+        import csv as _csv, gzip
+        from pathlib import Path
+        known = set()
+        with gzip.open(Path(__file__).resolve().parent.parent / "sources/ccd_districts.csv.gz", "rt") as fh:
+            for r in _csv.DictReader(fh):
+                if r["st"] == "VA":
+                    known.add(Ids.norm(r["name"]))
+        rows = html_rows(get(url).text)
+        for r in rows:
+            n = r.get("School Division", "")
+            if Ids.norm(n) not in known and Ids.norm(n + " City") in known:
+                r["School Division"] = n + " City"
+        return rows, url
+    return f
+
+
 STATES = {
     "IA": [(file("https://educate.iowa.gov/media/13351/download?inline"), "district", "Superintendent", {}),
            (file("https://educate.iowa.gov/media/13350/download?inline"), "school", "Principal", {})],
@@ -397,7 +416,8 @@ STATES = {
            (linked("https://oklahoma.gov/education/resources/state-school-directory.html", r"EOYOnlineDirectoryDistrictList\.xlsx"), "district", "Superintendent", {})],
     "SD": [(linked("https://doe.sd.gov/ofm/edudir.aspx", r"Principal\.xlsx"), "school", "Principal", {}),
            (linked("https://doe.sd.gov/ofm/edudir.aspx", r"SupsAdmin\.xlsx"), "district", "Superintendent", {})],
-    "VT": [(linked("https://education.vermont.gov/documents/directory-principals-by-school", r"principals.*\.xlsx"), "school", "Principal", {})],
+    "VT": [(linked("https://education.vermont.gov/documents/directory-principals-by-school", r"principals.*\.xlsx"), "school", "Principal", {}),
+           (linked("https://education.vermont.gov/documents/directory-superintendents-by-supervisory-union", r"superintendents.*\.xlsx"), "district", "Superintendent", {})],
     "WA": [(posted("https://eds.ospi.k12.wa.us/directoryeds.aspx", choose={"ReportType": "^School$"}, button="excel"), "school", "Principal", {}),
            (posted("https://eds.ospi.k12.wa.us/directoryeds.aspx", choose={"ReportType": "^District$"}, button="excel"), "district", "Superintendent", {})],
     "PA": [(posted("https://www.edna.pa.gov/Screens/Extracts/wfExtractPublicSchools.aspx", check_all=True, button="export"), "school", "Principal", {})],
@@ -413,7 +433,11 @@ STATES = {
            (sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/HighPrincipals"), "school", "Principal", {}),
            (sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/MiddlePrincipals"), "school", "Principal", {}),
            (sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/ElementaryPrincipals"), "school", "Principal", {})],
-    "KY": [(datatable("https://openhouse.education.ky.gov/Principals", "#Principals"), "school", "Principal", {})],
+    "KY": [(datatable("https://openhouse.education.ky.gov/Principals", "#Principals"), "school", "Principal", {}),
+           # District Code | District | Superintendent | ... (one row per district, 170+)
+           (browser_table("https://openhouse.education.ky.gov/Superintendents"), "district", "Superintendent", {})],
+    # VDOE "Virginia Public School Division Superintendents": School Division | Superintendent | Street Address | Phone
+    "VA": [(va_divisions("https://www.va-doeapp.com/SuperintendentBySchoolDivisions.aspx?w=true"), "district", "Superintendent", {})],
     "TN": [(datatable("https://tnschooldirectory.tnedu.gov/Results/?customertypecode=100000002&srchstring=&statecode=Active", "#pg-srch-mainresults-tbl"), "district", "Superintendent", {}),
            (datatable("https://tnschooldirectory.tnedu.gov/Results/?customertypecode=100000001&srchstring=&statecode=Active", "#pg-srch-mainresults-tbl"), "school", "Principal", {})],
 }

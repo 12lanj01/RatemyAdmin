@@ -321,4 +321,14 @@ def hi(ids):
 hi.url = HI_URL
 
 
-MANUAL_STATES = {"NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh, "NY": ny, "FL": fl, "FL-msid": fl_msid, "LA": la, "HI": hi}
+NV_URL = "https://doe.nv.gov/school-and-district-information"   # "State of Nevada Local School District Superintendents" PDF, rev. 08/27/2025
+
+
+def nv(ids):
+    """The 17 county district superintendents, copied from NDE's administrators list (a short PDF)."""
+    for r in csv.DictReader(open(MANUAL / "nv_superintendents.csv")):
+        yield ids.org(r["nces"]), person(r["superintendent"]), "Superintendent", "superintendent"
+nv.url = NV_URL
+
+
+MANUAL_STATES = {"NV-supts": nv, "NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh, "NY": ny, "FL": fl, "FL-msid": fl_msid, "LA": la, "HI": hi}
