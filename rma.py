@@ -767,8 +767,10 @@ def cmd_export(a):
             if d and not GENERIC_HOST.search(d):
                 domains[st].add(d)
     # where the state names the superintendent, drop scraped "superintendents" it doesn't list (usually former ones)
+    # (assistant, associate, deputy and area superintendents are other jobs: the state list names only the head)
     for k in [k for k, r in best.items() if r["role"] == "superintendent" and r["source"] != "state"
-              and official_supt.get(k[:2]) and k[2] not in official_supt[k[:2]]]:
+              and official_supt.get(k[:2]) and k[2] not in official_supt[k[:2]]
+              and not re.search(r"assistant|associate|deputy|area|regional|community|zone|network|instructional", r["title"] or "", re.I)]:
         del best[k]
     # a school the state already names a principal for keeps a scraped principal only when
     # the title says which school (or co-principal / campus); otherwise it was usually picked up
