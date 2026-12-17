@@ -551,7 +551,8 @@ def name_changed(ra, rb):
 def school_mentioned(school, *texts):
     """True when a distinctive word of the school's name appears in the title or page URL."""
     keys = [w for w in re.findall(r"[a-z0-9]+", school.lower()) if w not in SCHOOL_WORDS and (len(w) >= 4 or w.isdigit())]
-    blob = " ".join(t.lower() for t in texts)
+    # in a page address only the path counts: the host is the district's ("edison.k12.nj.us" would "mention" Edison Early Learning Center)
+    blob = " ".join(re.sub(r"^https?://[^/]+", "", t.lower()) for t in texts if t)
     return any(re.search(rf"(?<![a-z0-9]){re.escape(k)}(?![a-z0-9])", blob) for k in keys)
 
 # the level a principal's title names, and the levels a school's name covers
@@ -674,6 +675,18 @@ def cmd_export(a):
     for i in flagged:
         reasons[flagged[i]] += 1
     print("held back by the audit:", dict(reasons))
+    # A page that gave people to two or more schools of the same district is a district page (a staff directory or a
+    # "departments" page linked from every school's site): the people on it aren't at any one of those schools.
+    page_schools = defaultdict(set)
+    for r in rows:
+        if r[13] not in ("state", "county", "opra") and r[6] == "school" and r[4]:
+            page_schools[(r[8], r[4])].add(r[14])
+    # Two schools sharing one page is often one campus with two school records (a K-8 and its pre-K, a middle/high
+    # school), so it takes three schools, or two when the page sits on the district's own site and the person isn't
+    # a principal (supervisors and office staff on a district directory).
+    district_pages = {k for k, v in page_schools.items() if len(v) >= 3}
+    two_school_pages = {k for k, v in page_schools.items() if len(v) == 2}
+    unshared = 0
     for name, title, role, dom, src, ts, kind, oname, did, district, city, st, web, source, oid, aid in rows:
         if aid in flagged:
             dropped += 1
@@ -703,6 +716,10 @@ def cmd_export(a):
                 school = ""                       # district-level people belong to the district
             elif shared and not school_mentioned(school, title, src):
                 school = ""                       # found on the shared district site: school unknown
+            elif ((did, src) in district_pages or ((did, src) in two_school_pages and role in ("supervisor", "central_office")
+                    and host_of(src) == host_of(dweb) and host_of(web) != host_of(dweb))) and not school_mentioned(school, title):
+                school = ""                       # the same page filled several schools: it's a district page
+                unshared += 1
             if not school:
                 school_id = ""
         if not school and role in ("principal", "assistant_principal", "supervisor") and did in only:
@@ -789,6 +806,7 @@ def cmd_export(a):
     print(f"merged {merged} duplicate listings of the same person, {renamed} more where the name changed "
           f"(same first name, same one-person job; list in {a.out}/name_changes.csv)")
     print(f"placed {placed} principals found on district sites at their school (named in the title, or the only school at that level)")
+    print(f"moved {unshared} listings off schools: their page gave people to {len(district_pages)} district pages shared by several schools")
     admins = []
     for (st, did, n), r in best.items():
         r["id"] = re.sub(r"[^a-z0-9]+", "-", f"{st}-{did}-{n}-{r['role']}".lower()).strip("-")[:120]
