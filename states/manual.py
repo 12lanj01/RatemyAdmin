@@ -179,6 +179,27 @@ def mn(ids):
         k = (org, role, name.split()[-1].lower())
         if k not in best or len(name) > len(best[k][1]):
             best[k] = (org, name, title, role)
+    # Some organizations list two different heads (a new and a former director, one row per contact type). Where
+    # MDE-ORG's own "District Superintendents" page (saved earlier, sources/manual/mn_superintendents.txt) names one
+    # of them, keep only that one; otherwise both go to the audit, which shows whichever the district's site confirms.
+    page = MANUAL / "mn_superintendents.txt"
+    listed = set()
+    if page.exists():
+        for line in page.read_text(errors="replace").splitlines():
+            parts = line.split("\t")
+            if len(parts) >= 3 and re.fullmatch(r"\d{4}-\d{2}", parts[1].strip()):
+                listed.add(person(parts[0]).split()[-1].lower() if person(parts[0]) else "")
+    heads = {}
+    for k, v in best.items():
+        if v[3] == "superintendent":
+            heads.setdefault(v[0], []).append(k)
+    for org, ks in heads.items():
+        if len(ks) > 1:
+            on_page = [k for k in ks if k[2] in listed]
+            if len(on_page) == 1:
+                for k in ks:
+                    if k != on_page[0]:
+                        del best[k]
     yield from best.values()
 mn.url = MN_EXTRACT_URL
 
