@@ -1884,6 +1884,314 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2907470",
+   "name": "CARUTHERSVILLE 18",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cps18.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2908670",
+   "name": "CHARLESTON R-I",
+   "status": "found",
+   "pages": [
+    "https://www.charlestonbluejays.org/",
+    "https://www.charlestonbluejays.org/apps/pages/index.jsp?uREC_ID=1228716&type=d&pREC_ID=2252000",
+    "https://www.charlestonbluejays.org/apps/pages/index.jsp?uREC_ID=1228714&type=d&pREC_ID=1461565"
+   ],
+   "people": [
+    {
+     "name": "Michael Minner",
+     "title": "A+ Coordinator",
+     "where": "Charleston Jr./Sr. High School",
+     "source": "https://www.charlestonbluejays.org/apps/pages/index.jsp?uREC_ID=1228714&type=d&pREC_ID=1461565",
+     "confidence": "high"
+    },
+    {
+     "name": "Jordan Williams",
+     "title": "Athletic Director",
+     "where": "Charleston Jr./Sr. High School",
+     "source": "https://www.charlestonbluejays.org/apps/pages/index.jsp?uREC_ID=1228714&type=d&pREC_ID=1461565",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Brown",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.charlestonbluejays.org/apps/pages/index.jsp?uREC_ID=1228714&type=d&pREC_ID=1461565",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2909750",
+   "name": "CLEARWATER R-I",
+   "status": "found",
+   "pages": [
+    "https://cwtigers.net/",
+    "https://cwtigers.net/71490_3",
+    "https://cwtigers.net/curriculum",
+    "https://cwtigers.net/departments",
+    "https://cwtigers.net/71494_3"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Elizabeth Chadbourne",
+     "title": "Director (Curriculum, Instruction and Assessment)",
+     "where": "district",
+     "source": "https://cwtigers.net/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2910320",
+   "name": "SHERWOOD CASS R-VIII",
+   "status": "found",
+   "pages": [
+    "https://www.sherwoodk12.net/",
+    "https://www.sherwoodk12.net/",
+    "https://www.sherwoodk12.net/District/1198-Untitled.html",
+    "https://www.sherwoodk12.net/District/1427-Student-Services.html",
+    "https://www.sherwoodk12.net/District/1539-Special-Education.html"
+   ],
+   "people": [
+    {
+     "name": "Ms. Megan Taylor",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.sherwoodk12.net/District/1427-Student-Services.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2910800",
+   "name": "DIAMOND R-IV",
+   "status": "none_listed",
+   "pages": [
+    "https://www.diamondwildcats.org/",
+    "https://www.diamondwildcats.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2910830",
+   "name": "DIXON R-I",
+   "status": "found",
+   "pages": [
+    "https://www.dixonr1.com/",
+    "https://www.dixonr1.com/staff"
+   ],
+   "people": [
+    {
+     "name": "CHRISTOPHER BEAUCHAMP",
+     "title": "Asst. Principal/ES Curriculum Director",
+     "where": "Elementary School",
+     "source": "https://www.dixonr1.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2911100",
+   "name": "EAST CARTER CO. R-II",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ecarter.k12.mo.us/",
+    "https://www.ecarter.k12.mo.us/158001_3",
+    "https://www.ecarter.k12.mo.us/265656_2",
+    "https://www.ecarter.k12.mo.us/47657_4",
+    "https://www.ecarter.k12.mo.us/74240_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2911220",
+   "name": "EAST PRAIRIE R-II",
+   "status": "found",
+   "pages": [
+    "https://www.eastprairie.org/",
+    "https://www.eastprairie.org/district/administration",
+    "https://www.eastprairie.org/district/counseling_department",
+    "https://www.eastprairie.org/district/curriculum",
+    "https://www.eastprairie.org/district/technology_department"
+   ],
+   "people": [
+    {
+     "name": "Brittany Shoemaker",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.eastprairie.org/district/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Moore",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.eastprairie.org/district/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2911250",
+   "name": "EAST BUCHANAN CO. C-1 (025076)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://htt//www.ebs.k12.mo.us\nCall log:\nnavigating to \"http://htt//www.ebs.k12."
+  },
+  {
+   "id": "2911310",
+   "name": "EL DORADO SPRINGS R-II",
+   "status": "found",
+   "pages": [
+    "https://www.eldok12.org/",
+    "https://www.eldok12.org/70728_1",
+    "https://www.eldok12.org/70730_1"
+   ],
+   "people": [
+    {
+     "name": "Dana Abercrombie",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.eldok12.org/70728_1",
+     "confidence": "high"
+    },
+    {
+     "name": "Dana Abercrombie",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.eldok12.org/70730_1",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina McKinney",
+     "title": "Process Coordinator",
+     "where": "district",
+     "source": "https://www.eldok12.org/70730_1",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2911400",
+   "name": "ELSBERRY R-II",
+   "status": "none_listed",
+   "pages": [
+    "https://www.elsberryschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2911450",
+   "name": "EMINENCE R-I",
+   "status": "none_listed",
+   "pages": [
+    "https://www.redwingsk12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2911700",
+   "name": "FAIR GROVE R-X",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.fairgroveschools.org/\nCall log:\nnavigating to \"http://www.fairgroves"
+  },
+  {
+   "id": "2911730",
+   "name": "FAIR PLAY R-II",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fairplay.k12.mo.us/",
+    "https://www.fairplay.k12.mo.us/article/2283049",
+    "https://www.fairplay.k12.mo.us/article/2282987"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2911760",
+   "name": "FAIRFAX R-III",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fairfaxk12mo.us/",
+    "https://www.fairfaxk12mo.us/page/special-education-compliance-plan"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2911990",
+   "name": "FAYETTE R-III",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fayette.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fayette.k12.mo.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2912180",
+   "name": "FORDLAND R-III",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fordlandschools.org/",
+    "https://www.fordlandschools.org/page/student-services",
+    "https://www.fordlandschools.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2912600",
+   "name": "GAINESVILLE R-V",
+   "status": "thin_page",
+   "pages": [
+    "https://gainesvillebulldogs.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'gainesvillebulldogs.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2912660",
+   "name": "GALLATIN R-V",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gallatin.k12.mo.us/",
+    "https://www.gallatin.k12.mo.us/article/2667966"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2913320",
+   "name": "GREENFIELD R-IV",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.greenfieldwildcats.org/\nCall log:\nnavigating to \"http://www.greenfie"
   }
  ]
 }

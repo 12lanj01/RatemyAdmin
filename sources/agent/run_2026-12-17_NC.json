@@ -1718,6 +1718,347 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.esaeagles.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3700363",
+   "name": "Reaching All Minds Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.reachingallminds.com/",
+    "https://www.reachingallminds.com/contact-us",
+    "https://www.reachingallminds.com/directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700369",
+   "name": "Invest Collegiate - Imagine",
+   "status": "none_listed",
+   "pages": [
+    "https://www.icimagine.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700370",
+   "name": "The Capitol Encore Academy",
+   "status": "found",
+   "pages": [
+    "https://capitolencoreacademy.org/",
+    "https://capitolencoreacademy.org/administrative-team/",
+    "https://capitolencoreacademy.org/curriculum/",
+    "https://capitolencoreacademy.org/contact/"
+   ],
+   "people": [
+    {
+     "name": "Jonathan Thomas",
+     "title": "Associate Superintendent / Testing Coordinator",
+     "where": "district",
+     "source": "https://capitolencoreacademy.org/administrative-team/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jimia Brantley",
+     "title": "8-12 Assistant Principal/ Athletic Director",
+     "where": "district",
+     "source": "https://capitolencoreacademy.org/administrative-team/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700372",
+   "name": "A.C.E. Academy",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://w.aceacademycharter.org/\nCall log:\nnavigating to \"http://w.aceacademycha"
+  },
+  {
+   "id": "3700377",
+   "name": "Wayne Preparatory",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wpanc.net/",
+    "https://www.wpanc.net/"
+   ],
+   "people": [],
+   "note": "skip https://www.wpanc.net/staff-directory: TimeoutError; "
+  },
+  {
+   "id": "3700378",
+   "name": "Classical Charter Schools of Southport",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://w.ccssouthport.net/\nCall log:\nnavigating to \"http://w.ccssouthport.net/\""
+  },
+  {
+   "id": "3700381",
+   "name": "Anderson Creek Academy",
+   "status": "found",
+   "pages": [
+    "https://www.acacharter.com/",
+    "https://www.acacharter.com/departments",
+    "https://www.acacharter.com/departments/administration",
+    "https://www.acacharter.com/departments/exceptional-children",
+    "https://www.acacharter.com/departments/meet-your-teachers"
+   ],
+   "people": [
+    {
+     "name": "Monica Piro-Duffin",
+     "title": "Director of Exceptional Children",
+     "where": "district",
+     "source": "https://www.acacharter.com/departments/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700382",
+   "name": "Commonwealth High School",
+   "status": "none_listed",
+   "pages": [
+    "https://commonwealthhs.com/",
+    "https://commonwealthhs.com/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700384",
+   "name": "Excelsior Classical Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://cfacademy.school/wp-signup.php?new=excelsiorca"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700386",
+   "name": "North Carolina Cyber Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://www.myncca.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.myncca.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3700387",
+   "name": "Youngsville Academy",
+   "status": "found",
+   "pages": [
+    "https://www.youngsvilleacademy.org/",
+    "https://www.youngsvilleacademy.org/apps/pages/index.jsp?uREC_ID=450319&type=d&pREC_ID=1390300",
+    "https://www.youngsvilleacademy.org/apps/pages/index.jsp?uREC_ID=450319&type=d&pREC_ID=1390301",
+    "https://www.youngsvilleacademy.org/apps/pages/index.jsp?uREC_ID=450319&type=d&pREC_ID=970878",
+    "https://www.youngsvilleacademy.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Talli Campbell",
+     "title": "Testing Coordinator",
+     "where": "district",
+     "source": "https://www.youngsvilleacademy.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jason Jones",
+     "title": "Athletic Director & PE Teacher",
+     "where": "district",
+     "source": "https://www.youngsvilleacademy.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Marrell Wiggins",
+     "title": "EC Teacher / Director",
+     "where": "district",
+     "source": "https://www.youngsvilleacademy.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700388",
+   "name": "Piedmont Classical High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.piedmontclassical.com/",
+    "https://www.piedmontclassical.com/apps/pages/index.jsp?uREC_ID=4479398&type=d&pREC_ID=2761927"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700389",
+   "name": "Shining Rock Classical Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://shiningrock.org/",
+    "https://www.shiningrock.org/about/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700392",
+   "name": "The Math and Science Academy of Charlott",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tmsaschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tmsaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3700394",
+   "name": "NE Academy for Aerospace & AdvTech",
+   "status": "found",
+   "pages": [
+    "https://www.northeastacademy.org/",
+    "https://www.northeastacademy.org/departments",
+    "https://www.northeastacademy.org/departments/curriculum",
+    "https://www.northeastacademy.org/departments/curriculum/state-report-card",
+    "https://www.northeastacademy.org/departments/exceptional-children"
+   ],
+   "people": [
+    {
+     "name": "Caren Roberts Williams",
+     "title": "Director of Testing and Data Services",
+     "where": "district",
+     "source": "https://www.northeastacademy.org/departments/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Carolyn Walton",
+     "title": "Exceptional Children's Director",
+     "where": "district",
+     "source": "https://www.northeastacademy.org/departments/exceptional-children",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700397",
+   "name": "RISE Southeast Raleigh Charter School",
+   "status": "found",
+   "pages": [
+    "https://risese.org/",
+    "https://risese.org/leadership/",
+    "https://risese.org/?page_id=5934",
+    "https://risese.org/team2026/"
+   ],
+   "people": [
+    {
+     "name": "Teri Whyte Scott",
+     "title": "EC Coordinator",
+     "where": "district",
+     "source": "https://risese.org/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dolores Bravo",
+     "title": "ELL/ML Coordinator Teacher.",
+     "where": "district",
+     "source": "https://risese.org/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dolores Bravo",
+     "title": "ELL Coordinator",
+     "where": "district",
+     "source": "https://risese.org/team2026/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700398",
+   "name": "NC Virtual Academy",
+   "status": "found",
+   "pages": [
+    "https://ncva.k12.com/",
+    "https://ncva.k12.com/about-our-school/letter-from-our-leadership/",
+    "https://ncva.k12.com/academics/special-services/",
+    "https://ncva.k12.com/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Stacey Bryant",
+     "title": "Academic Administrator for Special Programs",
+     "where": "district",
+     "source": "https://ncva.k12.com/academics/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Paige Adams",
+     "title": "Student Resource Coordinator",
+     "where": "district",
+     "source": "https://ncva.k12.com/academics/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Casie Copple",
+     "title": "ESL Coordinator",
+     "where": "district",
+     "source": "https://ncva.k12.com/academics/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Taryn Brown",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://ncva.k12.com/academics/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashleigh Kiser",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://ncva.k12.com/academics/special-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700399",
+   "name": "Concord Lake STEAM Academy",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700400",
+   "name": "Iredell Charter Academy of Arts & Scienc",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700401",
+   "name": "Union Preparatory Academy at Indian Trai",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
   }
  ]
 }

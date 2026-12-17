@@ -2415,6 +2415,369 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "5100103",
+   "name": "Piedmont Governor's School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pcs.k12.va.us/governor/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100107",
+   "name": "Mountain Vista Governor's School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mvgshome.org/",
+    "https://www.mvgshome.org/contact/faculty.php"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100109",
+   "name": "Massanutten Regional Governor's School",
+   "status": "thin_page",
+   "pages": [
+    "https://www.shenandoah.k12.va.us/en-US/mgs"
+   ],
+   "people": [],
+   "note": "title: ''; text: \"Error 404 Sorry, but you've reached a page that does not exist. This happened because you tried to access an invalid page or hostname.\""
+  },
+  {
+   "id": "5100251",
+   "name": "Regional Alternative Education Center/Buena Vista",
+   "status": "found",
+   "pages": [
+    "https://www.bvcps.net/home",
+    "https://www.bvcps.net/page/administration",
+    "https://www.bvcps.net/page/administration-contact-list",
+    "https://www.bvcps.net/page/departments",
+    "https://www.bvcps.net/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Brandi Kerr",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.bvcps.net/page/administration-contact-list",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5100252",
+   "name": "The Governor's School @ Innovation Park",
+   "status": "thin_page",
+   "pages": [
+    "https://governors.pwcs.edu/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'governors.pwcs.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "5100256",
+   "name": "CodeRVA Regional High School",
+   "status": "none_listed",
+   "pages": [
+    "https://coderva.org/",
+    "https://coderva.org/for-parents-students/special-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100258",
+   "name": "Valley Academy",
+   "status": "found",
+   "pages": [
+    "https://www.waynesboro.k12.va.us/",
+    "https://www.waynesboro.k12.va.us/page/about-the-office-of-student-services",
+    "https://www.waynesboro.k12.va.us/page/administration",
+    "https://www.waynesboro.k12.va.us/page/esl",
+    "https://www.waynesboro.k12.va.us/page/spedservices"
+   ],
+   "people": [
+    {
+     "name": "Leola Burks",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.waynesboro.k12.va.us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Leola Burks",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.waynesboro.k12.va.us/page/about-the-office-of-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Leola Burks",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.waynesboro.k12.va.us/page/spedservices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5102173",
+   "name": "Central Virginia Governor's School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cvgs.k12.va.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5102174",
+   "name": "Southwest Virginia Governor's School",
+   "status": "found",
+   "pages": [
+    "https://www.swvgs.us/",
+    "https://www.swvgs.us/academics/core-curriculum",
+    "https://www.swvgs.us/academics/in-our-math-department",
+    "https://www.swvgs.us/academics/in-our-science-department",
+    "https://www.swvgs.us/people"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Phillips",
+     "title": "Director, Biology",
+     "where": "district",
+     "source": "https://www.swvgs.us/people",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sherry Pugh",
+     "title": "Assistant Director, Mathematics",
+     "where": "district",
+     "source": "https://www.swvgs.us/people",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5102175",
+   "name": "Governor's School for the Arts",
+   "status": "found",
+   "pages": [
+    "https://www.gsarts.org/",
+    "https://www.gsarts.org/administration",
+    "https://www.gsarts.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Joanne White",
+     "title": "Chair, Instrumental Music",
+     "where": "district",
+     "source": "https://www.gsarts.org/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Stephen Coxe",
+     "title": "Artistic Director, Instrumental Music",
+     "where": "district",
+     "source": "https://www.gsarts.org/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Joni Petre-Scholz",
+     "title": "Chair, Dance",
+     "where": "district",
+     "source": "https://www.gsarts.org/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Janelle Spruill",
+     "title": "Associate Chair, Dance",
+     "where": "district",
+     "source": "https://www.gsarts.org/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Liana Courts",
+     "title": "Chair, Visual Arts",
+     "where": "district",
+     "source": "https://www.gsarts.org/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ben Wright",
+     "title": "Associate Chair, Visual Arts",
+     "where": "district",
+     "source": "https://www.gsarts.org/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Shelly Milam-Ratliff",
+     "title": "Chair, Vocal Music",
+     "where": "district",
+     "source": "https://www.gsarts.org/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Chip Gallagher",
+     "title": "Chair, Musical Theatre",
+     "where": "district",
+     "source": "https://www.gsarts.org/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jeff Warner",
+     "title": "Associate Chair, Musical Theatre",
+     "where": "district",
+     "source": "https://www.gsarts.org/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Donovan E. Mitchell",
+     "title": "Chair, Theatre & Film",
+     "where": "district",
+     "source": "https://www.gsarts.org/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5102176",
+   "name": "Roanoke Valley Governor's School",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rvgs.k12.va.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rvgs.k12.va.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "5102177",
+   "name": "New Horizons Governor's School",
+   "status": "found",
+   "pages": [
+    "https://www.nhrec.org/",
+    "https://www.nhrec.org/365035_2",
+    "https://www.nhrec.org/leadership-team",
+    "https://www.nhrec.org/contact-us",
+    "https://www.nhrec.org/join-our-team"
+   ],
+   "people": [
+    {
+     "name": "Vikki Wismer",
+     "title": "Governor's School for Science & Technology Director",
+     "where": "district",
+     "source": "https://www.nhrec.org/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Yolande Derni",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.nhrec.org/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Shannon Amos",
+     "title": "Center for Autism Program Coordinator",
+     "where": "Woodside Lane Campus",
+     "source": "https://www.nhrec.org/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Anthony Grimes-McKune",
+     "title": "Newport Academy Program Coordinator",
+     "where": "Newport Academy",
+     "source": "https://www.nhrec.org/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Heidi Black",
+     "title": "Center for Autism Program Coordinator",
+     "where": "Kiln Creek Elementary and Yorktown Middle School Campuses",
+     "source": "https://www.nhrec.org/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Bobby Perkins",
+     "title": "Center for Apprenticeship & Adult Training Program Coordinator",
+     "where": "district",
+     "source": "https://www.nhrec.org/leadership-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nikiesha Virgil",
+     "title": "Youth Workforce Center Program Coordinator",
+     "where": "district",
+     "source": "https://www.nhrec.org/leadership-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sherri Thompson",
+     "title": "Good Life Solutions Coordinator",
+     "where": "district",
+     "source": "https://www.nhrec.org/leadership-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5104152",
+   "name": "Academy of Technology and Innovation at UMW",
+   "status": "found",
+   "pages": [
+    "https://atiumw.org/",
+    "https://atiumw.org/ourteam/"
+   ],
+   "people": [
+    {
+     "name": "Amanda Collette",
+     "title": "Systems and Pathways Coordinator",
+     "where": "district",
+     "source": "https://atiumw.org/ourteam/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
   }
  ]
 }

@@ -1544,6 +1544,244 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0400413",
+   "name": "Mohave Accelerated Elementary School Inc. (85516)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mohavelearning.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mohavelearning.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0400432",
+   "name": "Portable Practical Educational Preparation Inc. ( (87405)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.azva.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "0400480",
+   "name": "Aguila Elementary District (4249)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aguilaschool.org/",
+    "https://www.aguilaschool.org/administration-and-staff",
+    "https://www.aguilaschool.org/curriculum",
+    "https://www.aguilaschool.org/departments",
+    "https://www.aguilaschool.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400520",
+   "name": "Ajo Unified District (4409)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ajoschools.org/",
+    "https://www.ajoschools.org/curriculum",
+    "https://www.ajoschools.org/departments",
+    "https://www.ajoschools.org/special-education",
+    "https://www.ajoschools.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400610",
+   "name": "Desert Heights Charter Schools (81099)",
+   "status": "found",
+   "pages": [
+    "https://www.dhschools.org/",
+    "https://www.dhschools.org/about-us/meet-our-administration",
+    "https://www.dhschools.org/academics/curriculum-adoption/index",
+    "https://www.dhschools.org/athletics/athletic-department",
+    "https://www.dhschools.org/school-departments/attendance"
+   ],
+   "people": [
+    {
+     "name": "David Blackburn",
+     "title": "K-5 Athletic Director",
+     "where": "Desert Heights Charter School",
+     "source": "https://www.dhschools.org/athletics/athletic-department",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brian Wicker",
+     "title": "Athletic Director",
+     "where": "Desert Heights Preparatory Academy",
+     "source": "https://www.dhschools.org/athletics/athletic-department",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400621",
+   "name": "Pinnacle Education-Tempe Inc. (81001)",
+   "status": "none_listed",
+   "pages": [
+    "https://tempewest.pinnacleeducation.com/",
+    "https://tempewest.pinnacleeducation.com/academics/special-education.html",
+    "https://tempewest.pinnacleeducation.com/resources/student-services.html",
+    "https://tempewest.pinnacleeducation.com/contact.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400633",
+   "name": "Canyon Rose Academy Inc. (81029)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.go2rose.com/",
+    "https://www.go2rose.com/what-makes-rose-different-infographic/the-curriculum/",
+    "https://www.go2rose.com/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400636",
+   "name": "Blueprint Education (81041)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.blueprinteducation.org/",
+    "http://www.blueprinteducation.org/contact-us/",
+    "https://www.blueprinteducation.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400640",
+   "name": "Edkey Inc. - Sequoia School for the Deaf and Hard (81050)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400649",
+   "name": "Heritage Elementary School (81076)",
+   "status": "none_listed",
+   "pages": [
+    "https://lpaarizona.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400775",
+   "name": "San Tan Montessori School Inc. (89798)",
+   "status": "none_listed",
+   "pages": [
+    "https://santancharterschool.com/",
+    "https://santancharterschool.com/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400797",
+   "name": "Academy Del Sol Inc. (90199)",
+   "status": "none_listed",
+   "pages": [
+    "https://academydelsol.com/",
+    "https://academydelsol.com/special-education/",
+    "https://academydelsol.com/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400803",
+   "name": "CAFA Inc. dba Learning Foundation and Performing  (90327)",
+   "status": "none_listed",
+   "pages": [
+    "https://lfapa.com/",
+    "https://lfapa.com/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400805",
+   "name": "Choice Academies Inc. (90138)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.atachoice.org/",
+    "https://www.atachoice.org/north-phoenix-grade-school-curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400816",
+   "name": "Educational Options Foundation (90201)",
+   "status": "none_listed",
+   "pages": [
+    "https://edoptions.cimlearn.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400823",
+   "name": "Kaizen Education Foundation dba Mission Heights Pr (90548)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mhprep.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mhprep.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0400827",
+   "name": "Arizona Education Solutions (90758)",
+   "status": "thin_page",
+   "pages": [
+    "http://afprephigh.org/"
+   ],
+   "people": [],
+   "note": "title: 'afprephigh.org'; text: 'afprephigh.org Find information, resources and relevant links for afprephigh.org. This domain may be for sale. Terms of Service | Privacy Policy'"
+  },
+  {
+   "id": "0400838",
+   "name": "Arizona Agribusiness & Equine Center Inc. (91131)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.aaechighschools.com/\nCall log:\nnavigating to \"http://www.aaechighsch"
+  },
+  {
+   "id": "0400863",
+   "name": "The Paideia Academies Inc (91250)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.paideiaacademies.com/\nCall log:\nnavigating to \"http://www.paideiaaca"
+  },
+  {
+   "id": "0400933",
+   "name": "Legacy Traditional School - Surprise (92879)",
+   "status": "none_listed",
+   "pages": [
+    "http://legacytraditional.org/",
+    "http://legacytraditional.org/programs-curriculum/",
+    "https://legacytraditional.org/programs-curriculum/",
+    "https://legacytraditional.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

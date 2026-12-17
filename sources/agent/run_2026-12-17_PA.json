@@ -1904,6 +1904,341 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4223010",
+   "name": "Susquehanna Township SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hannasd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hannasd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "4223220",
+   "name": "Tamaqua Area SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tamaqua.k12.pa.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tamaqua.k12.pa.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "4223820",
+   "name": "Tulpehocken Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.tulpehocken.org/",
+    "https://www.tulpehocken.org/documents/departments/business-%26-finance/annual-budgets/531062",
+    "https://www.tulpehocken.org/documents/departments/human-resources/employee-documents-%26-forms/531281",
+    "https://www.tulpehocken.org/documents/departments/human-resources/job-descriptions/860235",
+    "https://www.tulpehocken.org/documents/departments/pupil-services%2Fspecial-education/important-documents/531310"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Kylene Sanders",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.tulpehocken.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Adrienne Troutman",
+     "title": "Supervisor for Student Services",
+     "where": "district",
+     "source": "https://www.tulpehocken.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4223850",
+   "name": "Tunkhannock Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.tasd.net/",
+    "https://www.tasd.net/information/administration-staff",
+    "https://www.tasd.net/information/newpage",
+    "https://www.tasd.net/special-education-department"
+   ],
+   "people": [
+    {
+     "name": "Deb Sherman",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tasd.net/information/administration-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Deb Sherman",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tasd.net/special-education-department",
+     "confidence": "high"
+    },
+    {
+     "name": "Summer Frisco",
+     "title": "Literacy Leader/ELL Coordinator/Director of Communications",
+     "where": "district",
+     "source": "https://www.tasd.net/information/administration-staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4224300",
+   "name": "Upper Adams SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.upperadams.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.upperadams.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "4224650",
+   "name": "Valley View SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.valleyviewsd.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4225170",
+   "name": "Wellsboro Area SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wellsborosd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4225680",
+   "name": "West Mifflin Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.wmasd.org/",
+    "https://www.wmasd.org/administration.aspx",
+    "https://www.wmasd.org/pupilservices.aspx",
+    "https://www.wmasd.org/contactus.aspx",
+    "https://www.wmasd.org/staffdirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Noelle Haney",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.wmasd.org/administration.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Dayna Sikora",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.wmasd.org/administration.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4226010",
+   "name": "Mifflinburg Area SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mifflinburg.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mifflinburg.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "4226070",
+   "name": "Western Wayne SD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.westernwayne.org/\nCall log:\nnavigating to \"http://www.western"
+  },
+  {
+   "id": "4226730",
+   "name": "Wyoming Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.wyomingarea.org/",
+    "https://www.wyomingarea.org/",
+    "https://www.wyomingarea.org/admininfo",
+    "https://www.wyomingarea.org/curriculum",
+    "https://www.wyomingarea.org/specialeducation"
+   ],
+   "people": [
+    {
+     "name": "Anuszewski, Stephanie",
+     "title": "Director of Special Education / Principal, Kindergarten Center",
+     "where": "Kindergarten Center",
+     "source": "https://www.wyomingarea.org/admininfo",
+     "confidence": "high"
+    },
+    {
+     "name": "Pacchioni, David",
+     "title": "Director of Curriculum / Principal, Primary Center",
+     "where": "Primary Center",
+     "source": "https://www.wyomingarea.org/admininfo",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4202480",
+   "name": "Antietam SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.antietamsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.antietamsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "4202550",
+   "name": "Apollo-Ridge SD",
+   "status": "found",
+   "pages": [
+    "https://www.apolloridge.com/",
+    "https://www.apolloridge.com/apps/pages/index.jsp?uREC_ID=827629&type=d&pREC_ID=1207412",
+    "https://www.apolloridge.com/apps/pages/index.jsp?uREC_ID=828493&type=d&pREC_ID=1207779",
+    "https://www.apolloridge.com/apps/contact/",
+    "https://www.apolloridge.com/apps/pages/index.jsp?uREC_ID=783377&type=d&pREC_ID=1610801"
+   ],
+   "people": [
+    {
+     "name": "Christopher Clark",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.apolloridge.com/apps/pages/index.jsp?uREC_ID=828493&type=d&pREC_ID=1207779",
+     "confidence": "high"
+    },
+    {
+     "name": "John Skiba",
+     "title": "Director of Student Service & Transportation/Athletic Director",
+     "where": "district",
+     "source": "https://www.apolloridge.com/apps/pages/index.jsp?uREC_ID=783377&type=d&pREC_ID=1610801",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Travis Barta",
+     "title": "MS/HS Principal/Director of Curriculum",
+     "where": "district",
+     "source": "https://www.apolloridge.com/apps/pages/index.jsp?uREC_ID=783377&type=d&pREC_ID=1610801",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4202900",
+   "name": "Chester County Technical College High School",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cciu.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cciu.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4203180",
+   "name": "Bedford Area SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bedfordasd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4203300",
+   "name": "Bellwood-Antis SD",
+   "status": "found",
+   "pages": [
+    "https://www.blwd.k12.pa.us/",
+    "https://www.blwd.k12.pa.us/apps/pages/index.jsp?uREC_ID=4434047&type=d&pREC_ID=2674505",
+    "https://www.blwd.k12.pa.us/apps/pages/index.jsp?uREC_ID=4462350&type=d",
+    "https://www.blwd.k12.pa.us/apps/pages/index.jsp?uREC_ID=4434047&type=d&pREC_ID=2674497",
+    "https://www.blwd.k12.pa.us/apps/pages/index.jsp?uREC_ID=4452637&type=d&pREC_ID=2708200"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Carol A. Beard",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.blwd.k12.pa.us/apps/pages/index.jsp?uREC_ID=4434047&type=d&pREC_ID=2674505",
+     "confidence": "high"
+    },
+    {
+     "name": "Charles Burch",
+     "title": "Athletic Director",
+     "where": "Bellwood-Antis High School",
+     "source": "https://www.blwd.k12.pa.us/apps/pages/index.jsp?uREC_ID=4452637&type=d&pREC_ID=2708200",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4203360",
+   "name": "Bentworth SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bentworth.org/",
+    "https://www.bentworth.org/apps/pages/index.jsp?uREC_ID=444388&type=d&pREC_ID=957970",
+    "https://www.bentworth.org/apps/pages/index.jsp?uREC_ID=444390&type=d&pREC_ID=2157019",
+    "https://www.bentworth.org/apps/pages/index.jsp?uREC_ID=445169&type=d&pREC_ID=959590",
+    "https://www.bentworth.org/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4203390",
+   "name": "Benton Area SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bentonsd.k12.pa.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4203420",
+   "name": "Berlin Brothersvalley SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bbsd.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bbsd.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4203450",
+   "name": "Bermudian Springs SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bermudian.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bermudian.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
   }
  ]
 }

@@ -1765,6 +1765,335 @@
     }
    ],
    "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500045",
+   "name": "RIVERCREST SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rivercrestcolts.org/",
+    "https://www.rivercrestcolts.org/page/useful-links"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500046",
+   "name": "MANILA SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.manilaschools.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: TimeoutError; "
+  },
+  {
+   "id": "0500051",
+   "name": "PALESTINE WHEATLEY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.pwsd.k12.ar.us/",
+    "https://www.pwsd.k12.ar.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Casey Herron",
+     "title": "LEA Supervisor",
+     "where": "Palestine-Wheatley Elementary School",
+     "source": "https://www.pwsd.k12.ar.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Carey Knowlton",
+     "title": "Dean of Students / Athletic Director",
+     "where": "Palestine-Wheatley High School",
+     "source": "https://www.pwsd.k12.ar.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kristi Wilson",
+     "title": "Federal Programs Coordinator",
+     "where": "Palestine-Wheatley High School",
+     "source": "https://www.pwsd.k12.ar.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Lynlee Gore",
+     "title": "Pre K Director",
+     "where": "Preschool",
+     "source": "https://www.pwsd.k12.ar.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500055",
+   "name": "ARKANSAS ARTS ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://www.artsk12.org/",
+    "https://www.artsk12.org/page/leadership",
+    "https://www.artsk12.org/page/student-services",
+    "https://www.artsk12.org/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Dr. Ellen Watts",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.artsk12.org/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500067",
+   "name": "CLEVELAND COUNTY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.rison.k12.ar.us/",
+    "https://www.rison.k12.ar.us/page/administrator-directory",
+    "https://www.rison.k12.ar.us/page/hs-contact-us",
+    "https://www.rison.k12.ar.us/staff"
+   ],
+   "people": [
+    {
+     "name": "AMANDA HYATT LEA",
+     "title": "Supervisor/Teacher SPED",
+     "where": "district",
+     "source": "https://www.rison.k12.ar.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500070",
+   "name": "CEDAR RIDGE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cedarwolves.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500071",
+   "name": "HILLCREST SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hillcrest.k12.ar.us/",
+    "https://hillcrest.k12.ar.us/forms/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500072",
+   "name": "DEER MT JUDEA SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.deermtjudea.k12.ar.us/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500079",
+   "name": "TWO RIVERS SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.trgators.org/",
+    "https://www.trgators.org/o/two-rivers-school-district/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Hope Fowler",
+     "title": "Director, ABC",
+     "where": "Pre-School",
+     "source": "https://www.trgators.org/o/two-rivers-school-district/page/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500082",
+   "name": "LAWRENCE COUNTY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bobcats.k12.ar.us/",
+    "https://www.bobcats.k12.ar.us/district/administration",
+    "https://www.bobcats.k12.ar.us/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500411",
+   "name": "EXALT ACADEMY OF SOUTHWEST LITTLE ROCK",
+   "status": "none_listed",
+   "pages": [
+    "https://www.exaltacademies.org/",
+    "https://www.exaltacademies.org/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0502280",
+   "name": "ALPENA SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.alpenaschools.k12.ar.us/",
+    "https://www.alpenaschools.k12.ar.us/administration-district-staff",
+    "https://www.alpenaschools.k12.ar.us/administrator-and-teacher-salary--2",
+    "https://www.alpenaschools.k12.ar.us/administrator-and-teacher-salary-an"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0502550",
+   "name": "ARMOREL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.armorel.k12.ar.us/",
+    "https://www.armorel.k12.ar.us/staff"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0502670",
+   "name": "AUGUSTA SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.augustasd.org/",
+    "https://www.augustasd.org/page/administration"
+   ],
+   "people": [
+    {
+     "name": "Georgianna Lester",
+     "title": "District Military Family Education Coordinator",
+     "where": "district",
+     "source": "https://www.augustasd.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Tonya Nichols",
+     "title": "Director",
+     "where": "Augusta Childcare Center",
+     "source": "https://www.augustasd.org/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0502820",
+   "name": "BAY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bay.k12.ar.us/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0503300",
+   "name": "BLEVINS SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://blevinshornets.org/",
+    "https://blevinshornets.org/30034_1",
+    "https://blevinshornets.org/98052_2",
+    "https://blevinshornets.org/98054_2"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0503420",
+   "name": "LEAD HILL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.leadhillschools.net/",
+    "https://www.leadhillschools.net/page/contact"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0503480",
+   "name": "BRADFORD SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.bradford.k12.ar.us/",
+    "https://www.bradford.k12.ar.us/apps/maps/",
+    "https://www.bradford.k12.ar.us/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Kayla Lock",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.bradford.k12.ar.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Miller",
+     "title": "LEA Supervisor/Elem. Special Education",
+     "where": "district",
+     "source": "https://www.bradford.k12.ar.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christopher Yielding",
+     "title": "ALE Director",
+     "where": "Bradford High School",
+     "source": "https://www.bradford.k12.ar.us/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Courtney Swiney",
+     "title": "High School Counselor/ Test Coordinator",
+     "where": "Bradford High School",
+     "source": "https://www.bradford.k12.ar.us/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0503630",
+   "name": "BRINKLEY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brinkleyschools.com/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0503710",
+   "name": "BUFFALO ISLAND CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bicschools.net/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
   }
  ]
 }

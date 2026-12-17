@@ -1154,6 +1154,441 @@
    "pages": [],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3880260",
+   "name": "EAST CENTRAL SPECIAL ED UNIT",
+   "status": "found",
+   "pages": [
+    "https://www.ecsped.k12.nd.us/",
+    "https://www.ecsped.k12.nd.us/staff/"
+   ],
+   "people": [
+    {
+     "name": "Ashly Wolsky",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.ecsped.k12.nd.us/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3880350",
+   "name": "WEST FARGO SPECIAL ED UNIT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.west-fargo.k12.nd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.west-fargo.k12.nd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3880410",
+   "name": "FARGO SPECIAL ED UNIT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fargo.k12.nd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fargo.k12.nd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3880420",
+   "name": "GST SPECIAL ED UNIT",
+   "status": "found",
+   "pages": [
+    "https://gstmultidistrict.com/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Nicole Reybok",
+     "title": "Director",
+     "where": "district",
+     "source": "https://gstmultidistrict.com/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3880450",
+   "name": "DICKINSON SPECIAL ED UNIT",
+   "status": "found",
+   "pages": [
+    "https://www.dickinson.k12.nd.us/",
+    "https://www.dickinson.k12.nd.us/departments/business/index",
+    "https://www.dickinson.k12.nd.us/departments/child-nutrition/free-reduced-meals",
+    "https://www.dickinson.k12.nd.us/departments/child-nutrition/index",
+    "https://www.dickinson.k12.nd.us/departments/communications/dps-chronicle"
+   ],
+   "people": [
+    {
+     "name": "Rich Smith",
+     "title": "Behavioral Health Coordinator",
+     "where": "Dickinson High School",
+     "source": "https://www.dickinson.k12.nd.us/departments/communications/dps-chronicle",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Sherry Leavitt",
+     "title": "School Site Coordinator",
+     "where": "Heart River Elementary School",
+     "source": "https://www.dickinson.k12.nd.us/departments/communications/dps-chronicle",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3880470",
+   "name": "GRAND FORKS SPECIAL ED UNIT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gfschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gfschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3880500",
+   "name": "SHEYENNE VALLEY SPECIAL ED UNIT",
+   "status": "found",
+   "pages": [
+    "https://sites.google.com/site/svseusped/",
+    "https://sites.google.com/site/svseusped/administration",
+    "https://sites.google.com/site/svseusped/home",
+    "https://sites.google.com/site/svseusped/contact-us",
+    "https://sites.google.com/site/svseusped/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "John Porter",
+     "title": "Co-Director of Special Education (interim)",
+     "where": "district",
+     "source": "https://sites.google.com/site/svseusped/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Johnson",
+     "title": "Co-Director of Special Education (interim)",
+     "where": "district",
+     "source": "https://sites.google.com/site/svseusped/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Alannah Valenta",
+     "title": "School Psychologist/Coordinator",
+     "where": "district",
+     "source": "https://sites.google.com/site/svseusped/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jennifer Pecoraro",
+     "title": "Director",
+     "where": "district",
+     "source": "https://sites.google.com/site/svseusped/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kalyn Botz",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "https://sites.google.com/site/svseusped/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3880560",
+   "name": "SHEYENNE VALLEY AREA CAREER & TECHNICAL CENTER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sheyennevalleyareactc.education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3880570",
+   "name": "WAHPETON SPECIAL ED UNIT",
+   "status": "found",
+   "pages": [
+    "https://www.wahpetonschools.org/",
+    "https://www.wahpetonschools.org/apps/pages/index.jsp?uREC_ID=1842853&type=d&pREC_ID=1996432",
+    "https://www.wahpetonschools.org/apps/pages/index.jsp?uREC_ID=1842853&type=d&pREC_ID=2666521",
+    "https://www.wahpetonschools.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Rosemary Hardie",
+     "title": "Special Ed Director",
+     "where": "district",
+     "source": "https://www.wahpetonschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Stoppleworth",
+     "title": "Zimmerman Assistant Principal & Continuous Improvement Coordinator",
+     "where": "Zimmerman Elementary School",
+     "source": "https://www.wahpetonschools.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3880640",
+   "name": "LAKE AREA CAREER & TECHNICAL CENTER",
+   "status": "thin_page",
+   "pages": [
+    "https://www.devils-lake.k12.nd.us/en-US/lactc"
+   ],
+   "people": [],
+   "note": "title: ''; text: \"Error 404 Sorry, but you've reached a page that does not exist. This happened because you tried to access an invalid page or hostname.\""
+  },
+  {
+   "id": "3880660",
+   "name": "SOUTHEAST REGION CAREER & TECHNICAL CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.srctc.k12.nd.us/",
+    "https://www.srctc.k12.nd.us/administration/",
+    "https://www.srctc.k12.nd.us/administrative-staff/",
+    "https://www.srctc.k12.nd.us/staff-members/jodi-smart/"
+   ],
+   "people": [
+    {
+     "name": "Dan Spellerberg",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.srctc.k12.nd.us/administrative-staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3880680",
+   "name": "JAMES VALLEY AREA CAREER & TECHNICAL CENTER",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jamestown.k12.nd.us/james-valley-ctc"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jamestown.k12.nd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3880700",
+   "name": "NORTH VALLEY AREA CAREER & TECHNICAL CENTER",
+   "status": "none_listed",
+   "pages": [
+    "https://northvalleyctc.org/",
+    "https://northvalleyctc.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3880720",
+   "name": "BISMARCK SPECIAL ED UNIT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bismarckschools.org/specialed"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bismarckschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3880750",
+   "name": "BISMARCK TECHNICAL CENTER",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.bismarckcte.org/\nCall log:\nnavigating to \"http://www.bismarckcte.org"
+  },
+  {
+   "id": "3880780",
+   "name": "MINOT AFB 160",
+   "status": "none_listed",
+   "pages": [
+    "https://www.minot.k12.nd.us/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3880782",
+   "name": "CENTRAL REGIONAL SPECIAL ED UNIT",
+   "status": "found",
+   "pages": [
+    "https://www.creand.org/",
+    "https://www.creand.org/leadership",
+    "https://www.creand.org/contact-us",
+    "https://www.creand.org/effective-math-instruction",
+    "https://www.creand.org/meet-the-team"
+   ],
+   "people": [
+    {
+     "name": "Laura Haynie",
+     "title": "Professional Learning Coordinator",
+     "where": "district",
+     "source": "https://www.creand.org/effective-math-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Haynie",
+     "title": "Professional Learning Coordinator/Specialist",
+     "where": "district",
+     "source": "https://www.creand.org/meet-the-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Frohlich",
+     "title": "Early Intervention Director",
+     "where": "district",
+     "source": "https://www.creand.org/meet-the-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Christy Ringgenberg",
+     "title": "Extended School Program Director",
+     "where": "district",
+     "source": "https://www.creand.org/meet-the-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kayla Henes",
+     "title": "School Counseling Program Director",
+     "where": "district",
+     "source": "https://www.creand.org/meet-the-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Opdahl",
+     "title": "Early Childhood/Social Emotional Disorder Coordinator",
+     "where": "district",
+     "source": "https://www.creand.org/meet-the-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Stanley",
+     "title": "Associate Director of High-Quality Education Personnel",
+     "where": "district",
+     "source": "https://www.creand.org/meet-the-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Trista Zerr",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.creand.org/meet-the-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Lyle Kruger",
+     "title": "CRACTC Assistant Director",
+     "where": "district",
+     "source": "https://www.creand.org/meet-the-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Chantale Logan",
+     "title": "Extended School Program Assistant Director",
+     "where": "district",
+     "source": "https://www.creand.org/meet-the-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Amber Lockhart",
+     "title": "NDFSCS School Site Coordinator",
+     "where": "district",
+     "source": "https://www.creand.org/meet-the-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Valerie Jordan",
+     "title": "NDFSCS School Site Coordinator",
+     "where": "district",
+     "source": "https://www.creand.org/meet-the-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Eunice Salgado",
+     "title": "NDFSCS School Site Coordinator",
+     "where": "district",
+     "source": "https://www.creand.org/meet-the-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sherry Leavitt",
+     "title": "NDFSCS School Site Coordinator",
+     "where": "district",
+     "source": "https://www.creand.org/meet-the-team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3880784",
+   "name": "BAKKEN AREA SKILLS CENTER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.basccte.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3880785",
+   "name": "MINOT AREA WORKFORCE ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.minot.k12.nd.us/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3880786",
+   "name": "HEART RIVER CAREER & TECHNOLOGY CENTER",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/view/hrctc/home",
+    "https://sites.google.com/view/hrctc/home"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

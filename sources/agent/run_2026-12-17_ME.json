@@ -1587,6 +1587,256 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2314832",
+   "name": "Maine Arts Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.maineartsacademy.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314837",
+   "name": "Sebago Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sebagolearners.org/en-US",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314841",
+   "name": "Ecology Learning Center",
+   "status": "found",
+   "pages": [
+    "https://www.ecologylearningcenter.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.ecologylearningcenter.org/boh/directory-create",
+    "https://www.ecologylearningcenter.org/boh/directory-update",
+    "https://www.ecologylearningcenter.org/faculty/directory"
+   ],
+   "people": [
+    {
+     "name": "Terri Church",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.ecologylearningcenter.org/faculty/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Wesolek",
+     "title": "Title Funds Coordinator",
+     "where": "district",
+     "source": "https://www.ecologylearningcenter.org/faculty/directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2314842",
+   "name": "Limestone Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lcseagles.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314845",
+   "name": "RSU 48",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: Navigation to \"http://www.rsu48.org/\" is interrupted by another navigation to \"https://www.wpanc.net/staff-di"
+  },
+  {
+   "id": "2300064",
+   "name": "Indian Township",
+   "status": "none_listed",
+   "pages": [
+    "https://www.maineindianeducation.org/o/its",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.maineindianeducation.org/o/its/page/curriculum-and-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2300066",
+   "name": "Indian Island",
+   "status": "none_listed",
+   "pages": [
+    "https://www.maineindianeducation.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2300069",
+   "name": "Pleasant Point",
+   "status": "none_listed",
+   "pages": [
+    "https://www.maineindianeducation.org/o/ses",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.maineindianeducation.org/o/ses/article/2677886",
+    "https://www.maineindianeducation.org/o/ses/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2302960",
+   "name": "Beaver Cove Public Schools",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2302980",
+   "name": "Beddington Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.msad37.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.msad37.org/dfickett@msad37.org"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2303980",
+   "name": "Carrabassett Valley Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://carrabassettvalley.gov/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2303990",
+   "name": "Carroll Plt Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/su107.org/aos90",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://sites.google.com/su107.org/aos90/PES/classrooms/special-education",
+    "https://sites.google.com/su107.org/aos90/PES/curriculum",
+    "https://sites.google.com/su107.org/aos90/district-offices/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2304160",
+   "name": "Charlotte Public Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.charlotte.u104.k12.me.us/\nCall log:\nnavigating to \"http://www.charlo"
+  },
+  {
+   "id": "2304880",
+   "name": "Deblois Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.msad37.me/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.msad37.me/dfickett@msad37.org"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2307200",
+   "name": "Lakeville Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/su107.org/aos90",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://sites.google.com/su107.org/aos90/PES/classrooms/special-education",
+    "https://sites.google.com/su107.org/aos90/PES/curriculum",
+    "https://sites.google.com/su107.org/aos90/district-offices/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2307770",
+   "name": "Macwahoc Plt School Dept",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/su107.org/aos90",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://sites.google.com/su107.org/aos90/PES/classrooms/special-education",
+    "https://sites.google.com/su107.org/aos90/PES/curriculum",
+    "https://sites.google.com/su107.org/aos90/district-offices/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2307980",
+   "name": "Marshfield Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aos96.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.aos96.org/special-education-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2308580",
+   "name": "Nashville Plt Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sad32.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.sad32.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2309240",
+   "name": "Orient Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastgrandschool.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2310140",
+   "name": "Reed Plt Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/su107.org/aos90",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://sites.google.com/su107.org/aos90/PES/classrooms/special-education",
+    "https://sites.google.com/su107.org/aos90/PES/curriculum",
+    "https://sites.google.com/su107.org/aos90/district-offices/special-education"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

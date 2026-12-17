@@ -1713,6 +1713,652 @@
    ],
    "people": [],
    "note": "title: 'Information Page'; text: 'The URL is invalid or the pointer does not exist, Clear browser cache and try again.'"
+  },
+  {
+   "id": "0904170",
+   "name": "South Windsor School District",
+   "status": "found",
+   "pages": [
+    "https://www.southwindsorschools.org/",
+    "https://www.southwindsorschools.org/pop-staff",
+    "https://www.southwindsorschools.org/142392_3",
+    "https://www.southwindsorschools.org/228541_2",
+    "https://www.southwindsorschools.org/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Lacey Farley",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.southwindsorschools.org/pop-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0905280",
+   "name": "Wolcott School District",
+   "status": "found",
+   "pages": [
+    "https://www.wolcottps.org/",
+    "https://www.wolcottps.org/apps/pages/index.jsp?uREC_ID=2808282&type=d&pREC_ID=2313694",
+    "https://www.wolcottps.org/apps/pages/index.jsp?uREC_ID=2813392&type=d",
+    "https://www.wolcottps.org/apps/pages/index.jsp?uREC_ID=2813396&type=d",
+    "https://www.wolcottps.org/apps/pages/index.jsp?uREC_ID=2851899&type=d"
+   ],
+   "people": [
+    {
+     "name": "Kevin Hollis",
+     "title": "Director of Student Services and Alternative Programs",
+     "where": "district",
+     "source": "https://www.wolcottps.org/apps/pages/index.jsp?uREC_ID=2808282&type=d&pREC_ID=2313694",
+     "confidence": "high"
+    },
+    {
+     "name": "Rosa Ramalhete",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.wolcottps.org/apps/pages/index.jsp?uREC_ID=2808282&type=d&pREC_ID=2313694",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0904530",
+   "name": "Thompson School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.district.thompsonk12.org/\nCall log:\nnavigating to \"http://www.distri"
+  },
+  {
+   "id": "0904980",
+   "name": "Westbrook School District",
+   "status": "found",
+   "pages": [
+    "https://www.westbrookctschools.org/",
+    "https://www.westbrookctschools.org/directory/group",
+    "https://www.westbrookctschools.org/directory/faculty",
+    "https://www.westbrookctschools.org/directory/school"
+   ],
+   "people": [
+    {
+     "name": "Caitlin Eichler",
+     "title": "DIRECTOR OF ATHLETICS, PHYSICAL EDUCATION, AND HEALTH PK-12",
+     "where": "district",
+     "source": "https://www.westbrookctschools.org/directory/faculty",
+     "confidence": "high"
+    },
+    {
+     "name": "Fran Lagace",
+     "title": "DIRECTOR OF PUPIL SERVICES",
+     "where": "district",
+     "source": "https://www.westbrookctschools.org/directory/faculty",
+     "confidence": "high"
+    },
+    {
+     "name": "Angelo Saba",
+     "title": "DIRECTOR OF TEACHING AND LEARNING",
+     "where": "district",
+     "source": "https://www.westbrookctschools.org/directory/faculty",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0900570",
+   "name": "Brooklyn School District",
+   "status": "found",
+   "pages": [
+    "https://www.brooklynschools.org/",
+    "https://www.brooklynschools.org/apps/pages/index.jsp?uREC_ID=4448606&type=d&pREC_ID=2694771",
+    "https://www.brooklynschools.org/apps/pages/index.jsp?uREC_ID=4449129&type=d",
+    "https://www.brooklynschools.org/apps/pages/index.jsp?uREC_ID=4449129&type=d&pREC_ID=2720731",
+    "https://www.brooklynschools.org/apps/pages/index.jsp?uREC_ID=4457806&type=d"
+   ],
+   "people": [
+    {
+     "name": "Barbara-Jean Toth",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.brooklynschools.org/apps/pages/index.jsp?uREC_ID=4449129&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Abigail Cole",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.brooklynschools.org/apps/pages/index.jsp?uREC_ID=4449129&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0903630",
+   "name": "Regional School District 04",
+   "status": "found",
+   "pages": [
+    "https://www.reg4.k12.ct.us/",
+    "https://www.reg4.k12.ct.us/central-office",
+    "https://www.reg4.k12.ct.us/260602_3",
+    "https://www.reg4.k12.ct.us/administrator-effective-july-1-2026",
+    "https://www.reg4.k12.ct.us/departments"
+   ],
+   "people": [
+    {
+     "name": "Mr. James Turcio",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.reg4.k12.ct.us/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Karen Falvey",
+     "title": "Supervisor of Pupil Services",
+     "where": "district",
+     "source": "https://www.reg4.k12.ct.us/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Lew Pappariella",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.reg4.k12.ct.us/central-office",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0900630",
+   "name": "Canaan School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kelloggschool.org/",
+    "https://www.kelloggschool.org/principals-page",
+    "https://www.kelloggschool.org/curriculum-region-one"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900780",
+   "name": "Chester School District",
+   "status": "found",
+   "pages": [
+    "https://www.reg4.k12.ct.us/",
+    "https://www.reg4.k12.ct.us/central-office",
+    "https://www.reg4.k12.ct.us/260602_3",
+    "https://www.reg4.k12.ct.us/administrator-effective-july-1-2026",
+    "https://www.reg4.k12.ct.us/departments"
+   ],
+   "people": [
+    {
+     "name": "Mr. James Turcio",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.reg4.k12.ct.us/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Karen Falvey",
+     "title": "Supervisor of Pupil Services",
+     "where": "district",
+     "source": "https://www.reg4.k12.ct.us/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Lew Pappariella",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.reg4.k12.ct.us/central-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0901080",
+   "name": "Deep River School District",
+   "status": "found",
+   "pages": [
+    "https://www.reg4.k12.ct.us/",
+    "https://www.reg4.k12.ct.us/central-office",
+    "https://www.reg4.k12.ct.us/260602_3",
+    "https://www.reg4.k12.ct.us/administrator-effective-july-1-2026",
+    "https://www.reg4.k12.ct.us/departments"
+   ],
+   "people": [
+    {
+     "name": "James Turcio",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.reg4.k12.ct.us/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Karen Falvey",
+     "title": "Supervisor of Pupil Services",
+     "where": "district",
+     "source": "https://www.reg4.k12.ct.us/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Lew Pappariella",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.reg4.k12.ct.us/central-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0901500",
+   "name": "Essex School District",
+   "status": "found",
+   "pages": [
+    "https://www.reg4.k12.ct.us/",
+    "https://www.reg4.k12.ct.us/central-office",
+    "https://www.reg4.k12.ct.us/260602_3",
+    "https://www.reg4.k12.ct.us/administrator-effective-july-1-2026",
+    "https://www.reg4.k12.ct.us/departments"
+   ],
+   "people": [
+    {
+     "name": "Mr. James Turcio",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.reg4.k12.ct.us/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Karen Falvey",
+     "title": "Supervisor of Pupil Services",
+     "where": "district",
+     "source": "https://www.reg4.k12.ct.us/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Lew Pappariella",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.reg4.k12.ct.us/central-office",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0903600",
+   "name": "Regional School District 01",
+   "status": "found",
+   "pages": [
+    "https://region1schools.org/",
+    "https://region1schools.org/contact-us/",
+    "https://region1schools.org/ct-department-stats/",
+    "https://region1schools.org/curriculum-prek-12/",
+    "https://region1schools.org/departments/"
+   ],
+   "people": [
+    {
+     "name": "Andrew Deacon",
+     "title": "EL Coordinator",
+     "where": "district",
+     "source": "https://region1schools.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Gaschel-Clark",
+     "title": "Director Pupil Services",
+     "where": "district",
+     "source": "https://region1schools.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Holmes",
+     "title": "Super. Special Ed",
+     "where": "district",
+     "source": "https://region1schools.org/contact-us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0904350",
+   "name": "Sterling School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sterlingschool.org/",
+    "https://www.sterlingpsct.gov/directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900223",
+   "name": "Shared Services",
+   "status": "found",
+   "pages": [
+    "https://www.sharedservicesct.com/home",
+    "https://www.sharedservicesct.com/contact",
+    "https://www.sharedservicesct.com/specialeducation"
+   ],
+   "people": [
+    {
+     "name": "Maura Viens",
+     "title": "Highlander Transition Academy Supervisor",
+     "where": "district",
+     "source": "https://www.sharedservicesct.com/contact",
+     "confidence": "high"
+    },
+    {
+     "name": "Hallee Martinez",
+     "title": "Student Records / 504 Coordinator",
+     "where": "district",
+     "source": "https://www.sharedservicesct.com/contact",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0900120",
+   "name": "Avon School District",
+   "status": "found",
+   "pages": [
+    "https://www.avon.k12.ct.us/",
+    "https://www.avon.k12.ct.us/district/contact_us",
+    "https://www.avon.k12.ct.us/departments",
+    "https://www.avon.k12.ct.us/departments/business_services",
+    "https://www.avon.k12.ct.us/departments/business_services/audit_information"
+   ],
+   "people": [
+    {
+     "name": "Tiffany Fox",
+     "title": "Director of Pupil Services & PK Supervisor",
+     "where": "district",
+     "source": "https://www.avon.k12.ct.us/district/contact_us",
+     "confidence": "high"
+    },
+    {
+     "name": "Lori Arnold",
+     "title": "Pupil Services Supervisor",
+     "where": "district",
+     "source": "https://www.avon.k12.ct.us/district/contact_us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0900540",
+   "name": "Brookfield School District",
+   "status": "found",
+   "pages": [
+    "https://www.brookfield.k12.ct.us/",
+    "https://www.brookfield.k12.ct.us/117342_2",
+    "https://www.brookfield.k12.ct.us/16203_1",
+    "https://www.brookfield.k12.ct.us/37956_3",
+    "https://www.brookfield.k12.ct.us/40100_3"
+   ],
+   "people": [
+    {
+     "name": "William Roland",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.brookfield.k12.ct.us/40100_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Doreen Fontana",
+     "title": "Special Education Supervisor \u2013 Secondary Grades 6 \u2013 12",
+     "where": "district",
+     "source": "https://www.brookfield.k12.ct.us/40100_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Taryn Faynor",
+     "title": "Special Education Supervisor \u2013 Elementary Grades Pre-K \u2013 5",
+     "where": "district",
+     "source": "https://www.brookfield.k12.ct.us/40100_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Denise Walsh",
+     "title": "Coordinator of Data Systems Management & Analysis",
+     "where": "district",
+     "source": "https://www.brookfield.k12.ct.us/117342_2",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0902940",
+   "name": "Norfolk School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.botelleschool.org/",
+    "https://www.botelleschool.org/our-school",
+    "https://www.botelleschool.org/curriculum-and-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900990",
+   "name": "Cromwell School District",
+   "status": "found",
+   "pages": [
+    "https://www.cromwell.k12.ct.us/",
+    "https://www.cromwell.k12.ct.us/district/administrators",
+    "https://www.cromwell.k12.ct.us/district",
+    "https://www.cromwell.k12.ct.us/district/curriculum___instruction",
+    "https://www.cromwell.k12.ct.us/district/curriculum___instruction/c_p_s_instructional_framework"
+   ],
+   "people": [
+    {
+     "name": "Sari O'Leary",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.cromwell.k12.ct.us/district/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Talmont",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.cromwell.k12.ct.us/district/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Jane Sarnowski",
+     "title": "PreK-12 Literacy Curriculum Supervisor",
+     "where": "district",
+     "source": "https://www.cromwell.k12.ct.us/district/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Julie Sheppard",
+     "title": "Prek-12 Numeracy Curriculum Supervisor",
+     "where": "district",
+     "source": "https://www.cromwell.k12.ct.us/district/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Josh LaMay",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.cromwell.k12.ct.us/district/administrators",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0902490",
+   "name": "Middletown School District",
+   "status": "found",
+   "pages": [
+    "https://www.middletownschools.org/",
+    "https://www.middletownschools.org/who-should-i-contact",
+    "https://www.middletownschools.org/boe-curriculum-committee",
+    "https://www.middletownschools.org/departments",
+    "https://www.middletownschools.org/grants"
+   ],
+   "people": [
+    {
+     "name": "Vacianna Spaulding",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.middletownschools.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0901440",
+   "name": "Ellington School District",
+   "status": "found",
+   "pages": [
+    "https://www.ellingtonpublicschools.org/",
+    "https://www.ellingtonpublicschools.org/administration",
+    "https://www.ellingtonpublicschools.org/student-and-staff-wellness",
+    "https://www.ellingtonpublicschools.org/curriculum-and-instruction",
+    "https://www.ellingtonpublicschools.org/curriculumandinstruction"
+   ],
+   "people": [
+    {
+     "name": "Dr. Kristy LaPorte",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.ellingtonpublicschools.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Haberern",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.ellingtonpublicschools.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Sara Iapaluccio",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.ellingtonpublicschools.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Cassello",
+     "title": "Special Education Supervisor, TEC",
+     "where": "district",
+     "source": "https://www.ellingtonpublicschools.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Pat O'Neill",
+     "title": "Director of Athletics and Wellness",
+     "where": "district",
+     "source": "https://www.ellingtonpublicschools.org/student-and-staff-wellness",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0903810",
+   "name": "Ridgefield School District",
+   "status": "found",
+   "pages": [
+    "https://www.ridgefield.org/",
+    "https://www.ridgefield.org/staff-and-administration",
+    "https://www.ridgefield.org/curriculum-and-instruction",
+    "https://www.ridgefield.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Jeffrey Corbishley",
+     "title": "6\u201312 Math/Science Supervisor",
+     "where": "district",
+     "source": "https://www.ridgefield.org/staff-and-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Linda Johnson",
+     "title": "Director of Elementary Education",
+     "where": "district",
+     "source": "https://www.ridgefield.org/staff-and-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Annie Tucci",
+     "title": "6\u201312 Humanities Curriculum Supervisor",
+     "where": "district",
+     "source": "https://www.ridgefield.org/staff-and-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Denise Massari",
+     "title": "EL Coordinator/Elementary Supervisor",
+     "where": "district",
+     "source": "https://www.ridgefield.org/staff-and-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Anthony Showah, Ed.D.",
+     "title": "Assistant Director of Special Services",
+     "where": "district",
+     "source": "https://www.ridgefield.org/staff-and-administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kate Collins",
+     "title": "RHS Special Education Supervisor",
+     "where": "RHS",
+     "source": "https://www.ridgefield.org/staff-and-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Salvestrini",
+     "title": "Preschool Supervisor",
+     "where": "district",
+     "source": "https://www.ridgefield.org/staff-and-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Adam Horvath",
+     "title": "18\u201322 Ridgefield Transition Coordinator",
+     "where": "district",
+     "source": "https://www.ridgefield.org/staff-and-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Suzanne Coyne",
+     "title": "Middle School Special Education Supervisor",
+     "where": "Middle School",
+     "source": "https://www.ridgefield.org/staff-and-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

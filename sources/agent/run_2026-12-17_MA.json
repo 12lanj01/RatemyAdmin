@@ -2097,6 +2097,353 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2505370",
+   "name": "Grafton",
+   "status": "none_listed",
+   "pages": [
+    "https://www.graftonps.org/domain/11/?dst=static",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2505730",
+   "name": "Hampden-Wilbraham",
+   "status": "found",
+   "pages": [
+    "https://www.hwrsd.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.hwrsd.org/departments/student-services",
+    "https://www.hwrsd.org/academics",
+    "https://www.hwrsd.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Joshua Dickson",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.hwrsd.org/departments/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Lynn Pollard",
+     "title": "Supervisor of Student Services",
+     "where": "district",
+     "source": "https://www.hwrsd.org/departments/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Curtin",
+     "title": "Director of Curriculum, Instruction, and Professional Learning",
+     "where": "district",
+     "source": "https://www.hwrsd.org/academics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2507230",
+   "name": "Mansfield",
+   "status": "found",
+   "pages": [
+    "https://www.mansfieldschools.com/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.mansfieldschools.com/o/mps/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Timothy Selmon",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.mansfieldschools.com/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2507530",
+   "name": "Medfield",
+   "status": "none_listed",
+   "pages": [
+    "https://www.medfield.net/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.medfield.net/article/3627974"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2510590",
+   "name": "Seekonk",
+   "status": "none_listed",
+   "pages": [
+    "https://www.seekonkschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.seekonkschools.org/district-offices/district-curriculum-and-accommodation-plan-dcap",
+    "https://www.seekonkschools.org/district-offices"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2511340",
+   "name": "Sudbury",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sudbury.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2511740",
+   "name": "Triton",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tritonschools.org/en-US",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2512180",
+   "name": "Watertown",
+   "status": "found",
+   "pages": [
+    "https://www.watertown.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.watertown.k12.ma.us/102523_2",
+    "https://www.watertown.k12.ma.us/106775_3",
+    "https://www.watertown.k12.ma.us/22835_4"
+   ],
+   "people": [
+    {
+     "name": "Kristen Beaupre",
+     "title": "Interim Director of Student Services",
+     "where": "district",
+     "source": "https://www.watertown.k12.ma.us/22835_4",
+     "confidence": "high"
+    },
+    {
+     "name": "Sadye Ezersky",
+     "title": "Assistant Director of Student Services",
+     "where": "district",
+     "source": "https://www.watertown.k12.ma.us/22835_4",
+     "confidence": "high"
+    },
+    {
+     "name": "Penelope Giannakopoulos",
+     "title": "Out-of-District Coordinator",
+     "where": "district",
+     "source": "https://www.watertown.k12.ma.us/22835_4",
+     "confidence": "high"
+    },
+    {
+     "name": "Lauren Hohler",
+     "title": "Mental and Behavioral Health Services Coord.",
+     "where": "district",
+     "source": "https://www.watertown.k12.ma.us/22835_4",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Thermenos",
+     "title": "District Nurse Coordinator",
+     "where": "district",
+     "source": "https://www.watertown.k12.ma.us/22835_4",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nnamdi Okaka",
+     "title": "Student Leadership Development Coordinator",
+     "where": "district",
+     "source": "https://www.watertown.k12.ma.us/106775_3",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2512750",
+   "name": "Weston",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westonschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.westonschools.org/curriculum/curriculum/",
+    "https://www.westonschools.org/curriculum/program-of-studies/",
+    "https://www.westonschools.org/district/administration/assistant-superintendent-for-curriculum-instruction/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500067",
+   "name": "Manchester Essex Regional",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mersd.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500544",
+   "name": "Monomoy Regional School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.monomoy.edu/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2502400",
+   "name": "Bedford",
+   "status": "none_listed",
+   "pages": [
+    "http://bedfordps.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2502820",
+   "name": "Bourne",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bourneps.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2503780",
+   "name": "Cohasset",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cohassetk12.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2504230",
+   "name": "Douglas",
+   "status": "found",
+   "pages": [
+    "https://www.douglasps.net/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.douglasps.net/page/administrative-team",
+    "https://www.douglasps.net/page/central-office",
+    "https://www.douglasps.net/page/special-education-student-support-services"
+   ],
+   "people": [
+    {
+     "name": "Barbara Cataldo",
+     "title": "Director of Special Education & Student Support Services",
+     "where": "district",
+     "source": "https://www.douglasps.net/page/special-education-student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Alyssa Chito",
+     "title": "Special Education Coordinator DPS & DES",
+     "where": "district",
+     "source": "https://www.douglasps.net/page/special-education-student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Alyssa Chito",
+     "title": "Elementary & Primary School Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.douglasps.net/page/administrative-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2504410",
+   "name": "Duxbury",
+   "status": "none_listed",
+   "pages": [
+    "https://www.duxbury.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.duxbury.k12.ma.us/article/3649620"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2505790",
+   "name": "Hanover",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hanoverschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2506240",
+   "name": "Holliston",
+   "status": "none_listed",
+   "pages": [
+    "https://www.holliston.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2506480",
+   "name": "Ipswich",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ipsk12.net/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2506720",
+   "name": "Leicester",
+   "status": "found",
+   "pages": [
+    "https://www.leicester.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.leicester.k12.ma.us/departments",
+    "https://www.leicester.k12.ma.us/departments/LPSTechnology",
+    "https://www.leicester.k12.ma.us/departments/athletics"
+   ],
+   "people": [
+    {
+     "name": "Michael Lynch",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.leicester.k12.ma.us/departments/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

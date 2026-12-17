@@ -1611,6 +1611,334 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "4106600",
+   "name": "Huntington SD 16J",
+   "status": "none_listed",
+   "pages": [
+    "https://www.huntington.k12.or.us/",
+    "https://www.huntington.k12.or.us/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4106630",
+   "name": "Imbler SD 11",
+   "status": "found",
+   "pages": [
+    "https://www.imbler.k12.or.us/",
+    "https://www.imbler.k12.or.us/medication-administration-in-school",
+    "https://www.imbler.k12.or.us/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Tony Haddock",
+     "title": "Athletic Directors",
+     "where": "district",
+     "source": "https://www.imbler.k12.or.us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dustan Adams",
+     "title": "Athletic Directors",
+     "where": "district",
+     "source": "https://www.imbler.k12.or.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4106750",
+   "name": "Jewell SD 8",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jewell.k12.or.us/",
+    "https://www.jewell.k12.or.us/page/student-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4106960",
+   "name": "Juntura SD 12",
+   "status": "found",
+   "pages": [
+    "https://www.malesd.org/districts/schools-we-serve/juntura",
+    "https://www.malesd.org/departments",
+    "https://www.malesd.org/departments/cte",
+    "https://www.malesd.org/departments/cte/cte-educator-resources",
+    "https://www.malesd.org/departments/english-language-learner"
+   ],
+   "people": [
+    {
+     "name": "John Stroup",
+     "title": "CTE Regional Coordinator/TVT Director",
+     "where": "district",
+     "source": "https://www.malesd.org/departments/cte",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4107530",
+   "name": "Long Creek SD 17",
+   "status": "none_listed",
+   "pages": [
+    "https://www.longcreekschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4107980",
+   "name": "McKenzie SD 68",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mckenziesd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4108460",
+   "name": "Monument SD 8",
+   "status": "none_listed",
+   "pages": [
+    "https://www.monumentsd.org/",
+    "https://www.monumentsd.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4108940",
+   "name": "North Powder SD 8J",
+   "status": "found",
+   "pages": [
+    "https://www.npowder.k12.or.us/",
+    "https://www.npowder.k12.or.us/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Brad Dunten",
+     "title": "Physical Education Teacher / Athletic Director",
+     "where": "district",
+     "source": "https://www.npowder.k12.or.us/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4109430",
+   "name": "Paisley SD 11",
+   "status": "found",
+   "pages": [
+    "https://www.paisleyschooldistrict.com/",
+    "https://www.paisleyschooldistrict.com/contact_school",
+    "https://www.paisleyschooldistrict.com/staff_directory",
+    "https://www.paisleyschooldistrict.com/staff_directory/paisley_charter_school_staff",
+    "https://www.paisleyschooldistrict.com/staff_directory/paisley_distance_learning_staff"
+   ],
+   "people": [
+    {
+     "name": "Victoria O'Leary",
+     "title": "Academic Counselor/Registered Teacher/ASPIRE Coordinator/Co-FFA Advisor",
+     "where": "Paisley Charter School",
+     "source": "https://www.paisleyschooldistrict.com/staff_directory/paisley_charter_school_staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexa vanBelle",
+     "title": "Secretary/Athletic Director/Activities Coordinator/PDLP Secretary",
+     "where": "Paisley Charter School",
+     "source": "https://www.paisleyschooldistrict.com/staff_directory/paisley_charter_school_staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4109530",
+   "name": "Perrydale SD 21",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at http://www.perrydale.k12.or.us/\nCall log:\nnavigating to \"http://www.perrydale.k"
+  },
+  {
+   "id": "4109720",
+   "name": "Pine Eagle SD 61",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pineeaglesd.org/",
+    "https://www.pineeaglesd.org/resources/administrative-rules",
+    "https://www.pineeaglesd.org/schools/high-school/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4109750",
+   "name": "Pinehurst SD 94",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pinehurst.k12.or.us/",
+    "https://www.pinehurst.k12.or.us/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4109960",
+   "name": "Plush SD 18",
+   "status": "none_listed",
+   "pages": [
+    "https://www.plushschool.com/",
+    "https://www.plushschool.com/distance-learning/special-education-resources",
+    "https://www.plushschool.com/home/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4110200",
+   "name": "Prospect SD 59",
+   "status": "none_listed",
+   "pages": [
+    "https://www.prospect.k12.or.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4110410",
+   "name": "Reedsport SD 105",
+   "status": "found",
+   "pages": [
+    "https://www.reedsport.k12.or.us/",
+    "https://www.reedsport.k12.or.us/contact",
+    "https://www.reedsport.k12.or.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Robin Haddock",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.reedsport.k12.or.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Kaitlin Porfily",
+     "title": "Vice Principal Athletics Director",
+     "where": "Reedsport Community Charter",
+     "source": "https://www.reedsport.k12.or.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4111250",
+   "name": "Sherman County SD",
+   "status": "found",
+   "pages": [
+    "https://www.sherman.k12.or.us/",
+    "https://www.sherman.k12.or.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Paul Bish",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.sherman.k12.or.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Gerald Casper",
+     "title": "Math Teacher/Technology/Testing Coordinator",
+     "where": "district",
+     "source": "https://www.sherman.k12.or.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4111400",
+   "name": "North Lake SD 14",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nlake.k12.or.us/",
+    "https://www.nlake.k12.or.us/documents/students-%26-parents/student-support/737882",
+    "https://www.nlake.k12.or.us/page/district-special-education-report-cards",
+    "https://www.nlake.k12.or.us/page/transportation-department",
+    "https://www.nlake.k12.or.us/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4112360",
+   "name": "Troy SD 54",
+   "status": "none_listed",
+   "pages": [
+    "https://www.apps.troy.k12.or.us/",
+    "https://www.apps.troy.k12.or.us/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4112540",
+   "name": "Ukiah SD 80R",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ukiah.k12.or.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4100026",
+   "name": "North Central ESD",
+   "status": "found",
+   "pages": [
+    "https://www.ncesd.k12.or.us/",
+    "https://www.ncesd.k12.or.us/page/curriculum-instruction",
+    "https://www.ncesd.k12.or.us/page/departments",
+    "https://www.ncesd.k12.or.us/page/early-intervention-early-childhood-special-education",
+    "https://www.ncesd.k12.or.us/page/special-education-staff"
+   ],
+   "people": [
+    {
+     "name": "Lynn Cowdrey",
+     "title": "Director - Education and Innovation",
+     "where": "district",
+     "source": "https://www.ncesd.k12.or.us/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Kalie Rolfe",
+     "title": "EI/ECSE Director",
+     "where": "district",
+     "source": "https://www.ncesd.k12.or.us/page/early-intervention-early-childhood-special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

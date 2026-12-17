@@ -2260,6 +2260,421 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "4838580",
+   "name": "SALADO ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.saladoisd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.saladoisd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "4839330",
+   "name": "SANTA MARIA ISD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www2.smisd.net/\nCall log:\nnavigating to \"http://www2.smisd.net/\", waitin"
+  },
+  {
+   "id": "4839750",
+   "name": "SEMINOLE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.seminoleisd.net/",
+    "https://www.seminoleisd.net/apps/pages/index.jsp?uREC_ID=1554786&type=d&pREC_ID=1680507",
+    "https://www.seminoleisd.net/apps/pages/index.jsp?uREC_ID=1555262&type=d",
+    "https://www.seminoleisd.net/apps/pages/index.jsp?uREC_ID=1555265&type=d&pREC_ID=2485045",
+    "https://www.seminoleisd.net/apps/pages/index.jsp?uREC_ID=1555367&type=d"
+   ],
+   "people": [
+    {
+     "name": "Richard Soliz",
+     "title": "Director of Federal & Special Programs",
+     "where": "district",
+     "source": "https://www.seminoleisd.net/apps/pages/index.jsp?uREC_ID=1555262&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "April Williams",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.seminoleisd.net/apps/pages/index.jsp?uREC_ID=1555367&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4839870",
+   "name": "SHALLOWATER ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shallowaterisd.net/",
+    "https://www.shallowaterisd.net/14724_1",
+    "https://www.shallowaterisd.net/49300_2",
+    "https://www.shallowaterisd.net/49304_2",
+    "https://www.shallowaterisd.net/49742_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4840440",
+   "name": "SLATON ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.slatonisd.net/",
+    "https://www.slatonisd.net/15678_1",
+    "https://www.slatonisd.net/340420_2",
+    "https://www.slatonisd.net/36246_3",
+    "https://www.slatonisd.net/51952_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4841520",
+   "name": "STEPHENVILLE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.sville.us/",
+    "https://www.sville.us/administrative-staff",
+    "https://www.sville.us/contactcentral",
+    "https://www.sville.us/curriculum-and-instruction",
+    "https://www.sville.us/departments"
+   ],
+   "people": [
+    {
+     "name": "Kelly Magin",
+     "title": "Executive Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.sville.us/administrative-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Kathy Hampton",
+     "title": "Executive Director of Human Resources and Student Services",
+     "where": "district",
+     "source": "https://www.sville.us/administrative-staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Sandy Benavidez Perez",
+     "title": "Director of Special Programs and Services",
+     "where": "district",
+     "source": "https://www.sville.us/administrative-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Sterling Doty",
+     "title": "Athletic Director and Head Football Coach",
+     "where": "district",
+     "source": "https://www.sville.us/administrative-staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Renee Goodwin",
+     "title": "Director of Assessment and Accountability",
+     "where": "district",
+     "source": "https://www.sville.us/administrative-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Brenda Perez",
+     "title": "Director of Digital Learning",
+     "where": "district",
+     "source": "https://www.sville.us/administrative-staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Blessing Wright",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.sville.us/administrative-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4841550",
+   "name": "STERLING CITY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.sterlingcityisd.net/",
+    "https://www.sterlingcityisd.net/page/administration-office",
+    "https://www.sterlingcityisd.net/page/food-services-departments",
+    "https://www.sterlingcityisd.net/page/special-education",
+    "https://www.sterlingcityisd.net/staff"
+   ],
+   "people": [
+    {
+     "name": "JUSTIN GIBSON",
+     "title": "SPED DIRECTOR HS/Elem",
+     "where": "district",
+     "source": "https://www.sterlingcityisd.net/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4842030",
+   "name": "SWEETWATER ISD",
+   "status": "found",
+   "pages": [
+    "https://www.sweetwaterisd.net/",
+    "https://www.sweetwaterisd.net/page/aligned-curriculum",
+    "https://www.sweetwaterisd.net/page/curriculum-and-instruction",
+    "https://www.sweetwaterisd.net/page/district-leadership",
+    "https://www.sweetwaterisd.net/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Brian Hodnett",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.sweetwaterisd.net/page/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Krystal Woolard",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.sweetwaterisd.net/page/district-leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4843350",
+   "name": "TULOSO-MIDWAY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.tmisd.us/",
+    "https://www.tmisd.us/176063_3",
+    "https://www.tmisd.us/176065_3",
+    "https://www.tmisd.us/administration",
+    "https://www.tmisd.us/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Melanie Arias",
+     "title": "CTE & CCMR Director",
+     "where": "district",
+     "source": "https://www.tmisd.us/176063_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4843890",
+   "name": "VAN ALSTYNE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.vanalstyneisd.org/",
+    "https://www.vanalstyneisd.org/apps/departments/index.jsp?show=ESD",
+    "https://www.vanalstyneisd.org/apps/pages/index.jsp?uREC_ID=3309495&type=d&pREC_ID=2373366",
+    "https://www.vanalstyneisd.org/apps/pages/index.jsp?uREC_ID=434848&type=d&pREC_ID=staff",
+    "https://www.vanalstyneisd.org/apps/pages/index.jsp?uREC_ID=434852&type=d&pREC_ID=945187"
+   ],
+   "people": [
+    {
+     "name": "Ted Beal",
+     "title": "Secondary Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.vanalstyneisd.org/apps/pages/index.jsp?uREC_ID=434848&type=d&pREC_ID=staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Rachel Sevarino",
+     "title": "Elementary Curriculum Coordinator/District VAULT Coordinator",
+     "where": "district",
+     "source": "https://www.vanalstyneisd.org/apps/pages/index.jsp?uREC_ID=434848&type=d&pREC_ID=staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Christy Nolen",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.vanalstyneisd.org/apps/pages/index.jsp?uREC_ID=434848&type=d&pREC_ID=staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Sara Williams",
+     "title": "District 504 Coordinator",
+     "where": "district",
+     "source": "https://www.vanalstyneisd.org/apps/pages/index.jsp?uREC_ID=434848&type=d&pREC_ID=staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mikeal Miller",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.vanalstyneisd.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4844110",
+   "name": "VERNON ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.vernonisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4844410",
+   "name": "WALL ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wallisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4845720",
+   "name": "WHITNEY ISD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.whitney.isd.org/\nCall log:\nnavigating to \"http://www.whitney.isd.org"
+  },
+  {
+   "id": "4846710",
+   "name": "ZAPATA COUNTY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.zcisd.org/",
+    "https://www.zcisd.org/153561_3",
+    "https://www.zcisd.org/counseling",
+    "https://www.zcisd.org/curriculum-instruction-assessment",
+    "https://www.zcisd.org/curriculum-instruction-assessment-h"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800034",
+   "name": "CUMBERLAND ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cumberlandacademy.com/",
+    "https://cumberlandacademy.com/forms/contact-board",
+    "https://www.cumberlandacademy.com/page/departments",
+    "https://www.cumberlandacademy.com/page/special-education",
+    "https://www.cumberlandacademy.com/page/special-programs"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800061",
+   "name": "NEW FRONTIERS PUBLIC SCHOOLS INC",
+   "status": "none_listed",
+   "pages": [
+    "https://newfrontierspublicschools.org/",
+    "https://newfrontierspublicschools.org/our-leadership/",
+    "https://newfrontierspublicschools.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800080",
+   "name": "HERITAGE ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://heritageacademy.net/",
+    "https://heritageacademy.net/academics/curriculum/",
+    "https://heritageacademy.net/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Melissa Cortez",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://heritageacademy.net/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800125",
+   "name": "SOUTHWEST PUBLIC SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.swschools.org/",
+    "https://www.swschools.org/o/ila",
+    "https://www.swschools.org/o/lgsa"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800240",
+   "name": "BAKERRIPLEY COMMUNITY SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.efficamontessori.com/enrollment/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800268",
+   "name": "SOMERSET ACADEMIES OF TEXAS",
+   "status": "found",
+   "pages": [
+    "https://somersetacademytx.org/",
+    "https://somersetacademytx.org/",
+    "https://somersetacademytx.org/Directory",
+    "https://somersetacademytx.org/department-HealthServices-home",
+    "https://somersetacademytx.org/department-SpED-home"
+   ],
+   "people": [
+    {
+     "name": "Christine Guido, M.A.",
+     "title": "Executive Director of Student Services/Special Education",
+     "where": "district",
+     "source": "https://somersetacademytx.org/department-SpED-home",
+     "confidence": "high"
+    },
+    {
+     "name": "John Bethke, LSSP",
+     "title": "Child Find Coordinator & School Psychologist",
+     "where": "district",
+     "source": "https://somersetacademytx.org/department-SpED-home",
+     "confidence": "high"
+    },
+    {
+     "name": "Donna Barletta, RN",
+     "title": "District Health Coordinator",
+     "where": "district",
+     "source": "https://somersetacademytx.org/department-HealthServices-home",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
   }
  ]
 }

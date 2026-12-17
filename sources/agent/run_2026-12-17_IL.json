@@ -1757,6 +1757,402 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1715480",
+   "name": "Forest Ridge SD 142",
+   "status": "found",
+   "pages": [
+    "https://www.d142.org/",
+    "https://www.d142.org/apps/pages/index.jsp?uREC_ID=1754577&type=d&pREC_ID=1935452",
+    "https://www.d142.org/apps/pages/index.jsp?uREC_ID=1755547&type=d",
+    "https://www.d142.org/apps/pages/index.jsp?uREC_ID=1755708&type=d",
+    "https://www.d142.org/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Lori J. Leppert",
+     "title": "Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.d142.org/apps/pages/index.jsp?uREC_ID=1754577&type=d&pREC_ID=1935452",
+     "confidence": "high"
+    },
+    {
+     "name": "Kathy Davis",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.d142.org/apps/pages/index.jsp?uREC_ID=1754577&type=d&pREC_ID=1935452",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Lori J. Leppert",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.d142.org/apps/pages/index.jsp?uREC_ID=1755547&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Kathy Davis",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.d142.org/apps/pages/index.jsp?uREC_ID=1755708&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1715780",
+   "name": "Franklin Park SD 84",
+   "status": "none_listed",
+   "pages": [
+    "https://www.d84.org/",
+    "https://www.d84.org/apps/pages/index.jsp?uREC_ID=1558808&type=d&pREC_ID=1789185",
+    "https://www.d84.org/apps/pages/index.jsp?uREC_ID=1558823&type=d&pREC_ID=2477788",
+    "https://www.d84.org/apps/pages/index.jsp?uREC_ID=1558823&type=d&pREC_ID=2599549",
+    "https://www.d84.org/apps/pages/index.jsp?uREC_ID=1558823&type=d&pREC_ID=1836842"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1715880",
+   "name": "Serena CUSD 2",
+   "status": "found",
+   "pages": [
+    "https://www.unit2.net/",
+    "https://www.unit2.net/article/2823049",
+    "https://www.unit2.net/o/cusd2/page/student-services",
+    "https://www.unit2.net/page/administration",
+    "https://www.unit2.net/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Susan McNelis",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.unit2.net/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1715930",
+   "name": "Fremont SD 79",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fsd79.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fsd79.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1716020",
+   "name": "Galatia CUSD 1",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL\nCall log:\nnavigating to \"http://http:www.galat"
+  },
+  {
+   "id": "1716410",
+   "name": "Genoa Kingston CUSD 424",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gkschools.org/",
+    "https://www.gkschools.org/page/studentservices",
+    "https://www.gkschools.org/page/contact-us",
+    "https://www.gkschools.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1716830",
+   "name": "Glenbard Twp HSD 87",
+   "status": "found",
+   "pages": [
+    "https://www.glenbard87.org/",
+    "https://www.glenbard87.org/contact-us/",
+    "https://www.glenbard87.org/student-services-2/",
+    "https://www.glenbard87.org/powerschool-schoology-sign-up-instructions/",
+    "https://www.glenbard87.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Susanna Mel\u00f3n",
+     "title": "Director of Student Services, Multilingual Learners & Equity",
+     "where": "district",
+     "source": "https://www.glenbard87.org/student-services-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tina Saviano",
+     "title": "Director of Student Services, Special Education",
+     "where": "district",
+     "source": "https://www.glenbard87.org/student-services-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Labrina Bone",
+     "title": "Senior Coordinator of Student Services, Directions Program and Title 1",
+     "where": "district",
+     "source": "https://www.glenbard87.org/student-services-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dawn Langdon",
+     "title": "Senior Coordinator of Student Services, Transition Programs and ESY",
+     "where": "district",
+     "source": "https://www.glenbard87.org/student-services-2/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1716950",
+   "name": "Brookwood SD 167",
+   "status": "found",
+   "pages": [
+    "https://www.brookwood167.org/",
+    "https://www.brookwood167.org/curriculum-instruction/",
+    "https://www.brookwood167.org/departments/",
+    "https://www.brookwood167.org/sexual-health-curriculum/",
+    "https://www.brookwood167.org/student-parent-curriculum-programs-resources/"
+   ],
+   "people": [
+    {
+     "name": "Dana Tiede",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.brookwood167.org/curriculum-instruction/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kathleen Hatczel",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.brookwood167.org/sexual-health-curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lynn Perry",
+     "title": "Director | Special Education/Student Support Services",
+     "where": "district",
+     "source": "https://www.brookwood167.org/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1717800",
+   "name": "Gurnee SD 56",
+   "status": "none_listed",
+   "pages": [
+    "https://www.d56.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1718810",
+   "name": "Herrin CUSD 4",
+   "status": "none_listed",
+   "pages": [
+    "https://www.herrinschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1718840",
+   "name": "Herscher CUSD 2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hcusd2.org/",
+    "https://www.hcusd2.org/vnews/display.v/SEC/Bonfield%20Grade%20School%7CAdministration",
+    "https://www.hcusd2.org/vnews/display.v/SEC/Bonfield%20Grade%20School%7CAdministration%3E%3EMolly%20Wepprecht%20-%20Principal",
+    "https://www.hcusd2.org/vnews/display.v/SEC/Bonfield%20Grade%20School%7CAdministration%3E%3ERhiannon%20Clark",
+    "https://www.hcusd2.org/vnews/display.v/SEC/Bonfield%20Grade%20School%7CAdministration%3E%3ETravelstead%2C%20Laura"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1719200",
+   "name": "Hillsboro CUSD 3",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hillsboroschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hillsboroschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "1719320",
+   "name": "Hinsdale Twp HSD 86",
+   "status": "thin_page",
+   "pages": [
+    "https://d86.hinsdale86.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'd86.hinsdale86.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1719660",
+   "name": "Hoopeston Area CUSD 11",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hoopeston.k12.il.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1720170",
+   "name": "Iroquois County CUSD 9",
+   "status": "none_listed",
+   "pages": [
+    "https://www.watsekaschools.org/",
+    "https://www.watsekaschools.org/page/curriculumu9"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1720380",
+   "name": "Jasper County CUD 1",
+   "status": "found",
+   "pages": [
+    "https://www.jaspercountyschools.net/",
+    "https://www.jaspercountyschools.net/page/contact-us-special-ed",
+    "https://www.jaspercountyschools.net/page/special-education",
+    "https://www.jaspercountyschools.net/documents/resources/20912414",
+    "https://www.jaspercountyschools.net/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Bales",
+     "title": "Special Needs Administrator",
+     "where": "district",
+     "source": "https://www.jaspercountyschools.net/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1720490",
+   "name": "Johnsburg CUSD 12",
+   "status": "found",
+   "pages": [
+    "https://www.johnsburg12.org/",
+    "https://www.johnsburg12.org/page/curriculum-new",
+    "https://www.johnsburg12.org/page/ell-resources",
+    "https://www.johnsburg12.org/page/student-services",
+    "https://www.johnsburg12.org/page/student-services-resources"
+   ],
+   "people": [
+    {
+     "name": "Dawn Barrett",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.johnsburg12.org/page/curriculum-new",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Mitchell",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.johnsburg12.org/page/ell-resources",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Mitchell",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.johnsburg12.org/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Oris Marsala",
+     "title": "Assistant Director of Student Services",
+     "where": "district",
+     "source": "https://www.johnsburg12.org/page/student-services",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Dawn Stewart",
+     "title": "PUNS Coordinators",
+     "where": "Ringwood Primary Center",
+     "source": "https://www.johnsburg12.org/page/student-services",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Jessica Condon",
+     "title": "PUNS Coordinators",
+     "where": "Johnsburg Elementary School",
+     "source": "https://www.johnsburg12.org/page/student-services",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Maycee Ward",
+     "title": "PUNS Coordinators",
+     "where": "Johnsburg Junior High",
+     "source": "https://www.johnsburg12.org/page/student-services",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Carrie Ponitz",
+     "title": "PUNS Coordinators",
+     "where": "Johnsburg High School",
+     "source": "https://www.johnsburg12.org/page/student-services",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1720550",
+   "name": "Johnston City CUSD 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jcindians.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1720610",
+   "name": "Joliet Twp HSD 204",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jths.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jths.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1720880",
+   "name": "Keeneyville SD 20",
+   "status": "thin_page",
+   "pages": [
+    "https://www.esd20.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.esd20.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
   }
  ]
 }

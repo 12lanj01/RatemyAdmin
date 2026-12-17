@@ -1204,6 +1204,253 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3021720",
+   "name": "Pryor Elem",
+   "status": "found",
+   "pages": [
+    "https://pryorwarriors.org/",
+    "https://pryorwarriors.org/quick-links/"
+   ],
+   "people": [
+    {
+     "name": "David Turns Plenty",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://pryorwarriors.org/quick-links/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3021850",
+   "name": "Ramsay Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://ramsayschool.com/",
+    "https://ramsayschool.com/directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3021870",
+   "name": "Rapelje Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://rapelje.k12.mt.us/",
+    "https://rapelje.k12.mt.us/283157_2",
+    "https://rapelje.k12.mt.us/administration",
+    "http://rapelje.k12.mt.us/directory",
+    "https://rapelje.k12.mt.us/directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3022080",
+   "name": "Red Lodge Elem",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://mt15000219.schoolwires.net/\nCall log:\nnavigating to \"http://mt15000219.s"
+  },
+  {
+   "id": "3022230",
+   "name": "Reed Point Elem",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://reedpoint.k12.mt.us/\", waiting until \"domcontentloa"
+  },
+  {
+   "id": "3022370",
+   "name": "Richey Elem",
+   "status": "found",
+   "pages": [
+    "https://www.richey.k12.mt.us/",
+    "https://www.richey.k12.mt.us/contact",
+    "https://www.richey.k12.mt.us/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Kara Triplett",
+     "title": "CO Athletic Director",
+     "where": "district",
+     "source": "https://www.richey.k12.mt.us/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Thomas Baldwin",
+     "title": "Superintendent - CO Athletic Director",
+     "where": "district",
+     "source": "https://www.richey.k12.mt.us/staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3022750",
+   "name": "Rocky Boy Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rockyboy.k12.mt.us/",
+    "https://www.rockyboy.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3022800",
+   "name": "Ronan H S",
+   "status": "found",
+   "pages": [
+    "https://www.ronank12.edu/",
+    "https://www.ronank12.edu/departments/counseling-career-services",
+    "https://www.ronank12.edu/departments/counseling-career-services/index",
+    "https://www.ronank12.edu/departments/curriculum",
+    "https://www.ronank12.edu/departments/curriculum/index"
+   ],
+   "people": [
+    {
+     "name": "Brittany Hunt",
+     "title": "Director - Curriculum/Grants/Federal Programs",
+     "where": "district",
+     "source": "https://www.ronank12.edu/departments/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3023040",
+   "name": "Roundup Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roundup.k12.mt.us/",
+    "https://www.roundup.k12.mt.us/page/departments",
+    "https://www.roundup.k12.mt.us/page/music-department",
+    "https://www.roundup.k12.mt.us/o/rsd/staff?filter=89000"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3023370",
+   "name": "Saco Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sacoschools.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3023520",
+   "name": "Savage Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.savagepublicschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3023730",
+   "name": "Seeley Lake Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sleonline.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3023940",
+   "name": "Shepherd Elem",
+   "status": "thin_page",
+   "pages": [
+    "https://www.shepherd.k12.mt.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.shepherd.k12.mt.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3024150",
+   "name": "Sheridan Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sheridan.k12.mt.us/",
+    "https://www.sheridan.k12.mt.us/staff.php"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3025020",
+   "name": "Stevensville Elem",
+   "status": "thin_page",
+   "pages": [
+    "https://stevensvilleschools.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: ''"
+  },
+  {
+   "id": "3025500",
+   "name": "Swan River Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://swanriverschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3025530",
+   "name": "Swan Valley Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.swanvalleyelementary.org/",
+    "https://www.swanvalleyelementary.org/contact.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3025890",
+   "name": "Target Range Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.target.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3026070",
+   "name": "Thompson Falls Elem",
+   "status": "thin_page",
+   "pages": [
+    "https://www.thompsonfalls.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.thompsonfalls.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3026160",
+   "name": "Three Forks Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tfschools.com/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

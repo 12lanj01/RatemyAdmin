@@ -1494,6 +1494,343 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.newton.k12.in.us/\nCall log:\nnavigating to \"http://www.newton.k12.in."
+  },
+  {
+   "id": "1810530",
+   "name": "South Ripley Com Sch Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sripley.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1810620",
+   "name": "Southeast Fountain School Corp",
+   "status": "found",
+   "pages": [
+    "https://www.sefschools.org/",
+    "https://www.sefschools.org/apps/pages/index.jsp?uREC_ID=2643417&type=d&pREC_ID=2273615",
+    "https://www.sefschools.org/apps/contact/",
+    "https://www.sefschools.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Lindsay Good",
+     "title": "Coordinator of Curriculum, Assessment, Student Data, and Grant Management",
+     "where": "district",
+     "source": "https://www.sefschools.org/apps/pages/index.jsp?uREC_ID=2643417&type=d&pREC_ID=2273615",
+     "confidence": "high"
+    },
+    {
+     "name": "Rachel Foxworthy",
+     "title": "Guidance Director",
+     "where": "district",
+     "source": "https://www.sefschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Evan Morgan",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.sefschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Angie Young",
+     "title": "Second Grade Teacher/High Ability Coordinator",
+     "where": "district",
+     "source": "https://www.sefschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenele Ashwill",
+     "title": "Internship Coordinator",
+     "where": "district",
+     "source": "https://www.sefschools.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1810800",
+   "name": "Southwestern-Jefferson Co Con",
+   "status": "found",
+   "pages": [
+    "https://www.swjcs.us/en-US",
+    "https://www.swjcs.us/en-US/pages/78fa14b2-0f01-4a7e-98a2-62702b3d7b25"
+   ],
+   "people": [
+    {
+     "name": "Christen Harsin",
+     "title": "Preschool Director",
+     "where": "Elementary School",
+     "source": "https://www.swjcs.us/en-US/pages/78fa14b2-0f01-4a7e-98a2-62702b3d7b25",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kim Hicks",
+     "title": "Director ESL Program",
+     "where": "district",
+     "source": "https://www.swjcs.us/en-US/pages/78fa14b2-0f01-4a7e-98a2-62702b3d7b25",
+     "confidence": "high"
+    },
+    {
+     "name": "Brooke Levell",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.swjcs.us/en-US/pages/78fa14b2-0f01-4a7e-98a2-62702b3d7b25",
+     "confidence": "high"
+    },
+    {
+     "name": "Tom Scroggins",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.swjcs.us/en-US/pages/78fa14b2-0f01-4a7e-98a2-62702b3d7b25",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1810900",
+   "name": "Southwest Parke Com Sch Corp",
+   "status": "found",
+   "pages": [
+    "https://www.swparke.k12.in.us/",
+    "https://www.swparke.k12.in.us/article/2342625"
+   ],
+   "people": [
+    {
+     "name": "Lauren Hileman",
+     "title": "Director of Music",
+     "where": "Riverton Parke Jr./Sr. High School",
+     "source": "https://www.swparke.k12.in.us/article/2342625",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1811250",
+   "name": "Taylor Community School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.taylor.k12.in.us/",
+    "https://www.taylor.k12.in.us/116189_3",
+    "https://www.taylor.k12.in.us/162149_3",
+    "https://www.taylor.k12.in.us/26006_1",
+    "https://www.taylor.k12.in.us/84733_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1811400",
+   "name": "Tipton Community School Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tcsc.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tcsc.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1811430",
+   "name": "Tri-County School Corporation",
+   "status": "none_listed",
+   "pages": [
+    "https://www.trico.k12.in.us/",
+    "https://www.trico.k12.in.us/contact-us/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1811910",
+   "name": "Union-North United School Corp",
+   "status": "none_listed",
+   "pages": [
+    "http://www.unorth.k12.in.us/cgi-sys/defaultwebpage.cgi"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1812150",
+   "name": "Wabash City Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_SSL_PROTOCOL_ERROR at http://apaches.k12.in.us/\nCall log:\nnavigating to \"http://apaches.k12.in.us/\","
+  },
+  {
+   "id": "1812870",
+   "name": "West Lafayette Com School Corp",
+   "status": "found",
+   "pages": [
+    "https://www.wl.k12.in.us/",
+    "https://www.wl.k12.in.us/departments/counseling/news-information",
+    "https://www.wl.k12.in.us/services/special-education",
+    "https://www.wl.k12.in.us/"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Qualio",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.wl.k12.in.us/services/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://www.wl.k12.in.us/handouts-forms-flyers/wlsc-documents/information/1832-background-check-instructions-volunteers-1/file: Error; "
+  },
+  {
+   "id": "1812990",
+   "name": "Western Boone Co Com Sch Dist",
+   "status": "found",
+   "pages": [
+    "https://www.weboschools.org/",
+    "https://www.weboschools.org/",
+    "https://www.weboschools.org/curriculum/ffa",
+    "https://www.weboschools.org/curriculum/preschool",
+    "https://www.weboschools.org/information/sp-ed"
+   ],
+   "people": [
+    {
+     "name": "Madeline Sandberg",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.weboschools.org/information/sp-ed",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1813200",
+   "name": "School City of Whiting",
+   "status": "none_listed",
+   "pages": [
+    "https://www.whiting.k12.in.us/",
+    "https://www.whiting.k12.in.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800018",
+   "name": "Christel House Academy South",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at http://chacademy.org/south/index.html\nCall log:\nnavigating to \"htt"
+  },
+  {
+   "id": "1800120",
+   "name": "Alexandria Community School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://alexandriacsc.alex.k12.in.us/",
+    "https://alexandriacsc.alex.k12.in.us/district-leadership",
+    "https://alexandriacsc.alex.k12.in.us/special-education",
+    "https://alexandriacsc.alex.k12.in.us/student-services",
+    "https://alexandriacsc.alex.k12.in.us/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800180",
+   "name": "Argos Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.argos.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.argos.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "1800210",
+   "name": "Attica Consolidated School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.attica.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800330",
+   "name": "Barr-Reeve Community Schools Inc",
+   "status": "found",
+   "pages": [
+    "https://www.barr.k12.in.us/en-US",
+    "https://www.barr.k12.in.us/en-US/pages/a2cc574a-096d-487a-8a80-f860097747ca"
+   ],
+   "people": [
+    {
+     "name": "Aaron Ash",
+     "title": "Assistant Principal and Athletic Director",
+     "where": "Middle School/High School",
+     "source": "https://www.barr.k12.in.us/en-US/pages/a2cc574a-096d-487a-8a80-f860097747ca",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800660",
+   "name": "Blue River Valley Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brv.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800900",
+   "name": "Bremen Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.bps.k12.in.us/",
+    "https://www.bps.k12.in.us/page/special-services",
+    "https://www.bps.k12.in.us/page/technology-department",
+    "https://www.bps.k12.in.us/page/contact-us",
+    "https://www.bps.k12.in.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Lori Hundt",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.bps.k12.in.us/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1801230",
+   "name": "Medora Community School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.medora.k12.in.us/",
+    "https://www.medora.k12.in.us/corporation/staff"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
