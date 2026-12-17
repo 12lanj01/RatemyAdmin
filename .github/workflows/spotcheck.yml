@@ -8,19 +8,22 @@ on:
   workflow_dispatch:
     inputs:
       n: {description: "How many people to check", default: "200"}
+      audit: {description: "Accuracy audit: equal thirds of superintendents, supervisors and principals, with a real browser; writes out/accuracy_audit.csv", type: boolean, default: false}
 concurrency: {group: crawl, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
   spotcheck:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v5
         with: {ref: main}
       - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt zipcodes
-      - run: python spotcheck.py --n "${{ inputs.n || 200 }}" && cat out/spotcheck.md >> "$GITHUB_STEP_SUMMARY"
+      - if: ${{ inputs.audit }}
+        run: python -m playwright install --with-deps chromium
+      - run: python spotcheck.py --n "${{ inputs.n || 200 }}" ${{ inputs.audit && '--audit --browser' || '' }} && cat out/spotcheck.md >> "$GITHUB_STEP_SUMMARY"
       - run: python rma.py export --out out && python build_site_data.py out/admins.json site/data && python build_search.py
       - name: save results
         run: |

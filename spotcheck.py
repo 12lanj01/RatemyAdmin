@@ -61,15 +61,21 @@ async def main(a):
         web[oid] = site
         if kind == "district":
             web["district:" + did] = site
-    pool = [p for p in people if p["role"] in ("superintendent", "principal", "assistant_principal")
+    roles = ("superintendent", "principal", "assistant_principal") + (("supervisor",) if a.audit else ())
+    pool = [p for p in people if p["role"] in roles
             and (web.get(p.get("schoolId") or "") or web.get("district:" + p["districtId"]))]
     random.seed(a.seed or time.time())
-    by_src = defaultdict(list)
-    for p in pool:
-        by_src[p["source"]].append(p)
     sample = []
-    for src, lst in by_src.items():   # every source gets a share, so a small one isn't drowned out
-        sample += random.sample(lst, min(len(lst), max(10, a.n * len(lst) // len(pool))))
+    if a.audit:   # accuracy audit: equal shares of superintendents, supervisors and principals, from random states
+        for role in ("superintendent", "supervisor", "principal"):
+            lst = [p for p in pool if p["role"] == role]
+            sample += random.sample(lst, min(len(lst), a.n // 3 + (1 if role == "principal" else 0) * (a.n % 3)))
+    else:
+        by_src = defaultdict(list)
+        for p in pool:
+            by_src[p["source"]].append(p)
+        for src, lst in by_src.items():   # every source gets a share, so a small one isn't drowned out
+            sample += random.sample(lst, min(len(lst), max(10, a.n * len(lst) // len(pool))))
     c = rma.Crawler(con, 10, 1.5, a.browser)
     if a.browser:
         await c.start_browser()
@@ -87,8 +93,22 @@ async def main(a):
             orgs.append("L" + p["districtId"])
             con.execute(f"update admins set seen_at=? where name=? and org_id in ({','.join('?' * len(orgs))})",
                         (time.time(), p["name"], *orgs))
+        if a.audit:
+            audit_rows.append({"state": p["state"], "role": p["role"], "name": p["name"], "title": p.get("title", ""),
+                               "school": p.get("school", ""), "district": p.get("district", ""), "source": p["source"],
+                               "sourceUrl": p.get("sourceUrl", ""), "site": site, "result": res, "foundOn": url})
         return res
+    audit_rows = []
     res = await asyncio.gather(*(one(p) for p in sample))
+    if a.audit:
+        import csv
+        Path("out").mkdir(exist_ok=True)
+        with open("out/accuracy_audit.csv", "w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=list(audit_rows[0]))
+            w.writeheader(); w.writerows(audit_rows)
+        for role in ("superintendent", "supervisor", "principal"):
+            rs = [r["result"] for r in audit_rows if r["role"] == role]
+            print(f"audit {role}: " + ", ".join(f"{k} {rs.count(k)}" for k in sorted(set(rs))))
     await c.close()
     con.commit()
     print(f"checked {len(sample)}:", dict(sorted(((r, res.count(r)) for r in set(res)), key=lambda t: -t[1])))
@@ -138,5 +158,6 @@ if __name__ == "__main__":
     p.add_argument("--n", type=int, default=200)
     p.add_argument("--seed", type=int)
     p.add_argument("--browser", action="store_true")
+    p.add_argument("--audit", action="store_true", help="equal thirds of superintendents, supervisors and principals; writes out/accuracy_audit.csv")
     a = p.parse_args()
     asyncio.run(main(a))
