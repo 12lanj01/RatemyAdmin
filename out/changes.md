@@ -1,21 +1,20 @@
-# Changes in this export (2026-12-17 02:01)
+# Changes in this export (2026-12-17 02:04)
 
 ## By state
 
 | State | Before | After | Added | Removed | Superintendents changed |
 |---|---|---|---|---|---|
-| MD | 1564 | 1574 | +19 | -9 | 11 |
-
-## Superintendent changes (up to 15 per state)
-
-- MD Allegany County Public Schools: ACPS Website → Michael J. Martirano
-- MD Allegany County Public Schools: Michael Martirano → Michael J. Martirano
-- MD Baltimore County Public Schools: Admissions Process → William L. Heiser
-- MD Baltimore County Public Schools: Organizational Structure → William L. Heiser
-- MD Baltimore County Public Schools: William Heiser → William L. Heiser
-- MD Howard County Public Schools: William J. Barnes → William Barnes
-- MD Kent County Public Schools: Michael O'Brien → (none listed)
-- MD Montgomery County Public Schools: Regina Jones → Thomas W. Taylor
-- MD Montgomery County Public Schools: Tamitha Campbell → Thomas W. Taylor
-- MD Queen Anne's County Public Schools: Jennifer Schrecongost → Matthew Kibler
-- MD Somerset County Public Schools: General Facts → W. David Bromwell
+| FL | 5142 | 5166 | +24 | -0 | 0 |
+| MA | 3949 | 3977 | +28 | -0 | 0 |
+| MD | 1574 | 1578 | +4 | -0 | 0 |
+| ME | 1706 | 1710 | +4 | -0 | 0 |
+| MN | 1022 | 1024 | +2 | -0 | 0 |
+| MO | 3293 | 3399 | +106 | -0 | 0 |
+| MT | 959 | 961 | +2 | -0 | 0 |
+| NJ | 10451 | 10716 | +265 | -0 | 0 |
+| NM | 936 | 939 | +3 | -0 | 0 |
+| NY | 7671 | 7902 | +231 | -0 | 0 |
+| OH | 5099 | 5157 | +58 | -0 | 0 |
+| OR | 1599 | 1607 | +8 | -0 | 0 |
+| SC | 1395 | 1404 | +9 | -0 | 0 |
+| WI | 4493 | 4494 | +1 | -0 | 0 |
