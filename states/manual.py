@@ -11,6 +11,7 @@ The files live in sources/manual/; replace them with newer downloads and the mon
   CO  CDE "School Districts/Buildings and Personnel" directory (PDF saved as text) -> superintendents, district leaders, principals
 """
 import csv, io, re
+from collections import Counter
 from pathlib import Path
 
 from adapters import person, classify, ROOT
@@ -22,14 +23,26 @@ CO_URL = "https://www.cde.state.co.us/cdereval/downloadablemailinglabels"
 
 
 def nc(ids):
-    f = MANUAL / "nc_eddie_schools.csv"
+    """EDDIE "Active Schools Report - All LEAs" (open, new or re-opened schools; CSV downloaded by hand): each district's
+    superintendent and each school's principal/director. Federal school ids come from the older EDDIE custom report
+    (nc_eddie_schools.csv) by district + school code."""
+    fed = {}
+    old = MANUAL / "nc_eddie_schools.csv"
+    if old.exists():
+        for r in csv.DictReader(io.StringIO(old.read_text(encoding="utf-8-sig", errors="replace"))):
+            fed[(r.get("PSU Number", "").strip(), r.get("School Number", "").strip())] = r.get("Federal School Number")
+    f = MANUAL / "nc_eddie_active_schools.csv"
+    supts = {}
     for r in csv.DictReader(io.StringIO(f.read_text(encoding="utf-8-sig", errors="replace"))):
-        if r.get("Sch Operational Status Desc", "Open") not in ("Open", "New"):
-            continue
-        org = ids.org(r.get("Federal School Number")) or ids.state("NC", "S", f"{r.get('PSU Number','')}{r.get('School Number','')}") \
-            or ids.named("NC", "S", r.get("School Name"), r.get("City"))
-        yield org, person(r.get("Principal First Name"), r.get("Principal Last Name")), "Principal", "principal"
-nc.url = NC_URL
+        psu, code = r["PSU Code"].strip(), r["School Code"].strip()
+        if r.get("Superintendent", "").strip() and psu not in supts:
+            lea = ids.state("NC", "L", psu) or ids.named("NC", "L", r["PSU Name"], r.get("PSU City"))
+            supts[psu] = (lea, person(r["Superintendent"]), "Superintendent", "superintendent")
+        org = ids.org(fed.get((psu, code))) or ids.state("NC", "S", psu + code) or ids.named("NC", "S", r["School"], r.get("School City"))
+        title = "Director" if "charter" in r.get("PSU Type", "").lower() else "Principal"
+        yield org, person(r.get("Principal/Director")), title, "principal"
+    yield from supts.values()
+nc.url = "https://apps.schools.nc.gov/public/f?p=125:1"   # EDDIE State Reports
 
 
 def wv(ids):
@@ -380,4 +393,60 @@ nv = supts_csv("nv_superintendents.csv", NV_URL)   # the 17 county districts, fr
 md = supts_csv("md_superintendents.csv", "https://msde.maryland.gov/media/17501")   # MSDE Local Education Agency Superintendents, updated July 1, 2026
 
 
-MANUAL_STATES = {"NV-supts": nv, "MD-supts": md, "NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh, "NY": ny, "FL": fl, "FL-msid": fl_msid, "LA": la, "HI": hi}
+AL_URL = "https://eddir.alsde.edu/SiteInfo/PublicPrivateReligiousSites"
+_STOP = {"school", "schools", "elementary", "middle", "high", "junior", "intermediate", "primary", "academy", "center",
+         "the", "of", "and", "magnet", "k8", "k-8", "el", "elem", "es", "ms", "hs", "jr", "sr", "county", "city"}
+
+
+def _words(n):
+    return {w for w in re.findall(r"[a-z0-9]+", (n or "").lower().replace("magnet", " ").replace("school", " school ")) if w not in _STOP}
+
+
+def school_in_district(ids, st, leaid, name, city=None):
+    """A school by name inside one district: exact (normalized) first, then the only school of that district
+    whose distinctive words match ("Jubilee Elementary" = "Jubilee Elementary School", "WE Putnam Middle School-Magnet")."""
+    o = ids.named(st, "S", name, city, leaid) or ids.named(st, "S", name, city)
+    if o or not leaid:
+        return o
+    want = _words(name)
+    if not want:
+        return None
+    fits = [sid for sid, sname in district_schools(st).get(leaid, []) if want == _words(sname) or (want <= _words(sname) and len(want) >= 2)]
+    return "S" + fits[0] if len(fits) == 1 else None
+
+
+_DS = {}
+
+
+def district_schools(st):
+    if st not in _DS:
+        import gzip
+        d = {}
+        with gzip.open(Path(__file__).resolve().parent.parent / "sources" / "ccd_ids.csv.gz", "rt") as f:
+            for r in csv.DictReader(f):
+                if r["ST"] == st and r["kind"] == "school":
+                    d.setdefault(r["leaid"], []).append((r["nces_id"], r["name"]))
+        _DS[st] = d
+    return _DS[st]
+
+
+def al(ids):
+    """ALSDE Education Directory, "School Information - Public" export for 2026-27 (CSV, downloaded by hand: the site
+    shows bots a blank page). System Name | School Name | Administrator | address... No ids, so schools are matched by
+    name inside their system."""
+    rows = list(csv.reader(io.StringIO((MANUAL / "al_school_information_2026_27.csv").read_text(encoding="utf-8-sig", errors="replace"))))
+    # the export repeats rows, and lists career-tech centers once per feeder school with that school's principal:
+    # one row per school and person, and a school with 3+ different "administrators" is skipped
+    uniq = {(r[0].strip(), " ".join(r[1].split()), " ".join(r[2].split())): r for r in rows[2:] if len(r) >= 10 and r[2].strip()}
+    per_school = Counter((k[0], k[1]) for k in uniq)
+    for (system, school, admin), r in uniq.items():
+        if per_school[(system, school)] > 2:
+            continue
+        city = r[4].strip()
+        lea = ids.named("AL", "L", system) or ids.named("AL", "L", system + " County") or ids.named("AL", "L", system + " City")
+        org = school_in_district(ids, "AL", lea[1:] if lea else None, school, city)
+        yield org, person(admin), "Principal", "principal"
+al.url = AL_URL
+
+
+MANUAL_STATES = {"AL": al, "NV-supts": nv, "MD-supts": md, "NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh, "NY": ny, "FL": fl, "FL-msid": fl_msid, "LA": la, "HI": hi}
