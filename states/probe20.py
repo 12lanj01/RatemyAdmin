@@ -12,17 +12,7 @@ OUT = Path("probe"); OUT.mkdir(exist_ok=True)
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36 RateMyAdminBot/0.1 (+https://github.com/12lanj01/RatemyAdmin)")
 PAGES = {
-    "UT": ["https://schools.utah.gov/schooldistricts"],
-    "NE": ["https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alld&sort=name",
-           "https://educdirsrc.education.ne.gov/quickstaffdisplay.aspx?distnum=28-0010-000"],
-    "AK": ["https://education.alaska.gov/DOE_Rolodex/SchoolCalendar/DistrictAndSchoolInfo/Superintendent",
-           "https://education.alaska.gov/DOE_Rolodex/SchoolCalendar"],
-    "NC": ["https://files.nc.gov/dpi/documents/fbs/resources/leacharterlist.pdf",
-           "https://apps.schools.nc.gov/ords/f?p=125:1"],
-    "DE": ["https://directory.doe.k12.de.us/"],
-    "MN": ["https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-           "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList"],
-    "MS": ["https://newreports.mdek12.org/DataDownload", "https://mdek12.org/dd/"],
+    "MS": ["https://mdek12.org/dd/"],
     "CT": ["https://public-edsight.ct.gov/overview/find-contacts"],
     "NH": ["https://my.doe.nh.gov/Profiles/PublicReports/PublicReports.aspx?ReportName=SupList",
            "https://my.doe.nh.gov/myNHDOE/Help/PublicReports.aspx?ReportName=SchoolListCSV"],
@@ -57,9 +47,15 @@ def probe(page, st, url, n):
             pass
     except Exception as e:
         print("  error:", type(e).__name__, str(e)[:300])
-    print("  title:", page.title()[:150], "| final", page.url)
-    page.screenshot(path=str(OUT / f"{st}-{n}.png"), full_page=True)
-    (OUT / f"{st}-{n}.html").write_text(page.content())
+    try:
+        print("  title:", page.title()[:150], "| final", page.url)
+    except Exception as e:
+        print("  title: (page still navigating)", type(e).__name__)
+    try:
+        page.screenshot(path=str(OUT / f"{st}-{n}.png"), full_page=True)
+        (OUT / f"{st}-{n}.html").write_text(page.content())
+    except Exception:
+        pass
     info = page.evaluate("""() => ({
       links: [...document.querySelectorAll('a[href]')].map(a => [(a.innerText||'').trim().replace(/\\s+/g,' ').slice(0,80), a.href]),
       frames: [...document.querySelectorAll('iframe')].map(f => f.src),

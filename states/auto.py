@@ -448,7 +448,11 @@ STATES = {
            # Active Building Report: one row per building with its principal and NCES id
            (posted("https://uapps.ksde.gov/directory_rpts/default.aspx", choose={"ddDistricts": "ALL DISTRICTS"}, button="Run Report",
                    extra={"ctl00$MainContent$rblFormat": "Excel", "ctl00$MainContent$RadioGroup1": "RadioUSD13"}), "school", "Principal", {})],
-    "NE": [(browser_table("https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alls&sort=name"), None, None, {})],
+    "NE": [(browser_table("https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alls&sort=name"), None, None, {}),
+           # all districts/systems: ADMINISTRATOR | AGENCYID (01-0090-000) | NAME ... (public, private, state-operated, ESUs)
+           (browser_table("https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alld&sort=name"), "district", "Superintendent", {})],
+    # USBE Utah School District Directory: District | ... | Superintendent | Superintendent First | Superintendent Last | ...
+    "UT": [(browser_table("https://schools.utah.gov/schooldistricts"), "district", "Superintendent", {})],
     "NM": [(sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/Superintendents"), "district", "Superintendent", {}),
            (sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/HighPrincipals"), "school", "Principal", {}),
            (sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/MiddlePrincipals"), "school", "Principal", {}),
