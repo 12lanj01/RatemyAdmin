@@ -109,9 +109,18 @@ async def main(a):
         with open("out/accuracy_audit.csv", "w", newline="") as f:
             w = csv.DictWriter(f, fieldnames=list(audit_rows[0]))
             w.writeheader(); w.writerows(audit_rows)
-        for role in ("superintendent", "supervisor", "principal"):
-            rs = [r["result"] for r in audit_rows if r["role"] == role]
-            print(f"audit {role}: " + ", ".join(f"{k} {rs.count(k)}" for k in sorted(set(rs))))
+        hist = Path("out/accuracy_history.csv")   # one row per role per audit, so accuracy can be followed month to month
+        new = not hist.exists()
+        with open(hist, "a", newline="") as f:
+            w = csv.writer(f)
+            if new:
+                w.writerow(["date", "role", "checked", "confirmed", "last_name_only", "not_listed", "no_staff_pages", "unreachable", "confirmed_share_of_checkable"])
+            for role in ("superintendent", "supervisor", "principal"):
+                rs = [r["result"] for r in audit_rows if r["role"] == role]
+                print(f"audit {role}: " + ", ".join(f"{k} {rs.count(k)}" for k in sorted(set(rs))))
+                ok, ln, nl = rs.count("confirmed"), rs.count("last_name_only"), rs.count("not_listed")
+                w.writerow([time.strftime("%Y-%m-%d"), role, len(rs), ok, ln, nl, rs.count("no_staff_pages"), rs.count("unreachable"),
+                            f"{(ok + ln) / max(1, ok + ln + nl):.2f}"])
     await c.close()
     con.commit()
     print(f"checked {len(sample)}:", dict(sorted(((r, res.count(r)) for r in set(res)), key=lambda t: -t[1])))

@@ -4,7 +4,7 @@
 #   bash save_results.sh "commit message"
 set -u
 msg="$1"
-gen="rma.sqlite out/admins.json out/domains.json site/data out/changes.md out/spotcheck.md out/accuracy_audit.csv"
+gen="rma.sqlite out/admins.json out/domains.json site/data out/changes.md out/spotcheck.md out/accuracy_audit.csv out/accuracy_history.csv"
 add() { for f in $gen; do [ -e "$f" ] && git add "$f"; done; }   # the two reports exist only after some runs
 add
 git diff --cached --quiet && { echo "nothing to save"; exit 0; }

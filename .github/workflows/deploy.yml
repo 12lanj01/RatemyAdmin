@@ -1,8 +1,10 @@
 name: deploy
 # Publishes the site to Firebase Hosting whenever the site or its data changes: after a crawl, state reload or
-# spot check saves new data, or when someone pushes changes to site/ or hosting/. Hosting only: the database
-# access rules (firestore.rules) stay a manual `npm run deploy` from the owner's computer, so a build without
-# the owner id can never lock the owner out of the console.
+# spot check saves new data, or when someone pushes changes to site/ or hosting/.
+# Database access rules (firestore.rules) also publish here, but only on a push to hosting/ or a manual run, and
+# only when the repository secret OWNER_UID (the owner's Firebase sign-in id) is set: a build without it would lock
+# the owner out of the console, so without the secret the rules stay a manual `npm run deploy` from the laptop.
+# The deploy key's service account also needs the "Firebase Rules Admin" role in Google Cloud (IAM) for this step.
 #
 # Needs one repository secret, the Firebase deploy key (a service account JSON). `npx firebase init hosting:github`
 # (run once in hosting/) creates it as FIREBASE_SERVICE_ACCOUNT_RMSA_TEST_4821; FIREBASE_SERVICE_ACCOUNT also works.
@@ -25,6 +27,7 @@ jobs:
     env:
       SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_RMSA_TEST_4821 || secrets.FIREBASE_SERVICE_ACCOUNT }}
       PROJECT: ${{ vars.FIREBASE_PROJECT || 'rmsa-test-4821' }}
+      OWNER_UID: ${{ secrets.OWNER_UID }}
     steps:
       - name: check for the deploy key
         id: key
@@ -46,5 +49,14 @@ jobs:
           npm ci --no-audit --no-fund
           node build.mjs
           npx firebase deploy --only hosting --project "$PROJECT" --non-interactive -m "auto: ${GITHUB_SHA::7}"
-          rm -f "$RUNNER_TEMP/sa.json"
           echo "Deployed to https://$PROJECT.web.app" >> "$GITHUB_STEP_SUMMARY"
+          if [ "${{ github.event_name }}" != "workflow_run" ]; then
+            if [ -n "$OWNER_UID" ] && grep -q "$OWNER_UID" build/firestore.rules; then
+              npx firebase deploy --only firestore:rules --project "$PROJECT" --non-interactive \
+                && echo "Database rules published." >> "$GITHUB_STEP_SUMMARY" \
+                || echo "Database rules NOT published: give the deploy key's service account the Firebase Rules Admin role, or run npm run deploy from the laptop." >> "$GITHUB_STEP_SUMMARY"
+            else
+              echo "Database rules not published: no OWNER_UID secret (they stay a manual npm run deploy)." >> "$GITHUB_STEP_SUMMARY"
+            fi
+          fi
+          rm -f "$RUNNER_TEMP/sa.json"

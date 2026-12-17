@@ -9,6 +9,27 @@ schools missing from that file fall back to their ZIP code's center, spread a li
 import collections, csv, gzip, json, math, re, sys
 from pathlib import Path
 
+PROGRAM = re.compile(r"\b(program|programs|services|juvenile|detention|hospital|homebound|home bound|transitions?|"
+                     r"early childhood|preschool|pre-?k|prekindergarten|ecse|special ed|special education|alc|"
+                     r"alternative learning|day treatment|correctional|jail|community ed|independent study|adult|homeschool|"
+                     r"home school|tuition|out of district|setting|contracted|targeted services|treatment|residential|youth|"
+                     r"head start|infant|birth|summer|evening|cooperative|co-op|consortium|intermediate unit|boces|esu|"
+                     r"education service)\b", re.I)
+
+
+def core_stats(schools, dists, admins):
+    heads = {a[4] for a in admins if a[2] == 0 and not re.search(r"assistant|associate|deputy|area|regional", a[1] or "", re.I)}
+    prin = {a[3] for a in admins if a[2] == 2 and a[3] >= 0}
+    core = [i for i, s in enumerate(schools) if not PROGRAM.search(s[1])]
+    per_d = collections.defaultdict(list)
+    for i, s in enumerate(schools):
+        per_d[s[2]].append(i)
+    running = [d for d in range(len(dists)) if per_d[d]]
+    led = [d for d in running if d in heads or (len(per_d[d]) == 1 and per_d[d][0] in prin)]
+    return {"schoolsCore": len(core), "withPrinCore": sum(1 for i in core if i in prin),
+            "districtsCore": len(running), "withHead": len(led)}
+
+
 import zipcodes
 
 ADMINS, OUT = sys.argv[1], Path(sys.argv[2])
@@ -216,6 +237,10 @@ for st in sorted(schools):
                              # for the console's Data tab: how complete the state is
                              "withPrin": len({a[3] for a in kept if a[2] == 2 and a[3] >= 0}),
                              "withSupt": len({a[4] for a in kept if a[2] == 0 and not re.search(r"assistant|associate|deputy|area|regional", a[1] or "", re.I)}),
+                             # the honest version: real schools only (programs, pre-K centers, juvenile and adult
+                             # sites rarely have a principal of their own), and districts that run at least one school,
+                             # led by a superintendent or, for a one-school district (most charters), the school's principal
+                             **core_stats(out_s, dist, kept),
                              "aiSites": ai_read.get(st, (0, 0))[0], "aiRead": ai_read.get(st, (0, 0))[1],
                              "bySrc": [sum(1 for a in kept if a[5] in g) for g in ((0, 5), (1,), (2,))]}
 # run status for the console: states the change guard held back, and the spot check's found-rate

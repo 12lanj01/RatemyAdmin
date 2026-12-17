@@ -2,9 +2,12 @@ name: spotcheck
 # Weekly: picks about 200 random people from the published list and looks for each name on their school's or
 # district's own website. Keeps a running found-rate per state and source in out/spotcheck.md; a state source
 # that falls well below the rest is going stale. A confirmed name also counts as a fresh check for that person.
+# Monthly (the 8th) it runs the accuracy audit instead: 400 people, equal thirds of superintendents, supervisors
+# and principals, in a real browser; results by role and source in out/accuracy_audit.csv and the run summary.
 on:
   schedule:
     - cron: "29 15 * * 1"   # Mondays
+    - cron: "13 16 8 * *"   # the 8th of each month: the 400-person accuracy audit (out/accuracy_audit.csv)
   workflow_dispatch:
     inputs:
       n: {description: "How many people to check", default: "200"}
@@ -21,10 +24,10 @@ jobs:
       - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt zipcodes
-      - if: ${{ inputs.audit }}
+      - if: ${{ inputs.audit || github.event.schedule == '13 16 8 * *' }}
         # the runner's Microsoft package list can fail to load and break apt: drop it, and fall back to the browser alone
         run: sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list; python -m playwright install --with-deps chromium || python -m playwright install chromium
-      - run: python spotcheck.py --n "${{ inputs.n || 200 }}" ${{ inputs.audit && '--audit --browser' || '' }} && cat out/spotcheck.md >> "$GITHUB_STEP_SUMMARY"
+      - run: python spotcheck.py --n "${{ inputs.n || (github.event.schedule == '13 16 8 * *' && '400') || '200' }}" ${{ (inputs.audit || github.event.schedule == '13 16 8 * *') && '--audit --browser' || '' }} && cat out/spotcheck.md >> "$GITHUB_STEP_SUMMARY"
       - run: python rma.py export --out out && python build_site_data.py out/admins.json site/data && python build_search.py
       - name: save results
         run: |
