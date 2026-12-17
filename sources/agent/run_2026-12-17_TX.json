@@ -2675,6 +2675,442 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4801431",
+   "name": "AUSTIN ACHIEVE PUBLIC SCHOOLS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.austinachieve.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.austinachieve.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "4801432",
+   "name": "LONE STAR SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://www.tjjd.texas.gov/state-programs/education-services/\nCall log:\nnavigat"
+  },
+  {
+   "id": "4801461",
+   "name": "VALOR EDUCATION",
+   "status": "found",
+   "pages": [
+    "https://www.valoreducation.org/",
+    "https://www.valoreducation.org/classical-curriculum",
+    "https://www.valoreducation.org/leadership",
+    "https://www.valoreducation.org/special-programs",
+    "https://www.valoreducation.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "John Kersting",
+     "title": "NETWORK ATHLETIC DIRECTOR",
+     "where": "district",
+     "source": "https://www.valoreducation.org/leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4808430",
+   "name": "ANTHONY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.anthonyisd.net/",
+    "https://www.anthonyisd.net/departments1d1b1d59",
+    "https://www.anthonyisd.net/special-education",
+    "https://www.anthonyisd.net/directory",
+    "https://www.anthonyisd.net/public-staff-directory"
+   ],
+   "people": [
+    {
+     "name": "SANDY HONTS",
+     "title": "Executive Director of State and Federal Programs",
+     "where": "district",
+     "source": "https://www.anthonyisd.net/special-education",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4808870",
+   "name": "ATHENS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.athensisd.net/",
+    "https://www.athensisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4809150",
+   "name": "AXTELL ISD",
+   "status": "found",
+   "pages": [
+    "https://www.axtellisd.net/en-US",
+    "https://www.axtellisd.net/en-US/pages/c4885ace-0aee-4924-99f5-9423025792af"
+   ],
+   "people": [
+    {
+     "name": "DeAnn Camire",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.axtellisd.net/en-US/pages/c4885ace-0aee-4924-99f5-9423025792af",
+     "confidence": "high"
+    },
+    {
+     "name": "Lacy Hollingsworth",
+     "title": "Director of Public Communications & Special Programs Operations",
+     "where": "district",
+     "source": "https://www.axtellisd.net/en-US/pages/c4885ace-0aee-4924-99f5-9423025792af",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4809630",
+   "name": "BAY CITY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.bcblackcats.net/",
+    "https://www.bcblackcats.net/apps/pages/index.jsp?uREC_ID=4373445&type=d",
+    "https://www.bcblackcats.net/apps/pages/index.jsp?uREC_ID=4373688&type=d",
+    "https://www.bcblackcats.net/apps/pages/index.jsp?uREC_ID=4467767&type=d",
+    "https://www.bcblackcats.net/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Cheryl Roberts",
+     "title": "Director of Curriculum, Instruction, & Accountability",
+     "where": "district",
+     "source": "https://www.bcblackcats.net/apps/pages/index.jsp?uREC_ID=4373445&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacie Boudrie",
+     "title": "Technology Manager/Instructional Technology Facilitator & District Testing Coordinator",
+     "where": "district",
+     "source": "https://www.bcblackcats.net/apps/pages/index.jsp?uREC_ID=4373445&type=d",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4810800",
+   "name": "BONHAM ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bonhamisd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bonhamisd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "4811010",
+   "name": "BOYD ISD",
+   "status": "found",
+   "pages": [
+    "https://www.boydisd.net/",
+    "https://www.boydisd.net/departments",
+    "https://www.boydisd.net/districtleadershipteam",
+    "https://www.boydisd.net/studentservices",
+    "http://boydisd.net/13745_1"
+   ],
+   "people": [
+    {
+     "name": "Alisen Adcock",
+     "title": "District 504 Coordinator",
+     "where": "district",
+     "source": "https://www.boydisd.net/studentservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Jody Flowers",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.boydisd.net/studentservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Aaron Heil",
+     "title": "Director Of Special Education",
+     "where": "district",
+     "source": "https://www.boydisd.net/studentservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiffany Edwards",
+     "title": "Special Education Coordinator of Assessment and Compliance",
+     "where": "district",
+     "source": "https://www.boydisd.net/studentservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Shawn Sparks",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.boydisd.net/districtleadershipteam",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4811310",
+   "name": "BRIDGE CITY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.bridgecityisd.net/",
+    "https://www.bridgecityisd.net/26567_1",
+    "https://www.bridgecityisd.net/curriculum",
+    "https://www.bridgecityisd.net/police",
+    "https://www.bridgecityisd.net/specialeducation"
+   ],
+   "people": [
+    {
+     "name": "Shally Watts",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.bridgecityisd.net/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4811460",
+   "name": "BROCK ISD",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4811580",
+   "name": "BROOKS COUNTY ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bcisd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bcisd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4811610",
+   "name": "BROWNFIELD ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brownfieldisd.net/",
+    "https://www.brownfieldisd.net/administrator-directory",
+    "https://www.brownfieldisd.net/administrator-pages",
+    "https://www.brownfieldisd.net/athletics-department",
+    "https://www.brownfieldisd.net/bec-aep-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4812460",
+   "name": "CALDWELL ISD",
+   "status": "found",
+   "pages": [
+    "https://www.caldwellisd.net/",
+    "https://www.caldwellisd.net/article/3252439"
+   ],
+   "people": [
+    {
+     "name": "Patricia Brown",
+     "title": "CTE Director",
+     "where": "district",
+     "source": "https://www.caldwellisd.net/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lance Gamble",
+     "title": "Interim Athletic Director",
+     "where": "district",
+     "source": "https://www.caldwellisd.net/article/3252439",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4813110",
+   "name": "CARTHAGE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.carthageisd.org/",
+    "https://www.carthageisd.org/o/cisd/staff?filter=89643",
+    "https://www.carthageisd.org/page/curriculum",
+    "https://www.carthageisd.org/page/special-education-panola-county-ssa"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4813320",
+   "name": "CENTER ISD",
+   "status": "found",
+   "pages": [
+    "https://www.centerisd.org/",
+    "https://www.centerisd.org/",
+    "https://www.centerisd.org/page/dis.specialservices2018",
+    "https://www.centerisd.org/page/dis.instruction",
+    "https://www.centerisd.org/page/dis.staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Amber Mathews",
+     "title": "Director of Curriculum, Instruction, Assessment and RTI",
+     "where": "district",
+     "source": "https://www.centerisd.org/page/dis.instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Carey Jordan",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.centerisd.org/page/dis.specialservices2018",
+     "confidence": "high"
+    },
+    {
+     "name": "Brett Wheeler",
+     "title": "504 Director",
+     "where": "district",
+     "source": "https://www.centerisd.org/page/dis.specialservices2018",
+     "confidence": "high"
+    },
+    {
+     "name": "Jack Alvarez",
+     "title": "Athletics' Director",
+     "where": "district",
+     "source": "https://www.centerisd.org/page/dis.staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Brianna Evans",
+     "title": "Digital Learning Coordinator",
+     "where": "district",
+     "source": "https://www.centerisd.org/page/dis.staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Thomas Swearengen",
+     "title": "Director of Rough-Rider Academy & AEP",
+     "where": "district",
+     "source": "https://www.centerisd.org/page/dis.staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Monica Caldas",
+     "title": "Director, Little Riders Academy",
+     "where": "district",
+     "source": "https://www.centerisd.org/page/dis.staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4813650",
+   "name": "CHAPEL HILL ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.chapelhillisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4813710",
+   "name": "CHARLOTTE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.charlotteisd.net/",
+    "https://www.charlotteisd.net/administration",
+    "https://www.charlotteisd.net/departments",
+    "https://www.charlotteisd.net/special-education-dyslexia"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4815930",
+   "name": "CRYSTAL CITY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.crystalcityisd.org/",
+    "https://www.crystalcityisd.org/apps/departments/index.jsp?show=TDE",
+    "https://www.crystalcityisd.org/apps/pages/index.jsp?uREC_ID=4400922&type=d",
+    "https://www.crystalcityisd.org/apps/pages/index.jsp?uREC_ID=4482756&type=d",
+    "https://www.crystalcityisd.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Larry Davis",
+     "title": "Executive Director of School Improvement and Leadership Development",
+     "where": "district",
+     "source": "https://www.crystalcityisd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Matthew Moreno",
+     "title": "Assessment & Accountability Coordinator",
+     "where": "district",
+     "source": "https://www.crystalcityisd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Noralyssia Mendoza",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.crystalcityisd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Garcia",
+     "title": "Director of Curriculum and Special Programs",
+     "where": "district",
+     "source": "https://www.crystalcityisd.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4817040",
+   "name": "DIBOLL ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dibollisd.com/",
+    "https://www.dibollisd.com/18335_4",
+    "https://www.dibollisd.com/18353_4",
+    "https://www.dibollisd.com/23388_1",
+    "https://www.dibollisd.com/54193_3"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

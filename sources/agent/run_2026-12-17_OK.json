@@ -1897,6 +1897,326 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4033360",
+   "name": "YALE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.yale.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000013",
+   "name": "TIMBERLAKE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tlake.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000014",
+   "name": "BURNS FLAT-DILL CITY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bfdc.school/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000020",
+   "name": "FRONTIER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.frontierok.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000033",
+   "name": "KEYS",
+   "status": "found",
+   "pages": [
+    "https://www.keyscougars.org/",
+    "https://www.keyscougars.org/staff"
+   ],
+   "people": [
+    {
+     "name": "JUSTIN BROWN",
+     "title": "District Athletic Director / Head Football Coach / Social Studies",
+     "where": "district",
+     "source": "https://www.keyscougars.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4000075",
+   "name": "OKLAHOMA SCHOOL FOR THE DEAF",
+   "status": "found",
+   "pages": [
+    "https://www.osd.k12.ok.us/",
+    "https://www.osd.k12.ok.us/student-support-services",
+    "https://www.osd.k12.ok.us/youth-leadership-murray-county",
+    "https://www.osd.k12.ok.us/162026_2",
+    "https://www.osd.k12.ok.us/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Stacy Edgar",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.osd.k12.ok.us/162026_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Kimberly Goeders",
+     "title": "Student Life Supervisor",
+     "where": "district",
+     "source": "https://www.osd.k12.ok.us/162026_2",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4000755",
+   "name": "CHEROKEE IMMERSION CHARTER ES",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cherokee.gov/all-services/education-services/sequoyah-schools",
+    "https://www.cherokee.gov/departments/",
+    "https://www.cherokee.gov/departments/career-services/",
+    "https://www.cherokee.gov/departments/commerce-services/",
+    "https://www.cherokee.gov/departments/communications/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000773",
+   "name": "HARDING FINE ARTS CHARTER ACADEMY",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://hardingfinearts.org/\", waiting until \"domcontentloa"
+  },
+  {
+   "id": "4000774",
+   "name": "TULSA SCHOOL OF ARTS AND SCIENCES CHARTER",
+   "status": "thin_page",
+   "pages": [
+    "https://tsas.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'tsas.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verif'"
+  },
+  {
+   "id": "4000777",
+   "name": "EPIC CHARTER VIRTUAL SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.epiccharterschools.org/",
+    "https://www.epiccharterschools.org/academics",
+    "https://www.epiccharterschools.org/student-wellness-support",
+    "https://www.epiccharterschools.org/2026-2027-vendor-directory",
+    "https://www.epiccharterschools.org/vendor"
+   ],
+   "people": [
+    {
+     "name": "Marti Duggan",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.epiccharterschools.org/student-wellness-support",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4000780",
+   "name": "KIPP TULSA ACADEMY CHARTER",
+   "status": "none_listed",
+   "pages": [
+    "https://kipptulsa.org/",
+    "https://kipptulsa.org/about-us/leadership/",
+    "https://kipptulsa.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000782",
+   "name": "GRAHAM-DUSTIN",
+   "status": "none_listed",
+   "pages": [
+    "https://www.graham-dustin.k12.ok.us/",
+    "https://www.graham-dustin.k12.ok.us/administration",
+    "https://www.graham-dustin.k12.ok.us/administrator-directory",
+    "https://www.graham-dustin.k12.ok.us/administrator-pages",
+    "https://www.graham-dustin.k12.ok.us/district-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000785",
+   "name": "INSIGHT SCHOOL OF OKLAHOMA (CHARTER)",
+   "status": "found",
+   "pages": [
+    "https://insightok.k12.com/",
+    "https://insightok.k12.com/academics/special-services/",
+    "https://insightok.k12.com/about-our-school/staff-directory/",
+    "https://insightok.k12.com/academics/course-and-instruction-faqs/",
+    "https://insightok.k12.com/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Sheila Butler",
+     "title": "Identification of English Language Learners (ELL) Coordinator",
+     "where": "district",
+     "source": "https://insightok.k12.com/academics/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lori North",
+     "title": "Identification of Section 504 Coordinator",
+     "where": "district",
+     "source": "https://insightok.k12.com/academics/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Krystle James",
+     "title": "Identification of Homeless Coordinator",
+     "where": "district",
+     "source": "https://insightok.k12.com/academics/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Krystle James",
+     "title": "Identification of Foster Care Coordinator",
+     "where": "district",
+     "source": "https://insightok.k12.com/academics/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sheila Butler",
+     "title": "Identification of American with Disabilities (ADA) Compliance Act Coordinator/Special Programs Manager",
+     "where": "district",
+     "source": "https://insightok.k12.com/academics/special-services/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Amy Wingard",
+     "title": "English Teacher and Gifted and Talented Coordinator",
+     "where": "district",
+     "source": "https://insightok.k12.com/about-our-school/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sheila Butler",
+     "title": "Senior Special Programs Manager and Special Education Manager",
+     "where": "district",
+     "source": "https://insightok.k12.com/about-our-school/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4000789",
+   "name": "OKLAHOMA YOUTH ACADEMY (CHARTER)",
+   "status": "none_listed",
+   "pages": [
+    "https://oklahoma.gov/oja.html",
+    "https://oklahoma.gov/oja/about/staff-directory.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000791",
+   "name": "COLLEGE BOUND ACADEMY of TULSA",
+   "status": "thin_page",
+   "pages": [
+    "https://www.collegeboundschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.collegeboundschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "4000797",
+   "name": "OLUSTEE-ELDORADO",
+   "status": "found",
+   "pages": [
+    "https://www.olustee.k12.ok.us/",
+    "https://www.olustee.k12.ok.us/administration",
+    "https://www.olustee.k12.ok.us/administration/school_board",
+    "https://www.olustee.k12.ok.us/administration/school_board/meeting_dates",
+    "https://www.olustee.k12.ok.us/staff_directory"
+   ],
+   "people": [
+    {
+     "name": "Chasdity Tartsah",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.olustee.k12.ok.us/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4000804",
+   "name": "E-SCHOOL VIRTUAL ACADEMY (CHARTER)",
+   "status": "thin_page",
+   "pages": [
+    "http://www.eschoolacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "4000806",
+   "name": "Dove Virtual Academy (CHARTER)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dovevirtual.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.dovevirtual.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "4002370",
+   "name": "ACHILLE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.achilleisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4002520",
+   "name": "AFTON",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aftonschools.net/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

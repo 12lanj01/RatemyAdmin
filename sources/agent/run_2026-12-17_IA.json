@@ -2151,6 +2151,345 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1913380",
+   "name": "H-L-V Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.hlv.k12.ia.us/",
+    "https://www.hlv.k12.ia.us/administration"
+   ],
+   "people": [
+    {
+     "name": "Beau Jack",
+     "title": "Activity Director",
+     "where": "district",
+     "source": "https://www.hlv.k12.ia.us/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1914310",
+   "name": "Hubbard-Radcliffe Comm School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.southhardin.k12.ia.us/\nCall log:\nnavigating to \"http://www.so"
+  },
+  {
+   "id": "1914670",
+   "name": "Interstate 35 Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roadrunnerpride.org/",
+    "https://www.roadrunnerpride.org/",
+    "https://www.roadrunnerpride.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1914850",
+   "name": "Iowa Valley Comm School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.iowa-valley.k12.ia.us/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "1915180",
+   "name": "Janesville Consolidated School District",
+   "status": "found",
+   "pages": [
+    "http://www.janesville.k12.ia.us/",
+    "http://www.janesville.k12.ia.us/55861ee3e4b0617eda5a8f5e",
+    "http://www.janesville.k12.ia.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Krista Pugh",
+     "title": "PK-8 Principal/ Curriculum Coordinator",
+     "where": "district",
+     "source": "http://www.janesville.k12.ia.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brett Robbins",
+     "title": "Activities Director - Physical Education/Wrestling",
+     "where": "district",
+     "source": "http://www.janesville.k12.ia.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1915660",
+   "name": "Keota Comm School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.keota.k12.ia.us/\nCall log:\nnavigating to \"http://www.keota.k1"
+  },
+  {
+   "id": "1916140",
+   "name": "Harris-Lake Park Comm School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.harris-lp.k12.ia.us/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "1916440",
+   "name": "Lawton-Bronson Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lb-eagles.org/",
+    "https://www.lb-eagles.org/schools/elementary-school/elementary-teachers/special-education",
+    "https://www.lb-eagles.org/parents/high-quality-instructional-materials"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1916620",
+   "name": "Lenox Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lenoxschools.org/",
+    "https://www.lenoxschools.org/page/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1917250",
+   "name": "Lisbon Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.lisbon.k12.ia.us/",
+    "https://www.lisbon.k12.ia.us/contact/",
+    "https://www.lisbon.k12.ia.us/directory/"
+   ],
+   "people": [
+    {
+     "name": "Jack Leighty",
+     "title": "Secondary Principal Special Education Director - Title IX",
+     "where": "district",
+     "source": "https://www.lisbon.k12.ia.us/contact/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Justin Brown",
+     "title": "Elementary Principal Homeless Liaison - 504 Coordinator",
+     "where": "district",
+     "source": "https://www.lisbon.k12.ia.us/contact/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nick Brown",
+     "title": "Elementary Counselor Student Success Coordinator",
+     "where": "district",
+     "source": "https://www.lisbon.k12.ia.us/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Schlabaugh",
+     "title": "7-12 Activites Director",
+     "where": "district",
+     "source": "https://www.lisbon.k12.ia.us/directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1917460",
+   "name": "Logan-Magnolia Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lomaschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1917550",
+   "name": "Lone Tree Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lone-tree.k12.ia.us/",
+    "https://www.lone-tree.k12.ia.us/contact/staff_directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1917820",
+   "name": "Louisa-Muscatine Comm School District",
+   "status": "found",
+   "pages": [
+    "https://louisa-muscatine.k12.ia.us/live/",
+    "https://louisa-muscatine.k12.ia.us/live/index.php/curriculum-websites",
+    "https://louisa-muscatine.k12.ia.us/live/index.php/lm-special-education-service-delivery-plan-2025-2030",
+    "https://louisa-muscatine.k12.ia.us/live/index.php/meet-staff-pt/administration-staff",
+    "https://louisa-muscatine.k12.ia.us/live/index.php/school-board-pt/administrative-guidance-pt"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Anderson",
+     "title": "Work-Based Learning Coordinator",
+     "where": "district",
+     "source": "https://louisa-muscatine.k12.ia.us/live/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Lantigua",
+     "title": "Director Of Student Success & Curriculum",
+     "where": "district",
+     "source": "https://louisa-muscatine.k12.ia.us/live/index.php/meet-staff-pt/administration-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1918240",
+   "name": "East Mills Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.emschools.org/",
+    "https://www.emschools.org/o/emcsd/page/contact-us",
+    "https://www.emschools.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1918330",
+   "name": "Manson Northwest Webster Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.manson-nw.k12.ia.us/",
+    "https://www.manson-nw.k12.ia.us/our-schools/elementary/academics/special-education",
+    "https://www.manson-nw.k12.ia.us/district/contact-us",
+    "https://www.manson-nw.k12.ia.us/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1918630",
+   "name": "Marcus-Meriden-Cleghorn Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mmcruroyals.org/",
+    "https://www.mmcruroyals.org/article/1642922",
+    "https://www.mmcruroyals.org/page/curriculum",
+    "https://www.mmcruroyals.org/page/teacher-leadership",
+    "https://www.mmcruroyals.org/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1918750",
+   "name": "Martensdale-St Marys Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.mstm.us/en-US",
+    "https://www.mstm.us/en-US/pages/629f1119-ddb5-4a6d-b268-feb8985488bb",
+    "https://www.mstm.us/en-US/pages/74cdf6c1-2f7f-402b-b550-193d52904195"
+   ],
+   "people": [
+    {
+     "name": "Erin Furbee",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.mstm.us/en-US/pages/629f1119-ddb5-4a6d-b268-feb8985488bb",
+     "confidence": "high"
+    },
+    {
+     "name": "Jodi Noga",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.mstm.us/en-US/pages/629f1119-ddb5-4a6d-b268-feb8985488bb",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Nichols",
+     "title": "K-12 Student Success Coordinator",
+     "where": "district",
+     "source": "https://www.mstm.us/en-US/pages/629f1119-ddb5-4a6d-b268-feb8985488bb",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Norris",
+     "title": "Preschool Director",
+     "where": "district",
+     "source": "https://www.mstm.us/en-US/pages/629f1119-ddb5-4a6d-b268-feb8985488bb",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1918960",
+   "name": "Melcher-Dallas Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.melcher-dallascsd.org/",
+    "https://www.melcher-dallascsd.org/page/curriculum",
+    "https://www.melcher-dallascsd.org/page/jhhscurriculum",
+    "https://www.melcher-dallascsd.org/page/objection-to-instructional-materials",
+    "https://www.melcher-dallascsd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Dr. Kingrey",
+     "title": "M-D Athletic Director",
+     "where": "district",
+     "source": "https://www.melcher-dallascsd.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1919200",
+   "name": "Midland Comm School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.midland.k12.ia.us/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "1919710",
+   "name": "Moravia Comm School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.moravia.k12.ia.us/"
+   ],
+   "people": [],
+   "note": "title: 'Reconnect Your Domain | Wix.com'; text: \"Create a Website This domain isn't connected to a site If this domain is yours, head to the Domains page in your Wix dashboard. Dreaming of your own domain? Cla\""
   }
  ]
 }

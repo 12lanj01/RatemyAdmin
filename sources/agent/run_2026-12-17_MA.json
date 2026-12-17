@@ -2444,6 +2444,402 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2507590",
+   "name": "Medway",
+   "status": "none_listed",
+   "pages": [
+    "https://www.medwayschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2507680",
+   "name": "Mendon-Upton",
+   "status": "found",
+   "pages": [
+    "https://www.mursd.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [
+    {
+     "name": "Ryan Robidoux",
+     "title": "Director of Learning and Innovation",
+     "where": "district",
+     "source": "https://www.mursd.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2507920",
+   "name": "Millis",
+   "status": "none_listed",
+   "pages": [
+    "https://www.millisps.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2507990",
+   "name": "Mohawk Trail",
+   "status": "found",
+   "pages": [
+    "https://www.mtrsd.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.mtrsd.org/central-office-administration-and-staff",
+    "https://www.mtrsd.org/departments",
+    "https://www.mtrsd.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Sarah Jetzon",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.mtrsd.org/central-office-administration-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Julia Lignori",
+     "title": "Director of Pupil Personnel Services Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.mtrsd.org/central-office-administration-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Greg Lilly",
+     "title": "District Athletic Director",
+     "where": "district",
+     "source": "https://www.mtrsd.org/central-office-administration-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Socquet",
+     "title": "Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.mtrsd.org/central-office-administration-and-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2509270",
+   "name": "Oxford",
+   "status": "found",
+   "pages": [
+    "https://www.oxps.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.oxps.org/administration",
+    "https://www.oxps.org/administrator-forms",
+    "https://www.oxps.org/centraloffice-directory"
+   ],
+   "people": [
+    {
+     "name": "Kate Vokes",
+     "title": "Director of Student Services and Sp Ed",
+     "where": "district",
+     "source": "https://www.oxps.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kevin May",
+     "title": "Teacher - Science; Athletic Director, Science Teac ...",
+     "where": "district",
+     "source": "https://www.oxps.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "September Forbes",
+     "title": "Educare Director",
+     "where": "district",
+     "source": "https://www.oxps.org/centraloffice-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2510500",
+   "name": "Saugus",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2510860",
+   "name": "Somerset",
+   "status": "none_listed",
+   "pages": [
+    "https://www.somersetschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.somersetschools.org/Departments/Business-and-Finance/index.html",
+    "https://www.somersetschools.org/Departments/Facilities/",
+    "https://www.somersetschools.org/Departments/Health-Services/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2510920",
+   "name": "South Hadley",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southhadleyschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2512060",
+   "name": "Wareham",
+   "status": "none_listed",
+   "pages": [
+    "https://warehamps.schoolblocks.com/en-US",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://warehamps.schoolblocks.com/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500013",
+   "name": "Southwick-Tolland-Granville Regional School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stgrsd.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.stgrsd.org/about_s_t_g_r_s_d/news/archived_news/tiered_focused_monitoring_-_special_education",
+    "https://www.stgrsd.org/departments",
+    "https://www.stgrsd.org/departments/buildings___grounds"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2501890",
+   "name": "Amherst",
+   "status": "none_listed",
+   "pages": [
+    "https://arps.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2503750",
+   "name": "Clinton",
+   "status": "none_listed",
+   "pages": [
+    "https://www.clinton.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.clinton.k12.ma.us/deparment-of-elementary-and-seconda",
+    "https://www.clinton.k12.ma.us/district-departments",
+    "https://www.clinton.k12.ma.us/english-language-learner"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2506300",
+   "name": "Hopedale",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hopedaleschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2508040",
+   "name": "Monson",
+   "status": "found",
+   "pages": [
+    "https://www.monsonschools.com/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.monsonschools.com/curriculum",
+    "https://www.monsonschools.com/departments",
+    "https://www.monsonschools.com/leadership"
+   ],
+   "people": [
+    {
+     "name": "Colette Bidus",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.monsonschools.com/leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2508160",
+   "name": "Mount Greylock",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mgrsd.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2508940",
+   "name": "Northbridge",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nps.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.nps.org/o/nps/page/budget-information",
+    "https://www.nps.org/page/budget-information",
+    "https://www.nps.org/page/curriculum-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2509600",
+   "name": "Pioneer Valley",
+   "status": "found",
+   "pages": [
+    "https://www.pvrsdk12.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.pvrsdk12.org/administration",
+    "https://www.pvrsdk12.org/administration/early-education",
+    "https://www.pvrsdk12.org/administration/early-education/coordinated-family-community-engagement-programs"
+   ],
+   "people": [
+    {
+     "name": "Sarah Crawford",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.pvrsdk12.org/administration/early-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Ruby Henry",
+     "title": "Coordinated Family & Community Engagement (CFCE) Coordinator",
+     "where": "district",
+     "source": "https://www.pvrsdk12.org/administration/early-education",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2510470",
+   "name": "Sandwich",
+   "status": "found",
+   "pages": [
+    "https://www.sandwichk12.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.sandwichk12.org/327181_2",
+    "https://www.sandwichk12.org/pupil-services",
+    "https://www.sandwichk12.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Camila Prado de Oliveira",
+     "title": "ELE Program Director",
+     "where": "district",
+     "source": "https://www.sandwichk12.org/327181_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Healy",
+     "title": "Director of Pupil Services, Homeless Education Liaison, Foster Care Point of Contact",
+     "where": "district",
+     "source": "https://www.sandwichk12.org/pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Jen Munk",
+     "title": "Special Education Department Head",
+     "where": "Forestdale School",
+     "source": "https://www.sandwichk12.org/pupil-services",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Robert Moore",
+     "title": "Special Education Department Head",
+     "where": "Oak Ridge School",
+     "source": "https://www.sandwichk12.org/pupil-services",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Michele Dunham",
+     "title": "Special Education Department Head",
+     "where": "Sandwich Middle High School",
+     "source": "https://www.sandwichk12.org/pupil-services",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Jamie Gasparre",
+     "title": "Special Education Department Head",
+     "where": "Sandwich Middle High School",
+     "source": "https://www.sandwichk12.org/pupil-services",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Stephanie Drummond",
+     "title": "Special Education Department Head",
+     "where": "Sandwich Middle High School",
+     "source": "https://www.sandwichk12.org/pupil-services",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Christine Brown",
+     "title": "Special Education Department Head",
+     "where": "district",
+     "source": "https://www.sandwichk12.org/pupil-services",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2512780",
+   "name": "Westport",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westportschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2501920",
+   "name": "Amherst-Pelham",
+   "status": "none_listed",
+   "pages": [
+    "https://arps.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

@@ -1813,6 +1813,321 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2703570",
+   "name": "BAGLEY PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bagley.k12.mn.us/",
+    "https://www.bagley.k12.mn.us/administration-300",
+    "https://www.bagley.k12.mn.us/departments",
+    "https://www.bagley.k12.mn.us/district-office",
+    "https://www.bagley.k12.mn.us/non-instructional-operations-700"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2703660",
+   "name": "BARNESVILLE PUBLIC SCHOOL DIST.",
+   "status": "thin_page",
+   "pages": [
+    "https://www.barnesville.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.barnesville.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "2705660",
+   "name": "BIRD ISLAND-OLIVIA-LAKE LILLIAN",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bold.k12.mn.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2705760",
+   "name": "Blooming Prairie Public Schools",
+   "status": "found",
+   "pages": [
+    "https://blossoms.k12.mn.us/",
+    "https://blossoms.k12.mn.us/district/special-education-stacy-magnus/",
+    "https://blossoms.k12.mn.us/district/special-education/",
+    "https://blossoms.k12.mn.us/technology/technology-department/",
+    "https://blossoms.k12.mn.us/district/district-office/"
+   ],
+   "people": [
+    {
+     "name": "Stacy Magnus",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://blossoms.k12.mn.us/district/special-education-stacy-magnus/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2706150",
+   "name": "BRECKENRIDGE PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://isd846.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2708220",
+   "name": "CHATFIELD PUBLIC SCHOOLS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.chatfieldschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.chatfieldschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2710170",
+   "name": "DELANO PUBLIC SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.delano.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.delano.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2711520",
+   "name": "ELY PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.ely.k12.mn.us/",
+    "https://www.ely.k12.mn.us/district/administration-staff",
+    "https://www.ely.k12.mn.us/district/student-support-services"
+   ],
+   "people": [
+    {
+     "name": "Mary Mattson",
+     "title": "ECFE Coordinator/Teacher",
+     "where": "district",
+     "source": "https://www.ely.k12.mn.us/district/administration-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Tom Coombe",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.ely.k12.mn.us/district/administration-staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2712240",
+   "name": "FOLEY PUBLIC SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.foley.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.foley.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "2713040",
+   "name": "Granada Huntley East Chain",
+   "status": "found",
+   "pages": [
+    "https://www.ghecschools.org/",
+    "https://www.ghecschools.org/page/director-of-curriculum-and-instruction",
+    "https://www.ghecschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Bethany Maday",
+     "title": "Director of Curriculum, Instruction & Technology",
+     "where": "district",
+     "source": "https://www.ghecschools.org/page/director-of-curriculum-and-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2713140",
+   "name": "GRAND MEADOW PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.gm.k12.mn.us/",
+    "https://www.gm.k12.mn.us/page/members"
+   ],
+   "people": [
+    {
+     "name": "Armagost, Dan",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.gm.k12.mn.us/page/members",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2713680",
+   "name": "HENDRICKS PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.hendrickspublicschools.org/",
+    "https://www.hendrickspublicschools.org/administration"
+   ],
+   "people": [
+    {
+     "name": "Jennie Patrick",
+     "title": "MNVSS Coordinator & District Marketing Director",
+     "where": "district",
+     "source": "https://www.hendrickspublicschools.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2714010",
+   "name": "Hill City Public School District",
+   "status": "found",
+   "pages": [
+    "https://isd002.org/en-US",
+    "https://isd002.org/en-US/pages/35947cb4-6689-4438-910d-04bbf313aa44"
+   ],
+   "people": [
+    {
+     "name": "Zachary Erickson",
+     "title": "EC-8 Principal/MTSS Coordinator",
+     "where": "district",
+     "source": "https://isd002.org/en-US/pages/35947cb4-6689-4438-910d-04bbf313aa44",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2714040",
+   "name": "HILLS-BEAVER CREEK SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.hbcpatriots.com/"
+   ],
+   "people": [
+    {
+     "name": "Tyson Metzger",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.hbcpatriots.com/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2715510",
+   "name": "ISLE PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.isle.k12.mn.us/",
+    "https://www.isle.k12.mn.us/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Tyler Soderstrom",
+     "title": "Business Teacher & Athletic Director",
+     "where": "district",
+     "source": "https://www.isle.k12.mn.us/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Schutte",
+     "title": "STP Coordinator",
+     "where": "district",
+     "source": "https://www.isle.k12.mn.us/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2716980",
+   "name": "Kasson-Mantorville School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.komets.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.komets.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2717100",
+   "name": "Kenyon-Wanamingo School District",
+   "status": "found",
+   "pages": [
+    "https://www.kw.k12.mn.us/",
+    "https://www.kw.k12.mn.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Amy Buchal",
+     "title": "Assistant Special Ed Director",
+     "where": "district",
+     "source": "https://www.kw.k12.mn.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2717120",
+   "name": "KERKHOVEN-MURDOCK-SUNBURG",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kms.k12.mn.us/",
+    "https://www.kms.k12.mn.us/district/it-department/",
+    "https://www.kms.k12.mn.us/district/it-department/technology-coordinator/",
+    "https://www.kms.k12.mn.us/district/contact-us/",
+    "https://www.kms.k12.mn.us/member-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2717940",
+   "name": "Laporte Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.laporte.k12.mn.us/",
+    "https://www.laporte.k12.mn.us/directory/brett-trapier/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2718360",
+   "name": "Lyle Public School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.lyle.k12.mn.us/\", waiting until \"domcontentload"
   }
  ]
 }

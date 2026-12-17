@@ -2059,6 +2059,300 @@
    "pages": [],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3700403",
+   "name": "Union Day School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.uniondayschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700404",
+   "name": "FernLeaf Community Charter School",
+   "status": "found",
+   "pages": [
+    "https://www.fernleafccs.org/",
+    "https://www.fernleafccs.org/contact-us",
+    "https://www.fernleafccs.org/team"
+   ],
+   "people": [
+    {
+     "name": "David Hoover",
+     "title": "EC Director",
+     "where": "district",
+     "source": "https://www.fernleafccs.org/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Coffey",
+     "title": "Instructional Facilitator & MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.fernleafccs.org/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Alana Anderson",
+     "title": "ESL & EL Coordinator",
+     "where": "district",
+     "source": "https://www.fernleafccs.org/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Aaron Westhusing",
+     "title": "High School Math & PE Teacher and Athletic Coordinator",
+     "where": "district",
+     "source": "https://www.fernleafccs.org/team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Eric Scheider",
+     "title": "Upper School Orchestra Director & Mindfulness Coordinator",
+     "where": "district",
+     "source": "https://www.fernleafccs.org/team",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700406",
+   "name": "Central Wake Charter High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.centralwakehs.com/",
+    "https://www.centralwakehs.com/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700407",
+   "name": "Girls Leadership Academy of Wilmington",
+   "status": "found",
+   "pages": [
+    "https://glowacademy.net/",
+    "https://glowacademy.net/academics/",
+    "https://glowacademy.net/event/summer-leadership-camp/"
+   ],
+   "people": [
+    {
+     "name": "Dale Miller",
+     "title": "EC Program Coordinator",
+     "where": "district",
+     "source": "https://glowacademy.net/academics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700409",
+   "name": "Unity Classical Charter School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://613 Steele Creek Rd.\nCall log:\nnavigating to \"http://613 Steele Creek Rd"
+  },
+  {
+   "id": "3700410",
+   "name": "Mallard Creek STEM Academy",
+   "status": "found",
+   "pages": [
+    "https://www.mcstemacademy.org/",
+    "https://www.mcstemacademy.org/",
+    "https://www.mcstemacademy.org/athletic-department/",
+    "https://www.mcstemacademy.org/exceptional-children-program/",
+    "https://www.mcstemacademy.org/school-administration-team/"
+   ],
+   "people": [
+    {
+     "name": "Clay Sanders",
+     "title": "ATHLETIC DIRECTOR",
+     "where": "district",
+     "source": "https://www.mcstemacademy.org/athletic-department/",
+     "confidence": "high"
+    },
+    {
+     "name": "Carla Forbes",
+     "title": "EC DIRECTOR",
+     "where": "district",
+     "source": "https://www.mcstemacademy.org/exceptional-children-program/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700411",
+   "name": "Movement Freedom",
+   "status": "none_listed",
+   "pages": [
+    "https://www.movementschools.org/",
+    "https://www.movementschools.org/leadership/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700412",
+   "name": "American Leadership Academy-Coastal",
+   "status": "thin_page",
+   "pages": [
+    "https://www.alaschools.org/nc/coastal"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.alaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3700418",
+   "name": "Discovery Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.discoverycharterdurham.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700419",
+   "name": "East Carolina Community School",
+   "status": "none_listed",
+   "pages": [
+    "https://education.ecu.edu/ecucs/",
+    "https://education.ecu.edu/ecucs/",
+    "https://education.ecu.edu/leadership-development-program/",
+    "https://education.ecu.edu/leadership-foundations/",
+    "https://education.ecu.edu/literacy-studies-special-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700422",
+   "name": "Davidson Charter Academy",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://0 Biesecker Rd\nCall log:\nnavigating to \"http://0 Biesecker Rd\", waiting "
+  },
+  {
+   "id": "3700424",
+   "name": "East Voyager Academy",
+   "status": "thin_page",
+   "pages": [
+    "http://www.eastvoyager.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.171:1797537890.870"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'eastvoyager.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable co'"
+  },
+  {
+   "id": "3700425",
+   "name": "The Experiential School of Greensboro",
+   "status": "thin_page",
+   "pages": [
+    "https://tesgk8.org/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human\""
+  },
+  {
+   "id": "3700426",
+   "name": "Monroe Charter Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://monroecharteracademy.org/",
+    "https://monroecharteracademy.org/95-2/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700428",
+   "name": "Raleigh Oak Charter School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.raleighoakcharter.org/\", waiting until \"domcont"
+  },
+  {
+   "id": "3700432",
+   "name": "Moore Montessori Community School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mooremontessori.org/",
+    "https://www.mooremontessori.org/our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700441",
+   "name": "Jackson Day School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jacksonday.org/",
+    "https://www.jacksonday.org/",
+    "https://www.jacksonday.org/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700445",
+   "name": "Hobgood Charter School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://1 S. Beech Street\nCall log:\nnavigating to \"http://1 S. Beech Street\", wa"
+  },
+  {
+   "id": "3700446",
+   "name": "Southwest Charlotte STEM Academy",
+   "status": "found",
+   "pages": [
+    "https://scstemacademy.org/",
+    "https://scstemacademy.org/",
+    "https://scstemacademy.org/administration-team/",
+    "https://scstemacademy.org/ec-department/",
+    "https://scstemacademy.org/student-support-crisis-resources/"
+   ],
+   "people": [
+    {
+     "name": "Carla Forbes",
+     "title": "EC Director",
+     "where": "Southwest Charlotte STEM Academy",
+     "source": "https://scstemacademy.org/ec-department/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700448",
+   "name": "Pocosin Innovative Charter",
+   "status": "found",
+   "pages": [
+    "https://www.pocosininnovativecharter.org/",
+    "https://www.pocosininnovativecharter.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Luke Laslovich",
+     "title": "Academic Director",
+     "where": "district",
+     "source": "https://www.pocosininnovativecharter.org/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

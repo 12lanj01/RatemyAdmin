@@ -2094,6 +2094,363 @@
    ],
    "people": [],
    "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0503770",
+   "name": "CADDO HILLS SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.caddohills.org/"
+   ],
+   "people": [
+    {
+     "name": "Kathy Baker",
+     "title": "Federal Programs / Special Education Director",
+     "where": "district",
+     "source": "https://www.caddohills.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0503840",
+   "name": "CALICO ROCK SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://pirates.k12.ar.us/\", waiting until \"domcontentloade"
+  },
+  {
+   "id": "0503960",
+   "name": "CARLISLE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.carlisle.k12.ar.us/",
+    "https://www.carlisle.k12.ar.us/district-centraloffice",
+    "https://www.carlisle.k12.ar.us/district-centraloffice-directory",
+    "https://www.carlisle.k12.ar.us/district-centraloffice-home"
+   ],
+   "people": [
+    {
+     "name": "Wes Rowland",
+     "title": "ALE director",
+     "where": "district",
+     "source": "https://www.carlisle.k12.ar.us/district-centraloffice-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0504170",
+   "name": "WHITE COUNTY CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wccbears.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: TimeoutError; "
+  },
+  {
+   "id": "0504200",
+   "name": "CHARLESTON SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tigers.wsc.k12.ar.us/",
+    "https://www.tigers.wsc.k12.ar.us/administration",
+    "https://www.tigers.wsc.k12.ar.us/administrator-and-teacher-salary-an",
+    "https://www.tigers.wsc.k12.ar.us/es-staff"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: TimeoutError; "
+  },
+  {
+   "id": "0504350",
+   "name": "CLARENDON SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.clarendonlions.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0504370",
+   "name": "RECTOR SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rector.k12.ar.us/",
+    "https://www.rector.k12.ar.us/administration",
+    "https://www.rector.k12.ar.us/contact-information",
+    "https://www.rector.k12.ar.us/elementary-faculty-directory"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0504560",
+   "name": "CONCORD SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.concordschools.org/",
+    "https://www.concordschools.org/page/curriculum-and-instruction",
+    "https://www.concordschools.org/staff?filter_ids=18938",
+    "https://www.concordschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "STEPHANIE LANGLEY",
+     "title": "Elementary Principal/Federal Programs Director",
+     "where": "district",
+     "source": "https://www.concordschools.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "SHERRY STRAIN",
+     "title": "SPED Dir/Due Process Clerk",
+     "where": "district",
+     "source": "https://www.concordschools.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "MICHELLE DORSEY",
+     "title": "ABC/Daycare Administrator",
+     "where": "district",
+     "source": "https://www.concordschools.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "STEVE RICHEY",
+     "title": "Head Boys Basketball Coach & Athletic Director",
+     "where": "High School",
+     "source": "https://www.concordschools.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "RAYGAN ADAMSON",
+     "title": "K-12 Music Director",
+     "where": "district",
+     "source": "https://www.concordschools.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0504680",
+   "name": "COTTER SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://cotterschools.net/",
+    "https://cotterschools.net/academics/page/282/arkansas-curriculum-standards",
+    "https://cotterschools.net/faculty-and-staff/administration/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0504740",
+   "name": "COUNTY LINE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://indians.wsc.k12.ar.us/",
+    "https://indians.wsc.k12.ar.us/144500_2",
+    "https://indians.wsc.k12.ar.us/32920_1",
+    "https://indians.wsc.k12.ar.us/74982_3"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0504860",
+   "name": "CUTTER MORNING STAR SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.eaglesnest.dsc.k12.ar.us/",
+    "https://www.eaglesnest.dsc.k12.ar.us/about-our-district/district-administration/",
+    "https://www.eaglesnest.dsc.k12.ar.us/academics/curriculum/",
+    "https://www.eaglesnest.dsc.k12.ar.us/academics/special-programs/"
+   ],
+   "people": [
+    {
+     "name": "Tony Harrison",
+     "title": "DIRECTOR OF SPECIAL SERVICES",
+     "where": "district",
+     "source": "https://www.eaglesnest.dsc.k12.ar.us/about-our-district/district-administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0505170",
+   "name": "DERMOTT SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.dermott.k12.ar.us/",
+    "https://www.dermott.k12.ar.us/browse/488364",
+    "https://dermott.k12.ar.us/browse/353610",
+    "https://www.dermott.k12.ar.us/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Arneice Gardner",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.dermott.k12.ar.us/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Cheryl Wade",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.dermott.k12.ar.us/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Brenda Hawkins",
+     "title": "ABC Director",
+     "where": "ABC Preschool",
+     "source": "https://www.dermott.k12.ar.us/page/contact-us",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0505190",
+   "name": "DES ARC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.desarcschools.org/",
+    "https://www.desarcschools.org/page/administration"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0505340",
+   "name": "DIERKS SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dierksschools.org/",
+    "https://www.dierksschools.org/page/administrator-quick-links",
+    "https://www.dierksschools.org/staff?filter_ids=85020",
+    "https://www.dierksschools.org/staff?filter_ids=85018"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0505550",
+   "name": "EARLE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.earle.crsc.k12.ar.us/",
+    "https://www.earle.crsc.k12.ar.us/documents/quick-links/district-leadership-team-(dlt)-meeting-notes/546629"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0505580",
+   "name": "EAST END SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastendpanthers.com/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0505850",
+   "name": "ENGLAND SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.englandlions.net/",
+    "https://www.englandlions.net/page/administration",
+    "https://www.englandlions.net/page/special-services",
+    "https://www.englandlions.net/staff"
+   ],
+   "people": [
+    {
+     "name": "Brandy Tallent",
+     "title": "LEA Supervisor/District 504 Coordinator",
+     "where": "district",
+     "source": "https://www.englandlions.net/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0506210",
+   "name": "FORDYCE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fordyceschools.org/",
+    "https://www.fordyceschools.org/staff"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0506240",
+   "name": "FOREMAN SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.foremanschools.org/",
+    "https://www.foremanschools.org/o/foreman-ps/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Stacey Southerland",
+     "title": "Federal Programs Coordinator/School Improvement Specialist",
+     "where": "district",
+     "source": "https://www.foremanschools.org/o/foreman-ps/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Evan Spears",
+     "title": "New Head Football Coach & AD",
+     "where": "district",
+     "source": "https://www.foremanschools.org/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0506630",
+   "name": "GLEN ROSE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.grbeavers.org/",
+    "https://grbeavers.org/56062_2",
+    "https://www.grbeavers.org/16874_1",
+    "https://www.grbeavers.org/39121_3"
+   ],
+   "people": [
+    {
+     "name": "Amber McCrackin",
+     "title": "special education supervisor",
+     "where": "district",
+     "source": "https://www.grbeavers.org/39121_3",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
   }
  ]
 }

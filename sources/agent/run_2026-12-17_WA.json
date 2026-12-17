@@ -2104,6 +2104,315 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "5303270",
+   "name": "Great Northern School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gnsd.k12.wa.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5303330",
+   "name": "Griffin School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.griffinschool.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5303600",
+   "name": "Hood Canal School District",
+   "status": "found",
+   "pages": [
+    "https://www.hoodcanal.wednet.edu/",
+    "https://www.hoodcanal.wednet.edu/page/special-education",
+    "https://www.hoodcanal.wednet.edu/page/bilingual-instruction",
+    "https://www.hoodcanal.wednet.edu/staff"
+   ],
+   "people": [
+    {
+     "name": "Brianne Barrett",
+     "title": "Special Education Senior Director, ESD113",
+     "where": "district",
+     "source": "https://www.hoodcanal.wednet.edu/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Nels Langbauer",
+     "title": "Special Education Director, ESD113",
+     "where": "district",
+     "source": "https://www.hoodcanal.wednet.edu/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Cora Valadez",
+     "title": "Special Education Director, ESD113",
+     "where": "district",
+     "source": "https://www.hoodcanal.wednet.edu/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5303720",
+   "name": "Index Elementary School District 63",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5303780",
+   "name": "Kahlotus School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kahlotussd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5304080",
+   "name": "Klickitat School District",
+   "status": "found",
+   "pages": [
+    "https://www.klickitat.wednet.edu/"
+   ],
+   "people": [
+    {
+     "name": "Carl Cooledge",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.klickitat.wednet.edu/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5304890",
+   "name": "McCleary School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.mccleary.wednet.edu/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.171:1797535507.434"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'mccleary.wednet.edu Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enabl'"
+  },
+  {
+   "id": "5305340",
+   "name": "Mount Pleasant School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mtpleasantschool.org/",
+    "https://www.mtpleasantschool.org/special-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5306270",
+   "name": "Onion Creek School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ocsd30.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5306360",
+   "name": "Orient School District",
+   "status": "thin_page",
+   "pages": [
+    "https://orientsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human\""
+  },
+  {
+   "id": "5306390",
+   "name": "Orondo School District",
+   "status": "found",
+   "pages": [
+    "https://www.orondoschool.org/",
+    "https://www.orondoschool.org/administration",
+    "https://www.orondoschool.org/curriculum-assessments",
+    "https://www.orondoschool.org/special-education",
+    "https://www.orondoschool.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Alicia Lopez",
+     "title": "Principal, Director of Student Support and Athletic Director",
+     "where": "district",
+     "source": "https://www.orondoschool.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jena Gooch",
+     "title": "21st Century Program Director",
+     "where": "district",
+     "source": "https://www.orondoschool.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Alyssa Konarek",
+     "title": "21st Century Program Coordinator",
+     "where": "district",
+     "source": "https://www.orondoschool.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Stephanie Andler",
+     "title": "Programs Director",
+     "where": "district",
+     "source": "https://www.orondoschool.org/special-education",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5308220",
+   "name": "Southside School District",
+   "status": "thin_page",
+   "pages": [
+    "https://southsideschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Home - Southside School District #42'; text: ''"
+  },
+  {
+   "id": "5308370",
+   "name": "Star School District No. 054",
+   "status": "none_listed",
+   "pages": [
+    "https://www.starsd.org/",
+    "https://www.starsd.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5308430",
+   "name": "Stehekin School District",
+   "status": "none_listed",
+   "pages": [
+    "https://stehekinschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5308580",
+   "name": "Summit Valley School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.svalley.k12.wa.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5309000",
+   "name": "Touchet School District",
+   "status": "found",
+   "pages": [
+    "https://www.touchet.k12.wa.us/",
+    "https://www.touchet.k12.wa.us/staff"
+   ],
+   "people": [
+    {
+     "name": "CLARK SHYANE",
+     "title": "Teacher/Dir Special Education",
+     "where": "district",
+     "source": "https://www.touchet.k12.wa.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "CHRIS LONG",
+     "title": "Gear Up Supervisor",
+     "where": "district",
+     "source": "https://www.touchet.k12.wa.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "KARL LOREE",
+     "title": "Math Instructor / Athletic Director",
+     "where": "district",
+     "source": "https://www.touchet.k12.wa.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5309150",
+   "name": "Union Gap School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.uniongapschool.org/",
+    "https://www.uniongapschool.org/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5309570",
+   "name": "Washtucna School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tucna.wednet.edu/",
+    "https://www.tucna.wednet.edu/District/Department/3-ASB-FFA-FBLA",
+    "https://www.tucna.wednet.edu/District/Profile/1-Site-Administrator"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5309990",
+   "name": "Wishkah Valley School District",
+   "status": "found",
+   "pages": [
+    "https://www.wishkah.org/en-US",
+    "https://www.wishkah.org/en-US/pages/39a614ae-04bc-4232-bf89-1ae042fa963d"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Williamson",
+     "title": "Paraeducator, Athletic Director",
+     "where": "district",
+     "source": "https://www.wishkah.org/en-US/pages/39a614ae-04bc-4232-bf89-1ae042fa963d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5310171",
+   "name": "Rooted School Washington",
+   "status": "none_listed",
+   "pages": [
+    "https://rootedschoolvancouver.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

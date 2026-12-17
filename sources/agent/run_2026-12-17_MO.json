@@ -2192,6 +2192,272 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.greenfieldwildcats.org/\nCall log:\nnavigating to \"http://www.greenfie"
+  },
+  {
+   "id": "2913590",
+   "name": "HAMILTON R-II",
+   "status": "found",
+   "pages": [
+    "https://www.hamilton.k12.mo.us/",
+    "https://www.hamilton.k12.mo.us/",
+    "https://www.hamilton.k12.mo.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Leanne Meadows",
+     "title": "Central office Special Services Director",
+     "where": "district",
+     "source": "https://www.hamilton.k12.mo.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2913620",
+   "name": "HANCOCK PLACE",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hancock.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "title: ''; text: ''"
+  },
+  {
+   "id": "2913680",
+   "name": "HARDIN-CENTRAL C-2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hardin-central.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2913710",
+   "name": "HARRISBURG R-VIII",
+   "status": "none_listed",
+   "pages": [
+    "https://www.harrisburg.k12.mo.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2914280",
+   "name": "GASCONADE CO. R-I",
+   "status": "found",
+   "pages": [
+    "https://www.hermann.k12.mo.us/",
+    "https://www.hermann.k12.mo.us/article/2705786"
+   ],
+   "people": [
+    {
+     "name": "Rachel Meyer",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.hermann.k12.mo.us/article/2705786",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2914310",
+   "name": "HERMITAGE R-IV",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hermitage.k12.mo.us/",
+    "https://hermitage.k12.mo.us/departments",
+    "https://www.hermitage.k12.mo.us/departments",
+    "https://www.hermitage.k12.mo.us/special-education",
+    "https://hermitage.k12.mo.us/35672"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2914490",
+   "name": "HOLDEN R-III",
+   "status": "thin_page",
+   "pages": [
+    "https://www.holdenschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.holdenschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2915300",
+   "name": "HUMANSVILLE R-IV",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.humansvillerivmo.sites.thrillshare.com/\nCall log:\nnavigating "
+  },
+  {
+   "id": "2915450",
+   "name": "SCOTT CITY R-I",
+   "status": "found",
+   "pages": [
+    "https://www.scr1.org/",
+    "https://www.scr1.org/early-childhood-special-education-p",
+    "https://www.scr1.org/special-services",
+    "https://www.scr1.org/technology-department"
+   ],
+   "people": [
+    {
+     "name": "Alexis Atchley",
+     "title": "ECSE Teacher/ECSE Coordinator",
+     "where": "district",
+     "source": "https://www.scr1.org/early-childhood-special-education-p",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2917970",
+   "name": "LATHROP R-II",
+   "status": "found",
+   "pages": [
+    "https://www.lathropschools.com/",
+    "https://www.lathropschools.com/page/special-services",
+    "https://www.lathropschools.com/staff"
+   ],
+   "people": [
+    {
+     "name": "SAMANTHA POINDEXTER",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.lathropschools.com/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2918220",
+   "name": "LAWSON R-XIV",
+   "status": "found",
+   "pages": [
+    "https://www.lawsoncardinals.org/",
+    "https://www.lawsoncardinals.org/page/lawson-high-school",
+    "https://www.lawsoncardinals.org/page/lawson-middle-school",
+    "https://www.lawsoncardinals.org/page/southwest-elementary",
+    "https://www.lawsoncardinals.org/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Mr. Tyson Miller",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.lawsoncardinals.org/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2918240",
+   "name": "WEST ST. FRANCOIS CO. R-IV",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2918360",
+   "name": "LEETON R-X",
+   "status": "none_listed",
+   "pages": [
+    "https://www.leeton.k12.mo.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2918450",
+   "name": "LESTERVILLE R-IV",
+   "status": "found",
+   "pages": [
+    "https://www.lesterville.k12.mo.us/",
+    "https://www.lesterville.k12.mo.us/staff"
+   ],
+   "people": [
+    {
+     "name": "RACHEL GORE",
+     "title": "Special Services Director / AS Principal",
+     "where": "district",
+     "source": "https://www.lesterville.k12.mo.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2918510",
+   "name": "LIBERAL R-II",
+   "status": "none_listed",
+   "pages": [
+    "https://www.liberalbulldogs.org/",
+    "https://www.liberalbulldogs.org/coaches-directory",
+    "https://www.liberalbulldogs.org/contact-us",
+    "https://www.liberalbulldogs.org/directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2919350",
+   "name": "WOODLAND R-IV",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wsdr4.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2919980",
+   "name": "MANSFIELD R-IV",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mansfieldschool.net/",
+    "https://www.mansfieldschool.net/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2920310",
+   "name": "MARIONVILLE R-IX",
+   "status": "none_listed",
+   "pages": [
+    "https://www.marionville.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2921210",
+   "name": "MONROE CITY R-I",
+   "status": "none_listed",
+   "pages": [
+    "https://www.monroe.k12.mo.us/",
+    "https://www.monroe.k12.mo.us/page/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2921480",
+   "name": "MOUND CITY R-II",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mndcty.k12.mo.us/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

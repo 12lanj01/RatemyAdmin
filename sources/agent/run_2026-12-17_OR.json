@@ -1939,6 +1939,391 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4100027",
+   "name": "Grant ESD",
+   "status": "none_listed",
+   "pages": [
+    "https://grantesd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4100028",
+   "name": "Harney ESD Region XVII",
+   "status": "none_listed",
+   "pages": [
+    "https://harneyesd.k12.or.us/",
+    "https://harneyesd.k12.or.us/",
+    "https://harneyesd.k12.or.us/departments-programs/administrative-support-services/",
+    "https://harneyesd.k12.or.us/departments-programs/children-with-special-needs/",
+    "https://harneyesd.k12.or.us/departments-programs/school-improvement/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4100030",
+   "name": "Jefferson ESD",
+   "status": "none_listed",
+   "pages": [
+    "https://jcesd.k12.or.us/",
+    "https://jcesd.k12.or.us/administration/",
+    "https://jcesd.k12.or.us/special-programs/",
+    "https://jcesd.k12.or.us/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4100031",
+   "name": "Lake ESD",
+   "status": "found",
+   "pages": [
+    "https://www.lakeesd.k12.or.us/",
+    "https://www.lakeesd.k12.or.us/Administration",
+    "https://www.lakeesd.k12.or.us/Curriculum-InstructionSupport",
+    "https://www.lakeesd.k12.or.us/SpecialEducation",
+    "https://www.lakeesd.k12.or.us/"
+   ],
+   "people": [
+    {
+     "name": "Lane Stratton",
+     "title": "Special Ed Director",
+     "where": "district",
+     "source": "https://www.lakeesd.k12.or.us/SpecialEducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4100033",
+   "name": "Linn Benton Lincoln ESD",
+   "status": "found",
+   "pages": [
+    "https://www.lblesd.gov/",
+    "https://www.lblesd.gov/ecse/",
+    "https://www.lblesd.gov/powerschool/",
+    "https://www.lblesd.gov/contact/",
+    "https://www.lblesd.gov/instructional-effectiveness/"
+   ],
+   "people": [
+    {
+     "name": "Autumn Belloni",
+     "title": "EI/ECSE - Contact Director",
+     "where": "district",
+     "source": "https://www.lblesd.gov/ecse/",
+     "confidence": "high"
+    },
+    {
+     "name": "Billie Cannon",
+     "title": "Program Coordinator (Clover Ridge)",
+     "where": "district",
+     "source": "https://www.lblesd.gov/ecse/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kimberly McCutcheon-Gross",
+     "title": "Program Coordinator (Corvallis Early Learning Center & Foster)",
+     "where": "district",
+     "source": "https://www.lblesd.gov/ecse/",
+     "confidence": "high"
+    },
+    {
+     "name": "Catie Rakow",
+     "title": "Program Coordinator (Lincoln County)",
+     "where": "district",
+     "source": "https://www.lblesd.gov/ecse/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nancy Griffith",
+     "title": "Strategic Partnerships - Contact Director",
+     "where": "district",
+     "source": "https://www.lblesd.gov/instructional-effectiveness/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4100034",
+   "name": "Malheur ESD Region 14",
+   "status": "found",
+   "pages": [
+    "https://www.malesd.org/",
+    "https://www.malesd.org/departments",
+    "https://www.malesd.org/departments/cte",
+    "https://www.malesd.org/departments/cte/cte-educator-resources",
+    "https://www.malesd.org/departments/english-language-learner"
+   ],
+   "people": [
+    {
+     "name": "John Stroup",
+     "title": "CTE Regional Coordinator/TVT Director",
+     "where": "district",
+     "source": "https://www.malesd.org/departments/cte",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4100038",
+   "name": "Region 18 ESD",
+   "status": "found",
+   "pages": [
+    "https://www.r18esd.org/",
+    "https://www.r18esd.org/departments",
+    "https://www.r18esd.org/departments/administration",
+    "https://www.r18esd.org/departments/early-childhood",
+    "https://www.r18esd.org/departments/fiscal"
+   ],
+   "people": [
+    {
+     "name": "Kayla Hull",
+     "title": "Director of Early Learning",
+     "where": "district",
+     "source": "https://www.r18esd.org/departments/early-childhood",
+     "confidence": "high"
+    },
+    {
+     "name": "Damiana Maxwell",
+     "title": "Early Childhood Coordinator and Dean of Students",
+     "where": "district",
+     "source": "https://www.r18esd.org/departments/early-childhood",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4100045",
+   "name": "ODE JDEP District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oregon.gov/ode/learning-options/schooltypes/CHaTS/Pages/jdep.aspx",
+    "https://www.oregon.gov/ode/about-us/Pages/Deputy-Superintendent-of-Public-Instruction.aspx",
+    "https://www.oregon.gov/ode/about-us/Pages/Offices.aspx",
+    "https://www.oregon.gov/ode/rules-and-policies/StateRules/Pages/ODE-OAR-Home-Page.aspx",
+    "https://www.oregon.gov/ode/schools-and-districts/Pages/Resources-for-School-and-District-Office-Administrators.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4100049",
+   "name": "ODE LTCT District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oregon.gov/ode/learning-options/schooltypes/CHaTS/Pages/ltct.aspx",
+    "https://www.oregon.gov/ode/about-us/Pages/Deputy-Superintendent-of-Public-Instruction.aspx",
+    "https://www.oregon.gov/ode/about-us/Pages/Offices.aspx",
+    "https://www.oregon.gov/ode/rules-and-policies/StateRules/Pages/ODE-OAR-Home-Page.aspx",
+    "https://www.oregon.gov/ode/schools-and-districts/Pages/Resources-for-School-and-District-Office-Administrators.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4100384",
+   "name": "ODE Hospital Program District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oregon.gov/ode/learning-options/schooltypes/CHaTS/Pages/hospitals.aspx",
+    "https://www.oregon.gov/ode/about-us/Pages/Deputy-Superintendent-of-Public-Instruction.aspx",
+    "https://www.oregon.gov/ode/about-us/Pages/Offices.aspx",
+    "https://www.oregon.gov/ode/rules-and-policies/StateRules/Pages/ODE-OAR-Home-Page.aspx",
+    "https://www.oregon.gov/ode/schools-and-districts/Pages/Resources-for-School-and-District-Office-Administrators.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4101355",
+   "name": "Columbia Gorge ESD",
+   "status": "found",
+   "pages": [
+    "https://www.cgesd.k12.or.us/",
+    "https://www.cgesd.k12.or.us/page/department-of-fiscal-services",
+    "https://www.cgesd.k12.or.us/page/department-of-human-resources",
+    "https://www.cgesd.k12.or.us/page/early-learning-department",
+    "https://www.cgesd.k12.or.us/page/education-and-innovation"
+   ],
+   "people": [
+    {
+     "name": "Mauree Donahue Revier",
+     "title": "Integrated Guidance, Mentoring Program, Paraprofessional Training, Equity, District Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.cgesd.k12.or.us/page/education-and-innovation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4180070",
+   "name": "High Desert ESD",
+   "status": "thin_page",
+   "pages": [
+    "http://www.hdesd.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.171:1797537918.205"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'hdesd.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable cookies '"
+  },
+  {
+   "id": "4180506",
+   "name": "ODE Recovery School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oregon.gov/ode/Pages/default.aspx",
+    "https://www.oregon.gov/delc/Pages/default.aspx",
+    "https://www.oregon.gov/ode",
+    "https://www.oregon.gov/ode/about-us/Pages/Deputy-Superintendent-of-Public-Instruction.aspx",
+    "https://www.oregon.gov/ode/about-us/Pages/Offices.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4180507",
+   "name": "Oregon Department of Corrections",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oregon.gov/doc/pages/default.aspx",
+    "https://www.oregon.gov/doc",
+    "https://www.oregon.gov/doc/rules-and-policies/Pages/rules.aspx",
+    "https://www.oregon.gov/odva/pages/vetform.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4110350",
+   "name": "Redmond SD 2J",
+   "status": "found",
+   "pages": [
+    "https://www.redmondschools.org/",
+    "https://www.redmondschools.org/districtstaff",
+    "https://redmondschools.org/departments/facilities/facility-use-2/",
+    "https://www.redmondschools.org/curriculum-and-instruction",
+    "https://www.redmondschools.org/departments"
+   ],
+   "people": [
+    {
+     "name": "David Burke",
+     "title": "Director of Secondary Programs",
+     "where": "district",
+     "source": "https://www.redmondschools.org/districtstaff",
+     "confidence": "high"
+    },
+    {
+     "name": "Kerry Desmarais",
+     "title": "Director of Secondary Special Education",
+     "where": "district",
+     "source": "https://www.redmondschools.org/districtstaff",
+     "confidence": "high"
+    },
+    {
+     "name": "Tami Nakamura",
+     "title": "Director of Student Support",
+     "where": "district",
+     "source": "https://www.redmondschools.org/districtstaff",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Pyburn",
+     "title": "Director of Elementary SPED",
+     "where": "district",
+     "source": "https://www.redmondschools.org/districtstaff",
+     "confidence": "high"
+    },
+    {
+     "name": "Trevor Flaherty",
+     "title": "Assistant Director of ELD/DL Programs",
+     "where": "district",
+     "source": "https://www.redmondschools.org/districtstaff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4103420",
+   "name": "Corbett SD 39",
+   "status": "found",
+   "pages": [
+    "https://corbett.k12.or.us/",
+    "https://corbett.k12.or.us/corbett-athletics-contact-information/",
+    "https://corbett.k12.or.us/",
+    "https://corbett.k12.or.us/schools/student-services/",
+    "https://corbett.k12.or.us/schools/student-services/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Amy Green",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://corbett.k12.or.us/schools/student-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Davis",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://corbett.k12.or.us/corbett-athletics-contact-information/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4102780",
+   "name": "Cascade SD 5",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cascade.k12.or.us/",
+    "https://www.cascade.k12.or.us/205238_2",
+    "http://www.cascade.k12.or.us/139935_3",
+    "http://www.cascade.k12.or.us/212053_2",
+    "https://www.cascade.k12.or.us/228913_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4102310",
+   "name": "Brookings-Harbor SD 17C",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brookings.k12.or.us/",
+    "https://www.brookings.k12.or.us/apps/staff/departmental.jsp?show=CLU",
+    "https://www.brookings.k12.or.us/apps/pages/index.jsp?uREC_ID=1398973&type=d&pREC_ID=1577183",
+    "https://www.brookings.k12.or.us/apps/pages/index.jsp?uREC_ID=1398973&type=d&pREC_ID=1631013",
+    "https://www.brookings.k12.or.us/apps/pages/index.jsp?uREC_ID=1398973&type=d&pREC_ID=1640513"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4100029",
+   "name": "Southern Oregon ESD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.soesd.k12.or.us/",
+    "https://www.soesd.k12.or.us/staff-directory/",
+    "https://www.soesd.k12.or.us/",
+    "https://www.soesd.k12.or.us//early-childhood-education/",
+    "https://www.soesd.k12.or.us/curriculum-assessment"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

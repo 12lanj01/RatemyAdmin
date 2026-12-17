@@ -1831,6 +1831,317 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "1801410",
+   "name": "Caston School Corporation",
+   "status": "thin_page",
+   "pages": [
+    "https://www.caston.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.caston.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1801740",
+   "name": "Perry Central Com Schools Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pccs.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1802130",
+   "name": "Clinton Central School Corporation",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1802160",
+   "name": "Clinton Prairie School Corporation",
+   "status": "none_listed",
+   "pages": [
+    "https://www.in.gov/schools/clinton-prairie/",
+    "http://www.in.gov/legislative/iac/",
+    "https://www.in.gov/schools/clinton-prairie/el/Curriculum-EL",
+    "https://www.in.gov/schools/clinton-prairie/hs/curriculum"
+   ],
+   "people": [],
+   "note": "skip https://www.in.gov/schools/clinton-prairie/el/Curriculum-EL/HB%201558%20Elementary%20Curriculum: Error; "
+  },
+  {
+   "id": "1802190",
+   "name": "South Central Com School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.scentral.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1802520",
+   "name": "Culver Community Schools Corp",
+   "status": "found",
+   "pages": [
+    "https://www.culver.k12.in.us/",
+    "https://www.culver.k12.in.us/contact/administrative-information",
+    "https://www.culver.k12.in.us/contact/administrative-information/52",
+    "https://www.culver.k12.in.us/contact/administrative-staff",
+    "https://www.culver.k12.in.us/index.php/contact/administrative-staff/14-karen-shuman"
+   ],
+   "people": [
+    {
+     "name": "MIKE ZEHNER",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.culver.k12.in.us/contact/administrative-information",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1803180",
+   "name": "Randolph Eastern School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.resc.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1803330",
+   "name": "Eminence Community School Corp",
+   "status": "found",
+   "pages": [
+    "https://www.eminence.k12.in.us/"
+   ],
+   "people": [
+    {
+     "name": "Sam Call",
+     "title": "athletic director",
+     "where": "district",
+     "source": "https://www.eminence.k12.in.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1803570",
+   "name": "Flat Rock-Hawcreek School Corp",
+   "status": "found",
+   "pages": [
+    "https://www.flatrock.k12.in.us/",
+    "https://www.flatrock.k12.in.us/page/administration-staff",
+    "https://www.flatrock.k12.in.us/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Jessica Poe",
+     "title": "Special Education Director/Grants Specialists",
+     "where": "district",
+     "source": "https://www.flatrock.k12.in.us/page/administration-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1803720",
+   "name": "Lanesville Community School Corp",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.lanesville.k12.in.us/\", waiting until \"domconte"
+  },
+  {
+   "id": "1803810",
+   "name": "Frontier School Corporation",
+   "status": "none_listed",
+   "pages": [
+    "https://frontierschoolsin.org/",
+    "https://frontierschoolsin.org/contact-us/",
+    "https://frontierschoolsin.org/corporation-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1804800",
+   "name": "Jac-Cen-Del Community Sch Corp",
+   "status": "found",
+   "pages": [
+    "https://www.jaccendel.k12.in.us/index.php",
+    "https://www.jaccendel.k12.in.us/departments",
+    "https://www.jaccendel.k12.in.us/departments/academics",
+    "https://www.jaccendel.k12.in.us/departments/administration",
+    "https://www.jaccendel.k12.in.us/departments/board"
+   ],
+   "people": [
+    {
+     "name": "April Caudill",
+     "title": "Guidance Director",
+     "where": "district",
+     "source": "https://www.jaccendel.k12.in.us/departments/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1807020",
+   "name": "Cowan Community School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cowan.k12.in.us/",
+    "https://www.cowan.k12.in.us/",
+    "https://www.cowan.k12.in.us/157008_3",
+    "https://www.cowan.k12.in.us/237175_2",
+    "https://www.cowan.k12.in.us/237177_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1807080",
+   "name": "Monroe Central School Corp",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1807380",
+   "name": "Nettle Creek School Corporation",
+   "status": "found",
+   "pages": [
+    "https://nettlecreekschools.com/",
+    "https://nettlecreekschools.com/",
+    "https://nettlecreekschools.com/administration/",
+    "https://nettlecreekschools.com/curriculum/",
+    "https://nettlecreekschools.com/contact/directory/"
+   ],
+   "people": [
+    {
+     "name": "Maria Tinkle",
+     "title": "DIRECTOR OF LEARNING",
+     "where": "district",
+     "source": "https://nettlecreekschools.com/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Andra Solis",
+     "title": "PRE-K TEACHER & PRESCHOOL COORDINATOR",
+     "where": "district",
+     "source": "https://nettlecreekschools.com/contact/directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1807470",
+   "name": "MSD of New Durham Township",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westville.k12.in.us/",
+    "https://www.westville.k12.in.us/administration",
+    "https://www.westville.k12.in.us/administration/contracts",
+    "https://www.westville.k12.in.us/administration/contracts/administrative_contracts",
+    "https://www.westville.k12.in.us/administration/contracts/collective_bargaining_agreements"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1807710",
+   "name": "North Daviess Com Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ndaviess.k12.in.us/",
+    "https://www.ndaviess.k12.in.us/departments",
+    "https://www.ndaviess.k12.in.us/hr-department",
+    "https://www.ndaviess.k12.in.us/contact-us",
+    "https://www.ndaviess.k12.in.us/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Barry Stone",
+     "title": "Director of Curriculum and Technology",
+     "where": "district",
+     "source": "https://www.ndaviess.k12.in.us/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Chad Ballengee",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.ndaviess.k12.in.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1807890",
+   "name": "North Miami Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nmcs.k12.in.us/",
+    "https://www.nmcs.k12.in.us/66819_1",
+    "https://www.nmcs.k12.in.us/229735_2",
+    "https://www.nmcs.k12.in.us/232221_2",
+    "https://www.nmcs.k12.in.us/244315_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1808040",
+   "name": "Tri-Central Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.tccs.k12.in.us/",
+    "https://www.tccs.k12.in.us/page/contact-information",
+    "https://www.tccs.k12.in.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Cam Hindman",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.tccs.k12.in.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jay Adair",
+     "title": "Special Education Administrator and Elementary Assistant Principal",
+     "where": "district",
+     "source": "https://www.tccs.k12.in.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1808070",
+   "name": "North Vermillion Com Sch Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://northvermillion.com/",
+    "https://northvermillion.com/administration/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

@@ -2330,6 +2330,374 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2610380",
+   "name": "Coloma Community Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://ccs.coloma.org/\nCall log:\nnavigating to \"http://ccs.coloma.org/\", waitin"
+  },
+  {
+   "id": "2611030",
+   "name": "Crawford AuSable Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.casdk12.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2611910",
+   "name": "Delton Kellogg Schools",
+   "status": "found",
+   "pages": [
+    "https://www.dkschools.org/",
+    "https://www.dkschools.org/documents/our-district/departments/human-resources/489667",
+    "https://www.dkschools.org/page/counseling-guidance-department",
+    "https://www.dkschools.org/page/curriculum",
+    "https://www.dkschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "AMY BOORSMA",
+     "title": "Math Teacher/ Testing Coordinator",
+     "where": "Delton Kellogg High School",
+     "source": "https://www.dkschools.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2612300",
+   "name": "Dundee Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dundeecommunityschools.org/",
+    "https://www.dundeecommunityschools.org/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2612330",
+   "name": "Durand Area Schools",
+   "status": "found",
+   "pages": [
+    "https://www.durand.k12.mi.us/",
+    "https://www.durand.k12.mi.us/apps/pages/index.jsp?uREC_ID=1188277&type=d&pREC_ID=1432015",
+    "https://www.durand.k12.mi.us/apps/contact/",
+    "https://www.durand.k12.mi.us/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Randy Moore",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.durand.k12.mi.us/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2612810",
+   "name": "Eau Claire Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eauclaireps.com/",
+    "https://www.eauclaireps.com/o/ecps/page/technology-department",
+    "https://www.eauclaireps.com/page/curriculum-instruction",
+    "https://www.eauclaireps.com/page/special-education",
+    "https://www.eauclaireps.com/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2613050",
+   "name": "Elk Rapids Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.erschools.com/",
+    "https://www.erschools.com/district/administration/",
+    "https://www.erschools.com/district/administration/budgets/",
+    "https://www.erschools.com/district/administration/district-map/",
+    "https://www.erschools.com/district/administration/school-board/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2613530",
+   "name": "Essexville-Hampton Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.e-hps.net/",
+    "https://www.e-hps.net/staff"
+   ],
+   "people": [
+    {
+     "name": "ASHLEY TULIN",
+     "title": "Director of Curriculum & MTSS",
+     "where": "district",
+     "source": "https://www.e-hps.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "MELINDA ROSS",
+     "title": "Director of Early Childhood Education",
+     "where": "district",
+     "source": "https://www.e-hps.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "KENDRA O'LEARY",
+     "title": "Early Childhood Assistant Director",
+     "where": "Bush Elementary",
+     "source": "https://www.e-hps.net/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2614100",
+   "name": "Farwell Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.farwellschools.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2614230",
+   "name": "Fennville Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fennville.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fennville.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "2615450",
+   "name": "Galesburg-Augusta Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.g-aschools.org/",
+    "https://www.g-aschools.org/page/contact-g-acs"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Chiechi",
+     "title": "Special Ed. Supervisor",
+     "where": "district",
+     "source": "https://www.g-aschools.org/page/contact-g-acs",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeff Merasco",
+     "title": "MS Athletic Director",
+     "where": "Galesburg-Augusta Middle School",
+     "source": "https://www.g-aschools.org/page/contact-g-acs",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mike Woodard",
+     "title": "HS Athletic Director",
+     "where": "Galesburg-Augusta High School",
+     "source": "https://www.g-aschools.org/page/contact-g-acs",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2615970",
+   "name": "Gladstone Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gladstoneschools.com/",
+    "https://www.gladstoneschools.com/departments",
+    "https://www.gladstoneschools.com/departments/food_service"
+   ],
+   "people": [],
+   "note": "skip https://www.gladstoneschools.com/departments/food_service/free__reduced_application: TimeoutError; skip https://www.gladstoneschools.com/departments/food_service/nutrition_information: Error; "
+  },
+  {
+   "id": "2616320",
+   "name": "Goodrich Area Schools",
+   "status": "found",
+   "pages": [
+    "https://www.goodrichschools.org/",
+    "https://www.goodrichschools.org/432702_2",
+    "https://www.goodrichschools.org/departments",
+    "https://www.goodrichschools.org/michigan-alliance-for-families-guid",
+    "https://www.goodrichschools.org/special-education-student-services"
+   ],
+   "people": [
+    {
+     "name": "Amy McDonald \u2013 Lamiman",
+     "title": "Director of Student Services & District 504 Coordinator",
+     "where": "district",
+     "source": "https://www.goodrichschools.org/special-education-student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2617820",
+   "name": "Harrison Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.harrisonschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2617880",
+   "name": "Hartford Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hpsmi.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2618510",
+   "name": "Holton Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.holtonschools.org/",
+    "https://www.holtonschools.org/ourdistrict/academics/curriculum/",
+    "https://www.holtonschools.org/ourdistrict/academics/specialeducation/",
+    "https://www.holtonschools.org/ourdistrict/administration/",
+    "https://www.holtonschools.org/ourdistrict/administration/district-news/"
+   ],
+   "people": [
+    {
+     "name": "Joshua Glick",
+     "title": "MTSS Director",
+     "where": "district",
+     "source": "https://www.holtonschools.org/ourdistrict/academics/curriculum/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2618570",
+   "name": "Hopkins Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://hpsvikings.org/",
+    "https://hpsvikings.org/academics/es-curriculum-guides",
+    "https://hpsvikings.org/academics/es-curriculum-guides/",
+    "https://hpsvikings.org/academics/hhs-courses-and-curriculum/",
+    "https://hpsvikings.org/academics/hms-courses-and-curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2619100",
+   "name": "Imlay City Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.icschools.us/",
+    "https://www.icschools.us/about_i_c_s/curriculum",
+    "https://www.icschools.us/about_i_c_s/curriculum/fine_arts",
+    "https://www.icschools.us/about_i_c_s/curriculum/foreign_language",
+    "https://www.icschools.us/about_i_c_s/curriculum/health__physical_education"
+   ],
+   "people": [
+    {
+     "name": "Dr. Dina Tallis",
+     "title": "ICS Executive Director-Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.icschools.us/about_i_c_s/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2619530",
+   "name": "Ishpeming Public School District No. 1",
+   "status": "found",
+   "pages": [
+    "https://www.ishpemingschools.org/",
+    "https://www.ishpemingschools.org/district/central_office",
+    "https://www.ishpemingschools.org/schools/online_academy/high_school_curriculum",
+    "https://www.ishpemingschools.org/schools/online_academy/middle_school_curriculum",
+    "https://www.ishpemingschools.org/district/district_directory"
+   ],
+   "people": [
+    {
+     "name": "Tamara Doney",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.ishpemingschools.org/district/central_office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2619800",
+   "name": "Jefferson Schools (Monroe)",
+   "status": "found",
+   "pages": [
+    "https://www.jeffersonschools.org/",
+    "https://www.jeffersonschools.org/apps/pages/index.jsp?uREC_ID=1177877&type=d&pREC_ID=1422692",
+    "https://www.jeffersonschools.org/apps/contact/",
+    "https://www.jeffersonschools.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Liane Vaslo",
+     "title": "Curriculum and Instruction Director K-5",
+     "where": "district",
+     "source": "https://www.jeffersonschools.org/apps/pages/index.jsp?uREC_ID=1177877&type=d&pREC_ID=1422692",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Eby",
+     "title": "Curriculum and Instruction Director 6-12",
+     "where": "district",
+     "source": "https://www.jeffersonschools.org/apps/pages/index.jsp?uREC_ID=1177877&type=d&pREC_ID=1422692",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Crosley",
+     "title": "CTE Director",
+     "where": "district",
+     "source": "https://www.jeffersonschools.org/apps/pages/index.jsp?uREC_ID=1177877&type=d&pREC_ID=1422692",
+     "confidence": "high"
+    },
+    {
+     "name": "Alyssa Eppler",
+     "title": "Director of Athletics/Recreation",
+     "where": "district",
+     "source": "https://www.jeffersonschools.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

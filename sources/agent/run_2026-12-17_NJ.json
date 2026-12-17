@@ -2056,6 +2056,383 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3400794",
+   "name": "Achievers Early College Prep Charter School",
+   "status": "found",
+   "pages": [
+    "https://achieversecp.org/",
+    "https://achieversecp.org/about-our-school?h=leadership-team",
+    "https://achieversecp.org/families-and-scholars?h=student-support-and-college-readiness",
+    "https://achieversecp.org/special-education",
+    "https://achieversecp.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Maria Hocker",
+     "title": "program coordinator",
+     "where": "district",
+     "source": "https://achieversecp.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3400795",
+   "name": "Middlesex County STEM Charter School",
+   "status": "found",
+   "pages": [
+    "https://middlesexcharter.org/",
+    "https://middlesexcharter.org/atlas-curriculum",
+    "https://middlesexcharter.org/core-curriculum",
+    "https://middlesexcharter.org/special-education-services"
+   ],
+   "people": [
+    {
+     "name": "Meghan M. Deutsch",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://middlesexcharter.org/special-education-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3400805",
+   "name": "Creativity CoLaboratory Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://c3school.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3400810",
+   "name": "Alloway Twp School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.allowayschool.org/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "3400840",
+   "name": "Alpha Borough School District",
+   "status": "found",
+   "pages": [
+    "http://apsedu.org/",
+    "http://apsedu.org/our-school/curriculum-and-state-standards/",
+    "http://apsedu.org/our-school/special-services/",
+    "http://apsedu.org/staff/directory/"
+   ],
+   "people": [
+    {
+     "name": "LAURA NEWMAN",
+     "title": "DIRECTOR OF SPECIAL SERVICES",
+     "where": "district",
+     "source": "http://apsedu.org/our-school/special-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3401140",
+   "name": "Avon Boro School District",
+   "status": "found",
+   "pages": [
+    "https://www.avonschool.com/",
+    "https://www.avonschool.com/page/administration",
+    "https://www.avonschool.com/page/curriculum",
+    "https://www.avonschool.com/page/departments",
+    "https://www.avonschool.com/page/special-services"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Danielle Price",
+     "title": "Director of Special Services, Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.avonschool.com/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Danielle Price",
+     "title": "Director of Curriculum, Instruction & Special Services",
+     "where": "district",
+     "source": "https://www.avonschool.com/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Danielle Price",
+     "title": "Supervisor of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.avonschool.com/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3401230",
+   "name": "Bay Head Borough School District",
+   "status": "found",
+   "pages": [
+    "https://www.bayheadschool.org/",
+    "https://www.bayheadschool.org/apps/pages/index.jsp?uREC_ID=1430960&type=d&pREC_ID=1596120",
+    "https://www.bayheadschool.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Frank Camardo",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.bayheadschool.org/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Carrie Meyer",
+     "title": "WIN/PEP/Curriculum Coordinator",
+     "where": "Bay Head School",
+     "source": "https://www.bayheadschool.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3401290",
+   "name": "Beach Haven School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.beachhavenschool.com/\", waiting until \"domconte"
+  },
+  {
+   "id": "3401590",
+   "name": "Berlin Borough School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bcsberlin.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bcsberlin.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3401890",
+   "name": "Bloomsbury Borough School District",
+   "status": "found",
+   "pages": [
+    "https://bburyes.org/",
+    "https://bburyes.org/curriculum-and-instruction/",
+    "https://bburyes.org/contact_us/",
+    "https://bburyes.org/contact_us/bloomsbury-directory/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jenniffer Marycz",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://bburyes.org/contact_us/bloomsbury-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Kimberly Gasparovic",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://bburyes.org/contact_us/bloomsbury-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3401980",
+   "name": "Boonton Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.btrvs.org/",
+    "https://www.btrvs.org/article/2548729",
+    "https://www.btrvs.org/page/administration",
+    "https://www.btrvs.org/page/curriculum",
+    "https://www.btrvs.org/page/curriculum-maps"
+   ],
+   "people": [
+    {
+     "name": "Dr. Gulay Maffia",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.btrvs.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Danielle Morgenroth",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.btrvs.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Danielle Morgenroth",
+     "title": "District 504 Coordinator",
+     "where": "district",
+     "source": "https://www.btrvs.org/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3402340",
+   "name": "Brigantine Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brigantineschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3402370",
+   "name": "Brooklawn Public School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3403240",
+   "name": "Clementon Elementary School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.clemsd.org/",
+    "https://www.clemsd.org/District-Info/Curriculum/1st-Grade/index.html",
+    "https://www.clemsd.org/District-Info/Curriculum/2nd-Grade/index.html",
+    "https://www.clemsd.org/District-Info/Curriculum/3rd-Grade/index.html",
+    "https://www.clemsd.org/District-Info/Curriculum/4th-Grade/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3403480",
+   "name": "Commercial Township School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.commercialschools.org/\", waiting until \"domcont"
+  },
+  {
+   "id": "3403630",
+   "name": "Deal Boro School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dealschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3404050",
+   "name": "Eagleswood Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.eagleswood.org/",
+    "https://www.eagleswood.org/staff"
+   ],
+   "people": [
+    {
+     "name": "STEPHANIE BUSH",
+     "title": "Director/Curriculum & Special Services",
+     "where": "district",
+     "source": "https://www.eagleswood.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3404080",
+   "name": "East Amwell Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.eastamwell.org/",
+    "https://www.eastamwell.org/contact_us/administration___department_coordinators",
+    "https://www.eastamwell.org/district/curriculum",
+    "https://www.eastamwell.org/contact_us"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jacqueline Royer",
+     "title": "CURRICULUM COORDINATOR / CHILD STUDY TEAM DIRECTOR",
+     "where": "district",
+     "source": "https://www.eastamwell.org/contact_us/administration___department_coordinators",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Dave Rondesko",
+     "title": "ATHLETIC DIRECTOR",
+     "where": "district",
+     "source": "https://www.eastamwell.org/contact_us/administration___department_coordinators",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://www.eastamwell.org/district/curriculum/assessment_results: Error; "
+  },
+  {
+   "id": "3404620",
+   "name": "Elk Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.auraelementary.us/",
+    "https://www.auraelementary.us/106003_2",
+    "https://www.auraelementary.us/106006_2",
+    "https://www.auraelementary.us/106009_2",
+    "https://www.auraelementary.us/276340_2"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Mary Beth Warfield",
+     "title": "Director of Child Study Team",
+     "where": "district",
+     "source": "https://www.auraelementary.us/276340_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Kelsey Wertz",
+     "title": "Student Success Coordinator",
+     "where": "district",
+     "source": "https://www.auraelementary.us/276340_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3404680",
+   "name": "Elsinboro Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.elsinboroschool.org/",
+    "https://www.elsinboroschool.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Lisa Piccioni",
+     "title": "HIB Coordinator",
+     "where": "district",
+     "source": "https://www.elsinboroschool.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

@@ -1451,6 +1451,277 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3026520",
+   "name": "Trout Creek Elem",
+   "status": "thin_page",
+   "pages": [
+    "https://www.troutcreekeagles.com/lander"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'This domain has expired. If you owned this name, contact your registration provider for assistance. To identify your provider, CLICK HERE. troutcreekeagles.com '"
+  },
+  {
+   "id": "3026550",
+   "name": "Troy Elem",
+   "status": "found",
+   "pages": [
+    "https://www.troyk12.org/",
+    "https://www.troyk12.org/staff?filter_ids=321501"
+   ],
+   "people": [
+    {
+     "name": "DENIKKA MILLER",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.troyk12.org/staff?filter_ids=321501",
+     "confidence": "high"
+    },
+    {
+     "name": "GREG BRUNS",
+     "title": "Adult Education Coordinator",
+     "where": "district",
+     "source": "https://www.troyk12.org/staff?filter_ids=321501",
+     "confidence": "high"
+    },
+    {
+     "name": "ANITA WINSLOW",
+     "title": "District Intervention Coordinator",
+     "where": "district",
+     "source": "https://www.troyk12.org/staff?filter_ids=321501",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3026640",
+   "name": "Turner Elem",
+   "status": "found",
+   "pages": [
+    "https://turner.k12.mt.us/",
+    "https://turner.k12.mt.us/contact/",
+    "https://turner.k12.mt.us/staff/"
+   ],
+   "people": [
+    {
+     "name": "Dalton Cornell",
+     "title": "AD/ Title IX Coordinator",
+     "where": "district",
+     "source": "https://turner.k12.mt.us/staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3027570",
+   "name": "West Valley Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westvalleyschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3027740",
+   "name": "Whitefish Elem",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3027810",
+   "name": "Whitehall Elem",
+   "status": "found",
+   "pages": [
+    "https://www.whitehallschools.org/",
+    "https://www.whitehallschools.org/apps/pages/index.jsp?uREC_ID=4449732&type=d&pREC_ID=2699914",
+    "https://www.whitehallschools.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Kristen Wirth",
+     "title": "Middle School Science/21st Century Coordinator",
+     "where": "Middle School",
+     "source": "https://www.whitehallschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lynnsey Moen",
+     "title": "Online Learning Coordinator",
+     "where": "district",
+     "source": "https://www.whitehallschools.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Britt McLean",
+     "title": "Middle School English/Athletic Director",
+     "where": "Middle School",
+     "source": "https://www.whitehallschools.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3028140",
+   "name": "Willow Creek Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.willowcreek.k12.mt.us/",
+    "https://www.willowcreek.k12.mt.us/page/core-curriculum",
+    "https://www.willowcreek.k12.mt.us/page/special-education",
+    "https://www.willowcreek.k12.mt.us/page/special-education-elementary"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3028650",
+   "name": "Woodman Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.woodmanschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3028800",
+   "name": "Wyola Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/wyola.k12.mt.us/wyolamtsd29&followup=https://sites.google.com/wyola.k12.mt.us/wyolamtsd29&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1478665308:1797536236977006"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3028860",
+   "name": "Yellowstone Academy Elem",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.ybgr.org/programs/yellowstone-academy\", waiting"
+  },
+  {
+   "id": "3000095",
+   "name": "Lame Deer H S",
+   "status": "found",
+   "pages": [
+    "https://www.lamedeerschools.org/",
+    "https://www.lamedeerschools.org/page/administration"
+   ],
+   "people": [
+    {
+     "name": "Rae Peppers",
+     "title": "Curriculum & Federal Programs",
+     "where": "district",
+     "source": "https://www.lamedeerschools.org/page/administration",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3000097",
+   "name": "North Star HS",
+   "status": "thin_page",
+   "pages": [
+    "https://sites.google.com/nsschools.org/home/home-"
+   ],
+   "people": [],
+   "note": "title: 'Home of the Knights!'; text: 'Skip to main content Skip to navigation Home of the Knights! Home PageOur DistrictSchool Board & PolicySchools & AcademicsMore 404 The page you have entered doe'"
+  },
+  {
+   "id": "3000101",
+   "name": "Chester-Joplin-Inverness HS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cji.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3000933",
+   "name": "Shields Valley H S",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.shieldsvalleyschools.com/\nCall log:\nnavigating to \"http://www.shield"
+  },
+  {
+   "id": "3001740",
+   "name": "Absarokee H S",
+   "status": "thin_page",
+   "pages": [
+    "https://hgunderson6.wixsite.com/absarokee-schools"
+   ],
+   "people": [],
+   "note": "title: '404 Error: Page Not Found | Wix.com'; text: 'Product Solutions Resources Domains Pricing Wix Studio Enterprise Start for free ERROR: PAGE NOT FOUND 404 This page isn\u2019t available. Go to Wix.com'"
+  },
+  {
+   "id": "3001980",
+   "name": "Amsterdam Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.amsterdamschool.org/",
+    "https://www.amsterdamschool.org/contact-us",
+    "https://www.amsterdamschool.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3002030",
+   "name": "Anaconda H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.anacondaschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3002250",
+   "name": "Arlee H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.arleeschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3002450",
+   "name": "Augusta H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.augustaschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3003090",
+   "name": "Beaverhead County H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bchsmt.com/",
+    "https://www.bchsmt.com/staff"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
