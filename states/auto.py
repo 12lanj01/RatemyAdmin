@@ -340,7 +340,9 @@ def browser_table(url, wait=None):
     return lambda: (html_rows(browser(url, wait=wait)), url)
 
 
-DATATABLE_JS = """async (sel) => { const t = $(sel).DataTable(); t.page.len(-1).draw(); await new Promise(r => setTimeout(r, 1500));
+DATATABLE_JS = """async (sel) => { if (window.jQuery && jQuery.fn.DataTable && jQuery.fn.DataTable.isDataTable(sel)) {
+    const t = jQuery(sel).DataTable(); t.page.len(-1).draw(); await new Promise(r => setTimeout(r, 1500)); }
+  if (!document.querySelector(sel)) sel = 'table';
   const h = [...document.querySelectorAll(sel + ' thead th')].map(th => th.innerText.trim());
   return [...document.querySelectorAll(sel + ' tbody tr')].map(tr => Object.fromEntries([...tr.children].map((td, i) => [h[i] || ('c' + i), td.innerText.trim()]))) }"""
 
@@ -389,6 +391,24 @@ def mn_contacts(word):
     return f
 
 
+def vt_supervisory_unions(page, rx):
+    """AOE lists each superintendent under the supervisory union's code (SU001); federal data has it as VT-SU001."""
+    def f():
+        import csv as _csv, gzip
+        from pathlib import Path
+        su = {}
+        with gzip.open(Path(__file__).resolve().parent.parent / "sources/ccd_ids.csv.gz", "rt") as fh:
+            for r in _csv.DictReader(fh):
+                if r["ST"] == "VT" and r["kind"] == "district":
+                    su[r["state_id"].split("-", 1)[1]] = r["nces_id"]
+        rows, url = linked(page, rx)()
+        rows = smart_table(rows)
+        for r in rows:
+            r["NCES District ID"] = su.get((r.get("ORG_ID") or "").strip().upper(), "")
+        return rows, url
+    return f
+
+
 def va_divisions(url):
     """VDOE names a city division plainly ("Alexandria"); federal data says "Alexandria City Public Schools"."""
     def f():
@@ -417,7 +437,7 @@ STATES = {
     "SD": [(linked("https://doe.sd.gov/ofm/edudir.aspx", r"Principal\.xlsx"), "school", "Principal", {}),
            (linked("https://doe.sd.gov/ofm/edudir.aspx", r"SupsAdmin\.xlsx"), "district", "Superintendent", {})],
     "VT": [(linked("https://education.vermont.gov/documents/directory-principals-by-school", r"principals.*\.xlsx"), "school", "Principal", {}),
-           (linked("https://education.vermont.gov/documents/directory-superintendents-by-supervisory-union", r"superintendents.*\.xlsx"), "district", "Superintendent", {})],
+           (vt_supervisory_unions("https://education.vermont.gov/documents/directory-superintendents-by-supervisory-union", r"superintendents.*\.xlsx"), "district", "Superintendent", {})],
     "WA": [(posted("https://eds.ospi.k12.wa.us/directoryeds.aspx", choose={"ReportType": "^School$"}, button="excel"), "school", "Principal", {}),
            (posted("https://eds.ospi.k12.wa.us/directoryeds.aspx", choose={"ReportType": "^District$"}, button="excel"), "district", "Superintendent", {})],
     "PA": [(posted("https://www.edna.pa.gov/Screens/Extracts/wfExtractPublicSchools.aspx", check_all=True, button="export"), "school", "Principal", {})],
@@ -435,7 +455,7 @@ STATES = {
            (sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/ElementaryPrincipals"), "school", "Principal", {})],
     "KY": [(datatable("https://openhouse.education.ky.gov/Principals", "#Principals"), "school", "Principal", {}),
            # District Code | District | Superintendent | ... (one row per district, 170+)
-           (browser_table("https://openhouse.education.ky.gov/Superintendents"), "district", "Superintendent", {})],
+           (html_page("https://openhouse.education.ky.gov/Superintendents"), "district", "Superintendent", {})],
     # VDOE "Virginia Public School Division Superintendents": School Division | Superintendent | Street Address | Phone
     "VA": [(va_divisions("https://www.va-doeapp.com/SuperintendentBySchoolDivisions.aspx?w=true"), "district", "Superintendent", {})],
     "TN": [(datatable("https://tnschooldirectory.tnedu.gov/Results/?customertypecode=100000002&srchstring=&statecode=Active", "#pg-srch-mainresults-tbl"), "district", "Superintendent", {}),
