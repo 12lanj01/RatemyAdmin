@@ -1,32 +1,21 @@
-# Changes in this export (2026-12-17 10:06)
-
-## Held back (previous listings kept)
-
-These states changed too much at once, which usually means a broken source rather than real turnover.
-Check the source; if the change is real, rerun the export with RMA_ACCEPT_DROP=<state>.
-
-- ND: 134 → 834 people, 11 superintendents changed
+# Changes in this export (2026-12-17 10:08)
 
 ## By state
 
 | State | Before | After | Added | Removed | Superintendents changed |
 |---|---|---|---|---|---|
-| MN | 2749 | 2747 | +6 | -8 | 20 |
+| ND | 134 | 834 | +716 | -16 | 11 |
 
 ## Superintendent changes (up to 15 per state)
 
-- MN BEMIDJI REGIONAL INTERDIST. COUNCIL: renae l. donaghue → renae donaghue
-- MN Murray County Central Schools: joe w. meyer → joe meyer
-- MN Pipestone Area School District: klint w. willert → klint willert
-- MN Long Prairie-Grey Eagle School Dist: daniel r ludvigson → daniel ludvigson
-- MN HOWARD LAKE-WAVERLY-WINSTED: dan edwards ed. d. → dan edwards
-- MN DULUTH PUBLIC SCHOOLS ACADEMY: melissa peterson → (none listed)
-- MN Renville County West Schools: peyton edward mills → peyton mills
-- MN KIPP Minnesota Charter School: isreal moses iv → isreal moses
-- MN Harvest Best Academy: emily matter peterson → emily peterson
-- MN PIM Arts High School: matthew e mcfarlane → matthew mcfarlane
-- MN Innovation Sci & Tech Academy: omotoke a olatoye → omotoke olatoye
-- MN ADRIAN PUBLIC SCHOOL DISTRICT: molly r schilling → molly schilling
-- MN BERTHA-HEWITT PUBLIC SCHOOL DIST.: david g fjeldheim → david fjeldheim
-- MN EAST CENTRAL SCHOOL DISTRICT: stef youngberg → (none listed)
-- MN FOLEY PUBLIC SCHOOL DISTRICT: daniel w. posthumus → daniel posthumus
+- ND WILLISTON BASIN 7: jason germundson → (none listed)
+- ND ELLENDALE 40: jeff ringstad → jeffrey ringstad
+- ND ELLENDALE 40: lana norton → jeffrey ringstad
+- ND MADDOCK 9: ben allmaras → benjamin allmaras
+- ND MADDOCK 9: jolynn hill → benjamin allmaras
+- ND MANDAN 1: carly retterath → mike bitz
+- ND MANDAN 1: wade meschke → mike bitz
+- ND MARMARTH 12: kirby baier → (none listed)
+- ND MAX 50: robbi jo morgan → larry sebastian
+- ND NORTHWOOD 129: shane azure → daniel azure
+- ND WAHPETON 37: michael j. kaiser → michael kaiser
