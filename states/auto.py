@@ -409,6 +409,36 @@ def vt_supervisory_unions(page, rx):
     return f
 
 
+def ms_directory(url):
+    """MDE District Directory: each district is a heading line, then "Name, Superintendent" (or Interim Superintendent,
+    Conservator) on the next line. Read from the page text."""
+    def f():
+        text = browser(url, js="() => document.body.innerText")
+        lines = [" ".join(l.split()) for l in text.splitlines() if l.strip()]
+        rows = []
+        for i, l in enumerate(lines):
+            m = re.match(r"^(.+?), ((?:Interim |Acting |Deputy )?(?:Superintendent|Conservator|Chief Executive Officer|Executive Director|Director))\b", l)
+            if not m or i == 0:
+                continue
+            d = re.sub(r"\s*\(.*?\)\s*$", "", lines[i - 1])
+            if re.search(r"district|schools?|academy|agricultural|charter|institute", d, re.I):
+                rows.append({"District": d, "Superintendent": m.group(1), "Position": m.group(2)})
+        print(f"  MS directory: {len(rows)} districts read")
+        return rows, url
+    return f
+
+
+def ne_systems(url):
+    """NDE's all-systems list names each system's ADMINISTRATOR: a superintendent for a school district,
+    the administrator for an Educational Service Unit."""
+    def f():
+        rows = html_rows(browser(url))
+        for r in rows:
+            r["Position"] = "ESU Administrator" if re.search(r"EDUCATIONAL SERVICE UNIT|\bESU\b", r.get("NAME", ""), re.I) else "Superintendent"
+        return rows, url
+    return f
+
+
 def va_divisions(url):
     """VDOE names a city division plainly ("Alexandria"); federal data says "Alexandria City Public Schools"."""
     def f():
@@ -450,7 +480,9 @@ STATES = {
                    extra={"ctl00$MainContent$rblFormat": "Excel", "ctl00$MainContent$RadioGroup1": "RadioUSD13"}), "school", "Principal", {})],
     "NE": [(browser_table("https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alls&sort=name"), None, None, {}),
            # all districts/systems: ADMINISTRATOR | AGENCYID (01-0090-000) | NAME ... (public, private, state-operated, ESUs)
-           (browser_table("https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alld&sort=name"), "district", "Superintendent", {})],
+           (ne_systems("https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alld&sort=name"), "district", "Superintendent", {})],
+    # MDE District Directory (updated by the department as superintendents change)
+    "MS": [(ms_directory("https://mdek12.org/dd/"), "district", "Superintendent", {})],
     # USBE Utah School District Directory: District | ... | Superintendent | Superintendent First | Superintendent Last | ...
     "UT": [(browser_table("https://schools.utah.gov/schooldistricts"), "district", "Superintendent", {})],
     "NM": [(sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/Superintendents"), "district", "Superintendent", {}),
