@@ -457,6 +457,17 @@ SCHOOL_WORDS = set("school schools elementary middle high intermediate primary a
 def host_of(u):
     return urllib.parse.urlparse(u or "").netloc.lower().removeprefix("www.")
 
+
+def site_key(u):
+    """'https://www.montgomeryschoolsmd.org/schools/sevenlockses/' -> 'montgomeryschoolsmd.org/schools/sevenlockses'"""
+    return re.sub(r"^https?://(www\.)?", "", (u or "").lower()).split("?")[0].split("#")[0].rstrip("/")
+
+
+def under_site(src, web):
+    """The page sits inside a school's own section of a shared district site (the school's address has a path)."""
+    w, s = site_key(web), site_key(src)
+    return "/" in w and (s == w or s.startswith(w + "/"))
+
 # school names that land in a "person" column ("Ackerman Elementary School", "Rocketship Discovery Prep")
 NOT_PERSON = re.compile(r"\b(school|academy|elementary|prep|institute|program|campus|charter|district|sch|jr-sr|k-?12|department|departments)\b|^select |contact$", re.I)
 # website text the crawler can mistake for a name ("Reader's Choice Award Winner", "Homeless Liason", "Equity Committee")
@@ -656,9 +667,11 @@ def cmd_export(a):
         import gzip
         closed = {"S" + r["nces"] for r in csv.DictReader(gzip.open(ccd, "rt")) if r.get("status") in ("Closed", "Inactive", "Future")}
     schools_in = defaultdict(list)   # district -> [(org id, school name)], open schools only
-    for oid_, did_, n_ in con.execute("select id, district_id, name from orgs where kind='school'"):
+    school_web = {}
+    for oid_, did_, n_, w_ in con.execute("select id, district_id, name, website from orgs where kind='school'"):
         if oid_ not in closed:
             schools_in[did_].append((oid_, n_))
+            school_web[oid_] = w_
     placed = 0
     rows = con.execute("""select a.name,a.title,a.role,a.email_domain,a.source_url,max(a.found_at,coalesce(a.seen_at,0)),
                                  o.kind,o.name,o.district_id,o.district,o.city,o.state,o.website,
@@ -714,7 +727,7 @@ def cmd_export(a):
             shared = host_of(web) == host_of(dweb) or host_of(src) == host_of(dweb)
             if role in ("superintendent", "central_office"):
                 school = ""                       # district-level people belong to the district
-            elif shared and not school_mentioned(school, title, src):
+            elif shared and not school_mentioned(school, title, src) and not under_site(src, web):
                 school = ""                       # found on the shared district site: school unknown
             elif ((did, src) in district_pages or ((did, src) in two_school_pages and role in ("supervisor", "central_office")
                     and host_of(src) == host_of(dweb) and host_of(web) != host_of(dweb))) and not school_mentioned(school, title):
@@ -725,7 +738,11 @@ def cmd_export(a):
         if not school and role in ("principal", "assistant_principal", "supervisor") and did in only:
             school, school_id = only[did]         # one-school district (most charters)
         elif not school and role in ("principal", "assistant_principal") and source != "state":
-            hit = place_principal(title, schools_in.get(did, []))   # "Elementary Principal" in a district with one elementary
+            hit = None
+            if (did, src) not in district_pages:   # a page inside exactly one school's own section of the district site
+                inside = {(i, n) for i, n in schools_in.get(did, []) if under_site(src, school_web.get(i))}
+                hit = next(iter(inside)) if len(inside) == 1 else None
+            hit = hit or place_principal(title, schools_in.get(did, []))   # "Elementary Principal" in a district with one elementary
             if hit:
                 school_id, school = hit
                 placed += 1

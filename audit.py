@@ -41,6 +41,22 @@ NOT_ADMIN = {(r["district_id"], r["name"].lower()) for r in csv.DictReader(open(
 # the same person under two names, checked by hand: the "old_name" listing is hidden (sources/same_person.csv)
 _SP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources", "same_person.csv")
 OLD_NAME = {(r["district_id"], r["old_name"].strip().lower()) for r in csv.DictReader(open(_SP))} if os.path.exists(_SP) else set()
+# Crawled "names" that are page text, not people ("Who We Are", "Enroll Now", "Eighth Grade", "Bannockburn ES"),
+# found by the Dec 2026 accuracy review. Only for crawled/AI rows: state files have real surnames like Page or Read.
+JUNK_NAME = re.compile(
+    r"^(by|from|chair-?|founding|meet|welcome|dear|hello|contact|send|learn|watch|discover|choose|enroll|apply|join|get|"
+    r"who|how|why|what|what's|when|where|log|sign|click|read|view|see|visit|call|email|our|my|your|the|a|an|recent|"
+    r"weekly|daily|monthly|annual|state|tax|topic|shop|south|north|east|west|member|component|pilgrim)\b"
+    r"|\b(log in|honor roll|who we are|how to|choose us|in touch|my desk|of the month|letter grade|reports to|grade level)\b"
+    r"|\b(accountability|reports|newsletter|bulletin|updates?|headlines|announcements?|pathways?|success|favorite|things|"
+    r"hudl|references|extension|conservation|districts|enroll|enrolling|now|tuesday|monday|wednesday|thursday|friday|"
+    r"eighth|seventh|sixth|fifth|fourth|kindergarten|basketball|football|volleyball|soccer|baseball|softball|lacrosse|"
+    r"coach|disabilities|today|contract|calendar|menu|portal|testimonials|chromebook|collector|collection|preschool|"
+    r"bio|hslt|flacs|happening|spotlight|slides|visitation|virtually)\b"
+    r"|\b(es|ms|hs|jhs|ies|dc|ex)$", re.I)
+# Claude's second look at odd crawled names (name_review.py): hide what it says isn't a person, or isn't in that job
+_NR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources", "name_review.csv")
+NAME_REVIEW = {(r["name"], r["title"]): r["verdict"] for r in csv.DictReader(open(_NR))} if os.path.exists(_NR) else {}
 HEAD_WORD = re.compile(r"superintendent|principal|head of school|executive director|chief executive|ceo\b", re.I)
 
 
@@ -88,6 +104,10 @@ def audit(con):
             flags[r["id"]] = "stale"
         elif PLACE.search(nm) or len(nm.split()) < 2 or re.search(r"\d", nm):
             flags[r["id"]] = "not_a_person"
+        elif r["source"] in ("scrape", "agent", None) and JUNK_NAME.search(nm):
+            flags[r["id"]] = "not_a_person"
+        elif r["source"] in ("scrape", "agent", None) and NAME_REVIEW.get((nm, r["title"] or "")) in ("not_person", "not_role"):
+            flags[r["id"]] = "not_a_person" if NAME_REVIEW[(nm, r["title"] or "")] == "not_person" else "not_admin"
         elif (o["district_id"], nm.lower()) in NOT_ADMIN:
             flags[r["id"]] = "not_admin"
         elif (o["district_id"], nm.strip().lower()) in OLD_NAME:

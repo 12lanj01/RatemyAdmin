@@ -39,6 +39,11 @@ jobs:
       - name: double-check the unsure people on their pages (free, no Claude calls)
         if: ${{ !cancelled() }}
         run: python agent_verify.py
+      - name: second look at odd crawled names (only names not checked before)
+        if: ${{ !cancelled() }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python name_review.py --limit 1500 --model "${{ inputs.model || 'claude-haiku-5-5' }}" || true
       - name: rebuild the site data
         if: ${{ !cancelled() }}
         run: pip install zipcodes && python rma.py export --out out && python build_site_data.py out/admins.json site/data && python build_search.py
@@ -46,7 +51,7 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           git config user.name "rma-bot" && git config user.email "rma-bot@users.noreply.github.com"
-          git add sources/agent out/agent_review.csv 2>/dev/null || true
+          git add sources/agent sources/name_review.csv out/agent_review.csv 2>/dev/null || true
           bash save_results.sh "${{ inputs.verify_only && 'Unsure AI supervisors double-checked' || format('Supervisors read by AI: {0} ({1} districts each)', inputs.states || 'ALL', inputs.limit || '20') }}"
       - name: queue the next run while unread districts remain
         if: ${{ success() && !inputs.verify_only && (inputs.states || 'ALL') == 'ALL' }}
