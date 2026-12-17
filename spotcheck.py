@@ -80,10 +80,13 @@ async def main(a):
     if a.browser:
         await c.start_browser()
 
+    gate = asyncio.Semaphore(8)
+
     async def one(p):
         site = web.get(p.get("schoolId") or "") or web.get("district:" + p["districtId"])
         try:
-            res, url = await asyncio.wait_for(check(c, p, site), 180)
+            async with gate:   # the time limit starts when this check starts, not while it waits its turn
+                res, url = await asyncio.wait_for(check(c, p, site), 180)
         except Exception:
             res, url = "unreachable", ""
         con.execute("insert into checks values(?,?,?,?,?,?,?,?,?)",
