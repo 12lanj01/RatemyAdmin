@@ -1,0 +1,110 @@
+{
+ "state": "SC",
+ "districts": [
+  {
+   "id": "4500900",
+   "name": "Anderson 05",
+   "status": "found",
+   "pages": [
+    "https://www.anderson5.net/",
+    "https://www.anderson5.net/apps/pages/districtofficedirectory",
+    "https://www.anderson5.net/apps/pages/index.jsp?uREC_ID=3732672&type=d",
+    "https://www.anderson5.net/apps/pages/index.jsp?uREC_ID=3733943&type=d&pREC_ID=2720735",
+    "https://www.anderson5.net/apps/pages/index.jsp?uREC_ID=3734079&type=d&pREC_ID=2569057"
+   ],
+   "people": [
+    {
+     "name": "Shelly Blalock",
+     "title": "Executive Director for Early Childhood & Elementary",
+     "where": "district",
+     "source": "https://www.anderson5.net/apps/pages/districtofficedirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Taria McIntosh",
+     "title": "Director of Secondary Curriculum and Professional Learning",
+     "where": "district",
+     "source": "https://www.anderson5.net/apps/pages/districtofficedirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Sherry Collins",
+     "title": "Executive Director of Accountability & Secondary Instruction",
+     "where": "district",
+     "source": "https://www.anderson5.net/apps/pages/districtofficedirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura O'Laughlin, Ph.D.",
+     "title": "Executive Director of Special Services",
+     "where": "district",
+     "source": "https://www.anderson5.net/apps/pages/districtofficedirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Lipscomb, Ph.D.",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.anderson5.net/apps/pages/districtofficedirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Marie Marchant",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.anderson5.net/apps/pages/districtofficedirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Denise Savidge",
+     "title": "Director of Grants & Special Projects/Homeless and Foster Care Liaison",
+     "where": "district",
+     "source": "https://www.anderson5.net/apps/pages/districtofficedirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Erin Pickens, RN",
+     "title": "Director of Nursing Services",
+     "where": "district",
+     "source": "https://www.anderson5.net/apps/pages/districtofficedirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kristi Goldsmith, RN",
+     "title": "Coordinator of Nursing Services",
+     "where": "district",
+     "source": "https://www.anderson5.net/apps/pages/districtofficedirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Courtney Harmon",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.anderson5.net/apps/pages/index.jsp?uREC_ID=3732672&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Hannah Arnold",
+     "title": "Director of CTE, Mental Health, and Behavioral Support Services",
+     "where": "district",
+     "source": "https://www.anderson5.net/apps/pages/index.jsp?uREC_ID=3734079&type=d&pREC_ID=2569057",
+     "confidence": "high"
+    },
+    {
+     "name": "Lane Thornton",
+     "title": "Director of Academic Support Services and Professional Learning",
+     "where": "district",
+     "source": "https://www.anderson5.net/apps/pages/index.jsp?uREC_ID=3734079&type=d&pREC_ID=2569057",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

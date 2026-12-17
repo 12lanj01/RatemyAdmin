@@ -1,0 +1,308 @@
+{
+ "state": "IN",
+ "districts": [
+  {
+   "id": "1800420",
+   "name": "Baugo Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.baugo.org/",
+    "https://www.baugo.org/about/departments",
+    "https://www.baugo.org/about/contact_us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800690",
+   "name": "North Harrison Com School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhcs.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1801560",
+   "name": "Centerville-Abington Com Schs",
+   "status": "thin_page",
+   "pages": [
+    "http://www.centerville.k12.in.us/.well-known/sgcaptcha/?r=%2F&y=ipc:18.214.123.177:1797462102.329"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'centerville.k12.in.us Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and ena'"
+  },
+  {
+   "id": "1802040",
+   "name": "Northwestern School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nwsc.k12.in.us/",
+    "https://www.nwsc.k12.in.us/o/northwestern-school-corporation/browse/56833",
+    "https://www.nwsc.k12.in.us/o/northwestern-school-corporation/browse/56834",
+    "https://www.nwsc.k12.in.us/o/northwestern-school-corporation/browse/56835"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1802550",
+   "name": "Danville Community School Corp",
+   "status": "thin_page",
+   "pages": [
+    "https://www.danville.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.danville.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "1802610",
+   "name": "Decatur County Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.decaturco.k12.in.us/",
+    "https://www.decaturco.k12.in.us/central-office-administration",
+    "https://www.decaturco.k12.in.us/curriculum",
+    "https://www.decaturco.k12.in.us/departments",
+    "https://www.decaturco.k12.in.us/special-education"
+   ],
+   "people": [
+    {
+     "name": "Angel Hocker",
+     "title": "Director of Learning",
+     "where": "district",
+     "source": "https://www.decaturco.k12.in.us/central-office-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Jason Holland",
+     "title": "Director of Special Education and District Psychologist",
+     "where": "district",
+     "source": "https://www.decaturco.k12.in.us/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1802940",
+   "name": "East Gibson School Corporation",
+   "status": "found",
+   "pages": [
+    "https://www.egsc.k12.in.us/",
+    "https://www.egsc.k12.in.us/fine_arts_eca/w_m_music_department",
+    "https://www.egsc.k12.in.us/athletics_page/contact_us_",
+    "https://www.egsc.k12.in.us/staff_directory"
+   ],
+   "people": [
+    {
+     "name": "Jeremy Marshall",
+     "title": "EGSC Athletic Director",
+     "where": "district",
+     "source": "https://www.egsc.k12.in.us/athletics_page/contact_us_",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Shane Brown",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.egsc.k12.in.us/staff_directory",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": "skip https://www.egsc.k12.in.us/schools/wood_memorial_j_h/wood_memorial_music_department: Error; "
+  },
+  {
+   "id": "1803060",
+   "name": "DeKalb Co Eastern Com Sch Dist",
+   "status": "found",
+   "pages": [
+    "https://dekalbeastern.com/",
+    "https://dekalbeastern.com/about/meet-our-administration",
+    "https://dekalbeastern.com/departments/athletics",
+    "https://dekalbeastern.com/departments/career-technical-education",
+    "https://dekalbeastern.com/departments/departments"
+   ],
+   "people": [
+    {
+     "name": "Aaron Willard",
+     "title": "Athletic Director",
+     "where": "Eastside Jr/Sr High School",
+     "source": "https://dekalbeastern.com/departments/athletics",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Kitchen",
+     "title": "Athletic Director",
+     "where": "Eastside Jr/Sr High School",
+     "source": "https://dekalbeastern.com/about/meet-our-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1803090",
+   "name": "Eastern Greene Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.egreene.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.egreene.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1803210",
+   "name": "Shelby Eastern Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.ses.k12.in.us/\", waiting until \"domcontentloade"
+  },
+  {
+   "id": "1803300",
+   "name": "Elwood Community School Corp",
+   "status": "thin_page",
+   "pages": [
+    "http://www.elwood.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "1803480",
+   "name": "Fairfield Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fairfield.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1803960",
+   "name": "Greater Jasper Consolidated Schs",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gjcs.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gjcs.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1804080",
+   "name": "Greensburg Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.greensburg.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.greensburg.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "1804170",
+   "name": "Griffith Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.griffith.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.griffith.k12.in.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "1804470",
+   "name": "Western School Corporation",
+   "status": "found",
+   "pages": [
+    "https://www.western.k12.in.us/",
+    "https://www.western.k12.in.us/312717_2",
+    "https://www.western.k12.in.us/contact",
+    "https://www.western.k12.in.us/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Aaron Hyman",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.western.k12.in.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1804620",
+   "name": "River Forest Community Sch Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rfcsc.k12.in.us/riverforest/site/default.asp"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1805700",
+   "name": "Lawrenceburg Community School Corp",
+   "status": "found",
+   "pages": [
+    "https://www.lburg.k12.in.us/",
+    "https://www.lburg.k12.in.us/page/central-office-staff",
+    "https://www.lburg.k12.in.us/page/student-services",
+    "https://www.lburg.k12.in.us/page/contact-us",
+    "https://www.lburg.k12.in.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Andrea Spaeth",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.lburg.k12.in.us/page/central-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Spaeth",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.lburg.k12.in.us/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Spaeth",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.lburg.k12.in.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1806080",
+   "name": "MSD Warren County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.msdwarco.k12.in.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1806090",
+   "name": "Maconaquah School Corp",
+   "status": "none_listed",
+   "pages": [
+    "https://www.maconaquah.k12.in.us/",
+    "https://www.maconaquah.k12.in.us/apps/pages/index.jsp?uREC_ID=3791535&type=d&pREC_ID=2450617",
+    "https://www.maconaquah.k12.in.us/apps/pages/index.jsp?uREC_ID=3792694&type=d&pREC_ID=2700275",
+    "https://www.maconaquah.k12.in.us/apps/staff",
+    "https://www.maconaquah.k12.in.us/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "state": "OH",
+ "districts": [
+  {
+   "id": "3904393",
+   "name": "Eaton Community City",
+   "status": "found",
+   "pages": [
+    "https://www.eaton.k12.oh.us/",
+    "https://www.eaton.k12.oh.us/departments",
+    "https://www.eaton.k12.oh.us/special-education-services",
+    "https://www.eaton.k12.oh.us/student-services",
+    "http://eaton.k12.oh.us/53392"
+   ],
+   "people": [
+    {
+     "name": "Melissa Dixon",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.eaton.k12.oh.us/special-education-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Pearson",
+     "title": "Gifted Supervisor",
+     "where": "district",
+     "source": "https://www.eaton.k12.oh.us/special-education-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Keri Osswald",
+     "title": "Title Coordinator",
+     "where": "district",
+     "source": "https://www.eaton.k12.oh.us/special-education-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904397",
+   "name": "Fairview Park City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fairviewparkschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fairviewparkschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "3904402",
+   "name": "Galion City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.galionschools.org/",
+    "https://www.galionschools.org/o/gcs/page/pbis-dlt"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904406",
+   "name": "Girard City School District",
+   "status": "found",
+   "pages": [
+    "https://www.girardcityschools.org/",
+    "https://www.girardcityschools.org/about-5",
+    "https://www.girardcityschools.org/board-office"
+   ],
+   "people": [
+    {
+     "name": "Nicolas Cochran",
+     "title": "Athletic/Activities Director",
+     "where": "district",
+     "source": "https://www.girardcityschools.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Bill Young",
+     "title": "Curriculum & Support Services Coordinator",
+     "where": "district",
+     "source": "https://www.girardcityschools.org/board-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Krumpak",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.girardcityschools.org/board-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904409",
+   "name": "Greenville City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.greenville.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.greenville.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904411",
+   "name": "Heath City",
+   "status": "found",
+   "pages": [
+    "https://www.heath.k12.oh.us/",
+    "https://www.heath.k12.oh.us/Administration.aspx",
+    "https://www.heath.k12.oh.us/AthleticDepartmentStaff.aspx",
+    "https://www.heath.k12.oh.us/SpecialEducation.aspx",
+    "https://www.heath.k12.oh.us/StudentSupport.aspx"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Wood",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.heath.k12.oh.us/SpecialEducation.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Justin Smith",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.heath.k12.oh.us/AthleticDepartmentStaff.aspx",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904425",
+   "name": "London City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.london.k12.oh.us/",
+    "https://www.london.k12.oh.us/o/london-city-schools/page/district-interim-superintendent"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904428",
+   "name": "Madeira City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.madeiracityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.madeiracityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "3904431",
+   "name": "Mariemont City",
+   "status": "found",
+   "pages": [
+    "https://www.mariemontschools.org/",
+    "https://www.mariemontschools.org/DistrictDepartments.aspx"
+   ],
+   "people": [
+    {
+     "name": "Shannon Kromer",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.mariemontschools.org/DistrictDepartments.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Sugerman",
+     "title": "Director of Student Leadership & Experiential Learning",
+     "where": "district",
+     "source": "https://www.mariemontschools.org/DistrictDepartments.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Colleen Herking",
+     "title": "Gifted Intervention Specialist / Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.mariemontschools.org/DistrictDepartments.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily James",
+     "title": "Literacy Support Specialist / Coordinator of Global Learning and Initiatives",
+     "where": "district",
+     "source": "https://www.mariemontschools.org/DistrictDepartments.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda McHugh",
+     "title": "Interim Director of Student Services",
+     "where": "district",
+     "source": "https://www.mariemontschools.org/DistrictDepartments.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Trevor Block",
+     "title": "Assistant Principal / Director of Data and Assessment",
+     "where": "district",
+     "source": "https://www.mariemontschools.org/DistrictDepartments.aspx",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904447",
+   "name": "New Lexington School District",
+   "status": "found",
+   "pages": [
+    "https://www.nlpanthers.org/",
+    "https://www.nlpanthers.org/Departments.aspx",
+    "https://www.nlpanthers.org/Sped.aspx"
+   ],
+   "people": [
+    {
+     "name": "Angela Stenson",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.nlpanthers.org/Sped.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904449",
+   "name": "Niles City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nilescityschools.org/",
+    "https://www.nilescityschools.org/Departments.aspx",
+    "https://www.nilescityschools.org/TechnologyDepartment.aspx",
+    "https://www.nilescityschools.org/contactus.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904450",
+   "name": "North Canton City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.northcantonschools.org/",
+    "https://www.northcantonschools.org/11282_3",
+    "https://www.northcantonschools.org/11341_3",
+    "https://www.northcantonschools.org/11361_3",
+    "https://www.northcantonschools.org/11362_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904451",
+   "name": "North College Hill City",
+   "status": "none_listed",
+   "pages": [
+    "http://www.northcollegehill.org/",
+    "http://www.northcollegehill.org/CivicAlerts.aspx?AID=167",
+    "http://www.northcollegehill.org/CivicAlerts.aspx?AID=175",
+    "http://www.northcollegehill.org/CivicAlerts.aspx?AID=180",
+    "http://www.northcollegehill.org/CivicAlerts.aspx?AID=192"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904455",
+   "name": "Norton City",
+   "status": "found",
+   "pages": [
+    "https://www.nortonschools.org/",
+    "https://www.nortonschools.org/CurriculumInstruction.aspx",
+    "https://www.nortonschools.org/StudentServicesSpecialEducation.aspx",
+    "https://www.nortonschools.org/TechnologyDepartment.aspx",
+    "https://www.nortonschools.org/StaffDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Amy Olivieri",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.nortonschools.org/CurriculumInstruction.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Olivieri",
+     "title": "Coordinator of Federal Programs",
+     "where": "district",
+     "source": "https://www.nortonschools.org/CurriculumInstruction.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Olivieri",
+     "title": "District Testing Coordinator",
+     "where": "district",
+     "source": "https://www.nortonschools.org/CurriculumInstruction.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Cutright",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.nortonschools.org/StudentServicesSpecialEducation.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "T. Dobbins",
+     "title": "Director of Athletics & Support Services",
+     "where": "district",
+     "source": "https://www.nortonschools.org/StaffDirectory.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "T. Ebner",
+     "title": "Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.nortonschools.org/StaffDirectory.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904461",
+   "name": "Orrville City",
+   "status": "found",
+   "pages": [
+    "https://www.orrvilleschools.org/",
+    "https://www.orrvilleschools.org/documents/departments/technology/745500",
+    "https://www.orrvilleschools.org/o/ocs/page/administration",
+    "https://www.orrvilleschools.org/page/assissuperintendent-copy"
+   ],
+   "people": [
+    {
+     "name": "Joe Rubino",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.orrvilleschools.org/page/assissuperintendent-copy",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Wilson",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.orrvilleschools.org/page/assissuperintendent-copy",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904465",
+   "name": "Port Clinton City",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904472",
+   "name": "St Marys City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.smriders.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904500",
+   "name": "Warrensville Heights City",
+   "status": "found",
+   "pages": [
+    "https://www.warrensville.k12.oh.us/",
+    "https://www.warrensville.k12.oh.us/o/whcsd/page/departments-directory",
+    "https://www.warrensville.k12.oh.us/o/whcsd/page/leadership",
+    "https://www.warrensville.k12.oh.us/o/whcsd/page/office-of-exceptional-children-special-education-gifted",
+    "https://www.warrensville.k12.oh.us/page/curriculum-instruction"
+   ],
+   "people": [
+    {
+     "name": "Jamie Lindsay",
+     "title": "Director, Special Education",
+     "where": "district",
+     "source": "https://www.warrensville.k12.oh.us/o/whcsd/page/office-of-exceptional-children-special-education-gifted",
+     "confidence": "high"
+    },
+    {
+     "name": "Brenda Harriss",
+     "title": "Primary Academic Coord.",
+     "where": "district",
+     "source": "https://www.warrensville.k12.oh.us/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth T. Nickerson, M.Ed",
+     "title": "Data & Assessment Coord.",
+     "where": "district",
+     "source": "https://www.warrensville.k12.oh.us/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Bret Wilson",
+     "title": "STEAM Coordinator",
+     "where": "district",
+     "source": "https://www.warrensville.k12.oh.us/page/curriculum-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904502",
+   "name": "Wellston City",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904506",
+   "name": "Westlake City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wlake.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wlake.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  }
+ ]
+}

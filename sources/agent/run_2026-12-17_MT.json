@@ -1,0 +1,215 @@
+{
+ "state": "MT",
+ "districts": [
+  {
+   "id": "3022710",
+   "name": "Roberts K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "http://www.robertsrockets.org/",
+    "http://www.robertsrockets.org/index.php/district-information/staff-directory",
+    "http://www.robertsrockets.org/index.php/district-information/staff-directory?view=article&id=25:newsletters&catid=2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3022920",
+   "name": "Rosebud K-12",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/site/rosebudhs12",
+    "https://sites.google.com/site/rosebudhs12/home/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3023160",
+   "name": "Roy K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "http://roy.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3023340",
+   "name": "Ryegate K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ryegateschool.com/",
+    "https://www.ryegateschool.com/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3024200",
+   "name": "Sidney Elem",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://mt01001320.schoolwires.net/\nCall log:\nnavigating to \"http://mt01001320.s"
+  },
+  {
+   "id": "3024300",
+   "name": "Sun River Valley Elem",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3024930",
+   "name": "St Regis K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stregisschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3024990",
+   "name": "Stanford K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stanfordmtschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3025320",
+   "name": "Sunburst K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sunburst.k12.mt.us/",
+    "https://www.sunburst.k12.mt.us/page/district-leadership",
+    "https://www.sunburst.k12.mt.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3025470",
+   "name": "Superior K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ssd3.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3025950",
+   "name": "Terry K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://terryschools.org/",
+    "https://terryschools.org/prairie-view-curriculum-consortium"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3026730",
+   "name": "Twin Bridges K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.twinbridges.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3026880",
+   "name": "Ulm Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ulmschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3027270",
+   "name": "Victor K-12 Schools",
+   "status": "found",
+   "pages": [
+    "https://www.victor.k12.mt.us/",
+    "https://www.victor.k12.mt.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Dori Peltier",
+     "title": "Title Coordinator & KU-5 Instructional Coach",
+     "where": "district",
+     "source": "https://www.victor.k12.mt.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3027630",
+   "name": "West Yellowstone K-12",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.westyellowstone.k12.mt.us/\nCall log:\nnavigating to \"http://www.westy"
+  },
+  {
+   "id": "3027730",
+   "name": "Westby K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westbyschool.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3027930",
+   "name": "Whitewater K-12 Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.whitewater.k12.mt.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.whitewater.k12.mt.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3028020",
+   "name": "Wibaux K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wibauxschools.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3028380",
+   "name": "Winifred K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.winifred.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3028470",
+   "name": "Winnett K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.winnettschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

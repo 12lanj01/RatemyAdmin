@@ -1,0 +1,367 @@
+{
+ "state": "ME",
+ "districts": [
+  {
+   "id": "2313590",
+   "name": "Westmanland Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.schoolunion122.net/",
+    "https://www.schoolunion122.net/administrator-documents",
+    "https://www.schoolunion122.net/central-office",
+    "https://www.schoolunion122.net/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Karla Michaud",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.schoolunion122.net/central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Karla Michaud",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.schoolunion122.net/central-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2314834",
+   "name": "Burlington Public Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.burlingtonme.com/\", waiting until \"domcontentlo"
+  },
+  {
+   "id": "2314843",
+   "name": "ME Educational Ctr for the Deaf & Hard of Hearing",
+   "status": "thin_page",
+   "pages": [
+    "http://www.mecdhh.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "2314847",
+   "name": "Child Development Services",
+   "status": "none_listed",
+   "pages": [
+    "https://www.maine.gov/doe/cds"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2307140",
+   "name": "Kittery Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.kitteryschools.com/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.kitteryschools.com/central-office-staff",
+    "https://www.kitteryschools.com/curriculum",
+    "https://www.kitteryschools.com/curriculum/k-12-learning-expectations"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jill Pinard",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.kitteryschools.com/central-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Josie Chadbourne",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.kitteryschools.com/central-office-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2307530",
+   "name": "Lisbon Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.lisbonschoolsme.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.lisbonschoolsme.org/79943_4",
+    "https://www.lisbonschoolsme.org/curriculum",
+    "https://www.lisbonschoolsme.org/curriculum-and-assessment"
+   ],
+   "people": [
+    {
+     "name": "Julie Colello Nichols",
+     "title": "Director of Curriculum, Instruction and Assessment",
+     "where": "district",
+     "source": "https://www.lisbonschoolsme.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Julie Nichols",
+     "title": "Director of Curriculum, Instruction and Assessment",
+     "where": "district",
+     "source": "https://www.lisbonschoolsme.org/curriculum-and-assessment",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2310980",
+   "name": "RSU 87/MSAD 23",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rsu87.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2311010",
+   "name": "RSU 88/MSAD 24",
+   "status": "none_listed",
+   "pages": [
+    "https://www.msad24.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.msad24.org/home"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2311100",
+   "name": "MSAD 27",
+   "status": "found",
+   "pages": [
+    "https://www.sad27.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.sad27.org/o/msad27/page/central-office",
+    "https://www.sad27.org/o/msad27/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Julia Kelly",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.sad27.org/o/msad27/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2311310",
+   "name": "RSU 33/MSAD 33",
+   "status": "none_listed",
+   "pages": [
+    "https://www.msad33.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2312100",
+   "name": "Education in Unorganized Terr",
+   "status": "none_listed",
+   "pages": [
+    "https://www.maine.gov/doe/schools/eut",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2313970",
+   "name": "Winthrop Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.winthropschools.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314440",
+   "name": "RSU 64/MSAD 64",
+   "status": "found",
+   "pages": [
+    "https://www.rsu64schools.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.rsu64schools.org/page/department-of-labor-inspection-2023",
+    "https://www.rsu64schools.org/page/district-information-curriculum-instruction-assessment",
+    "https://www.rsu64schools.org/page/district-information-curriculum-instruction-assessment-assessment-resources"
+   ],
+   "people": [
+    {
+     "name": "Monica Sabine",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.rsu64schools.org/page/district-information-curriculum-instruction-assessment",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2314470",
+   "name": "RSU 63/MSAD 63",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rsu63.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314530",
+   "name": "MSAD 46",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aos94.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.aos94.org/",
+    "https://www.aos94.org/central-office-2/",
+    "https://www.aos94.org/central-office-2/curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314560",
+   "name": "RSU 59/MSAD 59",
+   "status": "none_listed",
+   "pages": [
+    "https://www.msad59.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://msad59.org/departments/district-nurse",
+    "https://msad59.org/departments/food-service",
+    "https://msad59.org/departments/guidance-departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314777",
+   "name": "RSU 67",
+   "status": "found",
+   "pages": [
+    "https://www.rsu67.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.rsu67.org/page/curriculum",
+    "https://www.rsu67.org/page/rsu-67-special-services"
+   ],
+   "people": [
+    {
+     "name": "Heather Rockwell, Ed.D.",
+     "title": "Director of Curriculum and Academic Achievement",
+     "where": "district",
+     "source": "https://www.rsu67.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Bridgham",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.rsu67.org/page/rsu-67-special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Elvia Malcolm",
+     "title": "IEP Coordinator",
+     "where": "district",
+     "source": "https://www.rsu67.org/page/rsu-67-special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2314778",
+   "name": "RSU 26",
+   "status": "found",
+   "pages": [
+    "https://www.rsu26.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.rsu26.org/programs/Curriculum",
+    "https://www.rsu26.org/programs/special_services",
+    "https://www.rsu26.org/about_us/contact_school"
+   ],
+   "people": [
+    {
+     "name": "Kerri Wyman",
+     "title": "Director of Learning",
+     "where": "district",
+     "source": "https://www.rsu26.org/programs/Curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Cyr",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.rsu26.org/programs/special_services",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Conley",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.rsu26.org/programs/special_services",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Smith",
+     "title": "Director of Learning",
+     "where": "district",
+     "source": "https://www.rsu26.org/about_us/contact_school",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Cyr",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.rsu26.org/about_us/contact_school",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2314784",
+   "name": "RSU 23",
+   "status": "none_listed",
+   "pages": [
+    "http://www.rsu23.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2314791",
+   "name": "RSU 20",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rsu20.org/",
+    "https://neo.maine.gov/DOE/neo/Supersearch/ContactSearch/StaffSearchByNonTeachingPosition",
+    "https://www.rsu20.org/apps/pages/index.jsp?uREC_ID=2235750&type=d&pREC_ID=2557889",
+    "https://www.rsu20.org/apps/pages/index.jsp?uREC_ID=2235750&type=d&pREC_ID=2557903",
+    "https://www.rsu20.org/apps/pages/index.jsp?uREC_ID=2241259&type=d&pREC_ID=2202325"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,423 @@
+{
+ "state": "WA",
+ "districts": [
+  {
+   "id": "5306930",
+   "name": "Pullman School District",
+   "status": "found",
+   "pages": [
+    "https://www.pullmanschools.org/",
+    "https://www.pullmanschools.org/departments",
+    "https://www.pullmanschools.org/special-services",
+    "https://www.pullmanschools.org/contact",
+    "https://www.pullmanschools.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Dominick Ventresco",
+     "title": "Assistant Director of Special Services",
+     "where": "district",
+     "source": "https://www.pullmanschools.org/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5307020",
+   "name": "Quillayute Valley School District",
+   "status": "found",
+   "pages": [
+    "https://www.qvschools.org/",
+    "https://www.qvschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Erin Hendrickson",
+     "title": "Health Services Coordinator/School Nurse",
+     "where": "district",
+     "source": "https://www.qvschools.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5307650",
+   "name": "San Juan Island School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sjisd.wednet.edu/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sjisd.wednet.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "5307830",
+   "name": "Sequim School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sequimschools.org/",
+    "https://www.sequimschools.org/article/3652668",
+    "https://www.sequimschools.org/documents/departments/business-operations/2025-2026-f195-budget-and-four-year-forecast/25041543",
+    "https://www.sequimschools.org/documents/departments/health-services/parent-forms-for-student-health-conditions/25044270",
+    "https://www.sequimschools.org/documents/departments/nutrition-services/24-25-request-for-proposal/25043760"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5308460",
+   "name": "Steilacoom Hist. School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.steilacoom.k12.wa.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.steilacoom.k12.wa.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "5300008",
+   "name": "Northwest Educational Service District 189",
+   "status": "found",
+   "pages": [
+    "https://www.nwesd.org/",
+    "https://www.nwesd.org/about/leadership/",
+    "https://www.nwesd.org/administrative-services/",
+    "https://www.nwesd.org/student_leadership/",
+    "https://www.nwesd.org/the-current/leadership-aesa-conference-2026/"
+   ],
+   "people": [
+    {
+     "name": "Jodie DesBiens",
+     "title": "Executive Director of Student Services & District Safety",
+     "where": "district",
+     "source": "https://www.nwesd.org/about/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dawn Cottnair",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.nwesd.org/about/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Natalie Gustafson",
+     "title": "Director of Behavioral Health & Prevention Services",
+     "where": "district",
+     "source": "https://www.nwesd.org/about/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Michelle Roper",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.nwesd.org/about/leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5303090",
+   "name": "Goldendale School District",
+   "status": "thin_page",
+   "pages": [
+    "https://goldendaleschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'goldendaleschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "5303990",
+   "name": "Kettle Falls School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kfschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5305370",
+   "name": "East Valley School District (Yakima)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.evsd90.org/",
+    "https://www.evsd90.org/256695_3",
+    "https://www.evsd90.org/430229_2",
+    "https://www.evsd90.org/departments",
+    "https://www.evsd90.org/special-educaiton-records-request"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5307440",
+   "name": "Riverside School District",
+   "status": "found",
+   "pages": [
+    "https://www.riversidesd.org/",
+    "https://www.riversidesd.org/apps/pages/index.jsp?uREC_ID=2791184&type=d",
+    "https://www.riversidesd.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "SAMANTHA GRIGGS",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.riversidesd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "CLINT HULL",
+     "title": "Director of Learning Programs and Operations",
+     "where": "district",
+     "source": "https://www.riversidesd.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5307470",
+   "name": "Rochester School District",
+   "status": "found",
+   "pages": [
+    "https://www.rochester.wednet.edu/",
+    "https://www.rochester.wednet.edu/events?id=68765120"
+   ],
+   "people": [
+    {
+     "name": "Russell Rice",
+     "title": "Interim Director of Curriculum & Technology",
+     "where": "district",
+     "source": "https://www.rochester.wednet.edu/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5308190",
+   "name": "South Whidbey School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sw.wednet.edu/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sw.wednet.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "5309300",
+   "name": "Vashon Island School District",
+   "status": "found",
+   "pages": [
+    "https://www.vashonsd.org/",
+    "https://www.vashonsd.org/51806_4",
+    "https://www.vashonsd.org/curriculum",
+    "https://www.vashonsd.org/departments",
+    "https://www.vashonsd.org/district-leadership"
+   ],
+   "people": [
+    {
+     "name": "Karen James",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.vashonsd.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Kareem Greenidge",
+     "title": "District Data Security Manager and Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.vashonsd.org/curriculum",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Anna Marie Dufault",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.vashonsd.org/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "John Erickson",
+     "title": "Principal/CTE Director",
+     "where": "Vashon Island High School",
+     "source": "https://www.vashonsd.org/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Olney",
+     "title": "Assistant Principal/Athletic Director",
+     "where": "Vashon Island High School",
+     "source": "https://www.vashonsd.org/district-leadership",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5300010",
+   "name": "Educational Service District 101",
+   "status": "found",
+   "pages": [
+    "https://www.esd101.net/",
+    "https://www.esd101.net/about/senior",
+    "https://www.esd101.net/learning/special_education",
+    "https://www.esd101.net/learning/special_education/cooperative_services",
+    "https://www.esd101.net/learning/special_education/cooperative_services/"
+   ],
+   "people": [
+    {
+     "name": "Connie Kliewer",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.esd101.net/learning/special_education",
+     "confidence": "high"
+    },
+    {
+     "name": "Lindsay Hicks-Frazer",
+     "title": "Inclusionary Practices Coordinator",
+     "where": "district",
+     "source": "https://www.esd101.net/learning/special_education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5300690",
+   "name": "Brewster School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.brewster.wednet.edu/"
+   ],
+   "people": [],
+   "note": "title: 'Reconnect Your Domain | Wix.com'; text: \"Create a Website This domain isn't connected to a site If this domain is yours, head to the Domains page in your Wix dashboard. Dreaming of your own domain? Cla\""
+  },
+  {
+   "id": "5300720",
+   "name": "Bridgeport School District",
+   "status": "found",
+   "pages": [
+    "https://www.bridgeport.wednet.edu/",
+    "https://www.bridgeport.wednet.edu/page/family-leadership-institute",
+    "https://www.bridgeport.wednet.edu/page/special-education",
+    "https://www.bridgeport.wednet.edu/page/contact-us",
+    "https://www.bridgeport.wednet.edu/page/health-services"
+   ],
+   "people": [
+    {
+     "name": "Raelynn Dezellem",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.bridgeport.wednet.edu/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Hanna Coffman",
+     "title": "Special Programs Director",
+     "where": "district",
+     "source": "https://www.bridgeport.wednet.edu/page/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5300840",
+   "name": "Cape Flattery School District",
+   "status": "found",
+   "pages": [
+    "https://www.cfsd401.org/",
+    "https://www.cfsd401.org/330559_2",
+    "https://www.cfsd401.org/departments",
+    "https://www.cfsd401.org/302841_2",
+    "https://www.cfsd401.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Dwayne Johnson",
+     "title": "District Athletic Director",
+     "where": "district",
+     "source": "https://www.cfsd401.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Katherine Jordan",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.cfsd401.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5300990",
+   "name": "Castle Rock School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.crschools.org/",
+    "https://www.crschools.org/",
+    "https://www.crschools.org/district/payroll_department/",
+    "https://www.crschools.org/district/special_education/",
+    "https://www.crschools.org/parents/students/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5301290",
+   "name": "Chimacum School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.csd49.org/",
+    "https://www.csd49.org/o/csd/page/enrollment-department-home",
+    "https://www.csd49.org/page/curriculum",
+    "https://www.csd49.org/page/enrollment-department-home",
+    "https://www.csd49.org/page/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5301350",
+   "name": "Cle Elum-Roslyn School District",
+   "status": "found",
+   "pages": [
+    "https://www.cersd.org/",
+    "https://www.cersd.org/page/contact-us",
+    "https://www.cersd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Carrieanne Selzler",
+     "title": "Special Programs Director",
+     "where": "district",
+     "source": "https://www.cersd.org/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Brian Avery",
+     "title": "CTE Director & Dean of Students",
+     "where": "Cle Elum-Roslyn High School",
+     "source": "https://www.cersd.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "state": "AR",
+ "districts": [
+  {
+   "id": "0502880",
+   "name": "BEEBE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.beebebadgers.org/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Brandy Dillin",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.beebebadgers.org/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0503030",
+   "name": "PEA RIDGE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.pearidgek12.com/",
+    "https://www.pearidgek12.com/campus-administration",
+    "https://www.pearidgek12.com/departments",
+    "https://www.pearidgek12.com/district-leadership"
+   ],
+   "people": [
+    {
+     "name": "Darah Bennett",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.pearidgek12.com/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Laurie Jennings",
+     "title": "CTE/Communications Director",
+     "where": "district",
+     "source": "https://www.pearidgek12.com/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Kevin Downing",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.pearidgek12.com/district-leadership",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0503640",
+   "name": "BROOKLAND SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brooklandbearcats.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0506060",
+   "name": "CAMDEN FAIRVIEW SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://cfsd.k12.ar.us/",
+    "https://cfsd.k12.ar.us/curriculum-and-instruction",
+    "https://cfsd.k12.ar.us/departments",
+    "https://cfsd.k12.ar.us/special-education"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0506270",
+   "name": "FORREST CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.mustang.grsc.k12.ar.us/",
+    "https://www.mustang.grsc.k12.ar.us/administrator-directory",
+    "https://www.mustang.grsc.k12.ar.us/arkansas-department-of-education-ad",
+    "https://www.mustang.grsc.k12.ar.us/departments"
+   ],
+   "people": [
+    {
+     "name": "Coleman, Carreather",
+     "title": "District Truancy Officer / District Fine Arts Director",
+     "where": "district",
+     "source": "https://www.mustang.grsc.k12.ar.us/administrator-directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Harvey, Kara",
+     "title": "GT Coordinator",
+     "where": "district",
+     "source": "https://www.mustang.grsc.k12.ar.us/administrator-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Lee, Jana",
+     "title": "Special Services LEA Supervisor",
+     "where": "district",
+     "source": "https://www.mustang.grsc.k12.ar.us/administrator-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan, Vivian",
+     "title": "Supervisor of Kindergarten & P.I.P.",
+     "where": "district",
+     "source": "https://www.mustang.grsc.k12.ar.us/administrator-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Wilson, Sharon",
+     "title": "Federal Programs Coordinator",
+     "where": "district",
+     "source": "https://www.mustang.grsc.k12.ar.us/administrator-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0506990",
+   "name": "GREENWOOD SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.greenwoodk12.com/",
+    "https://www.greenwoodk12.com/page/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0507380",
+   "name": "HARRISON SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.harrisongoblins.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0508670",
+   "name": "LAKESIDE SCHOOL DISTRICT (Garland)",
+   "status": "found",
+   "pages": [
+    "https://lakesidesd.org/",
+    "https://lakesidesd.org/60349_3",
+    "https://lakesidesd.org/89331_2",
+    "https://lakesidesd.org/89334_2"
+   ],
+   "people": [
+    {
+     "name": "Courney Eubanks",
+     "title": "Special Services Administrator",
+     "where": "district",
+     "source": "https://lakesidesd.org/60349_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Bambi Norman",
+     "title": "504 Building Coordinator",
+     "where": "Lakeside Primary School",
+     "source": "https://lakesidesd.org/60349_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Sandy Hawkins",
+     "title": "504 Building Coordinator",
+     "where": "Lakeside Intermediate School",
+     "source": "https://lakesidesd.org/60349_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Julie Quast",
+     "title": "504 Building Coordinator",
+     "where": "Lakeside Middle School",
+     "source": "https://lakesidesd.org/60349_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Matthew Balcom",
+     "title": "504 Building Coordinator",
+     "where": "Lakeside Junior High School",
+     "source": "https://lakesidesd.org/60349_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Anthony Brunet",
+     "title": "504 Building Coordinator",
+     "where": "Lakeside High School",
+     "source": "https://lakesidesd.org/60349_3",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0509750",
+   "name": "MENA SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.menaschools.org/",
+    "https://www.menaschools.org/article/3653343",
+    "https://www.menaschools.org/page/curriculum-and-instruction",
+    "https://www.menaschools.org/page/special-services"
+   ],
+   "people": [
+    {
+     "name": "Christy Thrailkill",
+     "title": "Special Education Director/504 Supervisor",
+     "where": "district",
+     "source": "https://www.menaschools.org/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0512520",
+   "name": "SOUTH CONWAY COUNTY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sccsd.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0513380",
+   "name": "VALLEY VIEW SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.valleyviewschools.net/",
+    "https://www.valleyviewschools.net/documents"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500047",
+   "name": "TRUMANN SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://trumannwildcat.com/",
+    "https://trumannwildcat.com/250194_3",
+    "https://trumannwildcat.com/250213_3",
+    "https://trumannwildcat.com/250219_3"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500059",
+   "name": "ACADEMICS PLUS PUBLIC CHARTER SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.academicsplus.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500062",
+   "name": "KIPP DELTA PUBLIC SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.kippdelta.org/"
+   ],
+   "people": [
+    {
+     "name": "Danyell Rattler",
+     "title": "District Special Education Director",
+     "where": "district",
+     "source": "https://www.kippdelta.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500076",
+   "name": "OZARK MOUNTAIN SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://ozarkmountainschooldistrict.com/",
+    "https://ozarkmountainschooldistrict.com/about/administration-staff/",
+    "https://ozarkmountainschooldistrict.com/curriculum/",
+    "https://ozarkmountainschooldistrict.com/curriculum/gifted-and-talented/"
+   ],
+   "people": [
+    {
+     "name": "Melissa King",
+     "title": "Curriculum and Federal Programs Coordinator",
+     "where": "district",
+     "source": "https://ozarkmountainschooldistrict.com/about/administration-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0502250",
+   "name": "ALMA SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.almasd.net/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0502790",
+   "name": "BAUXITE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bauxiteminers.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0503150",
+   "name": "BERRYVILLE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bobcat.k12.ar.us/",
+    "https://www.bobcat.k12.ar.us/documents/administration/arra-invoices/427546",
+    "https://www.bobcat.k12.ar.us/documents/administration/rfp-proposals/427577",
+    "https://www.bobcat.k12.ar.us/page/departments"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0504110",
+   "name": "GENOA CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://dragons1.k12.ar.us/",
+    "https://dragons1.k12.ar.us/27000_1",
+    "https://dragons1.k12.ar.us/27002_1",
+    "https://dragons1.k12.ar.us/84248_2"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0504890",
+   "name": "DANVILLE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://dps-littlejohns.net/",
+    "https://dps-littlejohns.net/10668_1",
+    "https://dps-littlejohns.net/85681_2",
+    "http://www.dps-littlejohns.net/30487"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  }
+ ]
+}

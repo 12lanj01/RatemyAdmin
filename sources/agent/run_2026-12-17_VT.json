@@ -1,0 +1,263 @@
+{
+ "state": "VT",
+ "districts": [
+  {
+   "id": "5000414",
+   "name": "Granville Hancock Unified School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.owsu.org/\nCall log:\nnavigating to \"http://www.owsu.org/\", waiting un"
+  },
+  {
+   "id": "5000415",
+   "name": "Northeast Kingdom Choice School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ensuvt.org/NEK/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5009330",
+   "name": "Winhall School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brsu.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5099901",
+   "name": "Mt. Abraham Unified School District",
+   "status": "found",
+   "pages": [
+    "https://www.mausd.org/",
+    "https://www.mausd.org/apps/pages/index.jsp?uREC_ID=1793889&type=d",
+    "https://www.mausd.org/apps/pages/index.jsp?uREC_ID=1794148&type=d&pREC_ID=1965921",
+    "https://www.mausd.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "John Amory",
+     "title": "ELP (Expanded Learning Program) Co-Director",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Amanda Chesley Park",
+     "title": "ELP (Expanded Learning Program) Co-Director",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jenna Bisset",
+     "title": "Social Emotional Learning and Equity Coordinator",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Carolyn Brown",
+     "title": "Transition Coordinator: BEE, BES, LCS, MCS, RES",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Susan Bruhl",
+     "title": "Early Intervention & Prevention Coordinator",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Beth McGeorge",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sheena Ronark",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Juli Reiderer",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.mausd.org/apps/pages/index.jsp?uREC_ID=1793889&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5099902",
+   "name": "Addison Northwest Supervisory District",
+   "status": "thin_page",
+   "pages": [
+    "https://anwsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'anwsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website veri'"
+  },
+  {
+   "id": "5099903",
+   "name": "Addison Central Supervisory District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_ADDRESS_UNREACHABLE at http://www.acsu.k12.vt.us/\nCall log:\nnavigating to \"http://www.acsu.k12.vt.us"
+  },
+  {
+   "id": "5099904",
+   "name": "Slate Valley Unified Union School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.arsu.org/\nCall log:\nnavigating to \"http://www.arsu.org/\", waiting un"
+  },
+  {
+   "id": "5099905",
+   "name": "Southwest Vermont Supervisory Union",
+   "status": "thin_page",
+   "pages": [
+    "https://www.svsu.org/education/district/district.php?sectionid=1"
+   ],
+   "people": [],
+   "note": "title: '403 Forbidden'; text: '403 Forbidden'"
+  },
+  {
+   "id": "5099906",
+   "name": "Bennington Rutland Supervisory Union",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brsu.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5099907",
+   "name": "Colchester Supervisory District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.csdvt.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "5099909",
+   "name": "Caledonia Central Supervisory Union",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.ccsuonline.org/\nCall log:\nnavigating to \"http://www.ccsuonline.org/\""
+  },
+  {
+   "id": "5099910",
+   "name": "Milton Supervisory District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mtsd-vt.org/",
+    "https://www.mtsd-vt.org/documents/departments/human-resources/contracts/supervision-%26-evaluation/764282",
+    "https://www.mtsd-vt.org/documents/departments/human-resources/hiring-packet/hiring-packet/764293",
+    "https://www.mtsd-vt.org/documents/departments/human-resources/hiring-packet/payroll/764286",
+    "https://www.mtsd-vt.org/documents/departments/human-resources/substitutes/764298"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5099911",
+   "name": "Saint Johnsbury Supervisory District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://district.stjsd.org/\nCall log:\nnavigating to \"http://district.stjsd.org/\""
+  },
+  {
+   "id": "5099912",
+   "name": "Mount Mansfield Unified Union School District",
+   "status": "none_listed",
+   "pages": [
+    "http://mmuusd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5099914",
+   "name": "Champlain Valley Supervisory District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.cssu.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "5099915",
+   "name": "Burlington Supervisory District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bsdvt.org/",
+    "https://www.bsdvt.org/departments/",
+    "https://www.bsdvt.org/departments/business-office/",
+    "https://www.bsdvt.org/departments/curriculum/",
+    "https://www.bsdvt.org/departments/human-resources/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5099916",
+   "name": "South Burlington Supervisory District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.district.sf.sbschools.net/\nCall log:\nnavigating to \"http://www.distr"
+  },
+  {
+   "id": "5099917",
+   "name": "Winooski Supervisory District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.wsdschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wsdschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "5099919",
+   "name": "Essex North Supervisory Union",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.essexnorth.org/\nCall log:\nnavigating to \"http://www.essexnorth.org/\""
+  },
+  {
+   "id": "5099920",
+   "name": "Franklin Northeast Supervisory Union",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fnesu.org/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

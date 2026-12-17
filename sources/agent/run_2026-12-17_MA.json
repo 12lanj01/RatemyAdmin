@@ -1,0 +1,337 @@
+{
+ "state": "MA",
+ "districts": [
+  {
+   "id": "2500562",
+   "name": "Northshore Education Consortium",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nsedu.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500573",
+   "name": "SEEM Collaborative",
+   "status": "found",
+   "pages": [
+    "https://www.seemcollaborative.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.seemcollaborative.org/apps/pages/index.jsp?uREC_ID=4397306&type=d&pREC_ID=2619453"
+   ],
+   "people": [
+    {
+     "name": "Catherine Hindle",
+     "title": "Coordinator of PD and In-District Services",
+     "where": "district",
+     "source": "https://www.seemcollaborative.org/apps/pages/index.jsp?uREC_ID=4397306&type=d&pREC_ID=2619453",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500577",
+   "name": "North River Collaborative",
+   "status": "none_listed",
+   "pages": [
+    "https://northrivercollaborative.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://northrivercollaborative.org/leadership-committees/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500580",
+   "name": "C.A.S.E. Concord Area SPED Collaborative",
+   "status": "none_listed",
+   "pages": [
+    "https://www.casecollaborative.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500581",
+   "name": "South Shore Educational Collaborative (SSEC)",
+   "status": "none_listed",
+   "pages": [
+    "http://www.ssec.org/?ki-cf-botcl=1",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2507260",
+   "name": "Marblehead",
+   "status": "none_listed",
+   "pages": [
+    "https://www.marbleheadschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2507770",
+   "name": "Middleborough",
+   "status": "none_listed",
+   "pages": [
+    "https://www.middleboro.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2508880",
+   "name": "Northborough",
+   "status": "found",
+   "pages": [
+    "https://www.nsboro.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.nsboro.k12.ma.us/158060_3",
+    "https://www.nsboro.k12.ma.us/265761_2",
+    "https://www.nsboro.k12.ma.us/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Daniel Mazur",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.nsboro.k12.ma.us/158060_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Burque",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.nsboro.k12.ma.us/158060_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Clark",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.nsboro.k12.ma.us/158060_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Henry",
+     "title": "Early Childhood Director",
+     "where": "district",
+     "source": "https://www.nsboro.k12.ma.us/158060_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Mazur",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.nsboro.k12.ma.us/265761_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Burque",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.nsboro.k12.ma.us/265761_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Clark",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.nsboro.k12.ma.us/265761_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Henry",
+     "title": "Early Childhood Director",
+     "where": "district",
+     "source": "https://www.nsboro.k12.ma.us/265761_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2509000",
+   "name": "Norton",
+   "status": "found",
+   "pages": [
+    "https://www.norton.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.norton.k12.ma.us/fire-department",
+    "https://www.norton.k12.ma.us/police-department",
+    "https://www.norton.k12.ma.us/district-staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Doreen Browne",
+     "title": "Coordinator of Health Services",
+     "where": "district",
+     "source": "https://www.norton.k12.ma.us/district-staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2509420",
+   "name": "Pembroke",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pembrokek12.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2512100",
+   "name": "Quaboag Regional",
+   "status": "none_listed",
+   "pages": [
+    "https://www.quaboagrsd.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500002",
+   "name": "Spencer-E Brookfield",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sebrsd.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.sebrsd.org/page/it-support"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500542",
+   "name": "Ayer Shirley School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.asrsd.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2502160",
+   "name": "Athol-Royalston",
+   "status": "found",
+   "pages": [
+    "https://www.arrsd.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.arrsd.org/page/athletic-staff",
+    "https://www.arrsd.org/page/technology-department"
+   ],
+   "people": [
+    {
+     "name": "Dan Bevis",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.arrsd.org/page/athletic-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2503840",
+   "name": "Concord",
+   "status": "none_listed",
+   "pages": [
+    "http://www.concordpublicschools.net/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2504800",
+   "name": "Fairhaven",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fairhavenps.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.fairhavenps.org/our_district/departments",
+    "https://www.fairhavenps.org/our_district/departments/business_department",
+    "https://www.fairhavenps.org/our_district/departments/food_services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2505130",
+   "name": "Gardner",
+   "status": "found",
+   "pages": [
+    "https://www.gardnerk12.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.gardnerk12.org/857/Programs-Departments",
+    "https://www.gardnerk12.org/868/Special-Education"
+   ],
+   "people": [
+    {
+     "name": "Joyce West",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.gardnerk12.org/868/Special-Education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2506960",
+   "name": "Littleton",
+   "status": "none_listed",
+   "pages": [
+    "https://www.littletonps.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.littletonps.org/administrative-offices/busing",
+    "https://www.littletonps.org/administrative-offices/index",
+    "https://www.littletonps.org/administrative-offices/portrait-of-a-learner"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2507050",
+   "name": "Ludlow",
+   "status": "none_listed",
+   "pages": [
+    "https://ludlowps.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://ludlowps.org/23154_1",
+    "https://ludlowps.org/78320_2",
+    "https://ludlowps.org/78326_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2509030",
+   "name": "Norwell",
+   "status": "none_listed",
+   "pages": [
+    "https://www.norwellschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,658 @@
+{
+ "state": "VA",
+ "districts": [
+  {
+   "id": "5103370",
+   "name": "Rockbridge County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rockbridge.k12.va.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rockbridge.k12.va.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "5103690",
+   "name": "Staunton City Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.staunton.k12.va.us/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5100450",
+   "name": "Bristol City Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.bvps.org/",
+    "https://www.bvps.org/page/curriculum-instruction",
+    "https://www.bvps.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Susan Phillips",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.bvps.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Melanie Young",
+     "title": "Program Director of Exceptional Learners",
+     "where": "district",
+     "source": "https://www.bvps.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Sara DeBusk",
+     "title": "Program Director of Student Services",
+     "where": "district",
+     "source": "https://www.bvps.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Jones",
+     "title": "Attendance Coordinator",
+     "where": "district",
+     "source": "https://www.bvps.org/page/curriculum-instruction",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Andrew Walden",
+     "title": "Attendance Coordinator",
+     "where": "district",
+     "source": "https://www.bvps.org/page/curriculum-instruction",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Susan Phillips",
+     "title": "ADA Coordinator for Instruction",
+     "where": "district",
+     "source": "https://www.bvps.org/page/curriculum-instruction",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5100540",
+   "name": "Buckingham County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.bcpschools.org/",
+    "https://www.bcpschools.org/o/bcps/page/curriculum-and-instruction",
+    "https://www.bcpschools.org/o/bcps/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Dr. John Ringstaff",
+     "title": "Director of Instruction",
+     "where": "district",
+     "source": "https://www.bcpschools.org/o/bcps/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Denise Bryant",
+     "title": "Coordinator of Instructional Support",
+     "where": "district",
+     "source": "https://www.bcpschools.org/o/bcps/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Hanes",
+     "title": "Director of Student Services DDOT Foster Care Liaison",
+     "where": "district",
+     "source": "https://www.bcpschools.org/o/bcps/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Grazier",
+     "title": "Director of Special Education and CSA Programs",
+     "where": "district",
+     "source": "https://www.bcpschools.org/o/bcps/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephani Jones",
+     "title": "High School Special Education Coordinator Transition Planning & Coordination",
+     "where": "district",
+     "source": "https://www.bcpschools.org/o/bcps/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5100660",
+   "name": "Caroline County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ccps.us/",
+    "https://www.ccps.us/",
+    "https://www.ccps.us/leadership",
+    "https://www.ccps.us/student-support-services",
+    "https://www.ccps.us/uncategorized/june-leadership-announcements/%20"
+   ],
+   "people": [
+    {
+     "name": "Autumn Nabors, Ed.D",
+     "title": "DIRECTOR OF SECONDARY EDUCATION",
+     "where": "district",
+     "source": "https://www.ccps.us/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Crystal Metzger",
+     "title": "DIRECTOR OF ELEMENTARY EDUCATION",
+     "where": "district",
+     "source": "https://www.ccps.us/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Paulette Heron",
+     "title": "DIRECTOR OF SPECIAL EDUCATION",
+     "where": "district",
+     "source": "https://www.ccps.us/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Ross",
+     "title": "DIRECTOR OF FEDERAL PROGRAMS",
+     "where": "district",
+     "source": "https://www.ccps.us/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Beth Hausler",
+     "title": "COORDINATOR OF TESTING AND DIVISION REPORTING",
+     "where": "district",
+     "source": "https://www.ccps.us/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Anne Marshall",
+     "title": "Staff Coordinator",
+     "where": "district",
+     "source": "https://www.ccps.us/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Williams",
+     "title": "Private Day/ Residential Coordinator",
+     "where": "district",
+     "source": "https://www.ccps.us/uncategorized/june-leadership-announcements/%20",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5100750",
+   "name": "Charlotte County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ccpsk12.org/",
+    "https://www.ccpsk12.org/apps/pages/index.jsp?uREC_ID=4377510&type=d",
+    "https://www.ccpsk12.org/apps/pages/index.jsp?uREC_ID=4377510&type=d&pREC_ID=2580876",
+    "https://www.ccpsk12.org/apps/pages/index.jsp?uREC_ID=4377532&type=d",
+    "https://www.ccpsk12.org/apps/pages/index.jsp?uREC_ID=4377536&type=d&pREC_ID=form.CHACOPS.uiIdeMq.Rm_"
+   ],
+   "people": [
+    {
+     "name": "Duffie Jones",
+     "title": "Executive Director of Instruction",
+     "where": "district",
+     "source": "https://www.ccpsk12.org/apps/pages/index.jsp?uREC_ID=4377510&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Scott \"Shep\" Critzer",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.ccpsk12.org/apps/pages/index.jsp?uREC_ID=4377510&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Velvet McCall",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.ccpsk12.org/apps/pages/index.jsp?uREC_ID=4377510&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Dominique Foster",
+     "title": "Director of Food Services & Special Programs",
+     "where": "district",
+     "source": "https://www.ccpsk12.org/apps/pages/index.jsp?uREC_ID=4377510&type=d",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Chris Holt",
+     "title": "Athletic Director",
+     "where": "Randolph-Henry High School",
+     "source": "https://www.ccpsk12.org/apps/pages/index.jsp?uREC_ID=4377510&type=d",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Ashley Overstreet",
+     "title": "Instructional Coordinator",
+     "where": "Phenix Elementary School",
+     "source": "https://www.ccpsk12.org/apps/pages/index.jsp?uREC_ID=4377510&type=d",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5101290",
+   "name": "Falls Church City Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.fccps.org/",
+    "https://www.fccps.org/o/fccps/page/special-education-advisory-committee",
+    "https://www.fccps.org/o/mhs/page/athletic-department-contact-info2",
+    "https://www.fccps.org/page/administrative-employee-advisory-committee-aeac",
+    "https://www.fccps.org/page/c-general-school-administration"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Sharp",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.fccps.org/o/fccps/page/special-education-advisory-committee",
+     "confidence": "high"
+    },
+    {
+     "name": "Joanna Quirine",
+     "title": "Director of Student Activities",
+     "where": "Meridian High School",
+     "source": "https://www.fccps.org/o/mhs/page/athletic-department-contact-info2",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Patrick Anderson",
+     "title": "Assistant Director of Athletics & Student Activities",
+     "where": "Meridian High School",
+     "source": "https://www.fccps.org/o/mhs/page/athletic-department-contact-info2",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5101350",
+   "name": "Floyd County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.floyd.k12.va.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.floyd.k12.va.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "5101650",
+   "name": "Goochland County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.goochlandschools.org/",
+    "https://www.goochlandschools.org/o/gcps/page/family-life-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5102100",
+   "name": "King George County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kgcs.k12.va.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.kgcs.k12.va.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "5102400",
+   "name": "Martinsville City Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.martinsville.k12.va.us/",
+    "https://www.martinsville.k12.va.us/page/special-education",
+    "https://www.martinsville.k12.va.us/article/3639972",
+    "https://www.martinsville.k12.va.us/page/contact-us",
+    "https://www.martinsville.k12.va.us/page/home-instruction"
+   ],
+   "people": [
+    {
+     "name": "Dr. Cynthia Tarpley",
+     "title": "Executive Director of Special Education and Student Services",
+     "where": "district",
+     "source": "https://www.martinsville.k12.va.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Taylor",
+     "title": "instructional coordinator",
+     "where": "Patrick Henry Elementary School",
+     "source": "https://www.martinsville.k12.va.us/article/3639972",
+     "confidence": "high"
+    },
+    {
+     "name": "Felicia Preston",
+     "title": "Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.martinsville.k12.va.us/page/home-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5102610",
+   "name": "New Kent County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.newkentschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.newkentschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "5102710",
+   "name": "Northampton County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ncpsk12.com/",
+    "https://www.ncpsk12.com/article/3654569"
+   ],
+   "people": [
+    {
+     "name": "Kelsey Edney",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.ncpsk12.com/article/3654569",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Kati Smith",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.ncpsk12.com/article/3654569",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5102790",
+   "name": "Nottoway County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.nottowayschools.org/",
+    "https://www.nottowayschools.org/page/our-central-office",
+    "https://www.nottowayschools.org/page/we-care",
+    "https://www.nottowayschools.org/page/contact-us",
+    "https://www.nottowayschools.org/page/instruction"
+   ],
+   "people": [
+    {
+     "name": "Dr. Chandra Lewis",
+     "title": "Director of Student Services & Testing",
+     "where": "district",
+     "source": "https://www.nottowayschools.org/page/our-central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Carrie Gravely",
+     "title": "Director of Exceptional Education & Special Programs",
+     "where": "district",
+     "source": "https://www.nottowayschools.org/page/our-central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Mills",
+     "title": "Coordinator of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.nottowayschools.org/page/our-central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Devin Foster",
+     "title": "ANTC Principal and NCPS CTE Coordinator",
+     "where": "Amelia-Nottoway Technical Center",
+     "source": "https://www.nottowayschools.org/page/our-central-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Tanya Clayton",
+     "title": "Project Hope- Homeless Coordinator",
+     "where": "district",
+     "source": "https://www.nottowayschools.org/page/our-central-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5103030",
+   "name": "Powhatan County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.powhatan.k12.va.us/",
+    "https://www.powhatan.k12.va.us/events?id=58339365",
+    "https://www.powhatan.k12.va.us/o/pcps/page/student-services-and-interventions",
+    "https://www.powhatan.k12.va.us/o/pcps/page/instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5103180",
+   "name": "Radford City Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.rcps.org/",
+    "https://www.rcps.org/division_information/central_office_information",
+    "https://www.rcps.org/division_information/central_office_staff",
+    "https://www.rcps.org/student_services",
+    "https://www.rcps.org/student_services/home_instruction"
+   ],
+   "people": [
+    {
+     "name": "Jayne Cox",
+     "title": "Division Literacy Coordinator",
+     "where": "district",
+     "source": "https://www.rcps.org/division_information/central_office_staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Hill",
+     "title": "Director of Special Education & Student Services, Foster Care Liaison",
+     "where": "district",
+     "source": "https://www.rcps.org/division_information/central_office_staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Charleen Jordan",
+     "title": "English Language Coordinator / Teacher",
+     "where": "district",
+     "source": "https://www.rcps.org/division_information/central_office_staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Darlene Lane",
+     "title": "Division Director of Testing",
+     "where": "district",
+     "source": "https://www.rcps.org/division_information/central_office_staff",
+     "confidence": "high"
+    },
+    {
+     "name": "John Miller",
+     "title": "Special Education Transition Coordinator",
+     "where": "district",
+     "source": "https://www.rcps.org/division_information/central_office_staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Bobbie Wright",
+     "title": "Educational Outreach & Attendance Coordinator",
+     "where": "district",
+     "source": "https://www.rcps.org/division_information/central_office_staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5100240",
+   "name": "Appomattox County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.acpsweb.net/",
+    "https://www.acpsweb.net/o/acps/page/curriculum",
+    "https://www.acpsweb.net/page/curriculum",
+    "https://www.acpsweb.net/page/departments",
+    "https://www.acpsweb.net/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Cheryl J. Servis",
+     "title": "Director of Curriulum, Instruction, & CTE",
+     "where": "district",
+     "source": "https://www.acpsweb.net/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Cheryl Servis",
+     "title": "Director of Curriculum, Instruction & CTE",
+     "where": "district",
+     "source": "https://www.acpsweb.net/o/acps/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Cheryl Servis",
+     "title": "Director of Curriculum, Instruction & CTE",
+     "where": "district",
+     "source": "https://www.acpsweb.net/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Sherry",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.acpsweb.net/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Nina O'Brien, RN",
+     "title": "Nurse Coordinator",
+     "where": "district",
+     "source": "https://www.acpsweb.net/page/student-services",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5100560",
+   "name": "Buena Vista City Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.bvcps.net/",
+    "https://www.bvcps.net/page/administration",
+    "https://www.bvcps.net/page/administration-contact-list",
+    "https://www.bvcps.net/page/departments",
+    "https://www.bvcps.net/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Brandi Kerr",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.bvcps.net/page/administration-contact-list",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5100870",
+   "name": "Clarke County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.clarke.k12.va.us/",
+    "https://www.clarke.k12.va.us/our-district/central-administrative-offices",
+    "https://www.clarke.k12.va.us/our-district/curriculum-instruction",
+    "https://www.clarke.k12.va.us/our-district/curriculum-instruction/assessments",
+    "https://www.clarke.k12.va.us/our-district/curriculum-instruction/english-language-learners"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jessica Nail",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.clarke.k12.va.us/our-district/central-administrative-offices",
+     "confidence": "high"
+    },
+    {
+     "name": "Frank Moore",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.clarke.k12.va.us/our-district/central-administrative-offices",
+     "confidence": "high"
+    },
+    {
+     "name": "Patrick Hausammann",
+     "title": "Supervisor of Instr. Tech.",
+     "where": "district",
+     "source": "https://www.clarke.k12.va.us/our-district/curriculum-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5101380",
+   "name": "Fluvanna County Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.fluco.org/",
+    "https://www.fluco.org/page/curriculum-instruction",
+    "https://www.fluco.org/page/departments",
+    "https://www.fluco.org/page/special-education",
+    "https://www.fluco.org/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Neale Valentine",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.fluco.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Rob Silverman",
+     "title": "Supervisor of Student Services & Alternative Education",
+     "where": "district",
+     "source": "https://www.fluco.org/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,351 @@
+{
+ "state": "IL",
+ "districts": [
+  {
+   "id": "1721600",
+   "name": "La Grange SD 102",
+   "status": "found",
+   "pages": [
+    "https://www.dist102.k12.il.us/",
+    "https://www.dist102.k12.il.us/page/curriculum-resources-for-families",
+    "https://www.dist102.k12.il.us/page/special-education",
+    "https://www.dist102.k12.il.us/page/student-services",
+    "https://www.dist102.k12.il.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Emily Crohn",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.dist102.k12.il.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Danielle Willis",
+     "title": "Connections Coordinator",
+     "where": "district",
+     "source": "https://www.dist102.k12.il.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Afina S. Lockhart, Ed.D.",
+     "title": "Director of Equity and Student Services",
+     "where": "district",
+     "source": "https://www.dist102.k12.il.us/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1723850",
+   "name": "Lyons SD 103",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at http://www.lyons103.org/\nCall log:\nnavigating to \"http://www.lyons103.org/\", wa"
+  },
+  {
+   "id": "1728700",
+   "name": "North Boone CUSD 200",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nbcusd.org/",
+    "https://www.nbcusd.org/page/business-department",
+    "https://www.nbcusd.org/page/curriculum",
+    "https://www.nbcusd.org/page/health-department",
+    "https://www.nbcusd.org/page/library-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1732670",
+   "name": "Princeton ESD 115",
+   "status": "none_listed",
+   "pages": [
+    "https://www.princeton115schools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1733690",
+   "name": "Ridgeland SD 122",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ridgeland122.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1737350",
+   "name": "Triad CUSD 2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tcusd2.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1741190",
+   "name": "Wauconda CUSD 118",
+   "status": "found",
+   "pages": [
+    "https://www.d118.org/",
+    "https://www.d118.org/departments",
+    "https://www.d118.org/departments/Curriculum-and-Instruction",
+    "https://www.d118.org/departments/Special-Services",
+    "https://www.d118.org/departments/buildings-and-grounds"
+   ],
+   "people": [
+    {
+     "name": "Tiffany Ingrum",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.d118.org/departments/Curriculum-and-Instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Todd Halstead",
+     "title": "Director of Multilingual Services",
+     "where": "district",
+     "source": "https://www.d118.org/departments/Curriculum-and-Instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Fontanetta",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.d118.org/departments/Special-Services",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Plunk",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.d118.org/departments/Special-Services",
+     "confidence": "high"
+    },
+    {
+     "name": "Allison Gorman",
+     "title": "Special Services Coordinator",
+     "where": "district",
+     "source": "https://www.d118.org/departments/Special-Services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1742310",
+   "name": "Sterling CUSD 5",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sterlingpublicschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1742600",
+   "name": "Wilmette SD 39",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wilmette39.org/",
+    "https://www.wilmette39.org/about_d39/organizations/parent_association_of_student_services",
+    "https://www.wilmette39.org/departments",
+    "https://www.wilmette39.org/departments/business_office",
+    "https://www.wilmette39.org/departments/business_office/annual_financial_reports"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700006",
+   "name": "IDJJ Sch Dist 428",
+   "status": "none_listed",
+   "pages": [
+    "https://idoc.illinois.gov/",
+    "https://idoc.illinois.gov/contactus.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700010",
+   "name": "Beach Park CCSD 3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bpd3.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700162",
+   "name": "Adam/Brwn/Cass/Morgn/Pik/Sctt ROE",
+   "status": "found",
+   "pages": [
+    "https://www.roe1.net/",
+    "https://www.roe1.net/professional-learning/illinois-administrators-academy/",
+    "https://www.roe1.net/about-us/directory/"
+   ],
+   "people": [
+    {
+     "name": "Leslie Vigor",
+     "title": "Director of Social Emotional Learning & Culture and Climate",
+     "where": "district",
+     "source": "https://www.roe1.net/about-us/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Johnna Terwelp",
+     "title": "Professional Learning Coordinator",
+     "where": "district",
+     "source": "https://www.roe1.net/about-us/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Isringhausen",
+     "title": "Truancy & Homeless Director",
+     "where": "district",
+     "source": "https://www.roe1.net/about-us/directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700170",
+   "name": "Carroll/Jo Daviess/Stephenson ROE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roe8.org/",
+    "https://www.roe8.org/",
+    "https://www.roe8.org/about-us/contact-us",
+    "https://www.roe8.org/about-us/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700182",
+   "name": "Frankln/Johnsn/Massc/Willimsn ROE",
+   "status": "thin_page",
+   "pages": [
+    "https://www.roe21.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "1700197",
+   "name": "Macon/Piatt ROE",
+   "status": "found",
+   "pages": [
+    "https://www.roe39.org/",
+    "https://www.roe39.org/page/administrator-academies",
+    "https://www.roe39.org/page/our-teamcontact-us",
+    "https://www.roe39.org/page/out-of-state-and-foreign-applicant-instructions"
+   ],
+   "people": [
+    {
+     "name": "Holly Kelly",
+     "title": "Director of Innovation, Advanced Technologies, and School Improvement",
+     "where": "district",
+     "source": "https://www.roe39.org/page/our-teamcontact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700213",
+   "name": "Will ROE",
+   "status": "none_listed",
+   "pages": [
+    "https://willroe.org/",
+    "https://willroe.org/index.php/about-us/our-team",
+    "https://willroe.org/index.php/district-info/non-public-school-directory"
+   ],
+   "people": [],
+   "note": "skip https://willroe.org/index.php/download_file/183/1: Error; "
+  },
+  {
+   "id": "1700320",
+   "name": "Monmouth-Roseville CUSD 238",
+   "status": "found",
+   "pages": [
+    "https://www.mr238.org/",
+    "https://www.mr238.org/staff"
+   ],
+   "people": [
+    {
+     "name": "JILLIAN MILLER",
+     "title": "Director of Multilingual Learners & Grants",
+     "where": "district",
+     "source": "https://www.mr238.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "LAURA SWILER",
+     "title": "Multilingual Family Coordinator",
+     "where": "district",
+     "source": "https://www.mr238.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1701395",
+   "name": "Mercer County School District 404",
+   "status": "found",
+   "pages": [
+    "https://www.mercerschools.org/",
+    "https://www.mercerschools.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Rebecca McPeek",
+     "title": "Special Ed. Coordinator",
+     "where": "district",
+     "source": "https://www.mercerschools.org/contact",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1703480",
+   "name": "Alsip-Hazlgrn-Oaklwn SD 126",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dist126.org/",
+    "https://www.dist126.org/256370_3",
+    "https://www.dist126.org/curriculum-overview-vista-general-d",
+    "https://www.dist126.org/departments",
+    "https://www.dist126.org/esl-curriculum-overview"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1703840",
+   "name": "Antioch CCSD 34",
+   "status": "thin_page",
+   "pages": [
+    "https://www.antioch34.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.antioch34.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  }
+ ]
+}

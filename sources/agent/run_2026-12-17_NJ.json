@@ -1,0 +1,233 @@
+{
+ "state": "NJ",
+ "districts": [
+  {
+   "id": "3418150",
+   "name": "Woodbury City Public School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3401380",
+   "name": "Bellmawr Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bellmawrschools.org/",
+    "https://www.bellmawrschools.org/documents/administration/business-office/audits/329838"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3401950",
+   "name": "Boonton Town Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.boontonschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3403060",
+   "name": "Chester Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.chester-nj.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.chester-nj.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3403450",
+   "name": "Colts Neck Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.coltsneckschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.coltsneckschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3403810",
+   "name": "Demarest School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.demarestpublicschools.org/",
+    "https://www.demarestpublicschools.org/administration",
+    "https://www.demarestpublicschools.org/businessadministration",
+    "https://www.demarestpublicschools.org/curriculum",
+    "https://www.demarestpublicschools.org/joinourteam"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3403870",
+   "name": "Denville Township K-8 School District",
+   "status": "found",
+   "pages": [
+    "https://www.denville.org/",
+    "https://www.denville.org/board_of_education/district_administrators",
+    "https://www.denville.org/curriculum_and_instruction",
+    "https://www.denville.org/curriculum_and_instruction/academic_schedule",
+    "https://www.denville.org/curriculum_and_instruction/curriculum_and_programs"
+   ],
+   "people": [
+    {
+     "name": "Grace Johnson",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.denville.org/board_of_education/district_administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Grace Johnson",
+     "title": "Anti Bullying District Coordinator",
+     "where": "district",
+     "source": "https://www.denville.org/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3404710",
+   "name": "Emerson Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.emersonschools.org/",
+    "https://www.emersonschools.org/366130_2",
+    "https://www.emersonschools.org/current-curriculum-documents",
+    "https://www.emersonschools.org/curriculum",
+    "https://www.emersonschools.org/curriculum-process-and-drafts"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3405070",
+   "name": "Fairview Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fairviewps.org/",
+    "https://www.fairviewps.org/page/administration",
+    "https://www.fairviewps.org/page/curriculum",
+    "https://www.fairviewps.org/page/special-education-parent-advisory-group-sepag",
+    "https://www.fairviewps.org/page/special-education-resources"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3405580",
+   "name": "Freehold Borough School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.freeholdboro.k12.nj.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.freeholdboro.k12.nj.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "3410140",
+   "name": "Midland Park School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mpsnj.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3410920",
+   "name": "Mount Holly Township Public School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3412660",
+   "name": "Long Hill Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.longhill.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.longhill.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "3413080",
+   "name": "Pitman Boro School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://pitman.k12.nj.us/\", waiting until \"domcontentloaded"
+  },
+  {
+   "id": "3413230",
+   "name": "Plumsted Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.newegypt.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.newegypt.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "3414550",
+   "name": "Salem City School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.salemnj.org/",
+    "https://www.salemnj.org/page/curriculum-instruction",
+    "https://www.salemnj.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3415960",
+   "name": "Sussex-Wantage Regional School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.swregional.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.swregional.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3416200",
+   "name": "Tinton Falls School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tfschools.org/",
+    "https://www.tfschools.org/documents/administration/legal-notices/25906382"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3416620",
+   "name": "Upper Saddle River School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usrschoolsk8.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3417940",
+   "name": "Wildwood City School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://nj02210961.schoolwires.net/\nCall log:\nnavigating to \"http://nj02210961.s"
+  }
+ ]
+}

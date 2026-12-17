@@ -1,0 +1,292 @@
+{
+ "state": "FL",
+ "districts": [
+  {
+   "id": "1202022",
+   "name": "ODYSSEY CHARTER SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://odysseyschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1201800",
+   "name": "SUMTER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sumter.k12.fl.us/",
+    "https://www.fldoe.org/accountability/data-sys/school-dis-data/superintendents.stml",
+    "https://www.sumter.k12.fl.us/curriculum-and-instruction",
+    "https://www.sumter.k12.fl.us/departments-1",
+    "https://www.sumter.k12.fl.us/student-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1200570",
+   "name": "FRANKLIN",
+   "status": "none_listed",
+   "pages": [
+    "https://www.franklincountyschools.org/",
+    "https://www.fldoe.org/accountability/data-sys/school-dis-data/superintendents.stml"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1202014",
+   "name": "FAMU LAB SCH",
+   "status": "found",
+   "pages": [
+    "https://www.famudrs.org/",
+    "https://www.famudrs.org/apps/staff/",
+    "https://www.famudrs.org/apps/departments/index.jsp?show=ATH",
+    "https://www.famudrs.org/apps/pages/index.jsp?uREC_ID=1524528&type=d&pREC_ID=1659904",
+    "https://www.famudrs.org/apps/pages/index.jsp?uREC_ID=1545122&type=d&pREC_ID=1659915"
+   ],
+   "people": [
+    {
+     "name": "Raquista Claitt",
+     "title": "District Data and Accountability Coordinator; District CTE Coordinator",
+     "where": "district",
+     "source": "https://www.famudrs.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Renee Jerry",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.famudrs.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Latosha Marshall",
+     "title": "Gifted and STEM Resource Coordinator",
+     "where": "district",
+     "source": "https://www.famudrs.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Janell Massaline",
+     "title": "Future Center Coordinator",
+     "where": "district",
+     "source": "https://www.famudrs.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Stephanie McCall-Davis",
+     "title": "District Literacy Coordinator",
+     "where": "district",
+     "source": "https://www.famudrs.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Altamese Osborne",
+     "title": "Title I/ESOL Coordinator",
+     "where": "district",
+     "source": "https://www.famudrs.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jade Smith",
+     "title": "Elementary Curriculum an Discipline Coordinator",
+     "where": "district",
+     "source": "https://www.famudrs.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Vivian Wilson",
+     "title": "High School Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.famudrs.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kay Wallace",
+     "title": "Director of Guidance/School Counselor",
+     "where": "district",
+     "source": "https://www.famudrs.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Willie Williams",
+     "title": "Secondary Science Teacher/Athletic Director",
+     "where": "district",
+     "source": "https://www.famudrs.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1202025",
+   "name": "PHSC K12",
+   "status": "found",
+   "pages": [
+    "https://www.dayspring.academy/",
+    "https://www.dayspring.academy/administration",
+    "https://www.dayspring.academy/studentservices",
+    "https://www.dayspring.academy/contact"
+   ],
+   "people": [
+    {
+     "name": "Amy Heathcott",
+     "title": "Early College Assistant Principal & Arts Supervisor",
+     "where": "Dayspring Early College Academy at PHSC",
+     "source": "https://www.dayspring.academy/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Duffett",
+     "title": "Little Scholars Minuet Director",
+     "where": "Little Scholars at Minuet",
+     "source": "https://www.dayspring.academy/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sarah Babcock",
+     "title": "Director",
+     "where": "Little Scholars at Minuet",
+     "source": "https://www.dayspring.academy/contact",
+     "confidence": "high"
+    },
+    {
+     "name": "Viviana Cardona",
+     "title": "Little Scholars Angeline Director",
+     "where": "Dayspring Academy K-8 at Angeline",
+     "source": "https://www.dayspring.academy/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Moya",
+     "title": "ACT II Coordinator",
+     "where": "district",
+     "source": "https://www.dayspring.academy/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1202012",
+   "name": "FAU LAB SCH",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.coe.fau.edu/SchoolAndK12Programs/\", waiting unt"
+  },
+  {
+   "id": "1201530",
+   "name": "PASCO",
+   "status": "found",
+   "pages": [
+    "http://www.pasco.k12.fl.us/",
+    "https://www.pasco.k12.fl.us/departments",
+    "http://www.pasco.k12.fl.us/",
+    "https://www.pasco.k12.fl.us/departments/search",
+    "https://www.pasco.k12.fl.us/news/article/the-florida-department-of-education-2026-27-ese-parent-survey-is-open"
+   ],
+   "people": [
+    {
+     "name": "Sandra Jay",
+     "title": "Director, After School Enrichment Programs",
+     "where": "district",
+     "source": "https://www.pasco.k12.fl.us/departments",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Julieann Usry",
+     "title": "Senior Supervisor, Athletics Unit",
+     "where": "district",
+     "source": "https://www.pasco.k12.fl.us/departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Rob Aguis",
+     "title": "Director, Career, Technical and Adult Education",
+     "where": "district",
+     "source": "https://www.pasco.k12.fl.us/departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Brandon Glenn",
+     "title": "Executive Director, Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.pasco.k12.fl.us/departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Nena Green",
+     "title": "Executive Director, Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.pasco.k12.fl.us/departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Kari A. Kadlub",
+     "title": "Executive Director, Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.pasco.k12.fl.us/departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Colleen Wilkinson",
+     "title": "Director, Early Childhood Programs",
+     "where": "district",
+     "source": "https://www.pasco.k12.fl.us/departments",
+     "confidence": "high"
+    },
+    {
+     "name": "George DeGuzman",
+     "title": "Fine Arts Supervisor",
+     "where": "district",
+     "source": "https://www.pasco.k12.fl.us/departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Samantha Del Valle",
+     "title": "Director, Innovation, Advanced Studies and Choice",
+     "where": "district",
+     "source": "https://www.pasco.k12.fl.us/departments",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Amy Ponce",
+     "title": "School Health Services Supervisor",
+     "where": "district",
+     "source": "https://www.pasco.k12.fl.us/departments",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Iravonia Shemeca Abiola",
+     "title": "Director, School Improvement and Accountability",
+     "where": "district",
+     "source": "https://www.pasco.k12.fl.us/departments",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Musselwhite",
+     "title": "Executive Director, Student Support Programs and Services",
+     "where": "district",
+     "source": "https://www.pasco.k12.fl.us/departments",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

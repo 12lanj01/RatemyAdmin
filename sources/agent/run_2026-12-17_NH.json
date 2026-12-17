@@ -1,0 +1,156 @@
+{
+ "state": "NH",
+ "districts": [
+  {
+   "id": "3302200",
+   "name": "Chatham School District",
+   "status": "found",
+   "pages": [
+    "https://sau9.org/",
+    "https://sau9.org/271524_2",
+    "https://sau9.org/curriculum",
+    "https://sau9.org/departments",
+    "https://sau9.org/student-services"
+   ],
+   "people": [
+    {
+     "name": "Pam Stimpson",
+     "title": "SAU#9 Student Services Director",
+     "where": "district",
+     "source": "https://sau9.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Neugebauer",
+     "title": "Out of District Coordinator/Court Liaison",
+     "where": "district",
+     "source": "https://sau9.org/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3302850",
+   "name": "Eaton School District",
+   "status": "found",
+   "pages": [
+    "https://sau9.org/",
+    "https://sau9.org/271524_2",
+    "https://sau9.org/curriculum",
+    "https://sau9.org/departments",
+    "https://sau9.org/student-services"
+   ],
+   "people": [
+    {
+     "name": "Pam Stimpson",
+     "title": "SAU#9 Student Services Director",
+     "where": "district",
+     "source": "https://sau9.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Neugebauer",
+     "title": "Out of District Coordinator/Court Liaison",
+     "where": "district",
+     "source": "https://sau9.org/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3303640",
+   "name": "Hart's Location School District",
+   "status": "found",
+   "pages": [
+    "https://sau9.org/",
+    "https://sau9.org/271524_2",
+    "https://sau9.org/curriculum",
+    "https://sau9.org/departments",
+    "https://sau9.org/student-services"
+   ],
+   "people": [
+    {
+     "name": "Pam Stimpson",
+     "title": "SAU#9 Student Services Director",
+     "where": "district",
+     "source": "https://sau9.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Neugebauer",
+     "title": "Out of District Coordinator/Court Liaison",
+     "where": "district",
+     "source": "https://sau9.org/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3307200",
+   "name": "Windsor School District",
+   "status": "found",
+   "pages": [
+    "https://sau34.org/en-US",
+    "https://sau34.org/en-US/pages/35a1d88e-786a-4dcc-9829-d75eb8ff4e8a"
+   ],
+   "people": [
+    {
+     "name": "Stacey Vazquez",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://sau34.org/en-US/pages/35a1d88e-786a-4dcc-9829-d75eb8ff4e8a",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3303290",
+   "name": "Polaris Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.polarischarterschool.org/",
+    "https://www.polarischarterschool.org/about/governance/board-of-trustees",
+    "https://www.polarischarterschool.org/about/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3303301",
+   "name": "Compass Classical Academy Charter School",
+   "status": "found",
+   "pages": [
+    "http://compassclassicalacademy.com/.well-known/sgcaptcha/?r=%2F&y=ipc:18.214.123.177:1797464457.312",
+    "https://compassclassicalacademy.com/board-staff-list/"
+   ],
+   "people": [
+    {
+     "name": "Paula Keaton",
+     "title": "Student Success Coordinator",
+     "where": "district",
+     "source": "https://compassclassicalacademy.com/board-staff-list/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lori Belanger",
+     "title": "Wellness & Attendance Coordinator",
+     "where": "district",
+     "source": "https://compassclassicalacademy.com/board-staff-list/",
+     "confidence": "high"
+    },
+    {
+     "name": "Donna Dubey",
+     "title": "Title 1 Coordinator",
+     "where": "district",
+     "source": "https://compassclassicalacademy.com/board-staff-list/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

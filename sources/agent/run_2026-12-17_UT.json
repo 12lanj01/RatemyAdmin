@@ -1,0 +1,453 @@
+{
+ "state": "UT",
+ "districts": [
+  {
+   "id": "4900051",
+   "name": "Mountainville Academy",
+   "status": "found",
+   "pages": [
+    "https://www.mountainvilleacademy.org/",
+    "https://www.mountainvilleacademy.org/curriculum",
+    "https://www.mountainvilleacademy.org/leadership-team",
+    "https://www.mountainvilleacademy.org/special-education",
+    "https://www.mountainvilleacademy.org/"
+   ],
+   "people": [
+    {
+     "name": "Wendy Moorehead",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.mountainvilleacademy.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900052",
+   "name": "Paradigm High School",
+   "status": "thin_page",
+   "pages": [
+    "https://www.paradigmschools.org/.well-known/sgcaptcha/?r=%2F&y=ipc:18.214.123.177:1797461668.807"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'paradigmschools.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enabl'"
+  },
+  {
+   "id": "4900058",
+   "name": "Ogden Preparatory Academy",
+   "status": "thin_page",
+   "pages": [
+    "http://www.ogdenprep.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "4900061",
+   "name": "Walden School of Liberal Arts",
+   "status": "none_listed",
+   "pages": [
+    "https://www.waldenschool.us/",
+    "https://www.waldenschool.us/",
+    "https://www.waldenschool.us/administration",
+    "https://www.waldenschool.us/curriculum",
+    "https://www.waldenschool.us/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900064",
+   "name": "Ranches Academy",
+   "status": "found",
+   "pages": [
+    "https://www.theranchesacademy.org/",
+    "https://www.theranchesacademy.org/administration",
+    "https://www.theranchesacademy.org/special-education",
+    "https://www.theranchesacademy.org/",
+    "https://www.theranchesacademy.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Mr. Anderson",
+     "title": "Academic Director",
+     "where": "district",
+     "source": "https://www.theranchesacademy.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Cousin",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.theranchesacademy.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900065",
+   "name": "Davinci Academy",
+   "status": "found",
+   "pages": [
+    "https://www.davinciacademy.org/",
+    "https://www.davinciacademy.org/administration",
+    "https://www.davinciacademy.org/administration-office-traditional-elementary",
+    "https://www.davinciacademy.org/flex-curriculum",
+    "https://www.davinciacademy.org/secondary-traditional-administration-office"
+   ],
+   "people": [
+    {
+     "name": "Nicole Scadlock",
+     "title": "IEP Director",
+     "where": "district",
+     "source": "https://www.davinciacademy.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900067",
+   "name": "Itineris Early College High",
+   "status": "none_listed",
+   "pages": [
+    "https://www.iechs.org/",
+    "https://www.iechs.org/administration",
+    "https://www.iechs.org/counseling-department",
+    "https://www.iechs.org/rigorous-stem-focused-curriculum",
+    "https://www.iechs.org/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900068",
+   "name": "North Davis Preparatory Academy",
+   "status": "found",
+   "pages": [
+    "https://www.northdavisprep.org/",
+    "https://www.northdavisprep.org/administration",
+    "https://www.northdavisprep.org/curriculum",
+    "https://www.northdavisprep.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Kristen Curtis",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.northdavisprep.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Vicente Ferrer",
+     "title": "Dual Language Immersion Coordinator, PE & F\u00fatbol Head Coach",
+     "where": "district",
+     "source": "https://www.northdavisprep.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Esther Pueyo",
+     "title": "Grade 5, DLI Coordinator & Culture and Media, Grades 7-9",
+     "where": "district",
+     "source": "https://www.northdavisprep.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Erinne Roundy",
+     "title": "Spanish Art History, Spain Study Abroad Coordinator & Cross Country Coach",
+     "where": "district",
+     "source": "https://www.northdavisprep.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Yenifer Garcia",
+     "title": "DLI Jr High Teacher, Assistant Principal K-4, & Athletic Director",
+     "where": "district",
+     "source": "https://www.northdavisprep.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900070",
+   "name": "Edith Bowen Laboratory School",
+   "status": "found",
+   "pages": [
+    "https://cehhs.usu.edu/edithbowen/",
+    "https://cehhs.usu.edu/edithbowen/directory/index.php"
+   ],
+   "people": [
+    {
+     "name": "Dr. Laura Reina",
+     "title": "Assistant Director/Curriculum Director",
+     "where": "district",
+     "source": "https://cehhs.usu.edu/edithbowen/directory/index.php",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Eric Newell",
+     "title": "Director of Experiential Learning & Technology",
+     "where": "district",
+     "source": "https://cehhs.usu.edu/edithbowen/directory/index.php",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900071",
+   "name": "Canyon Rim Academy",
+   "status": "found",
+   "pages": [
+    "https://www.canyonrimacademy.org/",
+    "https://www.canyonrimacademy.org/165",
+    "https://www.canyonrimacademy.org/20",
+    "https://www.canyonrimacademy.org/special-education",
+    "https://www.canyonrimacademy.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Jessie Sheehan",
+     "title": "Academic Director",
+     "where": "Canyon Rim Academy",
+     "source": "https://www.canyonrimacademy.org/20",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Daisy Mastroianni",
+     "title": "Student Support Director",
+     "where": "Canyon Rim Academy",
+     "source": "https://www.canyonrimacademy.org/20",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900072",
+   "name": "Guadalupe School",
+   "status": "found",
+   "pages": [
+    "https://guadalupeutah.org/",
+    "https://guadalupeutah.org/administrative-staff/"
+   ],
+   "people": [
+    {
+     "name": "Rubya Alailefaleula",
+     "title": "Early Learning Center Director",
+     "where": "district",
+     "source": "https://guadalupeutah.org/administrative-staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Amber Christensen",
+     "title": "Director, Adult Education",
+     "where": "district",
+     "source": "https://guadalupeutah.org/administrative-staff/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900073",
+   "name": "Dual Immersion Academy",
+   "status": "thin_page",
+   "pages": [
+    "http://diacharter.org/.well-known/sgcaptcha/?r=%2F&y=ipc:18.214.123.177:1797468128.643"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'diacharter.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable coo'"
+  },
+  {
+   "id": "4900074",
+   "name": "C.S. Lewis Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cslewisacademy.net/",
+    "https://www.cslewisacademy.net/high-quality-curriculum",
+    "https://www.cslewisacademy.net/",
+    "https://www.cslewisacademy.net/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900118",
+   "name": "Open Classroom",
+   "status": "none_listed",
+   "pages": [
+    "https://openclassroom.slcschools.org/",
+    "https://openclassroom.slcschools.org/59150?articleID=70549",
+    "https://openclassroom.slcschools.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900122",
+   "name": "Gateway Preparatory Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://gpacharter.org/home/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human I am human I am human I am human I am human I am human I am\""
+  },
+  {
+   "id": "4900123",
+   "name": "Salt Lake Center for Science Education",
+   "status": "none_listed",
+   "pages": [
+    "https://slcse.slcschools.org/",
+    "https://slcse.slcschools.org/curriculum-departments",
+    "https://slcse.slcschools.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=93968446",
+    "https://slcse.slcschools.org/special-education-504-plans",
+    "https://slcse.slcschools.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4900124",
+   "name": "Providence Hall",
+   "status": "found",
+   "pages": [
+    "https://www.providencehall.com/",
+    "https://www.providencehall.com/o/phcs/staff",
+    "https://www.providencehall.com/page/curriculum",
+    "https://www.providencehall.com/page/special-education-services"
+   ],
+   "people": [
+    {
+     "name": "Monica Brown",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.providencehall.com/page/special-education-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Erika Hayward",
+     "title": "Multilingual Learner Coordinator",
+     "where": "district",
+     "source": "https://www.providencehall.com/o/phcs/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900125",
+   "name": "Rockwell Charter High School",
+   "status": "found",
+   "pages": [
+    "https://www.rockwellcharter.org/",
+    "https://www.rockwellcharter.org/administration",
+    "https://www.rockwellcharter.org/curriculum",
+    "https://www.rockwellcharter.org/special-education",
+    "https://www.rockwellcharter.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Larissa Paneque",
+     "title": "SPED Director",
+     "where": "district",
+     "source": "https://www.rockwellcharter.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900130",
+   "name": "Utah Virtual Academy",
+   "status": "found",
+   "pages": [
+    "https://utva.k12.com/",
+    "https://utva.k12.com/academics/special-services/",
+    "https://utva.k12.com/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Joette Hayden",
+     "title": "Director of Special Eduction",
+     "where": "district",
+     "source": "https://utva.k12.com/academics/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Bella Glissmeyer",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://utva.k12.com/academics/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shelly Strahan",
+     "title": "Identification of English Language Learners (ELL) Coordinator",
+     "where": "district",
+     "source": "https://utva.k12.com/academics/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shelly Strahan",
+     "title": "Identification of Migrant Students Coordinator",
+     "where": "district",
+     "source": "https://utva.k12.com/academics/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shelly Strahan",
+     "title": "Identification of Homeless Coordinator (MKV)",
+     "where": "district",
+     "source": "https://utva.k12.com/academics/special-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Carol Cluff",
+     "title": "Coordinator/Special Programs Manager",
+     "where": "district",
+     "source": "https://utva.k12.com/academics/special-services/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "LuAnn Charles",
+     "title": "Student Services Administrator",
+     "where": "district",
+     "source": "https://utva.k12.com/contact-us/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4900131",
+   "name": "Merit College Preparatory Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.meritprepacademy.org/",
+    "https://www.meritprepacademy.org/directory"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

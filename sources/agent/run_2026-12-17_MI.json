@@ -1,0 +1,534 @@
+{
+ "state": "MI",
+ "districts": [
+  {
+   "id": "2607590",
+   "name": "Cadillac Area Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.cadillacschools.org/",
+    "https://www.cadillacschools.org/page/district-leadership",
+    "https://www.cadillacschools.org/page/contact-us",
+    "https://www.cadillacschools.org/page/find-a-job"
+   ],
+   "people": [
+    {
+     "name": "Jaime Heuker",
+     "title": "Director of Curriculum and Accountability",
+     "where": "district",
+     "source": "https://www.cadillacschools.org/page/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Kerri Roby",
+     "title": "Director of Alternative Programs",
+     "where": "district",
+     "source": "https://www.cadillacschools.org/page/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Fred Bryant",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.cadillacschools.org/page/district-leadership",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2608580",
+   "name": "Center Line Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.clps.org/",
+    "https://www.clps.org/apps/pages/index.jsp?uREC_ID=578751&type=d&pREC_ID=1071348",
+    "https://www.clps.org/apps/pages/index.jsp?uREC_ID=579073&type=d&pREC_ID=1071635",
+    "https://www.clps.org/apps/contact/",
+    "https://www.clps.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Ann Marie Hunter",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.clps.org/apps/pages/index.jsp?uREC_ID=578751&type=d&pREC_ID=1071348",
+     "confidence": "high"
+    },
+    {
+     "name": "Laurenne McDougall",
+     "title": "Federal & State Programs Coordinator/EL Director",
+     "where": "district",
+     "source": "https://www.clps.org/apps/pages/index.jsp?uREC_ID=578751&type=d&pREC_ID=1071348",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Theresa Karam",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.clps.org/apps/pages/index.jsp?uREC_ID=579073&type=d&pREC_ID=1071635",
+     "confidence": "high"
+    },
+    {
+     "name": "Terri Karam",
+     "title": "Director for Special Services",
+     "where": "district",
+     "source": "https://www.clps.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Laurenne McDougall",
+     "title": "Federal & State Programs/EL Director",
+     "where": "district",
+     "source": "https://www.clps.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2609560",
+   "name": "Chippewa Hills School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.chsd.us/",
+    "https://www.chsd.us/page/administration",
+    "https://www.chsd.us/page/special-education",
+    "https://www.chsd.us/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2610050",
+   "name": "Clinton Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.miclintonschools.org/",
+    "https://www.miclintonschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Courtney Aymen",
+     "title": "At Risk Coordinator",
+     "where": "Clinton Elementary",
+     "source": "https://www.miclintonschools.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Josh Brown",
+     "title": "Athletic Director",
+     "where": "Clinton High School",
+     "source": "https://www.miclintonschools.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2610080",
+   "name": "Clintondale Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.clintondaleschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.clintondaleschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "2610110",
+   "name": "Clio Area School District",
+   "status": "found",
+   "pages": [
+    "https://www.clioschools.org/"
+   ],
+   "people": [
+    {
+     "name": "Danielle Schultz",
+     "title": "Student Success Coordinator",
+     "where": "Clio High School",
+     "source": "https://www.clioschools.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2610830",
+   "name": "Coopersville Area Public School District",
+   "status": "found",
+   "pages": [
+    "https://coopersvillebroncos.org/",
+    "https://coopersvillebroncos.org/families-communities/family-community-support/special-education-student-services/",
+    "https://coopersvillebroncos.org/learning-opportunities/student-support-special-education/",
+    "https://coopersvillebroncos.org/our-district/departments-services/",
+    "https://coopersvillebroncos.org/our-district/departments-services/business-office/"
+   ],
+   "people": [
+    {
+     "name": "Paul Dymowski",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://coopersvillebroncos.org/families-communities/family-community-support/special-education-student-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tammi Jenkins",
+     "title": "CURRICULUM DIRECTOR",
+     "where": "district",
+     "source": "https://coopersvillebroncos.org/our-district/departments-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2611610",
+   "name": "Dearborn Heights School District #7",
+   "status": "found",
+   "pages": [
+    "https://www.district7.net/",
+    "https://www.district7.net/apps/pages/index.jsp?uREC_ID=1554663&type=d&pREC_ID=1680392",
+    "https://www.district7.net/apps/pages/index.jsp?uREC_ID=1554667&type=d&pREC_ID=1680396",
+    "https://www.district7.net/apps/pages/index.jsp?uREC_ID=1571929&type=d&pREC_ID=1700530",
+    "https://www.district7.net/apps/pages/index.jsp?uREC_ID=1553904&type=d&pREC_ID=1679778"
+   ],
+   "people": [
+    {
+     "name": "Scott Armstrong",
+     "title": "Assistant Superintendent/ Director of Special Education",
+     "where": "district",
+     "source": "https://www.district7.net/apps/pages/index.jsp?uREC_ID=1554667&type=d&pREC_ID=1680396",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Debra Haskell",
+     "title": "Child Care Director",
+     "where": "Madison Early Learning Center",
+     "source": "https://www.district7.net/apps/pages/index.jsp?uREC_ID=1553904&type=d&pREC_ID=1679778",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2611640",
+   "name": "Westwood Community School District",
+   "status": "found",
+   "pages": [
+    "https://www.westwoodschools.net/",
+    "https://www.westwoodschools.net/apps/pages/index.jsp?uREC_ID=1461877&type=d&pREC_ID=1617864",
+    "https://www.westwoodschools.net/apps/pages/index.jsp?uREC_ID=1465077&type=d&pREC_ID=1620442",
+    "https://www.westwoodschools.net/apps/contact/",
+    "https://www.westwoodschools.net/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Dr. Gail Strickland",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.westwoodschools.net/apps/pages/index.jsp?uREC_ID=1465077&type=d&pREC_ID=1620442",
+     "confidence": "high"
+    },
+    {
+     "name": "Melanie Depray Learst",
+     "title": "Director CIA",
+     "where": "district",
+     "source": "https://www.westwoodschools.net/apps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2612690",
+   "name": "Eaton Rapids Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.erpsk12.org/",
+    "https://www.erpsk12.org/administration",
+    "https://www.erpsk12.org/counseling",
+    "https://www.erpsk12.org/curriculum-and-instruction",
+    "https://www.erpsk12.org/curriculum-and-instruction-section"
+   ],
+   "people": [
+    {
+     "name": "Christien Rupp",
+     "title": "Director of Curriculum and Instructional Technology",
+     "where": "district",
+     "source": "https://www.erpsk12.org/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Brent Watkins",
+     "title": "Director of Special Services and Operations",
+     "where": "district",
+     "source": "https://www.erpsk12.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicholas Price",
+     "title": "Special Services/Operations Coordinator",
+     "where": "district",
+     "source": "https://www.erpsk12.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2612930",
+   "name": "Ecorse Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ecorsek12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2612990",
+   "name": "Edwardsburg Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.edwardsburgpublicschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2614250",
+   "name": "Fenton Area Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fentonschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2614460",
+   "name": "Fitzgerald Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.fitz.k12.mi.us/",
+    "https://www.fitz.k12.mi.us/page/administrative-contacts",
+    "https://www.fitz.k12.mi.us/page/elementarycurriculum",
+    "https://www.fitz.k12.mi.us/page/hscurriculum",
+    "https://www.fitz.k12.mi.us/page/k12curriculum"
+   ],
+   "people": [
+    {
+     "name": "Akins, Rebecca",
+     "title": "Coordinator of District Improvement and Accountability",
+     "where": "district",
+     "source": "https://www.fitz.k12.mi.us/page/administrative-contacts",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Klos, Heather",
+     "title": "Director of Academic Services",
+     "where": "district",
+     "source": "https://www.fitz.k12.mi.us/page/administrative-contacts",
+     "confidence": "high"
+    },
+    {
+     "name": "Percy, Jessica",
+     "title": "Director of Student Family & Support Services",
+     "where": "district",
+     "source": "https://www.fitz.k12.mi.us/page/administrative-contacts",
+     "confidence": "high"
+    },
+    {
+     "name": "Tabacchi, Bethany",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.fitz.k12.mi.us/page/administrative-contacts",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2617400",
+   "name": "Hamilton Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.hamiltonschools.us/",
+    "https://www.hamiltonschools.us/page/academics",
+    "https://www.hamiltonschools.us/page/administration-office",
+    "https://www.hamiltonschools.us/page/curriculum-office",
+    "https://www.hamiltonschools.us/page/curriculum-taught"
+   ],
+   "people": [
+    {
+     "name": "Laura, Zeinstra",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.hamiltonschools.us/page/curriculum-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth, Brandonisio",
+     "title": "MTSS-Coordinator",
+     "where": "district",
+     "source": "https://www.hamiltonschools.us/page/curriculum-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2617970",
+   "name": "Hastings Area School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hassk12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2618450",
+   "name": "Holly Area School District",
+   "status": "found",
+   "pages": [
+    "https://www.hask12.org/",
+    "https://www.hask12.org/departments/",
+    "https://www.hask12.org/departments/administration-office/",
+    "https://www.hask12.org/departments/business-and-finance/",
+    "https://www.hask12.org/departments/business-and-finance/advertisement-for-bids-natatorium-updates-re-bid/"
+   ],
+   "people": [
+    {
+     "name": "Michelle Szczechowicz",
+     "title": "Executive Director of Educational Services",
+     "where": "district",
+     "source": "https://www.hask12.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Lauria",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.hask12.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Krystle Voegel",
+     "title": "Director of K-12 Virtual Programs",
+     "where": "district",
+     "source": "https://www.hask12.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Beattie",
+     "title": "Academic Intervention & Data Coordinator",
+     "where": "district",
+     "source": "https://www.hask12.org/departments/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2620160",
+   "name": "Kelloggsville Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.kvilleps.org//",
+    "https://www.kvilleps.org/departments/",
+    "https://www.kvilleps.org/departments/administration-office/",
+    "https://www.kvilleps.org/departments/athletics/",
+    "https://www.kvilleps.org/departments/curriculum-assessment/"
+   ],
+   "people": [
+    {
+     "name": "Nick Patin",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.kvilleps.org/departments/administration-office/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2620280",
+   "name": "Kenowa Hills Public Schools",
+   "status": "found",
+   "pages": [
+    "https://khps.org/",
+    "https://khps.org/",
+    "https://khps.org/athletics",
+    "https://khps.org/curriculum",
+    "https://khps.org/leadership-team"
+   ],
+   "people": [
+    {
+     "name": "Bill Dinkelmann",
+     "title": "Director of Grants & Secondary Curriculum",
+     "where": "district",
+     "source": "https://khps.org/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth Greemann",
+     "title": "Director of Elementary Curriculum and K-12 Assessment",
+     "where": "district",
+     "source": "https://khps.org/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Luke Scholten",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://khps.org/leadership-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2621570",
+   "name": "Lincoln Consolidated School District",
+   "status": "found",
+   "pages": [
+    "https://www.lincolnk12.org/",
+    "https://www.lincolnk12.org/page/curriculum-guides",
+    "https://www.lincolnk12.org/page/personal-curriculum",
+    "https://www.lincolnk12.org/page/student-services",
+    "https://www.lincolnk12.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Heather Martinez",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.lincolnk12.org/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Callahan",
+     "title": "Supervisor",
+     "where": "district",
+     "source": "https://www.lincolnk12.org/page/student-services",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

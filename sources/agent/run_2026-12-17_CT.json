@@ -1,0 +1,404 @@
+{
+ "state": "CT",
+ "districts": [
+  {
+   "id": "0903520",
+   "name": "Regional School District 10",
+   "status": "thin_page",
+   "pages": [
+    "https://www.region10ct.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.region10ct.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0903530",
+   "name": "Regional School District 12",
+   "status": "thin_page",
+   "pages": [
+    "https://www.region-12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.region-12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0903535",
+   "name": "Regional School District 13",
+   "status": "found",
+   "pages": [
+    "https://www.rsd13ct.org/",
+    "https://www.rsd13ct.org/Our-District/Central-Services/Student-Services-and-Special-Education/index.html",
+    "https://www.rsd13ct.org/Our-District/Central-Services/Technology/IST-Department/index.html",
+    "https://www.rsd13ct.org/__catapult_pages/e171d3c6-d1b2-47ac-958c-5dd4a32e498e/Staff-Directory.html"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Keane",
+     "title": "Director of Student Services and Special Education",
+     "where": "district",
+     "source": "https://www.rsd13ct.org/Our-District/Central-Services/Student-Services-and-Special-Education/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "AMYGDALOU, POLY",
+     "title": "EL COORDINATOR / TESOL K-12",
+     "where": "district",
+     "source": "https://www.rsd13ct.org/__catapult_pages/e171d3c6-d1b2-47ac-958c-5dd4a32e498e/Staff-Directory.html",
+     "confidence": "high"
+    },
+    {
+     "name": "SIEGEL, LIZA",
+     "title": "ASSOCIATE DIRECTOR OF LEARNING, INNOVATION & ACCOUNTABILITY",
+     "where": "district",
+     "source": "https://www.rsd13ct.org/__catapult_pages/e171d3c6-d1b2-47ac-958c-5dd4a32e498e/Staff-Directory.html",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0903536",
+   "name": "Regional School District 14",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ctreg14.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ctreg14.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0903538",
+   "name": "Regional School District 16",
+   "status": "found",
+   "pages": [
+    "https://www.region16ct.org/",
+    "https://www.region16ct.org/apps/pages/index.jsp?uREC_ID=2189207&type=d",
+    "https://www.region16ct.org/apps/pages/index.jsp?uREC_ID=2189403&type=d",
+    "https://www.region16ct.org/apps/maps",
+    "https://www.region16ct.org/apps/pages/index.jsp?uREC_ID=2189533&type=d&pREC_ID=2187701"
+   ],
+   "people": [
+    {
+     "name": "Dr. Rima McGeehan",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://www.region16ct.org/apps/pages/index.jsp?uREC_ID=2189207&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Fortuna",
+     "title": "Director of Special Education and Pupil Services",
+     "where": "district",
+     "source": "https://www.region16ct.org/apps/pages/index.jsp?uREC_ID=2189403&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Filippone",
+     "title": "Assistant Director of Special Education and Pupil Services",
+     "where": "district",
+     "source": "https://www.region16ct.org/apps/pages/index.jsp?uREC_ID=2189403&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0903540",
+   "name": "Regional School District 18",
+   "status": "thin_page",
+   "pages": [
+    "https://www.region18.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.region18.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "0903990",
+   "name": "Seymour School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.seymourschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.seymourschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0904290",
+   "name": "Stafford School District",
+   "status": "found",
+   "pages": [
+    "https://www.stafford.k12.ct.us/",
+    "https://www.stafford.k12.ct.us/127820_3",
+    "https://www.stafford.k12.ct.us/administration",
+    "https://www.stafford.k12.ct.us/curriculum-instruction",
+    "https://www.stafford.k12.ct.us/curriculum-instruction-home"
+   ],
+   "people": [
+    {
+     "name": "Ms. Carrie Rivera",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.stafford.k12.ct.us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Damian Frassinelli",
+     "title": "Director of Athletics and Recreation",
+     "where": "district",
+     "source": "https://www.stafford.k12.ct.us/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0904380",
+   "name": "Stonington School District",
+   "status": "found",
+   "pages": [
+    "https://www.stoningtonschools.org/",
+    "https://www.stoningtonschools.org/assistant-superintendent-of-curricu",
+    "https://www.stoningtonschools.org/departments",
+    "https://www.stoningtonschools.org/health-services-department",
+    "https://www.stoningtonschools.org/special-services"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Bausch",
+     "title": "Secondary Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.stoningtonschools.org/assistant-superintendent-of-curricu",
+     "confidence": "high"
+    },
+    {
+     "name": "Rachele Limberakis",
+     "title": "Curriculum and Technology Integration Coordinator",
+     "where": "district",
+     "source": "https://www.stoningtonschools.org/assistant-superintendent-of-curricu",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen Morehouse",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.stoningtonschools.org/assistant-superintendent-of-curricu",
+     "confidence": "high"
+    },
+    {
+     "name": "Allison Van Etten",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.stoningtonschools.org/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Monica DeBerardinis",
+     "title": "Supervisor of Special Services Grades 6-12/Transition",
+     "where": "district",
+     "source": "https://www.stoningtonschools.org/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0904470",
+   "name": "Suffield School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.suffield.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.suffield.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "0904560",
+   "name": "Tolland School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tolland.k12.ct.us/",
+    "http://www.tolland.k12.ct.us/departments_new/food_services",
+    "https://www.tolland.k12.ct.us/board_of_education/curriculum_committee",
+    "https://www.tolland.k12.ct.us/board_of_education/curriculum_committee/agendas",
+    "https://www.tolland.k12.ct.us/board_of_education/curriculum_committee/meeting_minutes"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0905010",
+   "name": "Weston School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westonps.org/",
+    "https://www.westonps.org/177450_2",
+    "https://www.westonps.org/288247_2",
+    "https://www.westonps.org/curriculum-and-instruction",
+    "https://www.westonps.org/curriculum-and-instruction-home"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0905130",
+   "name": "Wilton School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wiltonps.org/",
+    "https://www.wiltonps.org/72150_1",
+    "https://wiltonps.org/staff",
+    "https://www.wiltonps.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0905250",
+   "name": "Windsor Locks School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wlps.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wlps.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0900070",
+   "name": "Area Cooperative Educational Services",
+   "status": "found",
+   "pages": [
+    "https://www.aces.org/",
+    "https://www.aces.org/our-agency/about-aces/executive-leadership-council",
+    "https://www.aces.org/our-services/transportation/regional-special-education-transportation",
+    "https://www.aces.org/schools-programs/magnet-schools/aces-chase-academy/about-us/departments",
+    "https://www.aces.org/schools-programs/magnet-schools/aces-chase-academy/about-us/departments/activities-clubs-and-sports"
+   ],
+   "people": [
+    {
+     "name": "James Christensen",
+     "title": "Athletic Director",
+     "where": "ACES Chase Academy",
+     "source": "https://www.aces.org/schools-programs/magnet-schools/aces-chase-academy/about-us/departments/activities-clubs-and-sports",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0900226",
+   "name": "Goodwin University Educational Services (GUES)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.goodwin.edu/",
+    "https://www.goodwin.edu/administration/",
+    "https://www.goodwin.edu/administration/presidents-welcome",
+    "https://www.goodwin.edu/directory/",
+    "https://www.goodwin.edu/instructional-design/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0900810",
+   "name": "Clinton School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.clintonpublic.net/",
+    "https://www.clintonpublic.net/csdespecialeducationpage",
+    "https://www.clintonpublic.net/curriculum-resources",
+    "https://www.clintonpublic.net/curriculumblueprint",
+    "https://www.clintonpublic.net/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0901200",
+   "name": "East Haddam School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.easthaddamschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.easthaddamschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "0901350",
+   "name": "East Windsor School District",
+   "status": "found",
+   "pages": [
+    "https://www.eastwindsork12.org/",
+    "https://www.eastwindsork12.org/central-office/",
+    "https://www.eastwindsork12.org/curriculum-office/",
+    "https://www.eastwindsork12.org/curriculum/",
+    "https://www.eastwindsork12.org/special-education-and-pupil-services/"
+   ],
+   "people": [
+    {
+     "name": "Deirdre J. Osypuk, PhD",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.eastwindsork12.org/special-education-and-pupil-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Benedetto",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.eastwindsork12.org/special-education-and-pupil-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Angel Kennedy",
+     "title": "BCBA/B-3 Coordinator",
+     "where": "district",
+     "source": "https://www.eastwindsork12.org/special-education-and-pupil-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0902130",
+   "name": "Lebanon School District",
+   "status": "found",
+   "pages": [
+    "https://www.lebanonct.org/",
+    "https://www.lebanonct.org/page/department-of-pupil-services"
+   ],
+   "people": [
+    {
+     "name": "Rita Quiles-Glover",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://www.lebanonct.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dawn DeLia",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.lebanonct.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dawn DeLia",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.lebanonct.org/page/department-of-pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Rita Quiles-Glover",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://www.lebanonct.org/page/department-of-pupil-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

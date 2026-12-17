@@ -1,0 +1,393 @@
+{
+ "state": "GA",
+ "districts": [
+  {
+   "id": "1304860",
+   "name": "Terrell County",
+   "status": "found",
+   "pages": [
+    "https://www.terrell.k12.ga.us/",
+    "https://www.terrell.k12.ga.us/documents/departments/business-office/768436",
+    "https://www.terrell.k12.ga.us/page/curriculum-testing-title-ii-a",
+    "https://www.terrell.k12.ga.us/page/special-education",
+    "https://www.terrell.k12.ga.us/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Dr. Lakia Spencer",
+     "title": "Director of Assessment and Accountability",
+     "where": "district",
+     "source": "https://www.terrell.k12.ga.us/page/curriculum-testing-title-ii-a",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Vivian Laster",
+     "title": "CTAE Director",
+     "where": "district",
+     "source": "https://www.terrell.k12.ga.us/page/curriculum-testing-title-ii-a",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Tracey Turner",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.terrell.k12.ga.us/page/curriculum-testing-title-ii-a",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Tonya Perkins",
+     "title": "Title I Director",
+     "where": "district",
+     "source": "https://www.terrell.k12.ga.us/page/curriculum-testing-title-ii-a",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mrs. Monica McCrary",
+     "title": "Director of GaMTSS",
+     "where": "district",
+     "source": "https://www.terrell.k12.ga.us/page/curriculum-testing-title-ii-a",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Blake Paul",
+     "title": "Director of Early Learning and Literacy",
+     "where": "district",
+     "source": "https://www.terrell.k12.ga.us/page/curriculum-testing-title-ii-a",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Sharon Roberts",
+     "title": "Program Coordinator: Gifted and Talented Education",
+     "where": "district",
+     "source": "https://www.terrell.k12.ga.us/page/curriculum-testing-title-ii-a",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Lakia Spencer",
+     "title": "Program Coordinator: ESOL",
+     "where": "district",
+     "source": "https://www.terrell.k12.ga.us/page/curriculum-testing-title-ii-a",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Brooke Stembridge",
+     "title": "Program Coordinator: EIP/REP",
+     "where": "district",
+     "source": "https://www.terrell.k12.ga.us/page/curriculum-testing-title-ii-a",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1305070",
+   "name": "Towns County",
+   "status": "found",
+   "pages": [
+    "https://towns.k12.ga.us/",
+    "https://towns.k12.ga.us/",
+    "https://towns.k12.ga.us/curriculum.htm",
+    "https://towns.k12.ga.us/sped.htm"
+   ],
+   "people": [
+    {
+     "name": "Mr. Rollie Thomas",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://towns.k12.ga.us/curriculum.htm",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Victoria Stroud",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://towns.k12.ga.us/sped.htm",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1305130",
+   "name": "Trion City",
+   "status": "found",
+   "pages": [
+    "https://www.trionschools.org/",
+    "https://www.trionschools.org/",
+    "https://www.trionschools.org/centralofficestaff",
+    "https://www.trionschools.org/studentservices",
+    "https://www.trionschools.org/technologydepartment"
+   ],
+   "people": [
+    {
+     "name": "Bowman, Angie",
+     "title": "Federal Programs & Curriculum Director",
+     "where": "district",
+     "source": "https://www.trionschools.org/centralofficestaff",
+     "confidence": "high"
+    },
+    {
+     "name": "Bramlett, Jessica",
+     "title": "Student Support Director",
+     "where": "district",
+     "source": "https://www.trionschools.org/studentservices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1305190",
+   "name": "Turner County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.turner.k12.ga.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1305640",
+   "name": "Wheeler County",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1301200",
+   "name": "Clay County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.clay.k12.ga.us/",
+    "https://www.clay.k12.ga.us/page/curriculum-instruction",
+    "https://www.clay.k12.ga.us/page/special-education",
+    "https://www.clay.k12.ga.us/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1303540",
+   "name": "Marion County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.marion.k12.ga.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1304290",
+   "name": "Quitman County",
+   "status": "found",
+   "pages": [
+    "https://www.quitman.k12.ga.us/",
+    "https://www.quitman.k12.ga.us/page/curriculum-instruction",
+    "https://www.quitman.k12.ga.us/page/special-education",
+    "https://www.quitman.k12.ga.us/page/student-support-services",
+    "https://www.quitman.k12.ga.us/article/2545962"
+   ],
+   "people": [
+    {
+     "name": "Ms. Courtney Murphy",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.quitman.k12.ga.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1300005",
+   "name": "State Specialty Schools II- Statesboro STEAM Academy",
+   "status": "found",
+   "pages": [
+    "https://www.statesborosteam.org/",
+    "https://www.statesborosteam.org/faculty-and-staff"
+   ],
+   "people": [
+    {
+     "name": "Audrey Breda",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.statesborosteam.org/faculty-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Natalie Watkins",
+     "title": "Social Science \u2022 Federal Programs Coordinator",
+     "where": "district",
+     "source": "https://www.statesborosteam.org/faculty-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Desiree Bynes",
+     "title": "Elementary Teacher School Health Coordinator",
+     "where": "district",
+     "source": "https://www.statesborosteam.org/faculty-and-staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Adrienne Dobbs",
+     "title": "High School Principal \u2022 Dual Enrollment Coordinator Social Sciences Teacher",
+     "where": "district",
+     "source": "https://www.statesborosteam.org/faculty-and-staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tony Normil",
+     "title": "Athletic Director, Health \u2022 Physical Education \u2022 Support",
+     "where": "district",
+     "source": "https://www.statesborosteam.org/faculty-and-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1300023",
+   "name": "State Specialty Schools I- Odyssey Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://odysseycharterschool.net/",
+    "https://odysseycharterschool.net/curriculum/",
+    "https://odysseycharterschool.net/contact-2/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1300214",
+   "name": "State Specialty Schools I- Mountain Education High School",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mymec.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mymec.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1300218",
+   "name": "State Specialty Schools II- Pataula Charter Academy",
+   "status": "found",
+   "pages": [
+    "https://www.pataula.net/",
+    "https://www.pataula.net/apps/departments/index.jsp?show=ATH",
+    "https://www.pataula.net/apps/departments/index.jsp?show=CLU",
+    "https://www.pataula.net/apps/news/article/2266082?categoryId=8610",
+    "https://www.pataula.net/apps/pages/index.jsp?uREC_ID=1455838&type=d"
+   ],
+   "people": [
+    {
+     "name": "Jodi Collins",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.pataula.net/apps/pages/index.jsp?uREC_ID=1455838&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Tonya Spence",
+     "title": "Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.pataula.net/apps/pages/index.jsp?uREC_ID=1455838&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1300222",
+   "name": "State Specialty Schools II- Coweta Charter Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cowetacharteracademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cowetacharteracademy.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "1300226",
+   "name": "State Specialty Schools I- Ivy Preparatory Academy- Inc",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ivyprepschool.org/",
+    "https://www.ivyprepschool.org/copy-of-contact",
+    "https://www.ivyprepschool.org/opportunities"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1300232",
+   "name": "State Specialty Schools I- Georgia Cyber Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://www.georgiacyber.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.georgiacyber.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1300242",
+   "name": "State Specialty Schools II- Brookhaven Innovation Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.biaschool.org/",
+    "https://www.biaschool.org/academics/curriculum/",
+    "https://www.biaschool.org/academics/curriculum/assessment-plan/",
+    "https://www.biaschool.org/academics/curriculum/coding/",
+    "https://www.biaschool.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1300245",
+   "name": "State Specialty Schools II- SAIL Charter Academy - School fo",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1300251",
+   "name": "State Specialty Schools II- SLAM Academy of Atlanta",
+   "status": "none_listed",
+   "pages": [
+    "https://www.slamatlanta.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1300252",
+   "name": "State Specialty Schools II- Academy For Classical Education",
+   "status": "none_listed",
+   "pages": [
+    "https://www.acemacon.org/",
+    "https://www.acemacon.org/apps/departments/index.jsp?show=CLU",
+    "https://www.acemacon.org/apps/pages/index.jsp?uREC_ID=413402&type=d&pREC_ID=1057150",
+    "https://www.acemacon.org/apps/contact/",
+    "https://www.acemacon.org/apps/pages/index.jsp?uREC_ID=413106&type=d&pREC_ID=962777"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1300257",
+   "name": "State Specialty Schools II- Yi Hwang Academy of Language Ex",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

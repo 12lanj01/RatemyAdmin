@@ -1,0 +1,434 @@
+{
+ "state": "MS",
+ "districts": [
+  {
+   "id": "2803300",
+   "name": "Noxubee County School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ourncsd.org/",
+    "https://www.ourncsd.org/central-office/index",
+    "https://www.ourncsd.org/special-services/index",
+    "https://www.ourncsd.org/about/contact-us",
+    "https://www.ourncsd.org/about/instructional-management-plan"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2803520",
+   "name": "Pearl Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pearlk12.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pearlk12.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "2803530",
+   "name": "Petal School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.petalschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.petalschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2803690",
+   "name": "Pontotoc City School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_ADDRESS_UNREACHABLE at http://www.pontotoc.k12.ms.us/\nCall log:\nnavigating to \"http://www.pontotoc.k"
+  },
+  {
+   "id": "2803720",
+   "name": "Poplarville School District",
+   "status": "found",
+   "pages": [
+    "https://poplarvilleschools.org/",
+    "https://poplarvilleschools.org/",
+    "https://poplarvilleschools.org/administration/",
+    "https://poplarvilleschools.org/gifted/"
+   ],
+   "people": [
+    {
+     "name": "Stachia Peterson",
+     "title": "Director",
+     "where": "district",
+     "source": "https://poplarvilleschools.org/gifted/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stachia Peterson",
+     "title": "Special Services",
+     "where": "district",
+     "source": "https://poplarvilleschools.org/administration/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2804170",
+   "name": "Stone County School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stoneschools.org/",
+    "https://www.stoneschools.org/departments/business-office",
+    "https://www.stoneschools.org/departments/child-nutrition",
+    "https://www.stoneschools.org/departments/federal-programs",
+    "https://www.stoneschools.org/departments/human-resources"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2804560",
+   "name": "Webster County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.webstercountyschools.org/",
+    "https://www.webstercountyschools.org/",
+    "https://www.webstercountyschools.org/curriculumoffice",
+    "https://www.webstercountyschools.org/specialeducation"
+   ],
+   "people": [
+    {
+     "name": "Dixie Pogue",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.webstercountyschools.org/curriculumoffice",
+     "confidence": "high"
+    },
+    {
+     "name": "Dixie Pogue",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.webstercountyschools.org/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2804590",
+   "name": "West Jasper School District",
+   "status": "none_listed",
+   "pages": [
+    "https://westjasper.org/",
+    "https://westjasper.org/departments-2",
+    "https://westjasper.org/special-education-2",
+    "https://westjasper.org/contact-us",
+    "https://westjasper.org/instructional-management-plan"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2804770",
+   "name": "Yazoo City Municipal School District",
+   "status": "found",
+   "pages": [
+    "https://www.yazoocity.k12.ms.us/",
+    "https://www.yazoocity.k12.ms.us/page/curriculum-and-instruction",
+    "https://www.yazoocity.k12.ms.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jason Hamilton",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.yazoocity.k12.ms.us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tommisha Johnson",
+     "title": "Director of Curriculum & Instruction/MTSS",
+     "where": "district",
+     "source": "https://www.yazoocity.k12.ms.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Ebonee Brown",
+     "title": "Coordinator II, Professional Learning, Professional Growth System, & Instructional Technology",
+     "where": "district",
+     "source": "https://www.yazoocity.k12.ms.us/page/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jason Hamilton",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.yazoocity.k12.ms.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Jasmine Coleman",
+     "title": "Child Find Coordinator/District Case Manager",
+     "where": "district",
+     "source": "https://www.yazoocity.k12.ms.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800420",
+   "name": "Amite County School District",
+   "status": "found",
+   "pages": [
+    "https://www.amite.k12.ms.us/",
+    "https://www.amite.k12.ms.us/",
+    "https://www.amite.k12.ms.us/ap",
+    "https://www.amite.k12.ms.us/specialeducation"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Robert",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.amite.k12.ms.us/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Belinda Spears",
+     "title": "Assistant Federal Programs Director/ District Instructional Coach",
+     "where": "district",
+     "source": "https://www.amite.k12.ms.us/ap",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Neal Smith",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.amite.k12.ms.us/ap",
+     "confidence": "high"
+    },
+    {
+     "name": "Neal Smith",
+     "title": "Career and Technical Center Director",
+     "where": "Career and Technical Center",
+     "source": "https://www.amite.k12.ms.us/ap",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Roberts",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.amite.k12.ms.us/ap",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Roberts",
+     "title": "Director of the Department of Special Services",
+     "where": "district",
+     "source": "https://www.amite.k12.ms.us/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800570",
+   "name": "Bay Waveland School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bwsd.org/en-US",
+    "https://www.bwsd.org/curriculum-410ca332"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2800600",
+   "name": "Benton County School District",
+   "status": "found",
+   "pages": [
+    "https://www.benton.k12.ms.us/",
+    "https://www.benton.k12.ms.us/",
+    "https://www.benton.k12.ms.us/specialed",
+    "https://www.benton.k12.ms.us/directory"
+   ],
+   "people": [
+    {
+     "name": "Pamela Gray",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.benton.k12.ms.us/specialed",
+     "confidence": "high"
+    },
+    {
+     "name": "Gray Ed., Pamela",
+     "title": "Assistant Superintendent/SPED Director",
+     "where": "district",
+     "source": "https://www.benton.k12.ms.us/directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ford, Amanda",
+     "title": "Curriculum Coordinator, District Test Coordinator, EL Coordinator",
+     "where": "district",
+     "source": "https://www.benton.k12.ms.us/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Gray Ed.S, Chandler",
+     "title": "Chief Accountability Officer/ District Athletic Director",
+     "where": "district",
+     "source": "https://www.benton.k12.ms.us/directory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2800820",
+   "name": "Booneville School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.boonevilleschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.boonevilleschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "2801020",
+   "name": "Claiborne County Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.claiborne.k12.ms.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.claiborne.k12.ms.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2801170",
+   "name": "Columbia School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.columbiaschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.columbiaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2801220",
+   "name": "Copiah County School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.copiah.ms/",
+    "https://www.copiah.ms/departments/gifted-education",
+    "https://www.copiah.ms/departments/index",
+    "https://www.copiah.ms/departments/technology/index",
+    "https://www.copiah.ms/about-us/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2801410",
+   "name": "East Tallahatchie School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.etsd.k12.ms.us/",
+    "https://www.etsd.k12.ms.us/",
+    "https://www.etsd.k12.ms.us/administration",
+    "https://www.etsd.k12.ms.us/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2801530",
+   "name": "Franklin County School District",
+   "status": "found",
+   "pages": [
+    "https://www.franklincountyschoolsms.com/",
+    "https://www.franklincountyschoolsms.com/",
+    "https://www.franklincountyschoolsms.com/deptdirectory",
+    "https://www.franklincountyschoolsms.com/specialservices",
+    "https://www.franklincountyschoolsms.com/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Sarah Stebbins",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.franklincountyschoolsms.com/specialservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Stebbins",
+     "title": "Child Find Coordinator",
+     "where": "district",
+     "source": "https://www.franklincountyschoolsms.com/specialservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Stebbins",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.franklincountyschoolsms.com/",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2802040",
+   "name": "Humphreys County",
+   "status": "found",
+   "pages": [
+    "https://www.humphreys.k12.ms.us/",
+    "https://www.humphreys.k12.ms.us/page/campus-police-department",
+    "https://www.humphreys.k12.ms.us/page/curriculum-standards",
+    "https://www.humphreys.k12.ms.us/page/operations-facilities-maintenance-departments",
+    "https://www.humphreys.k12.ms.us/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Louvonia Ricks",
+     "title": "Director, Special Education",
+     "where": "district",
+     "source": "https://www.humphreys.k12.ms.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2802610",
+   "name": "Leland School District",
+   "status": "found",
+   "pages": [
+    "https://lelandschooldistrict.schoolinsites.com/",
+    "https://lelandschooldistrict.schoolinsites.com/",
+    "https://lelandschooldistrict.schoolinsites.com/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Tiffany Murrell",
+     "title": "Exceptional Education Director",
+     "where": "district",
+     "source": "https://lelandschooldistrict.schoolinsites.com/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

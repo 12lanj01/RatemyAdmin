@@ -1,0 +1,458 @@
+{
+ "state": "TX",
+ "districts": [
+  {
+   "id": "4828380",
+   "name": "LOVEJOY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lovejoyisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4829160",
+   "name": "MARSHALL ISD",
+   "status": "found",
+   "pages": [
+    "https://www.marshallisd.com/",
+    "https://www.marshallisd.com/page/cia",
+    "https://www.marshallisd.com/page/curriculum-links2",
+    "https://www.marshallisd.com/page/special-education",
+    "https://www.marshallisd.com/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Layla Ames",
+     "title": "Director of Federal and State Programs",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/cia",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Bray",
+     "title": "Instructional Coordinator - Mathematics",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/cia",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiffany Calloway",
+     "title": "RLA/Social Studies Coordinator Grades 3-5",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/cia",
+     "confidence": "high"
+    },
+    {
+     "name": "Esmeralda Collazo",
+     "title": "Instructional Coordinator - Bilingual/ESL/Migrant/GT",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/cia",
+     "confidence": "high"
+    },
+    {
+     "name": "Teresa Easterling",
+     "title": "Secondary RLA Coordinator",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/cia",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Hammers",
+     "title": "Instructional Coordinator- Fine Arts / Physical Education / STEM",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/cia",
+     "confidence": "high"
+    },
+    {
+     "name": "Charlotte Leon",
+     "title": "Director of Career and Technical Education",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/cia",
+     "confidence": "high"
+    },
+    {
+     "name": "Tyrone Robinson",
+     "title": "Instructional Coordinator- Science",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/cia",
+     "confidence": "high"
+    },
+    {
+     "name": "Terelan Snowden",
+     "title": "College and Career Readiness Coordinator",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/cia",
+     "confidence": "high"
+    },
+    {
+     "name": "Crystal Stephens",
+     "title": "State & Local Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/cia",
+     "confidence": "high"
+    },
+    {
+     "name": "Lauren Hammett",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Brooke Wedemeyer",
+     "title": "Elementary SPED Coordinator",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Cynthia Williams",
+     "title": "Secondary SPED Coordinator",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiffany Best-Jolly",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Anthony Randle",
+     "title": "Truancy Coordinator",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Sheenah Johnson",
+     "title": "Attendance Coordinator",
+     "where": "district",
+     "source": "https://www.marshallisd.com/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4835070",
+   "name": "PLAINVIEW ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.plainviewisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4839270",
+   "name": "SANTA FE ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sfisd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sfisd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4840740",
+   "name": "SOMERSET ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sisdk12.net/",
+    "https://www.sisdk12.net/o/szecla"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4841070",
+   "name": "SPLENDORA ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.splendoraisd.org/",
+    "https://www.splendoraisd.org/268516_3",
+    "https://www.splendoraisd.org/departments",
+    "https://www.splendoraisd.org/districtleadership"
+   ],
+   "people": [],
+   "note": "skip https://www.splendoraisd.org/424776_2: Error; "
+  },
+  {
+   "id": "4841280",
+   "name": "SPRINGTOWN ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.springtownisd.net/",
+    "https://www.springtownisd.net/events?id=66686575"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4841820",
+   "name": "SULPHUR SPRINGS ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ssisd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ssisd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4843800",
+   "name": "VALLEY VIEW ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.vviewisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800011",
+   "name": "ALVARADO ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.alvaradoisd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.alvaradoisd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "4801448",
+   "name": "THE EXCEL CENTER (FOR ADULTS)",
+   "status": "found",
+   "pages": [
+    "http://excelcenterhighschool.org/",
+    "http://excelcenterhighschool.org/about-excel/leadership/",
+    "http://excelcenterhighschool.org/contact/contact-form-and-information/"
+   ],
+   "people": [
+    {
+     "name": "Sharon Evans",
+     "title": "Senior Director, Early Childhood Education & Family Services",
+     "where": "district",
+     "source": "http://excelcenterhighschool.org/about-excel/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Lavender",
+     "title": "Senior Director, Student Supports",
+     "where": "district",
+     "source": "http://excelcenterhighschool.org/about-excel/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dayna Swain",
+     "title": "Senior Director, Academics",
+     "where": "district",
+     "source": "http://excelcenterhighschool.org/about-excel/leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4807470",
+   "name": "ACADEMY ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.academyisd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.academyisd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "4810200",
+   "name": "BIG SPRING ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bsisd.esc18.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bsisd.esc18.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "4811280",
+   "name": "BRENHAM ISD",
+   "status": "found",
+   "pages": [
+    "https://www.brenhamisd.net/",
+    "https://www.brenhamisd.net/page/Attendance.PEIMSteam",
+    "https://www.brenhamisd.net/page/Departments.NEW.landing",
+    "https://www.brenhamisd.net/page/SPR.Home",
+    "https://www.brenhamisd.net/page/SS.Home"
+   ],
+   "people": [
+    {
+     "name": "Mary Gold",
+     "title": "Federal Programs Coordinator",
+     "where": "district",
+     "source": "https://www.brenhamisd.net/page/SPR.Home",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4811700",
+   "name": "BROWNWOOD ISD",
+   "status": "found",
+   "pages": [
+    "https://www.brownwoodisd.org/",
+    "https://www.brownwoodisd.org/121748_3",
+    "https://www.brownwoodisd.org/121766_3",
+    "https://www.brownwoodisd.org/administration",
+    "https://www.brownwoodisd.org/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Faulkner",
+     "title": "Director of Special Populations",
+     "where": "district",
+     "source": "https://www.brownwoodisd.org/121766_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenny Swanzy",
+     "title": "Elementary Curriculum and Instructional Coordinator",
+     "where": "district",
+     "source": "https://www.brownwoodisd.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristina Owen",
+     "title": "Secondary Curriculum and Instructional Coordinator",
+     "where": "district",
+     "source": "https://www.brownwoodisd.org/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4812420",
+   "name": "CALALLEN ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.calallen.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.calallen.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "4812480",
+   "name": "CALHOUN COUNTY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.calcoisd.org/",
+    "https://www.calcoisd.org/253751_2",
+    "https://www.calcoisd.org/70468_1",
+    "https://www.calcoisd.org/pd",
+    "https://www.calcoisd.org/sped"
+   ],
+   "people": [
+    {
+     "name": "Stacy Hafernick",
+     "title": "Director of Special Education Department",
+     "where": "district",
+     "source": "https://www.calcoisd.org/sped",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiffany O'Donnell",
+     "title": "Instructional Support Coordinator",
+     "where": "district",
+     "source": "https://www.calcoisd.org/253751_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Brittney Ondreas",
+     "title": "District Testing Coordinator",
+     "where": "district",
+     "source": "https://www.calcoisd.org/253751_2",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Larena Hahn",
+     "title": "District Reading Specialist / GT Coordinator",
+     "where": "district",
+     "source": "https://www.calcoisd.org/253751_2",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4813960",
+   "name": "CHINA SPRING ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.chinaspringisd.net/",
+    "https://www.chinaspringisd.net/documents/departments/business-administration-office/financial-transparency/budgets/402979",
+    "https://www.chinaspringisd.net/o/csisd/page/review-instructional-material"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4816410",
+   "name": "DAYTON ISD",
+   "status": "found",
+   "pages": [
+    "https://www.daytonisd.net/",
+    "https://www.daytonisd.net/169779_3",
+    "https://www.daytonisd.net/193237_3",
+    "https://www.daytonisd.net/200720_3",
+    "https://www.daytonisd.net/administration"
+   ],
+   "people": [
+    {
+     "name": "Abigail Cumbie",
+     "title": "Director of Multilingual Services",
+     "where": "district",
+     "source": "https://www.daytonisd.net/169779_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Cara Fitzhenry",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.daytonisd.net/193237_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Leah Henry",
+     "title": "Instruction and Dyslexia Coordinator",
+     "where": "district",
+     "source": "https://www.daytonisd.net/193237_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4816950",
+   "name": "DEVINE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.devineisd.org/",
+    "https://devineisd.org/departments/curriculum-and-instruction/index",
+    "https://devineisd.org/departments/facilities-and-transportation/index",
+    "https://devineisd.org/departments/health-services/index",
+    "https://devineisd.org/departments/human-resources/index"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

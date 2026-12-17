@@ -1,0 +1,658 @@
+{
+ "state": "TN",
+ "districts": [
+  {
+   "id": "4703330",
+   "name": "Overton County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.oc-sd.com/",
+    "https://www.oc-sd.com/page/review-the-curriculum-we-use",
+    "https://www.oc-sd.com/page/student-support-organizations-ssos",
+    "https://www.oc-sd.com/staff"
+   ],
+   "people": [
+    {
+     "name": "AMANDA MASTERS",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.oc-sd.com/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "TIM COPELAND",
+     "title": "Instructional Coordinator",
+     "where": "district",
+     "source": "https://www.oc-sd.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4703450",
+   "name": "Polk County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.polk-schools.com/",
+    "https://www.polk-schools.com/curriculum-instruction-assessment"
+   ],
+   "people": [
+    {
+     "name": "Valerie Davis",
+     "title": "Supervisor of Elementary Instruction",
+     "where": "district",
+     "source": "https://www.polk-schools.com/curriculum-instruction-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jason Bell",
+     "title": "Supervisor of Secondary Instruction",
+     "where": "district",
+     "source": "https://www.polk-schools.com/curriculum-instruction-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Ryan Goodman",
+     "title": "Career & Technical Ed Supervisor",
+     "where": "district",
+     "source": "https://www.polk-schools.com/curriculum-instruction-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Frances Bramblett",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.polk-schools.com/curriculum-instruction-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Frances Bramblett",
+     "title": "504 Plan Coordinator",
+     "where": "district",
+     "source": "https://www.polk-schools.com/curriculum-instruction-assessment",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Zach Swafford",
+     "title": "Supervisor of Assessment",
+     "where": "district",
+     "source": "https://www.polk-schools.com/curriculum-instruction-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Zach Swafford",
+     "title": "PreK Coordinator",
+     "where": "district",
+     "source": "https://www.polk-schools.com/curriculum-instruction-assessment",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4703510",
+   "name": "Rhea County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.rheacounty.org/",
+    "https://www.rheacounty.org/contactus",
+    "https://www.rheacounty.org/curriculumandinstruction",
+    "https://www.rheacounty.org/specialprograms"
+   ],
+   "people": [
+    {
+     "name": "Lori Derlak",
+     "title": "Assistant Director/ Director of Secondary Curriculum",
+     "where": "district",
+     "source": "https://www.rheacounty.org/contactus",
+     "confidence": "high"
+    },
+    {
+     "name": "Ray Fugate",
+     "title": "Elementary Curriculum Supervisor",
+     "where": "district",
+     "source": "https://www.rheacounty.org/contactus",
+     "confidence": "high"
+    },
+    {
+     "name": "Brittany Briney",
+     "title": "Special Programs Director",
+     "where": "district",
+     "source": "https://www.rheacounty.org/contactus",
+     "confidence": "high"
+    },
+    {
+     "name": "Micah Ruehling",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.rheacounty.org/contactus",
+     "confidence": "high"
+    },
+    {
+     "name": "Lori Smith",
+     "title": "School Health Coordinator",
+     "where": "district",
+     "source": "https://www.rheacounty.org/contactus",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Dr. LeAnn Kelly",
+     "title": "Supervisor",
+     "where": "district",
+     "source": "https://www.rheacounty.org/specialprograms",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4703720",
+   "name": "Scott County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.scottcounty.net/schoolboard/director",
+    "https://www.scottcounty.net/departments/technology/power_school"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4704230",
+   "name": "Unicoi County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.unicoischools.com/",
+    "https://www.unicoischools.com/page/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Dr. Amy Horton",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.unicoischools.com/",
+     "confidence": "high"
+    },
+    {
+     "name": "JENIFER LINGERFELT",
+     "title": "Elementary Curriculum Supervisor",
+     "where": "district",
+     "source": "https://www.unicoischools.com/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "SHERRY RAY",
+     "title": "Secondary Curriculum Supervisor",
+     "where": "district",
+     "source": "https://www.unicoischools.com/page/curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4700600",
+   "name": "Chester County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.chestercountyschools.org/",
+    "https://www.chestercountyschools.org/curriculum-instruction",
+    "https://www.chestercountyschools.org/departments",
+    "https://www.chestercountyschools.org/special-education",
+    "https://www.chestercountyschools.org/student-services"
+   ],
+   "people": [
+    {
+     "name": "Melinda Parker",
+     "title": "Special Education Director / Compliance Supervisor",
+     "where": "district",
+     "source": "https://www.chestercountyschools.org/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Steven Marise",
+     "title": "Federal Programs Director, Student Services Coordi ...",
+     "where": "district",
+     "source": "https://www.chestercountyschools.org/student-services",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4701230",
+   "name": "Fentress County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fentressboe.com/",
+    "https://www.fentressboe.com/documents/about/departments/response-to-intervention-rti2/572750",
+    "https://www.fentressboe.com/events?id=53263928",
+    "https://www.fentressboe.com/page/central-office-staff",
+    "https://www.fentressboe.com/page/curriculum-resources"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4701770",
+   "name": "Haywood County Schools",
+   "status": "found",
+   "pages": [
+    "https://haywoodschools.com/",
+    "https://haywoodschools.com/haywood-county-schools/meet-the-administration/",
+    "https://haywoodschools.com/haywood-county-schools/meet-the-administration/academics/",
+    "https://haywoodschools.com/haywood-county-schools/meet-the-administration/deputy-superintendent/",
+    "https://haywoodschools.com/haywood-county-schools/meet-the-administration/family-student-engagement/"
+   ],
+   "people": [
+    {
+     "name": "Chissolssi Jones",
+     "title": "Director of Literacy, 3-12",
+     "where": "district",
+     "source": "https://haywoodschools.com/haywood-county-schools/meet-the-administration/academics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alex Aitken",
+     "title": "Director of Science",
+     "where": "district",
+     "source": "https://haywoodschools.com/haywood-county-schools/meet-the-administration/academics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Grace Fergie",
+     "title": "Director of Early Literacy",
+     "where": "district",
+     "source": "https://haywoodschools.com/haywood-county-schools/meet-the-administration/academics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Audra Smith",
+     "title": "Director of PLC Supports",
+     "where": "district",
+     "source": "https://haywoodschools.com/haywood-county-schools/meet-the-administration/academics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Malika Collins",
+     "title": "Director of Fine Arts",
+     "where": "district",
+     "source": "https://haywoodschools.com/haywood-county-schools/meet-the-administration/academics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Madison Lewis",
+     "title": "Director of CCTE",
+     "where": "district",
+     "source": "https://haywoodschools.com/haywood-county-schools/meet-the-administration/academics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Hernandez",
+     "title": "Student Success Coordinator",
+     "where": "district",
+     "source": "https://haywoodschools.com/haywood-county-schools/meet-the-administration/academics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shawn Young",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://haywoodschools.com/haywood-county-schools/meet-the-administration/academics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Robin Porter",
+     "title": "Director of RTI",
+     "where": "district",
+     "source": "https://haywoodschools.com/haywood-county-schools/meet-the-administration/academics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacey Alexander",
+     "title": "Director of Federal Programs",
+     "where": "district",
+     "source": "https://haywoodschools.com/haywood-county-schools/meet-the-administration/academics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jason Ogle",
+     "title": "Director of Data, Assessment, and Accountability",
+     "where": "district",
+     "source": "https://haywoodschools.com/haywood-county-schools/meet-the-administration/academics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Bond",
+     "title": "Director of Enrollment & Attendance",
+     "where": "district",
+     "source": "https://haywoodschools.com/haywood-county-schools/meet-the-administration/family-student-engagement/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Twyla King",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://haywoodschools.com/haywood-county-schools/meet-the-administration/family-student-engagement/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4702610",
+   "name": "Manchester City Schools",
+   "status": "found",
+   "pages": [
+    "https://www.manchestercitysch.org/",
+    "https://www.manchestercitysch.org/21194_4",
+    "https://www.manchestercitysch.org/29761_1",
+    "https://www.manchestercitysch.org/65703_3",
+    "https://www.manchestercitysch.org/65705_3"
+   ],
+   "people": [
+    {
+     "name": "Mick Shuran",
+     "title": "Director of Instruction",
+     "where": "district",
+     "source": "https://www.manchestercitysch.org/65705_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4703270",
+   "name": "Obion County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.obioncountyschools.com/",
+    "https://www.obioncountyschools.com/events?id=57810542",
+    "https://www.obioncountyschools.com/o/ocsd/page/student-policies-and-handbooks",
+    "https://www.obioncountyschools.com/page/checkpoint-results-interpretation-guides-tn-department-of-education",
+    "https://www.obioncountyschools.com/page/special-education-information"
+   ],
+   "people": [
+    {
+     "name": "Dawn Robertson",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.obioncountyschools.com/page/special-education-information",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4700270",
+   "name": "Bledsoe County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.bledsoecountyschools.org/",
+    "https://www.bledsoecountyschools.org/",
+    "https://www.bledsoecountyschools.org/curriculum",
+    "https://www.bledsoecountyschools.org/ideaspeced",
+    "https://www.bledsoecountyschools.org/studentsupportservices"
+   ],
+   "people": [
+    {
+     "name": "Farrah Fields",
+     "title": "Curriculum and Instruction Supervisor",
+     "where": "district",
+     "source": "https://www.bledsoecountyschools.org/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Dodson-Bice",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.bledsoecountyschools.org/ideaspeced",
+     "confidence": "high"
+    },
+    {
+     "name": "Patsy Morgan",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.bledsoecountyschools.org/ideaspeced",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4700450",
+   "name": "Cannon County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ccstn.net/",
+    "https://www.ccstn.net/apps/news/article/2085741?categoryId=16637",
+    "https://www.ccstn.net/apps/pages/index.jsp?uREC_ID=2145353&type=d&pREC_ID=2392185",
+    "https://www.ccstn.net/apps/pages/index.jsp?uREC_ID=2146187&type=d&pREC_ID=2165976",
+    "https://www.ccstn.net/apps/contact"
+   ],
+   "people": [
+    {
+     "name": "Emily Layne",
+     "title": "Director of Instruction",
+     "where": "district",
+     "source": "https://www.ccstn.net/apps/pages/index.jsp?uREC_ID=2145353&type=d&pREC_ID=2392185",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4700850",
+   "name": "Crockett County Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.ccetc.org/\nCall log:\nnavigating to \"http://www.ccetc.org/\", waiting "
+  },
+  {
+   "id": "4701110",
+   "name": "Elizabethton City Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://ecschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'ecschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4701530",
+   "name": "Grundy County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.grundycoschools.com/",
+    "https://www.grundycoschools.com/districtdepartments",
+    "https://www.grundycoschools.com/financedepartment"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4701830",
+   "name": "Henry County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.henryk12.net/",
+    "https://www.henryk12.net/o/hcs/page/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4701920",
+   "name": "Houston County Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://houston.k12.tn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'houston.k12.tn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "4703390",
+   "name": "Perry County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.perrycountyschools.us/",
+    "https://www.perrycountyschools.us/page/central-office-staff",
+    "https://www.perrycountyschools.us/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Ashley Carroll",
+     "title": "Federal Programs Supervisor",
+     "where": "district",
+     "source": "https://www.perrycountyschools.us/page/central-office-staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ashley Carroll",
+     "title": "Attendance Supervisor",
+     "where": "district",
+     "source": "https://www.perrycountyschools.us/page/central-office-staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tammy Wood",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.perrycountyschools.us/page/central-office-staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Raygan Edney",
+     "title": "CTE Director",
+     "where": "district",
+     "source": "https://www.perrycountyschools.us/page/central-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Raygan Edney",
+     "title": "Work-Based Learning Coordinator",
+     "where": "district",
+     "source": "https://www.perrycountyschools.us/page/central-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Rhodes",
+     "title": "Director of Academics k-12",
+     "where": "district",
+     "source": "https://www.perrycountyschools.us/page/central-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Rhodes",
+     "title": "K-12 Testing Coordinator",
+     "where": "district",
+     "source": "https://www.perrycountyschools.us/page/central-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Rhodes",
+     "title": "6-12 Instructional Supervisor",
+     "where": "district",
+     "source": "https://www.perrycountyschools.us/page/central-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Garrison",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.perrycountyschools.us/page/central-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Garrison",
+     "title": "PreK Director",
+     "where": "district",
+     "source": "https://www.perrycountyschools.us/page/central-office-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4700060",
+   "name": "Alcoa City Schools",
+   "status": "found",
+   "pages": [
+    "https://www.alcoaschools.net/",
+    "https://www.alcoaschools.net/apps/pages/index.jsp?uREC_ID=1362300&type=d",
+    "https://www.alcoaschools.net/apps/pages/index.jsp?uREC_ID=1364994&type=d&pREC_ID=2377860",
+    "https://www.alcoaschools.net/apps/pages/index.jsp?uREC_ID=1438720&type=d",
+    "https://www.alcoaschools.net/apps/pages/index.jsp?uREC_ID=2967251&type=d&pREC_ID=2341218"
+   ],
+   "people": [
+    {
+     "name": "Mary Beth Warwick",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.alcoaschools.net/apps/pages/index.jsp?uREC_ID=1438720&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4700146",
+   "name": "Tennessee Schools for the Deaf",
+   "status": "found",
+   "pages": [
+    "https://www.tsdeaf.org/",
+    "https://www.tsdeaf.org/apps/pages/index.jsp?uREC_ID=1287791&type=d&pREC_ID=1496445",
+    "https://www.tsdeaf.org/apps/form/form.TENSFTD.s68JxpF.UF",
+    "https://www.tsdeaf.org/apps/pages/index.jsp?uREC_ID=1290431&type=d&pREC_ID=1498198",
+    "https://www.tsdeaf.org/apps/pages/index.jsp?uREC_ID=4482508&type=d"
+   ],
+   "people": [
+    {
+     "name": "Laura Bledsoe",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tsdeaf.org/apps/pages/index.jsp?uREC_ID=1290431&type=d&pREC_ID=1498198",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Dorn",
+     "title": "Interim Athletic Director",
+     "where": "district",
+     "source": "https://www.tsdeaf.org/apps/pages/index.jsp?uREC_ID=1290431&type=d&pREC_ID=1498198",
+     "confidence": "high"
+    },
+    {
+     "name": "Carrie Crittendon",
+     "title": "Director of Hearing and Speech",
+     "where": "district",
+     "source": "https://www.tsdeaf.org/apps/pages/index.jsp?uREC_ID=1290431&type=d&pREC_ID=1498198",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

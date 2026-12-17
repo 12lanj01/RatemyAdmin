@@ -1,0 +1,277 @@
+{
+ "state": "ID",
+ "districts": [
+  {
+   "id": "1601170",
+   "name": "GARDEN VALLEY DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gvsd.net/",
+    "https://www.gvsd.net/o/district/page/special-education-copy",
+    "https://www.gvsd.net/article/3638802"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1601290",
+   "name": "GRACE JOINT DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sd148.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1601380",
+   "name": "HAGERMAN JOINT DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.hjsd.org/",
+    "https://www.hjsd.org/page/special-education",
+    "https://www.hjsd.org/o/hjd/page/academy-of-ag-food-science",
+    "https://www.hjsd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Ellen Jadwin",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.hjsd.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "COREY BOBRYK",
+     "title": "Athletic Director/High School Principal",
+     "where": "district",
+     "source": "https://www.hjsd.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1601410",
+   "name": "HANSEN DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hansenschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1601680",
+   "name": "KENDRICK JOINT DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.sd283.org/",
+    "https://www.sd283.org/contact",
+    "https://www.sd283.org/districtstaffdirectory",
+    "https://www.sd283.org/jesstaffdirectory",
+    "https://www.sd283.org/jrsrhighstaffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Olson, Molly",
+     "title": "Teacher, Athletic Director",
+     "where": "district",
+     "source": "https://www.sd283.org/jesstaffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1601740",
+   "name": "KOOTENAI DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sd274.com/",
+    "https://www.sd274.com/departments",
+    "https://www.sd274.com/departments/compass_mentoring_program",
+    "https://www.sd274.com/departments/counseling",
+    "https://www.sd274.com/departments/counseling/kootenai_scholarships"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1601900",
+   "name": "MACKAY JOINT DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mackayschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mackayschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1602070",
+   "name": "MELBA JOINT DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://msd136.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "1602160",
+   "name": "MIDVALE DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.midvaleschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1602460",
+   "name": "NOTUS DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.notusschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.notusschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1602700",
+   "name": "POTLATCH DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.psd285.org/",
+    "https://psd285.org/390305_2",
+    "https://www.psd285.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1602790",
+   "name": "RIRIE JOINT DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://sites.google.com/ririe252.org/ririeschooldistrict252/home",
+    "https://sites.google.com/ririe252.org/ririeschooldistrict252/school-district/special-services",
+    "https://sites.google.com/ririe252.org/ririeschooldistrict252/contact-us",
+    "https://sites.google.com/ririe252.org/ririeschooldistrict252/facultystaff/employee-directory"
+   ],
+   "people": [
+    {
+     "name": "Stacey Barrett",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://sites.google.com/ririe252.org/ririeschooldistrict252/school-district/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1603030",
+   "name": "SOUTH LEMHI DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.leadoreschool.org/",
+    "https://www.leadoreschool.org/events?id=66740471"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1603300",
+   "name": "WALLACE DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wsd393.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600003",
+   "name": "VICTORY CHARTER SCHOOL INC.",
+   "status": "thin_page",
+   "pages": [
+    "https://www.victorycharterschool.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.victorycharterschool.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "1600007",
+   "name": "COMPASS PUBLIC CHARTER SCHOOL INC.",
+   "status": "none_listed",
+   "pages": [
+    "https://compasscharter.org/",
+    "https://compasscharter.org/administration/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600012",
+   "name": "LIBERTY CHARTER SCHOOL INC.",
+   "status": "thin_page",
+   "pages": [
+    "https://www.libertycharterschool.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.libertycharterschool.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "1600015",
+   "name": "TAYLOR'S CROSSING PUBLIC CHARTER SCHOOL INC.",
+   "status": "found",
+   "pages": [
+    "https://www.tceagles.com/",
+    "https://tceagles.com/293265_2",
+    "https://www.tceagles.com/contact-us-and-school-tours",
+    "https://www.tceagles.com/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Amanda Bryant",
+     "title": "Special Education Co-Director",
+     "where": "district",
+     "source": "https://www.tceagles.com/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Todd Christensen",
+     "title": "Special Education Co-Director",
+     "where": "district",
+     "source": "https://www.tceagles.com/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1600090",
+   "name": "ARBON ELEMENTARY DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://arbonvalley.com/school-district/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1600140",
+   "name": "XAVIER CHARTER SCHOOL INC.",
+   "status": "none_listed",
+   "pages": [
+    "https://xaviercharter.org/",
+    "https://xaviercharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

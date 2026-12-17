@@ -1,0 +1,352 @@
+{
+ "state": "AL",
+ "districts": [
+  {
+   "id": "0101890",
+   "name": "Jasper City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jasper.k12.al.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jasper.k12.al.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0101950",
+   "name": "Lamar County",
+   "status": "found",
+   "pages": [
+    "https://www.lamarcountyk12.com/en-US"
+   ],
+   "people": [
+    {
+     "name": "Gina Allred",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.lamarcountyk12.com/en-US",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0102910",
+   "name": "Russellville City",
+   "status": "found",
+   "pages": [
+    "https://www.rcs.k12.al.us/",
+    "https://www.rcs.k12.al.us/alabama-state-department-of-educati",
+    "https://www.rcs.k12.al.us/central-office-staff",
+    "https://www.rcs.k12.al.us/curriculum-and-instruction",
+    "https://www.rcs.k12.al.us/departments"
+   ],
+   "people": [
+    {
+     "name": "Tiffany Warhurst",
+     "title": "Director of Curriculum and Professional Developmen ... Administration",
+     "where": "district",
+     "source": "https://www.rcs.k12.al.us/central-office-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0102940",
+   "name": "Scottsboro City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.scottsboroschools.net/",
+    "https://www.scottsboroschools.net/17635_4",
+    "https://www.scottsboroschools.net/17637_4",
+    "https://www.scottsboroschools.net/19699_4",
+    "https://www.scottsboroschools.net/23446_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0103150",
+   "name": "Talladega City",
+   "status": "found",
+   "pages": [
+    "https://www.talladega-cs.net/",
+    "https://www.talladega-cs.net/apps/events/2027/1/27/54214159/?REC_ID=54214159&id=0",
+    "https://www.talladega-cs.net/apps/pages/index.jsp?uREC_ID=778959&type=d&pREC_ID=1177086",
+    "https://www.talladega-cs.net/apps/pages/index.jsp?uREC_ID=778967&type=d&pREC_ID=1177100",
+    "https://www.talladega-cs.net/apps/pages/index.jsp?uREC_ID=779095&type=d&pREC_ID=1177156&tota11y=true"
+   ],
+   "people": [
+    {
+     "name": "Ms. Danyell Butler, Ed.S",
+     "title": "Curriculum Coordinator and Director of Federal Programs",
+     "where": "district",
+     "source": "https://www.talladega-cs.net/apps/pages/index.jsp?uREC_ID=778959&type=d&pREC_ID=1177086",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Dyer",
+     "title": "Secondary Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.talladega-cs.net/apps/pages/index.jsp?uREC_ID=778967&type=d&pREC_ID=1177100",
+     "confidence": "high"
+    },
+    {
+     "name": "Deborah Gover",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.talladega-cs.net/apps/pages/index.jsp?uREC_ID=779095&type=d&pREC_ID=1177156&tota11y=true",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0103330",
+   "name": "Troy City",
+   "status": "found",
+   "pages": [
+    "https://www.troyschools.net/",
+    "https://www.troyschools.net/curriculum-and-instruction",
+    "https://www.troyschools.net/departments",
+    "https://www.troyschools.net/departments-home",
+    "https://www.troyschools.net/troy-recreation-department"
+   ],
+   "people": [
+    {
+     "name": "Dr. Joanna Taylor",
+     "title": "Curriculum and Federal Programs Coordinator",
+     "where": "district",
+     "source": "https://www.troyschools.net/curriculum-and-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0100011",
+   "name": "Leeds City",
+   "status": "found",
+   "pages": [
+    "https://www.leedsk12.org/",
+    "https://www.leedsk12.org/curriculum-and-instruction",
+    "https://www.leedsk12.org/departments",
+    "https://www.leedsk12.org/student-services",
+    "http://www.leedsk12.org/57501"
+   ],
+   "people": [
+    {
+     "name": "Amy Terry, Ed. S.",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.leedsk12.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Terry Ed.S",
+     "title": "Section 504 Coordinator",
+     "where": "district",
+     "source": "https://www.leedsk12.org/student-services",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Amy Terry, Ed. S.",
+     "title": "Gifted Education Coordinator",
+     "where": "district",
+     "source": "https://www.leedsk12.org/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0100100",
+   "name": "Arab City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.arabcityschools.org/",
+    "https://www.arabcityschools.org/apps/pages/index.jsp?uREC_ID=3762857&type=d",
+    "https://www.arabcityschools.org/apps/pages/index.jsp?uREC_ID=3765125&type=d",
+    "https://www.arabcityschools.org/apps/pages/index.jsp?uREC_ID=4049701&type=d",
+    "https://www.arabcityschools.org/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0100185",
+   "name": "Saraland City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.saralandboe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.saralandboe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0100194",
+   "name": "Pelham City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pelhamcityschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0100195",
+   "name": "Pike Road City",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://prs.school/\nCall log:\nnavigating to \"http://prs.school/\", waiting until "
+  },
+  {
+   "id": "0100480",
+   "name": "Bullock County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://108 Hardaway Avenue West\nCall log:\nnavigating to \"http://108 Hardaway Av"
+  },
+  {
+   "id": "0100690",
+   "name": "Choctaw County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.choctawal.org/",
+    "https://www.choctawal.org/curriculumandinstruction",
+    "https://www.choctawal.org/departments",
+    "https://www.choctawal.org/specialeducation"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0100960",
+   "name": "Crenshaw County",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.crenshawcounty.schoolinsites.com/\nCall log:\nnavigating to \"http://ww"
+  },
+  {
+   "id": "0101200",
+   "name": "Demopolis City",
+   "status": "found",
+   "pages": [
+    "https://www.dcsedu.com/",
+    "https://www.dcsedu.com/page/curriculum-instruction",
+    "https://www.dcsedu.com/page/special-education",
+    "https://www.dcsedu.com/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Mr. Derrick Hester",
+     "title": "Assistant Superintendent/ Coordinator of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.dcsedu.com/page/curriculum-instruction",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Thomas Tillman, Ed.D",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.dcsedu.com/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0101690",
+   "name": "Guntersville City",
+   "status": "found",
+   "pages": [
+    "https://www.guntersvilleboe.com/",
+    "https://www.guntersvilleboe.com/curriculum",
+    "https://www.guntersvilleboe.com/departments",
+    "https://www.guntersvilleboe.com/special-education",
+    "https://www.guntersvilleboe.com/joinourteam"
+   ],
+   "people": [
+    {
+     "name": "Niki Bowling",
+     "title": "Special Services Coordinator",
+     "where": "district",
+     "source": "https://www.guntersvilleboe.com/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0102350",
+   "name": "Midfield City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.midfield.k12.al.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.midfield.k12.al.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0102850",
+   "name": "Roanoke City",
+   "status": "found",
+   "pages": [
+    "https://www.roanokecityschools.org/",
+    "https://www.roanokecityschools.org/central-office",
+    "https://www.roanokecityschools.org/departments",
+    "https://roanokecityschools.org/district-directory"
+   ],
+   "people": [
+    {
+     "name": "Dr. Kelli Hendon",
+     "title": "Assistant Superintendent, Director of Federal Programs and Curriculum, Homeless Liaison",
+     "where": "district",
+     "source": "https://www.roanokecityschools.org/central-office",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Brittney Johnson",
+     "title": "Director of Special Education, District Testing Coordinator",
+     "where": "district",
+     "source": "https://www.roanokecityschools.org/central-office",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://www.roanokecityschools.org/special-education-and-students-serv: Error; "
+  },
+  {
+   "id": "0103000",
+   "name": "Sheffield City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.scs.k12.al.us/",
+    "https://www.scs.k12.al.us/administration-and-faculty",
+    "https://www.scs.k12.al.us/administrator-of-operations",
+    "https://www.scs.k12.al.us/central-office-staff",
+    "https://www.scs.k12.al.us/central-office-staff-home"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0103090",
+   "name": "Sumter County",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sumter.k12.al.us/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

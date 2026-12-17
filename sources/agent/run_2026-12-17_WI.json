@@ -1,0 +1,275 @@
+{
+ "state": "WI",
+ "districts": [
+  {
+   "id": "5502700",
+   "name": "Cochrane-Fountain City School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cfc.k12.wi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cfc.k12.wi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "5505640",
+   "name": "Granton Area School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.granton.k12.wi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.granton.k12.wi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "5506750",
+   "name": "Hurley School District",
+   "status": "found",
+   "pages": [
+    "https://hurley.k12.wi.us/",
+    "https://hurley.k12.wi.us/apps/pages/index.jsp?uREC_ID=4376316&type=d&pREC_ID=2578958",
+    "https://hurley.k12.wi.us/apps/contact",
+    "https://hurley.k12.wi.us/apps/pages/index.jsp?uREC_ID=4377024&type=d",
+    "https://hurley.k12.wi.us/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Kevin Genisot",
+     "title": "District Administrator / Special Education Dir.",
+     "where": "district",
+     "source": "https://hurley.k12.wi.us/apps/pages/index.jsp?uREC_ID=4377024&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Jackie Franzoi",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://hurley.k12.wi.us/apps/pages/index.jsp?uREC_ID=4377024&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5506870",
+   "name": "Iowa-Grant School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.igs.k12.wi.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5510710",
+   "name": "Norris School District",
+   "status": "found",
+   "pages": [
+    "https://www.norrisacademywi.org/",
+    "https://www.norrisacademywi.org/o/nsd/page/contact-us",
+    "https://www.norrisacademywi.org/page/contact-us",
+    "https://www.norrisacademywi.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Kris Koneazny",
+     "title": "Director of Learning and Ecosystem Development",
+     "where": "district",
+     "source": "https://www.norrisacademywi.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5512540",
+   "name": "Kickapoo Area School District",
+   "status": "found",
+   "pages": [
+    "https://www.kickapoo.k12.wi.us/"
+   ],
+   "people": [
+    {
+     "name": "Katie Stinson",
+     "title": "School Psychologist/Director of Special Education",
+     "where": "district",
+     "source": "https://www.kickapoo.k12.wi.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5514820",
+   "name": "Thorp School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.thorp.k12.wi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.thorp.k12.wi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "5516650",
+   "name": "Whitehall School District",
+   "status": "found",
+   "pages": [
+    "https://www.whitehallsd.k12.wi.us/",
+    "https://www.whitehallsd.k12.wi.us/page/pupil-services",
+    "https://www.whitehallsd.k12.wi.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Mykayla Sygulla",
+     "title": "Director of Special Education and Pupil Services",
+     "where": "district",
+     "source": "https://www.whitehallsd.k12.wi.us/page/pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "KARA BRADLEY",
+     "title": "YA Coordinator",
+     "where": "Whitehall High School/Middle School",
+     "source": "https://www.whitehallsd.k12.wi.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5500039",
+   "name": "Downtown Montessori Academy Inc",
+   "status": "thin_page",
+   "pages": [
+    "https://downtownmontessori.com/"
+   ],
+   "people": [],
+   "note": "title: 'Downtown Montessori Academy'; text: ''"
+  },
+  {
+   "id": "5500045",
+   "name": "Racine Charter One Inc",
+   "status": "thin_page",
+   "pages": [
+    "https://www.21stprepschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.21stprepschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "5500047",
+   "name": "Darrell L Hines Academy Inc",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dlhacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.dlhacademy.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "5500065",
+   "name": "Milwaukee Scholars Charter School Inc",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/milwaukee-scholars-charter-school",
+    "https://www.nhaschools.com/schools/milwaukee-scholars-charter-school/leadership",
+    "https://www.nhaschools.com/schools/milwaukee-scholars-charter-school/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5500076",
+   "name": "Carmen High School of Science and Technology Inc",
+   "status": "none_listed",
+   "pages": [
+    "https://carmenschools.org/",
+    "https://carmenschools.org/about/carmen-schools-leadership/",
+    "https://carmenschools.org/contact-us/",
+    "https://carmenschools.org/join-our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5500079",
+   "name": "Pathways High Inc",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pathwayshigh.org/",
+    "https://www.pathwayshigh.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5500089",
+   "name": "Adeline Montessori School Inc",
+   "status": "thin_page",
+   "pages": [
+    "https://adelinemontessori.com/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human\""
+  },
+  {
+   "id": "5500113",
+   "name": "Woodlands School Inc",
+   "status": "none_listed",
+   "pages": [
+    "https://www.woodlands-school.org/",
+    "https://www.woodlands-school.org/programs_and_services/special_education_program",
+    "https://www.woodlands-school.org/contact_us",
+    "https://www.woodlands-school.org/for_families/staff_directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5501650",
+   "name": "Brighton #1 School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brightonschool.net/",
+    "https://www.brightonschool.net/staff/special-education",
+    "https://www.brightonschool.net/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5504410",
+   "name": "Erin School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.erinschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.erinschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "5505100",
+   "name": "Geneva J4 School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.woodsschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5507170",
+   "name": "Johnson Creek School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.johnsoncreek.k12.wi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.johnsoncreek.k12.wi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  }
+ ]
+}

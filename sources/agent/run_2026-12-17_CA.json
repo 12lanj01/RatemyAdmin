@@ -1,0 +1,437 @@
+{
+ "state": "CA",
+ "districts": [
+  {
+   "id": "0625860",
+   "name": "Morongo Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.morongo.k12.ca.us/",
+    "https://www.morongo.k12.ca.us/documents/departments/facilities/a.h.e.r.a.-inspections/453317",
+    "https://www.morongo.k12.ca.us/documents/departments/human-resources/classified---job-classifications-and-descriptions/454014",
+    "https://www.morongo.k12.ca.us/documents/departments/human-resources/classified-special-compensation/454031",
+    "https://www.morongo.k12.ca.us/documents/departments/human-resources/salary-schedule/454030"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0634440",
+   "name": "San Jacinto Unified",
+   "status": "found",
+   "pages": [
+    "https://www.sanjacinto.k12.ca.us/",
+    "https://www.sanjacinto.k12.ca.us/apps/pages/index.jsp?uREC_ID=330814&type=d&pREC_ID=1879844",
+    "https://www.sanjacinto.k12.ca.us/apps/pages/index.jsp?uREC_ID=330814&type=d&pREC_ID=1880079",
+    "https://www.sanjacinto.k12.ca.us/apps/pages/index.jsp?uREC_ID=330910&type=d",
+    "https://www.sanjacinto.k12.ca.us/apps/pages/index.jsp?uREC_ID=4482801&type=d&pREC_ID=1879840"
+   ],
+   "people": [
+    {
+     "name": "Janet Covacevich",
+     "title": "Director Secondary Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.sanjacinto.k12.ca.us/apps/pages/index.jsp?uREC_ID=330814&type=d&pREC_ID=1879844",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Shannyn Cahoon",
+     "title": "Executive Director",
+     "where": "district",
+     "source": "https://www.sanjacinto.k12.ca.us/apps/pages/index.jsp?uREC_ID=330910&type=d",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Keri Wales",
+     "title": "Student Support Coordinator",
+     "where": "district",
+     "source": "https://www.sanjacinto.k12.ca.us/apps/pages/index.jsp?uREC_ID=330910&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Irene Templeman",
+     "title": "Director Elementary Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.sanjacinto.k12.ca.us/apps/pages/index.jsp?uREC_ID=4482801&type=d&pREC_ID=1879840",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0634710",
+   "name": "San Lorenzo Unified",
+   "status": "found",
+   "pages": [
+    "https://www.slzusd.org/",
+    "http://www.slzusd.org/apps/pages/index.jsp?uREC_ID=1216250&type=d&pREC_ID=2365365",
+    "https://www.slzusd.org/apps/events/2026/12/16/60547482/?REC_ID=60547482&id=0",
+    "https://www.slzusd.org/apps/news/article/2066352?categoryId=11300",
+    "https://www.slzusd.org/apps/pages/index.jsp?uREC_ID=1208514&type=d&pREC_ID=2190544"
+   ],
+   "people": [
+    {
+     "name": "Rosie Berm\u00fadez",
+     "title": "coordinator of family and caregiver support group",
+     "where": "district",
+     "source": "http://www.slzusd.org/apps/pages/index.jsp?uREC_ID=1216250&type=d&pREC_ID=2365365",
+     "confidence": "high"
+    },
+    {
+     "name": "Allison Crawford",
+     "title": "College, Career & Enrollment coordinator",
+     "where": "district",
+     "source": "https://www.slzusd.org/apps/news/article/2066352?categoryId=11300",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0635700",
+   "name": "Santa Monica-Malibu Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.smmusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.smmusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0637530",
+   "name": "South San Francisco Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ssfusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ssfusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0642150",
+   "name": "Westminster",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wsdk8.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wsdk8.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0643080",
+   "name": "Woodland Joint Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wjusd.org/",
+    "https://www.wjusd.org/Departments/Business/Benefits/index.html",
+    "https://www.wjusd.org/Departments/Business/Fiscal-Services/index.html",
+    "https://www.wjusd.org/Departments/Business/Food-and-Nutrition-Services/index.html",
+    "https://www.wjusd.org/Departments/Business/Frequently-Asked-Questions--Answers/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600153",
+   "name": "Alhambra Unified",
+   "status": "found",
+   "pages": [
+    "https://www.ausd.us/",
+    "https://www.ausd.us/apps/events/2026/12/16/62304477/?REC_ID=62304477&id=0",
+    "https://www.ausd.us/apps/pages/index.jsp?uREC_ID=116653&type=d&pREC_ID=251558",
+    "https://www.ausd.us/apps/pages/index.jsp?uREC_ID=116655&type=d",
+    "https://www.ausd.us/apps/pages/index.jsp?uREC_ID=116655&type=d&pREC_ID=611326"
+   ],
+   "people": [
+    {
+     "name": "Dr. Stephanie Richardson",
+     "title": "Director of Elementary Special Education",
+     "where": "district",
+     "source": "https://www.ausd.us/apps/pages/index.jsp?uREC_ID=116653&type=d&pREC_ID=251558",
+     "confidence": "high"
+    },
+    {
+     "name": "Debbie Stone",
+     "title": "Director of Secondary Special Education",
+     "where": "district",
+     "source": "https://www.ausd.us/apps/pages/index.jsp?uREC_ID=116653&type=d&pREC_ID=251558",
+     "confidence": "high"
+    },
+    {
+     "name": "James T. Schofield",
+     "title": "Director I - Student Support Services",
+     "where": "district",
+     "source": "https://www.ausd.us/apps/pages/index.jsp?uREC_ID=116655&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601770",
+   "name": "Alameda Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.alamedaunified.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.alamedaunified.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0607500",
+   "name": "Carlsbad Unified",
+   "status": "found",
+   "pages": [
+    "https://www.carlsbadusd.net/",
+    "https://www.carlsbadusd.net/3803_1",
+    "https://www.carlsbadusd.net/90015_3",
+    "https://www.carlsbadusd.net/curriculum",
+    "https://www.carlsbadusd.net/departments"
+   ],
+   "people": [
+    {
+     "name": "Timothy Evanson",
+     "title": "Executive Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.carlsbadusd.net/90015_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Brent Nielsen",
+     "title": "Coordinator of Special Education",
+     "where": "district",
+     "source": "https://www.carlsbadusd.net/90015_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0607800",
+   "name": "Castro Valley Unified",
+   "status": "found",
+   "pages": [
+    "https://www.cv.k12.ca.us/",
+    "https://www.cv.k12.ca.us/219882_3",
+    "https://www.cv.k12.ca.us/242021_2",
+    "https://www.cv.k12.ca.us/283934_3",
+    "https://www.cv.k12.ca.us/285628_2"
+   ],
+   "people": [
+    {
+     "name": "Jodi McCarthy",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.cv.k12.ca.us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jodi McCarthy",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.cv.k12.ca.us/219882_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Jodi McCarthy",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.cv.k12.ca.us/242021_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Jodi McCarthy",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.cv.k12.ca.us/283934_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Jodi McCarthy",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.cv.k12.ca.us/285628_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0611820",
+   "name": "East Side Union High",
+   "status": "found",
+   "pages": [
+    "https://www.esuhsd.org/",
+    "https://www.esuhsd.org/",
+    "https://www.esuhsd.org/Students--Parents/HIVAIDS-Curriculum/index.html",
+    "https://www.esuhsd.org/Students--Parents/Instruction/A-G/index.html",
+    "https://www.esuhsd.org/Students--Parents/Instruction/Career-Services-Old/Magnet-Program/index.html"
+   ],
+   "people": [
+    {
+     "name": "Namrata Mohan",
+     "title": "Coordinator of Student Support Services",
+     "where": "district",
+     "source": "https://www.esuhsd.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0613140",
+   "name": "Evergreen Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.eesd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.eesd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0622410",
+   "name": "Lompoc Unified",
+   "status": "found",
+   "pages": [
+    "https://www.lusd.org/",
+    "https://www.lusd.org/curriculum",
+    "https://www.lusd.org/curriculum-instruction",
+    "https://www.lusd.org/departments",
+    "https://www.lusd.org/special-education"
+   ],
+   "people": [
+    {
+     "name": "Tina Wall",
+     "title": "Director, Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.lusd.org/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Jamie Johnson",
+     "title": "Director, Special Education and Auxiliary Services",
+     "where": "district",
+     "source": "https://www.lusd.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0634800",
+   "name": "San Luis Coastal Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.slcusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.slcusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0642510",
+   "name": "William S. Hart Union High",
+   "status": "found",
+   "pages": [
+    "https://www.hartdistrict.org/",
+    "https://www.hartdistrict.org/apps/pages/index.jsp?uREC_ID=3031472&type=d",
+    "https://www.hartdistrict.org/apps/pages/index.jsp?uREC_ID=317653&type=d&pREC_ID=725295",
+    "https://www.hartdistrict.org/apps/pages/index.jsp?uREC_ID=317664&type=d&pREC_ID=725339"
+   ],
+   "people": [
+    {
+     "name": "David LeBarron",
+     "title": "Director of Curriculum and Assessment",
+     "where": "district",
+     "source": "https://www.hartdistrict.org/apps/pages/index.jsp?uREC_ID=317653&type=d&pREC_ID=725295",
+     "confidence": "high"
+    },
+    {
+     "name": "Joanna White",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.hartdistrict.org/apps/pages/index.jsp?uREC_ID=317664&type=d&pREC_ID=725339",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Seeley",
+     "title": "Coordinator of Special Education",
+     "where": "district",
+     "source": "https://www.hartdistrict.org/apps/pages/index.jsp?uREC_ID=317664&type=d&pREC_ID=725339",
+     "confidence": "high"
+    },
+    {
+     "name": "Irmina Manzano",
+     "title": "Supervisor of IEP Compliance",
+     "where": "district",
+     "source": "https://www.hartdistrict.org/apps/pages/index.jsp?uREC_ID=317664&type=d&pREC_ID=725339",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicholas Betty",
+     "title": "ERICS Director",
+     "where": "district",
+     "source": "https://www.hartdistrict.org/apps/pages/index.jsp?uREC_ID=317664&type=d&pREC_ID=725339",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Cotcher",
+     "title": "Clinical Coordinator",
+     "where": "district",
+     "source": "https://www.hartdistrict.org/apps/pages/index.jsp?uREC_ID=317664&type=d&pREC_ID=725339",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0600016",
+   "name": "Upland Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.upland.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.upland.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0600017",
+   "name": "Apple Valley Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.avusd.org/",
+    "https://www.avusd.org/departments",
+    "https://www.avusd.org/departments/administrative-services",
+    "https://www.avusd.org/departments/administrative-services/business-services",
+    "https://www.avusd.org/departments/administrative-services/business-services/budget-documents"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601710",
+   "name": "Adelanto Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.aesd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.aesd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0602310",
+   "name": "Alum Rock Union Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.arusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.arusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  }
+ ]
+}

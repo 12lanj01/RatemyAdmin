@@ -1,0 +1,447 @@
+{
+ "state": "IA",
+ "districts": [
+  {
+   "id": "1905430",
+   "name": "West Hancock Comm School District",
+   "status": "found",
+   "pages": [
+    "https://whancock.org/",
+    "http://whancock.org/staff-directory/",
+    "https://whancock.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Jalen Sickles",
+     "title": "Athletic Director-High School",
+     "where": "High School",
+     "source": "https://whancock.org/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1905750",
+   "name": "North Iowa Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.northiowa.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1906060",
+   "name": "Camanche Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.camanche.k12.ia.us/",
+    "https://www.camanche.k12.ia.us/page/hs-science-department",
+    "https://www.camanche.k12.ia.us/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1906240",
+   "name": "Cardinal Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.cardinalcomet.com/",
+    "https://www.cardinalcomet.com/news/meet_new_4th_grade_special_education_teacher_mrs_d_20260930",
+    "https://www.cardinalcomet.com/directory/"
+   ],
+   "people": [
+    {
+     "name": "Cindy Green",
+     "title": "MS Principal Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.cardinalcomet.com/directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jamie Cranston",
+     "title": "Shared Special Education Director",
+     "where": "district",
+     "source": "https://www.cardinalcomet.com/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dana Belzer",
+     "title": "Early Childhood Director",
+     "where": "district",
+     "source": "https://www.cardinalcomet.com/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Becker",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.cardinalcomet.com/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather McCallum",
+     "title": "iJAG Coordinator",
+     "where": "Cardinal High School",
+     "source": "https://www.cardinalcomet.com/directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Alyssa Chatfield",
+     "title": "Success Center Supervisor",
+     "where": "Cardinal High School",
+     "source": "https://www.cardinalcomet.com/directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Hannah Simpson",
+     "title": "Gear Up Coordinator",
+     "where": "Cardinal High School",
+     "source": "https://www.cardinalcomet.com/directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Amanda Hellige",
+     "title": "Special Education Teacher & 504 Coordinator",
+     "where": "district",
+     "source": "https://www.cardinalcomet.com/directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brittney McPeak",
+     "title": "Daycare Director",
+     "where": "district",
+     "source": "https://www.cardinalcomet.com/directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1906900",
+   "name": "Central Decatur Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://centraldecatur.org/",
+    "http://centraldecatur.org/district/staff-directory/",
+    "https://centraldecatur.org/",
+    "https://centraldecatur.org/departments/activities/",
+    "https://centraldecatur.org/departments/human-resources/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1906930",
+   "name": "Central Lee Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.centrallee.org/",
+    "https://www.centrallee.org/page/cirriculum-and-instruction",
+    "https://www.centrallee.org/page/district-staff-directory",
+    "https://www.centrallee.org/page/materials",
+    "https://www.centrallee.org/page/soar-leadership-in-action-at-central-lee-high-school"
+   ],
+   "people": [
+    {
+     "name": "Angie Fransk",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.centrallee.org/page/district-staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tyler Bryant",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.centrallee.org/page/district-staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tara Chiri",
+     "title": "At Risk Coordinator",
+     "where": "district",
+     "source": "https://www.centrallee.org/page/district-staff-directory",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Danielle McGraw",
+     "title": "Hawk's Place Coordinator",
+     "where": "Central Lee Elementary",
+     "source": "https://www.centrallee.org/page/district-staff-directory",
+     "confidence": "medium",
+     "checked": "2026-12-17"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1907170",
+   "name": "Cherokee Comm School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ccsd.k12.ia.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ccsd.k12.ia.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1907350",
+   "name": "Clarinda Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.clarinda.k12.ia.us/",
+    "https://www.clarinda.k12.ia.us/",
+    "https://www.clarinda.k12.ia.us/vnews/display.v/ART/65e5e70d7e2f7?in_archive=1",
+    "https://www.clarinda.k12.ia.us/vnews/display.v/SEC/District%20Office",
+    "https://www.clarinda.k12.ia.us/vnews/display.v/SEC/District%20Office%7CContact%20Information"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1907380",
+   "name": "Clarion-Goldfield-Dows Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.clargold.org/en-US",
+    "https://www.clargold.org/en-US/pages/cda3896f-007f-448f-86b5-d2077f5d332d"
+   ],
+   "people": [
+    {
+     "name": "Brad Kahler",
+     "title": "District Activities Director",
+     "where": "district",
+     "source": "https://www.clargold.org/en-US/pages/cda3896f-007f-448f-86b5-d2077f5d332d",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jenny Smith",
+     "title": "K-12 ELL Coordinator",
+     "where": "district",
+     "source": "https://www.clargold.org/en-US/pages/cda3896f-007f-448f-86b5-d2077f5d332d",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Halverson",
+     "title": "High School Nurse and At-Risk Service Coordinator",
+     "where": "district",
+     "source": "https://www.clargold.org/en-US/pages/cda3896f-007f-448f-86b5-d2077f5d332d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1907410",
+   "name": "Clarke Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.clarkecsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1907620",
+   "name": "Clear Lake Comm School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.clearlakeschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.clearlakeschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "1907980",
+   "name": "Columbus Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.columbuscsd.org/",
+    "https://www.columbuscsd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Christina Anderson",
+     "title": "Work-Based Learning Coordinator",
+     "where": "Columbus Secondary",
+     "source": "https://www.columbuscsd.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1908310",
+   "name": "Creston Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.crestonschools.org/",
+    "https://www.crestonschools.org/131096_3",
+    "https://www.crestonschools.org/37507_2",
+    "https://www.crestonschools.org/37537_2",
+    "https://www.crestonschools.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=93356120"
+   ],
+   "people": [
+    {
+     "name": "Trish Carson",
+     "title": "Middle School Assistant Principal/Director of Student Services",
+     "where": "district",
+     "source": "https://www.crestonschools.org/37507_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Driskell",
+     "title": "Athletic Director/Assistant High School Principal",
+     "where": "district",
+     "source": "https://www.crestonschools.org/37507_2",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1909990",
+   "name": "Eagle Grove Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eaglegrove.school/",
+    "https://www.eaglegrove.school/contact-us/",
+    "https://www.eaglegrove.school/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1910050",
+   "name": "Earlham Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ecsdcards.com/",
+    "https://www.ecsdcards.com/parents/curriculum-_atlas",
+    "https://ecsdcards.com/district/faculty_directory",
+    "https://www.ecsdcards.com/district/faculty_directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1910110",
+   "name": "East Buchanan Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.eastbuchananschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1910410",
+   "name": "Eastern Allamakee Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.keeschools.com/",
+    "https://www.keeschools.com/page/curriculum-information",
+    "https://www.keeschools.com/page/special-education-delivery-plan",
+    "https://www.keeschools.com/o/eas/page/join-our-team",
+    "https://www.keeschools.com/page/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1911070",
+   "name": "Estherville Lincoln Central Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.estherville.k12.ia.us/",
+    "https://www.estherville.k12.ia.us/district/buildings/central-office/",
+    "https://www.estherville.k12.ia.us/district/high-quality-instructional-materials-hqim/",
+    "https://www.estherville.k12.ia.us/district/staff-directory/",
+    "https://www.estherville.k12.ia.us/parents/auto-pay-instructions-for-parents/"
+   ],
+   "people": [
+    {
+     "name": "Sonya Gjerde",
+     "title": "HS Student Success Coordinator",
+     "where": "ELC High School",
+     "source": "https://www.estherville.k12.ia.us/district/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Matt Gruhlke",
+     "title": "MS Success Coordinator",
+     "where": "ELC Middle School",
+     "source": "https://www.estherville.k12.ia.us/district/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "David Nitchals, Jr.",
+     "title": "Elementary Success Coordinator",
+     "where": "Demoney Elementary",
+     "source": "https://www.estherville.k12.ia.us/district/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shane Kalous",
+     "title": "Activities Director/Dean of Students",
+     "where": "district",
+     "source": "https://www.estherville.k12.ia.us/district/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-17",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1911790",
+   "name": "Forest City Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.forestcity.k12.ia.us/",
+    "https://www.forestcity.k12.ia.us/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Zach Dillavou",
+     "title": "Executive Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.forestcity.k12.ia.us/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1912230",
+   "name": "Galva-Holstein Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rvraptors.org/",
+    "https://www.rvraptors.org/o/rv/page/ridge-view-administration"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}
