@@ -1,21 +1,27 @@
-# Changes in this export (2026-12-18 05:08)
+# Changes in this export (2026-12-18 05:29)
 
 ## By state
 
 | State | Before | After | Added | Removed | Superintendents changed |
 |---|---|---|---|---|---|
-| AR | 3150 | 3158 | +8 | -0 | 0 |
-| AZ | 1815 | 1816 | +1 | -0 | 0 |
-| CA | 10663 | 10669 | +6 | -0 | 0 |
-| IA | 1685 | 1692 | +7 | -0 | 0 |
-| IL | 4671 | 4673 | +2 | -0 | 0 |
-| IN | 2448 | 2450 | +2 | -0 | 0 |
-| MA | 4078 | 4080 | +2 | -0 | 0 |
-| MI | 3679 | 3681 | +2 | -0 | 0 |
-| MO | 3487 | 3491 | +4 | -0 | 0 |
-| MT | 983 | 984 | +1 | -0 | 0 |
-| NY | 7943 | 7949 | +6 | -0 | 0 |
-| OH | 5250 | 5256 | +6 | -0 | 0 |
-| OK | 2152 | 2153 | +1 | -0 | 0 |
-| TX | 12155 | 12162 | +7 | -0 | 0 |
-| WI | 4547 | 4550 | +3 | -0 | 0 |
+| ID | 1566 | 1562 | +0 | -4 | 0 |
+| MN | 2810 | 2808 | +6 | -8 | 20 |
+| NJ | 10718 | 10716 | +0 | -2 | 0 |
+
+## Superintendent changes (up to 15 per state)
+
+- MN BEMIDJI REGIONAL INTERDIST. COUNCIL: renae l. donaghue → renae donaghue
+- MN Murray County Central Schools: joe w. meyer → joe meyer
+- MN Pipestone Area School District: klint w. willert → klint willert
+- MN Long Prairie-Grey Eagle School Dist: daniel r ludvigson → daniel ludvigson
+- MN HOWARD LAKE-WAVERLY-WINSTED: dan edwards ed. d. → dan edwards
+- MN DULUTH PUBLIC SCHOOLS ACADEMY: melissa peterson → (none listed)
+- MN Renville County West Schools: peyton edward mills → peyton mills
+- MN KIPP Minnesota Charter School: isreal moses iv → isreal moses
+- MN Harvest Best Academy: emily matter peterson → emily peterson
+- MN PIM Arts High School: matthew e mcfarlane → matthew mcfarlane
+- MN Innovation Sci & Tech Academy: omotoke a olatoye → omotoke olatoye
+- MN ADRIAN PUBLIC SCHOOL DISTRICT: molly r schilling → molly schilling
+- MN BERTHA-HEWITT PUBLIC SCHOOL DIST.: david g fjeldheim → david fjeldheim
+- MN EAST CENTRAL SCHOOL DISTRICT: stef youngberg → (none listed)
+- MN FOLEY PUBLIC SCHOOL DISTRICT: daniel w. posthumus → daniel posthumus
