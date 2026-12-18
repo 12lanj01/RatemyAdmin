@@ -1568,6 +1568,221 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'orrick.k12.mo.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "2923250",
+   "name": "OSBORN R-O",
+   "status": "unreachable",
+   "pages": [
+    "https://www.osbornwildcats.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2923270",
+   "name": "OSCEOLA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.osceola.k12.mo.us/",
+    "https://www.osceola.k12.mo.us/page/central-office-staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2923310",
+   "name": "OTTERVILLE R-VI",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ottervillervi.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ottervillervi.k12.mo.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "2923400",
+   "name": "LUTIE R-VI",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://schoolweb.missouri.edu/lutieschool.com\nCall log:\nnavigating to \"http://s"
+  },
+  {
+   "id": "2923670",
+   "name": "PATTONSBURG R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pattonsburg.k12.mo.us/",
+    "https://www.pattonsburg.k12.mo.us/vnews/display.v/SEC/Special%20Services",
+    "https://www.pattonsburg.k12.mo.us/vnews/display.v/SEC/Special%20Services%7C504",
+    "https://www.pattonsburg.k12.mo.us/vnews/display.v/SEC/Special%20Services%7CParental%20Rights",
+    "https://www.pattonsburg.k12.mo.us/vnews/display.v/SEC/Special%20Services%7CParents%20As%20Teachers%20%28PAT%29"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2923760",
+   "name": "NORTH PEMISCOT CO. R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.northpem.k12.mo.us/",
+    "https://www.northpem.k12.mo.us/Extended%20Pages/Administration/admin.htm",
+    "https://www.northpem.k12.mo.us/Extended%20Pages/Art/Art%20Department.htm",
+    "https://www.northpem.k12.mo.us/Extended%20Pages/Contacts/contacts.htm"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2925170",
+   "name": "PILOT GROVE C-4",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pilotgrove.k12.mo.us/",
+    "https://www.pilotgrove.k12.mo.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2925210",
+   "name": "PLATO R-V",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_EMPTY_RESPONSE at http://www.plato.k12.mo.us/\nCall log:\nnavigating to \"http://www.plato.k12.mo.us/\","
+  },
+  {
+   "id": "2925530",
+   "name": "PRAIRIE HOME R-V",
+   "status": "unreachable",
+   "pages": [
+    "https://www.prairiehome.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2925590",
+   "name": "PRINCETON R-V",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tigertown.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2926400",
+   "name": "RICHLAND R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.richlandschools.org/",
+    "https://www.richlandschools.org/apps/pages/index.jsp?uREC_ID=429716&type=d&pREC_ID=937000",
+    "https://www.richlandschools.org/apps/pages/index.jsp?uREC_ID=632019&type=u&pREC_ID=1548700",
+    "https://www.richlandschools.org/apps/pages/index.jsp?uREC_ID=429716&type=d&pREC_ID=1961577",
+    "https://www.richlandschools.org/apps/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2926430",
+   "name": "RICHLAND R-IV",
+   "status": "unreachable",
+   "pages": [
+    "https://www.richlandbears.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2926790",
+   "name": "ROCK PORT R-II",
+   "status": "unreachable",
+   "pages": [
+    "http://rockport.k12.mo.us/homepage1/frontpage.html",
+    "https://rockport.k12.mo.us/administration-2/board-meetings/2024-2025-minutes/",
+    "https://rockport.k12.mo.us/administration-2/board-meetings/2025-2026-minutes/",
+    "https://rockport.k12.mo.us/administration-2/board-meetings/minutes-2023-2024/",
+    "https://rockport.k12.mo.us/administration-2/district-financial-information/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2927540",
+   "name": "SARCOXIE R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sarcoxieschools.com/",
+    "https://www.sarcoxieschools.com/copy-of-health-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2927600",
+   "name": "NORTHEAST VERNON CO. R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nevc.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2927660",
+   "name": "SCHUYLER CO. R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.schuyler.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2928140",
+   "name": "NORTH SHELBY",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nshelby.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2928170",
+   "name": "SHELDON R-VIII",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sheldon.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sheldon.k12.mo.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2928380",
+   "name": "SMITHTON R-VI",
+   "status": "unreachable",
+   "pages": [
+    "https://www.smithton.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2928470",
+   "name": "SOUTH IRON CO. R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sipanthers.k12.mo.us/",
+    "https://www.sipanthers.k12.mo.us/home/faculty"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

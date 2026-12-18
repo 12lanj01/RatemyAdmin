@@ -1510,6 +1510,233 @@
    ],
    "people": [],
    "note": "title: ''; text: 'www.mountainsideschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "3411070",
+   "name": "Mullica Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://mullicaschools.com/",
+    "https://mullicaschools.com/curriculum/",
+    "https://mullicaschools.com/department/",
+    "https://mullicaschools.com/facilities-department/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3411520",
+   "name": "North Caldwell School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ncboe.org/",
+    "http://www.ncboe.org/district-82/administration-team"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3413000",
+   "name": "Pinelands Regional School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pinelandsregional.org/",
+    "https://www.pinelandsregional.org/staff",
+    "https://www.pinelandsregional.org/page/district-administration",
+    "https://www.pinelandsregional.org/page/guidance-student-services",
+    "https://www.pinelandsregional.org/page/it-department"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3413320",
+   "name": "Point Pleasant Beach School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ptbeach.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3413470",
+   "name": "Prospect Park Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.prospectparknj.com/",
+    "https://www.prospectparknj.com/apps/pages/index.jsp?uREC_ID=4480029&type=d&pREC_ID=2761435",
+    "https://www.prospectparknj.com/apps/pages/index.jsp?uREC_ID=4485354&type=d&pREC_ID=2777196",
+    "https://www.prospectparknj.com/apps/pages/index.jsp?uREC_ID=4485354&type=d&pREC_ID=2777209"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3414100",
+   "name": "Rockaway Borough School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rockboro.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rockboro.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "3416020",
+   "name": "Tabernacle Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tabschools.org/",
+    "https://www.tabschools.org/122023_3",
+    "https://www.tabschools.org/curriculum",
+    "https://www.tabschools.org/curriculum-guides"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3416680",
+   "name": "Ventnor City School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.veccnj.org/",
+    "https://www.veccnj.org/",
+    "https://www.veccnj.org/administration",
+    "https://www.veccnj.org/curriculuminstruction"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3417880",
+   "name": "Wharton Borough School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wbps.org/",
+    "https://www.wbps.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3418210",
+   "name": "Woodcliff Lake School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3480371",
+   "name": "Greenwich Stow Creek Regional School District",
+   "status": "unreachable",
+   "pages": [
+    "http://www.gscnj.org/",
+    "https://gscnj.org/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3400014",
+   "name": "Englewood on the Palisades Charter School",
+   "status": "unreachable",
+   "pages": [
+    "https://www.englewoodcharter.org/",
+    "https://www.englewoodcharter.org/DepartmentContacts1.aspx",
+    "https://www.englewoodcharter.org/EPCSCurriculum.aspx",
+    "https://www.englewoodcharter.org/Downloads/Emergency%20Virtual%20or%20Remote%20Instruction%20Programs%20for%20the%202025-2026%20School%20Year%20(4).pdf?v=-24"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3400019",
+   "name": "Chartertech High School for the Performing Arts",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3400033",
+   "name": "Jersey City Community Charter School",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3400048",
+   "name": "Academy Charter High School",
+   "status": "unreachable",
+   "pages": [
+    "https://academycharterhs.org/",
+    "http://www.academycharterhs.org/contact/",
+    "https://academycharterhs.org/special-services/",
+    "https://academycharterhs.org/about/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3400049",
+   "name": "Red Bank Charter School",
+   "status": "unreachable",
+   "pages": [
+    "https://www.redbankcharterschool.com/",
+    "http://www.redbankcharterschool.com/faculty"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3400055",
+   "name": "Sussex County Technology Charter School",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sussexcharter.org/",
+    "https://www.sussexcharter.org/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3400087",
+   "name": "Paterson Charter School for Science and Technology",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pcsst.org/",
+    "https://www.pcsst.org/curriculum/",
+    "https://www.pcsst.org/departments/athletic-department/",
+    "https://www.pcsst.org/departments/buildings-and-grounds/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3400690",
+   "name": "Alexandria Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.alexandriaschools.org/",
+    "https://www.alexandriaschools.org/o/ats/page/student-services",
+    "https://www.alexandriaschools.org/page/student-services",
+    "https://www.alexandriaschools.org/staff"
+   ],
+   "people": [],
+   "note": "skip https://co.hunterdon.nj.us/DocumentCenter/View/16215/2025-2026-Public-School-Directory-PDF: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3400715",
+   "name": "Bergen Arts and Science Charter School",
+   "status": "thin_page",
+   "pages": [
+    "https://ilearnschools.org/bergen-arts-science-charter-school/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'ilearnschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
   }
  ]
 }

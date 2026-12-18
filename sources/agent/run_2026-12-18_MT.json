@@ -1353,6 +1353,32 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3000080",
+   "name": "Teton",
+   "status": "unreachable",
+   "pages": [
+    "https://tetoncountymt.gov/",
+    "https://tetoncountymt.gov/superintendent-of-schools/superintendent-of-schools-2/",
+    "https://tetoncountymt.gov/superintendent-of-schools/dutton-brady-school-districts/",
+    "https://tetoncountymt.gov/superintendent-of-schools/choteau-public-schools/",
+    "https://tetoncountymt.gov/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3000064",
+   "name": "Powell",
+   "status": "unreachable",
+   "pages": [
+    "https://www.powellcountymt.gov/",
+    "https://www.powellcountymt.gov/m/directory",
+    "https://www.powellcountymt.gov/directory.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

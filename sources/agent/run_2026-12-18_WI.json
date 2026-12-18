@@ -1741,6 +1741,250 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5513100",
+   "name": "Rosendale-Brandon School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rbsd.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5513260",
+   "name": "Saint Francis School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.stfrancisschools.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5513680",
+   "name": "Sheboygan Falls School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sheboyganfalls.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.sheboyganfalls.k12.wi.us/o/crd",
+    "https://www.sheboyganfalls.k12.wi.us/page/curriculum-instruction",
+    "https://www.sheboyganfalls.k12.wi.us/page/special-education-referral-evaluation-procedures"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5514010",
+   "name": "Somerset School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.somerset.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.somerset.k12.wi.us/page/curriculum-instruction-and-assessment",
+    "https://www.somerset.k12.wi.us/page/pupil-services",
+    "https://www.somerset.k12.wi.us/page/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5514940",
+   "name": "Tomahawk School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tomahawk.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5515930",
+   "name": "Wausaukee School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wausaukee.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5516350",
+   "name": "West Salem School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wsalem.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5516830",
+   "name": "Winneconne Community School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.winneconne.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.winneconne.k12.wi.us/district/administration",
+    "https://www.winneconne.k12.wi.us/district/administration/administrative_staff",
+    "https://www.winneconne.k12.wi.us/district/administration/business_office"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5516860",
+   "name": "Winter School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.winter.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.winter.k12.wi.us/page/special-education-program-and-resources",
+    "https://www.winter.k12.wi.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5517190",
+   "name": "Wrightstown Community School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wrightstown.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.wrightstown.k12.wi.us/departments",
+    "https://www.wrightstown.k12.wi.us/specialeducation",
+    "https://www.wrightstown.k12.wi.us/studentservices"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500030",
+   "name": "Abbotsford School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.abbotsford.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500210",
+   "name": "Alma Center School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lincolnhornets.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.lincolnhornets.org/apps/pages/index.jsp?uREC_ID=791328&type=d&pREC_ID=1184106",
+    "https://www.lincolnhornets.org/apps/pages/index.jsp?uREC_ID=791328&type=d&pREC_ID=1184108",
+    "https://www.lincolnhornets.org/apps/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500600",
+   "name": "Auburndale School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.aubschools.com/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5501800",
+   "name": "Brown Deer School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.browndeerschools.com/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5503840",
+   "name": "Durand-Arkansaw School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.durand.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.durand.k12.wi.us/browse/271781",
+    "https://www.durand.k12.wi.us/page/curriculum-resources",
+    "https://www.durand.k12.wi.us/page/instructional-curriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5504800",
+   "name": "Fox Point J2 School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.foxbay.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5505460",
+   "name": "Glendale-River Hills School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.glendale.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.glendale.k12.wi.us/279950_2",
+    "https://www.glendale.k12.wi.us/departments",
+    "https://www.glendale.k12.wi.us/special-education-student-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5505580",
+   "name": "Goodman-Armstrong Creek School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.goodman.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.goodman.k12.wi.us/page/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5507830",
+   "name": "Laona School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.laona.k12.wi.us/en-US",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5509360",
+   "name": "Merton Community School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.merton.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

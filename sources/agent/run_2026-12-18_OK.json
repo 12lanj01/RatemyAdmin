@@ -1504,6 +1504,241 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4030270",
+   "name": "TUPELO",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tupelo.k12.ok.us/",
+    "https://www.tupelo.k12.ok.us/17735_1"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4030300",
+   "name": "TURNER",
+   "status": "unreachable",
+   "pages": [
+    "https://www.turnerisd.org/",
+    "https://www.turnerisd.org/administration",
+    "https://www.turnerisd.org/departments",
+    "https://www.turnerisd.org/food-services-department",
+    "https://www.turnerisd.org/maintenance-department"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4030330",
+   "name": "TURPIN",
+   "status": "unreachable",
+   "pages": [
+    "https://www.turpinps.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4030360",
+   "name": "TUSHKA",
+   "status": "unreachable",
+   "pages": [
+    "https://tushka.k12.ok.us/",
+    "https://tushka.k12.ok.us/administration",
+    "https://tushka.k12.ok.us/administration-2",
+    "https://tushka.k12.ok.us/administrator-directory",
+    "https://tushka.k12.ok.us/administrator-pages"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4030480",
+   "name": "TYRONE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tyronebobcats.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4030630",
+   "name": "UNION CITY",
+   "status": "unreachable",
+   "pages": [
+    "https://www.unioncity.k12.ok.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4030960",
+   "name": "VANOSS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.vanoss.k12.ok.us/",
+    "https://www.vanoss.k12.ok.us/administration",
+    "https://www.vanoss.k12.ok.us/parents-rights-in-special-education",
+    "https://www.vanoss.k12.ok.us/special-services",
+    "https://www.vanoss.k12.ok.us/vanoss-special-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4030990",
+   "name": "VARNUM",
+   "status": "unreachable",
+   "pages": [
+    "https://varnum.k12.ok.us/",
+    "https://varnum.k12.ok.us/district/administration/",
+    "https://varnum.k12.ok.us/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4031080",
+   "name": "VERDEN",
+   "status": "unreachable",
+   "pages": [
+    "https://www.verdenschools.org/",
+    "https://www.verdenschools.org/",
+    "https://www.verdenschools.org/vnews/display.v/SEC/Administration",
+    "https://www.verdenschools.org/vnews/display.v/SEC/Administration%7CBoard%20of%20Education"
+   ],
+   "people": [],
+   "note": "skip https://www.verdenschools.org/vimages/shared/vnews/stories/64627df7ad68f/2023-2024%20Information%20form.xlsx: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4031170",
+   "name": "VICI",
+   "status": "unreachable",
+   "pages": [
+    "https://www.vicischools.k12.ok.us/",
+    "https://www.vicischools.k12.ok.us/page/administration",
+    "https://www.vicischools.k12.ok.us/page/special-education-services",
+    "https://www.vicischools.k12.ok.us/page/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4031500",
+   "name": "WANETTE",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.wanetteschools.org/\nCall log:\nnavigating to \"http://www.wanetteschoo"
+  },
+  {
+   "id": "4031590",
+   "name": "WAPANUCKA",
+   "status": "unreachable",
+   "pages": [
+    "https://wpss.k12.ok.us/",
+    "https://wpss.k12.ok.us/98323_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4031650",
+   "name": "WARNER",
+   "status": "unreachable",
+   "pages": [
+    "https://www.warner.k12.ok.us/",
+    "https://www.warner.k12.ok.us/vnews/display.v/SEC/About%20Us%7CAdministration",
+    "https://www.warner.k12.ok.us/vnews/display.v/SEC/Elem.%20School%7CSpecial%20Education",
+    "https://www.warner.k12.ok.us/vnews/display.v/SEC/High%20School%7CLeadership%20Team",
+    "https://www.warner.k12.ok.us/vnews/display.v/SEC/High%20School%7CSpecial%20Education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4031860",
+   "name": "WATTS",
+   "status": "unreachable",
+   "pages": [
+    "https://wattsschool.com/",
+    "https://wattsschool.com/administration",
+    "https://wattsschool.com/290794_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4031950",
+   "name": "WAUKOMIS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.waukomis.k12.ok.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4032040",
+   "name": "WAYNOKA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.waynoka.k12.ok.us/",
+    "https://www.waynoka.k12.ok.us/documents/administration/board-of-education/board-agenda/793778",
+    "https://www.waynoka.k12.ok.us/documents/administration/school-report-cards/793816",
+    "https://www.waynoka.k12.ok.us/page/administration",
+    "https://www.waynoka.k12.ok.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4032130",
+   "name": "WEBBERS FALLS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.webbersfalls.k12.ok.us/",
+    "https://www.webbersfalls.k12.ok.us/administration",
+    "https://www.webbersfalls.k12.ok.us/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4032430",
+   "name": "WETUMKA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wetumka.k12.ok.us/",
+    "https://www.wetumka.k12.ok.us/administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4032730",
+   "name": "WHITESBORO",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://whitesboro.k12.ok.us/\", waiting until \"domcontentlo"
+  },
+  {
+   "id": "4032880",
+   "name": "WILSON",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wpstigers.k12.ok.us/",
+    "https://www.wpstigers.k12.ok.us/apps/departments/index.jsp?show=CLU",
+    "https://www.wpstigers.k12.ok.us/apps/pages/index.jsp?uREC_ID=1472345&type=d&pREC_ID=1625119",
+    "https://www.wpstigers.k12.ok.us/apps/events/2026/12/18/50083605/?REC_ID=50083605&id=0",
+    "https://www.wpstigers.k12.ok.us/apps/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

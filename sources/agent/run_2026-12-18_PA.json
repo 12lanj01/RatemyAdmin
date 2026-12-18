@@ -1819,6 +1819,259 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4217460",
+   "name": "Northeast Bradford SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nebpanthers.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4217640",
+   "name": "Northern Lebanon SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.norleb.k12.pa.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.norleb.k12.pa.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "4217700",
+   "name": "Northern Potter SD",
+   "status": "unreachable",
+   "pages": [
+    "https://northernpottersd.org/",
+    "https://northernpottersd.org/administration/",
+    "https://northernpottersd.org/extracurricular-activities/"
+   ],
+   "people": [],
+   "note": "skip https://northernpottersd.org/wp-content/uploads/2026/03/Special-Education-_-2026-2029.docx: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4218210",
+   "name": "Oswayo Valley SD",
+   "status": "unreachable",
+   "pages": [
+    "https://oswayovalley.com/",
+    "https://oswayovalley.com/about-us/departments/",
+    "https://oswayovalley.com/curriculum-2/",
+    "https://oswayovalley.com/special-education/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4218240",
+   "name": "Otto-Eldred SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ottoeldred.org/",
+    "https://www.ottoeldred.org/administration-staff",
+    "https://www.ottoeldred.org/departments",
+    "https://www.ottoeldred.org/our-district",
+    "https://www.ottoeldred.org/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4218780",
+   "name": "Penns Manor Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pennsmanor.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4219530",
+   "name": "Port Allegany SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pasdedu.org/",
+    "https://www.pasdedu.org/departments",
+    "https://www.pasdedu.org/our-administrators",
+    "https://www.pasdedu.org/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4219560",
+   "name": "Portage Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.portageareasd.org/",
+    "https://www.portageareasd.org/administration",
+    "https://www.portageareasd.org/administrative-directory",
+    "https://www.portageareasd.org/special-education",
+    "https://www.portageareasd.org/directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4219800",
+   "name": "Punxsutawney Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.punxsy.k12.pa.us/",
+    "https://www.punxsy.k12.pa.us/apps/pages/index.jsp?uREC_ID=1129266&type=d&pREC_ID=1399864",
+    "https://www.punxsy.k12.pa.us/apps/pages/index.jsp?uREC_ID=1130354&type=d&pREC_ID=1400225",
+    "https://www.punxsy.k12.pa.us/apps/pages/index.jsp?uREC_ID=1130354&type=d&pREC_ID=2511637",
+    "https://www.punxsy.k12.pa.us/apps/pages/index.jsp?uREC_ID=1130357&type=d&pREC_ID=1400323"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4219830",
+   "name": "Purchase Line SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.plsd.k12.pa.us/",
+    "https://www.plsd.k12.pa.us/apps/pages/index.jsp?uREC_ID=795409&type=d&pREC_ID=1186620",
+    "https://www.plsd.k12.pa.us/apps/pages/index.jsp?uREC_ID=794881&type=d&pREC_ID=1186309",
+    "https://www.plsd.k12.pa.us/apps/staff",
+    "https://www.plsd.k12.pa.us/apps/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4220220",
+   "name": "Reynolds SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.reynolds.k12.pa.us/",
+    "https://www.reynolds.k12.pa.us/385125_2",
+    "https://www.reynolds.k12.pa.us/departments",
+    "https://www.reynolds.k12.pa.us/specialeducation",
+    "https://www.reynolds.k12.pa.us/technology"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4220250",
+   "name": "Richland SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.richlandsd.com/",
+    "https://www.richlandsd.com/apps/pages/index.jsp?uREC_ID=355708&type=d&pREC_ID=769419",
+    "https://www.richlandsd.com/apps/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4220520",
+   "name": "Rockwood Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rockwoodschools.org/",
+    "https://www.rockwoodschools.org/departments/administration/index",
+    "https://www.rockwoodschools.org/departments/athletics/index",
+    "https://www.rockwoodschools.org/departments/food-services/index",
+    "https://www.rockwoodschools.org/departments/index"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4220760",
+   "name": "Salisbury-Elk Lick SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.selsd.com/",
+    "https://www.selsd.com/documents/administration/student-handbooks/691928",
+    "https://www.selsd.com/page/administration",
+    "https://www.selsd.com/page/special-education",
+    "https://www.selsd.com/page/special-education-resources"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4220850",
+   "name": "Sayre Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sayresd.org/",
+    "https://www.sayresd.org/o/sasd/page/student-services",
+    "https://www.sayresd.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4221180",
+   "name": "Shade-Central City SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.shade.k12.pa.us/",
+    "https://www.shade.k12.pa.us/apps/departments/index.jsp?show=CLU",
+    "https://www.shade.k12.pa.us/apps/pages/index.jsp?uREC_ID=4411616&type=d",
+    "https://www.shade.k12.pa.us/apps/pages/index.jsp?uREC_ID=805177&type=d&pREC_ID=1193548",
+    "https://www.shade.k12.pa.us/apps/pages/index.jsp?uREC_ID=805339&type=d&pREC_ID=1193641"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4221490",
+   "name": "Shenandoah Valley SD",
+   "status": "unreachable",
+   "pages": [
+    "https://svbluedevils.org/",
+    "https://svbluedevils.org/administrators",
+    "https://svbluedevils.org/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4221510",
+   "name": "Shenango Area SD",
+   "status": "unreachable",
+   "pages": [
+    "http://www.shenango.k12.pa.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4221690",
+   "name": "Smethport Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.smethportschools.com/",
+    "https://www.smethportschools.com/administration",
+    "https://www.smethportschools.com/departments",
+    "https://www.smethportschools.com/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4222140",
+   "name": "South Williamsport Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.swasd.org/",
+    "https://www.swasd.org/administration",
+    "https://www.swasd.org/departments",
+    "https://www.swasd.org/leadership-team",
+    "https://www.swasd.org/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

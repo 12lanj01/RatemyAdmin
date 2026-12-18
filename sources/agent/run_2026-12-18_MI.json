@@ -1603,6 +1603,238 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.berrienresa.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "2680200",
+   "name": "Calhoun Intermediate School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.calhounisd.org//",
+    "https://www.calhounisd.org/teaching--learning/special-education/",
+    "https://www.calhounisd.org/yourisd/divisions/",
+    "https://www.calhounisd.org/yourisd/divisions/specialeducation/",
+    "https://www.calhounisd.org/teaching--learning/regional-instructional-services/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2680380",
+   "name": "Eaton RESA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.eatonresa.org//",
+    "https://www.eatonresa.org/how-we-help/curriculum-instructional-support/",
+    "https://www.eatonresa.org/what-we-offer/special-education/",
+    "https://www.eatonresa.org/pub/forms/contact-us",
+    "https://www.eatonresa.org/who-we-are/join-our-team/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2680504",
+   "name": "Bay-Arenac ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.baisd.net//",
+    "https://www.baisd.net/learning/early-childhood/early-childhood-special-education/",
+    "https://www.baisd.net/learning/special-education/",
+    "https://www.baisd.net/learning/special-education/programs--curriculum/",
+    "https://www.baisd.net/learning/special-education/special-education/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2680850",
+   "name": "Muskegon Area ISD",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2680940",
+   "name": "St. Clair County RESA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sccresa.org/",
+    "https://www.sccresa.org/page/departments-copy",
+    "https://www.sccresa.org/page/leadership-resources",
+    "https://www.sccresa.org/page/special-education-services",
+    "https://www.sccresa.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2600004",
+   "name": "Michigan Department of Human Services",
+   "status": "thin_page",
+   "pages": [
+    "http://www.mi.gov/dhs"
+   ],
+   "people": [],
+   "note": "title: 'Access Denied'; text: 'Access Denied You don\\'t have permission to access \"http://www.mi.gov/dhs\" on this server. Reference #18.f172cd17.1797586885.990bcc32 https://errors.edgesuite.ne'"
+  },
+  {
+   "id": "2600006",
+   "name": "Bessemer Area School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bessemer.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2600079",
+   "name": "Cole Academy",
+   "status": "unreachable",
+   "pages": [
+    "https://www.coleacademy.org/",
+    "https://www.coleacademy.org/about-us/administration/",
+    "https://www.coleacademy.org/east-lansing-campus/east-staff-directory/",
+    "https://www.coleacademy.org/lansing-campus/lansing-staff-directory/",
+    "https://www.coleacademy.org/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2600088",
+   "name": "Da Vinci Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.davincik12.org/",
+    "https://www.davincik12.org/abc-directory",
+    "https://www.davincik12.org/da-vinci-ms/copy-of-primary-school-teacher-directory",
+    "https://www.davincik12.org/da-vinci-ms/high-school-teacher-directory",
+    "https://www.davincik12.org/da-vinci-ms/middle-school-teacher-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2600114",
+   "name": "Black River Public School",
+   "status": "thin_page",
+   "pages": [
+    "https://www.blackriverpublicschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.blackriverpublicschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed w'"
+  },
+  {
+   "id": "2600142",
+   "name": "Countryside Academy",
+   "status": "unreachable",
+   "pages": [
+    "https://www.countrysideacademy.org/",
+    "https://www.countrysideacademy.org/apps/pages/index.jsp?uREC_ID=4449366&type=d",
+    "https://www.countrysideacademy.org/apps/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2600156",
+   "name": "Pontiac Academy for Excellence",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pontiacacademy.org/",
+    "https://www.pontiacacademy.org/special-education",
+    "https://www.pontiacacademy.org/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2600166",
+   "name": "Academy for Business and Technology",
+   "status": "thin_page",
+   "pages": [
+    "https://www.abtmelvindale.com/index.htm"
+   ],
+   "people": [],
+   "note": "title: '404 Error: Page Not Found'; text: 'ERROR: PAGE NOT FOUND 404 This page isn\u2019t available. Go to Homepage'"
+  },
+  {
+   "id": "2600170",
+   "name": "Detroit Community Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.detcomschools.org/home\nCall log:\nnavigating to \"http://www.detcomsch"
+  },
+  {
+   "id": "2600210",
+   "name": "Michigan Collegiate",
+   "status": "unreachable",
+   "pages": [
+    "https://michcol.org/",
+    "https://michcol.org/middle-and-high-school/academics/curriculum/",
+    "https://michcol.org/?page_id=4670",
+    "https://michcol.org/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2600211",
+   "name": "Huron Academy",
+   "status": "unreachable",
+   "pages": [
+    "https://www.huronacademy.org/",
+    "https://www.huronacademy.org/curriculum/",
+    "https://www.huronacademy.org/food-service-department/",
+    "https://www.huronacademy.org/huronacademy.org/curriculum/",
+    "http://huronacademy.org/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2600227",
+   "name": "Voyageur Academy",
+   "status": "unreachable",
+   "pages": [
+    "https://www.voyageuracademy.com/",
+    "https://www.voyageuracademy.com/resources/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2600228",
+   "name": "Star International Academy",
+   "status": "unreachable",
+   "pages": [
+    "https://www.starpsa.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2600232",
+   "name": "Detroit Edison Public School Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://depsa.npfeschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'depsa.npfeschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2600234",
+   "name": "David Ellis Academy",
+   "status": "unreachable",
+   "pages": [
+    "http://davidellisacademy.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

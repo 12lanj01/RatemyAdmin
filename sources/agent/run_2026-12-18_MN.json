@@ -1600,6 +1600,231 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2733300",
+   "name": "SPRING GROVE SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.springgrove.k12.mn.us/\", waiting until \"domcont"
+  },
+  {
+   "id": "2733390",
+   "name": "SPRINGFIELD PUBLIC SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.springfield.mntm.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.springfield.mntm.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2733450",
+   "name": "ST. CHARLES PUBLIC SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.scschools.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.scschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "2733480",
+   "name": "St. Clair Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.stclairschool.org/",
+    "https://www.stclairschool.org/apps/events/2027/1/18/48166080/?REC_ID=48166080&id=4",
+    "https://www.stclairschool.org/apps/events/2027/3/24/48166117/?REC_ID=48166117&id=4",
+    "https://www.stclairschool.org/apps/pages/index.jsp?uREC_ID=4437328&type=d&pREC_ID=2679054",
+    "https://www.stclairschool.org/apps/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2738280",
+   "name": "SWANVILLE PUBLIC SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.swanville.k12.mn.us/",
+    "https://www.swanville.k12.mn.us/departments",
+    "https://www.swanville.k12.mn.us/title-ix-and-504"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2738880",
+   "name": "Esko Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.esko.k12.mn.us/",
+    "https://www.esko.k12.mn.us/staff_directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2740680",
+   "name": "TRUMAN PUBLIC SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.truman.k12.mn.us/",
+    "https://www.truman.k12.mn.us/quick-links/special-education",
+    "https://www.truman.k12.mn.us/school-district/curriculum",
+    "https://www.truman.k12.mn.us/school-district/district-officeadministration",
+    "https://www.truman.k12.mn.us/school-district/district-officeadministration/dean-of-students-activity-director"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2740810",
+   "name": "ULEN-HITTERDAL PUBLIC SCHOOL DIST",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ulenhitterdal.k12.mn.us/",
+    "https://www.ulenhitterdal.k12.mn.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2740830",
+   "name": "UNDERWOOD PUBLIC SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.underwood.k12.mn.us/",
+    "https://www.underwood.k12.mn.us/page/special-education-cooperative"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2740860",
+   "name": "UPSALA PUBLIC SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.upsala.k12.mn.us/",
+    "https://www.upsala.k12.mn.us/article/3250613",
+    "https://www.upsala.k12.mn.us/page/contact-us",
+    "https://www.upsala.k12.mn.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2740920",
+   "name": "VERNDALE PUBLIC SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.verndaleschool.org/home",
+    "https://www.verndaleschool.org/administration",
+    "https://www.verndaleschool.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2741430",
+   "name": "Wabasso Public School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.isd640.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "2742330",
+   "name": "Wheaton Area Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wheaton.k12.mn.us/",
+    "https://wheaton.k12.mn.us/athletic-departments",
+    "https://www.wheaton.k12.mn.us/athletic-departments",
+    "https://www.wheaton.k12.mn.us/special-education-student-support",
+    "https://wheaton.k12.mn.us/425229_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2742750",
+   "name": "WILLOW RIVER PUBLIC SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.isd577.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2791447",
+   "name": "Kittson Central School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.kittson.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: '404 - Page Not Found'; text: '404 Error - Page Not Found Please check the URL. Otherwise, click here to be redirected to the homepage.'"
+  },
+  {
+   "id": "2791449",
+   "name": "WIN-E-MAC SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://wemschools.org/",
+    "https://wemschools.org/schools/family-services/",
+    "https://wemschools.org/schools/special-education/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2791450",
+   "name": "MESABI EAST SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.isd2711.org/",
+    "https://www.isd2711.org/academic-departments",
+    "https://www.isd2711.org/district-departments",
+    "https://www.isd2711.org/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2791451",
+   "name": "JANESVILLE-WALDORF-PEMBERTON",
+   "status": "unreachable",
+   "pages": [
+    "https://www.isd2835.org/en-US"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2791459",
+   "name": "Surad Academy",
+   "status": "unreachable",
+   "pages": [
+    "https://www.suradacademy.org/",
+    "https://www.suradacademy.org/about-us/contact",
+    "https://www.suradacademy.org/about-us/faculty-staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2791462",
+   "name": "Delta Academy of Technology & Innov",
+   "status": "unreachable",
+   "pages": [
+    "https://www.deltatechacademy.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

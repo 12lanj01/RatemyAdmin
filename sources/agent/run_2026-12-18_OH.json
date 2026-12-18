@@ -1560,6 +1560,228 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3905023",
+   "name": "Southington Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.southingtonlocal.org/",
+    "https://www.southingtonlocal.org/art.aspx",
+    "https://www.southingtonlocal.org/music.aspx",
+    "https://www.southingtonlocal.org/pupilservices.aspx",
+    "https://www.southingtonlocal.org/StaffDirectory.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3905032",
+   "name": "Fairbanks Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.fairbanks.k12.oh.us/",
+    "https://www.fairbanks.k12.oh.us/departments",
+    "https://www.fairbanks.k12.oh.us/special-services",
+    "https://www.fairbanks.k12.oh.us/93807_1"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3905033",
+   "name": "North Union Local School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.n-union.k12.oh.us/",
+    "https://www.n-union.k12.oh.us/page/who-to-contact"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3905046",
+   "name": "Wayne Local",
+   "status": "thin_page",
+   "pages": [
+    "https://waynelocalschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'waynelocalschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3905049",
+   "name": "Frontier Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.flsd.k12.oh.us/cms/One.aspx",
+    "https://www.flsd.k12.oh.us/departments",
+    "https://www.flsd.k12.oh.us/departments/athletics",
+    "https://www.flsd.k12.oh.us/departments/central_office",
+    "https://www.flsd.k12.oh.us/departments/central_office/superintendent"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3905051",
+   "name": "Wolf Creek Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wolfcreek.k12.oh.us/",
+    "https://www.wolfcreek.k12.oh.us/page/special-education",
+    "https://www.wolfcreek.k12.oh.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3905053",
+   "name": "Chippewa Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.chippewa.k12.oh.us/\", waiting until \"domcontent"
+  },
+  {
+   "id": "3905054",
+   "name": "Dalton Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.daltonlocal.org/",
+    "https://www.daltonlocal.org/student-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3905055",
+   "name": "Green Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.green-local.k12.oh.us/",
+    "https://www.green-local.k12.oh.us/curriculum",
+    "https://www.green-local.k12.oh.us/specialservices",
+    "https://www.green-local.k12.oh.us/65339_3",
+    "https://www.green-local.k12.oh.us/65344_3"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3905056",
+   "name": "Norwayne Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.norwaynelocal.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.norwaynelocal.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "3905058",
+   "name": "Waynedale Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.waynedale.us/\", waiting until \"domcontentloaded"
+  },
+  {
+   "id": "3905059",
+   "name": "Triway Local",
+   "status": "thin_page",
+   "pages": [
+    "http://www.triway.us/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'NGINX Proxy - Ready'"
+  },
+  {
+   "id": "3905067",
+   "name": "Eastwood Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.eastwoodschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.eastwoodschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3905069",
+   "name": "Lake Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lakeschools.org/",
+    "https://www.lakeschools.org/",
+    "https://www.lakeschools.org/Athletics.aspx",
+    "https://www.lakeschools.org/HumanResourcesDepartment.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3905070",
+   "name": "North Baltimore Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nbls.org/",
+    "https://www.nbls.org/district/central-office",
+    "https://www.nbls.org/district/special-education",
+    "https://www.nbls.org/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3905071",
+   "name": "Northwood Local Schools",
+   "status": "unreachable",
+   "pages": [
+    "http://www.northwoodschools.org/",
+    "http://www.northwoodschools.org/departments.php"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3905072",
+   "name": "Otsego Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.otsegoknights.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.otsegoknights.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3905145",
+   "name": "Vanguard-Sentinel Career & Technology Centers",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://vscc.k12.oh.us/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "3910001",
+   "name": "Van Buren Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.vbschools.net/",
+    "https://www.vbschools.net/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3910002",
+   "name": "Arcadia Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.arcadiaschools.org/",
+    "https://www.arcadiaschools.org/StaffDirectory.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }
