@@ -1361,6 +1361,248 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2629160",
+   "name": "Potterville Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ppsvikings.org/",
+    "https://www.ppsvikings.org/departments/",
+    "https://www.ppsvikings.org/departments/academics/",
+    "https://www.ppsvikings.org/departments/athletics/",
+    "https://www.ppsvikings.org/departments/facilities/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2629220",
+   "name": "North Central Area Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://ncajets.org//",
+    "https://ncajets.org/departments/",
+    "https://ncajets.org/departments/athletics/",
+    "https://ncajets.org/departments/foodnutrition/",
+    "https://ncajets.org/departments/student-services/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2629250",
+   "name": "Quincy Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.quincyschools.org/",
+    "https://www.quincyschools.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2629370",
+   "name": "Ravenna Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ravennaschools.org//",
+    "https://www.ravennaschools.org/departments/",
+    "https://www.ravennaschools.org/departments/academics/",
+    "https://www.ravennaschools.org/departments/athletics/",
+    "https://www.ravennaschools.org/departments/athletics/ravenna-athletics/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2629520",
+   "name": "Reese Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.reese.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2629670",
+   "name": "Richmond Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.richmond.k12.mi.us/",
+    "https://www.richmond.k12.mi.us/page/administrator-evaluation-mcl-3801249",
+    "https://www.richmond.k12.mi.us/page/curriculum-and-instruction-contact-information",
+    "https://www.richmond.k12.mi.us/page/curriculum-instruction-assessment",
+    "https://www.richmond.k12.mi.us/page/office-of-student-support-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2630960",
+   "name": "Saugatuck Public Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.saugatuckps.com/\nCall log:\nnavigating to \"http://www.saugatuckps.com"
+  },
+  {
+   "id": "2631320",
+   "name": "Shelby Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.shelbypublicschools.net/",
+    "https://www.shelbypublicschools.net/",
+    "https://www.shelbypublicschools.net/documents/departments/foia-procedures-and-guidelines/471561",
+    "https://www.shelbypublicschools.net/documents/departments/transparency%2Fannual-education-report/471254",
+    "https://www.shelbypublicschools.net/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2632610",
+   "name": "Springport Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.springportschools.net/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2632640",
+   "name": "St. Charles Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.stccs.org/",
+    "https://www.stccs.org/o/sccs/page/curriculumcourse-offerings",
+    "https://www.stccs.org/page/department",
+    "https://www.stccs.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2632940",
+   "name": "Standish-Sterling Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.standish-sterling.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2633030",
+   "name": "Stockbridge Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://panthernet.net/",
+    "https://panthernet.net/curriculum",
+    "https://panthernet.net/special-education",
+    "https://panthernet.net/114791",
+    "https://panthernet.net/114793"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2633510",
+   "name": "Tawas Area Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tawas.net/",
+    "https://www.tawas.net/adminoffice",
+    "https://www.tawas.net/cb-departments",
+    "https://www.tawas.net/departments",
+    "https://www.tawas.net/hs-departments"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2633930",
+   "name": "Tri County Area Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tricountyschools.com/",
+    "https://www.tricountyschools.com/article/2769597"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2634410",
+   "name": "Union City Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://unioncityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'unioncityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2634650",
+   "name": "Vandercook Lake Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.vandyschools.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2635730",
+   "name": "Webberville Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.webbervilleschools.org/",
+    "https://www.webbervilleschools.org/departments/",
+    "https://www.webbervilleschools.org/departments/food-service/",
+    "https://www.webbervilleschools.org/departments/public-information-and-reports/",
+    "https://www.webbervilleschools.org/departments/public-information-and-reports/annual-and-state-reports/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2636060",
+   "name": "White Cloud Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.whitecloud.net/",
+    "https://www.whitecloud.net/",
+    "https://www.whitecloud.net/ContactUs.aspx",
+    "https://www.whitecloud.net/Directory1.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2636270",
+   "name": "Whiteford Agricultural School District of the Counties of Le",
+   "status": "unreachable",
+   "pages": [
+    "https://www.whiteford.k12.mi.us/",
+    "https://www.whiteford.k12.mi.us/our-district/staff/administrativegeneral/",
+    "https://www.whiteford.k12.mi.us/elementary/staff-directory/",
+    "https://www.whiteford.k12.mi.us/high-school/staff-directory/",
+    "https://www.whiteford.k12.mi.us/middle-school/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2680160",
+   "name": "Berrien RESA",
+   "status": "thin_page",
+   "pages": [
+    "https://www.berrienresa.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.berrienresa.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
   }
  ]
 }

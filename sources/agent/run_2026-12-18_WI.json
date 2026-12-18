@@ -1497,6 +1497,250 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5501350",
+   "name": "Bloomer School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bloomer.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5501470",
+   "name": "Bonduel School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bonduel.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5501680",
+   "name": "Brillion School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.brillionsd.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.brillionsd.org/page/special-education",
+    "https://www.brillionsd.org/page/student-servicesnew",
+    "https://www.brillionsd.org/page/coaches-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5501740",
+   "name": "Brodhead School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.brodhead.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5502520",
+   "name": "Chilton School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.chilton.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.chilton.k12.wi.us/",
+    "https://www.chilton.k12.wi.us/district/curriculum/academic-career-planning",
+    "https://www.chilton.k12.wi.us/district/curriculum/course-standards"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5502640",
+   "name": "Clinton Community School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.clinton.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.clinton.k12.wi.us/261754_3",
+    "https://www.clinton.k12.wi.us/261755_3",
+    "https://www.clinton.k12.wi.us/262682_3"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5502670",
+   "name": "Clintonville School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.clintonville.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.clintonville.k12.wi.us/page/curriculum-pages",
+    "https://www.clintonville.k12.wi.us/page/curriculum-vision-cpsd-standard"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5502910",
+   "name": "Crandon School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sdofcrandon.com/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5504170",
+   "name": "Elcho School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.elcho.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5506090",
+   "name": "Hartford J1 School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hjt1.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.hjt1.org/262651_3",
+    "https://www.hjt1.org/departments",
+    "https://www.hjt1.org/pupil-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5506810",
+   "name": "Independence School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.indps.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5507410",
+   "name": "Kewaunee School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.kewaunee.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.kewaunee.k12.wi.us/page/curriculum",
+    "https://www.kewaunee.k12.wi.us/page/special-education",
+    "https://www.kewaunee.k12.wi.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5507500",
+   "name": "Kohler School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.kohlerpublicschools.org//",
+    "https://www.kohlerpublicschools.org/departments/administration/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.kohlerpublicschools.org//",
+    "https://www.kohlerpublicschools.org/departments/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5507710",
+   "name": "Lake Mills Area School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lakemills.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5509720",
+   "name": "Northwood School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.northwood.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.northwood.k12.wi.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5509960",
+   "name": "Mosinee School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mosineeschools.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5510500",
+   "name": "New Glarus School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ngsd.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.ngsd.k12.wi.us/curriculum",
+    "https://www.ngsd.k12.wi.us/district-departments",
+    "https://www.ngsd.k12.wi.us/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5511610",
+   "name": "Peshtigo School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.peshtigo.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5511820",
+   "name": "Tri-County Area School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tricounty.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5512120",
+   "name": "Poynette School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.poynette.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

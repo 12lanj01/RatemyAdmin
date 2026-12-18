@@ -1703,6 +1703,250 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4818940",
+   "name": "FAIRFIELD ISD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at http://www.fairfieldisd.org/\nCall log:\nnavigating to \"http://www.fairfieldisd.o"
+  },
+  {
+   "id": "4819980",
+   "name": "FRIONA ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.frionaisd.com/",
+    "https://www.frionaisd.com/287570_2",
+    "https://www.frionaisd.com/287574_2",
+    "https://www.frionaisd.com/administration",
+    "https://www.frionaisd.com/faculty-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4820400",
+   "name": "GARRISON ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.garrisonisd.com/",
+    "https://www.garrisonisd.com/page/administration",
+    "https://www.garrisonisd.com/page/departments",
+    "https://www.garrisonisd.com/page/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4820640",
+   "name": "GIDDINGS ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.giddings.txed.net/",
+    "https://www.giddings.txed.net/o/giddings-isd/page/special-education",
+    "https://www.giddings.txed.net/page/administration",
+    "https://www.giddings.txed.net/page/curriculum-instruction",
+    "https://www.giddings.txed.net/page/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4820760",
+   "name": "GLADEWATER ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.gladewaterisd.com/",
+    "https://www.gladewaterisd.com/236344_2",
+    "https://www.gladewaterisd.com/246134_2",
+    "https://www.gladewaterisd.com/central-office",
+    "https://www.gladewaterisd.com/curriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4820850",
+   "name": "GLEN ROSE ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.grisd.net/",
+    "https://www.grisd.net/page/departments-copy"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4821360",
+   "name": "GRAHAM ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.grahamisd.com/",
+    "https://www.grahamisd.com/13756_1",
+    "https://www.grahamisd.com/19689_4",
+    "https://www.grahamisd.com/48053_2",
+    "https://www.grahamisd.com/59526_3"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4821540",
+   "name": "GRANDVIEW ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.gvisd.org/",
+    "https://www.gvisd.org/21278_2",
+    "https://www.gvisd.org/3464_1",
+    "https://www.gvisd.org/sped",
+    "https://www.gvisd.org/contactus"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4821750",
+   "name": "GREENWOOD ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.greenwood.esc18.net/",
+    "https://www.greenwood.esc18.net/125717_3",
+    "https://www.greenwood.esc18.net/156759_2",
+    "https://www.greenwood.esc18.net/156760_2",
+    "https://www.greenwood.esc18.net/195916_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4821810",
+   "name": "GROESBECK ISD",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4822050",
+   "name": "HALE CENTER ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hcisdowls.net/",
+    "https://www.hcisdowls.net/268396_2",
+    "https://www.hcisdowls.net/268404_2",
+    "https://www.hcisdowls.net/49648_2",
+    "https://www.hcisdowls.net/49659_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4822120",
+   "name": "HALLETTSVILLE ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hisdbrahmas.org/",
+    "https://www.hisdbrahmas.org/curriculum-and-instruction",
+    "https://www.hisdbrahmas.org/departments",
+    "https://www.hisdbrahmas.org/maintenance-department",
+    "https://www.hisdbrahmas.org/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4822560",
+   "name": "HARMONY ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.harmonyisd.net/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4822800",
+   "name": "HAWLEY ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hawley.esc14.net/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4822920",
+   "name": "HEMPSTEAD ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hempsteadisd.org/",
+    "https://www.hempsteadisd.org/page/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4823430",
+   "name": "HONDO ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hondoisd.net/",
+    "https://www.hondoisd.net/apps/pages/index.jsp?uREC_ID=3758434&type=d",
+    "https://www.hondoisd.net/apps/pages/index.jsp?uREC_ID=3759162&type=d",
+    "https://www.hondoisd.net/apps/pages/index.jsp?uREC_ID=3759413&type=d&pREC_ID=2439729",
+    "https://www.hondoisd.net/apps/pages/index.jsp?uREC_ID=3759428&type=d&pREC_ID=2440163"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4824150",
+   "name": "INDUSTRIAL ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.industrialisd.org/en-US",
+    "https://www.industrialisd.org/en-US/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4824180",
+   "name": "INGLESIDE ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.inglesideisd.org/",
+    "https://www.inglesideisd.org/page/directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4824480",
+   "name": "ITASCA ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.itascaisd.org/",
+    "https://www.itascaisd.org/page/iisd-administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4824530",
+   "name": "JACKSBORO ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.jacksboroisd.net/",
+    "https://www.jacksboroisd.net/page/administrative-staff",
+    "https://www.jacksboroisd.net/page/special-education",
+    "https://www.jacksboroisd.net/page/technology-information",
+    "https://www.jacksboroisd.net/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

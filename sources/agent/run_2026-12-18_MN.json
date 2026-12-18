@@ -1380,6 +1380,226 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2718540",
+   "name": "Mabel-Canton Public School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.mabelcanton.k12.mn.us/\", waiting until \"domcont"
+  },
+  {
+   "id": "2718570",
+   "name": "MADELIA PUBLIC SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.madelia.k12.mn.us/",
+    "https://www.madelia.k12.mn.us/schools/high-school/curriculum-information/",
+    "https://www.madelia.k12.mn.us/district/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2718810",
+   "name": "Maple Lake Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.maplelake.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.maplelake.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2718920",
+   "name": "Grygla Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.grygla.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2719320",
+   "name": "Medford Public School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.medford.k12.mn.us/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "2720580",
+   "name": "Menahga Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.menahga.k12.mn.us/",
+    "https://www.menahga.k12.mn.us/staff-directory",
+    "https://www.menahga.k12.mn.us/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2721270",
+   "name": "MINNEOTA PUBLIC SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.minneotaschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.minneotaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2721450",
+   "name": "Moose Lake Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mooselake.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2723010",
+   "name": "Mountain Lake Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.isd173.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2723310",
+   "name": "NASHWAUK-KEEWATIN SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.isd319.org/",
+    "https://www.isd319.org/article/2533866",
+    "https://www.isd319.org/page/special-education-information"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2723380",
+   "name": "NEW HEIGHTS SCHOOL INC.",
+   "status": "unreachable",
+   "pages": [
+    "https://www.newheightsschool.com/",
+    "https://www.newheightsschool.com/counseling-department",
+    "https://www.newheightsschool.com/departments",
+    "https://www.newheightsschool.com/contact-us",
+    "https://www.newheightsschool.com/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2723520",
+   "name": "NEW YORK MILLS PUBLIC SCHOOL DIST.",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nymills.k12.mn.us/",
+    "https://www.nymills.k12.mn.us/",
+    "https://www.nymills.k12.mn.us/elemstaff",
+    "https://www.nymills.k12.mn.us/highschoolstaff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2725140",
+   "name": "OSAKIS PUBLIC SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.osakis.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2728140",
+   "name": "Paynesville Area Schools",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2730150",
+   "name": "RANDOLPH PUBLIC SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.randolph.k12.mn.us/",
+    "https://www.randolph.k12.mn.us/District/Department/2-High-School",
+    "https://www.randolph.k12.mn.us/page/special-education",
+    "https://www.randolph.k12.mn.us/page/special-services"
+   ],
+   "people": [],
+   "note": "skip https://www.randolph.k12.mn.us/tenancy/assets/uploads/eJPmD3GB2mMNjyvEBtBzW17HROCcQtHQGFiMBYWV.docx: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2730450",
+   "name": "RED LAKE FALLS PUBLIC SCHOOL DIST.",
+   "status": "unreachable",
+   "pages": [
+    "https://www.redlakefalls.k12.mn.us/",
+    "https://www.redlakefalls.k12.mn.us/j-a-hughes-staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2732460",
+   "name": "ROTHSAY PUBLIC SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rothsay.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2732550",
+   "name": "RUSH CITY PUBLIC SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rushcity.k12.mn.us/",
+    "https://www.rushcity.k12.mn.us/apps/pages/index.jsp?uREC_ID=4433730&type=d&pREC_ID=2674075",
+    "https://www.rushcity.k12.mn.us/apps/pages/index.jsp?uREC_ID=4433730&type=d&pREC_ID=2674076",
+    "https://www.rushcity.k12.mn.us/apps/pages/index.jsp?uREC_ID=4433742&type=d&pREC_ID=2723663",
+    "https://www.rushcity.k12.mn.us/apps/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2732700",
+   "name": "SOUTH KOOCHICHING SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.northome.k12.mn.us/",
+    "https://www.northome.k12.mn.us/member-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2733210",
+   "name": "SLEEPY EYE PUBLIC SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sleepyeyeschools.com/",
+    "https://www.sleepyeyeschools.com/district-administrative-assistant/",
+    "https://www.sleepyeyeschools.com/elem-administrative-assistant/",
+    "https://www.sleepyeyeschools.com/high-school-office-administrative-assistant/",
+    "https://www.sleepyeyeschools.com/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

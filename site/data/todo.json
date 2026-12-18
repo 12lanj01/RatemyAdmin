@@ -2016,6 +2016,30 @@
 "hasSup": false
 },
 {
+"st": "AZ",
+"lid": "0400415",
+"name": "Edkey Inc. (85749)",
+"web": "http://caurusacademy.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400447",
+"name": "American Charter Schools Foundation d.b.a. South R (88334)",
+"web": "http://www.southridgeprep.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "BI",
 "lid": "5900027",
 "name": "Flandreau Indian Boarding School",
@@ -3928,6 +3952,78 @@
 "lid": "0610440",
 "name": "Cypress Elementary",
 "web": "http://www.cypsd.org",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0614430",
+"name": "Fremont Union High",
+"web": "http://www.fuhsd.org",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0616500",
+"name": "Hanford Joint Union High",
+"web": "http://www.hjuhsd.k12.ca.us",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0617430",
+"name": "Holtville Unified",
+"web": "http://www.husd.net",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0619680",
+"name": "King City Union",
+"web": "http://www.kcusd.org",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0621420",
+"name": "Lennox",
+"web": "http://www.lennox.k12.ca.us",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0624750",
+"name": "Middletown Unified",
+"web": "http://www.middletownusd.org",
 "why": [
 "ai"
 ],
@@ -7968,6 +8064,42 @@
 "hasSup": false
 },
 {
+"st": "IL",
+"lid": "1723100",
+"name": "Lincolnwood SD 74",
+"web": "http://sd74.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1723200",
+"name": "Lisle CUSD 202",
+"web": "http://lisle202.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1724420",
+"name": "Northbrook/Glenview SD 30",
+"web": "http://www.district30.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "IN",
 "lid": "1803630",
 "name": "Fort Wayne Community Schools",
@@ -8960,6 +9092,18 @@
 "ai"
 ],
 "schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IN",
+"lid": "1800079",
+"name": "Wabash River CTE Center",
+"web": "http://www.pveti.k12.in.us",
+"why": [
+"ai"
+],
+"schools": 0,
 "blockedSchools": 0,
 "hasSup": false
 },
@@ -11532,6 +11676,30 @@
 "hasSup": false
 },
 {
+"st": "MI",
+"lid": "2634410",
+"name": "Union City Community Schools",
+"web": "http://unioncityschools.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2680160",
+"name": "Berrien RESA",
+"web": "http://www.berrienresa.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "MN",
 "lid": "2721240",
 "name": "Minneapolis Public School District",
@@ -13157,7 +13325,7 @@
 "name": "Maple Lake Public School District",
 "web": "http://www.maplelake.k12.mn.us/",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 2,
 "blockedSchools": 2,
@@ -13169,7 +13337,7 @@
 "name": "MINNEOTA PUBLIC SCHOOL DISTRICT",
 "web": "http://www.minneotaschools.org",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 2,
 "blockedSchools": 2,
@@ -14133,6 +14301,30 @@
 ],
 "schools": 2,
 "blockedSchools": 2,
+"hasSup": false
+},
+{
+"st": "MO",
+"lid": "2921420",
+"name": "SCOTT CO. CENTRAL",
+"web": "http://SCOTTCENTRAL.K12.MO.US/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MO",
+"lid": "2923220",
+"name": "ORRICK R-XI",
+"web": "http://ORRICK.K12.MO.US/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
 "hasSup": false
 },
 {
@@ -17233,6 +17425,42 @@
 },
 {
 "st": "NJ",
+"lid": "3409810",
+"name": "Maywood School District",
+"web": "http://WWW.MAYWOODSCHOOLS.ORG",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3410620",
+"name": "Montvale Board of Education School District",
+"web": "http://www.montvalek8.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3411040",
+"name": "Mountainside School District",
+"web": "http://www.mountainsideschools.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
 "lid": "3411550",
 "name": "North Haledon School District",
 "web": "http://www.nhschools.net/nh",
@@ -19476,6 +19704,78 @@
 "hasSup": false
 },
 {
+"st": "NY",
+"lid": "3610530",
+"name": "ELLICOTTVILLE CENTRAL SCHOOL DISTRICT",
+"web": "http://www.ellicottvillecentral.com",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3611250",
+"name": "FORESTVILLE CENTRAL SCHOOL DISTRICT",
+"web": "http://www.forestville.com",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3611490",
+"name": "FRANKLINVILLE CENTRAL SCHOOL DISTRICT",
+"web": "http://www.tbafcs.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3611610",
+"name": "FREWSBURG CENTRAL SCHOOL DISTRICT",
+"web": "http://www.frewsburgcsd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3612840",
+"name": "GREENPORT UNION FREE SCHOOL DISTRICT",
+"web": "http://www.gufsd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3612960",
+"name": "GREENWOOD LAKE UNION FREE SCHOOL DISTRICT",
+"web": "http://www.gwlufsd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OH",
 "lid": "3904380",
 "name": "Columbus City Schools District",
@@ -21196,6 +21496,78 @@
 "lid": "3904918",
 "name": "Crestwood Local",
 "web": "http://www.crestwoodschools.org/",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904966",
+"name": "Wheelersburg Local",
+"web": "http://www.burg.k12.oh.us/",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904984",
+"name": "Fairless Local",
+"web": "http://www.fairlesslocalschools.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904991",
+"name": "Osnaburg Local",
+"web": "http://www.ecweb.sparcc.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904994",
+"name": "Sandy Valley Local",
+"web": "http://www.sandyvalleylocal.org/",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3905000",
+"name": "Manchester Local",
+"web": "http://www.panthercountry.org/",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3905018",
+"name": "Lakeview Local",
+"web": "http://www.lakeviewlocal.org/",
 "why": [
 "ai"
 ],
@@ -24004,6 +24376,54 @@
 "lid": "4209750",
 "name": "Ferndale Area SD",
 "web": "http://www.fasdk12.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4213080",
+"name": "Lakeview SD",
+"web": "http://www.lakeview.k12.pa.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4215450",
+"name": "Millville Area SD",
+"web": "http://www.millsd.us/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4216050",
+"name": "Mountain View SD",
+"web": "http://www.mvsd.net",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4216440",
+"name": "Neshannock Township SD",
+"web": "http://www.ntsd.org",
 "why": [
 "ai"
 ],

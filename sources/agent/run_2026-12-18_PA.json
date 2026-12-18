@@ -1598,6 +1598,227 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4212300",
+   "name": "Jamestown Area SD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.jamestown.k12.pa.us/\nCall log:\nnavigating to \"http://www.jamestown.k"
+  },
+  {
+   "id": "4212330",
+   "name": "Jeannette City SD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.jeannette.k12.pa.us/\nCall log:\nnavigating to \"http://www.jeannette.k"
+  },
+  {
+   "id": "4212390",
+   "name": "Jefferson-Morgan SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.jmsd.org/",
+    "https://www.jmsd.org/departments",
+    "https://www.jmsd.org/director-of-student-services",
+    "https://www.jmsd.org/import-notice-for-parents-special-e",
+    "https://www.jmsd.org/school-police-department"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4212420",
+   "name": "Jenkintown SD",
+   "status": "unreachable",
+   "pages": [
+    "https://jenkintowndrakes.org/",
+    "https://jenkintowndrakes.org/administration/",
+    "https://jenkintowndrakes.org/curriculum/",
+    "https://jenkintowndrakes.org/special-education-pupil-services-department/",
+    "https://jenkintowndrakes.org/technology-department/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4212570",
+   "name": "Johnsonburg Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.johnsonburgasd.net/",
+    "https://www.johnsonburgasd.net/central-office-administration",
+    "https://www.johnsonburgasd.net/departments",
+    "https://www.johnsonburgasd.net/special-education",
+    "https://www.johnsonburgasd.net/student-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4212630",
+   "name": "Juniata Valley SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.jvsd.org/",
+    "https://www.jvsd.org/student-services/",
+    "https://www.jvsd.org/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4212720",
+   "name": "Keystone SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.keyknox.com/",
+    "https://www.keyknox.com/our_district/administration",
+    "https://www.keyknox.com/our_district/curriculum",
+    "https://www.keyknox.com/our_district/student_services"
+   ],
+   "people": [],
+   "note": "skip https://www.keyknox.com/our_district/student_services/child_find_evaluation_and_screening/special_education_flow_chart: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4212990",
+   "name": "Lackawanna Trail SD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.ltsd.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "4213080",
+   "name": "Lakeview SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lakeview.k12.pa.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lakeview.k12.pa.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "4213290",
+   "name": "Homer-Center SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.homercenter.org/",
+    "https://www.homercenter.org/apps/pages/index.jsp?uREC_ID=1112006&type=d&pREC_ID=1390023",
+    "https://www.homercenter.org/apps/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4214430",
+   "name": "Mahanoy Area SD",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4215170",
+   "name": "Mid Valley SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mvsd.us/en-US",
+    "https://www.mvsd.us/en-US/pages/7f5a7a51-960a-4a57-96a8-7ce1ae3afcc6"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4215450",
+   "name": "Millville Area SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.millsd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.millsd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4215660",
+   "name": "Montgomery Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.montasd.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4215960",
+   "name": "Moshannon Valley SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.movalley.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4216050",
+   "name": "Mountain View SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mvsd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mvsd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4216230",
+   "name": "Muncy SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.muncysd.org/",
+    "https://www.muncysd.org/administrators-and-supervisors/",
+    "https://www.muncysd.org/curriculum-textbooks-professional-development/",
+    "https://www.muncysd.org/special-education/",
+    "https://www.muncysd.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4216440",
+   "name": "Neshannock Township SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ntsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ntsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4217100",
+   "name": "Moniteau SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.moniteau.org/",
+    "https://www.moniteau.org/administration",
+    "https://www.moniteau.org/departments",
+    "https://www.moniteau.org/special-education",
+    "https://www.moniteau.org/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4217130",
+   "name": "North Clarion County SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.northclarion.org/en-US",
+    "https://www.northclarion.org/en-US/pages/b3cb73fe-382b-4ab1-a8f7-7c428e93c014"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

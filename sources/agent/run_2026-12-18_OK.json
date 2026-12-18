@@ -1273,6 +1273,237 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4026610",
+   "name": "RYAN",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ryan.k12.ok.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4026640",
+   "name": "SOUTH COFFEYVILLE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.scps.k12.ok.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4026940",
+   "name": "SASAKWA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sasakwaschools.org/",
+    "https://www.sasakwaschools.org/administration-staff",
+    "https://www.sasakwaschools.org/administration-staff/financial-information",
+    "https://www.sasakwaschools.org/news-events/bpa-attends-fall-leadership-conference"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4027000",
+   "name": "SAVANNA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.savanna.k12.ok.us/",
+    "https://www.savanna.k12.ok.us/administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4027090",
+   "name": "SCHULTER",
+   "status": "unreachable",
+   "pages": [
+    "https://www.schulter.k12.ok.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4027330",
+   "name": "SENTINEL",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sentinel.k12.ok.us/",
+    "http://www.sentinel.k12.ok.us/administration-other-resources",
+    "https://www.sentinel.k12.ok.us/271274_2",
+    "https://www.sentinel.k12.ok.us/271308_2",
+    "https://www.sentinel.k12.ok.us/331846_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4027540",
+   "name": "SHATTUCK",
+   "status": "unreachable",
+   "pages": [
+    "https://www.shattuck.k12.ok.us/",
+    "https://www.shattuck.k12.ok.us/332839_2",
+    "https://www.shattuck.k12.ok.us/administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4027960",
+   "name": "SOPER",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.soperschools.com/\nCall log:\nnavigating to \"http://www.sopersc"
+  },
+  {
+   "id": "4028350",
+   "name": "SPRINGER",
+   "status": "unreachable",
+   "pages": [
+    "https://www.springerschools.com/",
+    "https://www.springerschools.com/administration",
+    "https://www.springerschools.com/241588_2",
+    "https://www.springerschools.com/contact-us",
+    "https://www.springerschools.com/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4028590",
+   "name": "STERLING",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sterlingtigers.org/",
+    "https://www.sterlingtigers.org/91791_1",
+    "https://www.sterlingtigers.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4029010",
+   "name": "STRINGTOWN",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.stringtown.k12.ok.us/\nCall log:\nnavigating to \"http://www.stringtown"
+  },
+  {
+   "id": "4029040",
+   "name": "STROTHER",
+   "status": "unreachable",
+   "pages": [
+    "https://www.strother.k12.ok.us/",
+    "https://www.strother.k12.ok.us/article/2206277",
+    "https://www.strother.k12.ok.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4029100",
+   "name": "STUART",
+   "status": "unreachable",
+   "pages": [
+    "https://www.stuart.k12.ok.us/",
+    "https://www.stuart.k12.ok.us/administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4029310",
+   "name": "SWEETWATER",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sweetwater.k12.ok.us/",
+    "https://www.sweetwater.k12.ok.us/administration-and-support-staff-di",
+    "https://sweetwater.k12.ok.us/contact",
+    "https://www.sweetwater.k12.ok.us/99183_2",
+    "https://www.sweetwater.k12.ok.us/sweetwater-public-school-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4029430",
+   "name": "TALOGA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.taloga.k12.ok.us/",
+    "https://www.taloga.k12.ok.us/administration",
+    "https://www.taloga.k12.ok.us/contact-us",
+    "https://www.taloga.k12.ok.us/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4029640",
+   "name": "TEMPLE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.templeps.org/",
+    "https://www.templeps.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4029820",
+   "name": "TEXHOMA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.texhoma61.net/",
+    "https://www.texhoma61.net/apps/maps/",
+    "https://www.texhoma61.net/apps/pages/index.jsp?uREC_ID=1461228&type=d&pREC_ID=1617407",
+    "https://www.texhoma61.net/apps/pages/index.jsp?uREC_ID=4417622&type=d",
+    "https://www.texhoma61.net/apps/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4029886",
+   "name": "MOUNTAIN VIEW-GOTEBO",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mvgschools.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4030030",
+   "name": "TIPTON",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tiptontigers.net/",
+    "https://www.tiptontigers.net/161470_2",
+    "https://www.tiptontigers.net/administration",
+    "https://www.tiptontigers.net/staffdirectory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4030197",
+   "name": "PORTER CONSOLIDATED",
+   "status": "unreachable",
+   "pages": [
+    "https://www.porter.k12.ok.us/",
+    "https://www.porter.k12.ok.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

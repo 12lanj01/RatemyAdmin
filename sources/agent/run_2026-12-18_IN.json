@@ -1322,6 +1322,125 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800079",
+   "name": "Wabash River CTE Center",
+   "status": "thin_page",
+   "pages": [
+    "http://www.pveti.k12.in.us/"
+   ],
+   "people": [],
+   "note": "title: ''; text: '404 Not Found The resource could not be found.'"
+  },
+  {
+   "id": "1800110",
+   "name": "Region 8 Education Service Center",
+   "status": "unreachable",
+   "pages": [
+    "https://www.r8esc.k12.in.us/",
+    "https://www.r8esc.k12.in.us/",
+    "https://www.r8esc.k12.in.us/teachers-administrators",
+    "https://www.r8esc.k12.in.us/directory",
+    "https://www.r8esc.k12.in.us/join"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800113",
+   "name": "Neighbors' New Vistas High School",
+   "status": "unreachable",
+   "pages": [
+    "https://neoadulted.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800140",
+   "name": "Central IN Education Service Ctr",
+   "status": "unreachable",
+   "pages": [
+    "https://ciesc.org/",
+    "https://ciesc.org/",
+    "https://ciesc.org/service/administrative-professional-learning/",
+    "https://ciesc.org/service/administrative-supports/",
+    "https://ciesc.org/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800202",
+   "name": "pilotED Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.piloted.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1802420",
+   "name": "Covered Bridge Spec Ed Dist",
+   "status": "unreachable",
+   "pages": [
+    "http://www.coveredbridgespecialeducation.org/",
+    "http://www.coveredbridgespecialeducation.org/index.php",
+    "http://www.coveredbridgespecialeducation.org/index.php/contact-us-contact-our-webmaster/staff-directory",
+    "http://www.coveredbridgespecialeducation.org/index.php/it-administration",
+    "http://www.coveredbridgespecialeducation.org/index.php/services-and-supportcols3areas-of-eligibility/navigations/administrative-consultant-team"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1802580",
+   "name": "Daviess-Martin Special Ed Coop",
+   "status": "unreachable",
+   "pages": [
+    "https://www.dmsec.org/",
+    "https://www.dmsec.org/about/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1806100",
+   "name": "Madison Area Ed Spec Srv Unit",
+   "status": "unreachable",
+   "pages": [
+    "http://www.maessu.org/",
+    "http://www.maessu.org/administrators-1.html",
+    "http://www.maessu.org/contact-us.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1810310",
+   "name": "South Central Area Special Ed",
+   "status": "unreachable",
+   "pages": [
+    "https://www.scasec.k12.in.us/",
+    "https://www.scasec.k12.in.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1811600",
+   "name": "Twin Rivers Career & Tech Ed Area",
+   "status": "unreachable",
+   "pages": [
+    "https://twinriversarea.org/",
+    "https://twinriversarea.org/vu-business-management-administration/",
+    "https://twinriversarea.org/contact-us/",
+    "https://twinriversarea.org/directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

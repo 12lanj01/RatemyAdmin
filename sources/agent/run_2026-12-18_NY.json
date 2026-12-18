@@ -1527,6 +1527,239 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3609930",
+   "name": "EAST ROCHESTER UNION FREE SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.erschools.org/",
+    "https://www.erschools.org/administration",
+    "https://www.erschools.org/curriculum",
+    "https://www.erschools.org/curriculum-and-instruction",
+    "https://www.erschools.org/curriculum-and-instruction-home"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3610380",
+   "name": "ELBA CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.elbacsd.org/",
+    "https://www.elbacsd.org/2746_1",
+    "https://www.elbacsd.org/35028_2",
+    "https://www.elbacsd.org/6913_2",
+    "https://www.elbacsd.org/6915_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3610410",
+   "name": "ELDRED CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.eldred.k12.ny.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3610500",
+   "name": "ELLENVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ecs.k12.ny.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3610530",
+   "name": "ELLICOTTVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ellicottvillecentral.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ellicottvillecentral.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "3610950",
+   "name": "FALLSBURG CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.fallsburgcsd.net/",
+    "https://www.fallsburgcsd.net/curriculum-and-instruction",
+    "https://www.fallsburgcsd.net/contact-us",
+    "https://www.fallsburgcsd.net/contact-us-home",
+    "https://www.fallsburgcsd.net/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3611160",
+   "name": "FLORAL PARK-BELLEROSE UNION FREE SCHOOL DISTRICT",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3611250",
+   "name": "FORESTVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.forestville.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.forestville.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3611280",
+   "name": "FORT ANN CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.fortannschool.org/",
+    "https://www.fortannschool.org/page/business-department",
+    "https://www.fortannschool.org/page/special-education",
+    "https://www.fortannschool.org/page/student-support-services",
+    "https://www.fortannschool.org/page/technology-department"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3611370",
+   "name": "FORT PLAIN CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.fortplain.org/",
+    "https://www.fortplain.org/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3611490",
+   "name": "FRANKLINVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tbafcs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tbafcs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3611610",
+   "name": "FREWSBURG CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.frewsburgcsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.frewsburgcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3611730",
+   "name": "GALWAY CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.galwaycsd.org/",
+    "https://www.galwaycsd.org/17944_1",
+    "https://www.galwaycsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=93510483",
+    "http://galwaycsd.org/16316_1"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3612030",
+   "name": "GERMANTOWN CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.germantowncsd.org/",
+    "https://www.germantowncsd.org/428252_2",
+    "https://www.germantowncsd.org/additional-sources-of-information",
+    "https://www.germantowncsd.org/curriculum",
+    "https://www.germantowncsd.org/curriculum-resources"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3612840",
+   "name": "GREENPORT UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gufsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gufsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3612900",
+   "name": "GREENWICH CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.greenwichcsd.org/",
+    "https://www.greenwichcsd.org/departments_and_services",
+    "https://www.greenwichcsd.org/departments_and_services/Student_Support_Services",
+    "https://www.greenwichcsd.org/departments_and_services/buildings_grounds",
+    "https://www.greenwichcsd.org/departments_and_services/business_office"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3612960",
+   "name": "GREENWOOD LAKE UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gwlufsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gwlufsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "3613020",
+   "name": "GROTON CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.grotoncs.org/",
+    "https://www.grotoncs.org/o/highschool/page/student-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3613110",
+   "name": "HADLEY-LUZERNE CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hlcs.org/",
+    "https://www.hlcs.org/78575_1",
+    "https://hlcs.org/76759"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3613380",
+   "name": "HAMILTON CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hamiltoncentral.org/",
+    "https://www.hamiltoncentral.org/departments/buildings-and-grounds/index",
+    "https://www.hamiltoncentral.org/departments/business-office/index",
+    "https://www.hamiltoncentral.org/departments/cafeteria/index",
+    "https://www.hamiltoncentral.org/departments/counseling/index"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

@@ -1337,6 +1337,229 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904962",
+   "name": "Minford Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.minford.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904963",
+   "name": "Northwest Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nwmohawks.org/",
+    "https://www.nwmohawks.org/page/english-language-learner-parent-notification-of-a-child-participation-in-language-instruction",
+    "https://www.nwmohawks.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904964",
+   "name": "Valley Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.valleyindians.net/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904965",
+   "name": "Washington-Nile Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.westsenators.org/",
+    "https://www.westsenators.org/o/washington-nile-local-schools/page/special-education",
+    "https://www.westsenators.org/page/district-leadership-team",
+    "https://www.westsenators.org/page/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904966",
+   "name": "Wheelersburg Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.burg.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Not Found'; text: 'Not Found HTTP Error 404. The requested resource is not found.'"
+  },
+  {
+   "id": "3904968",
+   "name": "Seneca East Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.se-tigers.com/",
+    "https://www.se-tigers.com/page/curriculum",
+    "https://www.se-tigers.com/page/principal-s-message"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904983",
+   "name": "Canton Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cantonlocal.org/",
+    "https://www.cantonlocal.org/144687_3",
+    "https://www.cantonlocal.org/144696_3",
+    "https://www.cantonlocal.org/237241_2",
+    "https://www.cantonlocal.org/55911_4"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904984",
+   "name": "Fairless Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fairlesslocalschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fairlesslocalschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "3904986",
+   "name": "Lake Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lakelocal.org/",
+    "https://www.lakelocal.org/178658_2",
+    "https://www.lakelocal.org/53252_1",
+    "https://www.lakelocal.org/curriculum",
+    "https://www.lakelocal.org/treasurers"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904989",
+   "name": "Minerva Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mlsd.sparcc.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904991",
+   "name": "Osnaburg Local",
+   "status": "thin_page",
+   "pages": [
+    "http://www.ecweb.sparcc.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'Oops! Site not found Go to where you were or visit our help center for more information.'"
+  },
+  {
+   "id": "3904994",
+   "name": "Sandy Valley Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sandyvalleylocal.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sandyvalleylocal.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904995",
+   "name": "Tuslaw Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.tuslaw.sparcc.org/\nCall log:\nnavigating to \"http://www.tuslaw.sparcc"
+  },
+  {
+   "id": "3904999",
+   "name": "Coventry Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.coventryschools.org/",
+    "https://www.coventryschools.org/",
+    "https://www.coventryschools.org/Curriculum.aspx",
+    "https://www.coventryschools.org/MusicLandingPage.aspx",
+    "https://www.coventryschools.org/SpecialServices.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3905000",
+   "name": "Manchester Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.panthercountry.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.panthercountry.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3905003",
+   "name": "Mogadore Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mogadore.net/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3905012",
+   "name": "Brookfield Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.brookfield.k12.oh.us/",
+    "https://www.brookfield.k12.oh.us/article/3667885",
+    "https://www.brookfield.k12.oh.us/page/administration",
+    "https://www.brookfield.k12.oh.us/page/guidance-departments",
+    "https://www.brookfield.k12.oh.us/page/student-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3905013",
+   "name": "Champion Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.championlocal.org/",
+    "https://www.championlocal.org/athletics/athletic_department",
+    "https://www.championlocal.org/services/special_education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3905018",
+   "name": "Lakeview Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lakeviewlocal.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lakeviewlocal.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3905019",
+   "name": "Liberty Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.libertylocalschools.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

@@ -1600,6 +1600,243 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0613170",
+   "name": "Evergreen Union",
+   "status": "unreachable",
+   "pages": [
+    "https://www.evergreenusd.org/",
+    "https://www.evergreenusd.org/Departments/BeforeAfter-School-Program/index.html",
+    "https://www.evergreenusd.org/Departments/Food-Services",
+    "https://www.evergreenusd.org/Departments/Library--Media-Center/index.html",
+    "https://www.evergreenusd.org/Departments/Nurse/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0613840",
+   "name": "Firebaugh-Las Deltas Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.fldusd.org/",
+    "https://www.fldusd.org/apps/pages/index.jsp?uREC_ID=650728&type=d&pREC_ID=1183356",
+    "https://www.fldusd.org/apps/pages/index.jsp?uREC_ID=648985&type=d",
+    "https://www.fldusd.org/apps/pages/index.jsp?uREC_ID=648985&type=d&pREC_ID=1107111",
+    "https://www.fldusd.org/apps/pages/index.jsp?uREC_ID=753486&type=d&pREC_ID=2077205"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0614430",
+   "name": "Fremont Union High",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fuhsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fuhsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0616323",
+   "name": "Gustine Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.gustineusd.org/",
+    "https://www.gustineusd.org/page/pregnant-parenting-student-supports"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0616500",
+   "name": "Hanford Joint Union High",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hjuhsd.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hjuhsd.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0617220",
+   "name": "Hilmar Unified",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.hilmar.k12.ca.us/\", waiting until \"domcontentlo"
+  },
+  {
+   "id": "0617430",
+   "name": "Holtville Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.husd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.husd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0618210",
+   "name": "Imperial Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://do.imperialusd.org/index.html",
+    "https://do.imperialusd.org/",
+    "https://do.imperialusd.org/Departments/Administrative-Services/Annual-Audits--Budget-Reports/index.html",
+    "https://do.imperialusd.org/Departments/Administrative-Services/Bids--Requests-for-Proposal/index.html",
+    "https://do.imperialusd.org/Departments/Administrative-Services/Developers-Fees/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0619440",
+   "name": "Keppel Union Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.keppelunion.org/",
+    "https://www.keppelunion.org/page/special-education",
+    "https://www.keppelunion.org/page/special-education-parent-resources",
+    "https://www.keppelunion.org/page/student-support-services",
+    "https://www.keppelunion.org/page/instructional-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0619680",
+   "name": "King City Union",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kcusd.org/en-US"
+   ],
+   "people": [],
+   "note": "title: 'Home - King City Union School District'; text: 'Language Skip to Navigation King City Union School District Login King City Union School District IGNITE THE POTENTIAL because WE are KC!! View Homepage Main Me'"
+  },
+  {
+   "id": "0620310",
+   "name": "Lafayette Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lafsd.org/",
+    "https://www.lafsd.org/apps/pages/index.jsp?uREC_ID=3800187&type=d",
+    "https://www.lafsd.org/apps/pages/index.jsp?uREC_ID=3800335&type=d",
+    "https://www.lafsd.org/apps/contact/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0620670",
+   "name": "Lakeport Unified",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0621420",
+   "name": "Lennox",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lennox.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lennox.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0621810",
+   "name": "Linden Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lindenusd.com/",
+    "https://www.lindenusd.com/30060_1",
+    "https://www.lindenusd.com/66588_3",
+    "https://www.lindenusd.com/98153_2",
+    "https://www.lindenusd.com/98159_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0621990",
+   "name": "Live Oak Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.losd.ca/",
+    "https://www.losd.ca/departments/buildings-grounds-maintenance-transportation",
+    "https://www.losd.ca/departments/buildings-grounds-maintenance-transportation/contractor-registration-information-cupccaa",
+    "https://www.losd.ca/departments/buildings-grounds-maintenance-transportation/facilities-use",
+    "https://www.losd.ca/departments/buildings-grounds-maintenance-transportation/grounds-maintenance-operations"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0622050",
+   "name": "Live Oak Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lousd.k12.ca.us/",
+    "https://www.lousd.k12.ca.us/Departments/Business-Services/District-Forms/index.html",
+    "https://www.lousd.k12.ca.us/Departments/Business-Services/Employee-Forms/index.html",
+    "https://www.lousd.k12.ca.us/Departments/Business-Services/index.html",
+    "https://www.lousd.k12.ca.us/Departments/Educational-Services/English-Language-Development-Program/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0623010",
+   "name": "Lowell Joint",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ljsd.org/",
+    "https://www.ljsd.org/30462_1",
+    "https://www.ljsd.org/68030_3",
+    "https://www.ljsd.org/68076_3",
+    "https://www.ljsd.org/99792_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0624750",
+   "name": "Middletown Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.middletownusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.middletownusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0624870",
+   "name": "Mill Valley Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mvschools.org/",
+    "https://www.mvschools.org/258020_2",
+    "https://www.mvschools.org/departments-committees",
+    "https://www.mvschools.org/information-technology",
+    "https://www.mvschools.org/maintenance-operations"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0625190",
+   "name": "Modoc Joint Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.modoc.k12.ca.us/",
+    "https://www.modoc.k12.ca.us/o/mjusd/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

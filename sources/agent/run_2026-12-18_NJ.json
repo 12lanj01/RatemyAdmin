@@ -1274,6 +1274,242 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3400778",
+   "name": "Marie H. Katzenbach School for the Deaf",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.mksd.org/\nCall log:\nnavigating to \"http://www.mksd.org/\", waiting un"
+  },
+  {
+   "id": "3402740",
+   "name": "Cape May County Special Services School District",
+   "status": "unreachable",
+   "pages": [
+    "https://cmcspecialservices.org/",
+    "https://cmcspecialservices.org/community/aquatics-program/",
+    "https://cmcspecialservices.org/district/contact-us/",
+    "https://cmcspecialservices.org/district/contact-us/contact-us/",
+    "https://cmcspecialservices.org/district/contact-us/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3403840",
+   "name": "Dennis Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.dtschools.org/",
+    "https://www.dtschools.org/apps/pages/index.jsp?uREC_ID=2894581&type=u",
+    "https://www.dtschools.org/apps/pages/index.jsp?uREC_ID=4464120&type=d&pREC_ID=2735768",
+    "https://www.dtschools.org/apps/pages/index.jsp?uREC_ID=460428&type=d"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3404530",
+   "name": "Egg Harbor City School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ehcs.k12.nj.us/",
+    "https://www.ehcs.k12.nj.us/page/district-administration",
+    "https://www.ehcs.k12.nj.us/documents/board-of-education/board-policies/2000-administration/27027608",
+    "https://www.ehcs.k12.nj.us/documents/departments/buildings-and-grounds/ipm/27009060",
+    "https://www.ehcs.k12.nj.us/documents/departments/business-office/title-i-audit/27012318"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3404950",
+   "name": "Fair Haven School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.fairhaven.edu/",
+    "http://www.fairhaven.edu/district/administration",
+    "https://www.fairhaven.edu/contact_us/staff_directory/administrative_staff",
+    "https://www.fairhaven.edu/district/Curriculum",
+    "https://www.fairhaven.edu/district/administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3406040",
+   "name": "Gloucester County Vocational-Technical School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.gcit.org/",
+    "https://www.gcit.org/athletics/athletics-administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3406120",
+   "name": "Green Brook Township Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.gbtps.org/",
+    "http://www.gbtps.org/administration-home",
+    "https://www.gbtps.org/administration",
+    "https://www.gbtps.org/administration-home",
+    "https://www.gbtps.org/curriculum-and-instruction"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3406780",
+   "name": "Hardyston Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.htps.org/",
+    "https://www.htps.org/middle-school-administrators/",
+    "https://www.htps.org/elementary-school-administrators/",
+    "https://www.htps.org/elementary-school-special-education/",
+    "https://www.htps.org/middle-school-special-education/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3408460",
+   "name": "Lebanon Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lebtwpk8.org/",
+    "https://www.lebtwpk8.org/page/administration",
+    "https://www.lebtwpk8.org/page/curriculum",
+    "https://www.lebtwpk8.org/page/special-education-programs"
+   ],
+   "people": [],
+   "note": "skip https://co.hunterdon.nj.us/DocumentCenter/View/16215/2025-2026-Public-School-Directory-PDF: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3408580",
+   "name": "Lincoln Park School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lincolnparkboe.org/",
+    "http://www.lincolnparkboe.org/district-infromation/staff-directory/business-office-staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3408670",
+   "name": "Linwood City School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.linwoodschools.org/",
+    "https://www.linwoodschools.org/145029_3",
+    "https://www.linwoodschools.org/157257_3",
+    "https://www.linwoodschools.org/238089_2",
+    "https://www.linwoodschools.org/68195_1"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3409090",
+   "name": "Lower Cape May Regional School District",
+   "status": "unreachable",
+   "pages": [
+    "https://lcmrschooldistrict.com/",
+    "https://lcmrschooldistrict.com/administration",
+    "https://lcmrschooldistrict.com/curriculumresources",
+    "https://lcmrschooldistrict.com/districtcurriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3409810",
+   "name": "Maywood School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.maywoodschools.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.maywoodschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3409840",
+   "name": "Medford Lakes School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3409930",
+   "name": "Mendham Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mendhamtwp.org/",
+    "http://www.mendhamtwp.org/about-mtsd/transportation"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3410290",
+   "name": "Milltown School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.milltownps.org/",
+    "https://www.milltownps.org/apps/pages/index.jsp?uREC_ID=1648207&type=d&pREC_ID=1791421",
+    "https://www.milltownps.org/apps/pages/index.jsp?uREC_ID=1649263&type=d",
+    "https://www.milltownps.org/apps/pages/index.jsp?uREC_ID=1653568&type=d&pREC_ID=2682801"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3410620",
+   "name": "Montvale Board of Education School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.montvalek8.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.montvalek8.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3410770",
+   "name": "Morris Plains School District",
+   "status": "unreachable",
+   "pages": [
+    "https://sites.google.com/mpsdk8.org/mpsdk8/home",
+    "http://sites.google.com/mpsdk8.org/mpsdk8/district-info/administrative-team",
+    "https://sites.google.com/mpsdk8.org/mpsdk8/district-info/administrative-team",
+    "https://sites.google.com/mpsdk8.org/mpsdk8/district-info/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3410860",
+   "name": "Mount Arlington Public School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.mtartlingtonk8.org/\nCall log:\nnavigating to \"http://www.mtartlington"
+  },
+  {
+   "id": "3411040",
+   "name": "Mountainside School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mountainsideschools.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.mountainsideschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
   }
  ]
 }

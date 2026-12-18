@@ -1160,6 +1160,220 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400405",
+   "name": "Cornerstone Charter SchoolInc (79077)",
+   "status": "unreachable",
+   "pages": [
+    "https://cornerstonehs.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400406",
+   "name": "Happy Valley School Inc. (79081)",
+   "status": "unreachable",
+   "pages": [
+    "https://happyvalleyschool.org/",
+    "https://happyvalleyschool.org/curriculum/",
+    "https://happyvalleyschool.org/leadership/",
+    "https://happyvalleyschool.org/special-education/",
+    "https://happyvalleyschool.org/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400409",
+   "name": "Satori Inc. (85454)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')\n    at eval (eval at evaluate (:234:30), "
+  },
+  {
+   "id": "0400414",
+   "name": "Academy of Building Industries Inc. (85540)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.aobihs.com/",
+    "https://www.aobihs.com/administration",
+    "https://www.aobihs.com/curriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400415",
+   "name": "Edkey Inc. (85749)",
+   "status": "thin_page",
+   "pages": [
+    "https://masterclass.caselucasrobinson.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'masterclass.caselucasrobinson.com Performing security verification This website uses a security service to protect against malicious bots. This page is displaye'"
+  },
+  {
+   "id": "0400417",
+   "name": "Arizona Agribusiness & Equine Center Inc. (85816)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.aaechighschools.com/\nCall log:\nnavigating to \"http://www.aaechighsch"
+  },
+  {
+   "id": "0400420",
+   "name": "Pillar Charter School (87334)",
+   "status": "unreachable",
+   "pages": [
+    "http://www.pillaracademy.com/",
+    "http://www.pillaracademy.com/contact-us.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400423",
+   "name": "Legacy Education Group (87349)",
+   "status": "unreachable",
+   "pages": [
+    "https://evhigh.org/",
+    "https://evhigh.org/curriculum/",
+    "https://evhigh.org/contact-us/",
+    "https://evhigh.org/enroll-now/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400424",
+   "name": "Rosefield Charter Elementary School Inc. (87399)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.imaginerosefield.org/",
+    "https://www.imaginerosefield.org/apps/departments/?show=CLU",
+    "https://www.imaginerosefield.org/apps/pages/index.jsp?uREC_ID=364014&type=d",
+    "https://www.imaginerosefield.org/pages_inc/powerschool_students.jsp",
+    "https://www.imaginerosefield.org/pages_inc/powerschool_parents.jsp"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400425",
+   "name": "East Mesa Charter Elementary School Inc. (87401)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400427",
+   "name": "Arizona Connections Academy Charter School Inc. (87407)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.connectionsacademy.com/arizona-online-school/",
+    "https://www.connectionsacademy.com/arizona-online-school/academics/",
+    "https://www.connectionsacademy.com/arizona-online-school/academics/curriculum/",
+    "https://www.connectionsacademy.com/arizona-online-school/academics/special-education/",
+    "https://www.connectionsacademy.com/about/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400429",
+   "name": "Country Gardens Charter Schools (79074)",
+   "status": "unreachable",
+   "pages": [
+    "https://cgcsaz.com/",
+    "https://cgcsaz.com/special-education-information/",
+    "https://cgcsaz.com/staff/",
+    "https://cgcsaz.com/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400438",
+   "name": "Imagine Charter Elementary at Desert West Inc. (88367)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400439",
+   "name": "Desert Star Community School Inc. (88321)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.desertstarschool.org/",
+    "https://www.desertstarschool.org/curriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400440",
+   "name": "Chandler Preparatory Academy (88299)",
+   "status": "unreachable",
+   "pages": [
+    "https://chandlerprep.greatheartsamerica.org/",
+    "https://chandlerprep.greatheartsamerica.org/academics/curriculum/",
+    "https://chandlerprep.greatheartsamerica.org/about-us/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400441",
+   "name": "Imagine Middle at Surprise Inc. (88372)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400442",
+   "name": "Imagine Middle at East Mesa Inc. (88369)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400444",
+   "name": "Prescott Valley Charter School (88317)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pvschool.com/",
+    "https://www.pvschool.com/administration-and-faculty",
+    "https://www.pvschool.com/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400445",
+   "name": "Imagine Charter Elementary at Camelback Inc. (88365)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.imagineschoolssouthwest.org/apps/news/show_news.jsp?REC_ID=1020697&id=0"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400447",
+   "name": "American Charter Schools Foundation d.b.a. South R (88334)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.southridgeprep.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.southridgeprep.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
   }
  ]
 }

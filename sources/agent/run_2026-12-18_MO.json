@@ -1336,6 +1336,238 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2921000",
+   "name": "MILLER R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.millerschools.org/",
+    "https://www.millerschools.org/curriculum",
+    "https://www.millerschools.org/departments",
+    "https://www.millerschools.org/parents-guide-to-special-education",
+    "https://www.millerschools.org/special-education-resource-binder"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2921360",
+   "name": "MONTROSE R-XIV",
+   "status": "unreachable",
+   "pages": [
+    "https://www.montrose.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2921420",
+   "name": "SCOTT CO. CENTRAL",
+   "status": "thin_page",
+   "pages": [
+    "http://scottcentral.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "title: 'Error 404 (Not Found)!!1'; text: '404. That\u2019s an error. The requested URL / was not found on this server. That\u2019s all we know.'"
+  },
+  {
+   "id": "2921660",
+   "name": "NORTHEAST NODAWAY CO. R-V",
+   "status": "unreachable",
+   "pages": [
+    "https://nenr5.com/",
+    "https://nenr5.com/78410_1",
+    "https://nenr5.com/contact"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2921690",
+   "name": "NORTH NODAWAY CO. R-VI",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://nnr6.k12.mo.us/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "2921720",
+   "name": "NAYLOR R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nayloreagles.com/",
+    "https://www.nayloreagles.com/students/alternative_method_of_instruction___a_m_i_",
+    "https://www.nayloreagles.com/cms/One.aspx?portalId=26938890&pageId=26938919",
+    "https://www.nayloreagles.com/contact_us",
+    "https://www.nayloreagles.com/directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2921875",
+   "name": "NEW BLOOMFIELD R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nb.k12.mo.us/",
+    "https://www.nb.k12.mo.us/vnews/display.v/SEC/Departments",
+    "https://www.nb.k12.mo.us/vnews/display.v/SEC/Departments%7CAdministration",
+    "https://www.nb.k12.mo.us/vnews/display.v/SEC/Departments%7CFood%20Service",
+    "https://www.nb.k12.mo.us/vnews/display.v/SEC/Departments%7CLibrary"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2921880",
+   "name": "MACON CO. R-IV",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mcr4.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2921940",
+   "name": "NEW FRANKLIN R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nfranklin.k12.mo.us/",
+    "https://www.nfranklin.k12.mo.us/department-programs",
+    "https://www.nfranklin.k12.mo.us/department-programs/assessment",
+    "https://www.nfranklin.k12.mo.us/department-programs/athletics",
+    "https://www.nfranklin.k12.mo.us/department-programs/booster-club-pto"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2922470",
+   "name": "NEWTOWN-HARRIS R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nhtigers.k12.mo.us/",
+    "https://www.nhtigers.k12.mo.us/meet-our-staff/josie-hinkle-special-education-and-process-coordinator",
+    "https://www.nhtigers.k12.mo.us/planscompliance/special-education-and-section-504"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2922560",
+   "name": "NODAWAY-HOLT R-VII",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nodholt.org/",
+    "https://www.nodholt.org/documents/23327744",
+    "https://www.nodholt.org/page/administration",
+    "https://www.nodholt.org/page/contact-us",
+    "https://www.nodholt.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2922620",
+   "name": "NORBORNE R-VIII",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2922770",
+   "name": "NORTH HARRISON R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nhr3.net/",
+    "https://www.nhr3.net/vnews/display.v/SEC/Alumni%7CHistory%3E%3EAdministrators",
+    "https://www.nhr3.net/vnews/display.v/SEC/District%7CAdministrators",
+    "https://www.nhr3.net/vnews/display.v/SEC/Organizations%7CStudent%20Leadership%20Team",
+    "https://www.nhr3.net/vnews/display.v/SEC/Special%20Services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2922860",
+   "name": "NORTHEAST RANDOLPH CO. R-IV",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ner4.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2922920",
+   "name": "NORTHWESTERN R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.northwestern.k12.mo.us/index.html",
+    "https://www.northwestern.k12.mo.us/vnews/display.v/SEC/District%7CSpecial%20Services%20Department",
+    "https://www.northwestern.k12.mo.us/vnews/display.v/SEC/District%7CSpecial%20Services%20Department%3E%3EDistrict%20Contacts",
+    "https://www.northwestern.k12.mo.us/vnews/display.v/SEC/District%7CSpecial%20Services%20Department%3E%3ESection%20504",
+    "https://www.northwestern.k12.mo.us/vnews/display.v/SEC/District%7CSpecial%20Services%20Department%3E%3ESpecial%20Education%20Documents"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2922950",
+   "name": "NORWOOD R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.norwood.k12.mo.us/",
+    "https://www.norwood.k12.mo.us/counseling-department",
+    "https://www.norwood.k12.mo.us/special-education",
+    "https://www.norwood.k12.mo.us/special-education-2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2922980",
+   "name": "ADAIR CO. R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.novinger.k12.mo.us/",
+    "https://www.novinger.k12.mo.us/vnews/display.v/ContactUs"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2923070",
+   "name": "OAK RIDGE R-VI",
+   "status": "unreachable",
+   "pages": [
+    "https://www.oakridger6schools.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2923130",
+   "name": "ORAN R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://www.oran.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2923220",
+   "name": "ORRICK R-XI",
+   "status": "thin_page",
+   "pages": [
+    "https://orrick.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'orrick.k12.mo.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
   }
  ]
 }
