@@ -1951,6 +1951,245 @@
    "pages": [],
    "people": [],
    "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://cpsnj.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "3403620",
+   "name": "Cumberland Regional School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.crhsd.org/",
+    "https://www.crhsd.org/page/contactstaff-information",
+    "https://www.crhsd.org/page/contact-us",
+    "https://www.crhsd.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3403720",
+   "name": "Delaware Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.dtsk8.org/",
+    "https://www.dtsk8.org/curriculum",
+    "https://www.dtsk8.org/special_services",
+    "https://www.dtsk8.org/directory/class"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3403960",
+   "name": "Downe Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.downeschool.org/dts/",
+    "https://www.downeschool.org/dts/Staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3404200",
+   "name": "East Newark School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.eastnewarkschool.org/",
+    "https://www.eastnewarkschool.org/health_services/medical_forms/medication_administration_authorization",
+    "https://www.eastnewarkschool.org/student_support",
+    "https://www.eastnewarkschool.org/student_support/home_-_student_support"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3404350",
+   "name": "Eastampton Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.etsdnj.us/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.etsdnj.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3404380",
+   "name": "Eastern Camden County Regional School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.eccrsd.us/",
+    "http://www.eccrsd.us/academics/school-administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3404860",
+   "name": "Estell Manor School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.estellmanorschool.com/",
+    "http://www.estellmanorschool.com/pages-not-displayed-in-channel-bar/staff-directory1"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3405040",
+   "name": "Fairfield Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.fairfield.k12.nj.us/",
+    "https://www.fairfield.k12.nj.us/administration_staff",
+    "https://www.fairfield.k12.nj.us/administration_staff/administration",
+    "https://www.fairfield.k12.nj.us/administration_staff/assistant_principal"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3405670",
+   "name": "Frelinghuysen Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.frelinghuysenschool.org/fs/",
+    "https://www.frelinghuysenschool.org/fs/Administration/",
+    "https://www.frelinghuysenschool.org/fs/Curriculum/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3405700",
+   "name": "Frenchtown Borough School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.frenchtownschool.org/",
+    "https://www.frenchtownschool.org/page/administration",
+    "https://www.frenchtownschool.org/page/special-services"
+   ],
+   "people": [],
+   "note": "skip https://co.hunterdon.nj.us/DocumentCenter/View/16215/2025-2026-Public-School-Directory-PDF: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3405790",
+   "name": "Garwood Boro",
+   "status": "unreachable",
+   "pages": [
+    "https://www.garwoodschools.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3406240",
+   "name": "Guttenberg School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.alkschool.org/",
+    "https://www.alkschool.org/administration",
+    "https://www.alkschool.org/businessadm",
+    "https://www.alkschool.org/curriculum-and-instruction"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3406420",
+   "name": "Hainesport Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hainesport.k12.nj.us/",
+    "http://www.hainesport.k12.nj.us/Administration/index.html",
+    "https://www.hainesport.k12.nj.us/Administration/index.html",
+    "https://www.hainesport.k12.nj.us/Departments/Athletics/index.html",
+    "https://www.hainesport.k12.nj.us/Departments/Buildings-and-Grounds/Lead-Testing/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3406630",
+   "name": "Hampton Township School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3406810",
+   "name": "Harmony Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.htesd.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.htesd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3407380",
+   "name": "Holland Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hollandschool.org/",
+    "https://www.hollandschool.org/page/administration",
+    "https://www.hollandschool.org/page/curriculum-instruction",
+    "https://www.hollandschool.org/page/special-services"
+   ],
+   "people": [],
+   "note": "skip https://co.hunterdon.nj.us/DocumentCenter/View/16215/2025-2026-Public-School-Directory-PDF: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3407500",
+   "name": "Hopewell Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://hopewellcrest.org/",
+    "http://hopewellcrest.org/apps/staff/departmental.jsp?show=TDE",
+    "https://hopewellcrest.org/apps/departments/?show=ATH",
+    "https://hopewellcrest.org/apps/departments/?show=TDE",
+    "https://hopewellcrest.org/apps/departments/clubs.jsp"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3407710",
+   "name": "Island Heights School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.islandheights.k12.nj.us/ihsd/",
+    "https://www.islandheights.k12.nj.us/ihsd/Staff/",
+    "https://www.islandheights.k12.nj.us/ihsd/Contact%20Us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3408010",
+   "name": "Kingwood Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.kingwoodschool.org/",
+    "https://www.kingwoodschool.org/page/administration",
+    "https://www.kingwoodschool.org/page/specialservices",
+    "https://www.kingwoodschool.org/o/kts/staff"
+   ],
+   "people": [],
+   "note": "skip https://co.hunterdon.nj.us/DocumentCenter/View/16215/2025-2026-Public-School-Directory-PDF: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3408160",
+   "name": "Lakehurst School District",
+   "status": "unreachable",
+   "pages": [
+    "https://lakehurstschool.org/",
+    "https://lakehurstschool.org/departments/",
+    "https://lakehurstschool.org/departments/anti-bullying/",
+    "https://lakehurstschool.org/departments/athletics/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

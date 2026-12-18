@@ -2341,6 +2341,235 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0611040",
+   "name": "Denair Unified",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.dusd.k12.ca.us/\nCall log:\nnavigating to \"http://www.dusd.k12.ca.us/\""
+  },
+  {
+   "id": "0612210",
+   "name": "El Segundo Unified",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.elsegundousd.com/\nCall log:\nnavigating to \"http://www.elsegundousd.c"
+  },
+  {
+   "id": "0612910",
+   "name": "Escondido Union High",
+   "status": "unreachable",
+   "pages": [
+    "https://www.euhsd.org/",
+    "https://www.euhsd.org/apps/pages/index.jsp?uREC_ID=2752779&type=d&pREC_ID=2300686",
+    "https://www.euhsd.org/apps/pages/index.jsp?uREC_ID=2752779&type=d&pREC_ID=2300687",
+    "https://www.euhsd.org/apps/pages/index.jsp?uREC_ID=4366603&type=d",
+    "https://www.euhsd.org/departments/educational-services/curriculum-instruction/euhsd-curriculum-2/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0614700",
+   "name": "Fruitvale Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fruitvale.k12.ca.us/district/?dst=static"
+   ],
+   "people": [],
+   "note": "title: 'Forbidden'; text: '403 - Forbidden The page you are looking for might have been removed, had its name changed, or is temporarily unavailable. Visit the Homepage'"
+  },
+  {
+   "id": "0615780",
+   "name": "Grass Valley Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.gvsd.us/",
+    "https://www.gvsd.us/Departments/Expanded-Learning-ELOP/Attendance-is-Key/index.html",
+    "https://www.gvsd.us/Departments/Expanded-Learning-ELOP/CCTR-Year-Round-Care/index.html",
+    "https://www.gvsd.us/Departments/Expanded-Learning-ELOP/Program-Orientation/index.html",
+    "https://www.gvsd.us/Departments/Expanded-Learning-ELOP/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0616080",
+   "name": "Greenfield Union Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.greenfield.k12.ca.us/",
+    "https://www.greenfield.k12.ca.us/business-department",
+    "https://www.greenfield.k12.ca.us/departments",
+    "https://www.greenfield.k12.ca.us/special-education-department",
+    "https://www.greenfield.k12.ca.us/student-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0618840",
+   "name": "Jefferson Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jeffersonschooldistrict.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jeffersonschooldistrict.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed '"
+  },
+  {
+   "id": "0618930",
+   "name": "Jefferson Union High",
+   "status": "thin_page",
+   "pages": [
+    "https://www.juhsd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.juhsd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0621600",
+   "name": "Liberty Union High",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.libertyuhsd.k12.ca.us/\nCall log:\nnavigating to \"http://www.libertyuh"
+  },
+  {
+   "id": "0622170",
+   "name": "Livingston Union",
+   "status": "unreachable",
+   "pages": [
+    "https://www.livingstonusd.org/",
+    "https://www.livingstonusd.org/apps/pages/index.jsp?uREC_ID=1235936&type=d&pREC_ID=2652762",
+    "https://www.livingstonusd.org/apps/pages/index.jsp?uREC_ID=343386&type=d",
+    "https://www.livingstonusd.org/apps/events/2026/12/24/60731604/?REC_ID=60731604&id=0",
+    "https://www.livingstonusd.org/apps/pages/index.jsp?uREC_ID=343387&type=d"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0622830",
+   "name": "Los Gatos Union Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lgusd.org/",
+    "https://www.lgusd.org/apps/pages/index.jsp?uREC_ID=222271&type=d&pREC_ID=507033",
+    "https://www.lgusd.org/apps/pages/index.jsp?uREC_ID=222277&type=d&pREC_ID=487814",
+    "https://www.lgusd.org/apps/pages/index.jsp?uREC_ID=4474960&type=d"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0624900",
+   "name": "Millbrae Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.millbraeschooldistrict.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.millbraeschooldistrict.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed w'"
+  },
+  {
+   "id": "0626400",
+   "name": "Mount Pleasant Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mpesd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mpesd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0626880",
+   "name": "Nevada Joint Union High",
+   "status": "unreachable",
+   "pages": [
+    "https://www.njuhsd.com/",
+    "https://www.njuhsd.com/Academics/Student-Services/Special-Education/NJUHSD-Special-Education-Programs/index.html",
+    "https://www.njuhsd.com/Academics/Student-Services/Special-Education/index.html",
+    "https://www.njuhsd.com/Academics/Student-Services/index.html",
+    "https://www.njuhsd.com/Our-District/District-Departments/Business/Accounts-Payable/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0627450",
+   "name": "Norris Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.norris.k12.ca.us/",
+    "https://www.norris.k12.ca.us/page/district-office-staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0628170",
+   "name": "Ocean View",
+   "status": "unreachable",
+   "pages": [
+    "https://www.oceanviewsd.org/en-US",
+    "https://www.oceanviewsd.org/en-US/pages/92c91210-453a-4336-ba2d-a62298fd2b3f"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0628320",
+   "name": "Old Adobe Union",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oldadobe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oldadobe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "0628860",
+   "name": "Orinda Union",
+   "status": "unreachable",
+   "pages": [
+    "https://www.orindaschools.org/",
+    "https://www.orindaschools.org/Departments/Business-Services/Accounts-Payable--Receivable/index.html",
+    "https://www.orindaschools.org/Departments/Business-Services/Bids-and-Proposal/index.html",
+    "https://www.orindaschools.org/Departments/Business-Services/Demographic-Study/index.html",
+    "https://www.orindaschools.org/Departments/Business-Services/Fiscal-Reports/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0629370",
+   "name": "Pacific Grove Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pgusd.org/",
+    "https://www.pgusd.org/Departments/Business-and-Finance/index.html",
+    "https://www.pgusd.org/Departments/Educational-Services/index.html",
+    "https://www.pgusd.org/Departments/Facilities/index.html",
+    "https://www.pgusd.org/Departments/Food-Services/Request-for-Proposals-Price-Bids/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0630360",
+   "name": "Pierce Joint Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pierce.k12.ca.us/",
+    "https://www.pierce.k12.ca.us/122287_2",
+    "https://www.pierce.k12.ca.us/152771_2"
+   ],
+   "people": [],
+   "note": "skip https://www.pierce.k12.ca.us/36684_1: TimeoutError; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

@@ -1786,6 +1786,224 @@
    ],
    "people": [],
    "note": "title: 'Account Suspended'; text: 'Account Suspended This Account has been suspended. Contact your hosting provider for more information.'"
+  },
+  {
+   "id": "0400793",
+   "name": "Sun Valley Academy - South Mountain Inc. (90192)",
+   "status": "thin_page",
+   "pages": [
+    "https://sunvalleyacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Home Page - Sun Valley Academy'; text: 'Become a Sun Valley Scholar! Let\u2019s talk about enrolling at one of our tuition-free, K-8 campuses in the Avondale, Glendale and South Mountain areas! Sun Valley '"
+  },
+  {
+   "id": "0400798",
+   "name": "Pioneer Preparatory School (90140)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ppslions.org/",
+    "https://www.ppslions.org/page/administration",
+    "https://www.ppslions.org/page/exceptional-student-services",
+    "https://www.ppslions.org/page/our-curriculum",
+    "https://www.ppslions.org/page/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400799",
+   "name": "Kaizen Education Foundation dba Gilbert Arts Acade (90333)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gilbertartsacademy.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gilbertartsacademy.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "0400801",
+   "name": "Skyline Gila River Schools LLC (90329)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.skylinegilariver.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.skylinegilariver.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "0400802",
+   "name": "Imagine Avondale Middle Inc. (90162)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400807",
+   "name": "Daisy Education Corporation dba. Sonoran Science A (90284)",
+   "status": "unreachable",
+   "pages": [
+    "https://sonoranschools.org/school/ssa-davis-monthan-6-12",
+    "https://sonoranschools.org/administration",
+    "https://sonoranschools.org/programs/college-prep-curriculum-guidance",
+    "https://sonoranschools.org/programs/curriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400810",
+   "name": "Imagine Superstition Middle Inc. (90160)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400814",
+   "name": "CPLC Community Schools dba Hiaki High School (90331)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.cplccommunityschool.org/\nCall log:\nnavigating to \"http://www.cplccom"
+  },
+  {
+   "id": "0400815",
+   "name": "Research Based Education Corporation (90275)",
+   "status": "unreachable",
+   "pages": [
+    "http://www.pauldenschool.com/",
+    "http://www.pauldenschool.com/contact-us-1.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400817",
+   "name": "Ed Ahead (90506)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.academichive.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400818",
+   "name": "BASIS Charter Schools Inc. (90508)",
+   "status": "unreachable",
+   "pages": [
+    "https://enrollbasis.com/oro-valley/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400819",
+   "name": "Anthem Preparatory Academy (90532)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://anthem.greatheartsamerica.org/\", waiting until \"dom"
+  },
+  {
+   "id": "0400820",
+   "name": "Compass Points International Inc (90533)",
+   "status": "unreachable",
+   "pages": [
+    "https://northpointacademy.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400821",
+   "name": "Pima Prevention Partnership (90536)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.thepartnership.us/schools"
+   ],
+   "people": [],
+   "note": "title: '404 Error: Page Not Found'; text: 'ERROR: PAGE NOT FOUND 404 This page isn\u2019t available. Go to Homepage'"
+  },
+  {
+   "id": "0400822",
+   "name": "Daisy Education Corporation dba. Sonoran Science A (90541)",
+   "status": "unreachable",
+   "pages": [
+    "https://sonoranschools.org/school/ssa-peoria-k-8",
+    "https://sonoranschools.org/administration",
+    "https://sonoranschools.org/programs/college-prep-curriculum-guidance",
+    "https://sonoranschools.org/programs/curriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400824",
+   "name": "Leading Edge Academy Maricopa (90637)",
+   "status": "unreachable",
+   "pages": [
+    "https://leadingedgeacademy.com/",
+    "https://leadingedgeacademy.com/online-instruction-it-support/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400828",
+   "name": "Arizona Agribusiness & Equine Center Inc. (90779)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.aaechighschools.com/\nCall log:\nnavigating to \"http://www.aaechighsch"
+  },
+  {
+   "id": "0400829",
+   "name": "BASIS Charter Schools Inc. (90841)",
+   "status": "unreachable",
+   "pages": [
+    "https://enrollbasis.com/peoria/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400830",
+   "name": "BASIS Charter Schools Inc. (90842)",
+   "status": "unreachable",
+   "pages": [
+    "https://enrollbasis.com/chandler/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400831",
+   "name": "BASIS Charter Schools Inc. (90862)",
+   "status": "unreachable",
+   "pages": [
+    "https://enrollbasis.com/flagstaff/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

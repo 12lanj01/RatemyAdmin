@@ -2160,6 +2160,54 @@
 "hasSup": false
 },
 {
+"st": "AZ",
+"lid": "0400793",
+"name": "Sun Valley Academy - South Mountain Inc. (90192)",
+"web": "http://sunvalleyacademy.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400799",
+"name": "Kaizen Education Foundation dba Gilbert Arts Acade (90333)",
+"web": "http://www.gilbertartsacademy.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400801",
+"name": "Skyline Gila River Schools LLC (90329)",
+"web": "http://www.skylinegilariver.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400821",
+"name": "Pima Prevention Partnership (90536)",
+"web": "http://www.thepartnership.us/schools/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "BI",
 "lid": "5900027",
 "name": "Flandreau Indian Boarding School",
@@ -4252,6 +4300,78 @@
 "lid": "0601650",
 "name": "Acalanes Union High",
 "web": "http://www.acalanes.k12.ca.us",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0614700",
+"name": "Fruitvale Elementary",
+"web": "http://www.fruitvale.k12.ca.us/district",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0618840",
+"name": "Jefferson Elementary",
+"web": "http://www.jeffersonschooldistrict.com",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0618930",
+"name": "Jefferson Union High",
+"web": "http://www.juhsd.net",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0624900",
+"name": "Millbrae Elementary",
+"web": "http://www.millbraeschooldistrict.org",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0626400",
+"name": "Mount Pleasant Elementary",
+"web": "http://www.mpesd.org",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0628320",
+"name": "Old Adobe Union",
+"web": "http://www.oldadobe.org",
 "why": [
 "ai"
 ],
@@ -8364,6 +8484,30 @@
 "hasSup": false
 },
 {
+"st": "IL",
+"lid": "1740830",
+"name": "Warrensburg-Latham CUSD 11",
+"web": "http://wl.k12.il.us",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1741520",
+"name": "Calumet City SD 155",
+"web": "http://www.calumetcity155.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "IN",
 "lid": "1803630",
 "name": "Fort Wayne Community Schools",
@@ -12060,6 +12204,18 @@
 "hasSup": false
 },
 {
+"st": "MI",
+"lid": "2608670",
+"name": "Centreville Public Schools",
+"web": "http://cpschools.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "MN",
 "lid": "2721240",
 "name": "Minneapolis Public School District",
@@ -13781,7 +13937,7 @@
 "name": "TEAM ACADEMY",
 "web": "http://www.team.k12.mn.us/",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 1,
 "blockedSchools": 1,
@@ -14761,11 +14917,47 @@
 },
 {
 "st": "MO",
+"lid": "2931800",
+"name": "MIDWAY R-I",
+"web": "http://www.midwayk12.net",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MO",
+"lid": "2932300",
+"name": "WORTH CO. R-III",
+"web": "http://wc.k12.mo.us/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MO",
+"lid": "2932494",
+"name": "BELIEVE ACADEMY STL",
+"web": "http://believeschools.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MO",
 "lid": "2900576",
 "name": "PREMIER CHARTER SCHOOL",
 "web": "http://www.premiercharterschool.org",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 1,
 "blockedSchools": 1,
@@ -14777,7 +14969,7 @@
 "name": "ATLAS PUBLIC SCHOOLS",
 "web": "http://www.atlaspublic.org/",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 1,
 "blockedSchools": 1,
@@ -18145,6 +18337,18 @@
 },
 {
 "st": "NJ",
+"lid": "3404350",
+"name": "Eastampton Township School District",
+"web": "http://www.etsdnj.us",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
 "lid": "3404830",
 "name": "Essex Fells School District",
 "web": "http://www.efsk-6.org",
@@ -18166,6 +18370,18 @@
 "schools": 1,
 "blockedSchools": 0,
 "hasSup": false
+},
+{
+"st": "NJ",
+"lid": "3406810",
+"name": "Harmony Township School District",
+"web": "http://www.htesd.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
 },
 {
 "st": "NJ",
@@ -20304,6 +20520,54 @@
 "hasSup": false
 },
 {
+"st": "NY",
+"lid": "3622890",
+"name": "PHELPS-CLIFTON SPRINGS CENTRAL SCHOOL DISTRICT",
+"web": "http://www.midlakes.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3624360",
+"name": "REMSEN CENTRAL SCHOOL DISTRICT",
+"web": "http://www.remsencsd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3626730",
+"name": "SHERMAN CENTRAL SCHOOL DISTRICT",
+"web": "http://www.sherman.wnyric.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3628680",
+"name": "TICONDEROGA CENTRAL SCHOOL DISTRICT",
+"web": "http://www.ticonderogak12.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OH",
 "lid": "3904380",
 "name": "Columbus City Schools District",
@@ -22192,6 +22456,78 @@
 "lid": "3904508",
 "name": "Wickliffe City",
 "web": "http://www.wickliffeschools.org/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904536",
+"name": "Fairport Harbor Exempted Village",
+"web": "http://www.fhevs.org/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904545",
+"name": "Lisbon Exempted Village",
+"web": "http://www.lisbon.k12.oh.us/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904552",
+"name": "Montpelier Exempted Village",
+"web": "http://www.montpelier-k12.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904567",
+"name": "Yellow Springs Exempted Village",
+"web": "http://www.ysschools.org/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904582",
+"name": "Hillsdale Local",
+"web": "http://www.hillsdale.k12.oh.us/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904664",
+"name": "Franklin Monroe Local",
+"web": "http://www.franklin-monroe.k12.oh.us/",
 "why": [
 "ai"
 ],
@@ -25152,6 +25488,18 @@
 "hasSup": false
 },
 {
+"st": "PA",
+"lid": "4200035",
+"name": "Chester Community CS",
+"web": "http://www.chestercommunitycharter.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "SC",
 "lid": "4501440",
 "name": "Charleston 01",
@@ -28036,6 +28384,78 @@
 "lid": "4829400",
 "name": "MATHIS ISD",
 "web": "http://www.mathisisd.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4838460",
+"name": "SABINE ISD",
+"web": "http://www.sabineisd.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4839360",
+"name": "SANTA ROSA ISD",
+"web": "http://www.srtx.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4841970",
+"name": "SWEENY ISD",
+"web": "http://www.sweenyisd.org/",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4842210",
+"name": "TARKINGTON ISD",
+"web": "http://www.tarkingtonisd.net",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4843290",
+"name": "WESTWOOD ISD",
+"web": "http://www.westwoodisd.net",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4845150",
+"name": "WEST RUSK COUNTY CONSOLIDATED ISD",
+"web": "http://www.westruskisd.org",
 "why": [
 "ai"
 ],

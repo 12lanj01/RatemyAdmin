@@ -2230,6 +2230,200 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5513800",
+   "name": "Shorewood School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.shorewood.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5515660",
+   "name": "Waterford Graded J1 School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.waterford.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5515960",
+   "name": "Wautoma Area School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wautomasd.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.wautomasd.org/article/2514588"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5506450",
+   "name": "Hilbert School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hilbertk12.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5517100",
+   "name": "Wittenberg-Birnamwood School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wittbirn.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500083",
+   "name": "One City Schools Inc",
+   "status": "unreachable",
+   "pages": [
+    "https://www.onecityschools.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.onecityschools.org/one-city-preparatory-academy",
+    "https://www.onecityschools.org/",
+    "https://www.onecityschools.org/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5507650",
+   "name": "Lake Geneva-Genoa City UHS School District",
+   "status": "unreachable",
+   "pages": [
+    "https://lakegenevaschools.com/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500022",
+   "name": "Cooperative Ed Serv Agcy 01",
+   "status": "unreachable",
+   "pages": [
+    "https://cesa1.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500024",
+   "name": "Cooperative Ed Serv Agcy 03",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cesa3.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.cesa3.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500021",
+   "name": "Walworth County CDEB",
+   "status": "unreachable",
+   "pages": [
+    "https://www.co.walworth.wi.us/1168/Lakeland-School",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.co.walworth.wi.us/m/directory/department?did=63",
+    "https://www.co.walworth.wi.us/1168/Lakeland-School"
+   ],
+   "people": [],
+   "note": "skip https://www.co.walworth.wi.us/DocumentCenter/View/15199/Middle-School-Classroom-Supply-List: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500029",
+   "name": "Cooperative Ed Serv Agcy 08",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cesa8.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.cesa8.org/page/administration",
+    "https://www.cesa8.org/page/career-and-life-ready-department",
+    "https://www.cesa8.org/page/curriculum-instruction-assessment"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500032",
+   "name": "Cooperative Ed Serv Agcy 10",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cesa10.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.cesa10.k12.wi.us/page/special-education-director-leadership-se1a",
+    "https://www.cesa10.k12.wi.us/page/special-education-financials",
+    "https://www.cesa10.k12.wi.us/page/special-education-pupil-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5513620",
+   "name": "Shawano School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.shawanoschools.com/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5510060",
+   "name": "Mukwonago School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.masd.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.masd.k12.wi.us/Departments/District-Departments/Buildings--Grounds/Building-and-Grounds-Staff/index.html",
+    "https://www.masd.k12.wi.us/Departments/District-Departments/Buildings--Grounds/Facility-Use-Request/index.html",
+    "https://www.masd.k12.wi.us/Departments/District-Departments/Buildings--Grounds/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500026",
+   "name": "Cooperative Ed Serv Agcy 05",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cesa5.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500073",
+   "name": "La Casa De Esperanza Inc",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lacasadeesperanza.org/",
+    "https://www.lacasadeesperanza.org/about-us/boards/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.lacasadeesperanza.org/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

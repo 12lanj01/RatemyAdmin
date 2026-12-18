@@ -2303,6 +2303,244 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200003",
+   "name": "Susquehanna County Career and Technology Center",
+   "status": "unreachable",
+   "pages": [
+    "https://www.scctc-school.org/",
+    "https://www.scctc-school.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200007",
+   "name": "Fulton County Center for Career and Technology",
+   "status": "unreachable",
+   "pages": [
+    "https://fcavts.org/",
+    "https://fcavts.org/",
+    "https://fcavts.org/contact-us/",
+    "https://fcavts.org/school-operations/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200011",
+   "name": "Keystone Education Center CS",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://www.keystone.k12.pa.us/\nCall log:\nnavigating to \"http://www.keystone.k1"
+  },
+  {
+   "id": "4200013",
+   "name": "Community Academy of Philadelphia CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.communityacademy.org/",
+    "https://www.communityacademy.org/apps/pages/index.jsp?uREC_ID=2651497&type=d&pREC_ID=2275906",
+    "https://www.communityacademy.org/apps/pages/index.jsp?uREC_ID=2651503&type=d&pREC_ID=2275922",
+    "https://www.communityacademy.org/apps/contact/",
+    "https://www.communityacademy.org/apps/pages/index.jsp?uREC_ID=2696886&type=d"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200016",
+   "name": "Youth Build Phila CS",
+   "status": "unreachable",
+   "pages": [
+    "https://youthbuildphilly.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200017",
+   "name": "Manchester Academic CS",
+   "status": "unreachable",
+   "pages": [
+    "https://macsk8.org/",
+    "https://macsk8.org/curriculum/",
+    "https://macsk8.org/special-education/",
+    "https://macsk8.org/flexible-instructional-days/",
+    "https://macsk8.org/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200018",
+   "name": "Urban Pathways 6-12 CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.upcs.net/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200019",
+   "name": "Urban Academy of Greater Pittsburgh CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.urbanacademypgh.org/",
+    "https://www.urbanacademypgh.org/academics/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200021",
+   "name": "Dr Robert Ketterer CS Inc",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ketterercharter.org/",
+    "https://www.ketterercharter.org/administration-staff/",
+    "https://www.ketterercharter.org/curriculum/",
+    "https://www.ketterercharter.org/curriculum/english-department/",
+    "https://www.ketterercharter.org/curriculum/math-department/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200023",
+   "name": "Centre Learning Community CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.clccharter.org/",
+    "https://www.clccharter.org/academics",
+    "https://www.clccharter.org/contact"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200024",
+   "name": "Nittany Valley CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nvcs.org/",
+    "https://www.nvcs.org/contact-us.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200026",
+   "name": "La Academia Partnership CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lapcs.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200027",
+   "name": "Sylvan Heights Science CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.shscs.org/shs/",
+    "https://www.shscs.org/shs/Student%20Services/",
+    "https://www.shscs.org/shs/Staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200030",
+   "name": "School Lane CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.schoollane.org/",
+    "https://www.schoollane.org/page/hr-contact",
+    "https://www.schoollane.org/page/student-support-services",
+    "https://www.schoollane.org/staff",
+    "https://www.schoollane.org/page/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200035",
+   "name": "Chester Community CS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.chestercommunitycharter.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.chestercommunitycharter.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed '"
+  },
+  {
+   "id": "4200036",
+   "name": "Preparatory CS of Mathematics Science Tech and Careers",
+   "status": "unreachable",
+   "pages": [
+    "https://prepchs.org/",
+    "https://prepchs.org/",
+    "https://prepchs.org/special-education/",
+    "https://prepchs.org/contact-us/",
+    "https://prepchs.org/prep-charter-staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200038",
+   "name": "Imhotep Institute CHS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.imhotephighschool.com/",
+    "https://www.imhotephighschool.com/apps/news/article/2191140?categoryId=10285",
+    "https://www.imhotephighschool.com/apps/pages/index.jsp?uREC_ID=1457129&type=d&pREC_ID=1614763",
+    "http://www.imhotephighschool.com/apps/staff/",
+    "https://www.imhotephighschool.com/apps/pages/index.jsp?uREC_ID=1695386&type=d&pREC_ID=links"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200039",
+   "name": "Alliance for Progress CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.afpcs.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200040",
+   "name": "Multicultural Academy CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.macs.k12.pa.us/",
+    "https://www.macs.k12.pa.us/apps/departments/index.jsp?show=CLU",
+    "https://www.macs.k12.pa.us/apps/contact/",
+    "https://www.macs.k12.pa.us/apps/staff",
+    "https://www.macs.k12.pa.us/apps/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200041",
+   "name": "West Oak Lane CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wolcs.org/",
+    "https://www.wolcs.org/apps/pages/index.jsp?uREC_ID=347801&type=d&pREC_ID=756566",
+    "https://www.wolcs.org/apps/contact/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }
