@@ -92,11 +92,17 @@ def pick_links(home, links):
     return [h for _, h in sorted(out)][:MAX_PAGES - 1]
 
 
+class ApiTrouble(Exception):
+    """The Claude API refused the call (out of credit, bad key, overloaded): not the district's fault."""
+
+
 def ask_claude(key, model, district, state, pages):
     body = "\n\n".join(f"=== {u} ===\n{t}" for u, t in pages)
     r = httpx.post(API, timeout=120, headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
                    json={"model": model, "max_tokens": 4000,
                          "messages": [{"role": "user", "content": PROMPT.format(district=district, state=state, pages=body)}]})
+    if r.status_code in (400, 401, 402, 403, 429, 500, 529):
+        raise ApiTrouble(f"{r.status_code}: {r.text[:160]}")
     r.raise_for_status()
     data = r.json()
     text = "".join(b.get("text", "") for b in data.get("content", []))
@@ -142,6 +148,19 @@ def main():
             db.execute(f"update orgs set ai_at=null where kind='district' and district_id in ({','.join('?'*len(thin))})", tuple(thin))
             db.commit()
         print(f"re-reading up to {len(thin)} districts that showed a near-empty page last time")
+    # districts marked "unreachable" only because the Claude API refused the call (e.g. credit ran out on Dec 18)
+    # were never really read: put them back in the queue
+    api_fail = set()
+    for f in sorted((ROOT / "sources" / "agent").glob("run_*.json")):
+        for r in json.loads(f.read_text()).get("districts", []):
+            if r.get("status") in ("unreachable", "api_error") and "api.anthropic.com" in r.get("note", "") or r.get("status") == "api_error":
+                api_fail.add(r["id"])
+            elif r.get("status") in ("found", "none_listed", "thin_page"):
+                api_fail.discard(r["id"])
+    if api_fail:
+        db.execute(f"update orgs set ai_at=null where kind='district' and district_id in ({','.join('?'*len(api_fail))})", tuple(api_fail))
+        db.commit()
+        print(f"re-queued {len(api_fail)} districts whose last read failed on the Claude API, not the site")
     # the limit is per state; states take turns (one district each) so a run that hits its time limit covers them all
     per = {}
     for st in states:
@@ -155,7 +174,7 @@ def main():
     rows = [r for group in zip_longest(*per.values()) for r in group if r]
     print("districts to read: " + ", ".join(f"{st} {len(v)}" for st, v in per.items()))
     from playwright.sync_api import sync_playwright
-    start, rp_cache, out, tin, tout = time.time(), {}, {s: [] for s in states}, 0, 0
+    start, rp_cache, out, tin, tout, api_errors = time.time(), {}, {s: [] for s in states}, 0, 0, 0
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
         ctx = browser.new_context(user_agent=UA)
@@ -195,10 +214,19 @@ def main():
                     rec["status"] = "none_listed"
             except StopIteration:
                 pass
+            except ApiTrouble as e:
+                rec["status"] = "api_error"; rec["note"] += f"Claude API: {str(e)[:160]}"
+                api_errors += 1
             except Exception as e:
                 rec["status"] = "unreachable"; rec["note"] += f"{type(e).__name__}: {str(e)[:120]}"
-            db.execute("update orgs set ai_at=? where id=?", (time.time(), oid)); db.commit()
+            if rec["status"] != "api_error":     # an API refusal leaves the district in the queue
+                api_errors = 0
+                db.execute("update orgs set ai_at=? where id=?", (time.time(), oid)); db.commit()
             out[st].append(rec)
+            if api_errors >= 3:
+                print(f"stopping: the Claude API refused 3 calls in a row ({rec['note'][-160:]}). "
+                      "If it says the credit balance is too low, add credit in the Anthropic Console; the districts stay queued.")
+                break
             print(f"{n}/{len(rows)} {st} {name}: {rec['status']}, {len(rec['people'])} people  (tokens so far: {tin:,} in, {tout:,} out)", flush=True)
         browser.close()
     stamp = date.today().isoformat()
