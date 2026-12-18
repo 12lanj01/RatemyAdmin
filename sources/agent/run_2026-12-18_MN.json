@@ -2296,6 +2296,236 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700299",
+   "name": "Lincoln International High School",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lincolnihs.org/",
+    "https://www.lincolnihs.org/curriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700311",
+   "name": "Aspen Academy",
+   "status": "unreachable",
+   "pages": [
+    "https://aspenacademymn.org/",
+    "https://aspenacademymn.org/future-families/curriculum/",
+    "https://aspenacademymn.org/about/school-directory/",
+    "https://aspenacademymn.org/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700312",
+   "name": "Infinity: Minnesota Digital Academy",
+   "status": "unreachable",
+   "pages": [
+    "https://mninfinity.org/",
+    "https://mninfinity.org/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700313",
+   "name": "GLOBAL ACADEMY",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700320",
+   "name": "DAVINCI ACADEMY",
+   "status": "unreachable",
+   "pages": [
+    "https://davincicharterschool.org/",
+    "https://davincicharterschool.org/special-services/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700321",
+   "name": "OSHKI OGIMAAG CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "http://oshkiogimaag.org/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'oshkiogimaag.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "2700339",
+   "name": "GREAT EXPECTATIONS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.greatexpectationsschool.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700349",
+   "name": "PIM Arts High School",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pimartshs.org/",
+    "https://www.pimartshs.org/?p=30",
+    "https://www.pimartshs.org/guidance-counseling/",
+    "https://www.pimartshs.org/prospective/curriculum/",
+    "https://www.pimartshs.org/prospective/curriculum/academics/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700350",
+   "name": "AUGSBURG FAIRVIEW ACADEMY",
+   "status": "unreachable",
+   "pages": [
+    "https://www.afa.tc/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700351",
+   "name": "ST PAUL CONSERVATORY PERFORMING ART",
+   "status": "unreachable",
+   "pages": [
+    "https://spcpa.org/",
+    "https://spcpa.org/about/administration/",
+    "https://spcpa.org/academics/special-education/",
+    "https://spcpa.org/prospective-students/",
+    "https://spcpa.org/about/faculty-staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700353",
+   "name": "Urban Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://www.urbanacademymn.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.urbanacademymn.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2700354",
+   "name": "NEW CITY SCHOOL",
+   "status": "unreachable",
+   "pages": [
+    "https://newcitycharterschool.org/",
+    "https://newcitycharterschool.org/pages/contact-us",
+    "https://newcitycharterschool.org/pages/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700355",
+   "name": "Arcadia Charter School",
+   "status": "unreachable",
+   "pages": [
+    "http://www.arcadiacharterschool.org/",
+    "http://www.arcadiacharterschool.org/curriculum-guide",
+    "http://www.arcadiacharterschool.org/student-services",
+    "http://www.arcadiacharterschool.org/drop-us-a-line",
+    "http://www.arcadiacharterschool.org/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700361",
+   "name": "ACADEMIC ARTS HIGH SCHOOL",
+   "status": "unreachable",
+   "pages": [
+    "http://www.academicarts.org/",
+    "http://www.academicarts.org/curriculumoverview",
+    "http://www.academicarts.org/specialeducation"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700366",
+   "name": "BEACON ACADEMY",
+   "status": "unreachable",
+   "pages": [
+    "https://beaconacademy.com/",
+    "https://beaconacademy.com/academics/curriculum/",
+    "https://beaconacademy.com/academics/special-education/",
+    "https://beaconacademy.com/administration/",
+    "https://beaconacademy.com/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700368",
+   "name": "CORNERSTONE MONTESSORI ELEMENTARY",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cornerstone-elementary.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700369",
+   "name": "Discovery Woods",
+   "status": "unreachable",
+   "pages": [
+    "https://www.discoverywoods.com/",
+    "https://www.discoverywoods.com/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700372",
+   "name": "Vermilion Country School",
+   "status": "unreachable",
+   "pages": [
+    "https://vermilioncountry.org/",
+    "https://vermilioncountry.org/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700378",
+   "name": "NASHA SHKOLA CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [
+    "https://nashashkolamn.org/",
+    "https://nashashkolamn.org/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2700391",
+   "name": "Discovery Charter School",
+   "status": "unreachable",
+   "pages": [
+    "https://discoverymn.org/",
+    "https://discoverymn.org/curriculum/",
+    "https://discoverymn.org/special-education-programs/",
+    "https://discoverymn.org/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

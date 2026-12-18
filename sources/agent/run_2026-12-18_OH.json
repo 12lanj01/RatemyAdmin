@@ -2243,6 +2243,240 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904680",
+   "name": "Margaretta Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.margarettaschooldistrict.com/",
+    "https://www.margarettaschooldistrict.com/MargarettaMusic.aspx",
+    "https://www.margarettaschooldistrict.com/USDepartmentofEducation-OfficeofCivilRights1.aspx",
+    "https://www.margarettaschooldistrict.com/ContactUs.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904685",
+   "name": "Berne Union Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://berne-union.k12.oh.us/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "3904690",
+   "name": "Walnut Township Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.walnuttsd.org/",
+    "https://www.walnuttsd.org/about_us/departments",
+    "https://www.walnuttsd.org/about_us/departments/food_services",
+    "https://www.walnuttsd.org/about_us/departments/food_services/breakfast_provides_benefits",
+    "https://www.walnuttsd.org/about_us/departments/food_services/nutrition_and_fitness"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904706",
+   "name": "Fayette Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.fayettesch.org/",
+    "https://www.fayettesch.org/departments",
+    "https://www.fayettesch.org/departments/art-department",
+    "https://www.fayettesch.org/departments/athletics",
+    "https://www.fayettesch.org/departments/curriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904707",
+   "name": "Pettisville Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pettisvilleschools.org/",
+    "https://www.pettisvilleschools.org/page/art-department",
+    "https://www.pettisvilleschools.org/page/music-dept"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904725",
+   "name": "Cedar Cliff Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cedarcliffschools.net/",
+    "https://www.cedarcliffschools.net/administration.html",
+    "https://www.cedarcliffschools.net/treasurer-department.html",
+    "http://www.cedarcliffschools.net/staff-directory.html",
+    "https://www.cedarcliffschools.net/contact-information.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904733",
+   "name": "Finneytown Local",
+   "status": "unreachable",
+   "pages": [
+    "https://finneytown.org/",
+    "https://finneytown.org/",
+    "https://finneytown.org/about/student-services/",
+    "https://finneytown.org/schools/secondary/counseling/",
+    "https://finneytown.org/directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904742",
+   "name": "Arlington Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.arlingtonlocalschools.com/",
+    "https://www.arlingtonlocalschools.com/apps/pages/index.jsp?uREC_ID=4462669&type=d&pREC_ID=2785365",
+    "https://www.arlingtonlocalschools.com/apps/contact/",
+    "https://www.arlingtonlocalschools.com/apps/pages/index.jsp?uREC_ID=4462667&type=d&pREC_ID=2732321",
+    "https://www.arlingtonlocalschools.com/apps/pages/index.jsp?uREC_ID=4462668&type=d&pREC_ID=2732293"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904743",
+   "name": "Cory-Rawson Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://cory-rawson.k12.oh.us/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "3904747",
+   "name": "Vanlue Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.vanlueschool.org/",
+    "https://www.vanlueschool.org/Administration.aspx",
+    "https://www.vanlueschool.org/Staff.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904749",
+   "name": "Hardin Northern Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hn.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904750",
+   "name": "Ridgemont Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ridgemont.k12.oh.us/",
+    "https://www.ridgemont.k12.oh.us/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=100404013",
+    "https://www.ridgemont.k12.oh.us/directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904754",
+   "name": "Conotton Valley Union Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.conottonvalley.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Not Found'; text: 'Not Found HTTP Error 404. The requested resource is not found.'"
+  },
+  {
+   "id": "3904757",
+   "name": "Holgate Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.holgateschools.org/",
+    "https://www.holgateschools.org/Administration.aspx",
+    "https://www.holgateschools.org/Curriculum.aspx",
+    "https://www.holgateschools.org/Staff.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904771",
+   "name": "Monroeville Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.monroevilleschools.org/",
+    "https://www.monroevilleschools.org/",
+    "https://www.monroevilleschools.org/Curriculum.aspx",
+    "https://www.monroevilleschools.org/DramaDepartment.aspx",
+    "https://www.monroevilleschools.org/musicdepartment.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904776",
+   "name": "Oak Hill Union Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.oakhill.k12.oh.us/",
+    "https://www.oakhill.k12.oh.us/district/board-of-education/contact-us",
+    "https://www.oakhill.k12.oh.us/district/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904783",
+   "name": "Danville Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.danvilleschools.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904796",
+   "name": "Symmes Valley Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.symmesvalley.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Reconnect Your Domain | Wix.com'; text: \"Create a Website This domain isn't connected to a site If this domain is yours, head to the Domains page in your Wix dashboard. Dreaming of your own domain? Cla\""
+  },
+  {
+   "id": "3904809",
+   "name": "Riverside Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.riverside.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904821",
+   "name": "Ottawa Hills Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ohschools.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ohschools.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
   }
  ]
 }

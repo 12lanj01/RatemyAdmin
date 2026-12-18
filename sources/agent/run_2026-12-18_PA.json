@@ -2541,6 +2541,236 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200042",
+   "name": "Inquiry CS",
+   "status": "thin_page",
+   "pages": [
+    "http://www.cea-philly.org/"
+   ],
+   "people": [],
+   "note": "title: 'Coming Soon'; text: \"Future home of something quite cool. If you're the site owner, log in to launch this site If you are a visitor, check back soon.\""
+  },
+  {
+   "id": "4200043",
+   "name": "Eugenio Maria De Hostos CS",
+   "status": "unreachable",
+   "pages": [
+    "https://hostoscharter.org/",
+    "https://hostoscharter.org/apps/pages/index.jsp?uREC_ID=1407545&type=d&pREC_ID=1581586",
+    "https://hostoscharter.org/apps/pages/index.jsp?uREC_ID=1407537&type=d&pREC_ID=2648496",
+    "https://hostoscharter.org/apps/pages/index.jsp?uREC_ID=1407574&type=d&pREC_ID=2066365",
+    "https://hostoscharter.org/apps/pages/index.jsp?uREC_ID=1407691&type=d&pREC_ID=2622313"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200044",
+   "name": "Laboratory CS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.thelaboratorycharterschool.com/"
+   ],
+   "people": [],
+   "note": "title: '403 Forbidden'; text: '403 Forbidden nginx/1.30.7'"
+  },
+  {
+   "id": "4200048",
+   "name": "Crispus Attucks CS",
+   "status": "unreachable",
+   "pages": [
+    "https://cacharterschool.org/",
+    "https://cacharterschool.org/school-leadership/",
+    "https://cacharterschool.org/school-leadership/board-of-trustees/",
+    "https://cacharterschool.org/school-leadership/public-documents/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200050",
+   "name": "Collegium CS",
+   "status": "unreachable",
+   "pages": [
+    "https://collegiumcharter.com/",
+    "https://collegiumcharter.com/athletics/",
+    "https://collegiumcharter.com/document-tag/student-services/",
+    "https://collegiumcharter.com/enrollment/",
+    "https://collegiumcharter.com/student-services/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200051",
+   "name": "Mathematics Science & Technology Community CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mastschools.org/o/masti",
+    "https://www.mastschools.org/staff?filter_ids=528782"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200052",
+   "name": "Christopher Columbus CS",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.cccs.k12.pa.us/\nCall log:\nnavigating to \"http://www.cccs.k12.pa.us/\""
+  },
+  {
+   "id": "4200058",
+   "name": "Young Scholars CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.phillyscholars.org/",
+    "https://www.phillyscholars.org/apps/pages/index.jsp?uREC_ID=1099917&type=d&pREC_ID=1411062",
+    "https://www.phillyscholars.org/apps/pages/index.jsp?uREC_ID=1046939&type=d&pREC_ID=2580336",
+    "https://www.phillyscholars.org/apps/pages/index.jsp?uREC_ID=1046939&type=d&pREC_ID=staff",
+    "https://www.phillyscholars.org/apps/pages/index.jsp?uREC_ID=1099917&type=d&pREC_ID=1383481"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200060",
+   "name": "Freire CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.freireschools.org/fchs",
+    "https://www.freireschools.org/contact",
+    "https://www.freireschools.org/fchs-staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200061",
+   "name": "Philadelphia Academy CS",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200062",
+   "name": "Mastery CS-Hardy Williams",
+   "status": "unreachable",
+   "pages": [
+    "https://masterycharter.org/",
+    "https://masterycharter.org/leadership"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200063",
+   "name": "Sugar Valley Rural CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.svrcs.org/",
+    "https://www.svrcs.org/curriculum",
+    "https://www.svrcs.org/speced"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200064",
+   "name": "Spectrum CS",
+   "status": "unreachable",
+   "pages": [
+    "https://spectrumcsi.org/",
+    "https://spectrumcsi.org/administration",
+    "https://spectrumcsi.org/transition/",
+    "https://spectrumcsi.org/contact/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200065",
+   "name": "Lincoln CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lincolncharterpa.com/",
+    "https://www.lincolncharterpa.com/o/lincoln-charter-school/page/student-support",
+    "https://www.lincolncharterpa.com/page/special-education",
+    "https://www.lincolncharterpa.com/page/instructional-program"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200067",
+   "name": "Renaissance Academy CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rak12.org/",
+    "https://www.rak12.org/academics/special-education-services",
+    "https://www.rak12.org/about-us/staff-directory",
+    "https://www.rak12.org/academics/eld-instructional-program",
+    "https://www.rak12.org/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200069",
+   "name": "Bucks County Montessori CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bcmcs.com/",
+    "http://www.bcmcs.com/apps/staff/",
+    "https://www.bcmcs.com/apps/contact/",
+    "https://www.bcmcs.com/apps/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200070",
+   "name": "Souderton CS Collaborative",
+   "status": "unreachable",
+   "pages": [
+    "https://www.scsc4kids.org/",
+    "https://www.scsc4kids.org/contact/staff_directory",
+    "https://www.scsc4kids.org/family_resources/flexible_instruction_days"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200071",
+   "name": "Pennsylvania Cyber CS",
+   "status": "unreachable",
+   "pages": [
+    "https://pacyber.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200073",
+   "name": "Global Leadership Academy CS",
+   "status": "unreachable",
+   "pages": [
+    "https://glacharter.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200074",
+   "name": "Philadelphia Performing Arts CS",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.ppacs.org/\", waiting until \"domcontentloaded\"\n"
   }
  ]
 }

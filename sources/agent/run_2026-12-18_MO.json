@@ -2219,6 +2219,214 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.atlaspublic.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "2903040",
+   "name": "ALTENBURG 48",
+   "status": "unreachable",
+   "pages": [
+    "https://www.aps48.com/",
+    "https://www.aps48.com/specialeducation",
+    "https://www.aps48.com/contact"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2904080",
+   "name": "AVENUE CITY R-IX",
+   "status": "unreachable",
+   "pages": [
+    "https://www.avenuecityschool.org/",
+    "https://www.avenuecityschool.org/documents/administration/board-of-education/public-notices/823342",
+    "https://www.avenuecityschool.org/page/special-education-local-compliance-plan",
+    "https://www.avenuecityschool.org/page/alternative-methods-of-instruction"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2904110",
+   "name": "AVILLA R-XIII",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://avillapanthers.org/\nCall log:\nnavigating to \"http://avillapanthers.org/\""
+  },
+  {
+   "id": "2904590",
+   "name": "BELLEVIEW R-III",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://none/\nCall log:\nnavigating to \"http://none/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "2905190",
+   "name": "BLACKWATER R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.blackwater.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2905400",
+   "name": "BONCL R-X",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bonclbluejays.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2906480",
+   "name": "CALHOUN R-VIII",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.calhoun.k12.mo.us/\nCall log:\nnavigating to \"http://www.calhoun.k12.m"
+  },
+  {
+   "id": "2906540",
+   "name": "CALLAO C-8",
+   "status": "unreachable",
+   "pages": [
+    "https://www.callaoc8.com/",
+    "https://www.callaoc8.com/contact-us.html",
+    "https://www.callaoc8.com/usda-program-discrimination-complaint-forminstructions.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2907320",
+   "name": "NELL HOLCOMB R-IV",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nellholcomb.k12.mo.us/",
+    "https://www.nellholcomb.k12.mo.us/vnews/display.v/SEC/Departments",
+    "https://www.nellholcomb.k12.mo.us/vnews/display.v/SEC/Departments%7CArt",
+    "https://www.nellholcomb.k12.mo.us/vnews/display.v/SEC/Departments%7CMusic",
+    "https://www.nellholcomb.k12.mo.us/vnews/display.v/SEC/Departments%7CNurse"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2908340",
+   "name": "CENTERVILLE R-I",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.ces.k12.mo.us/\", waiting until \"domcontentloade"
+  },
+  {
+   "id": "2908790",
+   "name": "LIVINGSTON CO. R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://www.chulaschool.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2909090",
+   "name": "CLARKSBURG C-2",
+   "status": "unreachable",
+   "pages": [
+    "https://www.clarksburg.k12.mo.us/",
+    "https://www.clarksburg.k12.mo.us/page/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2910230",
+   "name": "COWGILL R-VI",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cowgillr6.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2910470",
+   "name": "DAVIS R-XII",
+   "status": "unreachable",
+   "pages": [
+    "https://www.davisr12.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2910650",
+   "name": "NORTH WOOD R-IV",
+   "status": "unreachable",
+   "pages": [
+    "https://www.northwood.k12.mo.us/",
+    "https://www.northwood.k12.mo.us/directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2910710",
+   "name": "DENT-PHELPS R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://dentphelps.org/",
+    "https://dentphelps.org/administration-and-staff/",
+    "https://dentphelps.org/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2911010",
+   "name": "SKYLINE R-II",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.skylineschool.org/\nCall log:\nnavigating to \"http://www.skylineschool"
+  },
+  {
+   "id": "2911040",
+   "name": "PLAINVIEW R-VIII",
+   "status": "unreachable",
+   "pages": [
+    "https://www.plainviewschool.org/",
+    "https://www.plainviewschool.org/district/kindergarten/administration-office",
+    "https://www.plainviewschool.org/district/special-services-public-notice",
+    "https://www.plainviewschool.org/district/kindergarten"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2911160",
+   "name": "EAST LYNNE 40",
+   "status": "unreachable",
+   "pages": [
+    "https://www.eastlynne40school.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2911850",
+   "name": "FAIRVIEW R-XI",
+   "status": "unreachable",
+   "pages": [
+    "https://www.fvflyers.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

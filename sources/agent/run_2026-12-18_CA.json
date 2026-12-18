@@ -2570,6 +2570,241 @@
    ],
    "people": [],
    "note": "skip https://www.pierce.k12.ca.us/36684_1: TimeoutError; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0630750",
+   "name": "Placer Union High",
+   "status": "unreachable",
+   "pages": [
+    "https://www.puhsd.k12.ca.us/",
+    "https://www.puhsd.k12.ca.us/departments",
+    "https://www.puhsd.k12.ca.us/pupil-services",
+    "https://www.puhsd.k12.ca.us/pupil-services-home",
+    "https://www.puhsd.k12.ca.us/library-commons-and-instructional-m"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0630930",
+   "name": "Pleasant Ridge Union Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.prsd.us/",
+    "https://www.prsd.us/apps/pages/index.jsp?uREC_ID=340027&type=d&pREC_ID=747023",
+    "https://www.prsd.us/apps/pages/index.jsp?uREC_ID=446010&type=d&pREC_ID=747008",
+    "https://www.prsd.us/apps/contact/",
+    "https://www.prsd.us/apps/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0631980",
+   "name": "Red Bluff Union Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rbuesd.org/",
+    "https://www.rbuesd.org/Academics/Curriculum/index.html",
+    "https://www.rbuesd.org/Departments/AccountingPurchasing/index.html",
+    "https://www.rbuesd.org/Departments/Business-Services/index.html",
+    "https://www.rbuesd.org/Departments/Facilities/Integrated-Pest-Management/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0633570",
+   "name": "Rosemead Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rosemead.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rosemead.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0633900",
+   "name": "Salida Union Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.salida.k12.ca.us/",
+    "https://www.salida.k12.ca.us/112695_2",
+    "https://www.salida.k12.ca.us/18234_1",
+    "https://www.salida.k12.ca.us/42354_3",
+    "https://www.salida.k12.ca.us/60602_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0634230",
+   "name": "San Bruno Park Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sbpsd.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0635070",
+   "name": "San Pasqual Valley Unified",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.sanpasqual.k12.ca.us/\nCall log:\nnavigating to \"http://www.sanpasqual"
+  },
+  {
+   "id": "0635590",
+   "name": "Santa Cruz City Elementary",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.sccs.santacruz.k12.ca.us/\", waiting until \"domc"
+  },
+  {
+   "id": "0635910",
+   "name": "Saratoga Union Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.saratogausd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.saratogausd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0636600",
+   "name": "Shasta Union High",
+   "status": "unreachable",
+   "pages": [
+    "https://www.suhsd.net/",
+    "https://www.suhsd.net/Departments/Business-Services/David-Marr-Theater/index.html",
+    "https://www.suhsd.net/Departments/Business-Services/Facilities-Maintenance--Operations/Pre-Qualification-and-CUPCCA-Information/index.html",
+    "https://www.suhsd.net/Departments/Business-Services/Facilities-Maintenance--Operations/index.html",
+    "https://www.suhsd.net/Departments/Business-Services/PAYROLL/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0636670",
+   "name": "Shoreline Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.shorelineunified.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0637500",
+   "name": "South Pasadena Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.spusd.net/",
+    "https://www.spusd.net/apps/pages/index.jsp?uREC_ID=756864&type=d&pREC_ID=1163839",
+    "https://www.spusd.net/apps/pages/index.jsp?uREC_ID=757018&type=d&pREC_ID=1163980",
+    "https://www.spusd.net/apps/pages/index.jsp?uREC_ID=756791&type=d&pREC_ID=1163762"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0637830",
+   "name": "Saint Helena Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sthelenaunified.org/",
+    "https://www.sthelenaunified.org/107891_2",
+    "https://www.sthelenaunified.org/107903_2",
+    "https://www.sthelenaunified.org/108005_2",
+    "https://www.sthelenaunified.org/32453_1"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0638790",
+   "name": "Tamalpais Union High",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tamdistrict.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tamdistrict.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0642930",
+   "name": "Winters Joint Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wintersjusd.org/en-US"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0691005",
+   "name": "Contra Costa County Office of Education",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cccoe.k12.ca.us/",
+    "https://www.cccoe.k12.ca.us/",
+    "https://www.cccoe.k12.ca.us/Departments--Schools/CCCOE-Schools/Contra-Costa-Adult-School/About-CCAS/index.html",
+    "https://www.cccoe.k12.ca.us/Departments--Schools/CCCOE-Schools/Contra-Costa-Adult-School/CCAS-Courses/index.html",
+    "https://www.cccoe.k12.ca.us/Departments--Schools/CCCOE-Schools/Contra-Costa-Adult-School/Other-CC-Adult-Schools/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0691009",
+   "name": "Humboldt County Office of Education",
+   "status": "unreachable",
+   "pages": [
+    "http://hcoe.org/",
+    "http://hcoe.org/",
+    "https://hcoe.org/district-support/",
+    "https://hcoe.org/special-education/",
+    "https://hcoe.org/directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0691017",
+   "name": "Madera County Superintendent of Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mcsos.org/",
+    "https://www.mcsos.org/Divisions/Business--Administrative-Services/Business-Administrative--Support-Staff/index.html",
+    "https://www.mcsos.org/Divisions/Business--Administrative-Services/Children-and-Youth-Behavioral-Health-Initiative-CYBHI/index.html",
+    "https://www.mcsos.org/Divisions/Business--Administrative-Services/Payroll-Services/index.html",
+    "https://www.mcsos.org/Divisions/Business--Administrative-Services/School-Based-Medi-Cal-Administration-Activities-SMAA/Random-Moment-Time-Study-RMTS/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0691021",
+   "name": "Monterey County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.montereycoe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.montereycoe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0691023",
+   "name": "Nevada County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "http://www.nevco.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.194:1797601383.257"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'nevco.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable cookies '"
   }
  ]
 }

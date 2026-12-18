@@ -2208,6 +2208,18 @@
 "hasSup": false
 },
 {
+"st": "AZ",
+"lid": "0400846",
+"name": "South Valley Academy Inc. (90540)",
+"web": "http://southvalleyacademy.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "BI",
 "lid": "5900027",
 "name": "Flandreau Indian Boarding School",
@@ -4372,6 +4384,66 @@
 "lid": "0628320",
 "name": "Old Adobe Union",
 "web": "http://www.oldadobe.org",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0633570",
+"name": "Rosemead Elementary",
+"web": "http://www.rosemead.k12.ca.us",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0635910",
+"name": "Saratoga Union Elementary",
+"web": "http://www.saratogausd.org",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0638790",
+"name": "Tamalpais Union High",
+"web": "http://www.tamdistrict.org",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691021",
+"name": "Monterey County Office of Education",
+"web": "http://www.montereycoe.org",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691023",
+"name": "Nevada County Office of Education",
+"web": "http://www.nevco.org",
 "why": [
 "ai"
 ],
@@ -12216,6 +12288,30 @@
 "hasSup": false
 },
 {
+"st": "MI",
+"lid": "2615600",
+"name": "Engadine Consolidated Schools",
+"web": "http://engadine.eupschools.org/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2621750",
+"name": "Litchfield Community Schools",
+"web": "http://www.litchfieldschools.com",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "MN",
 "lid": "2721240",
 "name": "Minneapolis Public School District",
@@ -13949,7 +14045,7 @@
 "name": "OSHKI OGIMAAG CHARTER SCHOOL",
 "web": "http://oshkiogimaag.org/",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 1,
 "blockedSchools": 1,
@@ -13961,7 +14057,7 @@
 "name": "Urban Academy",
 "web": "http://www.urbanacademymn.org/",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 1,
 "blockedSchools": 1,
@@ -18385,6 +18481,42 @@
 },
 {
 "st": "NJ",
+"lid": "3408340",
+"name": "Lawnside School District",
+"web": "http://www.lawnside.k12.nj.us",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3408910",
+"name": "Long Beach Island School District",
+"web": "http://www.lbischools.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3410680",
+"name": "Moonachie School District",
+"web": "http://www.moonachieschool.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
 "lid": "3413380",
 "name": "Port Republic School District",
 "web": "http://www.portnj.org",
@@ -18406,6 +18538,18 @@
 "schools": 1,
 "blockedSchools": 0,
 "hasSup": false
+},
+{
+"st": "NJ",
+"lid": "3414400",
+"name": "Rumson-Fair Haven Regional High School District",
+"web": "http://www.rumsonfairhaven.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
 },
 {
 "st": "NJ",
@@ -20568,6 +20712,66 @@
 "hasSup": false
 },
 {
+"st": "NY",
+"lid": "3630160",
+"name": "WATERVILLE CENTRAL SCHOOL DISTRICT",
+"web": "http://www.watervillecsd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3630600",
+"name": "WEST CANADA VALLEY CENTRAL SCHOOL DISTRICT",
+"web": "http://www.westcanada.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3631170",
+"name": "WHEATLAND-CHILI CENTRAL SCHOOL DISTRICT",
+"web": "http://www.wheatland.k12.ny.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3631560",
+"name": "WILSON CENTRAL SCHOOL DISTRICT",
+"web": "http://www.wilsoncsd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3600025",
+"name": "CHARTER SCHOOL FOR APPLIED TECHNOLOGIES",
+"web": "http://www.csat-k12.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OH",
 "lid": "3904380",
 "name": "Columbus City Schools District",
@@ -22528,6 +22732,42 @@
 "lid": "3904664",
 "name": "Franklin Monroe Local",
 "web": "http://www.franklin-monroe.k12.oh.us/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904754",
+"name": "Conotton Valley Union Local",
+"web": "http://www.conottonvalley.k12.oh.us/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904796",
+"name": "Symmes Valley Local",
+"web": "http://www.symmesvalley.k12.oh.us/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904821",
+"name": "Ottawa Hills Local",
+"web": "http://www.ohschools.k12.oh.us/",
 "why": [
 "ai"
 ],
@@ -25500,6 +25740,30 @@
 "hasSup": false
 },
 {
+"st": "PA",
+"lid": "4200042",
+"name": "Inquiry CS",
+"web": "http://www.cea-philly.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200044",
+"name": "Laboratory CS",
+"web": "http://www.thelaboratorycharterschool.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "SC",
 "lid": "4501440",
 "name": "Charleston 01",
@@ -28460,6 +28724,18 @@
 "ai"
 ],
 "schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4800158",
+"name": "ARLINGTON CLASSICS ACADEMY",
+"web": "http://www.acaedu.net",
+"why": [
+"ai"
+],
+"schools": 3,
 "blockedSchools": 0,
 "hasSup": false
 },
