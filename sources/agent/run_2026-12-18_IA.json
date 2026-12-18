@@ -622,6 +622,242 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "1999033",
+   "name": "Horizon Science Academy Davenport",
+   "status": "found",
+   "pages": [
+    "https://www.hsadavenport.org/",
+    "https://www.hsadavenport.org/apps/pages/index.jsp?uREC_ID=4399702&type=d&pREC_ID=2621816",
+    "https://www.hsadavenport.org/apps/pages/index.jsp?uREC_ID=4399702&type=d&pREC_ID=2775320",
+    "https://www.hsadavenport.org/apps/pages/index.jsp?uREC_ID=4399708&type=d&pREC_ID=2753154",
+    "https://www.hsadavenport.org/apps/pages/index.jsp?uREC_ID=4399708&type=d&pREC_ID=2771988"
+   ],
+   "people": [
+    {
+     "name": "Laura Cady Bloome",
+     "title": "Regional Gifted and Talented Coordinator",
+     "where": "district",
+     "source": "https://www.hsadavenport.org/apps/pages/index.jsp?uREC_ID=4399708&type=d&pREC_ID=2753154",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1999035",
+   "name": "Opportunity Ed_Des Moines",
+   "status": "none_listed",
+   "pages": [
+    "https://opportunityeducation.org/",
+    "http://opportunityeducation.org/us/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1999037",
+   "name": "Great Oaks Davenport",
+   "status": "found",
+   "pages": [
+    "https://www.oakmontedu.org/",
+    "https://www.oakmontedu.org/2024/08/20/oakmont-education-expanding-capacity-on-the-leadership-team/",
+    "https://www.oakmontedu.org/leadership/"
+   ],
+   "people": [
+    {
+     "name": "ELISHA BRYANT",
+     "title": "Executive Director of Special Education",
+     "where": "district",
+     "source": "https://www.oakmontedu.org/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "MEGAN CARANNA",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.oakmontedu.org/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "CAREY HENDRIX",
+     "title": "Assistant Director of Special Education - K8",
+     "where": "district",
+     "source": "https://www.oakmontedu.org/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "FAITH SHANHOLTZER",
+     "title": "Executive Director of K-8 - Forrester",
+     "where": "district",
+     "source": "https://www.oakmontedu.org/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "EAMON O'DONNELL",
+     "title": "Director of Academics & Technology - Forrester",
+     "where": "district",
+     "source": "https://www.oakmontedu.org/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "MELISSA DEPASQUALE",
+     "title": "Director of Social Emotional Learning - Forrester",
+     "where": "district",
+     "source": "https://www.oakmontedu.org/leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1999040",
+   "name": "CIVICA_Cedar Rapids",
+   "status": "none_listed",
+   "pages": [
+    "https://www.academica.org/",
+    "https://www.academica.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1921810",
+   "name": "Orient-Macksburg Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.o-mschools.org/",
+    "https://www.o-mschools.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1999001",
+   "name": "Keystone AEA",
+   "status": "unreachable",
+   "pages": [
+    "https://keystoneaea.org/",
+    "https://keystoneaea.org/administrators/",
+    "https://keystoneaea.org/administrators/updates-and-resources-for-school-administrators/",
+    "https://keystoneaea.org/educational-media-services/leadership-infrastructure/section-504-plans/",
+    "https://keystoneaea.org/special-education/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1999005",
+   "name": "Prairie Lakes AEA",
+   "status": "unreachable",
+   "pages": [
+    "https://plaea.org/",
+    "https://plaea.org/administrators",
+    "https://plaea.org/administrators/crisis-response/",
+    "https://plaea.org/administrators/learning-networks/",
+    "https://plaea.org/administrators/request-for-services/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1999007",
+   "name": "Central Rivers AEA",
+   "status": "thin_page",
+   "pages": [
+    "http://www.centralriversaea.org/"
+   ],
+   "people": [],
+   "note": "title: '404 Not Found'; text: '404 Not Found nginx/1.28.3'"
+  },
+  {
+   "id": "1999009",
+   "name": "Mississippi Bend AEA",
+   "status": "unreachable",
+   "pages": [
+    "https://mbaea.org/",
+    "https://mbaea.org/administrators",
+    "https://mbaea.org/special-education/",
+    "https://mbaea.org/contact-us/",
+    "https://mbaea.org/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1999010",
+   "name": "Grant Wood AEA",
+   "status": "unreachable",
+   "pages": [
+    "https://gwaea.org/",
+    "https://gwaea.org/administrators",
+    "https://gwaea.org/administrators/communications-services/",
+    "https://gwaea.org/administrators/computer-services/",
+    "https://gwaea.org/administrators/crisis-response-team/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1999011",
+   "name": "Heartland Area Education Agency",
+   "status": "unreachable",
+   "pages": [
+    "https://heartlandaea.org/",
+    "https://heartlandaea.org/about-heartland-aea/agency-leadership/",
+    "https://heartlandaea.org/administrators",
+    "https://heartlandaea.org/administrators/administrator-connection-newsletter/",
+    "https://heartlandaea.org/administrators/board-supt-dev/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1999012",
+   "name": "Northwest AEA",
+   "status": "unreachable",
+   "pages": [
+    "https://nwaea.org/",
+    "https://nwaea.org/administrators",
+    "https://nwaea.org/special-education/",
+    "https://nwaea.org/contact-us/",
+    "https://nwaea.org/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1999013",
+   "name": "AEA 13 Green Hills AEA",
+   "status": "unreachable",
+   "pages": [
+    "https://ghaea.org/",
+    "https://ghaea.org/administrators",
+    "https://ghaea.org/special-education/",
+    "https://ghaea.org/join-our-team/",
+    "https://ghaea.org/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1999015",
+   "name": "Great Prairie AEA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.gpaea.org/",
+    "https://www.gpaea.org/2026/02/06/great-prairie-aea-and-sigourney-csd-enter-leadership-sharing-partnership/",
+    "https://www.gpaea.org/about/agency-leadership/",
+    "https://www.gpaea.org/administrators/",
+    "https://www.gpaea.org/administrators/title-ix/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

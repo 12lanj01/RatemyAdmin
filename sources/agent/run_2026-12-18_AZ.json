@@ -501,6 +501,238 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.southpointejh.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0400229",
+   "name": "Milestones Charter School (79207)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mc.school/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400230",
+   "name": "Pathfinder Charter School Foundation (79024)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400231",
+   "name": "James Madison Preparatory School (79063)",
+   "status": "none_listed",
+   "pages": [
+    "https://madisonprep.org/",
+    "https://madisonprep.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400235",
+   "name": "Excalibur Charter Schools Inc. (79214)",
+   "status": "none_listed",
+   "pages": [
+    "https://excaliburschools.org/",
+    "https://excaliburschools.org/our-school/curriculum/",
+    "https://excaliburschools.org/who-we-are/teachers-administration/",
+    "https://excaliburschools.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400238",
+   "name": "Metropolitan Arts Institute Inc. (5181)",
+   "status": "found",
+   "pages": [
+    "https://www.metro-arts.org/",
+    "https://www.metro-arts.org/apps/news/article/2246531?categoryId=5765",
+    "https://www.metro-arts.org/apps/pages/index.jsp?uREC_ID=195477&type=d&pREC_ID=412875",
+    "https://www.metro-arts.org/apps/contact/",
+    "https://www.metro-arts.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Jeff Fortney",
+     "title": "Special Education/504 Coordinator",
+     "where": "district",
+     "source": "https://www.metro-arts.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400239",
+   "name": "P.L.C. Charter Schools (6235)",
+   "status": "found",
+   "pages": [
+    "https://www.plcaaem.org/",
+    "https://www.plcaaem.org/academics/exceptional-student-services",
+    "https://www.plcaaem.org/staff/school-administration-directory",
+    "https://www.plcaaem.org/contact-us",
+    "https://www.plcaaem.org/covid-19/academic-resources"
+   ],
+   "people": [
+    {
+     "name": "Christine Boyd",
+     "title": "ESS Director",
+     "where": "Arts Academy at Estrella Mountain",
+     "source": "https://www.plcaaem.org/staff/school-administration-directory",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400243",
+   "name": "Skyline Schools Inc. (79084)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.skylineprepsouthphoenix.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.skylineprepsouthphoenix.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed '"
+  },
+  {
+   "id": "0400244",
+   "name": "Edkey Inc. dba Sequoia Charter School (6446)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400255",
+   "name": "Tucson Country Day School Inc. (79073)",
+   "status": "unreachable",
+   "pages": [
+    "https://tcdcharterschool.com/",
+    "https://tcdcharterschool.com/contact-us-3/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400259",
+   "name": "Southgate Academy Inc. (79085)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.southgateaz.org/",
+    "https://www.southgateaz.org/pages/curriculum",
+    "https://www.southgateaz.org/pages/school-leadership"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400261",
+   "name": "Eastpointe High School Inc. (78833)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.eastpointehs.com/RUNCLOUD-8G-WAF-BLOCKED"
+   ],
+   "people": [],
+   "note": "title: '403: Forbidden'; text: 'Hold up! Access forbidden. This website use security service to prevent unauthorized access and online attack. Your action might trigger the security solution. '"
+  },
+  {
+   "id": "0400263",
+   "name": "Patagonia Montessori Elementary School (79069)",
+   "status": "unreachable",
+   "pages": [
+    "http://www.patagoniamontessori.org/index.html",
+    "http://www.patagoniamontessori.org/contact-us.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400264",
+   "name": "Santa Cruz Valley Opportunities in Education Inc. (79066)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.montessoridesantacruz.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400266",
+   "name": "PACE Preparatory Academy Inc. (79068)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.paceacademy.com/",
+    "https://www.paceacademy.com/contacts"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400267",
+   "name": "Kestrel Schools Inc. (79065)",
+   "status": "unreachable",
+   "pages": [
+    "https://vpa.cimlearn.com/",
+    "https://vpa.cimlearn.com/administration/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400268",
+   "name": "Juniper Tree Academy (79064)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.desertviewacademy.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400274",
+   "name": "AIBT Non-Profit Charter High School - Phoenix (79053)",
+   "status": "unreachable",
+   "pages": [
+    "https://ccprephs.cimlearn.com/",
+    "https://ccprephs.cimlearn.com/administration/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400275",
+   "name": "Highland Free School (79061)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.highlandfreeschool.org/",
+    "https://www.highlandfreeschool.org/?page_id=11944",
+    "https://www.highlandfreeschool.org/?page_id=12656"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400276",
+   "name": "Academy with Community Partners-Arizona Inc (79213)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400278",
+   "name": "Deer Valley Charter Schools Inc. (79496)",
+   "status": "unreachable",
+   "pages": [
+    "https://dva.cimlearn.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

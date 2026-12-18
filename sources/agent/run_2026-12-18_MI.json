@@ -599,6 +599,304 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2607410",
+   "name": "Burr Oak Community School District",
+   "status": "found",
+   "pages": [
+    "https://www.burroakcs.org/"
+   ],
+   "people": [
+    {
+     "name": "Ms. Rockette",
+     "title": "Assistant Principal/Title I Director",
+     "where": "district",
+     "source": "https://www.burroakcs.org/",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2607530",
+   "name": "Byron Area Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://byron.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'byron.k12.mi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "2607800",
+   "name": "Capac Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.capacschools.us/",
+    "https://www.capacschools.us/staff?filter_ids=297464,297467"
+   ],
+   "people": [
+    {
+     "name": "Shannon Aubry-Hall",
+     "title": "Principal-Elementary, Director of Early Childhood",
+     "where": "district",
+     "source": "https://www.capacschools.us/staff?filter_ids=297464,297467",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Nelson",
+     "title": "Superintendent/ Curriculum Director",
+     "where": "district",
+     "source": "https://www.capacschools.us/staff?filter_ids=297464,297467",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Pamela Riske",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.capacschools.us/staff?filter_ids=297464,297467",
+     "confidence": "high"
+    },
+    {
+     "name": "Mitchell Cooper",
+     "title": "AD/Dean of Students",
+     "where": "High School",
+     "source": "https://www.capacschools.us/staff?filter_ids=297464,297467",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2608160",
+   "name": "Carsonville-Port Sanilac School District",
+   "status": "found",
+   "pages": [
+    "https://www.carsonvilleportsanilac.com/"
+   ],
+   "people": [
+    {
+     "name": "Michelle Campbell",
+     "title": "AD",
+     "where": "district",
+     "source": "https://www.carsonvilleportsanilac.com/",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2608400",
+   "name": "Cass City Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.casscityschools.org/",
+    "https://www.casscityschools.org/our-district/it-department/",
+    "https://www.casscityschools.org/our-district/staff-directory/",
+    "https://www.casscityschools.org/schools/elementary/staff-directory/",
+    "https://www.casscityschools.org/schools/jr-sr-high/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2608640",
+   "name": "Central Montcalm Public School",
+   "status": "none_listed",
+   "pages": [
+    "https://central-montcalm.org/",
+    "https://central-montcalm.org/",
+    "https://central-montcalm.org/contact-us/",
+    "https://central-montcalm.org/our-district/central-office/",
+    "https://central-montcalm.org/our-district/departments/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2609930",
+   "name": "Clawson Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.clawsonschools.org/",
+    "https://www.clawsonschools.org/departments/",
+    "https://www.clawsonschools.org/departments/23g-mi-kids-back-on-track-grant/",
+    "https://www.clawsonschools.org/departments/athletics/",
+    "https://www.clawsonschools.org/departments/business-office/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2610020",
+   "name": "Climax-Scotts Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.csschools.net/",
+    "https://www.csschools.net/departments/",
+    "https://www.csschools.net/departments/businessoffice/",
+    "https://www.csschools.net/departments/communications/",
+    "https://www.csschools.net/departments/supportservices/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2610410",
+   "name": "Colon Community School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.colonschools.org/",
+    "https://www.colonschools.org/o/colon/page/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2610650",
+   "name": "Concord Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.concordschools.net/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2610860",
+   "name": "Corunna Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.corunna.k12.mi.us/",
+    "https://www.corunna.k12.mi.us/page/administrative-offices",
+    "https://www.corunna.k12.mi.us/page/curriculum-and-instruction",
+    "https://www.corunna.k12.mi.us/page/departments",
+    "https://www.corunna.k12.mi.us/page/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2610980",
+   "name": "Covert Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.covertps.org/",
+    "https://www.covertps.org/page/personal-curriculum",
+    "https://www.covertps.org/page/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2611400",
+   "name": "Dansville Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.dansville.org/",
+    "https://www.dansville.org/district-information/special-education/",
+    "https://www.dansville.org/schools/high-school/student-services/",
+    "https://www.dansville.org/schools/middle-school/students/",
+    "https://www.dansville.org/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2612540",
+   "name": "East Jackson Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.eastjacksonschools.org/",
+    "https://www.eastjacksonschools.org/page/departments",
+    "https://www.eastjacksonschools.org/page/special-education-resources"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2612560",
+   "name": "East Jordan Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ejps.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2613090",
+   "name": "Elkton-Pigeon-Bay Port Laker Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lakerschools.org/",
+    "https://www.lakerschools.org/page/administration",
+    "https://www.lakerschools.org/page/leadership",
+    "https://www.lakerschools.org/page/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2613560",
+   "name": "Evart Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://evartps.org/",
+    "https://evartps.org/our-district/board-member-directory/",
+    "https://evartps.org/our-district/eps-staff-directory/",
+    "https://evartps.org/schools/elementary-school/elementary-staff-directory/",
+    "https://evartps.org/schools/high-school/high-school-staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2614570",
+   "name": "Forest Area Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://forestarea.org/",
+    "https://forestarea.org/fife-lake-elementary/curriculum/",
+    "https://forestarea.org/middlehigh-school-/music-department/",
+    "https://forestarea.org/district/district-staff-directory/",
+    "https://forestarea.org/fife-lake-elementary/fife-lake-staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2614690",
+   "name": "Gwinn Area Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.gwinnschools.org/",
+    "https://www.gwinnschools.org/apps/pages/index.jsp?uREC_ID=4468235&type=d&pREC_ID=2741910",
+    "https://www.gwinnschools.org/apps/pages/index.jsp?uREC_ID=4468235&type=d&pREC_ID=2741912",
+    "https://www.gwinnschools.org/apps/pages/index.jsp?uREC_ID=4468235&type=d&pREC_ID=2741913",
+    "https://www.gwinnschools.org/apps/pages/index.jsp?uREC_ID=4468235&type=d&pREC_ID=2741914"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2614760",
+   "name": "Frankenmuth School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.fmuthschools.com/",
+    "https://www.fmuthschools.com/o/a/page/athletic-department",
+    "https://www.fmuthschools.com/page/special-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

@@ -714,6 +714,245 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "1707950",
+   "name": "Bushnell Prairie City CUSD 170",
+   "status": "found",
+   "pages": [
+    "https://bpcschools.org/",
+    "https://bpcschools.org/79526_2"
+   ],
+   "people": [
+    {
+     "name": "Kelsey Kelso",
+     "title": "JH/HS Assistant Principal, Director of Special Ed ...",
+     "where": "district",
+     "source": "https://bpcschools.org/79526_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1707980",
+   "name": "Butler SD 53",
+   "status": "found",
+   "pages": [
+    "https://butler53.com/",
+    "https://butler53.com/administrative-directory/",
+    "https://butler53.com/departments/",
+    "https://butler53.com/departments/curriculum-instruction-assessment/",
+    "https://butler53.com/departments/district-buildings-and-grounds/"
+   ],
+   "people": [
+    {
+     "name": "Dr. LaTonya Wilks",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://butler53.com/administrative-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Melissa Zaniewski",
+     "title": "Director of Student Learning and Staff Innovation",
+     "where": "district",
+     "source": "https://butler53.com/administrative-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1708010",
+   "name": "Byron CUSD 226",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_EMPTY_RESPONSE at http://byron226.org/\nCall log:\nnavigating to \"http://byron226.org/\", waiting until"
+  },
+  {
+   "id": "1708130",
+   "name": "Calumet Public SD 132",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sd132.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sd132.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1708250",
+   "name": "Trico CUSD 176",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.edline.net/pages/trico_cusd_176\nCall log:\nnavigating to \"http://www."
+  },
+  {
+   "id": "1708400",
+   "name": "Cons HSD 230",
+   "status": "thin_page",
+   "pages": [
+    "https://www.d230.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.d230.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1708460",
+   "name": "Carlyle CUSD 1",
+   "status": "unreachable",
+   "pages": [
+    "https://www.carlyle1.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1708970",
+   "name": "Center Cass SD 66",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ccsd66.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1709270",
+   "name": "Centralia SD 135",
+   "status": "unreachable",
+   "pages": [
+    "https://ccs135.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1709810",
+   "name": "Chester CUSD 139",
+   "status": "unreachable",
+   "pages": [
+    "https://www.chester139.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1709990",
+   "name": "Chicago Ridge SD 127-5",
+   "status": "unreachable",
+   "pages": [
+    "https://www.crsd1275.org/",
+    "https://www.crsd1275.org/o/crsd1275/page/standardscurriculumandresources",
+    "https://www.crsd1275.org/page/curriculum3",
+    "https://www.crsd1275.org/page/departments",
+    "https://www.crsd1275.org/page/district-administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1710290",
+   "name": "Cissna Park CUSD 6",
+   "status": "unreachable",
+   "pages": [
+    "http://www.cpschool.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1710340",
+   "name": "Clay City CUSD 10",
+   "status": "unreachable",
+   "pages": [
+    "https://www.claycityschools.org/",
+    "https://www.claycityschools.org/o/cccusd/page/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1710380",
+   "name": "Skokie SD 73-5",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sd735.org/",
+    "https://www.sd735.org/info-tech/index",
+    "https://www.sd735.org/sst/index",
+    "https://www.sd735.org/about/Staff-Directory",
+    "https://www.sd735.org/about/contact/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1710570",
+   "name": "Cobden SUD 17",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cobdenappleknockers.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1710820",
+   "name": "Westville CUSD 2",
+   "status": "unreachable",
+   "pages": [
+    "https://www.gowestville.org/",
+    "https://www.gowestville.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1710980",
+   "name": "Coulterville USD 1",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cvillecusd1.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1711880",
+   "name": "Deer Creek-Mackinaw CUSD 701",
+   "status": "unreachable",
+   "pages": [
+    "https://www.deemack.org/",
+    "https://www.deemack.org/page/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1712030",
+   "name": "Deland-Weldon CUSD 57",
+   "status": "unreachable",
+   "pages": [
+    "https://www.dwschools.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1712210",
+   "name": "Diamond Lake SD 76",
+   "status": "unreachable",
+   "pages": [
+    "https://www.dist76.org/",
+    "https://www.dist76.org/375951_2",
+    "https://www.dist76.org/403482_2",
+    "https://www.dist76.org/403484_2",
+    "https://www.dist76.org/staff-3"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

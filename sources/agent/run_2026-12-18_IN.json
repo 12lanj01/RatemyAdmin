@@ -642,6 +642,239 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "1800105",
+   "name": "Southside Sp Srvs Of Marion Co",
+   "status": "none_listed",
+   "pages": [
+    "https://www.riselearningcenter.org/",
+    "https://www.riselearningcenter.org/314236_2",
+    "https://www.riselearningcenter.org/administration",
+    "https://www.riselearningcenter.org/administration-home",
+    "https://www.riselearningcenter.org/administrative-guidelines"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800108",
+   "name": "Damar Charter Academy",
+   "status": "found",
+   "pages": [
+    "https://www.damarcharteracademy.org/",
+    "https://www.damarcharteracademy.org/contact",
+    "https://www.damarcharteracademy.org/contact/",
+    "https://www.damarcharteracademy.org/join-our-team/",
+    "https://www.damarcharteracademy.org/join-our-team/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Julie Fenton",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.damarcharteracademy.org/contact",
+     "confidence": "high"
+    },
+    {
+     "name": "Cora Collier",
+     "title": "Instruction and Accountability Director",
+     "where": "district",
+     "source": "https://www.damarcharteracademy.org/contact",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800116",
+   "name": "Excel Center - Anderson",
+   "status": "none_listed",
+   "pages": [
+    "https://excelcenter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800122",
+   "name": "Christel House DORS",
+   "status": "none_listed",
+   "pages": [
+    "https://chdors.org/",
+    "https://chdors.org/about-us/",
+    "https://chdors.org/our-school/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800123",
+   "name": "Inspire Academy - A Sch of Inquiry",
+   "status": "none_listed",
+   "pages": [
+    "https://www.inspiremuncie.org/",
+    "https://www.inspiremuncie.org/required-documents/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800124",
+   "name": "Phalen Leadership Academy - IN Inc",
+   "status": "none_listed",
+   "pages": [
+    "https://phalenacademies.org/",
+    "https://phalenacademies.org/partner-with-phalen-leadership-academies/",
+    "https://phalenacademies.org/washington-informer-feature-how-phalen-leadership-academies-closed-achievement-gaps-through-effective-teaching/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800129",
+   "name": "Canaan Community Academy",
+   "status": "unreachable",
+   "pages": [
+    "https://canaancommunityacademy.org/",
+    "https://canaancommunityacademy.org/curriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800131",
+   "name": "Smith Academy for Excellence",
+   "status": "unreachable",
+   "pages": [
+    "https://www.fwsafe.com/",
+    "https://www.fwsafe.com/administration",
+    "https://www.fwsafe.com/special-programs",
+    "https://www.fwsafe.com/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800133",
+   "name": "Ripley-Ohio-Dearborn Sp Ed Coop",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rodspecialeducation.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800134",
+   "name": "Excel Center - Richmond",
+   "status": "unreachable",
+   "pages": [
+    "https://excelcenter.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800135",
+   "name": "Excel Center - Kokomo",
+   "status": "unreachable",
+   "pages": [
+    "https://excelcenter.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800137",
+   "name": "Enlace Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://enlaceacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'enlaceacademy.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "1800138",
+   "name": "Excel Center - West",
+   "status": "unreachable",
+   "pages": [
+    "https://excelcenter.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800142",
+   "name": "Excel Center - Lafayette",
+   "status": "unreachable",
+   "pages": [
+    "https://excelcenter.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800145",
+   "name": "Tindley Genesis Academy",
+   "status": "unreachable",
+   "pages": [
+    "https://tindleygenesis.org/",
+    "https://tindleygenesis.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800146",
+   "name": "Vision Academy",
+   "status": "unreachable",
+   "pages": [
+    "https://visionacademy-riverside.org/",
+    "https://visionacademy-riverside.org/academics/special-education/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800147",
+   "name": "KIPP Indy Unite Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://kippindy.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800148",
+   "name": "Tindley Summit Academy",
+   "status": "unreachable",
+   "pages": [
+    "https://tindleysummit.org/",
+    "https://tindleysummit.org/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800149",
+   "name": "Christel House Academy West",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at http://chacademy.org/west/index.html\nCall log:\nnavigating to \"http"
+  },
+  {
+   "id": "1800159",
+   "name": "Excel Center - University Heights",
+   "status": "unreachable",
+   "pages": [
+    "https://excelcenter.org/campus/south/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

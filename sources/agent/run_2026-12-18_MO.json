@@ -613,6 +613,273 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2908730",
+   "name": "CHILHOWEE R-IV",
+   "status": "none_listed",
+   "pages": [
+    "https://www.chilhowee.k12.mo.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2909120",
+   "name": "CLARKTON C-4",
+   "status": "found",
+   "pages": [
+    "https://www.clarktonschools.org/",
+    "https://www.clarktonschools.org/administration",
+    "https://www.clarktonschools.org/administrator-directory",
+    "https://www.clarktonschools.org/district-directory",
+    "https://www.clarktonschools.org/elementary-faculty-directory-1"
+   ],
+   "people": [
+    {
+     "name": "Nance, JLynn",
+     "title": "Special ED Director",
+     "where": "Elementary School",
+     "source": "https://www.clarktonschools.org/elementary-faculty-directory-1",
+     "confidence": "high"
+    },
+    {
+     "name": "Farmer, Jennifer",
+     "title": "Data Coordinator/Reading Intervention",
+     "where": "Elementary School",
+     "source": "https://www.clarktonschools.org/elementary-faculty-directory-1",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Shands, Margaret",
+     "title": "High School/Elementary Counselor/Testing Coordinator",
+     "where": "district",
+     "source": "https://www.clarktonschools.org/elementary-faculty-directory-1",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2909780",
+   "name": "CLEVER R-V",
+   "status": "found",
+   "pages": [
+    "https://www.cleverbluejays.org/",
+    "https://www.cleverbluejays.org/439140_2",
+    "https://www.cleverbluejays.org/departments",
+    "https://www.cleverbluejays.org/district-curriculum",
+    "https://www.cleverbluejays.org/transportation-department"
+   ],
+   "people": [
+    {
+     "name": "Dr. Lyle Barber",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.cleverbluejays.org/439140_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2909810",
+   "name": "CLIMAX SPRINGS R-IV",
+   "status": "found",
+   "pages": [
+    "https://www.cspringsr4.org/",
+    "https://www.cspringsr4.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Dr. Karla Spear",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.cspringsr4.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2910020",
+   "name": "COMMUNITY R-VI",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cr6.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2910080",
+   "name": "CONCORDIA R-II",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://concordia.k12.mo.us/\", waiting until \"domcontentloa"
+  },
+  {
+   "id": "2910110",
+   "name": "LACLEDE CO. R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lacledecountyr1.com/",
+    "https://www.lacledecountyr1.com/",
+    "https://www.lacledecountyr1.com/admin.html",
+    "https://www.lacledecountyr1.com/sped.html",
+    "https://www.lacledecountyr1.com/spedDirector.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2910140",
+   "name": "COOTER R-IV",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cooterwildcats.org/",
+    "https://www.cooterwildcats.org/administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2910200",
+   "name": "COUCH R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.couch.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2910260",
+   "name": "CRAIG R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://sites.google.com/craigr3school.org/craigr-3schooldistrict/home",
+    "https://sites.google.com/craigr3school.org/craigr-3schooldistrict/resources/student-support",
+    "https://sites.google.com/craigr3school.org/craigr-3schooldistrict/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2910290",
+   "name": "CRANE R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://www.crane.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2910350",
+   "name": "CROCKER R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.crockerschools.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2910380",
+   "name": "CRYSTAL CITY 47",
+   "status": "unreachable",
+   "pages": [
+    "https://www.crystal.k12.mo.us/",
+    "https://www.crystal.k12.mo.us/administration-crystal-city-47",
+    "https://www.crystal.k12.mo.us/curriculum-crystal-city-47",
+    "https://www.crystal.k12.mo.us/departments-crystal-city-47"
+   ],
+   "people": [],
+   "note": "skip https://www.crystal.k12.mo.us/documents/823314d1-7328-467b-8ed5-5421c651062a/Curriculum-Handbook-26-27.pdf?fingerprint=ppb20260827220129: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2910440",
+   "name": "DADEVILLE R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://bearcats.dadeville.k12.mo.us/",
+    "https://bearcats.dadeville.k12.mo.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2910520",
+   "name": "LAKELAND R-III",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lakeland.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lakeland.k12.mo.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2910590",
+   "name": "BUCHANAN CO. R-IV",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bcr4.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2911070",
+   "name": "DREXEL R-IV",
+   "status": "unreachable",
+   "pages": [
+    "https://www.drexel.k12.mo.us/",
+    "https://www.drexel.k12.mo.us/vnews/display.v/ContactUs",
+    "https://www.drexel.k12.mo.us/vnews/display.v/SEC/Contact%20Us",
+    "https://www.drexel.k12.mo.us/vnews/display.v/SEC/Contact%20Us%7CContact%20Us",
+    "https://www.drexel.k12.mo.us/vnews/display.v/StaffDirectory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2911550",
+   "name": "COLE CO. R-V",
+   "status": "unreachable",
+   "pages": [
+    "https://www.coler-v.k12.mo.us/",
+    "https://www.coler-v.k12.mo.us/departments/administration/index",
+    "https://www.coler-v.k12.mo.us/departments/athletics-extracurriculars/index",
+    "https://www.coler-v.k12.mo.us/departments/buildings-grounds/facility-rental",
+    "https://www.coler-v.k12.mo.us/departments/buildings-grounds/index"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2911670",
+   "name": "EXETER R-VI",
+   "status": "unreachable",
+   "pages": [
+    "https://www.exeter.k12.mo.us/",
+    "https://www.exeter.k12.mo.us/administration.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2911940",
+   "name": "MID-BUCHANAN CO. R-V",
+   "status": "unreachable",
+   "pages": [
+    "https://www.midbuchanan.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

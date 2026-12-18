@@ -562,6 +562,253 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "4012390",
+   "name": "GANS",
+   "status": "found",
+   "pages": [
+    "https://www.gans.k12.ok.us/",
+    "https://www.gans.k12.ok.us/page/contact",
+    "https://www.gans.k12.ok.us/staff"
+   ],
+   "people": [
+    {
+     "name": "KACEY CAUBBLE",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.gans.k12.ok.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4012420",
+   "name": "GARBER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.garber.k12.ok.us/",
+    "https://www.garber.k12.ok.us/112711_2",
+    "https://www.garber.k12.ok.us/112718_2",
+    "https://www.garber.k12.ok.us/33913_1",
+    "https://www.garber.k12.ok.us/33914_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4012690",
+   "name": "GLENCOE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.glencoe.k12.ok.us/",
+    "https://www.glencoe.k12.ok.us/staff?filter=85962"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4012870",
+   "name": "GOODWELL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.goodwell.k12.ok.us/\nCall log:\nnavigating to \"http://www.goodwell.k12"
+  },
+  {
+   "id": "4013080",
+   "name": "GRACEMONT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gracemont.k12.ok.us/",
+    "https://www.gracemont.k12.ok.us/",
+    "https://www.gracemont.k12.ok.us/o/gps/page/about-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4013200",
+   "name": "GRANDFIELD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.grandfield.k12.ok.us/\nCall log:\nnavigating to \"http://www.gra"
+  },
+  {
+   "id": "4013290",
+   "name": "GRANITE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.granite.k12.ok.us/",
+    "https://www.granite.k12.ok.us/29283_3",
+    "https://www.granite.k12.ok.us/41396_2",
+    "https://www.granite.k12.ok.us/41414_2",
+    "http://granite.k12.ok.us/11536_1"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4013620",
+   "name": "HAILEYVILLE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.haileyville.k12.ok.us/",
+    "https://www.haileyville.k12.ok.us/155610_2",
+    "https://www.haileyville.k12.ok.us/212062_3",
+    "https://www.haileyville.k12.ok.us/47324_1",
+    "https://www.haileyville.k12.ok.us/61883_1"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4013650",
+   "name": "HAMMON",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hammon.k12.ok.us/",
+    "https://www.hammon.k12.ok.us/staff?filter_ids=403457",
+    "https://www.hammon.k12.ok.us/staff?filter_ids=403458",
+    "https://www.hammon.k12.ok.us/staff?filter_ids=403459",
+    "https://www.hammon.k12.ok.us/staff?filter_ids=610986"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4013680",
+   "name": "HANNA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hanna.k12.ok.us/",
+    "https://www.hanna.k12.ok.us/administration",
+    "https://www.hanna.k12.ok.us/administrator-directory",
+    "https://www.hanna.k12.ok.us/special-education",
+    "https://www.hanna.k12.ok.us/elementary-faculty-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4013740",
+   "name": "HARDESTY",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hardesty.k12.ok.us/",
+    "https://www.hardesty.k12.ok.us/",
+    "https://www.hardesty.k12.ok.us/contact"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4014160",
+   "name": "HEAVENER",
+   "status": "unreachable",
+   "pages": [
+    "https://www.heavenerschools.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4014670",
+   "name": "MIDWAY",
+   "status": "unreachable",
+   "pages": [
+    "https://midway.k12.ok.us/",
+    "http://midway.k12.ok.us/faculty-directory",
+    "https://midway.k12.ok.us/faculty-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4015090",
+   "name": "HOOKER",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hookerpublicschools.net/",
+    "https://www.hookerpublicschools.net/",
+    "https://www.hookerpublicschools.net/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4015120",
+   "name": "HOWE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.howeschools.org/",
+    "https://www.howeschools.org/page/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4015420",
+   "name": "INDIAHOMA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.indiahoma.k12.ok.us/",
+    "https://www.indiahoma.k12.ok.us/280446_2",
+    "https://www.indiahoma.k12.ok.us/administration",
+    "https://www.indiahoma.k12.ok.us/college-preparatorywork-ready-paren",
+    "https://www.indiahoma.k12.ok.us/prohibition-of-race-and-sex-discrim"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4015450",
+   "name": "INDIANOLA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.indianola.k12.ok.us/",
+    "https://www.indianola.k12.ok.us/article/3344385",
+    "https://www.indianola.k12.ok.us/page/contact"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4016350",
+   "name": "KEOTA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.keota.k12.ok.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4016620",
+   "name": "KINTA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.kinta.k12.ok.us/",
+    "https://www.kinta.k12.ok.us/324369_2",
+    "https://www.kinta.k12.ok.us/administration",
+    "https://www.kinta.k12.ok.us/administrator-pages",
+    "https://kinta.k12.ok.us/324371_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4016650",
+   "name": "KIOWA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.kiowa.k12.ok.us/",
+    "https://www.kiowa.k12.ok.us/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

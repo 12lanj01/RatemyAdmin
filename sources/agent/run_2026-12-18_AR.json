@@ -656,6 +656,308 @@
    ],
    "people": [],
    "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500008",
+   "name": "DAWSON EDUCATION SERVICE COOPERATIVE",
+   "status": "found",
+   "pages": [
+    "https://www.dawsonesc.com/"
+   ],
+   "people": [
+    {
+     "name": "Candiss Bennett",
+     "title": "Assistant Director/ Teacher Center Coordinator",
+     "where": "district",
+     "source": "https://www.dawsonesc.com/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500011",
+   "name": "ARCH FORD EDUCATION SERVICE COOPERATIVE",
+   "status": "found",
+   "pages": [
+    "https://www.archford.org/",
+    "https://www.archford.org/page/services",
+    "https://www.archford.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Tori Biggers",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.archford.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Roxanne Riddle",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.archford.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Tammy Rainey",
+     "title": "Special Education Manager Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.archford.org/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Stephanie Guyse",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.archford.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Cheyenne Jordan",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.archford.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500013",
+   "name": "SOUTHEAST ARKANSAS EDUCATION SERVICE COOPERATIVE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.searkcoop.com/",
+    "https://www.searkcoop.com/early-childhood-special-education"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500014",
+   "name": "GUY FENTER EDUCATION SERVICE COOPERATIVE",
+   "status": "found",
+   "pages": [
+    "https://www.gfesc.us/",
+    "https://www.gfesc.us/o/gfe/page/leadership"
+   ],
+   "people": [
+    {
+     "name": "Angela Miller",
+     "title": "Teacher Center Coordinator",
+     "where": "district",
+     "source": "https://www.gfesc.us/o/gfe/page/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Gwen Couthren",
+     "title": "Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.gfesc.us/o/gfe/page/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Turner",
+     "title": "CTE Coordinator",
+     "where": "district",
+     "source": "https://www.gfesc.us/o/gfe/page/leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500018",
+   "name": "SOUTHWEST ARKANSAS EDUCATION COOPERATIVE",
+   "status": "thin_page",
+   "pages": [
+    "https://www.swaec.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; title: 'Just a moment...'; text: 'www.swaec.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0500022",
+   "name": "NORTHCENTRAL ARKANSAS EDUCATION SERVICE COOPERATIVE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.naesc.k12.ar.us/",
+    "https://www.naesc.k12.ar.us/page/administration"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0500024",
+   "name": "ARKANSAS RIVER EDUCATION SERVICE COOPERATIVE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.aresc.k12.ar.us/",
+    "https://www.aresc.k12.ar.us/page/administration",
+    "https://www.aresc.k12.ar.us/page/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0500027",
+   "name": "NORTHEAST ARKANSAS EDUCATION COOPERATIVE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nea.k12.ar.us/",
+    "https://www.nea.k12.ar.us/administration",
+    "https://www.nea.k12.ar.us/administrator-directory",
+    "https://www.nea.k12.ar.us/arkansas-department-of-education"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0500031",
+   "name": "SOUTH CENTRAL SERVICE COOPERATIVE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.scscoop.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0500033",
+   "name": "GREAT RIVERS EDUCATION SERVICE COOPERATIVE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.greatrivers.net/",
+    "https://www.greatrivers.net/departments",
+    "https://www.greatrivers.net/departments/administration-office",
+    "https://www.greatrivers.net/departments/career-and-technical-education"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0500034",
+   "name": "CROWLEY'S RIDGE EDUCATIONAL SERVICE COOPERATIVE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.crowleys.k12.ar.us/",
+    "https://www.crowleys.k12.ar.us/administration",
+    "https://www.crowleys.k12.ar.us/copy-of-departments",
+    "https://www.crowleys.k12.ar.us/teachers-of-excellence"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0500037",
+   "name": "DEQUEEN MENA EDUCATION SERVICE COOPERATIVE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.dmesc.org/",
+    "https://www.dmesc.org/page/administration"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: TimeoutError; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0500039",
+   "name": "NORTHWEST ARKANSAS EDUCATION SERVICE COOPERATIVE",
+   "status": "unreachable",
+   "pages": [
+    "http://www.starfishnw.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0500040",
+   "name": "WILBUR D MILLS EDUCATION SERVICE COOPERATIVE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wilbur.k12.ar.us/",
+    "https://www.wilbur.k12.ar.us/page/special-education-k-12",
+    "https://www.wilbur.k12.ar.us/page/technology-department",
+    "https://www.wilbur.k12.ar.us/staff"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0503750",
+   "name": "CABOT SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cabotschools.org/",
+    "http://www.cabotschools.org/administration/suicide-prevention-resources",
+    "http://www.cabotschools.org/administration/transportation/inclement-weather-school-closures-limited-bus-service",
+    "https://cabotschools.org/administration/financial-procedure-guide-&-accounting-forms"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0500074",
+   "name": "LISA ACADEMY",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lisaacademy.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; title: 'Just a moment...'; text: 'www.lisaacademy.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0508280",
+   "name": "JONESBORO SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jonesboroschools.net/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; title: 'Just a moment...'; text: 'www.jonesboroschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "0500026",
+   "name": "PINE BLUFF SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pinebluffschools.org/",
+    "https://www.pinebluffschools.org/page/curriculum-instruction",
+    "https://www.pinebluffschools.org/page/special-education-services",
+    "https://www.pinebluffschools.org/page/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0512450",
+   "name": "SILOAM SPRINGS SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.siloamschools.com/",
+    "https://www.siloamschools.com/page/leadership",
+    "https://www.siloamschools.com/page/special-education",
+    "https://www.siloamschools.com/page/staff-directory"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0513930",
+   "name": "WATSON CHAPEL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wc-web.k12.ar.us/",
+    "https://www.wc-web.k12.ar.us/article/2406712",
+    "https://www.wc-web.k12.ar.us/page/about-special-education",
+    "https://www.wc-web.k12.ar.us/page/child-nutrition"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

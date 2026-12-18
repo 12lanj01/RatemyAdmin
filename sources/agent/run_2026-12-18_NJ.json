@@ -618,6 +618,213 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3480363",
+   "name": "Gloucester County Special Services School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3480365",
+   "name": "Gateway Academy Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://gatewayacademy.org/?utm_medium=direct",
+    "https://gatewayacademy.org/contact-us?utm_medium=direct"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3480366",
+   "name": "Kindle Education Public Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kindleeducation.org/",
+    "https://www.kindleeducation.org/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3480368",
+   "name": "Thrive Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.thrivecharterschool.org/",
+    "https://www.thrivecharterschool.org/academics/curriculum_pacing_guide",
+    "https://www.thrivecharterschool.org/news/what_s_new/hamilton_fire_department_visit",
+    "https://www.thrivecharterschool.org/news/what_s_new/happy_administrative_professionals_day_",
+    "https://www.thrivecharterschool.org/news/what_s_new/honoring_a_legacy_of_leadership__mr__innocenzi"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3400780",
+   "name": "Allenhurst School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.allenhurstnj.org/",
+    "https://www.allenhurstnj.org/Directory.aspx",
+    "https://www.allenhurstnj.org/directory.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3400790",
+   "name": "Loch Arbour School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.locharbournj.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.locharbournj.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3401200",
+   "name": "Bass River Township Board of Education",
+   "status": "unreachable",
+   "pages": [
+    "https://bassriverschooldistrict.org/",
+    "https://bassriverschooldistrict.org/contact"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3403030",
+   "name": "Chesilhurst Board of Education",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.chesilhurstboe.org/\nCall log:\nnavigating to \"http://www.chesi"
+  },
+  {
+   "id": "3407080",
+   "name": "Hi Nella",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3407650",
+   "name": "Interlaken School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.interlakenboro.com/",
+    "https://www.interlakenboro.com/departments--offices.html",
+    "https://www.interlakenboro.com/fire-department.html",
+    "https://www.interlakenboro.com/police-department.html",
+    "https://www.interlakenboro.com/directory.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3408671",
+   "name": "Longport Board of Education",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://none/\nCall log:\nnavigating to \"http://none/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "3414160",
+   "name": "Rockleigh School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://none/\nCall log:\nnavigating to \"http://none/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "3414760",
+   "name": "Sea Isle City Board of Education",
+   "status": "unreachable",
+   "pages": [
+    "https://www.seaislecitynj.us/SchoolBoard",
+    "https://www.seaislecitynj.us/departments/EmergencyManagement/FEMAFloodInformation",
+    "https://www.seaislecitynj.us/directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3414820",
+   "name": "Seaside Park Borough School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.seasideparkschool.com/\nCall log:\nnavigating to \"http://www.seasidepa"
+  },
+  {
+   "id": "3417040",
+   "name": "Washington Township School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.wtgreenbank.k12.nj.us/\", waiting until \"domcont"
+  },
+  {
+   "id": "3480362",
+   "name": "Warren County Special Services School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wcsssd.org/",
+    "https://www.wcsssd.org/home/about-wcsssd/administrative-office",
+    "https://www.wcsssd.org/home/about-wcsssd/administrative-office/evaluations",
+    "https://www.wcsssd.org/home/board-of-education/policies-and-procedures/2461-special-educationreceiving-schools"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3411980",
+   "name": "Ocean County Vocational Technical School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ocvts.org/",
+    "https://www.ocvts.org/administration",
+    "https://www.ocvts.org/contact"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3407740",
+   "name": "Jackson Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.jacksonsd.org/",
+    "http://www.jacksonsd.org"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3409210",
+   "name": "Lyndhurst Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lyndhurstschools.net/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.lyndhurstschools.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3406360",
+   "name": "Haddon Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.htsd.us/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.htsd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
   }
  ]
 }

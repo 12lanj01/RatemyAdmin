@@ -868,6 +868,256 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4223250",
+   "name": "Riverside SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.riversidesd.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.riversidesd.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "4223550",
+   "name": "Towanda Area SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tsd.k12.pa.us/",
+    "https://www.tsd.k12.pa.us/142428_3",
+    "https://www.tsd.k12.pa.us/232294_2",
+    "https://www.tsd.k12.pa.us/administration",
+    "https://www.tsd.k12.pa.us/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4223700",
+   "name": "Tri-Valley SD",
+   "status": "found",
+   "pages": [
+    "https://www.tvdawgs.net/",
+    "https://www.tvdawgs.net/departments",
+    "https://www.tvdawgs.net/departments/athletics",
+    "https://www.tvdawgs.net/departments/food-services",
+    "https://www.tvdawgs.net/departments/health-room-services"
+   ],
+   "people": [
+    {
+     "name": "Rick L. Otto",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.tvdawgs.net/departments/athletics",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4223790",
+   "name": "Troy Area SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.troyareasd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4223970",
+   "name": "Tussey Mountain SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tmsd.net/",
+    "https://www.tmsd.net/page/district-pupil-services-and-web-links",
+    "https://www.tmsd.net/page/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4224030",
+   "name": "Tyrone Area SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tyrone.k12.pa.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tyrone.k12.pa.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "4224060",
+   "name": "Union Area SD",
+   "status": "unreachable",
+   "pages": [
+    "http://www.union.k12.pa.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4224090",
+   "name": "Union City Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ucasd.org/",
+    "https://www.ucasd.org/page/curriculum-maps-review-of-instructional-material",
+    "https://www.ucasd.org/page/special-education-department",
+    "https://www.ucasd.org/page/welcome-from-the-director-of-curriculum",
+    "https://www.ucasd.org/page/instruction-for-english-language-learners"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4224360",
+   "name": "Upper Dauphin Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://udasd.org/",
+    "https://udasd.org/district-administration/",
+    "https://udasd.org/special-education/",
+    "https://udasd.org/student-services/",
+    "https://udasd.org/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4224510",
+   "name": "Upper Moreland Township SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.umtsd.org/",
+    "https://www.umtsd.org/page/annual-public-notice-of-special-education-services-and-programs",
+    "https://www.umtsd.org/page/curriculum",
+    "https://www.umtsd.org/page/curriculum-growth-development",
+    "https://www.umtsd.org/page/special-education-and-student-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4224990",
+   "name": "Washington SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.prexie.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.prexie.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "4225080",
+   "name": "Wattsburg Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wattsburg.org/",
+    "https://www.wattsburg.org/administration",
+    "https://www.wattsburg.org/departments",
+    "https://www.wattsburg.org/special-education",
+    "https://www.wattsburg.org/student-support-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4225140",
+   "name": "Weatherly Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.weatherlysd.org/",
+    "https://www.weatherlysd.org/academics/curriculum",
+    "https://www.weatherlysd.org/departments",
+    "https://www.weatherlysd.org/departments/Safe2Say",
+    "https://www.weatherlysd.org/departments/athletics"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4225230",
+   "name": "West Branch Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.westbranch.org/",
+    "https://www.westbranch.org/counseling-department",
+    "https://www.westbranch.org/departments",
+    "https://www.westbranch.org/special-education",
+    "https://www.westbranch.org/employee-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4225650",
+   "name": "West Middlesex Area SD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_DATE_INVALID at http://www.wmasd.k12.pa.us/\nCall log:\nnavigating to \"http://www.wmasd.k12.pa.us"
+  },
+  {
+   "id": "4226520",
+   "name": "Wilmington Area SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wasd.school/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wasd.school Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "4226610",
+   "name": "Windber Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.windberschools.org/",
+    "https://www.windberschools.org/apps/news/article/2261773?categoryId=8595",
+    "https://www.windberschools.org/apps/pages/index.jsp?uREC_ID=3737214&type=d",
+    "https://www.windberschools.org/apps/pages/index.jsp?uREC_ID=3819611&type=d",
+    "https://www.windberschools.org/apps/staff/departmental.jsp?show=TDE"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4226760",
+   "name": "Wyomissing Area SD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wyoarea.org/",
+    "https://www.wyoarea.org/153055_3",
+    "https://www.wyoarea.org/153064_3",
+    "https://www.wyoarea.org/curriculum-and-instruction",
+    "https://www.wyoarea.org/curriculum-and-instruction-home"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4280200",
+   "name": "Delaware County Technical High School",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dciu.org/cte/the-department-of-career-and-technical-education"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.dciu.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4280270",
+   "name": "Lancaster County Career and Technology Center",
+   "status": "unreachable",
+   "pages": [
+    "https://lancasterctc.edu/",
+    "https://lancasterctc.edu/faculty-staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

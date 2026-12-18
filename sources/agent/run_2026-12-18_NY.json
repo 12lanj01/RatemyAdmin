@@ -740,6 +740,286 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3628980",
+   "name": "TRUMANSBURG CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tburgschools.org/",
+    "https://www.tburgschools.org/events?id=65284543",
+    "https://www.tburgschools.org/o/trumansburg/page/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3629040",
+   "name": "TUCKAHOE UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.tuckahoeschools.org/",
+    "https://www.tuckahoeschools.org/apps/pages/index.jsp?uREC_ID=4460800&type=d&pREC_ID=2726749",
+    "https://www.tuckahoeschools.org/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "LENIA LOPES",
+     "title": "SECRETARY DIRECTOR OF SPECIAL EDUCATION",
+     "where": "district",
+     "source": "https://www.tuckahoeschools.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3629240",
+   "name": "OTEGO-UNADILLA CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.unatego.org/",
+    "https://www.unatego.org/",
+    "https://www.unatego.org/Departments.aspx",
+    "https://www.unatego.org/Instruction.aspx",
+    "https://www.unatego.org/SpecialEducation.aspx"
+   ],
+   "people": [
+    {
+     "name": "Kate Webb",
+     "title": "Director of Instruction",
+     "where": "district",
+     "source": "https://www.unatego.org/Instruction.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Rhonda Burnside",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.unatego.org/SpecialEducation.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3629250",
+   "name": "UNION SPRINGS CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.unionspringscsd.org/",
+    "https://www.unionspringscsd.org/187557_2",
+    "https://www.unionspringscsd.org/administration-home",
+    "https://www.unionspringscsd.org/departments",
+    "https://www.unionspringscsd.org/special-education"
+   ],
+   "people": [
+    {
+     "name": "Renee Munn",
+     "title": "Director of Student Services/CSE Chairperson",
+     "where": "district",
+     "source": "https://www.unionspringscsd.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3629460",
+   "name": "VALLEY STREAM 24 UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://valleystreamschooldistrict24.org/",
+    "https://valleystreamschooldistrict24.org/",
+    "https://valleystreamschooldistrict24.org/curriculum-%26-instruction",
+    "https://valleystreamschooldistrict24.org/pupil-services"
+   ],
+   "people": [
+    {
+     "name": "John Boniello",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://valleystreamschooldistrict24.org/pupil-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3629490",
+   "name": "VALLEY STREAM 30 UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://valleystream30.com/",
+    "https://valleystream30.com/departments",
+    "https://valleystream30.com/special-services"
+   ],
+   "people": [
+    {
+     "name": "Mark Foster",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://valleystream30.com/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3629670",
+   "name": "VOORHEESVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.voorheesville.org/",
+    "https://www.voorheesville.org/departments/",
+    "https://www.voorheesville.org/departments/facilities/",
+    "https://www.voorheesville.org/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3629820",
+   "name": "WALTON CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.waltoncsd.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3629940",
+   "name": "WARSAW CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.warsawcsd.org/",
+    "https://www.warsawcsd.org/11389_1",
+    "https://www.warsawcsd.org/255347_3",
+    "https://www.warsawcsd.org/29090_3",
+    "https://www.warsawcsd.org/29094_3"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3630390",
+   "name": "NORTHEAST CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.webutuckschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.webutuckschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3630930",
+   "name": "MOUNT MARKHAM CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mmcsd.org/",
+    "https://www.mmcsd.org/411530_2",
+    "https://www.mmcsd.org/420529_2?articleID=88466",
+    "https://www.mmcsd.org/departments"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3630990",
+   "name": "WESTFIELD CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.westfieldcsd.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3631020",
+   "name": "WESTHAMPTON BEACH UNION FREE SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.whbschools.org/",
+    "https://www.whbschools.org/administration",
+    "https://www.whbschools.org/departments"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3631050",
+   "name": "WESTMORELAND CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.westmorelandschool.org/",
+    "https://www.westmorelandschool.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3631380",
+   "name": "WHITNEY POINT CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wpcsd.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3631440",
+   "name": "WILLIAMSON CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.williamsoncentral.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.williamsoncentral.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3632010",
+   "name": "CUBA-RUSHFORD CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.crcs.wnyric.org/\nCall log:\nnavigating to \"http://www.crcs.wnyric.org"
+  },
+  {
+   "id": "3600001",
+   "name": "DOLGEVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.dolgeville.org/",
+    "https://www.dolgeville.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3600003",
+   "name": "EDWARDS-KNOX CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ekcsk12.org/",
+    "https://www.ekcsk12.org/departments-services/",
+    "https://www.ekcsk12.org/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3600005",
+   "name": "BROADALBIN-PERTH CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bpcsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bpcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
   }
  ]
 }

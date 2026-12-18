@@ -746,6 +746,294 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "5512480",
+   "name": "Raymond #14 School District",
+   "status": "found",
+   "pages": [
+    "https://www.raymond.k12.wi.us/en-US",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.raymond.k12.wi.us/en-US/pages/a292b56f-7b50-4f80-a059-40b90889d9a1"
+   ],
+   "people": [
+    {
+     "name": "Donna Wagner",
+     "title": "Special Education Director/School Psychologist",
+     "where": "district",
+     "source": "https://www.raymond.k12.wi.us/en-US/pages/a292b56f-7b50-4f80-a059-40b90889d9a1",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenny Waldron",
+     "title": "4K Wraparound Supervisor",
+     "where": "district",
+     "source": "https://www.raymond.k12.wi.us/en-US/pages/a292b56f-7b50-4f80-a059-40b90889d9a1",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Beth Woodward",
+     "title": "Coordinator of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.raymond.k12.wi.us/en-US/pages/a292b56f-7b50-4f80-a059-40b90889d9a1",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5512510",
+   "name": "North Cape School District",
+   "status": "none_listed",
+   "pages": [
+    "http://northcape.k12.wi.us/lander",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5513860",
+   "name": "Silver Lake J1 School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.silverlakejt1.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.silverlakejt1.k12.wi.us/index.php?pageID=418716_2",
+    "https://www.silverlakejt1.k12.wi.us/ourstaff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5515090",
+   "name": "Twin Lakes #4 School District",
+   "status": "found",
+   "pages": [
+    "https://www.twinlakes.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.twinlakes.k12.wi.us/page/director-of-curriculum-and-development",
+    "https://www.twinlakes.k12.wi.us/page/principal",
+    "https://www.twinlakes.k12.wi.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Katherine Meyer",
+     "title": "Director of Curriculum and Development",
+     "where": "district",
+     "source": "https://www.twinlakes.k12.wi.us/page/director-of-curriculum-and-development",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5515150",
+   "name": "Union Grove UHS School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ug.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5515180",
+   "name": "Union Grove J1 School District",
+   "status": "found",
+   "pages": [
+    "https://www.uges.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.uges.k12.wi.us/page/student-services",
+    "https://www.uges.k12.wi.us/o/uges/page/contact-us",
+    "https://www.uges.k12.wi.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Katrina Runkel Seewald",
+     "title": "Director of Special Education",
+     "where": "Union Grove Elementary School",
+     "source": "https://www.uges.k12.wi.us/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5515450",
+   "name": "Walworth J1 School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.walworth.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5515480",
+   "name": "Big Foot UHS School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bigfoot.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.bigfoot.k12.wi.us/o/bfuhsd/page/administration",
+    "https://www.bigfoot.k12.wi.us/o/buhsathletics/page/salt",
+    "https://www.bigfoot.k12.wi.us/page/administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5515600",
+   "name": "Waterford UHS School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.waterforduhs.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5515700",
+   "name": "Washington-Caldwell School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.washcald.com/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5516770",
+   "name": "Wilmot UHS School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wilmothighschool.com/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.wilmothighschool.com/page/administration",
+    "https://www.wilmothighschool.com/page/student-services",
+    "https://www.wilmothighschool.com/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5517160",
+   "name": "Woodruff J1 School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.avwschool.org/",
+    "https://www.avwschool.org/directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5517245",
+   "name": "Central Sands Community High School Inc",
+   "status": "unreachable",
+   "pages": [
+    "https://www.centralsands.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.centralsands.org/course-catalog"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5517246",
+   "name": "Kenosha Schools of Technology Enhanced Curriculum Inc",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ktecschools.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500023",
+   "name": "Cooperative Ed Serv Agcy 02",
+   "status": "unreachable",
+   "pages": [
+    "https://cesa2.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://cesa2.org/curriculum",
+    "https://cesa2.org/store/p/instructional-playbook-for-adolescent-literacy"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500025",
+   "name": "Cooperative Ed Serv Agcy 04",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cesa4.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.cesa4.org/page/digital-learning-and-leadership",
+    "https://www.cesa4.org/page/special-education-services",
+    "https://www.cesa4.org/page/instructional-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500027",
+   "name": "Cooperative Ed Serv Agcy 06",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cesa6.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.cesa6.org/administrators",
+    "https://www.cesa6.org/administrators/curriculum-instruction",
+    "https://www.cesa6.org/administrators/educator-effectiveness"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500028",
+   "name": "Cooperative Ed Serv Agcy 07",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cesa7.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.cesa7.org/events?id=54882449",
+    "https://www.cesa7.org/o/cesa-7/page/special-education-1",
+    "https://www.cesa7.org/page/services-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5500031",
+   "name": "Cooperative Ed Serv Agcy 09",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cesa9.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "5512000",
+   "name": "Port Washington-Saukville School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pwssd.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.pwssd.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

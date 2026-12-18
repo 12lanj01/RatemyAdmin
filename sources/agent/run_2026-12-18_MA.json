@@ -920,6 +920,286 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2508820",
+   "name": "North Reading",
+   "status": "none_listed",
+   "pages": [
+    "https://www.north-reading.k12.ma.us/Pages/index",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2502530",
+   "name": "Berkshire Hills",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bhrsd.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.bhrsd.org/administrators",
+    "https://www.bhrsd.org/special-education",
+    "https://www.bhrsd.org/student-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2508250",
+   "name": "Nantucket",
+   "status": "none_listed",
+   "pages": [
+    "https://www.npsk.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2508580",
+   "name": "Newburyport",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newburyport.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2510170",
+   "name": "Rockland",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rocklandschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2511040",
+   "name": "Southern Berkshire",
+   "status": "found",
+   "pages": [
+    "https://www.sbrsd.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.sbrsd.org/250982_3",
+    "https://www.sbrsd.org/guidance-department",
+    "https://www.sbrsd.org/sepac"
+   ],
+   "people": [
+    {
+     "name": "Sandra Hubbard",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.sbrsd.org/250982_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Dawn Estes Daub",
+     "title": "Internship Coordinator",
+     "where": "Mount Everett Regional School",
+     "source": "https://www.sbrsd.org/guidance-department",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lew Randall",
+     "title": "Test Coordinator",
+     "where": "Mount Everett Regional School",
+     "source": "https://www.sbrsd.org/guidance-department",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lew Randall",
+     "title": "SSD Coordinator",
+     "where": "Mount Everett Regional School",
+     "source": "https://www.sbrsd.org/guidance-department",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2501780",
+   "name": "Hoosac Valley Regional",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hoosacvalley.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2505220",
+   "name": "Georgetown",
+   "status": "unreachable",
+   "pages": [
+    "https://georgetown.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2510830",
+   "name": "Silver Lake",
+   "status": "unreachable",
+   "pages": [
+    "https://www.slrsd.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.slrsd.org/about/central-office-administration-team",
+    "https://www.slrsd.org/departments/assistant-superintendent",
+    "https://www.slrsd.org/departments/business-finance/index"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2511490",
+   "name": "Tantasqua",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tantasqua.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2408852",
+    "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2497280",
+    "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3618308&type=d&pREC_ID=2408942"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2511760",
+   "name": "Tyngsborough",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tyngsboroughps.org/en-US",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2512240",
+   "name": "Webster",
+   "status": "unreachable",
+   "pages": [
+    "https://www.webster-schools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2506420",
+   "name": "Hull",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hullpublicschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.hullpublicschools.org/apps/pages/index.jsp?uREC_ID=4443916&type=d",
+    "https://www.hullpublicschools.org/apps/pages/index.jsp?uREC_ID=4443991&type=d&pREC_ID=2681990",
+    "https://www.hullpublicschools.org/apps/pages/index.jsp?uREC_ID=4443992&type=d&pREC_ID=2681992"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2506510",
+   "name": "King Philip",
+   "status": "unreachable",
+   "pages": [
+    "https://www.kingphilip.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.kingphilip.org/about/faculty-and-staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2507410",
+   "name": "Masconomet",
+   "status": "unreachable",
+   "pages": [
+    "https://www.masconomet.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2500022",
+   "name": "Benjamin Banneker Charter Public (District)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.banneker.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.banneker.org/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2500029",
+   "name": "Neighborhood House Charter (District)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.thenhcs.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.thenhcs.org/our-team/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2500038",
+   "name": "Francis W. Parker Charter Essential (District)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.theparkerschool.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.theparkerschool.org/about/contact-us-directions"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2500052",
+   "name": "Foxborough Regional Charter (District)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.foxboroughrcs.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.foxboroughrcs.org/apps/pages/index.jsp?uREC_ID=1528749&type=d&pREC_ID=1662828",
+    "https://www.foxboroughrcs.org/apps/pages/index.jsp?uREC_ID=1528767&type=d&pREC_ID=1664091",
+    "https://www.foxboroughrcs.org/apps/pages/ContactUs"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2500058",
+   "name": "Sturgis Charter Public (District)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sturgischarterschool.com/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.sturgischarterschool.com/staff-leadership",
+    "https://www.sturgischarterschool.com/student-support/",
+    "https://www.sturgischarterschool.com/?page_id=16340&preview=true"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

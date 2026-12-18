@@ -814,6 +814,300 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "0601423",
+   "name": "Exeter Unified",
+   "status": "found",
+   "pages": [
+    "https://www.exeter.k12.ca.us/",
+    "https://www.exeter.k12.ca.us/apps/pages/index.jsp?uREC_ID=1002462&type=d&pREC_ID=1314734",
+    "https://www.exeter.k12.ca.us/apps/pages/index.jsp?uREC_ID=1048660&type=d&pREC_ID=1347491",
+    "https://www.exeter.k12.ca.us/apps/pages/index.jsp?uREC_ID=4406958&type=d&pREC_ID=2635086",
+    "https://www.exeter.k12.ca.us/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Kari Bejar",
+     "title": "Director of Assessment and Accountability",
+     "where": "district",
+     "source": "https://www.exeter.k12.ca.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jacqueline Gaebe",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.exeter.k12.ca.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Carol Swanson",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.exeter.k12.ca.us/apps/pages/index.jsp?uREC_ID=4406958&type=d&pREC_ID=2635086",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jose Orejel",
+     "title": "Extended Day Coordinator",
+     "where": "district",
+     "source": "https://www.exeter.k12.ca.us/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0604110",
+   "name": "Bassett Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bassettusd.org/",
+    "https://www.bassettusd.org/apps/pages/index.jsp?uREC_ID=1184501&type=d",
+    "https://www.bassettusd.org/apps/pages/index.jsp?uREC_ID=1184502&type=d",
+    "https://www.bassettusd.org/apps/pages/index.jsp?uREC_ID=4444609&type=d&pREC_ID=2683528",
+    "https://www.bassettusd.org/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0604530",
+   "name": "Belmont-Redwood Shores Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.brssd.org/",
+    "https://www.brssd.org/administrative-services",
+    "https://www.brssd.org/departments",
+    "https://www.brssd.org/departments-1",
+    "https://www.brssd.org/special-programs"
+   ],
+   "people": [
+    {
+     "name": "Julie Eastburn",
+     "title": "Director of Administrative Services & Human Resources",
+     "where": "district",
+     "source": "https://www.brssd.org/administrative-services",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0604620",
+   "name": "Benicia Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://beniciaunified.org/",
+    "https://beniciaunified.org/",
+    "https://beniciaunified.org/departments/adult-education/",
+    "https://beniciaunified.org/departments/business-services/",
+    "https://beniciaunified.org/departments/business-services/payroll/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0606360",
+   "name": "Buena Park Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bpsd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bpsd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "0606570",
+   "name": "Burton Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.burtonschools.org/",
+    "https://www.burtonschools.org/20160_3",
+    "https://www.burtonschools.org/22129_3",
+    "https://www.burtonschools.org/27665_2",
+    "https://www.burtonschools.org/27666_2"
+   ],
+   "people": [
+    {
+     "name": "Monique Caraveo",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.burtonschools.org/22129_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0606780",
+   "name": "Cabrillo Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cabrillo.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cabrillo.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0607950",
+   "name": "Central Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.centralsd.net/",
+    "https://www.centralsd.net/page/school-directory",
+    "https://www.centralsd.net/page/special-education",
+    "https://www.centralsd.net/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0611280",
+   "name": "Dixon Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.dixonusd.org/",
+    "https://www.dixonusd.org/",
+    "https://www.dixonusd.org/special-education/",
+    "https://www.dixonusd.org/student-services/",
+    "https://www.dixonusd.org/contact/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0612120",
+   "name": "El Monte Union High",
+   "status": "unreachable",
+   "pages": [
+    "https://www.emuhsd.org/",
+    "https://www.emuhsd.org/curriculum-and-instruction",
+    "https://www.emuhsd.org/department-of-industrial-relations",
+    "https://www.emuhsd.org/department-resources",
+    "https://www.emuhsd.org/departments"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0612840",
+   "name": "Escalon Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.escalonusd.org/",
+    "https://www.escalonusd.org/apps/pages/index.jsp?uREC_ID=1556557&type=d",
+    "https://www.escalonusd.org/apps/pages/index.jsp?uREC_ID=1556614&type=d",
+    "https://www.escalonusd.org/apps/pages/index.jsp?uREC_ID=2210271&type=d",
+    "https://www.escalonusd.org/apps/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0613080",
+   "name": "Eureka Union",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.eureka-usd.k12.ca.us/\nCall log:\nnavigating to \"http://www.eureka-usd"
+  },
+  {
+   "id": "0614070",
+   "name": "Fort Bragg Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fbusd.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fbusd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0614790",
+   "name": "Galt Joint Union Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.galt.k12.ca.us/",
+    "https://www.galt.k12.ca.us/Departments/Business-Services/Inventory-Procedure/index.html",
+    "https://www.galt.k12.ca.us/Departments/Business-Services/Obsolete-Furniture--Supplies/index.html",
+    "https://www.galt.k12.ca.us/Departments/Business-Services/Risk-Management/index.html",
+    "https://www.galt.k12.ca.us/Departments/Business-Services/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0614950",
+   "name": "Gateway Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gatewayusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gatewayusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0619320",
+   "name": "Kelseyville Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.kvusd.org/",
+    "https://www.kvusd.org/district/departments/business-fiscal-services",
+    "https://www.kvusd.org/district/departments/food-services/index",
+    "https://www.kvusd.org/district/departments/human-resources/index",
+    "https://www.kvusd.org/district/departments/information-technology/index"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0619800",
+   "name": "Kingsburg Elementary Charter",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kesd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.kesd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0619950",
+   "name": "Klamath-Trinity Joint Unified",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0620460",
+   "name": "Pacifica",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pacificasd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pacificasd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0622560",
+   "name": "Loomis Union Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.loomis-usd.k12.ca.us/",
+    "https://www.loomis-usd.k12.ca.us/123240_3",
+    "https://www.loomis-usd.k12.ca.us/136383_3",
+    "https://www.loomis-usd.k12.ca.us/current-curriculum",
+    "https://www.loomis-usd.k12.ca.us/curriculum-instruction"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

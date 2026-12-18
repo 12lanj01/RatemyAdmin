@@ -613,6 +613,263 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3904785",
+   "name": "Fredericktown Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fredericktownschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fredericktownschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "3904787",
+   "name": "Kirtland Local",
+   "status": "found",
+   "pages": [
+    "https://www.kirtlandschools.org/",
+    "https://www.kirtlandschools.org/",
+    "https://www.kirtlandschools.org/Curriculum.aspx",
+    "https://www.kirtlandschools.org/PupilServices.aspx",
+    "https://www.kirtlandschools.org/SpecialEducation.aspx"
+   ],
+   "people": [
+    {
+     "name": "Kristen Schutte",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.kirtlandschools.org/PupilServices.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904790",
+   "name": "Perry Local",
+   "status": "found",
+   "pages": [
+    "https://perry-lake.org/",
+    "https://perry-lake.org/curriculum-and-instruction",
+    "https://perry-lake.org/departments",
+    "https://perry-lake.org/student-services",
+    "https://perry-lake.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Arianna Mougianis",
+     "title": "Director of Learning and Innovation",
+     "where": "district",
+     "source": "https://perry-lake.org/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Jim Chisholm",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://perry-lake.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Ann Aucelli",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://perry-lake.org/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904792",
+   "name": "Dawson-Bryant Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.db.k12.oh.us/",
+    "https://www.db.k12.oh.us/Staff.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904794",
+   "name": "Rock Hill Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rockhill.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904803",
+   "name": "Northridge Local",
+   "status": "found",
+   "pages": [
+    "https://www.northridge.k12.oh.us/",
+    "https://www.northridge.k12.oh.us/curriculum-and-instruction",
+    "https://www.northridge.k12.oh.us/departments",
+    "https://www.northridge.k12.oh.us/special-education",
+    "https://www.northridge.k12.oh.us/special-education-2"
+   ],
+   "people": [
+    {
+     "name": "Amy Warren",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.northridge.k12.oh.us/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Lauren King",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.northridge.k12.oh.us/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904807",
+   "name": "Benjamin Logan Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.benjaminlogan.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904808",
+   "name": "Indian Lake Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at http://www.indianlake.k12.oh.us/\nCall log:\nnavigating to \"http://w"
+  },
+  {
+   "id": "3904813",
+   "name": "Clearview Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.clearview.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904814",
+   "name": "Columbia Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.columbia.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Columbia Local Schools'; text: 'X LITTLE RAIDERS PRESCHOOL COPOPA ELEMENTARY SCHOOL COLUMBIA MIDDLE SCHOOL COLUMBIA HIGH SCHOOL OUR DISTRICT NEWS CALENDAR STAFF RESOURCES ATHLETICS FINALFORMS '"
+  },
+  {
+   "id": "3904815",
+   "name": "Firelands Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.firelandsschools.org/",
+    "https://www.firelandsschools.org/",
+    "https://www.firelandsschools.org/CentralOffice.aspx",
+    "https://www.firelandsschools.org/SpecialEducation.aspx",
+    "https://www.firelandsschools.org/Default.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904816",
+   "name": "Keystone Local",
+   "status": "thin_page",
+   "pages": [
+    "https://keystonelocalschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'keystonelocalschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904825",
+   "name": "Jefferson Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.west-jefferson.k12.oh.us/",
+    "https://www.west-jefferson.k12.oh.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904832",
+   "name": "Jackson-Milton Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jacksonmilton.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jacksonmilton.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "3904836",
+   "name": "South Range Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.southrange.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.southrange.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904837",
+   "name": "Springfield Local",
+   "status": "thin_page",
+   "pages": [
+    "https://springfieldspartans.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'springfieldspartans.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3904839",
+   "name": "Western Reserve Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.westernreserve.k12.oh.us/\", waiting until \"domc"
+  },
+  {
+   "id": "3904841",
+   "name": "Elgin Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.elginschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.elginschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3904842",
+   "name": "Pleasant Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.pleasant.treca.org/\nCall log:\nnavigating to \"http://www.pleasant.tre"
+  },
+  {
+   "id": "3904846",
+   "name": "Black River Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.blackriverschools.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

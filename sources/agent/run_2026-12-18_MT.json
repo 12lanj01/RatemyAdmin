@@ -464,6 +464,243 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3020790",
+   "name": "Pioneer Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://pioneerschool.us/",
+    "https://pioneerschool.us/",
+    "https://pioneerschool.us/11380_1",
+    "https://pioneerschool.us/252015_2",
+    "https://pioneerschool.us/37641_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3020880",
+   "name": "Pleasant Valley Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pleasantvalleyschoolmontana.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3021090",
+   "name": "Polson H S",
+   "status": "found",
+   "pages": [
+    "https://www.polson.k12.mt.us/",
+    "https://www.polson.k12.mt.us/departments/business-office",
+    "https://www.polson.k12.mt.us/departments/curriculum-and-instruction/index",
+    "https://www.polson.k12.mt.us/departments/facilities",
+    "https://www.polson.k12.mt.us/departments/food-services/index"
+   ],
+   "people": [
+    {
+     "name": "Tim Berg",
+     "title": "CURRICULUM DIRECTOR",
+     "where": "district",
+     "source": "https://www.polson.k12.mt.us/departments/curriculum-and-instruction/index",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3021270",
+   "name": "Poplar H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.poplarschools.com/",
+    "https://www.poplarschools.com/staffdirectory2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3021450",
+   "name": "Powell County H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pchs.dl.k12.mt.us/",
+    "https://www.pchs.dl.k12.mt.us/o/powell-county-high-school/page/curriculum",
+    "https://www.pchs.dl.k12.mt.us/staff?filter=56780"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3021540",
+   "name": "Power H S",
+   "status": "found",
+   "pages": [
+    "https://www.power.k12.mt.us/",
+    "https://www.power.k12.mt.us/",
+    "https://www.power.k12.mt.us/District/Department/4-Athletics",
+    "https://www.power.k12.mt.us/District/Department/4-Athletics-Department",
+    "https://www.power.k12.mt.us/District/Department/40-Student-Council"
+   ],
+   "people": [
+    {
+     "name": "Willie Widhalm",
+     "title": "Activities Director",
+     "where": "district",
+     "source": "https://www.power.k12.mt.us/District/Department/4-Athletics",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3021900",
+   "name": "Rapelje H S",
+   "status": "unreachable",
+   "pages": [
+    "https://rapelje.k12.mt.us/",
+    "https://rapelje.k12.mt.us/283157_2",
+    "https://rapelje.k12.mt.us/administration",
+    "http://rapelje.k12.mt.us/directory",
+    "https://rapelje.k12.mt.us/directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3021960",
+   "name": "Rau Elem",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rauschool.net/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3022110",
+   "name": "Red Lodge H S",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://mt15000219.schoolwires.net/\nCall log:\nnavigating to \"http://mt15000219.s"
+  },
+  {
+   "id": "3022260",
+   "name": "Reed Point H S",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://reedpoint.k12.mt.us/\", waiting until \"domcontentloa"
+  },
+  {
+   "id": "3022410",
+   "name": "Richey H S",
+   "status": "unreachable",
+   "pages": [
+    "https://www.richey.k12.mt.us/",
+    "https://www.richey.k12.mt.us/contact",
+    "https://www.richey.k12.mt.us/staffdirectory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3023070",
+   "name": "Roundup High School",
+   "status": "unreachable",
+   "pages": [
+    "https://www.roundup.k12.mt.us/",
+    "https://www.roundup.k12.mt.us/page/departments",
+    "https://www.roundup.k12.mt.us/page/music-department",
+    "https://www.roundup.k12.mt.us/o/rsd/staff?filter=89000"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3023400",
+   "name": "Saco H S",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sacoschools.k12.mt.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3023550",
+   "name": "Savage H S",
+   "status": "unreachable",
+   "pages": [
+    "https://www.savagepublicschool.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3023910",
+   "name": "Shelby H S",
+   "status": "unreachable",
+   "pages": [
+    "https://www.shelbypublicschools.org/",
+    "https://www.shelbypublicschools.org/page/special-education",
+    "https://www.shelbypublicschools.org/staff?filter_ids=343051",
+    "https://www.shelbypublicschools.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3023970",
+   "name": "Shepherd H S",
+   "status": "thin_page",
+   "pages": [
+    "https://www.shepherd.k12.mt.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.shepherd.k12.mt.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3024180",
+   "name": "Sheridan H S",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sheridan.k12.mt.us/",
+    "https://www.sheridan.k12.mt.us/staff.php"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3024230",
+   "name": "Sidney H S",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://mt01001320.schoolwires.net/\nCall log:\nnavigating to \"http://mt01001320.s"
+  },
+  {
+   "id": "3024330",
+   "name": "Simms H S",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3025050",
+   "name": "Stevensville H S",
+   "status": "thin_page",
+   "pages": [
+    "https://stevensvilleschools.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: ''"
   }
  ]
 }
