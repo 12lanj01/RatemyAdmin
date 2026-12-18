@@ -255,6 +255,252 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0400147",
+   "name": "Ha:san Educational Services (6369)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hasanprep.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400151",
+   "name": "New Horizon School for the Performing Arts (4366)",
+   "status": "none_listed",
+   "pages": [
+    "https://nhorizon.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400153",
+   "name": "Phoenix School of Academic Excellence The (6379)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.psae-edu.org/",
+    "https://www.psae-edu.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400154",
+   "name": "Shonto Governing Board of Education Inc. (6353)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shontoprep.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400159",
+   "name": "Tucson Preparatory School (6374)",
+   "status": "none_listed",
+   "pages": [
+    "https://tucsonprepschool.org/",
+    "https://tucsonprepschool.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400165",
+   "name": "Keystone Montessori Charter School Inc. (10878)",
+   "status": "found",
+   "pages": [
+    "https://www.keystonemontessori.com/",
+    "https://www.keystonemontessori.com/apps/pages/index.jsp?uREC_ID=4420704&type=d&pREC_ID=2655061",
+    "https://www.keystonemontessori.com/apps/contact/",
+    "https://www.keystonemontessori.com/apps/pages/index.jsp?uREC_ID=4420626&type=d&pREC_ID=2654771"
+   ],
+   "people": [
+    {
+     "name": "Stefan Linder",
+     "title": "Elementary Guide - Diamondbacks & Elementary Level Coordinator",
+     "where": "district",
+     "source": "https://www.keystonemontessori.com/apps/pages/index.jsp?uREC_ID=4420704&type=d&pREC_ID=2655061",
+     "confidence": "high"
+    },
+    {
+     "name": "Sara Oaxaca",
+     "title": "School Counselor & 504 Coordinator",
+     "where": "district",
+     "source": "https://www.keystonemontessori.com/apps/pages/index.jsp?uREC_ID=4420626&type=d&pREC_ID=2654771",
+     "confidence": "high"
+    },
+    {
+     "name": "Liza Prince",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.keystonemontessori.com/apps/pages/index.jsp?uREC_ID=4420626&type=d&pREC_ID=2654771",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400181",
+   "name": "Benchmark School Inc. (10972)",
+   "status": "found",
+   "pages": [
+    "https://www.benchmarkbobcats.org/",
+    "https://www.benchmarkbobcats.org/apps/contact",
+    "https://www.benchmarkbobcats.org/apps/staff",
+    "https://www.benchmarkbobcats.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Maribel Lerma",
+     "title": "Preschool Director",
+     "where": "district",
+     "source": "https://www.benchmarkbobcats.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400184",
+   "name": "Ball Charter Schools (Dobson) (79204)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dobsonacademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400185",
+   "name": "Pioneer Technology & Arts Academy of Arizona (4340)",
+   "status": "none_listed",
+   "pages": [
+    "https://arizona.ptaa.org/",
+    "https://arizona.ptaa.org/curriculum/",
+    "https://arizona.ptaa.org/departments/",
+    "https://arizona.ptaa.org/departments/admissions/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400187",
+   "name": "Stepping Stones Academy (10966)",
+   "status": "none_listed",
+   "pages": [
+    "http://www.steppingstonesacademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400201",
+   "name": "Pima County (4420)",
+   "status": "thin_page",
+   "pages": [
+    "http://www.pimavocational.org/"
+   ],
+   "people": [],
+   "note": "title: '404 Not Found'; text: '404 Not Found The resource requested could not be found on this server! Proudly powered by LiteSpeed Web Server Please be advised that LiteSpeed Technologies In'"
+  },
+  {
+   "id": "0400204",
+   "name": "Mountain Rose Academy Inc. (10879)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.go2rose.com/",
+    "https://www.go2rose.com/what-makes-rose-different-infographic/the-curriculum/",
+    "https://www.go2rose.com/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400205",
+   "name": "Great Expectations Academy (10974)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_SSL_UNRECOGNIZED_NAME_ALERT at http://www.geageckos.org/\nCall log:\nnavigating to \"http://www.geageck"
+  },
+  {
+   "id": "0400208",
+   "name": "Mountain Oak Charter School Inc. (78873)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mountainoakschool.org/"
+   ],
+   "people": [],
+   "note": "title: '404 Not Found'; text: '404 Not Found nginx/1.24.0 (Ubuntu)'"
+  },
+  {
+   "id": "0400210",
+   "name": "Painted Pony Ranch Charter School (10967)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.willowcreekcharter.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400211",
+   "name": "Mary Ellen Halvorson Educational Foundation. dba:  (10965)",
+   "status": "none_listed",
+   "pages": [
+    "https://tricityprep.org/",
+    "https://tricityprep.org/state-and-charter-information/",
+    "https://tricityprep.org/home-page/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400217",
+   "name": "Little Lamb Community School (79050)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.missionmontessori.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400218",
+   "name": "American Basic Schools LLC (79215)",
+   "status": "none_listed",
+   "pages": [
+    "https://burkebasicschool.com/",
+    "https://burkebasicschool.com/curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400221",
+   "name": "Kaizen Education Foundation dba South Pointe Eleme (79233)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.southpointeelem.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.southpointeelem.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "0400227",
+   "name": "Kaizen Education Foundation dba South Pointe Junio (78965)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.southpointejh.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.southpointejh.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
   }
  ]
 }

@@ -309,6 +309,310 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2904530",
+   "name": "BELL CITY R-II",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bellcity.k12.mo.us/",
+    "https://www.bellcity.k12.mo.us/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2904950",
+   "name": "BERNIE R-XIII",
+   "status": "found",
+   "pages": [
+    "https://www.bernie.k12.mo.us/",
+    "https://www.bernie.k12.mo.us/bernie-r-xiii-school-district/about-bernie-school-district/administrative-staff"
+   ],
+   "people": [
+    {
+     "name": "Kristy Bates",
+     "title": "Curriculum Director/Testing Director/MOSIS",
+     "where": "district",
+     "source": "https://www.bernie.k12.mo.us/bernie-r-xiii-school-district/about-bernie-school-district/administrative-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2904980",
+   "name": "BEVIER C-4",
+   "status": "found",
+   "pages": [
+    "https://www.bevierschools.com/"
+   ],
+   "people": [
+    {
+     "name": "Pat Cunningham",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.bevierschools.com/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2905070",
+   "name": "BILLINGS R-IV",
+   "status": "found",
+   "pages": [
+    "https://www.billings.k12.mo.us/"
+   ],
+   "people": [
+    {
+     "name": "Tad Belling",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.billings.k12.mo.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2905700",
+   "name": "BRADLEYVILLE R-I",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/bradleyviller1.com/goeagles",
+    "https://sites.google.com/bradleyviller1.com/goeagles/district/administration",
+    "https://sites.google.com/bradleyviller1.com/goeagles/district/contact-us",
+    "https://sites.google.com/bradleyviller1.com/goeagles/district/virtual-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2905730",
+   "name": "DELTA C-7",
+   "status": "found",
+   "pages": [
+    "http://www.deltac7.k12.mo.us/",
+    "http://www.deltac7.k12.mo.us/Extended%20Web%20Pages/Administration/admin.html",
+    "http://www.deltac7.k12.mo.us/Extended%20Web%20Pages/Contact%20Us/Contact.html"
+   ],
+   "people": [
+    {
+     "name": "Emily Strother",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "http://www.deltac7.k12.mo.us/Extended%20Web%20Pages/Contact%20Us/Contact.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2905790",
+   "name": "ADAIR CO. R-II",
+   "status": "none_listed",
+   "pages": [
+    "https://brashear.k12.mo.us/en-US",
+    "https://brashear.k12.mo.us/en-US/pages/21a9085f-bb8b-48c1-a063-02cdaf9d693b"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2905820",
+   "name": "BRAYMER C-4",
+   "status": "thin_page",
+   "pages": [
+    "https://braymerbobcats.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'braymerbobcats.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "2905850",
+   "name": "BRECKENRIDGE R-I",
+   "status": "none_listed",
+   "pages": [
+    "https://breckenridger1.org/wordpress/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2905910",
+   "name": "BRONAUGH R-VII",
+   "status": "none_listed",
+   "pages": [
+    "http://www.bronaughschools.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2906000",
+   "name": "LINN CO. R-I",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://linnr1.k12.mo.us/\nCall log:\nnavigating to \"http://linnr1.k12.mo.us/\", wa"
+  },
+  {
+   "id": "2906030",
+   "name": "BRUNSWICK R-II",
+   "status": "found",
+   "pages": [
+    "https://www.brunswick.k12.mo.us/",
+    "https://www.brunswick.k12.mo.us/vnews/display.v/SEC/District%7CSpecial%20Services%20Department"
+   ],
+   "people": [
+    {
+     "name": "Cara Engelbrecht",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.brunswick.k12.mo.us/vnews/display.v/SEC/District%7CSpecial%20Services%20Department",
+     "confidence": "high"
+    },
+    {
+     "name": "Suzie Schuchmann",
+     "title": "Process Coordinator",
+     "where": "district",
+     "source": "https://www.brunswick.k12.mo.us/vnews/display.v/SEC/District%7CSpecial%20Services%20Department",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2906090",
+   "name": "BUCKLIN R-II",
+   "status": "thin_page",
+   "pages": [
+    "http://bucklin.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "title: 'Error 404 (Not Found)!!1'; text: '404. That\u2019s an error. The requested URL / was not found on this server. That\u2019s all we know.'"
+  },
+  {
+   "id": "2906150",
+   "name": "COOPER CO. R-IV",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bunceton.k12.mo.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2906170",
+   "name": "BUNKER R-III",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bunkerr3.k12.mo.us/",
+    "https://www.bunkerr3.k12.mo.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2906450",
+   "name": "CAINSVILLE R-I",
+   "status": "found",
+   "pages": [
+    "https://www.cainsville.k12.mo.us/",
+    "https://www.cainsville.k12.mo.us/contact-us",
+    "https://www.cainsville.k12.mo.us/district/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Tamie Miller",
+     "title": "DIRECTOR OF SPECIAL EDUCATION/ ASSISTANT ELEMENTARY PRINCIPAL",
+     "where": "district",
+     "source": "https://www.cainsville.k12.mo.us/district/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashten Thompson",
+     "title": "AG/ FFA ADVISOR/ATHLETIC DIRECTOR",
+     "where": "district",
+     "source": "https://www.cainsville.k12.mo.us/district/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angie Thompson",
+     "title": "SPECIAL EDUCATION /AFTER SCHOOL PROGRAM COORDINATOR/VARSITY SOFTBALL",
+     "where": "district",
+     "source": "https://www.cainsville.k12.mo.us/district/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2907080",
+   "name": "CANTON R-V",
+   "status": "found",
+   "pages": [
+    "https://www.canton.k12.mo.us/",
+    "https://www.canton.k12.mo.us/page/administration",
+    "https://www.canton.k12.mo.us/page/leadership-team",
+    "https://www.canton.k12.mo.us/page/special-education",
+    "https://www.canton.k12.mo.us/page/special-education1"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Jensen Vratney",
+     "title": "Special Education Teacher / Director",
+     "where": "Canton Elementary",
+     "source": "https://www.canton.k12.mo.us/page/special-education1",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2908320",
+   "name": "JOHNSON CO. R-VII",
+   "status": "none_listed",
+   "pages": [
+    "https://www.crestridge.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2908430",
+   "name": "CHADWICK R-I",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.chadwick.k12.mo.us/\", waiting until \"domcontent"
+  },
+  {
+   "id": "2908490",
+   "name": "OSAGE CO. R-I",
+   "status": "found",
+   "pages": [
+    "https://www.chamois.k12.mo.us/",
+    "https://www.chamois.k12.mo.us/vnews/display.v/SEC/District%20Information%7CCentral%20Office",
+    "https://www.chamois.k12.mo.us/vnews/display.v/SEC/District%20Information%7CCentral%20Office%3E%3EBest%2C%20Lyle",
+    "https://www.chamois.k12.mo.us/vnews/display.v/SEC/District%20Information%7CCentral%20Office%3E%3EKeilholz%2C%20Jennifer",
+    "https://www.chamois.k12.mo.us/vnews/display.v/SEC/District%20Information%7CSpecial%20Services"
+   ],
+   "people": [
+    {
+     "name": "Trammell, Angie",
+     "title": "Dir. Special Services",
+     "where": "district",
+     "source": "https://www.chamois.k12.mo.us/vnews/display.v/SEC/District%20Information%7CSpecial%20Services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

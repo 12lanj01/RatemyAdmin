@@ -335,6 +335,270 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.oradistrict.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "2600295",
+   "name": "Crescent Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://www.crescentacademycharterschool.com/site/index.asp"
+   ],
+   "people": [],
+   "note": "title: 'Page Not Found'; text: '404 - Page Not Found The page you are looking for might have been removed, had its name changed, or is temporarily unavailable. Visit the Homepage'"
+  },
+  {
+   "id": "2600306",
+   "name": "Bridge Academy",
+   "status": "found",
+   "pages": [
+    "https://www.gee-edu.com/schools/bridgeeast/index",
+    "https://www.gee-edu.com/schools/bridgeeast/curriculum/great-start-readiness-program-gsrp",
+    "https://www.gee-edu.com/schools/bridgeeast/curriculum/index",
+    "https://www.gee-edu.com/schools/bridgeeast/curriculum/specific-learning-disability",
+    "https://www.gee-edu.com/schools/bridgeeast/index"
+   ],
+   "people": [
+    {
+     "name": "Sandy Norton",
+     "title": "Special Education Coordinators for all schools",
+     "where": "district",
+     "source": "https://www.gee-edu.com/schools/bridgeeast/curriculum/specific-learning-disability",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Mamoun Alhassan",
+     "title": "Academy 504 Coordinators",
+     "where": "district",
+     "source": "https://www.gee-edu.com/schools/bridgeeast/curriculum/specific-learning-disability",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600952",
+   "name": "University Preparatory Science and Math (PSAD)",
+   "status": "thin_page",
+   "pages": [
+    "https://uprepschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'uprepschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "2600961",
+   "name": "University Preparatory Art & Design",
+   "status": "thin_page",
+   "pages": [
+    "https://www.uprepschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.uprepschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2600986",
+   "name": "American International Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.americanintlacademy.com/",
+    "https://www.americanintlacademy.com/curriculum",
+    "https://www.americanintlacademy.com/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601029",
+   "name": "Muskegon Heights Public School Academy System",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mhtigers.org//",
+    "https://www.mhtigers.org/about-us/central-office/",
+    "https://www.mhtigers.org/about-us/central-office/central-office-staff/",
+    "https://www.mhtigers.org/about-us/central-office/special-education/",
+    "https://www.mhtigers.org/parents/curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601139",
+   "name": "Lincoln-King Adams-Young Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://cornerstoneschools.org/school/adams-young-academy/",
+    "https://cornerstoneschools.org/leadership/",
+    "https://cornerstoneschools.org/school/adams-young-academy/",
+    "https://cornerstoneschools.org/blog/meet-our-team/",
+    "https://cornerstoneschools.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601920",
+   "name": "Addison Community Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://addisonschools.us/\", waiting until \"domcontentloade"
+  },
+  {
+   "id": "2602010",
+   "name": "Akron-Fairgrove Schools",
+   "status": "found",
+   "pages": [
+    "https://www.akronfairgrove.org/",
+    "https://www.akronfairgrove.org/",
+    "https://www.akronfairgrove.org/Jr_Sr_High/staff_directory",
+    "https://www.akronfairgrove.org/district_office",
+    "https://www.akronfairgrove.org/district_office/AERDistrictOffice"
+   ],
+   "people": [
+    {
+     "name": "Andrew Beauvais",
+     "title": "MTSS Coordinator",
+     "where": "A-F Jr/Sr High School",
+     "source": "https://www.akronfairgrove.org/Jr_Sr_High/staff_directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2602670",
+   "name": "Almont Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.almontschools.org/",
+    "https://www.almontschools.org/departments",
+    "https://www.almontschools.org/departments/behavior_specialist",
+    "https://www.almontschools.org/departments/community_partners"
+   ],
+   "people": [],
+   "note": "skip https://www.almontschools.org/departments/behavior_specialist/consent_form: Error; "
+  },
+  {
+   "id": "2603540",
+   "name": "Atherton Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.athertonschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2603600",
+   "name": "Au Gres-Sims School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ags-schools.org/",
+    "https://www.ags-schools.org/page/literacy-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2603810",
+   "name": "Baldwin Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.baldwin.k12.mi.us/",
+    "https://www.baldwin.k12.mi.us/article/2437237",
+    "https://www.baldwin.k12.mi.us/browse/129731",
+    "https://www.baldwin.k12.mi.us/page/intense-student-support-network",
+    "https://www.baldwin.k12.mi.us/page/leadership-network"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2604170",
+   "name": "Bath Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bathschools.net/",
+    "https://www.bathschools.net/article/2375321"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2604500",
+   "name": "Beecher Community School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.beecherschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2606000",
+   "name": "Blissfield Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.blissfieldschools.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2606270",
+   "name": "Bloomingdale Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bdalecards.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2606720",
+   "name": "Breitung Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kingsford.org/",
+    "http://www.kingsford.org/217879_2",
+    "https://www.kingsford.org/217879_2",
+    "https://www.kingsford.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2606840",
+   "name": "Bridgman Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bridgmanschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bridgmanschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2606960",
+   "name": "Bronson Community School District",
+   "status": "found",
+   "pages": [
+    "https://www.bronsonschools.org/",
+    "https://www.bronsonschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Adrienne Castle",
+     "title": "Central Office Administrative Assistant/Pupil Accounting Coordinator",
+     "where": "district",
+     "source": "https://www.bronsonschools.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

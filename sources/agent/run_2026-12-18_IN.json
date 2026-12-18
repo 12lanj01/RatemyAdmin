@@ -319,6 +319,329 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.lighthouse-academies.org/schools/garyla/\nCall log:\nnavigating to \"ht"
+  },
+  {
+   "id": "1800054",
+   "name": "East Chicago Lighthouse Charter",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.lighthouse-academies.org/schools/eclcs/\nCall log:\nnavigating to \"htt"
+  },
+  {
+   "id": "1800057",
+   "name": "Avondale Meadows Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://avondalemeadowsacademy.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800058",
+   "name": "Herron Charter",
+   "status": "thin_page",
+   "pages": [
+    "https://www.herronhighschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.herronhighschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "1800061",
+   "name": "Geist Montessori Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://gmacademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800064",
+   "name": "Indianapolis Metropolitan High Sch",
+   "status": "found",
+   "pages": [
+    "https://indianapolismet.org/",
+    "https://indianapolismet.org/directory/"
+   ],
+   "people": [
+    {
+     "name": "Jasmine Patterson",
+     "title": "Social Emotional Learning Coordinator",
+     "where": "Indianapolis Metropolitan High School",
+     "source": "https://indianapolismet.org/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Cole Parsley",
+     "title": "Athletic Director",
+     "where": "Indianapolis Metropolitan High School",
+     "source": "https://indianapolismet.org/directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800065",
+   "name": "Renaissance Academy Charter School",
+   "status": "found",
+   "pages": [
+    "https://www.rschool.net/",
+    "https://www.rschool.net/philosophy/vision/",
+    "https://www.rschool.net/meet-the-staff/"
+   ],
+   "people": [
+    {
+     "name": "Vicki McHugh",
+     "title": "Director of Students",
+     "where": "district",
+     "source": "https://www.rschool.net/meet-the-staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800067",
+   "name": "IN Math & Science Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.imsaindy.org/",
+    "https://www.imsaindy.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800071",
+   "name": "Aspire Charter Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/aspire",
+    "https://www.nhaschools.com/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800077",
+   "name": "Anderson Preparatory Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.goapa.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800078",
+   "name": "Old National Trail Spec Serv Coop",
+   "status": "thin_page",
+   "pages": [
+    "https://forsale.godaddy.com/forsale/www.oldnationaltrail.com?utm_source=TDFS_BINNS2&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns2_base&traffic_type=TDFS_BINNS2&traffic_id=binns2&"
+   ],
+   "people": [],
+   "note": "title: 'Access Denied'; text: 'Access Denied You don\\'t have permission to access \"http://forsale.godaddy.com/forsale/www.oldnationaltrail.com?\" on this server. Reference #18.d1951eb8.17975610'"
+  },
+  {
+   "id": "1800082",
+   "name": "Hammond Academy of Science & Tech",
+   "status": "found",
+   "pages": [
+    "https://hast.k12.in.gov/",
+    "https://hast.k12.in.gov/contact-us/",
+    "https://hast.k12.in.gov/staff-directory-2-0/"
+   ],
+   "people": [
+    {
+     "name": "DANIELLE LOPEZ",
+     "title": "DIRECTOR OF SPECIAL PROGRAMS/ STAFF BOARD MEMBER",
+     "where": "district",
+     "source": "https://hast.k12.in.gov/staff-directory-2-0/",
+     "confidence": "high"
+    },
+    {
+     "name": "WALTER WOGHIREN",
+     "title": "DEAN OF DISCIPLINE/ATHLETIC DIRECTOR",
+     "where": "district",
+     "source": "https://hast.k12.in.gov/staff-directory-2-0/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800083",
+   "name": "The Bloomington Project School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.theprojectschool.org/",
+    "https://www.theprojectschool.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800086",
+   "name": "Paramount Brookside",
+   "status": "thin_page",
+   "pages": [
+    "https://www.paramountindy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.paramountindy.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1800088",
+   "name": "Discovery Charter School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')\n    at eval (eval at evaluate (:234:30), "
+  },
+  {
+   "id": "1800093",
+   "name": "Excel Center - Michigan Street",
+   "status": "none_listed",
+   "pages": [
+    "https://excelcenter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800094",
+   "name": "IN Math & Science Academy - North",
+   "status": "found",
+   "pages": [
+    "https://north.imsaindy.org/",
+    "https://north.imsaindy.org/apps/pages/index.jsp?uREC_ID=2779229&type=d&pREC_ID=2273755",
+    "https://north.imsaindy.org/apps/contact/",
+    "https://north.imsaindy.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Artemis Aghvami",
+     "title": "EB/ELL Coordinator",
+     "where": "district",
+     "source": "https://north.imsaindy.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Elif Erdogan",
+     "title": "Director of College and Career Counseling",
+     "where": "district",
+     "source": "https://north.imsaindy.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Eyup Erdogan",
+     "title": "Regional STEM & CYSP Coordinator",
+     "where": "district",
+     "source": "https://north.imsaindy.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jermaine Dunigan",
+     "title": "EL Coordinator",
+     "where": "district",
+     "source": "https://north.imsaindy.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Derek Hakes",
+     "title": "EL Coordinator",
+     "where": "district",
+     "source": "https://north.imsaindy.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Crowder",
+     "title": "APSC K-6 and DEI Coordinator",
+     "where": "district",
+     "source": "https://north.imsaindy.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Halie Griffin",
+     "title": "6th ELA/Social Studies Teacher , ELA Lead, CYSP Coordinator",
+     "where": "district",
+     "source": "https://north.imsaindy.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Angelis Ruiz",
+     "title": "Social Worker / PBIS Coordinator",
+     "where": "district",
+     "source": "https://north.imsaindy.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Terrence Johnson",
+     "title": "PE / Health Teacher & Athletic Director",
+     "where": "district",
+     "source": "https://north.imsaindy.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800098",
+   "name": "Indiana Connections Academy 7-12",
+   "status": "none_listed",
+   "pages": [
+    "https://www.connectionsacademy.com/indiana-online-school/",
+    "https://www.connectionsacademy.com/indiana-online-school/academics/",
+    "https://www.connectionsacademy.com/indiana-online-school/academics/curriculum/",
+    "https://www.connectionsacademy.com/indiana-online-school/academics/special-education/",
+    "https://www.connectionsacademy.com/about/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800099",
+   "name": "Rock Creek Community Academy",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.rccasi.net/\nCall log:\nnavigating to \"http://www.rccasi.net/\", waitin"
+  },
+  {
+   "id": "1800101",
+   "name": "Career Academy High School",
+   "status": "none_listed",
+   "pages": [
+    "https://careeracademysb.com/",
+    "https://careeracademysb.com/latest_news_events/career-academy-students-intern-at-university-of-notre-dames-aerospace-department-contribute-to-graduate-level-research/",
+    "https://careeracademysb.com/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800102",
+   "name": "Gary Middle College",
+   "status": "none_listed",
+   "pages": [
+    "http://www.geoacademies.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

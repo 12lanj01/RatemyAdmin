@@ -342,6 +342,378 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1700223",
+   "name": "Okaw Valley CUSD 302",
+   "status": "none_listed",
+   "pages": [
+    "https://www.okawvalley.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700310",
+   "name": "West Carroll CUSD 314",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wc314.org/",
+    "https://www.wc314.org/staffdirectory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700330",
+   "name": "Prairieview-Ogden CCSD 197",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pvo.k12.il.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700332",
+   "name": "Schuyler-Industry CUSD 5",
+   "status": "found",
+   "pages": [
+    "https://www.sid5.com/",
+    "https://www.sid5.com/directory"
+   ],
+   "people": [
+    {
+     "name": "Jeff Ackman",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.sid5.com/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Christy Glick",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.sid5.com/directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1701387",
+   "name": "Western CUSD 12",
+   "status": "found",
+   "pages": [
+    "https://www.westerncusd12.org/",
+    "https://www.westerncusd12.org/schools/early-childhood/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Eileen Malone",
+     "title": "Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.westerncusd12.org/schools/early-childhood/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1703300",
+   "name": "Alden Hebron SD 19",
+   "status": "found",
+   "pages": [
+    "https://www.alden-hebron.org/",
+    "https://www.alden-hebron.org/page/special-education",
+    "https://www.alden-hebron.org/page/powerschool-account-info"
+   ],
+   "people": [
+    {
+     "name": "Katie Beck",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.alden-hebron.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1703690",
+   "name": "Amboy CUSD 272",
+   "status": "none_listed",
+   "pages": [
+    "https://www.amboy.net/",
+    "https://www.amboy.net/13220"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1703750",
+   "name": "Anna CCSD 37",
+   "status": "found",
+   "pages": [
+    "https://www.anna37.com/",
+    "https://www.anna37.com/page/administration"
+   ],
+   "people": [
+    {
+     "name": "Angela Clay",
+     "title": "Special Education Coordinator",
+     "where": "Davie/Jr High",
+     "source": "https://www.anna37.com/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Clay",
+     "title": "Assistant Principal, Special Education Coordinator",
+     "where": "Lincoln",
+     "source": "https://www.anna37.com/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Rob Lannom",
+     "title": "Assistant Principal/Athletic Director",
+     "where": "Davie/Jr High",
+     "source": "https://www.anna37.com/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1703990",
+   "name": "Argenta-Oreana CUSD 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.argenta-oreana.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1704440",
+   "name": "Astoria CUSD 1",
+   "status": "found",
+   "pages": [
+    "https://acusd1.org/",
+    "https://acusd1.org/special-education",
+    "https://acusd1.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Casey Welscher",
+     "title": "School Special Education Director",
+     "where": "district",
+     "source": "https://acusd1.org/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Carithers",
+     "title": "Academic Advisor/Student Health Coordinator",
+     "where": "district",
+     "source": "https://acusd1.org/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Betsy Wujek",
+     "title": "Assistant Cooperative Special Education Director",
+     "where": "district",
+     "source": "https://acusd1.org/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Leyona Wiley",
+     "title": "Cooperative Special Education Director",
+     "where": "district",
+     "source": "https://acusd1.org/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Casey Welscher",
+     "title": "ElementaryPrincipal/Special Education Coordinator",
+     "where": "district",
+     "source": "https://acusd1.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Carithers",
+     "title": "Academic Advisor / Student Health Coordinator/Homeless Liaison/504 Coordinator",
+     "where": "district",
+     "source": "https://acusd1.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Dagain Reneau",
+     "title": "LEAP Coordinator",
+     "where": "district",
+     "source": "https://acusd1.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1704560",
+   "name": "Atwood Heights SD 125",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ahsd125.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ahsd125.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "1705430",
+   "name": "Beecher CUSD 200U",
+   "status": "found",
+   "pages": [
+    "https://www.beecher200u.org/",
+    "https://www.beecher200u.org/bescurriculummaps",
+    "https://www.beecher200u.org/bhscurriculummaps",
+    "https://www.beecher200u.org/bjhscurriculummaps",
+    "https://www.beecher200u.org/specialedservices"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Dawn Compton",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.beecher200u.org/specialedservices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1705820",
+   "name": "Bement CUSD 5",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bement.k12.il.us/",
+    "https://www.bement.k12.il.us/article/3653588",
+    "https://www.bement.k12.il.us/page/student-support-services",
+    "https://www.bement.k12.il.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1705910",
+   "name": "Bensenville SD 2",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bsd2.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bsd2.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1706270",
+   "name": "Big Hollow SD 38",
+   "status": "found",
+   "pages": [
+    "https://www.bighollow.us/",
+    "https://www.bighollow.us/134638_2",
+    "https://www.bighollow.us/78345_2",
+    "https://www.bighollow.us/131141_2",
+    "https://www.bighollow.us/23174"
+   ],
+   "people": [
+    {
+     "name": "Kira DeNovo",
+     "title": "Coordinator for Student Services",
+     "where": "district",
+     "source": "https://www.bighollow.us/78345_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1706390",
+   "name": "Bismarck Henning CUSD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bismarck.k12.il.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1706450",
+   "name": "Bloomingdale SD 13",
+   "status": "found",
+   "pages": [
+    "https://www.sd13.org/",
+    "https://www.sd13.org/apps/pages/index.jsp?uREC_ID=2765423&type=d",
+    "https://www.sd13.org/",
+    "https://www.sd13.org/apps/pages/index.jsp?uREC_ID=2764260&type=d&pREC_ID=2319553"
+   ],
+   "people": [
+    {
+     "name": "Maureen Kidd",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.sd13.org/apps/pages/index.jsp?uREC_ID=2765423&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Gabany",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.sd13.org/apps/pages/index.jsp?uREC_ID=2764260&type=d&pREC_ID=2319553",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1706600",
+   "name": "Scott-Morgan CUSD 2",
+   "status": "found",
+   "pages": [
+    "https://www.bluffs-school.com/",
+    "https://www.bluffs-school.com/documents/district/financials/administrative-salary/705774",
+    "https://www.bluffs-school.com/page/contact-us",
+    "https://www.bluffs-school.com/staff"
+   ],
+   "people": [
+    {
+     "name": "BENTLEY LANDESS",
+     "title": "Student Success Coordinator",
+     "where": "district",
+     "source": "https://www.bluffs-school.com/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1706930",
+   "name": "Bradley SD 61",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bradleyschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bradleyschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "1707440",
+   "name": "Brownstown CUSD 201",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bcusd201.com/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

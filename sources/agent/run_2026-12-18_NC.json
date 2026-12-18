@@ -425,6 +425,133 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3700167",
+   "name": "DAC Education Services (fka Div Prisons)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dac.nc.gov/divisions-and-sections/education-services-0",
+    "https://www.dac.nc.gov/contact-ncdac-recruiter",
+    "https://www.dac.nc.gov/about-us/leadership",
+    "https://www.dac.nc.gov/divisions-and-sections/administration",
+    "https://www.dac.nc.gov/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700027",
+   "name": "Carter G Woodson School",
+   "status": "found",
+   "pages": [
+    "https://www.cartergwoodsonschool.org/",
+    "https://www.cartergwoodsonschool.org/directory",
+    "https://www.cartergwoodsonschool.org/mock-trial",
+    "https://www.cartergwoodsonschool.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Kendral Flowers",
+     "title": "Director of School Transformation & Academic Excellence",
+     "where": "district",
+     "source": "https://www.cartergwoodsonschool.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Karen Dubois-Maddix",
+     "title": "EC Director",
+     "where": "district",
+     "source": "https://www.cartergwoodsonschool.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Dayset Dominguez",
+     "title": "EL Director/Teacher (7-12)",
+     "where": "district",
+     "source": "https://www.cartergwoodsonschool.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Bryant McCorkle",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.cartergwoodsonschool.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Chelsea Wiggins",
+     "title": "Sustainability Innovation & Agriculture Director",
+     "where": "district",
+     "source": "https://www.cartergwoodsonschool.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700317",
+   "name": "Mountain Island Charter",
+   "status": "found",
+   "pages": [
+    "https://www.micharter.org/",
+    "https://www.micharter.org/apps/staff/",
+    "https://www.micharter.org/apps/pages/index.jsp?uREC_ID=229679&type=d&pREC_ID=2591674"
+   ],
+   "people": [
+    {
+     "name": "Leah Bennett",
+     "title": "Director of Athletics MS/LS/MS Volleyball Head Coach",
+     "where": "district",
+     "source": "https://www.micharter.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Matt Steger",
+     "title": "High School Athletic Director",
+     "where": "district",
+     "source": "https://www.micharter.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3705072",
+   "name": "Eastern NC School for the Deaf",
+   "status": "found",
+   "pages": [
+    "http://www.encsd.net/",
+    "http://www.encsd.net/about-us/staff-directory",
+    "http://www.encsd.net/about-us/departments",
+    "http://www.encsd.net/about-us/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Richael Durdin",
+     "title": "EC Program Coordinator",
+     "where": "district",
+     "source": "http://www.encsd.net/about-us/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tasha Sneed",
+     "title": "CTE Coordinator",
+     "where": "district",
+     "source": "http://www.encsd.net/about-us/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jolly Manning",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "http://www.encsd.net/about-us/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

@@ -310,6 +310,352 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_EMPTY_RESPONSE at http://shirley.k12.ar.us/\nCall log:\nnavigating to \"http://shirley.k12.ar.us/\", wai"
+  },
+  {
+   "id": "0512480",
+   "name": "SLOAN HENDRIX SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sloan-hendrix.com/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0512570",
+   "name": "SOUTH SIDE SCHOOL DISTRICT (Van Buren)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://ssbb.k12.ar.us/\nCall log:\nnavigating to \"http://ssbb.k12.ar.us/\", waitin"
+  },
+  {
+   "id": "0512630",
+   "name": "SPRING HILL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.shbears.org/",
+    "https://www.shbears.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Presley Capps",
+     "title": "Distance Learning Coordinator, Teacher",
+     "where": "district",
+     "source": "https://www.shbears.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: TimeoutError; "
+  },
+  {
+   "id": "0513560",
+   "name": "VIOLA SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.violalonghorns.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0514020",
+   "name": "WESTSIDE SCHOOL DISTRICT (Johnson)",
+   "status": "found",
+   "pages": [
+    "https://www.westsiderebels.net/",
+    "https://www.westsiderebels.net/page/curriculum",
+    "https://www.westsiderebels.net/staff"
+   ],
+   "people": [
+    {
+     "name": "AMANDA CANADY",
+     "title": "ABC - Director",
+     "where": "Johnson County Westside Elementary",
+     "source": "https://www.westsiderebels.net/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0514040",
+   "name": "WEST SIDE SCHOOL DISTRICT (Cleburne)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westsideeagles.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0514370",
+   "name": "WONDERVIEW SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.wonderviewschools.org/",
+    "https://www.wonderviewschools.org/page/administration"
+   ],
+   "people": [
+    {
+     "name": "Coach Jerod Squires",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.wonderviewschools.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Hannah Hanna",
+     "title": "Preschool Director",
+     "where": "district",
+     "source": "https://www.wonderviewschools.org/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0514400",
+   "name": "WOODLAWN SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.whsbears.org/",
+    "https://www.whsbears.org/article/2683498",
+    "https://www.whsbears.org/article/2715121",
+    "https://www.whsbears.org/staff"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0514502",
+   "name": "ARKANSAS SCHOOL FOR THE DEAF AND BLIND",
+   "status": "none_listed",
+   "pages": [
+    "https://ardb.ade.arkansas.gov/",
+    "https://ardb.ade.arkansas.gov/",
+    "https://ardb.ade.arkansas.gov/Academics/instructional-departments",
+    "https://ardb.ade.arkansas.gov/StateRequiredInfo/teacher-and-administrator-recruitment-and-retention-plan"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500061",
+   "name": "IMBODEN CHARTER SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.imbodencharter.com/\nCall log:\nnavigating to \"http://www.imbodenchart"
+  },
+  {
+   "id": "0500407",
+   "name": "GRADUATE ARKANSAS CHARTER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.graduatearkansas.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500417",
+   "name": "ARKANSAS CONNECTIONS ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://www.connectionsacademy.com/arkansas-virtual-school/",
+    "https://www.connectionsacademy.com/arkansas-virtual-school/academics/",
+    "https://www.connectionsacademy.com/arkansas-virtual-school/academics/curriculum/",
+    "https://www.connectionsacademy.com/arkansas-virtual-school/academics/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Audra Titsworth",
+     "title": "Assistant Director of Special Services",
+     "where": "district",
+     "source": "https://www.connectionsacademy.com/arkansas-virtual-school/academics/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Decker",
+     "title": "Assistant Director of Special Populations",
+     "where": "district",
+     "source": "https://www.connectionsacademy.com/arkansas-virtual-school/academics/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500418",
+   "name": "FUTURE SCHOOL OF FORT SMITH",
+   "status": "found",
+   "pages": [
+    "https://fsfuture.org/",
+    "https://fsfuture.org/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Cristin Winters",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://fsfuture.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Allison Montiel",
+     "title": "Internship Director",
+     "where": "district",
+     "source": "https://fsfuture.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nathaniel Wray",
+     "title": "Math/Technology Coordinator",
+     "where": "district",
+     "source": "https://fsfuture.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Patrick Belk",
+     "title": "Computer Science/Advisory and Community Service Coordinator",
+     "where": "district",
+     "source": "https://fsfuture.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500421",
+   "name": "SCHOLARMADE ACHIEVEMENT PLACE OF ARKANSAS",
+   "status": "none_listed",
+   "pages": [
+    "http://www.scholarmade.org/",
+    "https://www.scholarmade.org/contact/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500440",
+   "name": "WESTWIND SCHOOL FOR PERFORMING ARTS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.thewestwindschool.org/",
+    "https://www.thewestwindschool.org/page/about-our-curriculum",
+    "https://www.thewestwindschool.org/page/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0512930",
+   "name": "STRONG HUTTIG SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://strong.k12.ar.us/",
+    "https://strong.k12.ar.us/168875_3",
+    "https://strong.k12.ar.us/administration",
+    "https://strong.k12.ar.us/administration-directory"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0514497",
+   "name": "SCHOOL FOR ADVANCED STUDIES-NORTHWEST ARKANSAS",
+   "status": "none_listed",
+   "pages": [
+    "https://schoolsforadvancedstudies.org/",
+    "https://schoolsforadvancedstudies.org/curriculum/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0514499",
+   "name": "ACADEMIES OF MATH AND SCIENCE",
+   "status": "found",
+   "pages": [
+    "https://www.amsschools.org/",
+    "https://www.amsschools.org/apps/pages/index.jsp?uREC_ID=1226783&type=d&pREC_ID=1460471",
+    "https://www.amsschools.org/apps/pages/index.jsp?uREC_ID=1242676&type=d&pREC_ID=2404824",
+    "https://www.amsschools.org/apps/pages/index.jsp?uREC_ID=1226783&type=d&pREC_ID=2356047"
+   ],
+   "people": [
+    {
+     "name": "Natalie Trainor",
+     "title": "Director Exceptional Student Services",
+     "where": "district",
+     "source": "https://www.amsschools.org/apps/pages/index.jsp?uREC_ID=1226783&type=d&pREC_ID=1460471",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Evan D. Faulkner-Hayes",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.amsschools.org/apps/pages/index.jsp?uREC_ID=1226783&type=d&pREC_ID=1460471",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Horta",
+     "title": "Assistant Director ESS",
+     "where": "district",
+     "source": "https://www.amsschools.org/apps/pages/index.jsp?uREC_ID=1242676&type=d&pREC_ID=2404824",
+     "confidence": "high"
+    },
+    {
+     "name": "Phil Meilahn",
+     "title": "Regional ESS Coordinator (Desert Sky, Glendale, Peoria)",
+     "where": "district",
+     "source": "https://www.amsschools.org/apps/pages/index.jsp?uREC_ID=1242676&type=d&pREC_ID=2404824",
+     "confidence": "high"
+    },
+    {
+     "name": "Atlas Attanasio",
+     "title": "Regional ESS Coordinator (Avondale, Flower, South Mountain)",
+     "where": "district",
+     "source": "https://www.amsschools.org/apps/pages/index.jsp?uREC_ID=1242676&type=d&pREC_ID=2404824",
+     "confidence": "high"
+    },
+    {
+     "name": "Mitchel Mead",
+     "title": "Regional ESS Coordinator (Camelback, MASSA, Prince)",
+     "where": "district",
+     "source": "https://www.amsschools.org/apps/pages/index.jsp?uREC_ID=1242676&type=d&pREC_ID=2404824",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0514500",
+   "name": "INSTITUTE FOR THE CREATIVE ARTS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.icafortsmith.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0500005",
+   "name": "OZARKS UNLIMITED RESOURCES EDUCATION SERVICE COOPERATIVE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oursc.k12.ar.us/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
   }
  ]
 }

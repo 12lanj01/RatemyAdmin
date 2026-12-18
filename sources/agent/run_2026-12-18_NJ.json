@@ -293,6 +293,331 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3415240",
+   "name": "South Hackensack School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.shmemorial.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.shmemorial.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3415270",
+   "name": "South Harrison Township School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.southharrison.k12.nj.us/\nCall log:\nnavigating to \"http://www.southha"
+  },
+  {
+   "id": "3415600",
+   "name": "Spring Lake Heights School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.slheights.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3415660",
+   "name": "Springfield Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.springfieldschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.springfieldschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3415720",
+   "name": "Stanhope School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3415930",
+   "name": "Sussex County Technical School District",
+   "status": "found",
+   "pages": [
+    "https://www.sussextech.org/",
+    "https://www.sussextech.org/apps/pages/index.jsp?uREC_ID=4406971&type=d&pREC_ID=2637693",
+    "https://www.sussextech.org/apps/staff",
+    "https://www.sussextech.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Lisa Schneider",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.sussextech.org/apps/pages/index.jsp?uREC_ID=4406971&type=d&pREC_ID=2637693",
+     "confidence": "high"
+    },
+    {
+     "name": "Sean Truesdell",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.sussextech.org/apps/pages/index.jsp?uREC_ID=4406971&type=d&pREC_ID=2637693",
+     "confidence": "high"
+    },
+    {
+     "name": "Suzanne Sarner",
+     "title": "Director of the Student Center",
+     "where": "district",
+     "source": "https://www.sussextech.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen Longstaff",
+     "title": "Library Media Center Media Coordinator",
+     "where": "district",
+     "source": "https://www.sussextech.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Gillian Matos",
+     "title": "Student Center Recreation Coordinator / Student Center",
+     "where": "district",
+     "source": "https://www.sussextech.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3416350",
+   "name": "Union Beach Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.unionbeachschools.org/",
+    "https://www.unionbeachschools.org/apps/pages/index.jsp?uREC_ID=1585756&type=d&pREC_ID=1712091",
+    "https://www.unionbeachschools.org/apps/pages/index.jsp?uREC_ID=1585756&type=d&pREC_ID=1712110",
+    "https://www.unionbeachschools.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Gene Crimoli",
+     "title": "Director of Curriculum / Dean of Students",
+     "where": "district",
+     "source": "https://www.unionbeachschools.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3416590",
+   "name": "UPPER PITTSGROVE TWP School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3416870",
+   "name": "Wallkill Valley Regional High School",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3417340",
+   "name": "Wenonah  Boro School District",
+   "status": "found",
+   "pages": [
+    "https://www.wenonahsd.org/",
+    "https://www.wenonahsd.org/special-services",
+    "https://www.wenonahsd.org/about/",
+    "https://www.wenonahsd.org/basic-skills",
+    "https://www.wenonahsd.org/staff/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Lyndi Sheehan",
+     "title": "Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.wenonahsd.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Patricia Larsen-Christine",
+     "title": "Anti-Bullying Specialist School Climate State Coordinator",
+     "where": "district",
+     "source": "https://www.wenonahsd.org/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ms. Kristine Height",
+     "title": "CST Director",
+     "where": "district",
+     "source": "https://www.wenonahsd.org/staff/",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3417400",
+   "name": "West Cape May School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wcmschool.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3417790",
+   "name": "Westville Boro Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.westvillesd.com/",
+    "https://www.westvillesd.com/curriculum",
+    "https://www.westvillesd.com/directory",
+    "https://www.westvillesd.com/directory/"
+   ],
+   "people": [
+    {
+     "name": "Amy Mount",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.westvillesd.com/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristy Green",
+     "title": "Director of Special Services and Child Study Team",
+     "where": "district",
+     "source": "https://www.westvillesd.com/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Karen Jones",
+     "title": "District Coordinator (H.I.B. Reporting)",
+     "where": "district",
+     "source": "https://www.westvillesd.com/",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3417910",
+   "name": "White Township Consolidated School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.whitetwpsd.org/wtsd/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3417920",
+   "name": "Warren County Vocational Technical School",
+   "status": "none_listed",
+   "pages": [
+    "https://wctech.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3418030",
+   "name": "Winfield Township",
+   "status": "none_listed",
+   "pages": [
+    "https://www.winfieldschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3418090",
+   "name": "Woodbine School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.woodbineschools.com/"
+   ],
+   "people": [],
+   "note": "title: ''; text: '403 Forbidden Request forbidden by administrative rules.'"
+  },
+  {
+   "id": "3418180",
+   "name": "Woodbury Heights Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.woodburyhtselem.com/",
+    "https://www.woodburyhtselem.com/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3418240",
+   "name": "Woodland Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.woodlandboe.org/",
+    "https://www.woodlandboe.org/o/ces/page/curriculum",
+    "https://www.woodlandboe.org/o/ces/page/curriculum-areas"
+   ],
+   "people": [
+    {
+     "name": "Mr. J. Scott Strong",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.woodlandboe.org/",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3480320",
+   "name": "Sussex County Educational Services Commission",
+   "status": "found",
+   "pages": [
+    "https://www.sussexesc.org/",
+    "https://www.sussexesc.org/nha-administration",
+    "https://www.sussexesc.org/parent-resources",
+    "https://www.sussexesc.org/special-education-process",
+    "https://www.sussexesc.org/special-education-programs"
+   ],
+   "people": [
+    {
+     "name": "John O'Hara",
+     "title": "Supervisor of SLE & Project SEARCH",
+     "where": "district",
+     "source": "https://www.sussexesc.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3480360",
+   "name": "Hunterdon County Educational Services Commission",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hunterdonesc.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

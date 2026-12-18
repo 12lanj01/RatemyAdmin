@@ -400,6 +400,352 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "5500042",
+   "name": "Milwaukee Science Education Consortium Inc",
+   "status": "none_listed",
+   "pages": [
+    "https://www.milwaukeeacademyofscience.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.milwaukeeacademyofscience.org/about-us/staff-directory/",
+    "https://www.milwaukeeacademyofscience.org/contact-us",
+    "https://www.milwaukeeacademyofscience.org/join-our-team/be-a-champion/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5500066",
+   "name": "Dr Howard Fuller Collegiate Academy Inc",
+   "status": "found",
+   "pages": [
+    "https://hfca.org/",
+    "https://hfca.org/athletic-staff/",
+    "https://hfca.org/about/board-of-directors/",
+    "https://hfca.org/pupil-services/",
+    "https://hfca.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Branden Joseph",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://hfca.org/athletic-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "LaDraya Manns",
+     "title": "Cheerleading Director",
+     "where": "district",
+     "source": "https://hfca.org/athletic-staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Gestina Howard",
+     "title": "Senior Director of Pupil Services",
+     "where": "district",
+     "source": "https://hfca.org/pupil-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Sara Carse",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://hfca.org/pupil-services/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sharon Lloyd",
+     "title": "McKinney Vento Coordinator",
+     "where": "district",
+     "source": "https://hfca.org/pupil-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5500067",
+   "name": "Milwaukee Math and Science Academy Inc",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mmsacademy.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.mmsacademy.org/curriculum-instruction/",
+    "https://www.mmsacademy.org/conversate/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5500069",
+   "name": "Trans Center for Youth Inc",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.transcenterforyouth.org/\nCall log:\nnavigating to \"http://www."
+  },
+  {
+   "id": "5500082",
+   "name": "Isthmus Montessori Academy Inc",
+   "status": "none_listed",
+   "pages": [
+    "https://isthmusmontessoriacademy.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://isthmusmontessoriacademy.org/programs/studentservices/",
+    "https://isthmusmontessoriacademy.org/contact/message-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5500087",
+   "name": "Lake Country Classical Academy Inc",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://lakecountryclassical.org/\nCall log:\nnavigating to \"http://lakecountrycla"
+  },
+  {
+   "id": "5500090",
+   "name": "New Leaf Prep Academy Inc",
+   "status": "found",
+   "pages": [
+    "https://www.newleafacademy.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.newleafacademy.org/student-s",
+    "https://www.newleafacademy.org/team"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Kraynik",
+     "title": "Curriculum Coordinator and Instructional Coach",
+     "where": "district",
+     "source": "https://www.newleafacademy.org/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Abler",
+     "title": "Student Success Coordinator",
+     "where": "district",
+     "source": "https://www.newleafacademy.org/team",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Mrs. Calawerts",
+     "title": "Instructional Coach & Family Outreach Coordinator",
+     "where": "district",
+     "source": "https://www.newleafacademy.org/team",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5501710",
+   "name": "Bristol #1 School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bristol.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5503750",
+   "name": "Dover #1 School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kansasvilleschool.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5504620",
+   "name": "Lac du Flambeau #1 School District",
+   "status": "found",
+   "pages": [
+    "https://www.ldf.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.ldf.k12.wi.us/staff"
+   ],
+   "people": [
+    {
+     "name": "LIZ DEPUYDT",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.ldf.k12.wi.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "BROOKE DEVRIES",
+     "title": "Attendance Coordinator",
+     "where": "district",
+     "source": "https://www.ldf.k12.wi.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5504720",
+   "name": "Fontana J8 School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fontana.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5508130",
+   "name": "Richmond School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.richmond.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5508970",
+   "name": "Mellen School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mellendiggers.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5509150",
+   "name": "Mercer School District",
+   "status": "found",
+   "pages": [
+    "https://www.mercer.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.mercer.k12.wi.us/staff"
+   ],
+   "people": [
+    {
+     "name": "MATT COLLINS",
+     "title": "Director Special Education",
+     "where": "district",
+     "source": "https://www.mercer.k12.wi.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5509240",
+   "name": "Swallow School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.swallowschool.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5509300",
+   "name": "North Lake School District",
+   "status": "found",
+   "pages": [
+    "https://northlakeschool.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://northlakeschool.org/district/academics/special-education/",
+    "https://northlakeschool.org/district/administration/",
+    "https://northlakeschool.org/district/administration/building-and-grounds/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Julie Westcott",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://northlakeschool.org/district/academics/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5509390",
+   "name": "Stone Bank School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stonebank.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5510800",
+   "name": "Norway J7 School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.droughtschool.net/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5512300",
+   "name": "Princeton School District",
+   "status": "none_listed",
+   "pages": [
+    "https://princetonschooldistrict.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5512390",
+   "name": "Randall J1 School District",
+   "status": "found",
+   "pages": [
+    "https://www.randall.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.randall.k12.wi.us/page/pupil",
+    "https://www.randall.k12.wi.us/page/randall-administration",
+    "https://www.randall.k12.wi.us/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Morgan Moczynski",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.randall.k12.wi.us/page/pupil",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Alex Garcia",
+     "title": "Principal/Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.randall.k12.wi.us/page/randall-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

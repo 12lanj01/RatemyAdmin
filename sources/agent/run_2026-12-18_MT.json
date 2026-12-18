@@ -230,6 +230,240 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.blueponyk12.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3013890",
+   "name": "Helmville Elem",
+   "status": "thin_page",
+   "pages": [
+    "http://helmvilleschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'HELMVILLESCHOOL.ORG'; text: ''"
+  },
+  {
+   "id": "3014370",
+   "name": "Hinsdale H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hinsdale.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3014820",
+   "name": "Independent Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.independent.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3015120",
+   "name": "Jefferson H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jhs.k12.mt.us/",
+    "https://www.jhs.k12.mt.us/StaffDirectory.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3015260",
+   "name": "Joliet H S",
+   "status": "found",
+   "pages": [
+    "http://www.jolietschools.org/",
+    "http://www.jolietschools.org/district-information/staff-directory/administration.html",
+    "http://www.jolietschools.org/district-information/staff-directory/aides.html",
+    "http://www.jolietschools.org/district-information/staff-directory/educators.html",
+    "http://www.jolietschools.org/district-information/staff-directory/support-staff.html"
+   ],
+   "people": [
+    {
+     "name": "Amber O'Rourke",
+     "title": "Little Jhawks Daycare Director",
+     "where": "district",
+     "source": "http://www.jolietschools.org/district-information/staff-directory/support-staff.html",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3015390",
+   "name": "Judith Gap H S",
+   "status": "none_listed",
+   "pages": [
+    "https://judithgap.k12.mt.us/",
+    "https://judithgap.k12.mt.us/District/44-Untitled.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3015900",
+   "name": "Upper West Shore Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://daytonschool.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3015930",
+   "name": "Swan Lake-Salmon Elem",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lakecounty-mt.org/schools/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lakecounty-mt.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3016020",
+   "name": "Lambert H S",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://lps.schoolwires.net/\nCall log:\nnavigating to \"http://lps.schoolwires.net"
+  },
+  {
+   "id": "3016230",
+   "name": "Laurel H S",
+   "status": "thin_page",
+   "pages": [
+    "https://www.laurel.k12.mt.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.laurel.k12.mt.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3016770",
+   "name": "Lincoln County H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lchigh.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3017040",
+   "name": "Lodge Grass H S",
+   "status": "none_listed",
+   "pages": [
+    "http://lodgegrass.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3017370",
+   "name": "Luther Elem",
+   "status": "thin_page",
+   "pages": [
+    "http://www.lutherschool.com/"
+   ],
+   "people": [],
+   "note": "title: '404 - Page Not Found'; text: '404 Error - Page Not Found Please check the URL. Otherwise, click here to be redirected to the homepage.'"
+  },
+  {
+   "id": "3017640",
+   "name": "Manhattan High School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://mt01000571.schoolwires.net/\nCall log:\nnavigating to \"http://mt01000571.s"
+  },
+  {
+   "id": "3018270",
+   "name": "Melstone H S",
+   "status": "found",
+   "pages": [
+    "https://www.melstonepublicschools.org/",
+    "https://www.melstonepublicschools.org/page/contact-us",
+    "https://www.melstonepublicschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "JASON GREBE",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.melstonepublicschools.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3018900",
+   "name": "Moore H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mooreschoolmt.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3018960",
+   "name": "Morin Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.morin.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3019500",
+   "name": "Noxon H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.noxonschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3020070",
+   "name": "Park City H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.parkcityschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3020100",
+   "name": "Park H S",
+   "status": "found",
+   "pages": [
+    "https://www.livingston.k12.mt.us/",
+    "https://www.livingston.k12.mt.us/apps/events/2026/12/17/58795824/?REC_ID=58795824&id=0&d=2026-12-17",
+    "https://www.livingston.k12.mt.us/apps/pages/index.jsp?uREC_ID=2056205&type=d",
+    "https://www.livingston.k12.mt.us/apps/pages/index.jsp?uREC_ID=2815785&type=d&pREC_ID=2319251",
+    "https://www.livingston.k12.mt.us/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Bob Stevenson",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.livingston.k12.mt.us/apps/pages/index.jsp?uREC_ID=2056205&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }
