@@ -2503,6 +2503,225 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1705310",
+   "name": "Beardstown CUSD 15",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://beardstown.com/\nCall log:\nnavigating to \"http://beardstown.com/\", waitin"
+  },
+  {
+   "id": "1705460",
+   "name": "Beecher City CUSD 20",
+   "status": "unreachable",
+   "pages": [
+    "https://www.beechercity.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1705880",
+   "name": "Benjamin SD 25",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bendist25.org/",
+    "https://www.bendist25.org/page/administration-center",
+    "https://www.bendist25.org/page/curriculum-instruction",
+    "https://www.bendist25.org/page/special-education",
+    "https://www.bendist25.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1705950",
+   "name": "Benton CCSD 47",
+   "status": "unreachable",
+   "pages": [
+    "https://www.benton47.org/",
+    "https://www.benton47.org/page/contact",
+    "https://www.benton47.org/page/district-office"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1706880",
+   "name": "Bradford CUSD 1",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bradfordschool.net/",
+    "https://www.bradfordschool.net/contact_us",
+    "https://www.bradfordschool.net/staff_directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1707010",
+   "name": "Breese ESD 12",
+   "status": "unreachable",
+   "pages": [
+    "https://www.d12bobcats.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1707200",
+   "name": "Brimfield CUSD 309",
+   "status": "unreachable",
+   "pages": [
+    "https://www.brimfield309.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1707770",
+   "name": "Bunker Hill CUSD 8",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bhcusd.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1708070",
+   "name": "Cairo USD 1",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cairoschooldistrict1.com/",
+    "https://www.cairoschooldistrict1.com/apps/pages/index.jsp?uREC_ID=1020858&type=d&pREC_ID=1327326",
+    "https://www.cairoschooldistrict1.com/apps/pages/index.jsp?uREC_ID=2203001&type=d&pREC_ID=2407072",
+    "https://www.cairoschooldistrict1.com/apps/pages/index.jsp?uREC_ID=996785&type=d",
+    "https://www.cairoschooldistrict1.com/apps/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1708160",
+   "name": "Cambridge CUSD 227",
+   "status": "unreachable",
+   "pages": [
+    "https://www.district227.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1708580",
+   "name": "Carrier Mills-Stonefort CUSD 2",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cmsfcats.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1708610",
+   "name": "Carrollton CUSD 1",
+   "status": "unreachable",
+   "pages": [
+    "https://www.c-hawks.net/",
+    "https://www.c-hawks.net/page/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1708790",
+   "name": "Cass SD 63",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cassd63.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cassd63.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "1709150",
+   "name": "Central SD 51",
+   "status": "unreachable",
+   "pages": [
+    "https://www.central51.net/",
+    "https://www.central51.net/article/3657264"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1709170",
+   "name": "Central SD 104",
+   "status": "unreachable",
+   "pages": [
+    "https://www.central104.org/",
+    "https://www.central104.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1709210",
+   "name": "Lockport SD 91",
+   "status": "unreachable",
+   "pages": [
+    "https://www.d91.net/",
+    "https://www.d91.net/administration.html",
+    "https://www.d91.net/curriculum.html",
+    "https://www.d91.net/director-of-student-services.html",
+    "https://www.d91.net/special-education.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1709330",
+   "name": "Cerro Gordo CUSD 100",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cgbroncos.org/",
+    "https://www.cgbroncos.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1709400",
+   "name": "Chadwick-Milledgeville CUSD 399",
+   "status": "unreachable",
+   "pages": [
+    "https://www.dist399.net/",
+    "https://www.dist399.net/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1710800",
+   "name": "Oakwood CUSD 76",
+   "status": "unreachable",
+   "pages": [
+    "https://www.oakwood76.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1710830",
+   "name": "Triopia CUSD 27",
+   "status": "unreachable",
+   "pages": [
+    "https://www.triopiacusd27.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

@@ -2771,6 +2771,232 @@
    "pages": [],
    "people": [],
    "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.ppacs.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "4200075",
+   "name": "New Foundations CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.newfoundations.org/?start=1&a=2",
+    "https://www.newfoundations.org/k-12-staff-administration",
+    "https://www.newfoundations.org/specialeducation",
+    "https://www.newfoundations.org/career"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200076",
+   "name": "Esperanza Academy CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.esperanzaacademycs.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200077",
+   "name": "Franklin Towne CHS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.franklintowne.org/"
+   ],
+   "people": [],
+   "note": "title: 'Home - Franklin Towne Charter High School (District)'; text: 'Skip navigation Select a School Language Login WELCOME Welcome to Franklin Towne Charter High School. FRANKLIN TOWNE CHARTER HIGH SCHOOL FRANKLIN TOWNE CHARTER '"
+  },
+  {
+   "id": "4200079",
+   "name": "Mariana Bracetti Academy CS",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200084",
+   "name": "Mastery CHS-Lenfest Campus",
+   "status": "thin_page",
+   "pages": [
+    "http://www.masterycharter.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "4200085",
+   "name": "People for People CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.peopleforpeople.org/",
+    "https://www.peopleforpeople.org/leadershipinaction",
+    "https://www.peopleforpeople.org/join-our-team"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200086",
+   "name": "Richard Allen Preparatory CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rapcs.org/",
+    "https://www.rapcs.org/apps/pages/index.jsp?uREC_ID=2841948&type=d&pREC_ID=2322745",
+    "https://www.rapcs.org/apps/pages/index.jsp?uREC_ID=2842001&type=d",
+    "https://www.rapcs.org/apps/pages/index.jsp?uREC_ID=4374977&type=d&pREC_ID=2577042",
+    "https://www.rapcs.org/apps/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200087",
+   "name": "Independence CS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.independencecharter.org/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human\""
+  },
+  {
+   "id": "4200088",
+   "name": "Pennsylvania Virtual CS",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://pavcsk12.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "4200091",
+   "name": "21st Century Cyber CS",
+   "status": "unreachable",
+   "pages": [
+    "https://21cccs.org/?utm_source=21stcenturycyber.org&utm_medium=redirect&utm_campaign=domain-redirect",
+    "https://21cccs.org/academics/student-services/",
+    "https://21cccs.org/get-involved/",
+    "https://21cccs.org/student-services/",
+    "https://21cccs.org/student-support/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200092",
+   "name": "Russell Byers CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.byerschool.org/",
+    "https://byerschool.org/staff",
+    "https://www.byerschool.org/contactus"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200093",
+   "name": "First Philadelphia Preparatory CS",
+   "status": "thin_page",
+   "pages": [
+    "http://www.firstphiladelphiacharter.org/"
+   ],
+   "people": [],
+   "note": "title: 'firstphiladelphiacharter.org'; text: 'firstphiladelphiacharter.org Find information, resources and relevant links for firstphiladelphiacharter.org. This domain may be for sale. Terms of Service | Pr'"
+  },
+  {
+   "id": "4200094",
+   "name": "City CHS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cityhigh.org/",
+    "https://www.cityhigh.org/academic-approach",
+    "https://www.cityhigh.org/curriculum",
+    "https://www.cityhigh.org/forms",
+    "https://www.cityhigh.org/meet-our-staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200095",
+   "name": "Central Pennsylvania Digital Learning Foundation CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cpdlf.org/",
+    "https://www.cpdlf.org/apps/pages/academics",
+    "https://www.cpdlf.org/apps/pages/index.jsp?uREC_ID=2686821&type=d&pREC_ID=2716891",
+    "https://www.cpdlf.org/apps/pages/index.jsp?uREC_ID=2695626&type=d&pREC_ID=1482484",
+    "https://www.cpdlf.org/apps/pages/index.jsp?uREC_ID=2695626&type=d&pREC_ID=2662629"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200096",
+   "name": "Fell CS",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.fellcharter.org/\", waiting until \"domcontentloa"
+  },
+  {
+   "id": "4200098",
+   "name": "Lehigh Valley Academy Regional CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lvacademy.org/",
+    "https://www.lvacademy.org/apps/contact/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200099",
+   "name": "Lehigh Valley Charter High School for the Arts",
+   "status": "unreachable",
+   "pages": [
+    "https://www.charterarts.org/",
+    "https://www.charterarts.org/about/lvpa-administration/",
+    "https://www.charterarts.org/education/",
+    "https://www.charterarts.org/educational-support-services/",
+    "https://www.charterarts.org/english-department/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200100",
+   "name": "Center for Student Learning CS at Pennsbury",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cslcharter.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cslcharter.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "4200101",
+   "name": "Avon Grove CS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.agcharter.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.agcharter.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "4200104",
+   "name": "Green Woods CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.greenwoodscharter.org/",
+    "https://www.greenwoodscharter.org/apps/pages/index.jsp?uREC_ID=1077598&type=d&pREC_ID=1350231",
+    "https://www.greenwoodscharter.org/apps/pages/index.jsp?uREC_ID=1079158&type=d&pREC_ID=1341822",
+    "https://www.greenwoodscharter.org/apps/pages/index.jsp?uREC_ID=1079198&type=d&pREC_ID=2284670",
+    "https://www.greenwoodscharter.org/apps/pages/index.jsp?uREC_ID=1079198&type=d&pREC_ID=1341818"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

@@ -2805,6 +2805,244 @@
    ],
    "people": [],
    "note": "title: 'Robot Challenge Screen'; text: 'nevco.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable cookies '"
+  },
+  {
+   "id": "0691024",
+   "name": "Orange County Department of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ocde.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ocde.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "0691026",
+   "name": "Riverside County Office of Education",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rcoe.us/",
+    "https://www.rcoe.us/about-us/divisions/administration-and-business-services/risk-management/",
+    "https://www.rcoe.us/programs/alternative-education-departmentsstudent-programs-and-servicesalternative-education/",
+    "https://www.rcoe.us/programs/alternative-education-departmentsstudent-programs-and-servicesalternative-education/cbk-charter-school/",
+    "https://www.rcoe.us/programs/school-of-education/center-for-administrator-preparation/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0691033",
+   "name": "San Mateo County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.smcoe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.smcoe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0691045",
+   "name": "Tulare County Office of Education",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tcoe.org/",
+    "https://www.tcoe.org/Leadership/StateFederal",
+    "https://www.tcoe.org/SpecialEducation",
+    "https://www.tcoe.org/schools/tcoe-special-education-sites"
+   ],
+   "people": [],
+   "note": "skip https://www.tcoe.org/docs/default-source/leadership/charter-school-material-revision-finding-of-fact-uphs.pdf?sfvrsn=85c9c4de_1: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0691047",
+   "name": "Ventura County Office of Education",
+   "status": "unreachable",
+   "pages": [
+    "https://www.vcoe.org/",
+    "https://www.vcoe.org/",
+    "https://www.vcoe.org/About/Branches-and-Departments",
+    "https://www.vcoe.org/Communications",
+    "https://www.vcoe.org/Contact"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0691051",
+   "name": "Alameda County Office of Education",
+   "status": "unreachable",
+   "pages": [
+    "https://www.acoe.org/",
+    "https://www.acoe.org/14087_1",
+    "https://www.acoe.org/44268_3",
+    "https://acoe.org/contact",
+    "https://www.acoe.org/38749_3"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0600009",
+   "name": "Cuyama Joint Unified",
+   "status": "unreachable",
+   "pages": [
+    "http://www.cuyamaunified.org/",
+    "http://www.cuyamaunified.org/administration-3/",
+    "http://www.cuyamaunified.org/leadership/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0600011",
+   "name": "Fort Sage Unified",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.fortsage.org/\", waiting until \"domcontentloaded"
+  },
+  {
+   "id": "0600015",
+   "name": "Lucerne Valley Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lucernevalleyusd.org/",
+    "https://www.lucernevalleyusd.org/apps/pages/index.jsp?uREC_ID=1053648&type=d&pREC_ID=2349600",
+    "https://www.lucernevalleyusd.org/apps/staff",
+    "https://www.lucernevalleyusd.org/apps/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0600043",
+   "name": "Scotts Valley Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.scottsvalleyusd.org/",
+    "https://www.scottsvalleyusd.org/page/departments",
+    "https://www.scottsvalleyusd.org/page/district-office-contact-list",
+    "https://www.scottsvalleyusd.org/page/instructional-programs"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0600044",
+   "name": "Healdsburg Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.husd.com/",
+    "https://www.husd.com/apps/pages/index.jsp?uREC_ID=3785138&type=d&pREC_ID=2449079",
+    "https://www.husd.com/apps/pages/index.jsp?uREC_ID=3779774&type=d&pREC_ID=2446582",
+    "https://www.husd.com/apps/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0600049",
+   "name": "Coast Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.coastusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.coastusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "0600067",
+   "name": "Caruthers Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.caruthers.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.caruthers.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "0601339",
+   "name": "Hamilton Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.husdschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.husdschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0601420",
+   "name": "Fortuna Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.fortunaesd.com/",
+    "https://fortunaesd.com/contactus",
+    "https://www.fortunaesd.com/contactus",
+    "https://www.fortunaesd.com/districtoffice",
+    "https://www.fortunaesd.com/districtstaffdirectory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0601427",
+   "name": "Penn Valley Union Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pvuesd.org/",
+    "https://www.pvuesd.org/page/leadership-governance",
+    "https://www.pvuesd.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0602670",
+   "name": "West Sonoma County Union High",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wscuhsd.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0602760",
+   "name": "Antelope Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.antelopeschools.org/",
+    "https://www.antelopeschools.org/Departments/Business-Services/index.html",
+    "https://www.antelopeschools.org/Departments/Employee-Resources/index.html",
+    "https://www.antelopeschools.org/Departments/Food-Services/index.html",
+    "https://www.antelopeschools.org/Departments/Health-Services/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0603270",
+   "name": "Arvin Union",
+   "status": "thin_page",
+   "pages": [
+    "https://www.arvinschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.arvinschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0604080",
+   "name": "Bass Lake Joint Union Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.basslakeschooldistrict.com/",
+    "https://www.basslakeschooldistrict.com/17755_3",
+    "https://www.basslakeschooldistrict.com/24378_2",
+    "https://www.basslakeschooldistrict.com/6402_1",
+    "https://www.basslakeschooldistrict.com/17739_3"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

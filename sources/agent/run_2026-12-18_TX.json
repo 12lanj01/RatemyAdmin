@@ -2954,6 +2954,247 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4800275",
+   "name": "STEP CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "http://www.stepcharter.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.93:1797601693.214"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'stepcharter.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable co'"
+  },
+  {
+   "id": "4801415",
+   "name": "MANARA ACADEMY",
+   "status": "unreachable",
+   "pages": [
+    "https://www.manaraacademy.org/",
+    "https://www.manaraacademy.org/o/la",
+    "https://www.manaraacademy.org/page/special-education",
+    "https://www.manaraacademy.org/page/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4801416",
+   "name": "ARROW ACADEMY",
+   "status": "unreachable",
+   "pages": [
+    "https://www.arrowacademy.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4801420",
+   "name": "LEADERSHIP PREP SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lpsfrisco.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lpsfrisco.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "4801427",
+   "name": "UT TYLER UNIVERSITY ACADEMY",
+   "status": "unreachable",
+   "pages": [
+    "https://www.uttua.org/",
+    "https://www.uttua.org/departments/academics/",
+    "https://www.uttua.org/departments/academics/index.php",
+    "https://www.uttua.org/departments/food-service/",
+    "https://www.uttua.org/departments/health/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4801439",
+   "name": "EL PASO LEADERSHIP ACADEMY",
+   "status": "unreachable",
+   "pages": [
+    "https://epla.org/",
+    "https://epla.org/special-programs/",
+    "https://epla.org/contact-us/",
+    "https://epla.org/epla-faculty-and-staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4807650",
+   "name": "ALBA-GOLDEN ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.agisd.org/",
+    "https://www.agisd.org/o/alba-golden/page/job-openings"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4807950",
+   "name": "ALPINE ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://alpine.esc18.net/",
+    "https://alpine.esc18.net/588-coop",
+    "https://alpine.esc18.net/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4807980",
+   "name": "ALTO ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.alto.esc7.net/",
+    "https://www.alto.esc7.net/o/aisd/page/curriculum-instruction",
+    "https://www.alto.esc7.net/page/curriculum-instruction",
+    "https://www.alto.esc7.net/page/special-education",
+    "https://www.alto.esc7.net/page/special-programs"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4808100",
+   "name": "ALVORD ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.alvordisd.net/",
+    "https://www.alvordisd.net/",
+    "https://www.alvordisd.net/administration",
+    "https://www.alvordisd.net/police",
+    "https://www.alvordisd.net/districtstaffdirectory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4808400",
+   "name": "ANSON ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ansontigers.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4808730",
+   "name": "ARP ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.arpisd.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4809280",
+   "name": "BAIRD ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bairdisd.org/",
+    "https://bairdisd.org/27702_3",
+    "https://www.bairdisd.org/10576_1",
+    "https://www.bairdisd.org/39019_2",
+    "https://www.bairdisd.org/admin-team"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4809390",
+   "name": "BANGS ISD",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4809540",
+   "name": "BARTLETT ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://bartlett.txed.net/",
+    "https://bartlett.txed.net/apps/departments/index.jsp?show=ESD",
+    "https://bartlett.txed.net/apps/pages/index.jsp?uREC_ID=4436946&type=d&pREC_ID=2678345",
+    "https://bartlett.txed.net/apps/staff",
+    "https://bartlett.txed.net/apps/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4809780",
+   "name": "BELLS ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bellsisd.net/",
+    "https://www.bellsisd.net/204297_3",
+    "https://www.bellsisd.net/343346_2",
+    "https://www.bellsisd.net/346100_2",
+    "https://www.bellsisd.net/346185_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4810140",
+   "name": "BIG SANDY ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bigsandyisd.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4810320",
+   "name": "BLANCO ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.blancoisd.org/",
+    "https://www.blancoisd.org/departments",
+    "https://www.blancoisd.org/99855_1"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4810350",
+   "name": "BLAND ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.blandisd.us/",
+    "https://www.blandisd.us/14106_1",
+    "https://www.blandisd.us/15008_1",
+    "https://www.blandisd.us/34649_3",
+    "https://www.blandisd.us/34654_3"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4810470",
+   "name": "BLOOMING GROVE ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bgisd.org/",
+    "https://www.bgisd.org/apps/pages/index.jsp?uREC_ID=2010020&type=d",
+    "https://www.bgisd.org/apps/pages/index.jsp?uREC_ID=432202&type=d&pREC_ID=940814",
+    "https://www.bgisd.org/apps/pages/index.jsp?uREC_ID=509126&type=d",
+    "https://www.bgisd.org/apps/pages/index.jsp?uREC_ID=509136&type=d"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

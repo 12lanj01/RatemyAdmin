@@ -2422,6 +2422,220 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4018240",
+   "name": "LONE STAR",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.lonestar.k12.ok.us/\nCall log:\nnavigating to \"http://www.lonestar.k12"
+  },
+  {
+   "id": "4018480",
+   "name": "LOWREY",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lowrey.k12.ok.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4018570",
+   "name": "LUKFATA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lukfata.org/",
+    "https://www.lukfata.org/24523_2",
+    "https://www.lukfata.org/6430_1",
+    "https://www.lukfata.org/24541_2",
+    "https://www.lukfata.org/6432_1"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4018870",
+   "name": "MANNSVILLE",
+   "status": "unreachable",
+   "pages": [
+    "https://livechatlemacau.co/",
+    "https://livechatlemacau.co/",
+    "https://livechatlemacau.co/contact",
+    "https://livechatlemacau.co/tag-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4018900",
+   "name": "MAPLE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mapleschool.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4018960",
+   "name": "MARBLE CITY",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mcps.k12.ok.us/",
+    "https://www.mcps.k12.ok.us/administration",
+    "https://www.mcps.k12.ok.us/administrator-directory",
+    "https://www.mcps.k12.ok.us/administrator-pages",
+    "https://www.mcps.k12.ok.us/special-education-child-find"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4019200",
+   "name": "MARYETTA",
+   "status": "unreachable",
+   "pages": [
+    "https://www.maryetta.k12.ok.us/",
+    "https://www.maryetta.k12.ok.us/article/330566",
+    "https://www.maryetta.k12.ok.us/page/service"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4019500",
+   "name": "MCCORD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mccordschool.net/",
+    "https://www.mccordschool.net/vnews/display.v/SEC/Programs%7CSpecial%20Services",
+    "https://www.mccordschool.net/vnews/display.v/ContactUs",
+    "https://www.mccordschool.net/vnews/display.v/StaffDirectory"
+   ],
+   "people": [],
+   "note": "skip https://www.mccordschool.net/vimages/shared/vnews/stories/5d10f5438c8dd/McCord%20Child%20Find%2026-27.docx: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4019890",
+   "name": "MIDDLEBERG",
+   "status": "unreachable",
+   "pages": [
+    "https://www.middleberg.k12.ok.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4020160",
+   "name": "MOFFETT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.moffett.k12.ok.us/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "4020190",
+   "name": "MONROE",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.monroe.k12.ok.us/\nCall log:\nnavigating to \"http://www.monroe.k12.ok."
+  },
+  {
+   "id": "4020430",
+   "name": "MOSELEY",
+   "status": "unreachable",
+   "pages": [
+    "https://www.moseleyschool.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4021120",
+   "name": "NASHOBA",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.nashoba.k12.ok.us/\nCall log:\nnavigating to \"http://www.nashoba.k12.o"
+  },
+  {
+   "id": "4021900",
+   "name": "NORWOOD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.norwood.k12.ok.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4022160",
+   "name": "OAK GROVE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.oakgrove.k12.ok.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4022350",
+   "name": "OAKDALE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.oakdale.org/",
+    "https://www.oakdale.org/page/special-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4023070",
+   "name": "OPTIMA",
+   "status": "unreachable",
+   "pages": [
+    "https://optima.k12.ok.us/",
+    "https://optima.k12.ok.us/administration/",
+    "https://optima.k12.ok.us/administration/accreditation/",
+    "https://optima.k12.ok.us/administration/accreditation/1775-2/",
+    "https://optima.k12.ok.us/administration/accreditation/2024-district-expenditures/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4023190",
+   "name": "OSAGE",
+   "status": "unreachable",
+   "pages": [
+    "https://www.osageelementary.com/",
+    "https://www.osageelementary.com/special-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4023220",
+   "name": "OSAGE HILLS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.osagehills.k12.ok.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4023400",
+   "name": "PANOLA",
+   "status": "thin_page",
+   "pages": [
+    "http://www.panolabearcats.org/"
+   ],
+   "people": [],
+   "note": "title: '404 Not Found'; text: '404 Not Found nginx'"
   }
  ]
 }

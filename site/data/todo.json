@@ -2220,6 +2220,54 @@
 "hasSup": false
 },
 {
+"st": "AZ",
+"lid": "0400870",
+"name": "Ash Creek Elementary District (4187)",
+"web": "http://ashcreekschool.wordpress.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400882",
+"name": "Kaizen Education Foundation dba Advance U (91329)",
+"web": "http://www.advance-u.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400894",
+"name": "Kaizen Education Foundation dba Discover U Element (91328)",
+"web": "http://www.discoverulearning.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400895",
+"name": "Espiritu Community Development Corp. (92250)",
+"web": "http://www.espiritu.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "BI",
 "lid": "5900027",
 "name": "Flandreau Indian Boarding School",
@@ -4448,6 +4496,78 @@
 "ai"
 ],
 "schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691024",
+"name": "Orange County Department of Education",
+"web": "http://www.ocde.us",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691033",
+"name": "San Mateo County Office of Education",
+"web": "http://www.smcoe.org",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0600049",
+"name": "Coast Unified",
+"web": "http://www.coastusd.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0600067",
+"name": "Caruthers Unified",
+"web": "http://www.caruthers.k12.ca.us",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601339",
+"name": "Hamilton Unified",
+"web": "http://www.husdschools.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0603270",
+"name": "Arvin Union",
+"web": "http://www.arvinschools.com",
+"why": [
+"ai"
+],
+"schools": 4,
 "blockedSchools": 0,
 "hasSup": false
 },
@@ -8580,6 +8700,18 @@
 "hasSup": false
 },
 {
+"st": "IL",
+"lid": "1708790",
+"name": "Cass SD 63",
+"web": "http://www.cassd63.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "IN",
 "lid": "1803630",
 "name": "Fort Wayne Community Schools",
@@ -12312,6 +12444,54 @@
 "hasSup": false
 },
 {
+"st": "MI",
+"lid": "2623490",
+"name": "Memphis Community Schools",
+"web": "http://www.memphisk12.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2623520",
+"name": "Mendon Community School District",
+"web": "http://www.mendonschools.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2624630",
+"name": "Morrice Area Schools",
+"web": "http://morrice.k12.mi.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2625290",
+"name": "New Lothrop Area Public Schools",
+"web": "http://www.newlothrop.k12.mi.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "MN",
 "lid": "2721240",
 "name": "Minneapolis Public School District",
@@ -14061,6 +14241,18 @@
 ],
 "schools": 1,
 "blockedSchools": 1,
+"hasSup": false
+},
+{
+"st": "MN",
+"lid": "2700439",
+"name": "SciTech Academy Charter School",
+"web": "http://scitechacademymn.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
 "hasSup": false
 },
 {
@@ -17809,9 +18001,33 @@
 },
 {
 "st": "NJ",
+"lid": "3409330",
+"name": "Mahwah Township Public School District",
+"web": "http://www.mahwah.k12.nj.us",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
 "lid": "3411430",
 "name": "North Arlington School District",
 "web": "http://www.navikings.org",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3416830",
+"name": "Voorhees Township School District",
+"web": "http://www.voorhees.k12.nj.us",
 "why": [
 "ai"
 ],
@@ -18553,6 +18769,18 @@
 },
 {
 "st": "NJ",
+"lid": "3414970",
+"name": "Shrewsbury Borough School District",
+"web": "http://www.sbs.k12.nj.us/sbs",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
 "lid": "3415240",
 "name": "South Hackensack School District",
 "web": "http://www.shmemorial.org",
@@ -18568,6 +18796,54 @@
 "lid": "3415660",
 "name": "Springfield Township School District",
 "web": "http://www.springfieldschool.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3415750",
+"name": "Stillwater Township School District",
+"web": "http://www.stillwaterschool.net",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3416320",
+"name": "Tuckerton Borough School District",
+"web": "http://www.tesnj.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3417220",
+"name": "Watchung Hills Regional High School District",
+"web": "http://www.whrhs.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3417850",
+"name": "Weymouth Township School District",
+"web": "http://www.weymouthtownshipschool.org",
 "why": [
 "ai"
 ],
@@ -20772,6 +21048,54 @@
 "hasSup": false
 },
 {
+"st": "NY",
+"lid": "3600036",
+"name": "SOUTH BUFFALO CHARTER SCHOOL",
+"web": "http://www.southbuffalocs.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3600039",
+"name": "AMBER CHARTER SCHOOL EAST HARLEM",
+"web": "http://www.ambercharter.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3600042",
+"name": "BRONX PREPARATORY CHARTER SCHOOL",
+"web": "http://democracyprep.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3600055",
+"name": "MERRICK ACADEMY-QUEENS PUBLIC CHARTER SCHOOL",
+"web": "http://www.merrickacademy.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OH",
 "lid": "3904380",
 "name": "Columbus City Schools District",
@@ -22776,6 +23100,66 @@
 "hasSup": false
 },
 {
+"st": "OH",
+"lid": "3904833",
+"name": "Lowellville Local",
+"web": "http://www.lowellville.k12.oh.us/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904868",
+"name": "Jefferson Township Local",
+"web": "http://www.jeffersontwp.k12.oh.us/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904906",
+"name": "Southern Local",
+"web": "http://www.southernlocal.org/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904908",
+"name": "Logan Elm Local",
+"web": "http://www.loganelmschools.com/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904970",
+"name": "Hopewell-Loudon Local",
+"web": "http://www.hopewell-loudon.k12.oh.us/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OK",
 "lid": "4030240",
 "name": "TULSA",
@@ -23108,6 +23492,18 @@
 "ai"
 ],
 "schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OK",
+"lid": "4023400",
+"name": "PANOLA",
+"web": "http://www.panolabearcats.org",
+"why": [
+"ai"
+],
+"schools": 1,
 "blockedSchools": 0,
 "hasSup": false
 },
@@ -25756,6 +26152,78 @@
 "lid": "4200044",
 "name": "Laboratory CS",
 "web": "http://www.thelaboratorycharterschool.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200077",
+"name": "Franklin Towne CHS",
+"web": "http://www.Franklintowne.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200084",
+"name": "Mastery CHS-Lenfest Campus",
+"web": "http://www.Masterycharter.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200087",
+"name": "Independence CS",
+"web": "http://www.independencecharter.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200093",
+"name": "First Philadelphia Preparatory CS",
+"web": "http://www.firstphiladelphiacharter.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200100",
+"name": "Center for Student Learning CS at Pennsbury",
+"web": "http://www.cslcharter.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200101",
+"name": "Avon Grove CS",
+"web": "http://www.agcharter.org",
 "why": [
 "ai"
 ],
@@ -28732,6 +29200,30 @@
 "lid": "4800158",
 "name": "ARLINGTON CLASSICS ACADEMY",
 "web": "http://www.acaedu.net",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4800275",
+"name": "STEP CHARTER SCHOOL",
+"web": "http://www.stepcharter.org/",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4801420",
+"name": "LEADERSHIP PREP SCHOOL",
+"web": "http://www.lpsfrisco.com",
 "why": [
 "ai"
 ],

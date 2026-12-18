@@ -2540,6 +2540,232 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2623490",
+   "name": "Memphis Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "http://www.memphisk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "2623520",
+   "name": "Mendon Community School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.mendonschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "2623670",
+   "name": "Mesick Consolidated Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mesick.org/",
+    "https://www.mesick.org/page/administration",
+    "https://www.mesick.org/page/technology-department"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2624000",
+   "name": "Mio-AuSable Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.miok12.net//",
+    "https://www.miok12.net//",
+    "https://www.miok12.net/our-district/central-office-administration/",
+    "https://www.miok12.net/our-district/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2624570",
+   "name": "Morenci Area Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.morencibulldogs.org/",
+    "https://morencibulldogs.org/o/mhs/page/business-administration-cte-course",
+    "https://www.morencibulldogs.org/o/mhs/PAGE/curriculum-guides",
+    "https://www.morencibulldogs.org/o/mhs/page/business-administration-cte-course",
+    "https://www.morencibulldogs.org/page/administration-board-policies"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2624630",
+   "name": "Morrice Area Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://morrice.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'morrice.k12.mi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "2624810",
+   "name": "Munising Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.munisingschools.com/",
+    "https://www.munisingschools.com/page/contact-us",
+    "https://www.munisingschools.com/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2625290",
+   "name": "New Lothrop Area Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.newlothrop.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.newlothrop.k12.mi.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2625400",
+   "name": "NICE Community School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.nice.k12.mi.us/\", waiting until \"domcontentload"
+  },
+  {
+   "id": "2625650",
+   "name": "North Adams-Jerome Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.najps.org/",
+    "https://www.najps.org/o/najps/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2626040",
+   "name": "Norway-Vulcan Area Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nvknights.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2627180",
+   "name": "Owendale-Gagetown Area School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.owengage.org/",
+    "https://www.owengage.org/personal-curriculum-alternative/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2627690",
+   "name": "Peck Community School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.peck.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2627720",
+   "name": "Pellston Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "http://www.pellstonschools.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2627960",
+   "name": "Pewamo-Westphalia Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pwschools.org/",
+    "https://www.pwschools.org/athletics/varsity-coaches/",
+    "https://www.pwschools.org/high-school/student-leadership/",
+    "https://www.pwschools.org/middle-high-school/academic-departments/",
+    "https://www.pwschools.org/our-district/departments/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2628500",
+   "name": "Pittsford Area Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pittsfordk12.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2629130",
+   "name": "Posen Consolidated School District No. 9",
+   "status": "unreachable",
+   "pages": [
+    "https://www.posen.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2629400",
+   "name": "Reading Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.readingrangers.org/",
+    "https://www.readingrangers.org/contact-us/",
+    "https://www.readingrangers.org/schools/owens-high-school/owens-staff-directory/",
+    "https://www.readingrangers.org/schools/reynolds-elementary/reynolds-staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2629790",
+   "name": "River Valley School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rivervalleyschools.org/",
+    "https://www.rivervalleyschools.org/events?id=68645248",
+    "https://www.rivervalleyschools.org/events?id=68645249",
+    "https://www.rivervalleyschools.org/page/special-education",
+    "https://www.rivervalleyschools.org/page/student-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2630060",
+   "name": "Rogers City Area Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rcashurons.org/",
+    "https://www.rcashurons.org/vnews/display.v/SEC/Departments",
+    "https://www.rcashurons.org/vnews/display.v/SEC/Departments%7CCounseling%20Services",
+    "https://www.rcashurons.org/vnews/display.v/SEC/Departments%7CFood%20Service",
+    "https://www.rcashurons.org/vnews/display.v/SEC/Departments%7CHuron%20Health%20Center"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

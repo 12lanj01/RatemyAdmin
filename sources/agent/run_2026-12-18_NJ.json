@@ -2411,6 +2411,215 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3414730",
+   "name": "Sea Girt Borough School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.seagirt.k12.nj.us/",
+    "https://www.seagirt.k12.nj.us/staff?page_no=1"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3414790",
+   "name": "Seaside Heights School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sshschool.org/",
+    "https://www.sshschool.org/apps/pages/index.jsp?uREC_ID=4441357&type=d&pREC_ID=2680790"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3414970",
+   "name": "Shrewsbury Borough School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sbs.k12.nj.us/sbs"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.sbs.k12.nj.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3415570",
+   "name": "Spring Lake Borough",
+   "status": "unreachable",
+   "pages": [
+    "https://www.slboe.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3415750",
+   "name": "Stillwater Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.stillwaterschool.net/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.stillwaterschool.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3415810",
+   "name": "Stone Harbor School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.avalonstoneharborschools.org/",
+    "http://www.avalonstoneharborschools.org/administration",
+    "https://www.avalonstoneharborschools.org/208778_3",
+    "https://www.avalonstoneharborschools.org/208779_3",
+    "https://www.avalonstoneharborschools.org/administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3416320",
+   "name": "Tuckerton Borough School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tesnj.com/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.tesnj.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3417220",
+   "name": "Watchung Hills Regional High School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.whrhs.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.whrhs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3417850",
+   "name": "Weymouth Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.weymouthtownshipschool.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.weymouthtownshipschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed w'"
+  },
+  {
+   "id": "3417970",
+   "name": "Wildwood Crest Borough School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.crestmem.edu/",
+    "http://WWW.CRESTMEM.EDU/our-school/administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3418270",
+   "name": "Woodlynne School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.woodlynne.k12.nj.us/",
+    "https://www.woodlynne.k12.nj.us/staff",
+    "https://www.woodlynne.k12.nj.us/o/wsd/page/curricula-and-instruction",
+    "https://www.woodlynne.k12.nj.us/page/curricula-and-instruction"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3480260",
+   "name": "Educational Services Commission of Morris County",
+   "status": "unreachable",
+   "pages": [
+    "https://escmorris.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3480367",
+   "name": "Paterson Preparatory Charter School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_DATE_INVALID at http://patersonprep.org/\nCall log:\nnavigating to \"http://patersonprep.org/\", wa"
+  },
+  {
+   "id": "3402760",
+   "name": "Cape May Point School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.capemaycityschool.org/\", waiting until \"domcont"
+  },
+  {
+   "id": "3415150",
+   "name": "Lake Como School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.belmar.k12.nj.us/domain/113",
+    "https://www.belmar.k12.nj.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3418040",
+   "name": "Union County Vocational-Technical School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ucvts.org/",
+    "https://www.ucvts.org/administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3402580",
+   "name": "Caldwell-West School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cwcboe.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3409330",
+   "name": "Mahwah Township Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mahwah.k12.nj.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mahwah.k12.nj.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3411640",
+   "name": "North Plainfield School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nplainfield.org/",
+    "http://www.nplainfield.org/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3416830",
+   "name": "Voorhees Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.voorhees.k12.nj.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.voorhees.k12.nj.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
   }
  ]
 }

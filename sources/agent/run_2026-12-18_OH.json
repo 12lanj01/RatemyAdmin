@@ -2477,6 +2477,231 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.ohschools.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3904833",
+   "name": "Lowellville Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lowellville.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lowellville.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3904835",
+   "name": "Sebring Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sebring.k12.oh.us/",
+    "https://www.sebring.k12.oh.us/page/curriculum",
+    "https://www.sebring.k12.oh.us/page/special-education",
+    "https://www.sebring.k12.oh.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904843",
+   "name": "Ridgedale Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ridgedaleschools.org/",
+    "https://www.ridgedaleschools.org/administration",
+    "https://www.ridgedaleschools.org/technology-department"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904851",
+   "name": "Eastern Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.easternlocal.com/",
+    "https://www.easternlocal.com/page/special-programs"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904853",
+   "name": "Southern Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.southernlocalmeigs.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904863",
+   "name": "Newton Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.newton.k12.oh.us/",
+    "https://www.newton.k12.oh.us/",
+    "https://www.newton.k12.oh.us/administration.aspx",
+    "https://www.newton.k12.oh.us/About.aspx",
+    "https://www.newton.k12.oh.us/StaffDirectory.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904868",
+   "name": "Jefferson Township Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jeffersontwp.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jeffersontwp.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "3904881",
+   "name": "Northmor Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.knightpride.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904890",
+   "name": "Noble Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.gozeps.org/",
+    "https://www.gozeps.org/curriculum",
+    "https://www.gozeps.org/curriculum/2019-_2023_district_implementation_and_monitoring_plan",
+    "https://www.gozeps.org/curriculum/learning_in_ohio",
+    "https://www.gozeps.org/curriculum/noble_local_s_learning_loss_plan"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904897",
+   "name": "Put-In-Bay Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.put-in-bay.k12.oh.us/\", waiting until \"domconte"
+  },
+  {
+   "id": "3904906",
+   "name": "Southern Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.southernlocal.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.southernlocal.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3904908",
+   "name": "Logan Elm Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.loganelmschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Not Found'; text: 'Not Found HTTP Error 404. The requested resource is not found.'"
+  },
+  {
+   "id": "3904913",
+   "name": "Scioto Valley Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.piketon.k12.oh.us/",
+    "https://www.piketon.k12.oh.us/page/administration",
+    "https://www.piketon.k12.oh.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904932",
+   "name": "Continental Local",
+   "status": "unreachable",
+   "pages": [
+    "https://continentalpirates.org/",
+    "https://continentalpirates.org/administration",
+    "https://continentalpirates.org/109651_2",
+    "https://continentalpirates.org/staffdirectory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904933",
+   "name": "Jennings Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.jenningslocal.org/",
+    "https://www.jenningslocal.org/central-office",
+    "https://www.jenningslocal.org/departments",
+    "https://www.jenningslocal.org/directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904934",
+   "name": "Kalida Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.kalidaschools.org/",
+    "https://www.kalidaschools.org/75065_1",
+    "https://www.kalidaschools.org/payschools-detailed-user-instructio"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904935",
+   "name": "Leipsic Local",
+   "status": "unreachable",
+   "pages": [
+    "http://llsdk12.org/",
+    "http://llsdk12.org/",
+    "http://llsdk12.org/index.php/contact-us-page",
+    "http://llsdk12.org/index.php/district/staff-d/directory-boe",
+    "http://llsdk12.org/index.php/district/staff-d/directory-district"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904938",
+   "name": "Ottoville Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ottovilleschools.org/",
+    "https://www.ottovilleschools.org/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904959",
+   "name": "Bloom-Vernon Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.bv.k12.oh.us/\nCall log:\nnavigating to \"http://www.bv.k12.oh.us/\", wa"
+  },
+  {
+   "id": "3904970",
+   "name": "Hopewell-Loudon Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hlschool.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hlschool.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
   }
  ]
 }
