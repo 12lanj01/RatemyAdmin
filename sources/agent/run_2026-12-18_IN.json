@@ -1102,6 +1102,226 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800199",
+   "name": "Allegiant Preparatory Academy",
+   "status": "unreachable",
+   "pages": [
+    "https://allegiantprep.org/",
+    "https://allegiantprep.org/curriculum/",
+    "https://allegiantprep.org/families/curriculum/",
+    "https://allegiantprep.org/families/curriculum/dyslexia-data/",
+    "https://allegiantprep.org/families/curriculum/extracurricular-activities/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800204",
+   "name": "PLA at George H Fisher School 93",
+   "status": "thin_page",
+   "pages": [
+    "https://app.rebrandly.com/broken-links"
+   ],
+   "people": [],
+   "note": "title: 'Rebrandly Dashboard'; text: 'Your browser is not-compatible The Rebrandly dashboard works with the latest technology to bring you the best and safest experience. However, our technology is '"
+  },
+  {
+   "id": "1800205",
+   "name": "Dynamic Minds Academy",
+   "status": "unreachable",
+   "pages": [
+    "https://dynamicmindsacademy.org/",
+    "https://dynamicmindsacademy.org/",
+    "https://dynamicmindsacademy.org/our-team"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800206",
+   "name": "KIPP Indy Legacy High",
+   "status": "unreachable",
+   "pages": [
+    "http://kippindy.org/schools/legacy/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800207",
+   "name": "Invent Learning Hub",
+   "status": "unreachable",
+   "pages": [
+    "https://inventlearning.org/",
+    "https://inventlearning.org/curriculum/academic-pillars/",
+    "https://inventlearning.org/curriculum/compass/",
+    "https://inventlearning.org/curriculum/reading-curriculum/",
+    "https://inventlearning.org/curriculum/technology/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800208",
+   "name": "Paramount Englewood",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://englewood.paramountindy.org/\nCall log:\nnavigating to \"http://englewood.p"
+  },
+  {
+   "id": "1800209",
+   "name": "Excel Center - Bloomington",
+   "status": "unreachable",
+   "pages": [
+    "https://excelcenter.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800211",
+   "name": "Purdue Polytechnic High Sch North",
+   "status": "unreachable",
+   "pages": [
+    "https://www.pphs.purdue.edu/about/our-schools/north-campus",
+    "https://www.pphs.purdue.edu/leadership",
+    "https://www.pphs.purdue.edu/contact"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800229",
+   "name": "Lawrence County Independent Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://lcis.education/",
+    "https://lcis.education/academics/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1801170",
+   "name": "Cannelton City Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://cannelton.k12.in.us/",
+    "https://cannelton.k12.in.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1801470",
+   "name": "Central Nine Career Center",
+   "status": "unreachable",
+   "pages": [
+    "https://central9.k12.in.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1808320",
+   "name": "NW Indiana Special Education Coop",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nisec.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nisec.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1809130",
+   "name": "Porter County Education Services",
+   "status": "unreachable",
+   "pages": [
+    "https://pces.k12.in.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1810660",
+   "name": "Southeastern Career Center",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.seidata.com/~scc/voc.html\", waiting until \"domc"
+  },
+  {
+   "id": "1811930",
+   "name": "Heartland Career Center",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hcc.k12.in.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1813233",
+   "name": "Liberty Grove Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://libertygroveschools.org/",
+    "https://libertygroveschools.org/families/reading-and-writing-curriculum/",
+    "https://libertygroveschools.org/about/our-team/",
+    "https://libertygroveschools.org/contact/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800006",
+   "name": "Indiana Department of Correction",
+   "status": "unreachable",
+   "pages": [
+    "https://www.in.gov/idoc/",
+    "http://www.in.gov/legislative/iac/",
+    "https://www.in.gov/idoc/",
+    "https://www.in.gov/idoc/about/leadership-team",
+    "https://www.in.gov/idoc/about/leadership-team/administration-and-programs"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800007",
+   "name": "Greene-Sullivan Sp Ed Coop",
+   "status": "unreachable",
+   "pages": [
+    "https://www.gssec.k12.in.us/",
+    "https://www.gssec.k12.in.us/contact/administrative-office",
+    "https://www.gssec.k12.in.us/contact/administrative-office/4-walker-claudia"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1800036",
+   "name": "Lost River Career Cooperative",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.lostrivercareercoop.com/\nCall log:\nnavigating to \"http://www.lostriv"
+  },
+  {
+   "id": "1800070",
+   "name": "East Central Education Service Ctr",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ecesc.k12.in.us/",
+    "https://www.ecesc.k12.in.us/events?id=68692111",
+    "https://www.ecesc.k12.in.us/o/ecesc/page/ecesc-staff",
+    "https://www.ecesc.k12.in.us/o/ecesc/page/member-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

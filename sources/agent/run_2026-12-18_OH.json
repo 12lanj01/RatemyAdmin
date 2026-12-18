@@ -1108,6 +1108,235 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904921",
+   "name": "Rootstown Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.roversk12.org/",
+    "https://www.roversk12.org/",
+    "https://www.roversk12.org/administration/",
+    "https://www.roversk12.org/administration/board-of-education/",
+    "https://www.roversk12.org/administration/school-health-services/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904924",
+   "name": "Waterloo Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.viking.portage.k12.oh.us/",
+    "https://www.viking.portage.k12.oh.us/departments",
+    "https://www.viking.portage.k12.oh.us/departments/administration",
+    "https://www.viking.portage.k12.oh.us/departments/athletics",
+    "https://www.viking.portage.k12.oh.us/departments/superintendent"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904926",
+   "name": "Tri-County North Local",
+   "status": "unreachable",
+   "pages": [
+    "https://soft-club.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904927",
+   "name": "National Trail Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.nationaltrail.k12.oh.us/",
+    "https://www.nationaltrail.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904928",
+   "name": "Preble Shawnee Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.psarrows.com/",
+    "https://www.psarrows.com/athletichomepage2",
+    "https://www.psarrows.com/curriculum-and-instruction",
+    "https://www.psarrows.com/departments",
+    "https://www.psarrows.com/student-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904931",
+   "name": "Columbus Grove Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://cg.noacsc.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "3904936",
+   "name": "Miller City-New Cleveland Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mcncschools.org/",
+    "https://www.mcncschools.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904937",
+   "name": "Ottawa-Glandorf Local",
+   "status": "unreachable",
+   "pages": [
+    "https://ottawaglandorf.org/",
+    "https://ottawaglandorf.org/curriculum-and-assessments",
+    "https://ottawaglandorf.org/special-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904939",
+   "name": "Pandora-Gilboa Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.pg.noacsc.org/\nCall log:\nnavigating to \"http://www.pg.noacsc.org/\", "
+  },
+  {
+   "id": "3904942",
+   "name": "Crestview Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.crestviewschools.net/",
+    "https://crestviewschools.net/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904946",
+   "name": "Plymouth-Shiloh Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://plymouth.schoolwires.com/\nCall log:\nnavigating to \"http://plymouth.schoo"
+  },
+  {
+   "id": "3904949",
+   "name": "Adena Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.adena.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904950",
+   "name": "Huntington Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.huntsmen.org/",
+    "https://www.huntsmen.org/article/2416072",
+    "https://www.huntsmen.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904951",
+   "name": "Paint Valley Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.paintvalleylocalschools.org/",
+    "https://www.paintvalleylocalschools.org/departments/athletics",
+    "https://www.paintvalleylocalschools.org/departments/band",
+    "https://www.paintvalleylocalschools.org/departments/clubs",
+    "https://www.paintvalleylocalschools.org/departments/integrated-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904952",
+   "name": "Southeastern Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sepanthers.org/",
+    "https://www.sepanthers.org/o/slsd/page/administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904953",
+   "name": "Union-Scioto Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.unioto.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904954",
+   "name": "Zane Trace Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.zanetrace.org/",
+    "https://www.zanetrace.org/page/curriculum-and-grants",
+    "https://www.zanetrace.org/page/federal-programscurriculum-resources",
+    "https://www.zanetrace.org/page/special"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904956",
+   "name": "Lakota Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lakotaschools.org/",
+    "https://www.lakotaschools.org/page/administration",
+    "https://www.lakotaschools.org/page/lhs-music-department",
+    "https://www.lakotaschools.org/page/middle-school-music",
+    "https://www.lakotaschools.org/page/special-education-homeless-education-assistance"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904957",
+   "name": "Woodmore Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.woodmoreschools.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904961",
+   "name": "Green Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.green-local.k12.oh.us/",
+    "https://www.green-local.k12.oh.us/curriculum",
+    "https://www.green-local.k12.oh.us/specialservices",
+    "https://www.green-local.k12.oh.us/65339_3",
+    "https://www.green-local.k12.oh.us/65344_3"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

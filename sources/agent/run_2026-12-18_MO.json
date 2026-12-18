@@ -1111,6 +1111,231 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2916660",
+   "name": "KINGSVILLE R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.kingsville.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2916710",
+   "name": "KIRBYVILLE R-VI",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://http/Kirbyville.k12.mo.us/\nCall log:\nnavigating to \"http://http/Kirbyvil"
+  },
+  {
+   "id": "2916860",
+   "name": "OREGON-HOWELL R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://www.koshkonongschool.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2916920",
+   "name": "LA MONTE R-IV",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lamonte.k12.mo.us/",
+    "https://www.lamonte.k12.mo.us/contact-information"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2916950",
+   "name": "LA PLATA R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.laplata.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2918420",
+   "name": "LEOPOLD R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://www.leopold.k12.mo.us/",
+    "https://www.leopold.k12.mo.us/district-information/board-of-education-policies/general-administration-1000",
+    "https://www.leopold.k12.mo.us/special-services",
+    "https://www.leopold.k12.mo.us/district-information/board-of-education-policies/instructional-services-6000"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2918460",
+   "name": "LEWIS CO. C-1",
+   "status": "unreachable",
+   "pages": [
+    "https://lewis.k12.mo.us/",
+    "https://lewis.k12.mo.us/central-office",
+    "https://lewis.k12.mo.us/central-office-hourly-pay-schedul-2",
+    "https://lewis.k12.mo.us/central-office-hourly-pay-schedules",
+    "https://lewis.k12.mo.us/curriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2918600",
+   "name": "LICKING R-VIII",
+   "status": "unreachable",
+   "pages": [
+    "https://www.licking.k12.mo.us/",
+    "https://www.licking.k12.mo.us/article/3038594",
+    "https://www.licking.k12.mo.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2918670",
+   "name": "LINCOLN R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lincoln.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2919080",
+   "name": "OSAGE CO. R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.linn.k12.mo.us/",
+    "https://www.linn.k12.mo.us/page/special-education",
+    "https://www.linn.k12.mo.us/page/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2919380",
+   "name": "MACKS CREEK R-V",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mackscreekpirates.org/",
+    "https://www.mackscreekpirates.org/article/3320225"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2919840",
+   "name": "MADISON C-3",
+   "status": "unreachable",
+   "pages": [
+    "https://www.madison.k12.mo.us/",
+    "https://www.madison.k12.mo.us/contact-us",
+    "https://www.madison.k12.mo.us/district/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2919890",
+   "name": "MALDEN R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.maldenmoschools.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2919920",
+   "name": "MALTA BEND R-V",
+   "status": "unreachable",
+   "pages": [
+    "https://www.maltabendtigers.com/",
+    "https://www.maltabendtigers.com/page/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2920050",
+   "name": "MARCELINE R-V",
+   "status": "unreachable",
+   "pages": [
+    "https://www.marcelineschools.org/",
+    "https://www.marcelineschools.org/page/pdc-general-instructions"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2920280",
+   "name": "MARION CO. R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.marion.k12.mo.us/",
+    "https://www.marion.k12.mo.us/new-page"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2920370",
+   "name": "MARQUAND-ZION R-VI",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mz.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2920640",
+   "name": "MEADVILLE R-IV",
+   "status": "unreachable",
+   "pages": [
+    "https://sites.google.com/meadville.k12.mo.us/eagles/",
+    "https://sites.google.com/meadville.k12.mo.us/eagles/district-information/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2920750",
+   "name": "NORTH MERCER CO. R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://www.northmercer.k12.mo.us/",
+    "https://www.northmercer.k12.mo.us/page/special-education",
+    "https://www.northmercer.k12.mo.us/page/special-programs",
+    "https://www.northmercer.k12.mo.us/STAFF",
+    "https://www.northmercer.k12.mo.us/page/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2920820",
+   "name": "MIAMI R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.miamir1.net/",
+    "https://www.miamir1.net/administrative-team.html",
+    "https://www.miamir1.net/special-education-resources.html",
+    "https://www.miamir1.net/special-education-resources1.html",
+    "https://www.miamir1.net/special-education.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

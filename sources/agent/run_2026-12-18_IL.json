@@ -1171,6 +1171,224 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1715750",
+   "name": "Franklin CUSD 1",
+   "status": "unreachable",
+   "pages": [
+    "https://www.franklinhigh.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1716680",
+   "name": "Gillespie CUSD 7",
+   "status": "unreachable",
+   "pages": [
+    "https://gcusd7.org/",
+    "https://gcusd7.org/district-office-staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1716860",
+   "name": "Glencoe SD 35",
+   "status": "thin_page",
+   "pages": [
+    "https://www.glencoeschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.glencoeschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "1717790",
+   "name": "Griggsville-Perry CUSD 4",
+   "status": "unreachable",
+   "pages": [
+    "https://www.griggsvilleperry.org/",
+    "https://www.griggsvilleperry.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1717850",
+   "name": "Northbrook ESD 27",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nb27.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nb27.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1718200",
+   "name": "Hardin County CUSD 1",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.hardin.k12.il.us/\", waiting until \"domcontentlo"
+  },
+  {
+   "id": "1718480",
+   "name": "W Harvey-Dixmoor PSD 147",
+   "status": "unreachable",
+   "pages": [
+    "https://www.whd147.org/",
+    "https://www.whd147.org/about-whd-147/district-administration/",
+    "https://www.whd147.org/departments/",
+    "https://www.whd147.org/departments/bilingual-ell-services/",
+    "https://www.whd147.org/departments/business-office/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1718510",
+   "name": "Havana CUSD 126",
+   "status": "unreachable",
+   "pages": [
+    "https://www.havana126.net/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1718870",
+   "name": "Heyworth CUSD 4",
+   "status": "unreachable",
+   "pages": [
+    "https://www.husd4.org/",
+    "https://www.husd4.org/apps/pages/index.jsp?uREC_ID=4444390&type=d",
+    "https://www.husd4.org/apps/pages/index.jsp?uREC_ID=4444504&type=d",
+    "https://www.husd4.org/apps/pages/index.jsp?uREC_ID=4444528&type=d",
+    "https://www.husd4.org/apps/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1719260",
+   "name": "Hinckley Big Rock CUSD 429",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hbr429.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1719960",
+   "name": "Illini Bluffs CUSD 327",
+   "status": "unreachable",
+   "pages": [
+    "https://www.illinibluffs.com/",
+    "https://www.illinibluffs.com/page/administrative-office",
+    "https://www.illinibluffs.com/page/specialed",
+    "https://www.illinibluffs.com/page/student-support-services",
+    "https://www.illinibluffs.com/staff?filter_ids=72805"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1720220",
+   "name": "Itasca SD 10",
+   "status": "unreachable",
+   "pages": [
+    "https://www.itasca10.org/",
+    "https://www.itasca10.org/apps/pages/index.jsp?uREC_ID=4475193&type=d",
+    "https://www.itasca10.org/apps/pages/index.jsp?uREC_ID=4379654&type=d&pREC_ID=2597962",
+    "https://www.itasca10.org/apps/pages/index.jsp?uREC_ID=4380151&type=d&pREC_ID=2584870",
+    "https://www.itasca10.org/apps/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1721390",
+   "name": "Knoxville CUSD 202",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bluebullets.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1721450",
+   "name": "Darien SD 61",
+   "status": "thin_page",
+   "pages": [
+    "https://www.darien61.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.darien61.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "1722130",
+   "name": "Red Hill CUSD 10",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cusd10.org/",
+    "https://www.cusd10.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1722150",
+   "name": "Lawrence County CUD 20",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cusd20.com/",
+    "https://www.cusd20.com/article/2839804",
+    "https://www.cusd20.com/page/special-education-notice",
+    "https://www.cusd20.com/page/special-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1722530",
+   "name": "Lena Winslow CUSD 202",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1722620",
+   "name": "LeRoy CUSD 2",
+   "status": "unreachable",
+   "pages": [
+    "https://www.leroyk12.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1722710",
+   "name": "Lexington CUSD 7",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lexington.k12.il.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1722830",
+   "name": "CHSD 128",
+   "status": "thin_page",
+   "pages": [
+    "https://www.d128.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.d128.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
   }
  ]
 }

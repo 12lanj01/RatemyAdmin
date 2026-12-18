@@ -1353,6 +1353,253 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0600060",
+   "name": "Hughson Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hughsonschools.org/en-US"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0600061",
+   "name": "Riverbank Unified",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.riverbankusd.org/\nCall log:\nnavigating to \"http://www.riverbankusd.o"
+  },
+  {
+   "id": "0600159",
+   "name": "Scott Valley Unified",
+   "status": "thin_page",
+   "pages": [
+    "http://www.svusd.us/"
+   ],
+   "people": [],
+   "note": "title: '403 Forbidden'; text: \"Forbidden You don't have permission to access this resource.\""
+  },
+  {
+   "id": "0601860",
+   "name": "Albany City Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ausdk12.org/",
+    "https://www.ausdk12.org/127088_1",
+    "https://www.ausdk12.org/164809_3",
+    "https://www.ausdk12.org/164810_3",
+    "https://www.ausdk12.org/departments"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0602700",
+   "name": "Anderson Union High",
+   "status": "unreachable",
+   "pages": [
+    "https://www.auhsd.net/",
+    "https://www.auhsd.net/page/curriculum-instructional-services",
+    "https://www.auhsd.net/page/departments",
+    "https://www.auhsd.net/page/special-education",
+    "https://www.auhsd.net/page/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0604230",
+   "name": "Bear Valley Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bearvalleyusd.org/",
+    "https://www.bearvalleyusd.org/departments",
+    "https://www.bearvalleyusd.org/special-education",
+    "https://www.bearvalleyusd.org/student-services",
+    "https://www.bearvalleyusd.org/student-services-3"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0604830",
+   "name": "Beverly Hills Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bhusd.org/",
+    "https://www.bhusd.org/beverly-hills-high-school-/about-bhhs/leadership-directory",
+    "https://www.bhusd.org/beverly-hills-high-school-/academics/religious-belief-based-curriculum-opt-out",
+    "https://www.bhusd.org/beverly-vista-middle-school-/about-bvms/leadership-directory",
+    "https://www.bhusd.org/beverly-vista-middle-school-/academics/religious-belief-based-curriculum-opt-out"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0605240",
+   "name": "Black Oak Mine Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bomusd.org/",
+    "https://www.bomusd.org/curriculum-and-instruction",
+    "https://www.bomusd.org/departments",
+    "https://www.bomusd.org/student-services",
+    "https://www.bomusd.org/student-services-home"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0605790",
+   "name": "Brawley Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.besd.org/",
+    "https://www.besd.org/page/administrative-services",
+    "https://www.besd.org/page/department-heads"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0607140",
+   "name": "Cambrian",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cambriansd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cambriansd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0607230",
+   "name": "Campbell Union High",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cuhsd.org/",
+    "https://www.cuhsd.org/apps/pages/index.jsp?uREC_ID=2743041&type=d&pREC_ID=2296874",
+    "https://www.cuhsd.org/apps/pages/index.jsp?uREC_ID=4196265&type=d",
+    "https://www.cuhsd.org/apps/pages/index.jsp?uREC_ID=425090&type=d&pREC_ID=964820",
+    "https://www.cuhsd.org/apps/pages/index.jsp?uREC_ID=425106&type=d&pREC_ID=927296"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0607560",
+   "name": "Carpinteria Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cusd.net/",
+    "https://www.cusd.net/departments"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0608970",
+   "name": "Cloverdale Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cusd.org/",
+    "https://www.cusd.org/apps/pages/index.jsp?uREC_ID=4219175&type=d",
+    "https://www.cusd.org/apps/pages/index.jsp?uREC_ID=3825757&type=d&pREC_ID=2475169",
+    "https://www.cusd.org/apps/pages/index.jsp?uREC_ID=4255249&type=d"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0609780",
+   "name": "Corning Union Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.corningelementary.org/",
+    "https://www.corningelementary.org/District/Departments/Assessment-Accountability/LCAP/index.html",
+    "https://www.corningelementary.org/District/Departments/Assessment-Accountability/index.html",
+    "https://www.corningelementary.org/District/Departments/Business-Services/Bids-RFPs-RFQs/index.html",
+    "https://www.corningelementary.org/District/Departments/Business-Services/CUPCCAA-Information/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0610440",
+   "name": "Cypress Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cypsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cypsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0611520",
+   "name": "Duarte Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.duarteusd.org/",
+    "https://www.duarteusd.org/apps/pages/index.jsp?uREC_ID=3815925&type=d",
+    "https://www.duarteusd.org/apps/pages/index.jsp?uREC_ID=3815927&type=d",
+    "https://www.duarteusd.org/apps/pages/index.jsp?uREC_ID=3815929&type=d&pREC_ID=2470008",
+    "https://www.duarteusd.org/apps/pages/index.jsp?uREC_ID=3815929&type=d&pREC_ID=2470010"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0611870",
+   "name": "Eastern Sierra Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.esusd.org/",
+    "https://www.esusd.org/apps/news/article/1738281?categoryId=19204",
+    "https://www.esusd.org/apps/pages/index.jsp?uREC_ID=3613877&type=d&pREC_ID=2408922",
+    "https://www.esusd.org/apps/contact/",
+    "https://www.esusd.org/apps/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0611910",
+   "name": "Eastside Union Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.eastsideusd.org/",
+    "https://www.eastsideusd.org/apps/pages/index.jsp?uREC_ID=4434674&type=d&pREC_ID=2676212",
+    "https://www.eastsideusd.org/apps/pages/index.jsp?uREC_ID=4434707&type=d&pREC_ID=2675440",
+    "https://www.eastsideusd.org/apps/pages/index.jsp?uREC_ID=4434707&type=d&pREC_ID=2676747"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0612070",
+   "name": "El Dorado Union High",
+   "status": "unreachable",
+   "pages": [
+    "https://www.eduhsd.k12.ca.us/",
+    "https://www.eduhsd.k12.ca.us/About-EDUHSD/Departments/index.html",
+    "https://www.eduhsd.k12.ca.us/Academics/Curriculum--Instruction/index.html",
+    "https://www.eduhsd.k12.ca.us/Students--Families/Student-Support/index.html",
+    "https://www.eduhsd.k12.ca.us/__catapult_pages/bb613be3-3fdf-4ed5-b7b1-a8849b1d2d03/Student-Services-and-Innovation.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0612690",
+   "name": "Empire Union Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.empire.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

@@ -1944,6 +1944,78 @@
 "hasSup": false
 },
 {
+"st": "AZ",
+"lid": "0400384",
+"name": "American Charter Schools Foundation d.b.a. Desert  (79872)",
+"web": "http://www.deserthillshs.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400385",
+"name": "American Charter Schools Foundation d.b.a. Crestvi (79874)",
+"web": "http://www.crestviewpreparatory.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400386",
+"name": "Kaizen Education Foundation dba Summit High School (79876)",
+"web": "http://www.summiths.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400387",
+"name": "Kaizen Education Foundation dba Tempe Accelerated  (79878)",
+"web": "http://www.questhighschool.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400388",
+"name": "Kaizen Education Foundation dba Skyview High Schoo (79880)",
+"web": "http://www.skyviewhs.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400389",
+"name": "Kaizen Education Foundation dba Maya High School (79882)",
+"web": "http://www.mayahs.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "BI",
 "lid": "5900027",
 "name": "Flandreau Indian Boarding School",
@@ -3824,6 +3896,42 @@
 "ai"
 ],
 "schools": 7,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0600159",
+"name": "Scott Valley Unified",
+"web": "http://www.svusd.us",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0607140",
+"name": "Cambrian",
+"web": "http://www.cambriansd.org",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0610440",
+"name": "Cypress Elementary",
+"web": "http://www.cypsd.org",
+"why": [
+"ai"
+],
+"schools": 6,
 "blockedSchools": 0,
 "hasSup": false
 },
@@ -7812,6 +7920,54 @@
 "hasSup": false
 },
 {
+"st": "IL",
+"lid": "1716860",
+"name": "Glencoe SD 35",
+"web": "http://www.glencoeschools.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1717850",
+"name": "Northbrook ESD 27",
+"web": "http://www.nb27.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1721450",
+"name": "Darien SD 61",
+"web": "http://www.darien61.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1722830",
+"name": "CHSD 128",
+"web": "http://www.d128.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "IN",
 "lid": "1803630",
 "name": "Fort Wayne Community Schools",
@@ -8776,6 +8932,30 @@
 "lid": "1800189",
 "name": "Otwell Miller Academy",
 "web": "http://www.otwellmilleracademy.school/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IN",
+"lid": "1800204",
+"name": "PLA at George H Fisher School 93",
+"web": "http://www.phalenacademies.org/JRP",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IN",
+"lid": "1808320",
+"name": "NW Indiana Special Education Coop",
+"web": "http://www.nisec.org",
 "why": [
 "ai"
 ],
@@ -11328,6 +11508,30 @@
 "hasSup": false
 },
 {
+"st": "MI",
+"lid": "2622320",
+"name": "Madison School District (Lenawee)",
+"web": "http://www.madisonk12.us",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2625020",
+"name": "Negaunee Public Schools",
+"web": "http://negauneeschools.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "MN",
 "lid": "2721240",
 "name": "Minneapolis Public School District",
@@ -12929,10 +13133,22 @@
 "name": "Frazee-Vergas Public School Dist.",
 "web": "http://www.frazee.k12.mn.us/",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 2,
 "blockedSchools": 2,
+"hasSup": false
+},
+{
+"st": "MN",
+"lid": "2713590",
+"name": "Hayfield Public School District",
+"web": "http://hayfield.k12.mn.us/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
 "hasSup": false
 },
 {
@@ -14976,6 +15192,54 @@
 "hasSup": false
 },
 {
+"st": "MT",
+"lid": "3000024",
+"name": "Prairie View Coop",
+"web": "http://pvssmt.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MT",
+"lid": "3000030",
+"name": "Flathead",
+"web": "http://www.flathead.mt.gov/schools",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MT",
+"lid": "3000034",
+"name": "Garfield",
+"web": "http://www.garfieldcounty.com",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MT",
+"lid": "3000042",
+"name": "Lake",
+"web": "http://www.lakecounty-mt.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "NC",
 "lid": "3704720",
 "name": "Wake County Schools",
@@ -16801,9 +17065,45 @@
 },
 {
 "st": "NJ",
+"lid": "3404290",
+"name": "East Rutherford School District",
+"web": "http://www.erboe.net",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
 "lid": "3405580",
 "name": "Freehold Borough School District",
 "web": "http://www.freeholdboro.k12.nj.us",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3408700",
+"name": "Little Egg Harbor Township School District",
+"web": "http://www.lehsd.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3412450",
+"name": "Park Ridge School District",
+"web": "http://www.parkridgeschools.org/",
 "why": [
 "ai"
 ],
@@ -16846,6 +17146,18 @@
 "schools": 3,
 "blockedSchools": 0,
 "hasSup": false
+},
+{
+"st": "NJ",
+"lid": "3417250",
+"name": "Waterford Township School District",
+"web": "http://www.wtsd.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": true
 },
 {
 "st": "NJ",
@@ -19132,6 +19444,30 @@
 "lid": "3600017",
 "name": "GENESEE VALLEY CENTRAL SCHOOL DISTRICT",
 "web": "http://www.genvalley.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3606180",
+"name": "CALEDONIA-MUMFORD CENTRAL SCHOOL DISTRICT",
+"web": "http://www.cal-mum.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3607380",
+"name": "CHESTER UNION FREE SCHOOL DISTRICT",
+"web": "http://www.chesterufsd.org",
 "why": [
 "ai"
 ],
@@ -23640,6 +23976,42 @@
 "hasSup": false
 },
 {
+"st": "PA",
+"lid": "4208060",
+"name": "East Allegheny SD",
+"web": "http://www.eawildcats.net",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4209600",
+"name": "Karns City Area SD",
+"web": "http://www.kcasdk12.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4209750",
+"name": "Ferndale Area SD",
+"web": "http://www.fasdk12.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "SC",
 "lid": "4501440",
 "name": "Charleston 01",
@@ -26452,6 +26824,66 @@
 "lid": "4811340",
 "name": "BRIDGEPORT ISD",
 "web": "http://www.bridgeportisd.net",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4814520",
+"name": "COLDSPRING-OAKHURST CISD",
+"web": "http://www.cocisd.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4814820",
+"name": "COMMERCE ISD",
+"web": "http://www.commerceisd.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4815400",
+"name": "COTULLA ISD",
+"web": "http://www.cotullaisd.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4815960",
+"name": "CUERO ISD",
+"web": "http://www.cueroisd.org/",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4816770",
+"name": "DENVER CITY ISD",
+"web": "http://www.dcisd.org",
 "why": [
 "ai"
 ],
