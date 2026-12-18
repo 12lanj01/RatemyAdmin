@@ -2636,6 +2636,244 @@
    ],
    "people": [],
    "note": "title: '404 Not Found'; text: '404 Not Found nginx'"
+  },
+  {
+   "id": "4023700",
+   "name": "PECKHAM",
+   "status": "unreachable",
+   "pages": [
+    "https://www.peckham.k12.ok.us/",
+    "https://www.peckham.k12.ok.us/documents/administration/policies%2C-forms-and-handbook/457431",
+    "https://www.peckham.k12.ok.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4023730",
+   "name": "PEGGS",
+   "status": "unreachable",
+   "pages": [
+    "https://peggspanthers.com/",
+    "https://peggspanthers.com/contact/",
+    "https://peggspanthers.com/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4024150",
+   "name": "PIONEER",
+   "status": "unreachable",
+   "pages": [
+    "https://pioneerk8.k12.ok.us/",
+    "https://pioneerk8.k12.ok.us/administration",
+    "https://pioneerk8.k12.ok.us/student-services",
+    "https://pioneerk8.k12.ok.us/88332_1"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4024330",
+   "name": "PLEASANT GROVE",
+   "status": "none_listed",
+   "pages": [
+    "https://pleasantgroveschools.com/",
+    "https://pleasantgroveschools.com/",
+    "https://pleasantgroveschools.com/virtualinstructionplan"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4025080",
+   "name": "PRETTY WATER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.prettywater.k12.ok.us/",
+    "https://www.prettywater.k12.ok.us/special-services",
+    "https://www.prettywater.k12.ok.us/superintendent",
+    "https://www.prettywater.k12.ok.us/80757_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4025530",
+   "name": "RAVIA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ravia.k12.ok.us/",
+    "https://www.ravia.k12.ok.us/96275_2",
+    "https://www.ravia.k12.ok.us/29600_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4026010",
+   "name": "RIVERSIDE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.riverside.k12.ok.us/",
+    "https://www.riverside.k12.ok.us/contact-us",
+    "https://www.riverside.k12.ok.us/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4026100",
+   "name": "ROBIN HILL",
+   "status": "thin_page",
+   "pages": [
+    "https://robinhill.socs.net/"
+   ],
+   "people": [],
+   "note": "title: '401 Unauthorized'; text: 'Unauthorized This server could not verify that you are authorized to access the document requested. Either you supplied the wrong credentials (e.g., bad passwor'"
+  },
+  {
+   "id": "4026250",
+   "name": "ROCKY MOUNTAIN",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.rockymtn.k12.ok.us/\nCall log:\nnavigating to \"http://www.rockymtn.k12"
+  },
+  {
+   "id": "4026580",
+   "name": "RYAL",
+   "status": "found",
+   "pages": [
+    "https://www.ryal.k12.ok.us/",
+    "https://ryal.k12.ok.us/79407",
+    "https://www.ryal.k12.ok.us/administration",
+    "https://www.ryal.k12.ok.us/administration-staff",
+    "https://www.ryal.k12.ok.us/316337_2"
+   ],
+   "people": [
+    {
+     "name": "Burney, Lucky",
+     "title": "Director of Programs and Special Services",
+     "where": "district",
+     "source": "https://www.ryal.k12.ok.us/316337_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4027420",
+   "name": "SHADY GROVE",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/shadygrove.k12.ok.us/shadygrove/home",
+    "https://sites.google.com/shadygrove.k12.ok.us/shadygrove/administration",
+    "https://sites.google.com/shadygrove.k12.ok.us/shadygrove/administration/agenda-2022",
+    "https://sites.google.com/shadygrove.k12.ok.us/shadygrove/administration/agenda-2023",
+    "https://sites.google.com/shadygrove.k12.ok.us/shadygrove/administration/bullying-prevention"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4027450",
+   "name": "SHADY POINT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.spk12.org/",
+    "https://www.spk12.org/page/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4027990",
+   "name": "SOUTH ROCK CREEK",
+   "status": "thin_page",
+   "pages": [
+    "http://www.k12.us.com/"
+   ],
+   "people": [],
+   "note": "title: 'k12.us.com'; text: 'k12.us.com Find information, resources and relevant links for k12.us.com. This domain may be for sale. Terms of Service | Privacy Policy'"
+  },
+  {
+   "id": "4028620",
+   "name": "STIDHAM",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stidham.k12.ok.us/",
+    "https://www.stidham.k12.ok.us/apps/pages/index.jsp?uREC_ID=4457736&type=d"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4028920",
+   "name": "STRAIGHT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.straighteagles.com/\nCall log:\nnavigating to \"http://www.straighteagl"
+  },
+  {
+   "id": "4029520",
+   "name": "TANNEHILL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tannehill.k12.ok.us/",
+    "https://www.tannehill.k12.ok.us/administrator-directory",
+    "https://www.tannehill.k12.ok.us/304873_2",
+    "https://www.tannehill.k12.ok.us/district-directory",
+    "https://www.tannehill.k12.ok.us/section-e-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4029670",
+   "name": "TENKILLER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tenkiller.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4030290",
+   "name": "TURKEY FORD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.turkeyford.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4030390",
+   "name": "TUSKAHOMA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tuskahoma.k12.ok.us/",
+    "https://www.tuskahoma.k12.ok.us/333792_2",
+    "https://www.tuskahoma.k12.ok.us/administration",
+    "https://www.tuskahoma.k12.ok.us/administrator-directory",
+    "https://www.tuskahoma.k12.ok.us/administrator-pages"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4030450",
+   "name": "TWIN HILLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.twinhills.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

@@ -2268,6 +2268,30 @@
 "hasSup": false
 },
 {
+"st": "AZ",
+"lid": "0400912",
+"name": "EAGLE College Prep Mesa LLC. (91939)",
+"web": "http://eagleprep.org/mesa",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400916",
+"name": "EAGLE College Prep Maryvale LLC (91938)",
+"web": "http://eagleprep.org/maryvale",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "BI",
 "lid": "5900027",
 "name": "Flandreau Indian Boarding School",
@@ -4564,6 +4588,66 @@
 "lid": "0603270",
 "name": "Arvin Union",
 "web": "http://www.arvinschools.com",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0604380",
+"name": "Bellevue Union",
+"web": "http://www.busd.org/",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0607980",
+"name": "Central Union Elementary",
+"web": "http://www.central.k12.ca.us/district",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0610860",
+"name": "Delano Joint Union High",
+"web": "http://www.djuhsd.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0616860",
+"name": "Helendale Elementary",
+"web": "http://www.helendalesd.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0617190",
+"name": "Hillsborough City Elementary",
+"web": "http://www.hcsdk8.org",
 "why": [
 "ai"
 ],
@@ -8712,6 +8796,66 @@
 "hasSup": false
 },
 {
+"st": "IL",
+"lid": "1712570",
+"name": "CHSD 99",
+"web": "http://www.csd99.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1714710",
+"name": "Fairfield PSD 112",
+"web": "http://www.fairfieldcolts.com",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1715820",
+"name": "Freeburg CCSD 70",
+"web": "http://www.frg70.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1716290",
+"name": "Gavin SD 37",
+"web": "http://www.gavin37.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1717160",
+"name": "Gower SD 62",
+"web": "http://www.gower62.com",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "IN",
 "lid": "1803630",
 "name": "Fort Wayne Community Schools",
@@ -12492,6 +12636,42 @@
 "hasSup": false
 },
 {
+"st": "MI",
+"lid": "2636120",
+"name": "White Pigeon Community Schools",
+"web": "http://www.wpcschools.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2636390",
+"name": "Whittemore-Prescott Area Schools",
+"web": "http://wpas.net",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2680220",
+"name": "Heritage Southwest Intermediate School District",
+"web": "http://www.hsisd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "MN",
 "lid": "2721240",
 "name": "Minneapolis Public School District",
@@ -14261,10 +14441,22 @@
 "name": "Pine Point Public School District",
 "web": "http://www.pinepoint.k12.mn.us/",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 1,
 "blockedSchools": 1,
+"hasSup": false
+},
+{
+"st": "MN",
+"lid": "2791456",
+"name": "PERPICH CENTER FOR ARTS EDUCATION",
+"web": "http://perpich.mn.gov/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
 "hasSup": false
 },
 {
@@ -15261,6 +15453,18 @@
 ],
 "schools": 1,
 "blockedSchools": 1,
+"hasSup": false
+},
+{
+"st": "MO",
+"lid": "2921030",
+"name": "MIRABILE C-1",
+"web": "http://mirabilec1.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
 "hasSup": false
 },
 {
@@ -18073,6 +18277,18 @@
 },
 {
 "st": "NJ",
+"lid": "3415630",
+"name": "Springfield Public School District",
+"web": "http://www.springfieldschools.com",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
 "lid": "3415690",
 "name": "Stafford Township School District",
 "web": "http://www.staffordschools.org",
@@ -18085,9 +18301,33 @@
 },
 {
 "st": "NJ",
+"lid": "3401050",
+"name": "Audubon Public School District",
+"web": "http://www.audubonschools.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
 "lid": "3402460",
 "name": "Burlington Township School District",
 "web": "http://www.burltwpsch.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3408040",
+"name": "Kinnelon School District",
+"web": "http://www.kinnelonpublicschools.org",
 "why": [
 "ai"
 ],
@@ -18136,6 +18376,18 @@
 "lid": "3412720",
 "name": "Paulsboro School District",
 "web": "http://WWW.PAULSBORO.K12.NJ.US",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3413710",
+"name": "Readington Township School District",
+"web": "http://www.readington.k12.nj.us",
 "why": [
 "ai"
 ],
@@ -21096,6 +21348,30 @@
 "hasSup": false
 },
 {
+"st": "NY",
+"lid": "3600089",
+"name": "BRONX CHARTER SCHOOL FOR BETTER LEARNING",
+"web": "http://www.bronxbetterlearning.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3600113",
+"name": "BRONX CHARTER SCHOOL FOR EXCELLENCE",
+"web": "http://www.bronxexcellence.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OH",
 "lid": "3904380",
 "name": "Columbus City Schools District",
@@ -23160,6 +23436,54 @@
 "hasSup": false
 },
 {
+"st": "OH",
+"lid": "3905020",
+"name": "Lordstown Local",
+"web": "http://www.lordstown.k12.oh.us/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3905025",
+"name": "Weathersfield Local",
+"web": "http://www.weathersfield.k12.oh.us/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3905029",
+"name": "Strasburg-Franklin Local",
+"web": "http://www.strasburg.k12.oh.us/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3905074",
+"name": "Mohawk Local",
+"web": "http://www.mohawk.k12.oh.us/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OK",
 "lid": "4030240",
 "name": "TULSA",
@@ -23500,6 +23824,30 @@
 "lid": "4023400",
 "name": "PANOLA",
 "web": "http://www.panolabearcats.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OK",
+"lid": "4026100",
+"name": "ROBIN HILL",
+"web": "http://robinhill.socs.net",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OK",
+"lid": "4027990",
+"name": "SOUTH ROCK CREEK",
+"web": "http://www.src.k12.ok.us.com",
 "why": [
 "ai"
 ],
@@ -26224,6 +26572,78 @@
 "lid": "4200101",
 "name": "Avon Grove CS",
 "web": "http://www.agcharter.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200108",
+"name": "Belmont CS",
+"web": "http://www.cea-philly.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200111",
+"name": "Propel CS-Homestead",
+"web": "http://www.propelschools.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200121",
+"name": "Discovery CS",
+"web": "http://www.discoverycharterschool.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200123",
+"name": "Maritime Academy CS",
+"web": "http://www.maritimecharter.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200127",
+"name": "Pennsylvania Leadership CS",
+"web": "http://www.palcs.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200135",
+"name": "Propel CS-East",
+"web": "http://www.propelschools.org/",
 "why": [
 "ai"
 ],
@@ -29224,6 +29644,18 @@
 "lid": "4801420",
 "name": "LEADERSHIP PREP SCHOOL",
 "web": "http://www.lpsfrisco.com",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4814550",
+"name": "COLEMAN ISD",
+"web": "http://www.colemanisd.net",
 "why": [
 "ai"
 ],

@@ -2620,6 +2620,436 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.voorhees.k12.nj.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3403270",
+   "name": "Cliffside Park School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cliffsidepark.edu/",
+    "http://www.cliffsidepark.edu/staffdownloads",
+    "http://www.cliffsidepark.edu/cphsstaff",
+    "https://www.cliffsidepark.edu/administration",
+    "https://www.cliffsidepark.edu/cphsadmin"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3404740",
+   "name": "Englewood Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.epsd.org/",
+    "https://www.epsd.org/article/3227027"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3406870",
+   "name": "Harrison Public Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.harrisonschools.org/",
+    "https://www.harrisonschools.org/resources/Diversity_",
+    "https://www.harrisonschools.org/resources/diversity_",
+    "https://www.harrisonschools.org/resources/kennedycurriculum",
+    "https://www.harrisonschools.org/resources/parent_rights_in_special_education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3408640",
+   "name": "Lindenwold Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lindenwold.k12.nj.us/",
+    "http://www.lindenwold.k12.nj.us/departments/special-services/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3409120",
+   "name": "Pennsville School District",
+   "status": "found",
+   "pages": [
+    "https://www.psdnet.org/",
+    "https://www.psdnet.org/o/psd/page/administrative-services",
+    "https://www.psdnet.org/page/administration-personnel",
+    "https://www.psdnet.org/page/administrative-services"
+   ],
+   "people": [
+    {
+     "name": "Alicia Romolini",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.psdnet.org/o/psd/page/administrative-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Julie Carpenter",
+     "title": "Supervisor of Humanities",
+     "where": "district",
+     "source": "https://www.psdnet.org/o/psd/page/administrative-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Lindsay Mulford",
+     "title": "Supervisor of Math, Art & Science",
+     "where": "district",
+     "source": "https://www.psdnet.org/o/psd/page/administrative-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Richard Reilley",
+     "title": "Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.psdnet.org/o/psd/page/administrative-services",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Donald Palmucci",
+     "title": "SAC/ Anti-Bullying Coordinator/ Homeless Liaison/ School Choice Coordinator",
+     "where": "district",
+     "source": "https://www.psdnet.org/page/administration-personnel",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3409950",
+   "name": "Area Vocational Technical School District of Mercer County",
+   "status": "found",
+   "pages": [
+    "https://www.mcts.edu/",
+    "http://www.mcts.edu/district/administration"
+   ],
+   "people": [
+    {
+     "name": "Mr. Michael Orfe",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "http://www.mcts.edu/district/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Ryan Haimer",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "http://www.mcts.edu/district/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Amanda Gregorek",
+     "title": "STEM Supervisor",
+     "where": "district",
+     "source": "http://www.mcts.edu/district/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Brendan O'Gibney",
+     "title": "Humanities/ESL Supervisor",
+     "where": "district",
+     "source": "http://www.mcts.edu/district/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Troy Long",
+     "title": "Director of CTE & Grants",
+     "where": "district",
+     "source": "http://www.mcts.edu/district/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3411910",
+   "name": "Oakland Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.oaklandschoolsnj.org/",
+    "https://www.oaklandschoolsnj.org/administration/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Pamela Baykal",
+     "title": "Supervisor of Curriculum",
+     "where": "district",
+     "source": "https://www.oaklandschoolsnj.org/administration/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Rosanne Manganelli",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.oaklandschoolsnj.org/administration/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3415630",
+   "name": "Springfield Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.springfieldschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.springfieldschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "3416980",
+   "name": "Warren Township School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.warrentboe.org/\", waiting until \"domcontentload"
+  },
+  {
+   "id": "3401050",
+   "name": "Audubon Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.audubonschools.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.audubonschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3405370",
+   "name": "Franklin Lakes School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.franklinlakes.k12.nj.us/\", waiting until \"domco"
+  },
+  {
+   "id": "3405880",
+   "name": "Glassboro School District",
+   "status": "found",
+   "pages": [
+    "https://www.gpsd.us/",
+    "https://www.gpsd.us/page/curriculum-documents",
+    "https://www.gpsd.us/page/curriculum-instruction-departments",
+    "https://www.gpsd.us/page/curriculuminstruction",
+    "https://www.gpsd.us/page/glassboro-special-education-advisory-committee"
+   ],
+   "people": [
+    {
+     "name": "Brandi Sheridan",
+     "title": "Supervisor of Science and Mathematics",
+     "where": "district",
+     "source": "https://www.gpsd.us/page/curriculuminstruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrew Pancoast",
+     "title": "Supervisor of ELA and Social Studies",
+     "where": "district",
+     "source": "https://www.gpsd.us/page/curriculuminstruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Masso",
+     "title": "Supervisor of Basic Skills and ELL",
+     "where": "district",
+     "source": "https://www.gpsd.us/page/curriculuminstruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Catherine Torbik",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.gpsd.us/page/glassboro-special-education-advisory-committee",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3406930",
+   "name": "Hasbrouck Heights School District",
+   "status": "found",
+   "pages": [
+    "https://www.hhschools.org/",
+    "https://www.hhschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "DIANA DACOSTA",
+     "title": "PreK-6 Supervisor of Instruction & Programming",
+     "where": "district",
+     "source": "https://www.hhschools.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "MATTHEW HELFANT",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.hhschools.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "DOMINIQUE VETRANO",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.hhschools.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3407170",
+   "name": "Highland Park Boro School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hpschools.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3407440",
+   "name": "Hopatcong Borough School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hopatcongschools.org/",
+    "http://www.hopatcongschools.org/staff",
+    "https://www.hopatcongschools.org/curriculumtechnology/",
+    "https://www.hopatcongschools.org/p/curriculumtechnology/assessmentresults",
+    "https://www.hopatcongschools.org/p/curriculumtechnology/basicskills"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3407860",
+   "name": "Keansburg School District",
+   "status": "found",
+   "pages": [
+    "https://www.keansburg.k12.nj.us/",
+    "http://www.keansburg.k12.nj.us/our-district/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Tara Smith",
+     "title": "Supervisor of Special Education",
+     "where": "Joseph R. Bolger Middle School",
+     "source": "http://www.keansburg.k12.nj.us/our-district/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "James Ferraro",
+     "title": "Supervisor of Athletics",
+     "where": "Keansburg High School",
+     "source": "http://www.keansburg.k12.nj.us/our-district/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Christine Formica",
+     "title": "Director of Curriculum and Instruction",
+     "where": "Joseph R. Bolger Middle School",
+     "source": "http://www.keansburg.k12.nj.us/our-district/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3408040",
+   "name": "Kinnelon School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kinnelonpublicschools.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.kinnelonpublicschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed wh'"
+  },
+  {
+   "id": "3409660",
+   "name": "Maple Shade School District",
+   "status": "found",
+   "pages": [
+    "https://www.mapleshade.org/",
+    "https://www.mapleshade.org/article/1714512",
+    "https://www.mapleshade.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Scott Arnauer",
+     "title": "Director of IT & Student Services",
+     "where": "district",
+     "source": "https://www.mapleshade.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dawn Monacella, Ed.D",
+     "title": "Director of Child Study Team",
+     "where": "district",
+     "source": "https://www.mapleshade.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Stefanie Maro",
+     "title": "Supervisor of Mathematics",
+     "where": "district",
+     "source": "https://www.mapleshade.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Kimberly Hannigan",
+     "title": "Director of Language Arts",
+     "where": "district",
+     "source": "https://www.mapleshade.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3410020",
+   "name": "Middle Township Public School District",
+   "status": "found",
+   "pages": [
+    "https://middletownshippublicschools.org/",
+    "https://middletownshippublicschools.org/district/administration/",
+    "https://middletownshippublicschools.org/district/curriculum/",
+    "https://middletownshippublicschools.org/district/special-education/",
+    "https://middletownshippublicschools.org/sepag/"
+   ],
+   "people": [
+    {
+     "name": "Joelle Tenaglia",
+     "title": "Supervisor of Guidance",
+     "where": "district",
+     "source": "https://middletownshippublicschools.org/district/administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3413710",
+   "name": "Readington Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.readington.k12.nj.us/"
+   ],
+   "people": [],
+   "note": "skip https://co.hunterdon.nj.us/DocumentCenter/View/16215/2025-2026-Public-School-Directory-PDF: Error; title: 'Just a moment...'; text: 'www.readington.k12.nj.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
   }
  ]
 }

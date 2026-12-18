@@ -2485,6 +2485,308 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400899",
+   "name": "Legacy Traditional School - Gilbert (92047)",
+   "status": "unreachable",
+   "pages": [
+    "https://legacytraditional.org/",
+    "https://legacytraditional.org/programs-curriculum/",
+    "https://legacytraditional.org/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400900",
+   "name": "Cicero Preparatory Academy (92316)",
+   "status": "unreachable",
+   "pages": [
+    "https://ciceroprep.greatheartsamerica.org/",
+    "https://ciceroprep.greatheartsamerica.org/academics/curriculum/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400903",
+   "name": "BASIS Charter Schools Inc. (92320)",
+   "status": "unreachable",
+   "pages": [
+    "https://enrollbasis.com/prescott/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400904",
+   "name": "Edkey Inc. - Sequoia Pathway Academy (92226)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400905",
+   "name": "BASIS Charter Schools Inc. (92318)",
+   "status": "found",
+   "pages": [
+    "https://enrollbasis.com/oro-valley-primary/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Sara Jewett",
+     "title": "DIRECTOR OF ACADEMIC PROGRAMS",
+     "where": "BASIS Oro Valley Primary",
+     "source": "https://enrollbasis.com/oro-valley-primary/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mitch Hughes",
+     "title": "DIRECTOR OF STUDENT AFFAIRS",
+     "where": "BASIS Oro Valley Primary",
+     "source": "https://enrollbasis.com/oro-valley-primary/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400907",
+   "name": "StrengthBuilding Partners (91992)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.laspuertascommunityschool.org/",
+    "https://www.laspuertascommunityschool.org/contact-us",
+    "https://www.laspuertascommunityschool.org/teacher-directory"
+   ],
+   "people": [],
+   "note": "skip https://www.laspuertascommunityschool.org/_files/ugd/e06d7a_f6d559895cf84105b581796d49b0cf36.docx?dn=Safe%20Return%20to%20In-Person%20Instruction%20Plan%20-%20%207.16.21%20%206012021.docx: Error; "
+  },
+  {
+   "id": "0400911",
+   "name": "Heritage Academy Gateway Inc. (92519)",
+   "status": "none_listed",
+   "pages": [
+    "https://hagateway.com/",
+    "https://hagateway.com/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400912",
+   "name": "EAGLE College Prep Mesa LLC. (91939)",
+   "status": "thin_page",
+   "pages": [
+    "https://eagleprep.org/mesa"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'eagleprep.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0400914",
+   "name": "Franklin Phonetic Primary School Inc. (92596)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.franklinphoneticschoolsunnyslope.com/home\nCall log:\nnavigating to \"h"
+  },
+  {
+   "id": "0400915",
+   "name": "CASA Academy (91934)",
+   "status": "found",
+   "pages": [
+    "https://casaacademy.org/",
+    "https://casaacademy.org/about-casa/leadership/",
+    "https://casaacademy.org/academics/curriculum/",
+    "https://casaacademy.org/academics/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Ashley Lowry",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://casaacademy.org/about-casa/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Liliana Villasenor",
+     "title": "Director of Students and Operations",
+     "where": "district",
+     "source": "https://casaacademy.org/about-casa/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400916",
+   "name": "EAGLE College Prep Maryvale LLC (91938)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.eagleprep.org/maryvale"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.eagleprep.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0400918",
+   "name": "Arizona Language Preparatory (92566)",
+   "status": "none_listed",
+   "pages": [
+    "https://azlanguageprep.org/",
+    "https://azlanguageprep.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400919",
+   "name": "Lincoln Preparatory Academy (92657)",
+   "status": "found",
+   "pages": [
+    "https://lincolnprep.greatheartsamerica.org/",
+    "https://lincolnprep.greatheartsamerica.org/academics/curriculum/",
+    "https://lincolnprep.greatheartsamerica.org/about-us/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Aaron Foshie",
+     "title": "Athletic Director",
+     "where": "Lincoln Preparatory Academy",
+     "source": "https://lincolnprep.greatheartsamerica.org/about-us/contact-us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400924",
+   "name": "Western School of Science and Technology Inc. (91937)",
+   "status": "found",
+   "pages": [
+    "https://western.cfacademy.school/",
+    "https://western.cfacademy.school/awards-and-recognition/adolescent-health-curriculum-options/",
+    "https://western.cfacademy.school/find-a-teacher/",
+    "https://western.cfacademy.school/school-profile/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Tara Moore",
+     "title": "Digital Learning & Student Data Coordinator",
+     "where": "district",
+     "source": "https://western.cfacademy.school/find-a-teacher/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400925",
+   "name": "Archway Classical Academy Lincoln (92656)",
+   "status": "none_listed",
+   "pages": [
+    "https://archwaylincoln.greatheartsamerica.org/",
+    "https://archwaylincoln.greatheartsamerica.org/academics/curriculum/",
+    "https://archwaylincoln.greatheartsamerica.org/about-us/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400926",
+   "name": "Heritage Academy Laveen Inc. (92520)",
+   "status": "none_listed",
+   "pages": [
+    "https://halaveen.com/",
+    "https://halaveen.com/curriculum-academics/",
+    "https://halaveen.com/departments/",
+    "https://halaveen.com/special-services/",
+    "https://halaveen.com/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400927",
+   "name": "Legacy Traditional School - Queen Creek (92610)",
+   "status": "none_listed",
+   "pages": [
+    "https://legacytraditional.org/",
+    "https://legacytraditional.org/programs-curriculum/",
+    "https://legacytraditional.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400929",
+   "name": "Noah Webster Schools-Pima (92374)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.noahwebster.org/",
+    "https://www.noahwebster.org/",
+    "https://www.noahwebster.org/schedule-tour/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400930",
+   "name": "Roosevelt Preparatory Academy (92704)",
+   "status": "none_listed",
+   "pages": [
+    "https://roosevelt.greatheartsamerica.org/",
+    "https://roosevelt.greatheartsamerica.org/academics/curriculum/",
+    "https://roosevelt.greatheartsamerica.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400936",
+   "name": "BASIS Charter Schools Inc. (92865)",
+   "status": "found",
+   "pages": [
+    "https://enrollbasis.com/chandler-primary-south/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Ashley Ramsay",
+     "title": "DIRECTOR OF ACADEMIC PROGRAMS",
+     "where": "BASIS Chandler Primary South",
+     "source": "https://enrollbasis.com/chandler-primary-south/",
+     "confidence": "high"
+    },
+    {
+     "name": "Monica Allen",
+     "title": "DIRECTOR OF STUDENT AFFAIRS",
+     "where": "BASIS Chandler Primary South",
+     "source": "https://enrollbasis.com/chandler-primary-south/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

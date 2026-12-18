@@ -2766,6 +2766,252 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2630780",
+   "name": "Sand Creek Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sc-aggies.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2630840",
+   "name": "Sandusky Community School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sandusky.k12.mi.us/",
+    "https://www.sandusky.k12.mi.us/apps/pages/index.jsp?uREC_ID=854896&type=d&pREC_ID=1219835",
+    "https://www.sandusky.k12.mi.us/apps/pages/index.jsp?uREC_ID=855249&type=d&pREC_ID=1220112",
+    "https://www.sandusky.k12.mi.us/apps/contact/",
+    "https://www.sandusky.k12.mi.us/apps/pages/index.jsp?uREC_ID=854824&type=d&pREC_ID=2782439"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2630930",
+   "name": "Saranac Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.saranac.k12.mi.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2631020",
+   "name": "Schoolcraft Community Schools",
+   "status": "unreachable",
+   "pages": [
+    "https://www.schoolcraftschools.org/",
+    "https://www.schoolcraftschools.org/page/meet-district-leadership"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2632910",
+   "name": "West Iron County Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://westiron.org/",
+    "https://westiron.org/81760_2",
+    "https://westiron.org/92623_2",
+    "https://www.westiron.org/81760_2",
+    "https://westiron.org/81767_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2633120",
+   "name": "Summerfield Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.summerfield.k12.mi.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2633360",
+   "name": "Suttons Bay Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.suttonsbayschools.com/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2634380",
+   "name": "Ubly Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "http://ublyschools.org/",
+    "http://ublyschools.org/our-district/administration/",
+    "http://ublyschools.org/ubly-juniorsenior-high-school/counseling-department/",
+    "http://ublyschools.org/ubly-juniorsenior-high-school/counseling-department/pathfinder/",
+    "http://ublyschools.org/elementary/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2634440",
+   "name": "Unionville-Sebewaing Area S.D.",
+   "status": "none_listed",
+   "pages": [
+    "https://www.think-usa.org/",
+    "https://www.think-usa.org/departments",
+    "https://www.think-usa.org/departments-home",
+    "https://www.think-usa.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2635130",
+   "name": "Walkerville Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://walkervillewildcats.com/",
+    "https://walkervillewildcats.com/departments/",
+    "https://walkervillewildcats.com/departments/business-office/",
+    "https://walkervillewildcats.com/departments/business-office/transparency/",
+    "https://walkervillewildcats.com/departments/enrollment/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2636120",
+   "name": "White Pigeon Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wpcschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wpcschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "2636330",
+   "name": "Whitmore Lake Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.wlps.net/",
+    "https://www.wlps.net/",
+    "https://www.wlps.net/counseling/staff",
+    "https://www.wlps.net/special-education"
+   ],
+   "people": [
+    {
+     "name": "Jessi Kishiyama",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.wlps.net/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2636390",
+   "name": "Whittemore-Prescott Area Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://wpas.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'wpas.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verif'"
+  },
+  {
+   "id": "2636480",
+   "name": "Wolverine Community School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wolverineschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2680000",
+   "name": "Wexford-Missaukee ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wmisd.org/",
+    "https://www.wmisd.org/page/administration",
+    "https://www.wmisd.org/page/business-management-administration",
+    "https://www.wmisd.org/page/ctc-administration-support",
+    "https://www.wmisd.org/page/early-childhood-se"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2680180",
+   "name": "Branch ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.branch-isd.org/",
+    "https://www.branch-isd.org/o/bisd/page/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2680220",
+   "name": "Heritage Southwest Intermediate School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hsisd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hsisd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2680240",
+   "name": "Charlevoix-Emmet ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.charemisd.org/",
+    "https://www.charemisd.org/district-support-services/administrative-services/",
+    "https://www.charemisd.org/district-support-services/administrative-services/attendance/",
+    "https://www.charemisd.org/district-support-services/administrative-services/business-services/",
+    "https://www.charemisd.org/district-support-services/administrative-services/communication-services/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2680280",
+   "name": "Eastern Upper Peninsula ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eupschools.org/",
+    "https://www.eupschools.org/page/administrative-services",
+    "https://www.eupschools.org/page/career-and-technical-education-curriculum",
+    "https://www.eupschools.org/page/curriculum-science",
+    "https://www.eupschools.org/page/department-values"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2680360",
+   "name": "Dickinson-Iron ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.diisd.org/",
+    "https://www.diisd.org/page/special-education",
+    "https://www.diisd.org/article/1746239"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

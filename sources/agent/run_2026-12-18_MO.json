@@ -2644,6 +2644,271 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_CERT_DATE_INVALID at http://www.middlegrove.k12.mo.us/\nCall log:\nnavigating to \"http://www.middlegro"
+  },
+  {
+   "id": "2921030",
+   "name": "MIRABILE C-1",
+   "status": "thin_page",
+   "pages": [
+    "http://mirabilec1.org/"
+   ],
+   "people": [],
+   "note": "title: 'Error 404 (Not Found)!!1'; text: '404. That\u2019s an error. The requested URL / was not found on this server. That\u2019s all we know.'"
+  },
+  {
+   "id": "2921060",
+   "name": "MISSOURI CITY 56",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mocity.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2921150",
+   "name": "HIGH POINT R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://www.highpointr3.com/",
+    "https://www.highpointr3.com/special-education",
+    "https://www.highpointr3.com/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2921180",
+   "name": "MONITEAU CO. R-V",
+   "status": "found",
+   "pages": [
+    "https://www.lathambraves.com/",
+    "https://www.lathambraves.com/vnews/display.v/ART/6b006d3be5029",
+    "https://www.lathambraves.com/vnews/display.v/ContactUs",
+    "https://www.lathambraves.com/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Jeannie Imhoff",
+     "title": "Counselor; Life Skills; Testing; At-Risk Coordinator",
+     "where": "district",
+     "source": "https://www.lathambraves.com/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2922110",
+   "name": "NEW YORK R-IV",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newyorkr4.com/",
+    "https://www.newyorkr4.com/our-school/district-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2923040",
+   "name": "OAK HILL R-I",
+   "status": "found",
+   "pages": [
+    "https://district.oakhillr1.k12.mo.us/",
+    "https://district.oakhillr1.k12.mo.us/home/district/curriculum",
+    "https://district.oakhillr1.k12.mo.us/home/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Susan Jadwin",
+     "title": "Title 1 Coordinator",
+     "where": "district",
+     "source": "https://district.oakhillr1.k12.mo.us/home/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Rockey Wade",
+     "title": "P.E./Athletics Director",
+     "where": "district",
+     "source": "https://district.oakhillr1.k12.mo.us/home/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Rene Moncrief",
+     "title": "Special Education Teacher/Process Coordinator",
+     "where": "district",
+     "source": "https://district.oakhillr1.k12.mo.us/home/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2923790",
+   "name": "PEMISCOT CO. R-III",
+   "status": "none_listed",
+   "pages": [
+    "https://www.r3.k12.mo.us/",
+    "https://www.r3.k12.mo.us/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2924690",
+   "name": "PETTIS CO. R-XII",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pettisr12.k12.mo.us/",
+    "https://pettisr12.k12.mo.us/contact_school"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2925080",
+   "name": "PHELPS CO. R-III",
+   "status": "found",
+   "pages": [
+    "http://www.pcr3.k12.mo.us/",
+    "http://www.pcr3.k12.mo.us/curriculum/",
+    "http://www.pcr3.k12.mo.us/special-education-5-8/",
+    "http://www.pcr3.k12.mo.us/special-education-k-4/"
+   ],
+   "people": [
+    {
+     "name": "Monica Hagen",
+     "title": "Special Education Teacher/Service Coordinator",
+     "where": "district",
+     "source": "http://www.pcr3.k12.mo.us/special-education-5-8/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2926040",
+   "name": "RAYMONDVILLE R-VII",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rville.k12.mo.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2926190",
+   "name": "RENICK R-V",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://renick.k12.mo.us/\nCall log:\nnavigating to \"http://renick.k12.mo.us/\", wa"
+  },
+  {
+   "id": "2926370",
+   "name": "RICHARDS R-V",
+   "status": "none_listed",
+   "pages": [
+    "http://richardsschool.k12.mo.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2926550",
+   "name": "RIPLEY CO. R-III",
+   "status": "none_listed",
+   "pages": [
+    "https://ripleyr3.k12.mo.us/",
+    "https://ripleyr3.k12.mo.us/District/Department/1-School-Board",
+    "https://ripleyr3.k12.mo.us/District/Contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2926580",
+   "name": "RIPLEY CO. R-IV",
+   "status": "none_listed",
+   "pages": [
+    "https://lonestarschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2926940",
+   "name": "ROSCOE C-1",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://none/\nCall log:\nnavigating to \"http://none/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "2927330",
+   "name": "HARDEMAN R-X",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hardemanschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2927450",
+   "name": "OREARVILLE R-IV",
+   "status": "none_listed",
+   "pages": [
+    "https://www.orearvilletigers.k12.mo.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2928080",
+   "name": "SHAWNEE R-III",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shawnee.k12.mo.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2928200",
+   "name": "SHELL KNOB 78",
+   "status": "found",
+   "pages": [
+    "https://www.sks.k12.mo.us/",
+    "https://www.sks.k12.mo.us/page/counselor"
+   ],
+   "people": [
+    {
+     "name": "Kelsey Benson",
+     "title": "Student Support Coordinator",
+     "where": "Shell Knob School",
+     "source": "https://www.sks.k12.mo.us/page/counselor",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2928770",
+   "name": "SPICKARD R-II",
+   "status": "none_listed",
+   "pages": [
+    "https://www.spickard.k12.mo.us/",
+    "https://www.spickard.k12.mo.us/parent-information/special-education"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

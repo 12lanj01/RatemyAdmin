@@ -2702,6 +2702,336 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.hlschool.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "3904971",
+   "name": "New Riegel Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.newriegelschools.org/",
+    "https://www.newriegelschools.org/",
+    "https://www.newriegelschools.org/Departments.aspx",
+    "https://www.newriegelschools.org/SchoolCounselingDepartment.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904976",
+   "name": "Botkins Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.botkins.k12.oh.us/",
+    "https://www.botkins.k12.oh.us/faculty/administration",
+    "https://www.botkins.k12.oh.us/faculty/staff-directory/staff-directory",
+    "https://www.botkins.k12.oh.us/faculty/staff-directory",
+    "https://www.botkins.k12.oh.us/faculty/staff-directory/elementary"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904977",
+   "name": "Fairlawn Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.fairlawn.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904978",
+   "name": "Fort Loramie Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.loramie.k12.oh.us/",
+    "https://www.loramie.k12.oh.us/StudentServices.aspx",
+    "https://www.loramie.k12.oh.us/ContactUs.aspx",
+    "https://www.loramie.k12.oh.us/ProgressBookParentAccessInstructions.aspx",
+    "https://www.loramie.k12.oh.us/StaffDirectory.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904979",
+   "name": "Hardin-Houston Local",
+   "status": "found",
+   "pages": [
+    "https://hardinhouston.org/",
+    "https://hardinhouston.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Mr. Knouff",
+     "title": "Athletic Director",
+     "where": "Houston High School",
+     "source": "https://hardinhouston.org/",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904981",
+   "name": "Russia Local",
+   "status": "found",
+   "pages": [
+    "https://www.russiaschool.org/",
+    "https://www.russiaschool.org/departments/athletics",
+    "https://www.russiaschool.org/departments/athletics/boosters",
+    "https://www.russiaschool.org/departments/athletics/cheer",
+    "https://www.russiaschool.org/departments/athletics/contact"
+   ],
+   "people": [
+    {
+     "name": "Mark Hoying",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.russiaschool.org/departments/athletics/contact",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905009",
+   "name": "Bloomfield-Mespo Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bloomfieldmesposchools.org/",
+    "https://www.bloomfieldmesposchools.org/curriculum-and-instruction",
+    "https://www.bloomfieldmesposchools.org/pupil-services",
+    "https://www.bloomfieldmesposchools.org/district-phone-directory",
+    "https://www.bloomfieldmesposchools.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3905011",
+   "name": "Bristol Local",
+   "status": "found",
+   "pages": [
+    "https://www.bristol.k12.oh.us/",
+    "https://www.bristol.k12.oh.us/Administration.aspx",
+    "https://www.bristol.k12.oh.us/SpecialEducation.aspx",
+    "https://www.bristol.k12.oh.us/StaffDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Armour",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.bristol.k12.oh.us/SpecialEducation.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905020",
+   "name": "Lordstown Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lordstown.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lordstown.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3905021",
+   "name": "Maplewood Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.maplewood.k12.oh.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3905022",
+   "name": "McDonald Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mcdonald.k12.oh.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3905025",
+   "name": "Weathersfield Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.weathersfield.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.weathersfield.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "3905029",
+   "name": "Strasburg-Franklin Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.strasburg.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.strasburg.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "3905030",
+   "name": "Tuscarawas Valley Local",
+   "status": "found",
+   "pages": [
+    "https://www.tvtrojans.org/",
+    "https://www.tvtrojans.org/",
+    "https://www.tvtrojans.org/AdministrativeStaff.aspx",
+    "https://www.tvtrojans.org/StudentServices.aspx",
+    "https://www.tvtrojans.org/EmployeeEmailDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Andrea Clements",
+     "title": "Director of Curriculum, Instruction & Federal Programs",
+     "where": "district",
+     "source": "https://www.tvtrojans.org/AdministrativeStaff.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Marina Colombo",
+     "title": "Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.tvtrojans.org/AdministrativeStaff.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs.Tiffany Shaw",
+     "title": "Director of Workforce Development & Accountability",
+     "where": "district",
+     "source": "https://www.tvtrojans.org/AdministrativeStaff.aspx",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mrs. Katy Wells",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.tvtrojans.org/AdministrativeStaff.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905062",
+   "name": "Edon Northwest Local",
+   "status": "found",
+   "pages": [
+    "https://sites.google.com/edon-nw.org/wv2",
+    "https://sites.google.com/edon-nw.org/wv2/student-servicescare-coordinator7-12-counselor-offices",
+    "https://sites.google.com/edon-nw.org/wv2/contact-us",
+    "https://sites.google.com/edon-nw.org/wv2/jr-sr-high/high-school-staff-directory",
+    "https://sites.google.com/edon-nw.org/wv2/jr-sr-high/junior-high-staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Mindy Edwards",
+     "title": "Student Services/Care Coordinator",
+     "where": "Edon Elementary School",
+     "source": "https://sites.google.com/edon-nw.org/wv2/student-servicescare-coordinator7-12-counselor-offices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905063",
+   "name": "Millcreek-West Unity Local",
+   "status": "found",
+   "pages": [
+    "https://www.hilltopcadets.org/en-US",
+    "https://www.hilltopcadets.org/en-US/pages/8f2931ae-8306-487f-919e-04b5b6e1a34c"
+   ],
+   "people": [
+    {
+     "name": "Bill Boyer",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.hilltopcadets.org/en-US/pages/8f2931ae-8306-487f-919e-04b5b6e1a34c",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristine Brickner",
+     "title": "Education Consultant/Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.hilltopcadets.org/en-US/pages/8f2931ae-8306-487f-919e-04b5b6e1a34c",
+     "confidence": "high"
+    },
+    {
+     "name": "Tony Gerig",
+     "title": "Health/PE Teacher and Athletic Director",
+     "where": "district",
+     "source": "https://www.hilltopcadets.org/en-US/pages/8f2931ae-8306-487f-919e-04b5b6e1a34c",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905064",
+   "name": "North Central Local",
+   "status": "found",
+   "pages": [
+    "https://www.northcentralschool.org/",
+    "https://www.northcentralschool.org/board-of-education/special-education",
+    "https://www.northcentralschool.org/student-resources/hsjh-student-services"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Lindsey Eckley",
+     "title": "Student Services Coordinator",
+     "where": "HS/JH",
+     "source": "https://www.northcentralschool.org/student-resources/hsjh-student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905065",
+   "name": "Stryker Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.strykerpanthers.net/",
+    "https://www.strykerpanthers.net/o/sls/page/contact-us-info"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3905074",
+   "name": "Mohawk Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mohawk.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mohawk.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3905085",
+   "name": "Belmont-Harrison",
+   "status": "none_listed",
+   "pages": [
+    "https://bhccenters.com/",
+    "https://bhccenters.com/ProgramsList.php?6"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

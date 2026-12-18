@@ -2722,6 +2722,265 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1711100",
+   "name": "Crab Orchard CUSD 3",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cocusd3.org/",
+    "https://www.cocusd3.org/page/administration",
+    "https://www.cocusd3.org/page/administration-superintendent",
+    "https://www.cocusd3.org/page/student-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1711290",
+   "name": "Creve Coeur SD 76",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cc76.org/",
+    "https://www.cc76.org/curriculum-maps.html",
+    "https://www.cc76.org/special-education.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1711610",
+   "name": "Dakota CUSD 201",
+   "status": "unreachable",
+   "pages": [
+    "https://www.dakota201.org/",
+    "https://www.dakota201.org/vnews/display.v/SEC/Dakota%20Elementary%20School%7CDakota%20Elementary%20Curriculum",
+    "https://www.dakota201.org/vnews/display.v/SEC/Dakota%20Jr.%20Sr.%20High%20School%7CDakota%20Jr/Sr%20High%20Curriculum",
+    "https://www.dakota201.org/vnews/display.v/SEC/District%7CCurriculum%20Resources",
+    "https://www.dakota201.org/vnews/display.v/ContactUs"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1712090",
+   "name": "DePue USD 103",
+   "status": "unreachable",
+   "pages": [
+    "https://www.depueschools.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "1712240",
+   "name": "Dieterich CUSD 30",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dieterichschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1712570",
+   "name": "CHSD 99",
+   "status": "thin_page",
+   "pages": [
+    "https://www.csd99.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.csd99.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1714710",
+   "name": "Fairfield PSD 112",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fairfieldcolts.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fairfieldcolts.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "1715180",
+   "name": "Fisher CUSD 1",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://district.fisherk12.com/district\nCall log:\nnavigating to \"http://district"
+  },
+  {
+   "id": "1715630",
+   "name": "Fox Lake GSD 114",
+   "status": "found",
+   "pages": [
+    "https://www.d114.org/",
+    "https://www.d114.org/directory/administration",
+    "https://www.d114.org/directory/student-services",
+    "https://www.d114.org/student-services",
+    "https://www.d114.org/about/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Lynn Smolen",
+     "title": "Student Support Coordinator",
+     "where": "district",
+     "source": "https://www.d114.org/directory/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1715660",
+   "name": "Fox River Grove Cons SD 3",
+   "status": "found",
+   "pages": [
+    "https://www.dist3.org/",
+    "https://www.dist3.org/departments",
+    "https://www.dist3.org/student-services"
+   ],
+   "people": [
+    {
+     "name": "Sarah Monroe",
+     "title": "Director of Student Services Administration",
+     "where": "district",
+     "source": "https://www.dist3.org/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1715820",
+   "name": "Freeburg CCSD 70",
+   "status": "thin_page",
+   "pages": [
+    "https://www.frg70.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.frg70.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1716050",
+   "name": "Galena USD 120",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gusd120.k12.il.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1716140",
+   "name": "Galva CUSD 224",
+   "status": "none_listed",
+   "pages": [
+    "https://www.galva224.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1716290",
+   "name": "Gavin SD 37",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gavin37.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gavin37.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "1716560",
+   "name": "Germantown Hills SD 69",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ghills69.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1717160",
+   "name": "Gower SD 62",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gower62.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gower62.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "1717310",
+   "name": "Grant CCSD 110",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dist110.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1717370",
+   "name": "Grant Park CUSD 6",
+   "status": "found",
+   "pages": [
+    "https://www.grantparkdragons.org/",
+    "https://www.grantparkdragons.org/grant-park-high-school/guidance/high-school-curriculum",
+    "https://www.grantparkdragons.org/parents/special-education",
+    "https://www.grantparkdragons.org/district/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Jeff Cooks",
+     "title": "Asst Principal/Student Services Director",
+     "where": "district",
+     "source": "https://www.grantparkdragons.org/district/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1717550",
+   "name": "Grayslake CHSD 127",
+   "status": "found",
+   "pages": [
+    "https://www.d127.org/",
+    "https://www.d127.org/page/special-education",
+    "https://www.d127.org/page/technology-department"
+   ],
+   "people": [
+    {
+     "name": "Kelly Brittan",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.d127.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Kelly",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.d127.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1717580",
+   "name": "Grayville CUSD 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gcusd.com/",
+    "https://www.gcusd.com/information/special-education",
+    "https://www.gcusd.com/contact-us"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

@@ -2997,6 +2997,336 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200105",
+   "name": "West Phila. Achievement CES",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200106",
+   "name": "Wissahickon CS",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wissahickoncharter.org/",
+    "https://www.wissahickoncharter.org/our-approach/core-curriculum",
+    "https://www.wissahickoncharter.org/join-our-team",
+    "https://www.wissahickoncharter.org/who-we-are/full-staff-directory",
+    "https://www.wissahickoncharter.org/who-we-are0/our-team"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4200108",
+   "name": "Belmont CS",
+   "status": "thin_page",
+   "pages": [
+    "http://www.cea-philly.org/"
+   ],
+   "people": [],
+   "note": "title: 'Coming Soon'; text: \"Future home of something quite cool. If you're the site owner, log in to launch this site If you are a visitor, check back soon.\""
+  },
+  {
+   "id": "4200111",
+   "name": "Propel CS-Homestead",
+   "status": "thin_page",
+   "pages": [
+    "https://www.propelschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.propelschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "4200114",
+   "name": "New Day CS",
+   "status": "none_listed",
+   "pages": [
+    "https://newdaycs.org/",
+    "https://newdaycs.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200115",
+   "name": "Perseus House CS of Excellence",
+   "status": "found",
+   "pages": [
+    "https://www.charterschoolofexcellence.org/",
+    "https://www.charterschoolofexcellence.org/central-office-administration",
+    "https://www.charterschoolofexcellence.org/curriculum",
+    "https://www.charterschoolofexcellence.org/leadership-center",
+    "https://www.charterschoolofexcellence.org/leadership-center/principal-welcome"
+   ],
+   "people": [
+    {
+     "name": "MR. CHRISTOPHER FORTIN",
+     "title": "Director of Pupil Services/School Psychologist",
+     "where": "district",
+     "source": "https://www.charterschoolofexcellence.org/central-office-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200118",
+   "name": "Infinity CS",
+   "status": "found",
+   "pages": [
+    "https://www.infinityschool.org/infinity/",
+    "https://www.infinityschool.org/infinity/Administration/"
+   ],
+   "people": [
+    {
+     "name": "Mr. Heath Lettich-Ruley",
+     "title": "Director of Curriculum/Instruction/Student Affairs",
+     "where": "district",
+     "source": "https://www.infinityschool.org/infinity/Administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200119",
+   "name": "Commonwealth Charter Academy CS",
+   "status": "found",
+   "pages": [
+    "https://ccaeducate.me/",
+    "https://ccaeducate.me/about-cca/administrators/",
+    "https://ccaeducate.me/news-events/newsroom/cca-named-a-purple-star-school-by-pennsylvania-department-of-education/",
+    "https://ccaeducate.me/news-events/newsroom/commonwealth-charter-academy-named-2021-u-s-department-of-education-green-ribbon-school/",
+    "https://ccaeducate.me/about-cca/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Michelle Orcutt",
+     "title": "Provost \u2013 Special Education",
+     "where": "district",
+     "source": "https://ccaeducate.me/about-cca/administrators/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200121",
+   "name": "Discovery CS",
+   "status": "thin_page",
+   "pages": [
+    "http://www.discoverycharterschool.com/"
+   ],
+   "people": [],
+   "note": "title: 'discoverycharterschool.com'; text: 'discoverycharterschool.com Find information, resources and relevant links for discoverycharterschool.com. This domain may be for sale. Terms of Service | Privac'"
+  },
+  {
+   "id": "4200122",
+   "name": "KIPP Philadelphia CS",
+   "status": "found",
+   "pages": [
+    "https://kippphiladelphia.org/",
+    "https://kippphiladelphia.org/contact-us/",
+    "https://kippphiladelphia.org/join-our-team/"
+   ],
+   "people": [
+    {
+     "name": "Danielle Cooper-Williams",
+     "title": "SENIOR DIRECTOR OF NEW TEACHER INDUCTION",
+     "where": "district",
+     "source": "https://kippphiladelphia.org/join-our-team/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200123",
+   "name": "Maritime Academy CS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.maritimecharter.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.maritimecharter.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "4200124",
+   "name": "Montessori Regional CS",
+   "status": "found",
+   "pages": [
+    "https://www.mrcserie.org/",
+    "https://www.mrcserie.org/administration-and-staff",
+    "https://www.mrcserie.org/special-education",
+    "https://www.mrcserie.org/special-education-home",
+    "https://www.mrcserie.org/student-services"
+   ],
+   "people": [
+    {
+     "name": "Diane Pauli",
+     "title": "Principal/Special Education Director",
+     "where": "district",
+     "source": "https://www.mrcserie.org/administration-and-staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jill Duncan",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.mrcserie.org/administration-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Fellows",
+     "title": "Athletic/Activities Director",
+     "where": "district",
+     "source": "https://www.mrcserie.org/administration-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Courtney Thompson",
+     "title": "District Data Coordinator",
+     "where": "district",
+     "source": "https://www.mrcserie.org/administration-and-staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200125",
+   "name": "Pennsylvania Distance Learning CS",
+   "status": "none_listed",
+   "pages": [
+    "https://padistance.org/",
+    "https://padistance.org/pa-charter-special-education",
+    "https://padistance.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200126",
+   "name": "Bear Creek Community CS",
+   "status": "found",
+   "pages": [
+    "http://www.bearcreekschool.com/",
+    "http://www.bearcreekschool.com/curriculum.php",
+    "http://www.bearcreekschool.com/specialeducation.php"
+   ],
+   "people": [
+    {
+     "name": "Bridget Deeble",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "http://www.bearcreekschool.com/specialeducation.php",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip http://www.bearcreekschool.com/docs/directory.pdf?: Error; "
+  },
+  {
+   "id": "4200127",
+   "name": "Pennsylvania Leadership CS",
+   "status": "thin_page",
+   "pages": [
+    "https://palcs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Error 403 Forbidden'; text: '403 Forbidden'"
+  },
+  {
+   "id": "4200128",
+   "name": "Achievement House CS",
+   "status": "found",
+   "pages": [
+    "https://achievementcharter.com/",
+    "https://achievementcharter.com/academics",
+    "https://achievementcharter.com/academics/special-education",
+    "https://achievementcharter.com/special-education",
+    "https://achievementcharter.com/who-we-are/leadership-team"
+   ],
+   "people": [
+    {
+     "name": "Trina Knauff",
+     "title": "DIRECTOR OF SPECIAL EDUCATION",
+     "where": "district",
+     "source": "https://achievementcharter.com/who-we-are/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Jason Schmucker",
+     "title": "DIRECTOR OF ENROLLMENT AND STUDENT SERVICES",
+     "where": "district",
+     "source": "https://achievementcharter.com/who-we-are/leadership-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200129",
+   "name": "Ad Prima CS",
+   "status": "found",
+   "pages": [
+    "https://www.adprimacharterschools.org/",
+    "https://www.adprimacharterschools.org/apps/pages/index.jsp?uREC_ID=2061664&type=d",
+    "https://www.adprimacharterschools.org/apps/pages/index.jsp?uREC_ID=2061664&type=d&pREC_ID=2124738"
+   ],
+   "people": [
+    {
+     "name": "David Young",
+     "title": "Academic Support Coordinator",
+     "where": "district",
+     "source": "https://www.adprimacharterschools.org/apps/pages/index.jsp?uREC_ID=2061664&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200130",
+   "name": "Philadelphia Montessori CS",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200134",
+   "name": "Propel CS-McKeesport",
+   "status": "none_listed",
+   "pages": [
+    "https://www.propelschools.org/",
+    "https://www.propelschools.org/departments",
+    "https://www.propelschools.org/departments/afterschool",
+    "https://www.propelschools.org/departments/arts",
+    "https://www.propelschools.org/departments/arts/propel-performing-arts-academy"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200135",
+   "name": "Propel CS-East",
+   "status": "thin_page",
+   "pages": [
+    "https://www.propelschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.propelschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
   }
  ]
 }

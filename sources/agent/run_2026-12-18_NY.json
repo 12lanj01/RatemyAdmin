@@ -2953,6 +2953,261 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3600061",
+   "name": "SISULU-WALKER CHARTER SCHOOL OF HARLEM",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sisuluwalker.org/",
+    "https://www.sisuluwalker.org/contact"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3600063",
+   "name": "BRONX CHARTER SCHOOL FOR THE ARTS",
+   "status": "unreachable",
+   "pages": [
+    "https://bronxarts.net/",
+    "http://bronxarts.net/curriculum/",
+    "https://bronxarts.net/",
+    "https://bronxarts.net/curriculum/",
+    "https://bronxarts.net/leadership/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3600066",
+   "name": "FAMILY LIFE ACADEMY CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [
+    "https://www.flacsnyc.com/",
+    "https://www.flacsnyc.com/apps/contact/",
+    "https://www.flacsnyc.com/apps/pages/index.jsp?uREC_ID=2001078&type=d&pREC_ID=2093203",
+    "https://www.flacsnyc.com/apps/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [
+    "https://www.globalconceptscs.org/",
+    "https://www.globalconceptscs.org/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3600068",
+   "name": "HARLEM PREP CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://democracyprep.org/",
+    "https://democracyprep.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Teddy Alvaro",
+     "title": "Director of Middle School Academics",
+     "where": "district",
+     "source": "https://democracyprep.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600070",
+   "name": "SOUTHSIDE ACADEMY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/southside",
+    "https://www.nhaschools.com/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600071",
+   "name": "BUFFALO UNITED CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/",
+    "https://www.nhaschools.com/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600073",
+   "name": "ENTERPRISE CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.enterprisecharter.org/",
+    "https://www.enterprisecharter.org/apps/pages/index.jsp?uREC_ID=1500639&type=d&pREC_ID=2287316",
+    "https://www.enterprisecharter.org/apps/pages/index.jsp?uREC_ID=1649469&type=d&pREC_ID=1794356"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600080",
+   "name": "HARLEM VILLAGE ACADEMY NORTH CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://harlemvillageacademies.org/",
+    "https://harlemvillageacademies.org/contact/",
+    "https://harlemvillageacademies.org/opportunities/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600082",
+   "name": "KIPP STAR COLLEGE PREP CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://kippnyc.org/schools",
+    "https://kippnyc.org/give/leadership-council",
+    "https://kippnyc.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600089",
+   "name": "BRONX CHARTER SCHOOL FOR BETTER LEARNING",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bronxbetterlearning.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bronxbetterlearning.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "3600104",
+   "name": "SYRACUSE ACADEMY OF SCIENCE CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sascs.org/",
+    "https://www.sascs.org/academics/elementary-school/elementary-school-curriculum-overview",
+    "https://www.sascs.org/academics/high-school/high-school-curriculum-overview",
+    "https://www.sascs.org/academics/middle-school/middle-school-curriculum-overview",
+    "https://www.sascs.org/about-us/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600105",
+   "name": "BUFFALO ACADEMY OF SCIENCE CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://buffsci.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600106",
+   "name": "WESTERN NEW YORK MARITIME CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.wnymcs.com/",
+    "https://www.wnymcs.com/documents/departments/student-services/426359",
+    "https://www.wnymcs.com/page/curriculum-maps-course-syllabi-ebooks",
+    "https://www.wnymcs.com/page/special-education",
+    "https://www.wnymcs.com/page/student-services-director"
+   ],
+   "people": [
+    {
+     "name": "Dan Halewski",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.wnymcs.com/page/student-services-director",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600107",
+   "name": "WESTMINSTER COMMUNITY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.westminsterccs.org/",
+    "https://www.westminsterccs.org/about/leadership/",
+    "https://www.westminsterccs.org/about/",
+    "https://www.westminsterccs.org/about/directory/",
+    "https://www.westminsterccs.org/contact/"
+   ],
+   "people": [
+    {
+     "name": "Brian Macey",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.westminsterccs.org/about/leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600108",
+   "name": "HARLEM CHILDREN'S ZONE PROMISE ACADEMY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://hczpromise.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600110",
+   "name": "ACCESS BRONX CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.tbcsc.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "3600111",
+   "name": "PHAROS ACADEMY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pharosacademies.org/",
+    "https://www.pharosacademies.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600112",
+   "name": "GRAND CONCOURSE ACADEMY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gcacs.org/",
+    "https://www.gcacs.org/emergency-remote-instruction-addend",
+    "https://www.gcacs.org/staff-directory-2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600113",
+   "name": "BRONX CHARTER SCHOOL FOR EXCELLENCE",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bronxexcellence.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bronxexcellence.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
   }
  ]
 }
