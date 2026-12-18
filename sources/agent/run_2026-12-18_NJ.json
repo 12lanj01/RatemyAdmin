@@ -3579,6 +3579,505 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3412390",
+   "name": "Palmyra Public School District",
+   "status": "found",
+   "pages": [
+    "https://palmyraschools.com/",
+    "https://palmyraschools.com/administration",
+    "https://palmyraschools.com/childstudyteam",
+    "https://palmyraschools.com/curriculum-instruction",
+    "https://palmyraschools.com/department"
+   ],
+   "people": [
+    {
+     "name": "Mr. Ken Holloway",
+     "title": "Director of Palmyra Special Services",
+     "where": "district",
+     "source": "https://palmyraschools.com/childstudyteam",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Robyn Ivanisik",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://palmyraschools.com/curriculum-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3417640",
+   "name": "Woodland Park School District",
+   "status": "found",
+   "pages": [
+    "https://www.wpschools.org/",
+    "http://www.wpschools.org/our-district/district-administration"
+   ],
+   "people": [
+    {
+     "name": "Sharon Tomback",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "http://www.wpschools.org/our-district/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mireya Gutierrez",
+     "title": "Director of Early Childhood Education",
+     "where": "district",
+     "source": "http://www.wpschools.org/our-district/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Giovanna Irizarry",
+     "title": "Director of Special Education & Student Support Services/ Affirmative Action Officer",
+     "where": "district",
+     "source": "http://www.wpschools.org/our-district/district-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3400769",
+   "name": "South Hunterdon Regional School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shrsd.org/",
+    "https://www.shrsd.org/36815_3",
+    "https://www.shrsd.org/86703_2",
+    "https://www.shrsd.org/bajobdescription"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3401860",
+   "name": "Bloomingdale School District",
+   "status": "found",
+   "pages": [
+    "https://www.bpsnj.org/",
+    "http://www.bpsnj.org/apps/staff/",
+    "https://www.bpsnj.org/apps/pages/index.jsp?uREC_ID=4367069&type=d",
+    "https://www.bpsnj.org/apps/pages/index.jsp?uREC_ID=4367069&type=d&pREC_ID=2675228",
+    "https://www.bpsnj.org/apps/pages/index.jsp?uREC_ID=4367180&type=d&pREC_ID=2568342"
+   ],
+   "people": [
+    {
+     "name": "Allison Peischl",
+     "title": "Director of Student Services and Early Childhood Education",
+     "where": "district",
+     "source": "http://www.bpsnj.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Maddaloni",
+     "title": "Supervisor of Academics",
+     "where": "district",
+     "source": "http://www.bpsnj.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3406060",
+   "name": "Greater Egg Harbor Regional High School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gehrhsd.net/",
+    "https://www.gehrhsd.net/article/2611632"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3407920",
+   "name": "Kenilworth School District",
+   "status": "found",
+   "pages": [
+    "https://www.kenilworthschools.com/",
+    "http://www.kenilworthschools.com",
+    "https://www.kenilworthschools.com/Board_of_Education/Leadership",
+    "https://www.kenilworthschools.com/board_of_education/leadership",
+    "https://www.kenilworthschools.com/board_of_education/leadership/district_administrators"
+   ],
+   "people": [
+    {
+     "name": "Samantha Heimple",
+     "title": "Director of Curriculum, Instruction & Innovation",
+     "where": "district",
+     "source": "https://www.kenilworthschools.com/board_of_education/leadership/district_administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Kathleen Derillo",
+     "title": "Director of Student Personnel Services",
+     "where": "district",
+     "source": "https://www.kenilworthschools.com/board_of_education/leadership/district_administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Miller",
+     "title": "Supervisor of Student Discipline, Athletics, & Special Projects",
+     "where": "district",
+     "source": "https://www.kenilworthschools.com/board_of_education/leadership/district_administrators",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3408520",
+   "name": "Leonia Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.leoniaschools.org/",
+    "https://www.leoniaschools.org/154615_3",
+    "https://www.leoniaschools.org/167522_3",
+    "https://www.leoniaschools.org/administration",
+    "https://www.leoniaschools.org/curriculum-instruction"
+   ],
+   "people": [
+    {
+     "name": "Jenna Gabrielle",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.leoniaschools.org/154615_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Tim Cullen",
+     "title": "Supervisor of Social Studies",
+     "where": "district",
+     "source": "https://www.leoniaschools.org/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Laurence Gander",
+     "title": "Supervisor of World Languages, ELL, and ELA",
+     "where": "district",
+     "source": "https://www.leoniaschools.org/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Jin Lee",
+     "title": "Supervisor of Instructional Technology & Programs",
+     "where": "district",
+     "source": "https://www.leoniaschools.org/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Glen Stevenson",
+     "title": "Supervisor of Math & Science",
+     "where": "district",
+     "source": "https://www.leoniaschools.org/curriculum-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3408730",
+   "name": "Little Falls Township Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lfschools.org/#gsc.tab=0",
+    "https://www.lfschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3410230",
+   "name": "Millstone Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.millstone.k12.nj.us/",
+    "http://www.millstone.k12.nj.us/departments/transportation"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3411400",
+   "name": "Newton Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.newtonnj.org/",
+    "https://www.newtonnj.org/staff"
+   ],
+   "people": [
+    {
+     "name": "JOSEPH BOLEN",
+     "title": "Supervisor of Personnel & Instruction",
+     "where": "district",
+     "source": "https://www.newtonnj.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "ANDREA JOHNSON",
+     "title": "Coordinator Community Schools",
+     "where": "district",
+     "source": "https://www.newtonnj.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3416530",
+   "name": "Upper Deerfield Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.udts.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3416560",
+   "name": "Upper Freehold Regional School District",
+   "status": "found",
+   "pages": [
+    "https://www.ufrsd.net/",
+    "https://www.ufrsd.net/page/administration-team",
+    "https://www.ufrsd.net/page/curriculum-instruction",
+    "https://www.ufrsd.net/page/curriculum-instruction-news-state-mandates",
+    "https://www.ufrsd.net/page/events"
+   ],
+   "people": [
+    {
+     "name": "Dominique Talbot",
+     "title": "Dir. of Student Services",
+     "where": "district",
+     "source": "https://www.ufrsd.net/page/administration-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristin Graham",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.ufrsd.net/page/administration-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Dennis Carey",
+     "title": "Dir. of Athletics",
+     "where": "district",
+     "source": "https://www.ufrsd.net/page/administration-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3400006",
+   "name": "Atlantic County Special Services School District",
+   "status": "found",
+   "pages": [
+    "https://www.acsssd.net/",
+    "https://www.acsssd.net/",
+    "https://www.acsssd.net/apps/departments/index.jsp?show=TDE",
+    "https://www.acsssd.net/apps/pages/index.jsp?uREC_ID=3802793&type=d&pREC_ID=2462358"
+   ],
+   "people": [
+    {
+     "name": "Jen Cruickshank, Ed.S.",
+     "title": "Child Study Team & Related Services Supervisor",
+     "where": "district",
+     "source": "https://www.acsssd.net/apps/pages/index.jsp?uREC_ID=3802793&type=d&pREC_ID=2462358",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan D\u2019Arienzo",
+     "title": "Supervisor of Curriculum and Programs",
+     "where": "district",
+     "source": "https://www.acsssd.net/apps/pages/index.jsp?uREC_ID=3802793&type=d&pREC_ID=2462358",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3402740",
+   "name": "Cape May County Special Services School District",
+   "status": "found",
+   "pages": [
+    "https://cmcspecialservices.org/",
+    "https://cmcspecialservices.org/community/aquatics-program/",
+    "https://cmcspecialservices.org/district/contact-us/",
+    "https://cmcspecialservices.org/district/contact-us/contact-us/",
+    "https://cmcspecialservices.org/district/contact-us/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Julia Fairfield",
+     "title": "Director of Related Services",
+     "where": "district",
+     "source": "https://cmcspecialservices.org/district/contact-us/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Julia Fairfield",
+     "title": "Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://cmcspecialservices.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christy Choma",
+     "title": "Supervisor Of Cape May County High School and Ocean Academy",
+     "where": "district",
+     "source": "https://cmcspecialservices.org/district/contact-us/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Wolverton",
+     "title": "Supervisor of Special Education/ 1:1 Aides",
+     "where": "district",
+     "source": "https://cmcspecialservices.org/district/contact-us/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3403840",
+   "name": "Dennis Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dtschools.org/",
+    "https://www.dtschools.org/apps/pages/index.jsp?uREC_ID=2894581&type=u",
+    "https://www.dtschools.org/apps/pages/index.jsp?uREC_ID=4464120&type=d&pREC_ID=2735768",
+    "https://www.dtschools.org/apps/pages/index.jsp?uREC_ID=460428&type=d"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3404530",
+   "name": "Egg Harbor City School District",
+   "status": "found",
+   "pages": [
+    "https://www.ehcs.k12.nj.us/",
+    "https://www.ehcs.k12.nj.us/page/district-administration",
+    "https://www.ehcs.k12.nj.us/documents/board-of-education/board-policies/2000-administration/27027608",
+    "https://www.ehcs.k12.nj.us/documents/departments/buildings-and-grounds/ipm/27009060",
+    "https://www.ehcs.k12.nj.us/documents/departments/business-office/title-i-audit/27012318"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Tara Macchione",
+     "title": "Supervisor of Early Childhood",
+     "where": "district",
+     "source": "https://www.ehcs.k12.nj.us/page/district-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3404950",
+   "name": "Fair Haven School District",
+   "status": "found",
+   "pages": [
+    "https://www.fairhaven.edu/",
+    "http://www.fairhaven.edu/district/administration",
+    "https://www.fairhaven.edu/contact_us/staff_directory/administrative_staff",
+    "https://www.fairhaven.edu/district/Curriculum",
+    "https://www.fairhaven.edu/district/administration"
+   ],
+   "people": [
+    {
+     "name": "Sean McNeil",
+     "title": "Interim Director of Special Services",
+     "where": "district",
+     "source": "http://www.fairhaven.edu/district/administration",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Dave Croken",
+     "title": "Supv. of Inst. Programs & Support",
+     "where": "district",
+     "source": "http://www.fairhaven.edu/district/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Cheryl Romano",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "http://www.fairhaven.edu/district/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kathy Elgrim",
+     "title": "Supervsor of Student and Special Services",
+     "where": "district",
+     "source": "http://www.fairhaven.edu/district/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3406040",
+   "name": "Gloucester County Vocational-Technical School District",
+   "status": "found",
+   "pages": [
+    "https://www.gcit.org/",
+    "https://www.gcit.org/athletics/athletics-administration"
+   ],
+   "people": [
+    {
+     "name": "Dr. Daniel Uszaki",
+     "title": "Director of Athletics",
+     "where": "Gloucester County Institute of Technology",
+     "source": "https://www.gcit.org/athletics/athletics-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3406120",
+   "name": "Green Brook Township Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.gbtps.org/",
+    "http://www.gbtps.org/administration-home",
+    "https://www.gbtps.org/administration",
+    "https://www.gbtps.org/administration-home",
+    "https://www.gbtps.org/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Mr. Matthew Santos",
+     "title": "Supervisor of Learning and Teaching",
+     "where": "district",
+     "source": "https://www.gbtps.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3406780",
+   "name": "Hardyston Township School District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.htps.org/",
+    "https://www.htps.org/middle-school-administrators/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

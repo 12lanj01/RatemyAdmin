@@ -4000,6 +4000,412 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4810990",
+   "name": "BOWIE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.bowieisd.net/",
+    "https://www.bowieisd.net/page/central-office-staff",
+    "https://www.bowieisd.net/page/curriculum-and-instruction",
+    "https://www.bowieisd.net/page/special-programs-information",
+    "https://www.bowieisd.net/o/bisd/staff"
+   ],
+   "people": [
+    {
+     "name": "Jason Childress",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.bowieisd.net/page/central-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Pickett",
+     "title": "PEIMS/Instructional Materials Coordinator",
+     "where": "district",
+     "source": "https://www.bowieisd.net/page/central-office-staff",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Jason Childress",
+     "title": "Director of Special Programs for Bowie ISD",
+     "where": "district",
+     "source": "https://www.bowieisd.net/page/special-programs-information",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Jennifer Briles",
+     "title": "Director of Special Education Montague County SSA",
+     "where": "district",
+     "source": "https://www.bowieisd.net/page/special-programs-information",
+     "confidence": "high"
+    },
+    {
+     "name": "Jason Childress",
+     "title": "DIRECTOR OF STUDENT SERVICES",
+     "where": "district",
+     "source": "https://www.bowieisd.net/o/bisd/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4811220",
+   "name": "BRECKENRIDGE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.breckenridgeisd.org/",
+    "https://www.breckenridgeisd.org/157666_3",
+    "https://www.breckenridgeisd.org/18319_2",
+    "https://www.breckenridgeisd.org/7313_2",
+    "https://www.breckenridgeisd.org/administration"
+   ],
+   "people": [
+    {
+     "name": "Monty, Shandy",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.breckenridgeisd.org/157666_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Lucas, Jillian",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.breckenridgeisd.org/157666_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4812510",
+   "name": "CALLISBURG ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cisdtx.net/",
+    "https://www.cisdtx.net/435151_2",
+    "https://www.cisdtx.net/department",
+    "https://www.cisdtx.net/department-of-state-health-services",
+    "https://www.cisdtx.net/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4812700",
+   "name": "CANADIAN ISD",
+   "status": "found",
+   "pages": [
+    "https://www.canadianisd.net/",
+    "https://www.canadianisd.net/departments",
+    "https://www.canadianisd.net/special-services",
+    "https://www.canadianisd.net/human-sexuality-instruction",
+    "https://www.canadianisd.net/instructional-videos"
+   ],
+   "people": [
+    {
+     "name": "Sandy Self",
+     "title": "Section 504 Coordinator",
+     "where": "district",
+     "source": "https://www.canadianisd.net/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4812750",
+   "name": "CANTON ISD",
+   "status": "found",
+   "pages": [
+    "https://www.cantonisd.net/",
+    "https://www.cantonisd.net/apps/pages/?uREC_ID=91320&type=d",
+    "https://www.cantonisd.net/apps/pages/index.jsp?uREC_ID=286196&type=d",
+    "https://www.cantonisd.net/apps/pages/index.jsp?uREC_ID=91321&type=d&pREC_ID=staff"
+   ],
+   "people": [
+    {
+     "name": "Angela McLeod",
+     "title": "Director of Academic Programs",
+     "where": "district",
+     "source": "https://www.cantonisd.net/apps/pages/?uREC_ID=91320&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4812990",
+   "name": "CARRIZO SPRINGS CISD",
+   "status": "found",
+   "pages": [
+    "https://www.cscisd.net/",
+    "https://www.cscisd.net/198602_3",
+    "https://www.cscisd.net/199360_3",
+    "https://www.cscisd.net/200669_3",
+    "https://www.cscisd.net/228190_3"
+   ],
+   "people": [
+    {
+     "name": "Sandra Uriegas",
+     "title": "Exec Director Special Education | Federal Programs",
+     "where": "district",
+     "source": "https://www.cscisd.net/199360_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Amparo Zuniga",
+     "title": "Transition Coordinator/ARD Facilitator",
+     "where": "district",
+     "source": "https://www.cscisd.net/199360_3",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4813440",
+   "name": "CENTRAL HEIGHTS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://centralhts.org/",
+    "https://centralhts.org/100346_2",
+    "https://centralhts.org/125330_2",
+    "https://centralhts.org/284156_3",
+    "https://centralhts.org/30708_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4813500",
+   "name": "CENTRAL ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.centralisd.com/",
+    "https://www.centralisd.com/24239_1",
+    "https://www.centralisd.com/477671_2",
+    "https://www.centralisd.com/55289_3",
+    "https://www.centralisd.com/55290_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4814070",
+   "name": "CISCO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ciscoisd.net/",
+    "https://www.ciscoisd.net/15148_1",
+    "https://www.ciscoisd.net/36958_3",
+    "https://www.ciscoisd.net/52284_2",
+    "https://ciscoisd.net/51499_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4814450",
+   "name": "CLYDE CISD",
+   "status": "found",
+   "pages": [
+    "https://www.clydeisd.org/",
+    "https://www.clydeisd.org/administration",
+    "https://www.clydeisd.org/administration-2",
+    "https://www.clydeisd.org/administration-3",
+    "https://www.clydeisd.org/administration-4"
+   ],
+   "people": [
+    {
+     "name": "Johnathan Haddock",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.clydeisd.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Callie Van Hoff",
+     "title": "Campus Behavior Coordinator",
+     "where": "Clyde Elementary School",
+     "source": "https://www.clydeisd.org/administration-2",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Erin Davis",
+     "title": "Campus Behavior Coordinator",
+     "where": "Clyde Intermediate School",
+     "source": "https://www.clydeisd.org/administration-2",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Lee Ann Wheeler",
+     "title": "Campus Behavior Coordinator",
+     "where": "Clyde Junior High School",
+     "source": "https://www.clydeisd.org/administration-2",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Brent Cofer",
+     "title": "Campus Behavior Coordinator",
+     "where": "Clyde High School",
+     "source": "https://www.clydeisd.org/administration-2",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4814700",
+   "name": "COLUMBUS ISD",
+   "status": "found",
+   "pages": [
+    "https://www.columbusisd.org/",
+    "https://www.columbusisd.org/apps/pages/index.jsp?uREC_ID=2024498&type=d&pREC_ID=2104644",
+    "https://www.columbusisd.org/apps/pages/index.jsp?uREC_ID=762165&type=d&pREC_ID=1168081",
+    "https://www.columbusisd.org/apps/pages/index.jsp?uREC_ID=762172&type=d&pREC_ID=1168091",
+    "https://www.columbusisd.org/apps/pages/index.jsp?uREC_ID=762243&type=d&pREC_ID=1168168"
+   ],
+   "people": [
+    {
+     "name": "Sarah Wanjura",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.columbusisd.org/apps/pages/index.jsp?uREC_ID=762165&type=d&pREC_ID=1168081",
+     "confidence": "high"
+    },
+    {
+     "name": "Matthew Schobel",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.columbusisd.org/apps/pages/index.jsp?uREC_ID=762165&type=d&pREC_ID=1168081",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4815720",
+   "name": "CROCKETT ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.crockettisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4816180",
+   "name": "DAINGERFIELD-LONE STAR ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dlsisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4816200",
+   "name": "DALHART ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dalhartisd.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4816290",
+   "name": "DANBURY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.danburyisd.org/",
+    "https://www.danburyisd.org/apps/pages/index.jsp?uREC_ID=1587362&type=d",
+    "https://www.danburyisd.org/apps/pages/index.jsp?uREC_ID=1606102&type=d",
+    "https://www.danburyisd.org/apps/pages/index.jsp?uREC_ID=1657796&type=d",
+    "https://www.danburyisd.org/apps/pages/index.jsp?uREC_ID=2695024&type=d"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4817790",
+   "name": "EARLY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.earlyisd.net/",
+    "https://www.earlyisd.net/261726_3",
+    "https://www.earlyisd.net/261731_3",
+    "https://www.earlyisd.net/437074_2",
+    "https://www.earlyisd.net/curriculum-and-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4817830",
+   "name": "EAST BERNARD ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ebisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4817880",
+   "name": "EAST CHAMBERS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastchambers.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4817960",
+   "name": "EASTLAND ISD",
+   "status": "found",
+   "pages": [
+    "https://www.eastlandisd.net/",
+    "https://www.eastlandisd.net/page/eisd-administration",
+    "https://www.eastlandisd.net/o/eastland-isd/staff",
+    "https://www.eastlandisd.net/page/contact-us",
+    "https://www.eastlandisd.net/page/safe-return-to-in-person-instruction-and-continuity-of-services-plan"
+   ],
+   "people": [
+    {
+     "name": "Shelley Davis",
+     "title": "Director of Instruction & Curriculum",
+     "where": "district",
+     "source": "https://www.eastlandisd.net/page/eisd-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4818070",
+   "name": "EDEN CISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.edencisd.net/",
+    "https://www.edencisd.net/article/3133083"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

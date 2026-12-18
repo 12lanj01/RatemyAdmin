@@ -2034,6 +2034,442 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2501780",
+   "name": "Hoosac Valley Regional",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hoosacvalley.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2505220",
+   "name": "Georgetown",
+   "status": "none_listed",
+   "pages": [
+    "https://georgetown.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2510830",
+   "name": "Silver Lake",
+   "status": "none_listed",
+   "pages": [
+    "https://www.slrsd.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.slrsd.org/about/central-office-administration-team",
+    "https://www.slrsd.org/departments/assistant-superintendent",
+    "https://www.slrsd.org/departments/business-finance/index"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2511490",
+   "name": "Tantasqua",
+   "status": "found",
+   "pages": [
+    "https://www.tantasqua.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2408852",
+    "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2497280",
+    "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3618308&type=d&pREC_ID=2408942"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jessica Bolduc",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2408852",
+     "confidence": "high"
+    },
+    {
+     "name": "Coleen DeBari",
+     "title": "Compliance and Equity Coordinator/Support Services",
+     "where": "district",
+     "source": "https://www.tantasqua.org/apps/pages/index.jsp?uREC_ID=3613585&type=d&pREC_ID=2408852",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2511760",
+   "name": "Tyngsborough",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tyngsboroughps.org/en-US",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2512240",
+   "name": "Webster",
+   "status": "none_listed",
+   "pages": [
+    "https://www.webster-schools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2506420",
+   "name": "Hull",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hullpublicschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.hullpublicschools.org/apps/pages/index.jsp?uREC_ID=4443916&type=d",
+    "https://www.hullpublicschools.org/apps/pages/index.jsp?uREC_ID=4443991&type=d&pREC_ID=2681990",
+    "https://www.hullpublicschools.org/apps/pages/index.jsp?uREC_ID=4443992&type=d&pREC_ID=2681992"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2506510",
+   "name": "King Philip",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kingphilip.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.kingphilip.org/about/faculty-and-staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2507410",
+   "name": "Masconomet",
+   "status": "none_listed",
+   "pages": [
+    "https://www.masconomet.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500022",
+   "name": "Benjamin Banneker Charter Public (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.banneker.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.banneker.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500029",
+   "name": "Neighborhood House Charter (District)",
+   "status": "found",
+   "pages": [
+    "https://www.thenhcs.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.thenhcs.org/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Jack DeChristopher",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.thenhcs.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Urban",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.thenhcs.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Steve Partensky",
+     "title": "English Language Development Coordinator",
+     "where": "district",
+     "source": "https://www.thenhcs.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Olivia Syllien",
+     "title": "Lower & Middle School Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.thenhcs.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Casey Vozzella",
+     "title": "High School Special Education Coordinator",
+     "where": "NHCS High School",
+     "source": "https://www.thenhcs.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacey McEnerney",
+     "title": "Lower & Middle School Student Support Coordinator",
+     "where": "district",
+     "source": "https://www.thenhcs.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Janette Jenkins",
+     "title": "High School Student Support Coordinator",
+     "where": "NHCS High School",
+     "source": "https://www.thenhcs.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Anthony Smith",
+     "title": "High School Program Coordinator, Youth Mentorship",
+     "where": "NHCS High School",
+     "source": "https://www.thenhcs.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jennifer Johnson",
+     "title": "Child Care Coordinator",
+     "where": "district",
+     "source": "https://www.thenhcs.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500038",
+   "name": "Francis W. Parker Charter Essential (District)",
+   "status": "found",
+   "pages": [
+    "https://www.theparkerschool.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.theparkerschool.org/about/contact-us-directions"
+   ],
+   "people": [
+    {
+     "name": "Ben Benoit",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.theparkerschool.org/about/contact-us-directions",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500052",
+   "name": "Foxborough Regional Charter (District)",
+   "status": "found",
+   "pages": [
+    "https://www.foxboroughrcs.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.foxboroughrcs.org/apps/pages/index.jsp?uREC_ID=1528749&type=d&pREC_ID=1662828",
+    "https://www.foxboroughrcs.org/apps/pages/index.jsp?uREC_ID=1528767&type=d&pREC_ID=1664091",
+    "https://www.foxboroughrcs.org/apps/pages/ContactUs"
+   ],
+   "people": [
+    {
+     "name": "Tanisha Kimber",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.foxboroughrcs.org/apps/pages/index.jsp?uREC_ID=1528767&type=d&pREC_ID=1664091",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500058",
+   "name": "Sturgis Charter Public (District)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sturgischarterschool.com/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.sturgischarterschool.com/staff-leadership",
+    "https://www.sturgischarterschool.com/student-support/",
+    "https://www.sturgischarterschool.com/?page_id=16340&preview=true"
+   ],
+   "people": [],
+   "note": "JSONDecodeError: Expecting ',' delimiter: line 1 column 2506 (char 2505)"
+  },
+  {
+   "id": "2500060",
+   "name": "Conservatory Lab Charter (District)",
+   "status": "found",
+   "pages": [
+    "https://www.conservatorylab.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.conservatorylab.org/about-us/"
+   ],
+   "people": [
+    {
+     "name": "Kristine Bonsack",
+     "title": "Director of Student Service",
+     "where": "district",
+     "source": "https://www.conservatorylab.org/about-us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500066",
+   "name": "Match Charter Public School (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://matchschool.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://matchschool.org/about/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500068",
+   "name": "Christa McAuliffe Charter School (District)",
+   "status": "found",
+   "pages": [
+    "https://mcauliffecharter.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://mcauliffecharter.org/school-leadership/",
+    "https://mcauliffecharter.org/student-services-team/",
+    "https://mcauliffecharter.org/studentservices/"
+   ],
+   "people": [
+    {
+     "name": "Michelle Saravara",
+     "title": "DIRECTOR OF SPECIAL EDUCATION",
+     "where": "district",
+     "source": "https://mcauliffecharter.org/school-leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nellie Zupancic",
+     "title": "DIRECTOR OF TEACHING AND LEARNING",
+     "where": "district",
+     "source": "https://mcauliffecharter.org/school-leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Anthony Fratantonio",
+     "title": "DIRECTOR OF CULTURE",
+     "where": "district",
+     "source": "https://mcauliffecharter.org/school-leadership/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Christina Morello",
+     "title": "COORDINATOR OF CREW AND LEARNING OPERATIONS",
+     "where": "district",
+     "source": "https://mcauliffecharter.org/school-leadership/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michelle Saravara",
+     "title": "DIRECTOR OF SPECIAL EDUCATION",
+     "where": "district",
+     "source": "https://mcauliffecharter.org/student-services-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Babcock",
+     "title": "SPECIAL EDUCATION COORDINATOR/OT",
+     "where": "district",
+     "source": "https://mcauliffecharter.org/student-services-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Rish",
+     "title": "ELL COORDINATOR & TEACHER",
+     "where": "district",
+     "source": "https://mcauliffecharter.org/student-services-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Liliana Rodriguez",
+     "title": "ADJUSTMENT COUNSELOR AND ENRICHMENT CO-COORDINATOR",
+     "where": "district",
+     "source": "https://mcauliffecharter.org/student-services-team/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michelle Saravara",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://mcauliffecharter.org/studentservices/",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Babcock",
+     "title": "Special Education Coordinator/OT",
+     "where": "district",
+     "source": "https://mcauliffecharter.org/studentservices/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500076",
+   "name": "Four Rivers Charter Public (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://fourriverscharter.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500080",
+   "name": "Boston Preparatory Charter Public (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bostonprep.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.bostonprep.org/student-experience/athletics/our-teams",
+    "https://www.bostonprep.org/student-experience/student-support/special-education-and-english-language-learners"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500085",
+   "name": "Advanced Math and Science Academy Charter (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.amsacs.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
