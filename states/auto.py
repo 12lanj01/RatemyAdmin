@@ -444,16 +444,27 @@ def de_explore(kind):
         for nces, parts in todo:
             url = (f"{base}/districts/district_{parts[0]}/" if kind == "district"
                    else f"{base}/discover-districts-and-schools/{parts[0]}_{parts[1]}/")
-            try:
-                lines = text_of(get(url).text)
-            except Exception:
+            lines = None
+            for wait in (0, 15, 60):          # the site rate-limits a burst of page reads: back off and retry
+                time.sleep(wait)
+                try:
+                    lines = text_of(get(url).text)
+                    break
+                except Exception as e:
+                    err = f"{type(e).__name__}: {str(e)[:120]}"
+            if lines is None:
                 fails += 1
+                if fails == 1:
+                    print("  first failure:", url, err)
+                if fails >= 10 and not rows:
+                    print("  giving up: the site is refusing page reads right now")
+                    break
                 continue
             who = find(lines, "Superintendent" if kind == "district" else "Principal")
             if who:
                 rows.append({("NCES District ID" if kind == "district" else "NCES School ID"): nces,
                              ("Superintendent" if kind == "district" else "Principal"): who})
-            time.sleep(0.3)
+            time.sleep(1.5)
         print(f"  Explore DE Schools {kind}: {len(todo)} pages, {len(rows)} named, {fails} not found")
         return rows, base + ("/districts/" if kind == "district" else "/discover-districts-and-schools/")
     return f
