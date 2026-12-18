@@ -3737,6 +3737,398 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2625140",
+   "name": "New Buffalo Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nbas.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2625320",
+   "name": "Newaygo Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newaygo.net//",
+    "https://www.newaygo.net/departments/",
+    "https://www.newaygo.net/departments/business-office/",
+    "https://www.newaygo.net/departments/food-service/",
+    "https://www.newaygo.net/departments/technology/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2626370",
+   "name": "Olivet Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.olivetschools.org/"
+   ],
+   "people": [
+    {
+     "name": "Kyle Fuller",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.olivetschools.org/",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2627900",
+   "name": "Perry Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.perry.k12.mi.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2628200",
+   "name": "Pine River Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pineriver.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2628890",
+   "name": "Houghton-Portage Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.houghton.k12.mi.us/",
+    "https://www.houghton.k12.mi.us/contact.php",
+    "https://www.houghton.k12.mi.us/district-listserv.php"
+   ],
+   "people": [
+    {
+     "name": "Fay, Rob",
+     "title": "Athletic Director/Transportation Coordinator",
+     "where": "district",
+     "source": "https://www.houghton.k12.mi.us/contact.php",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mattila, Jen",
+     "title": "Title I Director",
+     "where": "district",
+     "source": "https://www.houghton.k12.mi.us/contact.php",
+     "confidence": "high"
+    },
+    {
+     "name": "Lishinski, Steve",
+     "title": "Special Education Teacher & 6-12 Student Affairs Coordinator",
+     "where": "district",
+     "source": "https://www.houghton.k12.mi.us/contact.php",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Summers, Janel",
+     "title": "Behavioral Health Coordinator",
+     "where": "district",
+     "source": "https://www.houghton.k12.mi.us/contact.php",
+     "confidence": "high"
+    },
+    {
+     "name": "Forsell, Amy",
+     "title": "Out Of School Coordinator",
+     "where": "district",
+     "source": "https://www.houghton.k12.mi.us/contact.php",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Meyer, Lisa",
+     "title": "MS/HS Library Supervisor",
+     "where": "district",
+     "source": "https://www.houghton.k12.mi.us/contact.php",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2629220",
+   "name": "North Central Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://ncajets.org//",
+    "https://ncajets.org/departments/",
+    "https://ncajets.org/departments/athletics/",
+    "https://ncajets.org/departments/foodnutrition/",
+    "https://ncajets.org/departments/student-services/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2629250",
+   "name": "Quincy Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.quincyschools.org/",
+    "https://www.quincyschools.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2629520",
+   "name": "Reese Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.reese.k12.mi.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2629670",
+   "name": "Richmond Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.richmond.k12.mi.us/",
+    "https://www.richmond.k12.mi.us/page/administrator-evaluation-mcl-3801249",
+    "https://www.richmond.k12.mi.us/page/curriculum-and-instruction-contact-information",
+    "https://www.richmond.k12.mi.us/page/curriculum-instruction-assessment",
+    "https://www.richmond.k12.mi.us/page/office-of-student-support-services"
+   ],
+   "people": [
+    {
+     "name": "Jamie Clausen",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.richmond.k12.mi.us/page/curriculum-and-instruction-contact-information",
+     "confidence": "high"
+    },
+    {
+     "name": "Jamie Clausen",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.richmond.k12.mi.us/page/office-of-student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2631320",
+   "name": "Shelby Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.shelbypublicschools.net/",
+    "https://www.shelbypublicschools.net/",
+    "https://www.shelbypublicschools.net/documents/departments/foia-procedures-and-guidelines/471561",
+    "https://www.shelbypublicschools.net/documents/departments/transparency%2Fannual-education-report/471254",
+    "https://www.shelbypublicschools.net/staff"
+   ],
+   "people": [
+    {
+     "name": "JOANIE WIERSMA",
+     "title": "Curriculum and Grant Coordinator",
+     "where": "district",
+     "source": "https://www.shelbypublicschools.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "MICHELLE JACOBS",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.shelbypublicschools.net/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2632610",
+   "name": "Springport Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.springportschools.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2632640",
+   "name": "St. Charles Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.stccs.org/",
+    "https://www.stccs.org/o/sccs/page/curriculumcourse-offerings",
+    "https://www.stccs.org/page/department",
+    "https://www.stccs.org/staff"
+   ],
+   "people": [
+    {
+     "name": "JESSICA BLUHM",
+     "title": "SPECIAL ED. DIRECTOR",
+     "where": "district",
+     "source": "https://www.stccs.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2633030",
+   "name": "Stockbridge Community Schools",
+   "status": "found",
+   "pages": [
+    "https://panthernet.net/",
+    "https://panthernet.net/curriculum",
+    "https://panthernet.net/special-education",
+    "https://panthernet.net/114791",
+    "https://panthernet.net/114793"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Lycos",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://panthernet.net/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2633510",
+   "name": "Tawas Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tawas.net/",
+    "https://www.tawas.net/adminoffice",
+    "https://www.tawas.net/cb-departments",
+    "https://www.tawas.net/departments",
+    "https://www.tawas.net/hs-departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2633930",
+   "name": "Tri County Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tricountyschools.com/",
+    "https://www.tricountyschools.com/article/2769597"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2634650",
+   "name": "Vandercook Lake Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.vandyschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2636060",
+   "name": "White Cloud Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.whitecloud.net/",
+    "https://www.whitecloud.net/",
+    "https://www.whitecloud.net/ContactUs.aspx",
+    "https://www.whitecloud.net/Directory1.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2636270",
+   "name": "Whiteford Agricultural School District of the Counties of Le",
+   "status": "found",
+   "pages": [
+    "https://www.whiteford.k12.mi.us/",
+    "https://www.whiteford.k12.mi.us/our-district/staff/administrativegeneral/",
+    "https://www.whiteford.k12.mi.us/elementary/staff-directory/",
+    "https://www.whiteford.k12.mi.us/high-school/staff-directory/",
+    "https://www.whiteford.k12.mi.us/middle-school/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Chelsea Iffland",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.whiteford.k12.mi.us/our-district/staff/administrativegeneral/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mirandia Green",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.whiteford.k12.mi.us/our-district/staff/administrativegeneral/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680940",
+   "name": "St. Clair County RESA",
+   "status": "found",
+   "pages": [
+    "https://www.sccresa.org/",
+    "https://www.sccresa.org/page/departments-copy",
+    "https://www.sccresa.org/page/leadership-resources",
+    "https://www.sccresa.org/page/special-education-services",
+    "https://www.sccresa.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Lesley Murphy",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.sccresa.org/page/departments-copy",
+     "confidence": "high"
+    },
+    {
+     "name": "Deana Tuczek",
+     "title": "Executive Director",
+     "where": "district",
+     "source": "https://www.sccresa.org/page/departments-copy",
+     "confidence": "high"
+    },
+    {
+     "name": "Riley Alley",
+     "title": "Associate Director",
+     "where": "district",
+     "source": "https://www.sccresa.org/page/departments-copy",
+     "confidence": "high"
+    },
+    {
+     "name": "Brad Robbins",
+     "title": "Associate Director",
+     "where": "district",
+     "source": "https://www.sccresa.org/page/departments-copy",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

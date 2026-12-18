@@ -3406,6 +3406,266 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0400440",
+   "name": "Chandler Preparatory Academy (88299)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://chandlerprep.greatheartsamerica.org/\", waiting unti"
+  },
+  {
+   "id": "0400444",
+   "name": "Prescott Valley Charter School (88317)",
+   "status": "found",
+   "pages": [
+    "https://www.pvschool.com/",
+    "https://www.pvschool.com/administration-and-faculty",
+    "https://www.pvschool.com/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Heather Pierce",
+     "title": "ESS Director",
+     "where": "district",
+     "source": "https://www.pvschool.com/administration-and-faculty",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Lina Lett",
+     "title": "Programs Coordinator",
+     "where": "district",
+     "source": "https://www.pvschool.com/administration-and-faculty",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400445",
+   "name": "Imagine Charter Elementary at Camelback Inc. (88365)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.imagineschoolssouthwest.org/apps/news/show_news.jsp?REC_ID=1020697&id=0"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400448",
+   "name": "Desert Sky Community School Inc. (88308)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.desertskycommunityschool.org/",
+    "https://www.desertskycommunityschool.org/about/curriculum/",
+    "https://www.desertskycommunityschool.org/about/curriculum/3rd-4th-5th/",
+    "https://www.desertskycommunityschool.org/about/curriculum/assessments-and-standards/",
+    "https://www.desertskycommunityschool.org/about/curriculum/first-and-second/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400608",
+   "name": "BASIS Charter Schools Inc. (81078)",
+   "status": "found",
+   "pages": [
+    "https://enrollbasis.com/scottsdale/",
+    "https://enrollbasis.com/curriculum-new-kindergarten/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Kasey Kingsley",
+     "title": "DIRECTOR OF ACADEMIC PROGRAMS",
+     "where": "BASIS Scottsdale",
+     "source": "https://enrollbasis.com/scottsdale/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shaun Haber",
+     "title": "DIRECTOR OF STUDENT AFFAIRS",
+     "where": "BASIS Scottsdale",
+     "source": "https://enrollbasis.com/scottsdale/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400625",
+   "name": "Pinnacle Education-Kino Inc. (81009)",
+   "status": "none_listed",
+   "pages": [
+    "https://nogales.pinnacleeducation.com/",
+    "https://nogales.pinnacleeducation.com/academics/special-education.html",
+    "https://nogales.pinnacleeducation.com/resources/student-services.html",
+    "https://nogales.pinnacleeducation.com/contact.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400626",
+   "name": "Pinnacle Education-Casa Grande Inc. (81011)",
+   "status": "none_listed",
+   "pages": [
+    "http://casagrande.pinnacleeducation.com/",
+    "http://casagrande.pinnacleeducation.com/academics/special-education.html",
+    "http://casagrande.pinnacleeducation.com/resources/student-services.html",
+    "http://casagrande.pinnacleeducation.com/contact.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400630",
+   "name": "Alpine Elementary District (4161)",
+   "status": "found",
+   "pages": [
+    "https://www.alpine.k12.az.us/",
+    "https://www.alpine.k12.az.us/page/special-services",
+    "https://www.alpine.k12.az.us/page/contact-us",
+    "https://www.alpine.k12.az.us/staff"
+   ],
+   "people": [
+    {
+     "name": "DR. MICHELE WILCOX",
+     "title": "Special Education Director",
+     "where": "Alpine Elementary School",
+     "source": "https://www.alpine.k12.az.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400637",
+   "name": "Edkey Inc. - Redwood Academy (81043)",
+   "status": "none_listed",
+   "pages": [
+    "https://acaasecondary.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400653",
+   "name": "Edkey Inc. dba Arizona Conservatory for Arts and  (79981)",
+   "status": "none_listed",
+   "pages": [
+    "https://acaasecondary.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400655",
+   "name": "Veritas Preparatory Academy (80992)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://veritasprep.greatheartsamerica.org/\", waiting until"
+  },
+  {
+   "id": "0400745",
+   "name": "Legacy Traditional School - Maricopa (88360)",
+   "status": "none_listed",
+   "pages": [
+    "https://legacytraditional.org/",
+    "https://legacytraditional.org/programs-curriculum/",
+    "https://legacytraditional.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400747",
+   "name": "Scottsdale Preparatory Academy (89756)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://scottsdaleprep.greatheartsamerica.org/\", waiting un"
+  },
+  {
+   "id": "0400750",
+   "name": "Apache Elementary District (4178)",
+   "status": "none_listed",
+   "pages": [
+    "http://www.apacheelementary.org/",
+    "http://www.apacheelementary.org/exceptional-student-services/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400751",
+   "name": "Concordia Charter School Inc. (89556)",
+   "status": "none_listed",
+   "pages": [
+    "https://concordiacharter.org/",
+    "https://concordiacharter.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400756",
+   "name": "Imagine Camelback Middle Inc. (89561)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.imagineschoolssouthwest.org/apps/news/show_news.jsp?REC_ID=1020697&id=0"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400758",
+   "name": "Candeo Schools Inc. (89758)",
+   "status": "none_listed",
+   "pages": [
+    "https://candeoschools.com/",
+    "https://candeoschools.com/about/curriculum-instruction/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400771",
+   "name": "Blue Adobe Project (89871)",
+   "status": "none_listed",
+   "pages": [
+    "http://skyislands.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400774",
+   "name": "Daisy Education Corporation dba Sonoran Science Ac (89915)",
+   "status": "none_listed",
+   "pages": [
+    "https://sonoranschools.org/school/ssa-east-k-8"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400776",
+   "name": "Daisy Education Corporation dba Sonoran Science Ac (89914)",
+   "status": "none_listed",
+   "pages": [
+    "https://sonoranschools.org/school/ssa-phoenix-k-12"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
