@@ -3050,6 +3050,535 @@
    ],
    "people": [],
    "note": "skip https://co.hunterdon.nj.us/DocumentCenter/View/16215/2025-2026-Public-School-Directory-PDF: Error; title: 'Just a moment...'; text: 'www.readington.k12.nj.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3401200",
+   "name": "Bass River Township Board of Education",
+   "status": "none_listed",
+   "pages": [
+    "https://bassriverschooldistrict.org/",
+    "https://bassriverschooldistrict.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3407650",
+   "name": "Interlaken School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.interlakenboro.com/",
+    "https://www.interlakenboro.com/departments--offices.html",
+    "https://www.interlakenboro.com/fire-department.html",
+    "https://www.interlakenboro.com/police-department.html",
+    "https://www.interlakenboro.com/directory.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3414760",
+   "name": "Sea Isle City Board of Education",
+   "status": "none_listed",
+   "pages": [
+    "https://www.seaislecitynj.us/SchoolBoard",
+    "https://www.seaislecitynj.us/departments/Administrator",
+    "https://www.seaislecitynj.us/departments/BeachPatrol",
+    "https://www.seaislecitynj.us/departments/BeachTag",
+    "https://www.seaislecitynj.us/departments/ConstructionOffice"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3480362",
+   "name": "Warren County Special Services School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wcsssd.org/",
+    "https://www.wcsssd.org/home/about-wcsssd/administrative-office",
+    "https://www.wcsssd.org/home/about-wcsssd/administrative-office/evaluations",
+    "https://www.wcsssd.org/home/board-of-education/policies-and-procedures/2461-special-educationreceiving-schools"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3411980",
+   "name": "Ocean County Vocational Technical School District",
+   "status": "found",
+   "pages": [
+    "https://www.ocvts.org/",
+    "https://www.ocvts.org/administration",
+    "https://www.ocvts.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Dr. John Wnek",
+     "title": "Supervisor, MATES",
+     "where": "MATES",
+     "source": "https://www.ocvts.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3407740",
+   "name": "Jackson Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.jacksonsd.org/",
+    "http://www.jacksonsd.org"
+   ],
+   "people": [
+    {
+     "name": "Joseph Palumbo",
+     "title": "Director of Guidance",
+     "where": "district",
+     "source": "http://www.jacksonsd.org",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel DeSantis",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "http://www.jacksonsd.org",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3407530",
+   "name": "Hopewell Valley Regional School District",
+   "status": "found",
+   "pages": [
+    "https://www.hvrsd.org/",
+    "https://www.hvrsd.org/page/curriculum-instruction",
+    "https://www.hvrsd.org/page/math-curriculum",
+    "https://www.hvrsd.org/page/pupil-services",
+    "https://www.hvrsd.org/page/science-curriculum"
+   ],
+   "people": [
+    {
+     "name": "Paulette DiNardo",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.hvrsd.org/page/pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "George Needham",
+     "title": "Supervisor (Grades 6-12)",
+     "where": "district",
+     "source": "https://www.hvrsd.org/page/pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Beth Hoffman",
+     "title": "Supervisor of Counseling & CST (Grades PK-12)",
+     "where": "district",
+     "source": "https://www.hvrsd.org/page/pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Donna McCormick-Miller",
+     "title": "Interim Supervisor (Grades PK-5)",
+     "where": "district",
+     "source": "https://www.hvrsd.org/page/pupil-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3414130",
+   "name": "Rockaway Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rocktwp.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3416470",
+   "name": "Barnegat Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.barnegatschools.com/",
+    "https://www.barnegatschools.com/staff"
+   ],
+   "people": [
+    {
+     "name": "MARY CAMMARATA",
+     "title": "District Supervisor of Guidance, Assistant Principal",
+     "where": "district",
+     "source": "https://www.barnegatschools.com/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "ZACHARY BREBNER",
+     "title": "PAWS Coordinator, Special Education Teacher",
+     "where": "district",
+     "source": "https://www.barnegatschools.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "JOHN GERMANO",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.barnegatschools.com/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "STACEY JAKALOW",
+     "title": "District Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.barnegatschools.com/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3417430",
+   "name": "West Deptford Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.wdeptford.k12.nj.us/",
+    "https://www.wdeptford.k12.nj.us/administration",
+    "https://www.wdeptford.k12.nj.us/administration/admin_info",
+    "https://www.wdeptford.k12.nj.us/administration/admin_info/administrative_forms",
+    "https://www.wdeptford.k12.nj.us/administration/admin_info/administrative_forms/annual_evaluation_forms"
+   ],
+   "people": [
+    {
+     "name": "Dr. Brian C. Gismondi",
+     "title": "Interim District Anti-Bullying & School Climate Coordinator",
+     "where": "district",
+     "source": "https://www.wdeptford.k12.nj.us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3402030",
+   "name": "Bordentown Regional School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bordentown.k12.nj.us/",
+    "https://www.bordentown.k12.nj.us/247519_3",
+    "https://www.bordentown.k12.nj.us/administration-2000",
+    "https://www.bordentown.k12.nj.us/administrative-team",
+    "https://www.bordentown.k12.nj.us/brsd-curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3402400",
+   "name": "Buena Regional School District",
+   "status": "found",
+   "pages": [
+    "https://buenaschools.org/",
+    "https://buenaschools.org/academics/curriculum/",
+    "https://buenaschools.org/academics/schoolcounselingdepartment/",
+    "https://buenaschools.org/academics/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Jessica Waddington",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://buenaschools.org/academics/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Clune",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://buenaschools.org/academics/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3403990",
+   "name": "Dumont Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.dumontnj.org/",
+    "http://www.dumontnj.org/apps/staff/",
+    "https://www.dumontnj.org/apps/pages/index.jsp?uREC_ID=2725409&type=d&pREC_ID=2292143",
+    "https://www.dumontnj.org/apps/pages/index.jsp?uREC_ID=2748294&type=d&pREC_ID=2291782",
+    "https://www.dumontnj.org/apps/pages/index.jsp?uREC_ID=2792754&type=d&pREC_ID=2309881"
+   ],
+   "people": [
+    {
+     "name": "Dr. Paul Barbato",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "http://www.dumontnj.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Richard Gronda",
+     "title": "Director of Curriculum, Instruction & Supervision",
+     "where": "district",
+     "source": "http://www.dumontnj.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Paul F. Barbato",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.dumontnj.org/apps/pages/index.jsp?uREC_ID=2725409&type=d&pREC_ID=2292143",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Luis Lopez",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.dumontnj.org/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3409240",
+   "name": "Madison Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.madisonpublicschools.org/",
+    "https://www.madisonpublicschools.org/page/administrator-info",
+    "https://www.madisonpublicschools.org/page/curriculum-instruction",
+    "https://www.madisonpublicschools.org/page/special-services",
+    "https://www.madisonpublicschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Dr. Donna Gallo",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.madisonpublicschools.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Susie Budine",
+     "title": "Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.madisonpublicschools.org/page/administrator-info",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Christy O'Connor",
+     "title": "Director of Elementary Education",
+     "where": "district",
+     "source": "https://www.madisonpublicschools.org/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Christin Mullen",
+     "title": "Assistant Director of Special Services",
+     "where": "district",
+     "source": "https://www.madisonpublicschools.org/page/administrator-info",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Stacy Snider",
+     "title": "Assistant Director of VPA and WL",
+     "where": "district",
+     "source": "https://www.madisonpublicschools.org/page/curriculum-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3413590",
+   "name": "Ramsey School District",
+   "status": "found",
+   "pages": [
+    "https://www.ramsey.k12.nj.us/",
+    "https://www.ramsey.k12.nj.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Michael Biggan",
+     "title": "Director of High School Education",
+     "where": "district",
+     "source": "https://www.ramsey.k12.nj.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Marc Biunno",
+     "title": "Director of Academics Office of Curriculum",
+     "where": "district",
+     "source": "https://www.ramsey.k12.nj.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrew Herre",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.ramsey.k12.nj.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Lemma Taha",
+     "title": "Director, School Counseling",
+     "where": "district",
+     "source": "https://www.ramsey.k12.nj.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3418360",
+   "name": "Wyckoff Township Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wyckoffps.org/",
+    "https://www.wyckoffps.org/events?id=59522264",
+    "https://www.wyckoffps.org/events?id=59522576"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3402850",
+   "name": "Cedar Grove Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.cgschools.org/",
+    "https://www.cgschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "ROBERT GOGERTY",
+     "title": "Director of Athletics & Nursing",
+     "where": "district",
+     "source": "https://www.cgschools.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "JODY INGLIS",
+     "title": "Director of Curriculum & Instruction for Secondary Education Gr. 7-12",
+     "where": "district",
+     "source": "https://www.cgschools.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "KRISTIN MASSOTTO",
+     "title": "Director of Curriculum and Instruction for Elementary Education PrK-6",
+     "where": "district",
+     "source": "https://www.cgschools.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "JESSICA PIGNATELLO",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.cgschools.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3404410",
+   "name": "Eatontown Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.eatontown.org/",
+    "https://www.eatontown.org/news?filter_id=652320",
+    "https://www.eatontown.org/page/about-special-services",
+    "https://www.eatontown.org/page/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Nicole Viola",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.eatontown.org/page/about-special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Tara Micciulla",
+     "title": "Director of Elementary and Secondary Education",
+     "where": "district",
+     "source": "https://www.eatontown.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Allison McGowan",
+     "title": "District Student and Family Support Coordinator",
+     "where": "district",
+     "source": "https://www.eatontown.org/page/curriculum",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3406300",
+   "name": "Hackettstown Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.hackettstown.org/",
+    "https://www.hackettstown.org/apps/pages/index.jsp?uREC_ID=1548333&type=d",
+    "https://www.hackettstown.org/apps/pages/index.jsp?uREC_ID=1551682&type=d&pREC_ID=1677570"
+   ],
+   "people": [
+    {
+     "name": "Sheena H. Delgaizo",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.hackettstown.org/apps/pages/index.jsp?uREC_ID=1548333&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3406690",
+   "name": "Hanover Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.hanovertwpschools.com/",
+    "http://www.hanovertwpschools.com/our-district/administration"
+   ],
+   "people": [
+    {
+     "name": "Aaron Wasserman",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "http://www.hanovertwpschools.com/our-district/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Sherry Koeppen",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "http://www.hanovertwpschools.com/our-district/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }
