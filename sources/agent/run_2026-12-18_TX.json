@@ -5050,6 +5050,269 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "4800205",
+   "name": "EL PASO ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.elpacademy.org/",
+    "https://www.elpacademy.org/special_education",
+    "https://www.elpacademy.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800231",
+   "name": "FORT WORTH ACADEMY OF FINE ARTS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.artsacademics.org/academies/fwafa/",
+    "https://www.artsacademics.org/2026/08/17/tesa-student-participates-in-lone-star-leadership-academy/",
+    "https://www.artsacademics.org/academies/fwafa/fwafa-academics/",
+    "https://www.artsacademics.org/administration/",
+    "https://www.artsacademics.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800232",
+   "name": "CEDARS INTERNATIONAL ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://www.cedars-academy.org/",
+    "https://www.cedars-academy.org/apps/pages/index.jsp?uREC_ID=1664291&type=d&pREC_ID=2152533",
+    "https://www.cedars-academy.org/apps/pages/index.jsp?uREC_ID=1664299&type=d&pREC_ID=1813511",
+    "https://www.cedars-academy.org/apps/contact/",
+    "https://www.cedars-academy.org/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Allyson Reichenau",
+     "title": "Special Education & 504 Coordinator",
+     "where": "district",
+     "source": "https://www.cedars-academy.org/apps/pages/index.jsp?uREC_ID=1664299&type=d&pREC_ID=1813511",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800289",
+   "name": "SEASHORE CHARTER SCHOOLS",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.islandfoundation.esc2.net/\nCall log:\nnavigating to \"http://www.islan"
+  },
+  {
+   "id": "4801404",
+   "name": "MEADOWLAND CHARTER DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mlcs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801453",
+   "name": "A+ UNLIMITED POTENTIAL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aplusup.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4808490",
+   "name": "APPLE SPRINGS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.asisd.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4808520",
+   "name": "AQUILLA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.aquillaisd.net/",
+    "https://aquillaisd.net/directorypage"
+   ],
+   "people": [
+    {
+     "name": "Cockrell, Lauren",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://aquillaisd.net/directorypage",
+     "confidence": "high"
+    },
+    {
+     "name": "Espinosa, Anthony",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://aquillaisd.net/directorypage",
+     "confidence": "high"
+    },
+    {
+     "name": "McCurdy, Jade",
+     "title": "PIEMS Coordinator",
+     "where": "district",
+     "source": "https://aquillaisd.net/directorypage",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4810650",
+   "name": "BLUM ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.blumisd.net/",
+    "https://www.blumisd.net/departments",
+    "https://www.blumisd.net/departments/administration",
+    "https://www.blumisd.net/departments/blum_i_s_d_police_department",
+    "https://www.blumisd.net/departments/business_office"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4812240",
+   "name": "BURTON ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.burtonisd.net/",
+    "https://www.burtonisd.net/page/administrative-office-finances"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4812360",
+   "name": "BYNUM ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bynumisd.net/",
+    "https://www.bynumisd.net/special-education",
+    "https://www.bynumisd.net/contact-us",
+    "https://www.bynumisd.net/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4812660",
+   "name": "CAMPBELL ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.campbellisd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.campbellisd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "4815420",
+   "name": "COUPLAND ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.couplandisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4815810",
+   "name": "CROSS PLAINS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.crossplainsisd.net/",
+    "https://www.crossplainsisd.net/sped",
+    "https://www.crossplainsisd.net/362527_2",
+    "https://www.crossplainsisd.net/contactus"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4816260",
+   "name": "DAMON ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.damonisd.net/",
+    "https://www.damonisd.net/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4819050",
+   "name": "FANNINDEL ISD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.fannindel.net/\nCall log:\nnavigating to \"http://www.fannindel."
+  },
+  {
+   "id": "4820130",
+   "name": "FT HANCOCK ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fhisd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fhisd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4820610",
+   "name": "GHOLSON ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gholsonisd.org/",
+    "https://www.gholsonisd.org/special-education-services",
+    "https://www.gholsonisd.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4820790",
+   "name": "GLASSCOCK COUNTY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gckats.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4822140",
+   "name": "HALLSBURG ISD",
+   "status": "found",
+   "pages": [
+    "https://www.hallsburgisd.com/",
+    "https://www.hallsburgisd.com/administration",
+    "https://www.hallsburgisd.com/special-education",
+    "https://www.hallsburgisd.com/331624_2",
+    "https://www.hallsburgisd.com/68205_4"
+   ],
+   "people": [
+    {
+     "name": "Teri Rinewalt",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.hallsburgisd.com/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

@@ -2257,6 +2257,18 @@
 },
 {
 "st": "AZ",
+"lid": "0400853",
+"name": "South Phoenix Academy Inc. (91108)",
+"web": "http://www.southphoenixacademy.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
 "lid": "0400870",
 "name": "Ash Creek Elementary District (4187)",
 "web": "http://ashcreekschool.wordpress.com",
@@ -9961,9 +9973,33 @@
 },
 {
 "st": "IN",
+"lid": "1809130",
+"name": "Porter County Education Services",
+"web": "http://www.pces.k12.in.us/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IN",
 "lid": "1800079",
 "name": "Wabash River CTE Center",
 "web": "http://www.pveti.k12.in.us",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IN",
+"lid": "1800113",
+"name": "Neighbors' New Vistas High School",
+"web": "http://www.neoadulted.org/",
 "why": [
 "ai"
 ],
@@ -14509,6 +14545,18 @@
 },
 {
 "st": "MN",
+"lid": "2700208",
+"name": "NORTH SHORE COMMUNITY SCHOOL",
+"web": "http://www.northshorecommunityschool.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MN",
 "lid": "2700213",
 "name": "WATERSHED HIGH SCHOOL",
 "web": "http://www.watershedhs.org/",
@@ -15532,6 +15580,18 @@
 "lid": "2928170",
 "name": "SHELDON R-VIII",
 "web": "http://www.sheldon.k12.mo.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MO",
+"lid": "2929810",
+"name": "SUMMERSVILLE R-II",
+"web": "http://WWW.SVILLE.K12.MO.US/",
 "why": [
 "ai"
 ],
@@ -21493,6 +21553,18 @@
 },
 {
 "st": "NY",
+"lid": "3600046",
+"name": "COMMUNITY PARTNERSHIP CHARTER SCHOOL",
+"web": "http://www.cpcsschool.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
 "lid": "3600055",
 "name": "MERRICK ACADEMY-QUEENS PUBLIC CHARTER SCHOOL",
 "web": "http://www.merrickacademy.org",
@@ -23984,6 +24056,54 @@
 "ai"
 ],
 "schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OK",
+"lid": "4000751",
+"name": "DEBORAH BROWN COMMUNITY CHARTER SCHOOL",
+"web": "http://www.dbcstulsa.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OK",
+"lid": "4000766",
+"name": "KIPP OKC COLLEGE PREP CHARTER",
+"web": "http://www.kippok.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OK",
+"lid": "4000772",
+"name": "SANKOFA CHARTER SCHOOL",
+"web": "http://www.sankofaschooltulsa.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OK",
+"lid": "4000798",
+"name": "DAVIDSON",
+"web": "http://davidson.k12.ok.us/public-notices/",
+"why": [
+"ai"
+],
+"schools": 1,
 "blockedSchools": 0,
 "hasSup": false
 },
@@ -26680,6 +26800,30 @@
 "lid": "4200044",
 "name": "Laboratory CS",
 "web": "http://www.thelaboratorycharterschool.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200062",
+"name": "Mastery CS-Hardy Williams",
+"web": "http://www.masterycharter.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200064",
+"name": "Spectrum CS",
+"web": "http://www.spectrumcsi.org",
 "why": [
 "ai"
 ],
@@ -29888,6 +30032,30 @@
 "ai"
 ],
 "schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4812660",
+"name": "CAMPBELL ISD",
+"web": "http://www.campbellisd.org/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4820130",
+"name": "FT HANCOCK ISD",
+"web": "http://www.fhisd.net",
+"why": [
+"ai"
+],
+"schools": 2,
 "blockedSchools": 0,
 "hasSup": false
 },

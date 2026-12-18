@@ -1961,6 +1961,160 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3023670",
+   "name": "Scobey K-12 Schools",
+   "status": "none_listed",
+   "pages": [
+    "http://scobeyschools.com/",
+    "http://scobeyschools.com/staff.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3000014",
+   "name": "Carbon",
+   "status": "none_listed",
+   "pages": [
+    "https://carbonmt.gov/",
+    "https://carbonmt.gov/directory/",
+    "https://carbonmt.gov/invasive-plant-department/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3000073",
+   "name": "Sanders",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sanderscounty.gov/",
+    "https://www.sanderscounty.gov/m/directory",
+    "https://www.sanderscounty.gov/35/Departments",
+    "https://www.sanderscounty.gov/directory.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3027060",
+   "name": "Valier Elem",
+   "status": "found",
+   "pages": [
+    "https://www.valier.k12.mt.us/",
+    "https://www.valier.k12.mt.us/staff-resources/staff-directory",
+    "https://www.valier.k12.mt.us/activities-athletics/swimming-pool",
+    "https://www.valier.k12.mt.us/parents/absence-instructions"
+   ],
+   "people": [
+    {
+     "name": "Dani Farnstrom",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.valier.k12.mt.us/staff-resources/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3013110",
+   "name": "Greenfield Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://tetoncomt.org/superintendent-of-schools/g",
+    "https://tetoncountymt.gov/superintendent-of-schools/superintendent-of-schools-2/",
+    "https://tetoncountymt.gov/superintendent-of-schools/dutton-brady-school-districts/",
+    "https://tetoncountymt.gov/superintendent-of-schools/choteau-public-schools/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3005330",
+   "name": "Bynum Elem",
+   "status": "found",
+   "pages": [
+    "https://tetoncomt.org/superintendent-of-schools/s",
+    "https://tetoncountymt.gov/superintendent-of-schools/superintendent-of-schools-2/",
+    "https://tetoncountymt.gov/superintendent-of-schools/dutton-brady-school-districts/",
+    "https://tetoncountymt.gov/superintendent-of-schools/choteau-public-schools/"
+   ],
+   "people": [
+    {
+     "name": "Abby Armstrong",
+     "title": "Supervising Teacher",
+     "where": "Bynum Elementary School",
+     "source": "https://tetoncountymt.gov/superintendent-of-schools/superintendent-of-schools-2/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Cherika Penrod",
+     "title": "Supervising Teacher",
+     "where": "Miller Colony School",
+     "source": "https://tetoncountymt.gov/superintendent-of-schools/superintendent-of-schools-2/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3012600",
+   "name": "Golden Ridge Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://tetoncomt.org/superintendent-of-schools/g",
+    "https://tetoncountymt.gov/superintendent-of-schools/superintendent-of-schools-2/",
+    "https://tetoncountymt.gov/superintendent-of-schools/dutton-brady-school-districts/",
+    "https://tetoncountymt.gov/superintendent-of-schools/choteau-public-schools/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3020240",
+   "name": "Pendroy Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://tetoncomt.org/superintendent-of-schools/p",
+    "https://tetoncountymt.gov/superintendent-of-schools/superintendent-of-schools-2/",
+    "https://tetoncountymt.gov/superintendent-of-schools/dutton-brady-school-districts/",
+    "https://tetoncountymt.gov/superintendent-of-schools/choteau-public-schools/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3000080",
+   "name": "Teton",
+   "status": "none_listed",
+   "pages": [
+    "https://tetoncountymt.gov/",
+    "https://tetoncountymt.gov/superintendent-of-schools/superintendent-of-schools-2/",
+    "https://tetoncountymt.gov/superintendent-of-schools/dutton-brady-school-districts/",
+    "https://tetoncountymt.gov/superintendent-of-schools/choteau-public-schools/",
+    "https://tetoncountymt.gov/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3000064",
+   "name": "Powell",
+   "status": "none_listed",
+   "pages": [
+    "https://www.powellcountymt.gov/",
+    "https://www.powellcountymt.gov/m/directory",
+    "https://www.powellcountymt.gov/directory.aspx"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

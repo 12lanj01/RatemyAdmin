@@ -5123,6 +5123,374 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3404860",
+   "name": "Estell Manor School District",
+   "status": "found",
+   "pages": [
+    "https://www.estellmanorschool.com/",
+    "http://www.estellmanorschool.com/pages-not-displayed-in-channel-bar/staff-directory1"
+   ],
+   "people": [
+    {
+     "name": "Sarah Foley",
+     "title": "Supervisor of Curriculum and Special Services",
+     "where": "district",
+     "source": "http://www.estellmanorschool.com/pages-not-displayed-in-channel-bar/staff-directory1",
+     "confidence": "high"
+    },
+    {
+     "name": "Tamara Schoenborn",
+     "title": "NJSLA District Coordinator",
+     "where": "district",
+     "source": "http://www.estellmanorschool.com/pages-not-displayed-in-channel-bar/staff-directory1",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3405040",
+   "name": "Fairfield Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fairfield.k12.nj.us/",
+    "https://www.fairfield.k12.nj.us/administration_staff",
+    "https://www.fairfield.k12.nj.us/administration_staff/administration",
+    "https://www.fairfield.k12.nj.us/administration_staff/assistant_principal"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3405670",
+   "name": "Frelinghuysen Township School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.frelinghuysenschool.org/\", waiting until \"domco"
+  },
+  {
+   "id": "3405700",
+   "name": "Frenchtown Borough School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.frenchtownschool.org/",
+    "https://www.frenchtownschool.org/page/administration",
+    "https://www.frenchtownschool.org/page/special-services"
+   ],
+   "people": [],
+   "note": "skip https://co.hunterdon.nj.us/DocumentCenter/View/16215/2025-2026-Public-School-Directory-PDF: Error; "
+  },
+  {
+   "id": "3405790",
+   "name": "Garwood Boro",
+   "status": "none_listed",
+   "pages": [
+    "https://www.garwoodschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3406240",
+   "name": "Guttenberg School District",
+   "status": "found",
+   "pages": [
+    "https://www.alkschool.org/",
+    "https://www.alkschool.org/administration",
+    "https://www.alkschool.org/businessadm",
+    "https://www.alkschool.org/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Lucy Di Maulo",
+     "title": "Supervisor of the Child Study Team and LDTC",
+     "where": "Anna L. Klein School",
+     "source": "https://www.alkschool.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3406420",
+   "name": "Hainesport Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.hainesport.k12.nj.us/",
+    "http://www.hainesport.k12.nj.us/Administration/index.html",
+    "https://www.hainesport.k12.nj.us/Administration/index.html",
+    "https://www.hainesport.k12.nj.us/Departments/Athletics/index.html",
+    "https://www.hainesport.k12.nj.us/Departments/Buildings-and-Grounds/Lead-Testing/index.html"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Karina McNulty",
+     "title": "Preschool Expansion Supervisor",
+     "where": "district",
+     "source": "http://www.hainesport.k12.nj.us/Administration/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Allison Tate",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "http://www.hainesport.k12.nj.us/Administration/index.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3407380",
+   "name": "Holland Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.hollandschool.org/",
+    "https://www.hollandschool.org/page/administration",
+    "https://www.hollandschool.org/page/curriculum-instruction",
+    "https://www.hollandschool.org/page/special-services"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Snyder",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.hollandschool.org/page/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://co.hunterdon.nj.us/DocumentCenter/View/16215/2025-2026-Public-School-Directory-PDF: Error; "
+  },
+  {
+   "id": "3407500",
+   "name": "Hopewell Township School District",
+   "status": "found",
+   "pages": [
+    "https://hopewellcrest.org/",
+    "http://hopewellcrest.org/apps/staff/departmental.jsp?show=TDE",
+    "https://hopewellcrest.org/apps/departments/?show=ATH",
+    "https://hopewellcrest.org/apps/departments/?show=TDE",
+    "https://hopewellcrest.org/apps/departments/clubs.jsp"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Christine McGowan",
+     "title": "Child Study Team Supervisor-LDT/C",
+     "where": "Hopewell Crest School",
+     "source": "http://hopewellcrest.org/apps/staff/departmental.jsp?show=TDE",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Michelle Sheppard",
+     "title": "School Counselor/504 Coordinator",
+     "where": "Hopewell Crest School",
+     "source": "http://hopewellcrest.org/apps/staff/departmental.jsp?show=TDE",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3407710",
+   "name": "Island Heights School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.islandheights.k12.nj.us/\", waiting until \"domco"
+  },
+  {
+   "id": "3408010",
+   "name": "Kingwood Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.kingwoodschool.org/",
+    "https://www.kingwoodschool.org/page/administration",
+    "https://www.kingwoodschool.org/page/specialservices",
+    "https://www.kingwoodschool.org/o/kts/staff"
+   ],
+   "people": [
+    {
+     "name": "David Moscowitz",
+     "title": "Supervisor Special Services/School Social Worker",
+     "where": "district",
+     "source": "https://www.kingwoodschool.org/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://co.hunterdon.nj.us/DocumentCenter/View/16215/2025-2026-Public-School-Directory-PDF: Error; "
+  },
+  {
+   "id": "3408160",
+   "name": "Lakehurst School District",
+   "status": "found",
+   "pages": [
+    "https://lakehurstschool.org/",
+    "https://lakehurstschool.org/departments/",
+    "https://lakehurstschool.org/departments/anti-bullying/",
+    "https://lakehurstschool.org/departments/athletics/"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Rucci",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://lakehurstschool.org/departments/anti-bullying/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3409540",
+   "name": "Mansfield Township Elementary School District",
+   "status": "found",
+   "pages": [
+    "https://www.mansfieldtsd.org/",
+    "https://www.mansfieldtsd.org/departments/special-education"
+   ],
+   "people": [
+    {
+     "name": "Patti-Jo Raiello",
+     "title": "CST Coordinator/School Psychologist",
+     "where": "Mansfield Township Elementary School",
+     "source": "https://www.mansfieldtsd.org/departments/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3411130",
+   "name": "Neptune City School District",
+   "status": "found",
+   "pages": [
+    "https://www.neptunecityschool.org/",
+    "https://www.neptunecityschool.org/staff"
+   ],
+   "people": [
+    {
+     "name": "MICHAEL HAYNES",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.neptunecityschool.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3411190",
+   "name": "Netcong School District",
+   "status": "found",
+   "pages": [
+    "https://www.netcongschool.org/",
+    "https://www.netcongschool.org/district/staff-directory",
+    "https://www.netcongschool.org/",
+    "https://www.netcongschool.org/departments/curriculum-instruction",
+    "https://www.netcongschool.org/departments/facilities"
+   ],
+   "people": [
+    {
+     "name": "Jennie Rider",
+     "title": "Supervisor of Curriculum, Instruction, and Intervention",
+     "where": "district",
+     "source": "https://www.netcongschool.org/district/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Shawn Cryan",
+     "title": "Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.netcongschool.org/",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3411850",
+   "name": "Norwood Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wearenorwood.org/",
+    "https://www.wearenorwood.org/page/2024-2025-curriculum-objectives2",
+    "https://www.wearenorwood.org/page/curriculum-and-instruction4",
+    "https://www.wearenorwood.org/page/special-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3411940",
+   "name": "Oaklyn Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oaklynschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3412210",
+   "name": "Oldmans Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.oldmans.org/",
+    "https://www.oldmans.org/documents/curriculum/652143",
+    "https://www.oldmans.org/page/superintendents-message",
+    "https://www.oldmans.org/staff"
+   ],
+   "people": [
+    {
+     "name": "MELISSA IOCONA",
+     "title": "Vice Principal / Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.oldmans.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3412240",
+   "name": "Oradell Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oradellschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3413260",
+   "name": "Pohatcong Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.pohatcong.org/",
+    "http://www.pohatcong.org/staff-directory",
+    "https://www.pohatcong.org/administration",
+    "https://www.pohatcong.org/administration/school-performance-report",
+    "https://www.pohatcong.org/administration/title-1"
+   ],
+   "people": [
+    {
+     "name": "Sarah Shornock",
+     "title": "Special Services Supervisor",
+     "where": "district",
+     "source": "http://www.pohatcong.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

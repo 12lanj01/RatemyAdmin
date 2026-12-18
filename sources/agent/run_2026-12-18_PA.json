@@ -5044,6 +5044,549 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4200030",
+   "name": "School Lane CS",
+   "status": "found",
+   "pages": [
+    "https://www.schoollane.org/",
+    "https://www.schoollane.org/page/hr-contact",
+    "https://www.schoollane.org/page/student-support-services",
+    "https://www.schoollane.org/staff",
+    "https://www.schoollane.org/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "MICHELLE STRIDE",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.schoollane.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200036",
+   "name": "Preparatory CS of Mathematics Science Tech and Careers",
+   "status": "found",
+   "pages": [
+    "https://prepchs.org/",
+    "https://prepchs.org/",
+    "https://prepchs.org/special-education/",
+    "https://prepchs.org/contact-us/",
+    "https://prepchs.org/prep-charter-staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Sara Thornton",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://prepchs.org/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jamie Corbin",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://prepchs.org/prep-charter-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rosa Winborne",
+     "title": "ELL Coordinator",
+     "where": "district",
+     "source": "https://prepchs.org/prep-charter-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Anne Malatino",
+     "title": "Career Development Coordinator",
+     "where": "district",
+     "source": "https://prepchs.org/prep-charter-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shawn Magee",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://prepchs.org/prep-charter-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Meghan Stephens",
+     "title": "Assistant Director of Student Transition Services",
+     "where": "district",
+     "source": "https://prepchs.org/special-education/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200038",
+   "name": "Imhotep Institute CHS",
+   "status": "found",
+   "pages": [
+    "https://www.imhotephighschool.com/",
+    "https://www.imhotephighschool.com/apps/news/article/2191140?categoryId=10285",
+    "https://www.imhotephighschool.com/apps/pages/index.jsp?uREC_ID=1457129&type=d&pREC_ID=1614763",
+    "http://www.imhotephighschool.com/apps/staff/",
+    "https://www.imhotephighschool.com/apps/pages/index.jsp?uREC_ID=1695386&type=d&pREC_ID=links"
+   ],
+   "people": [
+    {
+     "name": "Niesha Harrison",
+     "title": "Director of Student Supportive Services",
+     "where": "district",
+     "source": "https://www.imhotephighschool.com/apps/pages/index.jsp?uREC_ID=1457129&type=d&pREC_ID=1614763",
+     "confidence": "high"
+    },
+    {
+     "name": "Niesha Harrison",
+     "title": "Director of Student Support",
+     "where": "district",
+     "source": "http://www.imhotephighschool.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shirley Posey",
+     "title": "Director of STEM",
+     "where": "district",
+     "source": "http://www.imhotephighschool.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Wilson",
+     "title": "Dir of Post-Secondary Transition",
+     "where": "district",
+     "source": "http://www.imhotephighschool.com/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200039",
+   "name": "Alliance for Progress CS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.afpcs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200040",
+   "name": "Multicultural Academy CS",
+   "status": "found",
+   "pages": [
+    "https://www.macs.k12.pa.us/",
+    "https://www.macs.k12.pa.us/apps/departments/index.jsp?show=CLU",
+    "https://www.macs.k12.pa.us/apps/contact/",
+    "https://www.macs.k12.pa.us/apps/staff",
+    "https://www.macs.k12.pa.us/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Kristi Tedeschi",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.macs.k12.pa.us/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Liam Young",
+     "title": "Math Teacher/Math MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.macs.k12.pa.us/apps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200041",
+   "name": "West Oak Lane CS",
+   "status": "found",
+   "pages": [
+    "https://www.wolcs.org/",
+    "https://www.wolcs.org/apps/pages/index.jsp?uREC_ID=347801&type=d&pREC_ID=756566",
+    "https://www.wolcs.org/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Tiffany Davis-Thompson",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.wolcs.org/apps/pages/index.jsp?uREC_ID=347801&type=d&pREC_ID=756566",
+     "confidence": "high"
+    },
+    {
+     "name": "Kirsten Davis",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.wolcs.org/apps/pages/index.jsp?uREC_ID=347801&type=d&pREC_ID=756566",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Brown",
+     "title": "Literacy Director & CCLC Site Coordinator",
+     "where": "district",
+     "source": "https://www.wolcs.org/apps/pages/index.jsp?uREC_ID=347801&type=d&pREC_ID=756566",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200043",
+   "name": "Eugenio Maria De Hostos CS",
+   "status": "found",
+   "pages": [
+    "https://hostoscharter.org/",
+    "https://hostoscharter.org/apps/pages/index.jsp?uREC_ID=1407545&type=d&pREC_ID=1581586",
+    "https://hostoscharter.org/apps/pages/index.jsp?uREC_ID=1407537&type=d&pREC_ID=2648496",
+    "https://hostoscharter.org/apps/pages/index.jsp?uREC_ID=1407574&type=d&pREC_ID=2066365",
+    "https://hostoscharter.org/apps/pages/index.jsp?uREC_ID=1407691&type=d&pREC_ID=2622313"
+   ],
+   "people": [
+    {
+     "name": "Sarah Lang",
+     "title": "Acting ELL Coordinator",
+     "where": "Eugenio Maria de Hostos Charter School",
+     "source": "https://hostoscharter.org/apps/pages/index.jsp?uREC_ID=1407537&type=d&pREC_ID=2648496",
+     "confidence": "high"
+    },
+    {
+     "name": "Aimee Cotton",
+     "title": "Special Education Coordinator",
+     "where": "Eugenio Maria de Hostos Charter School",
+     "source": "https://hostoscharter.org/apps/pages/index.jsp?uREC_ID=1407537&type=d&pREC_ID=2648496",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200048",
+   "name": "Crispus Attucks CS",
+   "status": "found",
+   "pages": [
+    "https://cacharterschool.org/",
+    "https://cacharterschool.org/school-leadership/",
+    "https://cacharterschool.org/school-leadership/board-of-trustees/",
+    "https://cacharterschool.org/school-leadership/public-documents/"
+   ],
+   "people": [
+    {
+     "name": "Mr. Green",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "https://cacharterschool.org/school-leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200050",
+   "name": "Collegium CS",
+   "status": "found",
+   "pages": [
+    "https://collegiumcharter.com/",
+    "https://collegiumcharter.com/athletics/",
+    "https://collegiumcharter.com/document-tag/student-services/",
+    "https://collegiumcharter.com/enrollment/",
+    "https://collegiumcharter.com/student-services/"
+   ],
+   "people": [
+    {
+     "name": "Melissa Ferry",
+     "title": "Director of Athletics & Extracurricular Programs",
+     "where": "district",
+     "source": "https://collegiumcharter.com/athletics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Greg Brison",
+     "title": "Asst. Dir. of Athletics & Extracurricular Programs",
+     "where": "district",
+     "source": "https://collegiumcharter.com/athletics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Maureen Wilkins",
+     "title": "Dir. of Student Services",
+     "where": "district",
+     "source": "https://collegiumcharter.com/student-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christine Koberg",
+     "title": "A. Dir. of Special Education",
+     "where": "district",
+     "source": "https://collegiumcharter.com/student-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sue Lombardi",
+     "title": "A. Dir. of Wellness & Intervention",
+     "where": "district",
+     "source": "https://collegiumcharter.com/student-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Leonard",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://collegiumcharter.com/student-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristin O'Keefe",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://collegiumcharter.com/student-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shubhra Yavalkar",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://collegiumcharter.com/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200051",
+   "name": "Mathematics Science & Technology Community CS",
+   "status": "found",
+   "pages": [
+    "https://www.mastschools.org/o/masti",
+    "https://www.mastschools.org/staff?filter_ids=528782"
+   ],
+   "people": [
+    {
+     "name": "KIMBERLY BARTH",
+     "title": "Network - Head of Special Education",
+     "where": "district",
+     "source": "https://www.mastschools.org/staff?filter_ids=528782",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200058",
+   "name": "Young Scholars CS",
+   "status": "found",
+   "pages": [
+    "https://www.phillyscholars.org/",
+    "https://www.phillyscholars.org/apps/pages/index.jsp?uREC_ID=1099917&type=d&pREC_ID=1411062",
+    "https://www.phillyscholars.org/apps/pages/index.jsp?uREC_ID=1046939&type=d&pREC_ID=2580336",
+    "https://www.phillyscholars.org/apps/pages/index.jsp?uREC_ID=1046939&type=d&pREC_ID=staff",
+    "https://www.phillyscholars.org/apps/pages/index.jsp?uREC_ID=1099917&type=d&pREC_ID=1383481"
+   ],
+   "people": [
+    {
+     "name": "Masud AbdusShaheed",
+     "title": "Director of Student Supports",
+     "where": "district",
+     "source": "https://www.phillyscholars.org/apps/pages/index.jsp?uREC_ID=1046939&type=d&pREC_ID=staff",
+     "confidence": "high"
+    },
+    {
+     "name": "CJ Hogue",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.phillyscholars.org/apps/pages/index.jsp?uREC_ID=1046939&type=d&pREC_ID=staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200060",
+   "name": "Freire CS",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.freirecharterschool.org/\", waiting until \"domco"
+  },
+  {
+   "id": "4200062",
+   "name": "Mastery CS-Hardy Williams",
+   "status": "thin_page",
+   "pages": [
+    "http://www.masterycharter.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "4200063",
+   "name": "Sugar Valley Rural CS",
+   "status": "found",
+   "pages": [
+    "https://www.svrcs.org/",
+    "https://www.svrcs.org/curriculum",
+    "https://www.svrcs.org/speced"
+   ],
+   "people": [
+    {
+     "name": "Carrie Nixon",
+     "title": "Support Service Director / Teacher",
+     "where": "district",
+     "source": "https://www.svrcs.org/speced",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200064",
+   "name": "Spectrum CS",
+   "status": "thin_page",
+   "pages": [
+    "http://www.spectrumcsi.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "4200065",
+   "name": "Lincoln CS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lincolncharterpa.com/",
+    "https://www.lincolncharterpa.com/o/lincoln-charter-school/page/student-support",
+    "https://www.lincolncharterpa.com/page/special-education",
+    "https://www.lincolncharterpa.com/page/instructional-program"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200067",
+   "name": "Renaissance Academy CS",
+   "status": "found",
+   "pages": [
+    "https://www.rak12.org/",
+    "https://www.rak12.org/academics/special-education-services",
+    "https://www.rak12.org/about-us/staff-directory",
+    "https://www.rak12.org/academics/eld-instructional-program",
+    "https://www.rak12.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Brittany Petrasso",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.rak12.org/academics/special-education-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Brittany Petrasso",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.rak12.org/about-us/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Sherae Perkins",
+     "title": "Special Education Administrative Coordinator",
+     "where": "district",
+     "source": "https://www.rak12.org/about-us/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Griffin",
+     "title": "K-12 Literacy Coordinator",
+     "where": "district",
+     "source": "https://www.rak12.org/about-us/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jami Lynch",
+     "title": "High School Social Science Teacher & Senior Project Coordinator",
+     "where": "High School",
+     "source": "https://www.rak12.org/about-us/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Harold Smith",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.rak12.org/about-us/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200069",
+   "name": "Bucks County Montessori CS",
+   "status": "found",
+   "pages": [
+    "https://www.bcmcs.com/",
+    "http://www.bcmcs.com/apps/staff/",
+    "https://www.bcmcs.com/apps/contact/",
+    "https://www.bcmcs.com/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Sherry Walter",
+     "title": "Special Ed Coordinator",
+     "where": "district",
+     "source": "https://www.bcmcs.com/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200070",
+   "name": "Souderton CS Collaborative",
+   "status": "found",
+   "pages": [
+    "https://www.scsc4kids.org/",
+    "https://www.scsc4kids.org/contact/staff_directory",
+    "https://www.scsc4kids.org/family_resources/flexible_instruction_days"
+   ],
+   "people": [
+    {
+     "name": "Jeannine Dunn",
+     "title": "Director of Education/CEO and Safety Officer",
+     "where": "district",
+     "source": "https://www.scsc4kids.org/contact/staff_directory",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200071",
+   "name": "Pennsylvania Cyber CS",
+   "status": "none_listed",
+   "pages": [
+    "https://pacyber.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

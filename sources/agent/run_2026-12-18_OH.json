@@ -4551,6 +4551,338 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3904707",
+   "name": "Pettisville Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pettisvilleschools.org/",
+    "https://www.pettisvilleschools.org/page/art-department",
+    "https://www.pettisvilleschools.org/page/music-dept"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904725",
+   "name": "Cedar Cliff Local",
+   "status": "found",
+   "pages": [
+    "https://www.cedarcliffschools.net/",
+    "https://www.cedarcliffschools.net/administration.html",
+    "https://www.cedarcliffschools.net/treasurer-department.html",
+    "http://www.cedarcliffschools.net/staff-directory.html",
+    "https://www.cedarcliffschools.net/contact-information.html"
+   ],
+   "people": [
+    {
+     "name": "Renee Hatert",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.cedarcliffschools.net/",
+     "confidence": "high"
+    },
+    {
+     "name": "Renee Hatert",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.cedarcliffschools.net/administration.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Hatert, Renee",
+     "title": "Special Education Director / Assistant Principal",
+     "where": "district",
+     "source": "http://www.cedarcliffschools.net/staff-directory.html",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mr. Satchell, Glenn",
+     "title": "Athletic Director / Bus Driver",
+     "where": "district",
+     "source": "http://www.cedarcliffschools.net/staff-directory.html",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904742",
+   "name": "Arlington Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.arlingtonlocalschools.com/",
+    "https://www.arlingtonlocalschools.com/apps/pages/index.jsp?uREC_ID=4462669&type=d&pREC_ID=2785365",
+    "https://www.arlingtonlocalschools.com/apps/contact/",
+    "https://www.arlingtonlocalschools.com/apps/pages/index.jsp?uREC_ID=4462667&type=d&pREC_ID=2732321",
+    "https://www.arlingtonlocalschools.com/apps/pages/index.jsp?uREC_ID=4462668&type=d&pREC_ID=2732293"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904747",
+   "name": "Vanlue Local",
+   "status": "found",
+   "pages": [
+    "https://www.vanlueschool.org/",
+    "https://www.vanlueschool.org/Administration.aspx",
+    "https://www.vanlueschool.org/Staff.aspx"
+   ],
+   "people": [
+    {
+     "name": "Cindy Walerius",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.vanlueschool.org/Staff.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904749",
+   "name": "Hardin Northern Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hn.k12.oh.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904750",
+   "name": "Ridgemont Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ridgemont.k12.oh.us/",
+    "https://www.ridgemont.k12.oh.us/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=100404013",
+    "https://www.ridgemont.k12.oh.us/directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904776",
+   "name": "Oak Hill Union Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oakhill.k12.oh.us/",
+    "https://www.oakhill.k12.oh.us/district/board-of-education/contact-us",
+    "https://www.oakhill.k12.oh.us/district/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904783",
+   "name": "Danville Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.danvilleschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904809",
+   "name": "Riverside Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.riverside.k12.oh.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904835",
+   "name": "Sebring Local",
+   "status": "found",
+   "pages": [
+    "https://www.sebring.k12.oh.us/",
+    "https://www.sebring.k12.oh.us/page/curriculum",
+    "https://www.sebring.k12.oh.us/page/special-education",
+    "https://www.sebring.k12.oh.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Shannon Rabovsky",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.sebring.k12.oh.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Anthony Agresta",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.sebring.k12.oh.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Dennis",
+     "title": "Care Team Coordinator",
+     "where": "district",
+     "source": "https://www.sebring.k12.oh.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904843",
+   "name": "Ridgedale Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ridgedaleschools.org/",
+    "https://www.ridgedaleschools.org/administration",
+    "https://www.ridgedaleschools.org/technology-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904851",
+   "name": "Eastern Local",
+   "status": "found",
+   "pages": [
+    "https://www.easternlocal.com/",
+    "https://www.easternlocal.com/page/special-programs"
+   ],
+   "people": [
+    {
+     "name": "Rachel Marten-Swindler",
+     "title": "Special Services Coordinator",
+     "where": "district",
+     "source": "https://www.easternlocal.com/page/special-programs",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904853",
+   "name": "Southern Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southernlocalmeigs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904881",
+   "name": "Northmor Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.knightpride.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904890",
+   "name": "Noble Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gozeps.org/",
+    "https://www.gozeps.org/curriculum",
+    "https://www.gozeps.org/curriculum/2019-_2023_district_implementation_and_monitoring_plan",
+    "https://www.gozeps.org/curriculum/learning_in_ohio",
+    "https://www.gozeps.org/curriculum/noble_local_s_learning_loss_plan"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904913",
+   "name": "Scioto Valley Local",
+   "status": "found",
+   "pages": [
+    "https://www.piketon.k12.oh.us/",
+    "https://www.piketon.k12.oh.us/page/administration",
+    "https://www.piketon.k12.oh.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Mr. James \"Andy\" Roberts",
+     "title": "Director of Personnel/Special Programs",
+     "where": "district",
+     "source": "https://www.piketon.k12.oh.us/page/administration",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904932",
+   "name": "Continental Local",
+   "status": "none_listed",
+   "pages": [
+    "https://continentalpirates.org/",
+    "https://continentalpirates.org/administration",
+    "https://continentalpirates.org/109651_2",
+    "https://continentalpirates.org/staffdirectory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904933",
+   "name": "Jennings Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jenningslocal.org/",
+    "https://www.jenningslocal.org/central-office",
+    "https://www.jenningslocal.org/departments",
+    "https://www.jenningslocal.org/directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904934",
+   "name": "Kalida Local",
+   "status": "found",
+   "pages": [
+    "https://www.kalidaschools.org/",
+    "https://www.kalidaschools.org/75065_1",
+    "https://www.kalidaschools.org/payschools-detailed-user-instructio"
+   ],
+   "people": [
+    {
+     "name": "Adam Huber",
+     "title": "Athletic Director / Math Teacher",
+     "where": "district",
+     "source": "https://www.kalidaschools.org/75065_1",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904935",
+   "name": "Leipsic Local",
+   "status": "none_listed",
+   "pages": [
+    "http://llsdk12.org/",
+    "http://llsdk12.org/",
+    "http://llsdk12.org/index.php/contact-us-page",
+    "http://llsdk12.org/index.php/district/staff-d/directory-boe",
+    "http://llsdk12.org/index.php/district/staff-d/directory-district"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
