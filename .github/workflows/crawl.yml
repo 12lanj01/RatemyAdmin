@@ -56,7 +56,7 @@ jobs:
           done < sources/county_directories.csv
       - name: NJ + Idaho staff records (2025-26)
         if: ${{ !cancelled() }}
-        run: python nj_opra.py load && python id_staff.py load
+        run: python nj_opra.py load && python id_staff.py load && python tx_staff.py load
       - if: ${{ !cancelled() }}
         run: python rma.py export --out out && python rma.py stats
       - name: build the map's per-state data

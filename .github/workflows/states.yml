@@ -29,7 +29,7 @@ jobs:
             python county_pdf.py "sources/$file" --county "$county" --url "$url" --lea sources/ccd_lea_nj.csv
           done < sources/county_directories.csv
       - name: NJ + Idaho staff records (2025-26)
-        run: python nj_opra.py load && python id_staff.py load
+        run: python nj_opra.py load && python id_staff.py load && python tx_staff.py load
       - run: python rma.py export --out out
         env: {RMA_ACCEPT_DROP: "${{ inputs.accept }}"}
       - name: build the map's per-state data
