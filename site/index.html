@@ -34,7 +34,8 @@ input:focus,select:focus,button:focus-visible{outline:3px solid var(--blue);outl
 button:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 5px var(--blue)}
 .sopt.on{box-shadow:inset 4px 0 0 var(--blue)}
 h1[tabindex="-1"]:focus{outline:none}
-.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:8px;align-items:center}
+.filters:has(#startOver[hidden]){grid-template-columns:repeat(3,minmax(0,1fr))}
 .crumbs{display:flex;gap:6px;flex-wrap:wrap;font-size:14px;align-items:center}
 .crumbs button{border:0;background:none;color:var(--blue);font:500 14px Inter,sans-serif;padding:2px 0;cursor:pointer;text-decoration:underline}
 .crumbs span{color:var(--mute)}
@@ -212,7 +213,9 @@ header .logo{color:var(--ink);text-decoration:none}
 .ccard{left:12px;top:12px;width:min(340px,calc(100% - 24px));max-height:calc(100% - 24px);display:flex;flex-direction:column;padding:14px 6px 6px 14px}
 .ccard .clist{overflow:auto;margin-top:8px;padding-right:8px}
 .citem{display:block;padding:9px 10px;margin:0 -10px;border-radius:9px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}.citem:last-child{border-bottom:0}.citem:hover{background:var(--soft)}.citem b{display:block;font-weight:600;font-size:15px;color:var(--ink)}.cfind{margin:10px 8px 0 0;padding:8px 10px;font:inherit;font-size:14px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink)}.citem small{color:var(--mute);font-size:13px}
-.startover{grid-column:1/-1;justify-self:end;padding:0;font-size:13.5px}
+.startover{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 16px;border:1.5px solid var(--blue);border-radius:999px;background:var(--card,#fff);color:var(--blue);font:600 14.5px Inter,sans-serif;cursor:pointer;text-decoration:none;white-space:nowrap}
+.startover:hover,.startover:focus-visible{background:var(--blue);color:#fff}
+.startover svg{flex:none}
 .cgrp{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:14px 0 2px}
 .ccard.sheet{position:fixed;left:0;right:0;top:auto;bottom:0;width:auto;max-height:none;height:52vh;border-radius:18px 18px 0 0;padding:22px 10px 8px 18px;z-index:30;box-shadow:0 -8px 30px #0003;transition:height .25s}
 .ccard.sheet.tall{height:88vh}
@@ -368,7 +371,7 @@ a.rsum{text-decoration:none}
 .item:hover,.item.on{background:var(--soft)}
 .item b{display:block;font-weight:600}
 .item small{color:var(--mute);font-size:13px}
-@media(max-width:820px){.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.filters #di{grid-column:1/-1}.topnav{gap:14px}}
+@media(max-width:820px){.filters,.filters:has(#startOver[hidden]){grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.filters #di{grid-column:1/-1}.filters .startover{grid-column:1/-1;justify-self:stretch}.topnav{gap:14px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 /* site message, claiming, verified profiles, the administrator's page, the owner's console */
@@ -472,7 +475,7 @@ a.rsum{text-decoration:none}
       <select id="st" aria-label="State"><option value="">All states</option></select>
       <select id="co" aria-label="County" disabled><option value="">All counties</option></select>
       <select id="di" aria-label="District" disabled><option value="">All districts</option></select>
-      <button type="button" class="linkbtn startover" id="startOver" hidden>Start over</button>
+      <button type="button" class="startover" id="startOver" hidden><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Clear and start over</button>
     </div>
     <div class="crumbs" id="crumbs" hidden></div>
     <div class="count" id="count" hidden></div>
@@ -3679,7 +3682,8 @@ Promise.all([d3.json("us.json"),d3.json("data/index.json")]).then(([u,idx])=>{
 
 $("st").onchange=e=>setState(e.target.value);
 $("co").onchange=e=>e.target.value?setCounty(e.target.value):setState(S.state);
-$("di").onchange=e=>setDistrict(e.target.value);
+$("di").onchange=e=>{const n=e.target.value;setDistrict(n);   // picking a district goes straight to its page; Back returns to the zoomed map
+  const d=n&&districts.find(d=>d.name===n&&d.fips===S.state);if(d)location.hash=distHref(d)};
 let tm,ts;
 $("q").oninput=e=>{S.q=e.target.value;S.committed=false;closeCard();clearTimeout(SE.lt);SE.lt=setTimeout(()=>loadSearch(S.q),120);clearTimeout(ts);ts=setTimeout(suggest,90);clearTimeout(tm);tm=setTimeout(()=>render(true),350)};
 $("q").onfocus=()=>{loadSearch($("q").value);if($("q").value.trim())suggest()};
