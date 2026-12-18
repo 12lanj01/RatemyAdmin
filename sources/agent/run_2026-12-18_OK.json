@@ -1739,6 +1739,225 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4032940",
+   "name": "WILSON",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wilson.k12.ok.us/",
+    "https://www.wilson.k12.ok.us/administration",
+    "https://www.wilson.k12.ok.us/administrator-directory",
+    "https://www.wilson.k12.ok.us/administrator-pages",
+    "https://www.wilson.k12.ok.us/transfers-for-special-education-stu"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4032970",
+   "name": "WISTER",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wisterschools.org/",
+    "https://www.wisterschools.org/StaffDirectory.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4033330",
+   "name": "WYNONA",
+   "status": "unreachable",
+   "pages": [
+    "https://sites.google.com/view/wynonaschools",
+    "https://sites.google.com/view/wynonaschools/administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4033390",
+   "name": "YARBROUGH",
+   "status": "unreachable",
+   "pages": [
+    "https://www.yarbrough.k12.ok.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4033601",
+   "name": "ROCK CREEK",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rockcreekisd.net/",
+    "https://www.rockcreekisd.net/o/rcps/page/administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4033602",
+   "name": "FORT COBB-BROXTON",
+   "status": "unreachable",
+   "pages": [
+    "https://www.fcbmustangs.com/",
+    "https://www.fcbmustangs.com/82551_1"
+   ],
+   "people": [],
+   "note": "skip https://www.fcbmustangs.com/298012_2: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4033603",
+   "name": "BINGER-ONEY",
+   "status": "unreachable",
+   "pages": [
+    "https://sites.google.com/a/binger-oney.k12.ok.us/binger-oney-public-school/home"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4033605",
+   "name": "Virtual Preparatory Academy (CHARTER)",
+   "status": "unreachable",
+   "pages": [
+    "https://oklahoma.virtualpreparatoryacademy.com/",
+    "https://oklahoma.virtualpreparatoryacademy.com/our-team/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4033606",
+   "name": "TULSA CLASSICAL ACADEMY (CHARTER)",
+   "status": "unreachable",
+   "pages": [
+    "https://tulsaclassical.org/",
+    "https://tulsaclassical.org/about/our-curriculum/",
+    "https://tulsaclassical.org/contact/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4000751",
+   "name": "DEBORAH BROWN COMMUNITY CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [
+    "https://dbcstulsa.org/",
+    "https://dbcstulsa.org/2025-2026-sy-administrative-posts/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4000766",
+   "name": "KIPP OKC COLLEGE PREP CHARTER",
+   "status": "unreachable",
+   "pages": [
+    "https://kippok.org/",
+    "https://kippok.org/kipp-okc-leadership/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4000769",
+   "name": "TULSA LEGACY CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tulsalegacy.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4000772",
+   "name": "SANKOFA CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [
+    "https://sankofaschooltulsa.com/",
+    "https://sankofaschooltulsa.com/author/dbcsadmin/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4000775",
+   "name": "HUPFELD CHARTER ACADEMY at WESTERN VILLAGE",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000787",
+   "name": "JOHN REX CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [
+    "https://www.johnrexschool.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4000795",
+   "name": "CARLTON LANDING ACADEMY (CHARTER)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.carltonlandingacademy.org/",
+    "https://www.carltonlandingacademy.org/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4000798",
+   "name": "DAVIDSON",
+   "status": "unreachable",
+   "pages": [
+    "http://davidson.k12.ok.us/public-notices/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4000801",
+   "name": "LE MONDE INTERNATIONAL (CHARTER)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lemondenorman.org/",
+    "https://www.lemondenorman.org/special-education",
+    "https://www.lemondenorman.org/contact-us",
+    "https://www.lemondenorman.org/directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4000807",
+   "name": "COMANCHE ACADEMY (CHARTER)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.comancheacademy.com/",
+    "https://www.comancheacademy.com/language-curriculum",
+    "http://comancheacademy.com/88172_1",
+    "https://www.comancheacademy.com/366576_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "4000808",
+   "name": "WESTERN GATEWAY (CHARTER)",
+   "status": "unreachable",
+   "pages": [
+    "http://westerngateway.school/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

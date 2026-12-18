@@ -2100,6 +2100,66 @@
 "hasSup": false
 },
 {
+"st": "AZ",
+"lid": "0400763",
+"name": "EAGLE South Mountain Charter Inc. (89850)",
+"web": "http://eagleprep.org/eagle-college-prep",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400768",
+"name": "Pima Prevention Partnership dba Pima Partnership A (89864)",
+"web": "http://www.thepartnership.us/academy/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400785",
+"name": "AZ Compass Schools Inc. (89869)",
+"web": "http://www.azcompassprep.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400787",
+"name": "Kaizen Education Foundation dba Vista Grove Prepar (90330)",
+"web": "http://www.vistagroveprep.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400792",
+"name": "Vector School District Inc. (90317)",
+"web": "http://vectorprepandarts.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "BI",
 "lid": "5900027",
 "name": "Flandreau Indian Boarding School",
@@ -4136,6 +4196,66 @@
 "ai"
 ],
 "schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691134",
+"name": "Golden Plains Unified",
+"web": "http://www.gpusd.org",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0600006",
+"name": "Ross Valley Elementary",
+"web": "http://www.rossvalleyschools.org",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601428",
+"name": "Wiseburn Unified",
+"web": "http://www.wiseburn.org",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601442",
+"name": "Upper Lake Unified",
+"web": "http://www.ulusd.org",
+"why": [
+"ai"
+],
+"schools": 5,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601650",
+"name": "Acalanes Union High",
+"web": "http://www.acalanes.k12.ca.us",
+"why": [
+"ai"
+],
+"schools": 5,
 "blockedSchools": 0,
 "hasSup": false
 },
@@ -8232,6 +8352,18 @@
 "hasSup": false
 },
 {
+"st": "IL",
+"lid": "1735640",
+"name": "Schiller Park SD 81",
+"web": "http://www.sd81.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "IN",
 "lid": "1803630",
 "name": "Fort Wayne Community Schools",
@@ -11880,6 +12012,54 @@
 "hasSup": false
 },
 {
+"st": "MI",
+"lid": "2600255",
+"name": "Advanced Technology Academy",
+"web": "http://www.atafordpas.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2600291",
+"name": "Riverside Academy",
+"web": "http://east.riverside-academy.net/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2601023",
+"name": "W-A-Y Academy",
+"web": "http://www.wayacademy.net",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2601115",
+"name": "Discovery Creative Pathways",
+"web": "http://www.phalenacademies.org/DCPHarperWoods",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "MN",
 "lid": "2721240",
 "name": "Minneapolis Public School District",
@@ -13565,10 +13745,34 @@
 "name": "Metro Deaf School",
 "web": "http://www.mdsmn.org",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 1,
 "blockedSchools": 1,
+"hasSup": false
+},
+{
+"st": "MN",
+"lid": "2700156",
+"name": "LIFE PREP",
+"web": "http://www.lifeprepschool.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MN",
+"lid": "2700213",
+"name": "WATERSHED HIGH SCHOOL",
+"web": "http://www.watershedhs.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
 "hasSup": false
 },
 {
@@ -17833,6 +18037,18 @@
 },
 {
 "st": "NJ",
+"lid": "3400745",
+"name": "Passaic Arts and Science Charter School",
+"web": "http://ilearnschools.org/passaic-arts-science-charter-school/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
 "lid": "3400751",
 "name": "Great Oaks Legacy Charter School",
 "web": "http://www.greatoakslegacy.org",
@@ -17881,6 +18097,30 @@
 },
 {
 "st": "NJ",
+"lid": "3400787",
+"name": "Hudson Arts and Science Charter School",
+"web": "http://ilearnschools.org/hudson-arts-science-charter-school/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3401320",
+"name": "Bedminster Township Public School District",
+"web": "http://www.bedminsterschool.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
 "lid": "3401590",
 "name": "Berlin Borough School District",
 "web": "http://www.bcsberlin.org",
@@ -17890,6 +18130,18 @@
 "schools": 1,
 "blockedSchools": 0,
 "hasSup": false
+},
+{
+"st": "NJ",
+"lid": "3403090",
+"name": "Chesterfield Township School District",
+"web": "http://www.chesterfieldschool.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
 },
 {
 "st": "NJ",
@@ -20028,6 +20280,30 @@
 "hasSup": false
 },
 {
+"st": "NY",
+"lid": "3621180",
+"name": "NORTH SALEM CENTRAL SCHOOL DISTRICT",
+"web": "http://www.northsalemschools.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3621960",
+"name": "ORISKANY CENTRAL SCHOOL DISTRICT",
+"web": "http://www.oriskanycsd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OH",
 "lid": "3904380",
 "name": "Columbus City Schools District",
@@ -21884,6 +22160,42 @@
 "ai"
 ],
 "schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3910026",
+"name": "Clay Local",
+"web": "http://www.clay.k12.oh.us/",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904385",
+"name": "Deer Park Community City",
+"web": "http://www.deerparkcityschools.org/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904508",
+"name": "Wickliffe City",
+"web": "http://www.wickliffeschools.org/",
+"why": [
+"ai"
+],
+"schools": 2,
 "blockedSchools": 0,
 "hasSup": false
 },
@@ -24748,6 +25060,90 @@
 "lid": "4217640",
 "name": "Northern Lebanon SD",
 "web": "http://www.norleb.k12.pa.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4222290",
+"name": "Southern Fulton SD",
+"web": "http://www.sfsd.k12.pa.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4222800",
+"name": "Steelton-Highspire SD",
+"web": "http://www.shsd.k12.pa.us/Page/1592",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4222980",
+"name": "Susquehanna Community SD",
+"web": "http://www.scschools.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4224630",
+"name": "Valley Grove SD",
+"web": "http://www.vgsd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4224870",
+"name": "Warrior Run SD",
+"web": "http://www.wrsd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4226370",
+"name": "Wilkinsburg Borough SD",
+"web": "http://www.wilkinsburgschools.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4280620",
+"name": "Schuylkill Technology Centers",
+"web": "http://www.stcenters.org",
 "why": [
 "ai"
 ],

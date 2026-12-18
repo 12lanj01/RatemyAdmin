@@ -1783,6 +1783,228 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2928500",
+   "name": "SOUTH NODAWAY CO. R-IV",
+   "status": "unreachable",
+   "pages": [
+    "https://www.southnodaway.k12.mo.us/",
+    "https://www.southnodaway.k12.mo.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2928590",
+   "name": "SOUTHERN REYNOLDS CO. R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ewhippets.com/",
+    "https://www.ewhippets.com/district-adminstration/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2928620",
+   "name": "SOUTHLAND C-9",
+   "status": "unreachable",
+   "pages": [
+    "https://www.southland.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2929340",
+   "name": "STANBERRY R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sr2.k12.mo.us/",
+    "https://www.sr2.k12.mo.us/administration",
+    "https://www.sr2.k12.mo.us/elementary-staff-directory",
+    "https://www.sr2.k12.mo.us/jh-hs-staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2929490",
+   "name": "STEWARTSVILLE C-2",
+   "status": "unreachable",
+   "pages": [
+    "https://www.stewartsville.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2929810",
+   "name": "SUMMERSVILLE R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://svilleschools.com/",
+    "https://svilleschools.com/departments/",
+    "https://svilleschools.com/departments/athletics/",
+    "https://svilleschools.com/departments/library/",
+    "https://svilleschools.com/departments/special-services/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2929880",
+   "name": "SWEET SPRINGS R-VII",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sweetsprings.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2929940",
+   "name": "TARKIO R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://tarkio.k12.mo.us/",
+    "https://tarkio.k12.mo.us/elementary/elementary-staff-directory/",
+    "https://tarkio.k12.mo.us/middle-school-and-high-school/jh-hs-staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2930270",
+   "name": "THAYER R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.thayer.k12.mo.us/",
+    "https://www.thayer.k12.mo.us/o/trs/page/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2930300",
+   "name": "TINA-AVALON R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tinaavalon.k12.mo.us/",
+    "https://www.tinaavalon.k12.mo.us/contact-1"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2930390",
+   "name": "TRI-COUNTY R-VII",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://tricounty.k12.mo.us/\nCall log:\nnavigating to \"http://tricounty.k12.mo.us"
+  },
+  {
+   "id": "2930510",
+   "name": "MILLER CO. R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tuscumbialions.k12.mo.us/",
+    "https://www.tuscumbialions.k12.mo.us/page/special-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2930720",
+   "name": "VALLEY R-VI",
+   "status": "unreachable",
+   "pages": [
+    "https://www.valleyschooldistrict.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2930750",
+   "name": "VAN BUREN R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.vanburen.k12.mo.us/",
+    "https://www.vanburen.k12.mo.us/central-office",
+    "https://www.vanburen.k12.mo.us/special-education-and-federal-progr"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2930780",
+   "name": "VAN-FAR R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.vf.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2930810",
+   "name": "VERONA R-VII",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://schoolweb.missouri.edu/verona.k12.mo.us/\nCall log:\nnavigating to \"http:/"
+  },
+  {
+   "id": "2930900",
+   "name": "WEST NODAWAY CO. R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wnrockets.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2930990",
+   "name": "WALNUT GROVE R-V",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wgtigers.com/",
+    "https://www.wgtigers.com/page/administration",
+    "https://www.wgtigers.com/page/special-services",
+    "https://www.wgtigers.com/o/walnut-grove/page/contact-us",
+    "https://www.wgtigers.com/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2931460",
+   "name": "WEAUBLEAU R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://www.weaubleau.k12.mo.us/",
+    "https://www.weaubleau.k12.mo.us/page/central-office-staff",
+    "https://www.weaubleau.k12.mo.us/page/special-education-staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2931560",
+   "name": "WELLINGTON-NAPOLEON R-IX",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wntigers.net/",
+    "https://www.wntigers.net/",
+    "https://www.wntigers.net/vnews/display.v/ART/63b46eac80f4c?in_archive=1",
+    "https://www.wntigers.net/vnews/display.v/ART/6740a1d0d6a07",
+    "https://www.wntigers.net/vnews/display.v/SEC/Central%20Office%20/%20District%20Information"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

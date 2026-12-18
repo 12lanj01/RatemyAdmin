@@ -1782,6 +1782,251 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3910004",
+   "name": "Anna Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.anna.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3910009",
+   "name": "Shelby City",
+   "status": "unreachable",
+   "pages": [
+    "https://shelbyk12.org/",
+    "https://shelbyk12.org/",
+    "https://shelbyk12.org/departments/eco-whippets/",
+    "https://shelbyk12.org/departments/gifted/",
+    "https://shelbyk12.org/departments/guidance/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3910010",
+   "name": "Miami Trace Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.miamitrace.k12.oh.us/",
+    "https://www.miamitrace.k12.oh.us/curriculum",
+    "https://www.miamitrace.k12.oh.us/departments",
+    "https://www.miamitrace.k12.oh.us/district-leadership",
+    "https://www.miamitrace.k12.oh.us/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3910018",
+   "name": "Warren Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.warrenlocal.org/",
+    "https://www.warrenlocal.org/apps/pages/index.jsp?uREC_ID=4429210&type=d",
+    "https://www.warrenlocal.org/apps/pages/index.jsp?uREC_ID=4429242&type=d",
+    "https://www.warrenlocal.org/apps/pages/index.jsp?uREC_ID=4429252&type=d",
+    "https://www.warrenlocal.org/apps/pages/index.jsp?uREC_ID=4429301&type=d"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3910025",
+   "name": "Kenton City",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.kentoncityschools.org/\", waiting until \"domcont"
+  },
+  {
+   "id": "3910026",
+   "name": "Clay Local",
+   "status": "thin_page",
+   "pages": [
+    "http://www.clay.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Error 404 (Not Found)!!1'; text: '404. That\u2019s an error. The requested URL / was not found on this server. That\u2019s all we know.'"
+  },
+  {
+   "id": "3910027",
+   "name": "Portsmouth City",
+   "status": "unreachable",
+   "pages": [
+    "https://www.portsmouthtrojans.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3910033",
+   "name": "Northwestern Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.northwestern-wayne.k12.oh.us/",
+    "https://www.northwestern-wayne.k12.oh.us/161182_3",
+    "https://www.northwestern-wayne.k12.oh.us/175554_3",
+    "https://www.northwestern-wayne.k12.oh.us/curriculum-instruction",
+    "https://www.northwestern-wayne.k12.oh.us/81566_1"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3900537",
+   "name": "Manchester Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mlsd.us/",
+    "https://www.mlsd.us/departments.aspx",
+    "https://www.mlsd.us/contactus.aspx",
+    "https://www.mlsd.us/staff.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904367",
+   "name": "Bryan City",
+   "status": "unreachable",
+   "pages": [
+    "https://sites.google.com/bryanschools.net/bryanbuilt/home",
+    "https://sites.google.com/bryanschools.net/bryanbuilt/departments/athletics",
+    "https://sites.google.com/bryanschools.net/bryanbuilt/departments/gifted",
+    "https://sites.google.com/bryanschools.net/bryanbuilt/departments/health-services",
+    "https://sites.google.com/bryanschools.net/bryanbuilt/departments/human-resources"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904385",
+   "name": "Deer Park Community City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.deerparkcityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.deerparkcityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "3904399",
+   "name": "Fostoria City",
+   "status": "unreachable",
+   "pages": [
+    "https://www.fostoriaschools.org/",
+    "https://www.fostoriaschools.org/page/curriculum-director",
+    "https://www.fostoriaschools.org/page/food-service-department",
+    "https://www.fostoriaschools.org/page/operations-department",
+    "https://www.fostoriaschools.org/page/student-services"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904423",
+   "name": "Lockland Local",
+   "status": "unreachable",
+   "pages": [
+    "https://www.locklandschools.org/",
+    "https://www.locklandschools.org/page/athletic-department",
+    "https://www.locklandschools.org/page/departments",
+    "https://www.locklandschools.org/page/student-services",
+    "https://www.locklandschools.org/page/student-wellness-department"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904443",
+   "name": "Napoleon Area City",
+   "status": "unreachable",
+   "pages": [
+    "http://www.napoleon.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904469",
+   "name": "Reading Community City",
+   "status": "unreachable",
+   "pages": [
+    "https://www.readingschools.org/",
+    "https://www.readingschools.org/apps/pages/index.jsp?uREC_ID=3397708&type=d",
+    "https://www.readingschools.org/apps/pages/index.jsp?uREC_ID=3412087&type=d&pREC_ID=2388227",
+    "https://www.readingschools.org/apps/pages/index.jsp?uREC_ID=3412914&type=d&pREC_ID=2388211",
+    "https://www.readingschools.org/apps/pages/index.jsp?uREC_ID=3417012&type=d"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904471",
+   "name": "St Bernard-Elmwood Place City",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sbepschools.org/",
+    "https://www.sbepschools.org/departments",
+    "https://www.sbepschools.org/departments/transportation/index",
+    "https://www.sbepschools.org/technology-department",
+    "https://sbepschools.org/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904508",
+   "name": "Wickliffe City",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wickliffeschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wickliffeschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3904518",
+   "name": "Ada Exempted Village",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ada.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904522",
+   "name": "Bradford Exempted Village",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bradford.k12.oh.us/",
+    "https://www.bradford.k12.oh.us/BradfordMusicDepartment.aspx",
+    "https://www.bradford.k12.oh.us/SenateBill29Information.aspx",
+    "https://www.bradford.k12.oh.us/SpecialEducation.aspx",
+    "https://www.bradford.k12.oh.us/StaffDirectory.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3904524",
+   "name": "Harrison Hills City",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hhcsd.org/",
+    "https://www.hhcsd.org/curriculum-assessments-notices",
+    "https://www.hhcsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=57996844",
+    "http://hhcsd.org/270645_2",
+    "https://www.hhcsd.org/directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

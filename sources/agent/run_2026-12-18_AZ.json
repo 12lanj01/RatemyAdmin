@@ -1594,6 +1594,198 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400757",
+   "name": "Arete Preparatory Academy (89486)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://areteprepacademy.greatheartsamerica.org/\", waiting "
+  },
+  {
+   "id": "0400758",
+   "name": "Candeo Schools Inc. (89758)",
+   "status": "unreachable",
+   "pages": [
+    "https://candeoschools.com/",
+    "https://candeoschools.com/about/curriculum-instruction/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400760",
+   "name": "Glendale Preparatory Academy (89829)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://glendaleprep.greatheartsamerica.org/\", waiting unti"
+  },
+  {
+   "id": "0400763",
+   "name": "EAGLE South Mountain Charter Inc. (89850)",
+   "status": "thin_page",
+   "pages": [
+    "https://eagleprep.org/eagle-college-prep"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'eagleprep.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0400766",
+   "name": "Imagine Coolidge Elementary Inc. (89786)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400768",
+   "name": "Pima Prevention Partnership dba Pima Partnership A (89864)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.thepartnership.us/academy"
+   ],
+   "people": [],
+   "note": "title: '404 Error: Page Not Found'; text: 'ERROR: PAGE NOT FOUND 404 This page isn\u2019t available. Go to Homepage'"
+  },
+  {
+   "id": "0400769",
+   "name": "Imagine Prep Coolidge Inc. (90034)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400770",
+   "name": "Imagine Prep Surprise Inc. (89790)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400771",
+   "name": "Blue Adobe Project (89871)",
+   "status": "unreachable",
+   "pages": [
+    "http://skyislands.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400774",
+   "name": "Daisy Education Corporation dba Sonoran Science Ac (89915)",
+   "status": "unreachable",
+   "pages": [
+    "https://sonoranschools.org/school/ssa-east-k-8"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400776",
+   "name": "Daisy Education Corporation dba Sonoran Science Ac (89914)",
+   "status": "unreachable",
+   "pages": [
+    "https://sonoranschools.org/school/ssa-phoenix-k-12"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400778",
+   "name": "Daisy Education Corporation dba Paragon Science Ac (89917)",
+   "status": "unreachable",
+   "pages": [
+    "https://sonoranschools.org/school/paragon"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400780",
+   "name": "Imagine Avondale Elementary Inc. (89784)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400782",
+   "name": "Haven Montessori Children's House Inc. (89951)",
+   "status": "unreachable",
+   "pages": [
+    "https://havenmontessori.org/",
+    "https://havenmontessori.org/special-education/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400783",
+   "name": "Imagine Prep Superstition Inc. (89788)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400785",
+   "name": "AZ Compass Schools Inc. (89869)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.azcompassprep.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.azcompassprep.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0400786",
+   "name": "West Valley Arts and Technology Academy Inc. (90036)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.riverbendprep.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400787",
+   "name": "Kaizen Education Foundation dba Vista Grove Prepar (90330)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.newheightsmesa.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.newheightsmesa.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0400789",
+   "name": "Kaizen Education Foundation dba Liberty Arts Acade (90334)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.newheightsmesa.com/",
+    "https://www.newheightsmesa.com/academics/curriculum",
+    "https://www.newheightsmesa.com/academics/special-education",
+    "https://www.newheightsmesa.com/contact/contact-us",
+    "https://www.newheightsmesa.com/contact/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400792",
+   "name": "Vector School District Inc. (90317)",
+   "status": "thin_page",
+   "pages": [
+    "http://vectorprepandarts.com/cgi-sys/suspendedpage.cgi"
+   ],
+   "people": [],
+   "note": "title: 'Account Suspended'; text: 'Account Suspended This Account has been suspended. Contact your hosting provider for more information.'"
   }
  ]
 }
