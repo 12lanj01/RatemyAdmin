@@ -409,6 +409,56 @@ def vt_supervisory_unions(page, rx):
     return f
 
 
+def de_explore(kind):
+    """Explore DE Schools (the Delaware DOE's school finder): every district page names its superintendent and every
+    school page its principal, at addresses built from the state ids that federal data also uses (DE-34 ->
+    /districts/district_34/, DE-34-490 -> /discover-districts-and-schools/34_490/). Read one page per district or school."""
+    base = "https://explore.education.delaware.gov"
+
+    def text_of(html):
+        html = re.sub(r"(?is)<(script|style|nav|footer)[^>]*>.*?</\1>", " ", html)
+        html = re.sub(r"(?i)<br\s*/?>|</(p|div|li|h[1-6]|dt|dd|td|th|tr|span|strong|b)>", "\n", html)
+        t = re.sub(r"<[^>]+>", " ", html)
+        import html as h
+        return [" ".join(h.unescape(l).split()) for l in t.splitlines() if l.strip()]
+
+    def find(lines, word):
+        for i, l in enumerate(lines):
+            m = re.match(rf"^{word}s?\s*[:\-–]\s*(.+)$", l, re.I)
+            if m and len(m.group(1).split()) <= 6:
+                return m.group(1)
+            if re.fullmatch(rf"{word}s?:?", l, re.I) and i + 1 < len(lines) and len(lines[i + 1].split()) <= 6:
+                return lines[i + 1]
+        return ""
+
+    def f():
+        import csv as _csv, gzip, time
+        from pathlib import Path
+        todo = []
+        with gzip.open(Path(__file__).resolve().parent.parent / "sources/ccd_ids.csv.gz", "rt") as fh:
+            for r in _csv.DictReader(fh):
+                if r["ST"] == "DE" and r["kind"] == ("district" if kind == "district" else "school"):
+                    parts = r["state_id"].split("-")[1:]
+                    todo.append((r["nces_id"], parts))
+        rows, fails = [], 0
+        for nces, parts in todo:
+            url = (f"{base}/districts/district_{parts[0]}/" if kind == "district"
+                   else f"{base}/discover-districts-and-schools/{parts[0]}_{parts[1]}/")
+            try:
+                lines = text_of(get(url).text)
+            except Exception:
+                fails += 1
+                continue
+            who = find(lines, "Superintendent" if kind == "district" else "Principal")
+            if who:
+                rows.append({("NCES District ID" if kind == "district" else "NCES School ID"): nces,
+                             ("Superintendent" if kind == "district" else "Principal"): who})
+            time.sleep(0.3)
+        print(f"  Explore DE Schools {kind}: {len(todo)} pages, {len(rows)} named, {fails} not found")
+        return rows, base + ("/districts/" if kind == "district" else "/discover-districts-and-schools/")
+    return f
+
+
 def ms_directory(url):
     """MDE District Directory: each district is a heading line, then "Name, Superintendent" (or Interim Superintendent,
     Conservator) on the next line. Read from the page text."""
@@ -481,6 +531,9 @@ STATES = {
     "NE": [(browser_table("https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alls&sort=name"), None, None, {}),
            # all districts/systems: ADMINISTRATOR | AGENCYID (01-0090-000) | NAME ... (public, private, state-operated, ESUs)
            (ne_systems("https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alld&sort=name"), "district", "Superintendent", {})],
+    # Delaware DOE's Explore DE Schools: one page per district (superintendent) and per school (principal)
+    "DE": [(de_explore("district"), "district", "Superintendent", {}),
+           (de_explore("school"), "school", "Principal", {})],
     # MDE District Directory (updated by the department as superintendents change)
     "MS": [(ms_directory("https://mdek12.org/dd/"), "district", "Superintendent", {})],
     # USBE Utah School District Directory: District | ... | Superintendent | Superintendent First | Superintendent Last | ...
