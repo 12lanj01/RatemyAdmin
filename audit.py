@@ -57,6 +57,29 @@ JUNK_NAME = re.compile(
 # Claude's second look at odd crawled names (name_review.py): hide what it says isn't a person, or isn't in that job
 _NR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources", "name_review.csv")
 NAME_REVIEW = {(r["name"], r["title"]): r["verdict"] for r in csv.DictReader(open(_NR))} if os.path.exists(_NR) else {}
+# Page text whose *title* holds the real person: "Principal: Jessica Drzewucki", "Laura Pawson, Principal",
+# "From Principal Anna Kasper". rescue(name, title) -> (person, role title) for listings the name check hid.
+_ROLE = r"(?:Assistant |Associate |Vice |Interim |Acting |Co-)?(?:Principal|Superintendent|Head of School)"
+_HON = r"(?:(?:Mr|Mrs|Ms|Miss|Dr)\.?\s+)?"
+_NM = r"(?P<name>[A-Z][a-zA-Z'’\-]+(?:\s+[A-Z]\.)?(?:\s+[A-Z][a-zA-Z'’\-]+){1,2})"
+_RESCUE = [re.compile(r"^(?:From |Meet |Introducing |Welcome |Message from |By )?(?:(?:Our|the|Your) )?(?:New )?(?P<role>" + _ROLE
+                      + r")\s*[-–—:,]?\s*" + _HON + _NM + r"\s*$"),
+           re.compile(r"^(?:By )?" + _HON + _NM + r"\s*[,\-–—]\s*(?P<role>" + _ROLE + r")\s*$")]
+_NOT_NAME = re.compile(r"\b(credential|training|advisory|committee|teams?|group|support|council|search|update|office|"
+                       r"message|corner|page|letter|newsletter|search|cabinet|evaluation|contract)\b", re.I)
+
+
+def rescue(name, title):
+    if NAME_REVIEW.get((name, title or "")) != "not_person":
+        return None
+    t = " ".join((title or "").split())
+    for p in _RESCUE:
+        m = p.match(t)
+        if m and not _NOT_NAME.search(m["name"]) and not JUNK_NAME.search(m["name"]):
+            return m["name"], m["role"]
+    return None
+
+
 HEAD_WORD = re.compile(r"superintendent|principal|head of school|executive director|chief executive|ceo\b", re.I)
 
 
@@ -106,7 +129,8 @@ def audit(con):
             flags[r["id"]] = "not_a_person"
         elif r["source"] in ("scrape", "agent", None) and JUNK_NAME.search(nm):
             flags[r["id"]] = "not_a_person"
-        elif r["source"] in ("scrape", "agent", None) and NAME_REVIEW.get((nm, r["title"] or "")) in ("not_person", "not_role"):
+        elif r["source"] in ("scrape", "agent", None) and NAME_REVIEW.get((nm, r["title"] or "")) in ("not_person", "not_role") \
+                and not rescue(nm, r["title"]):
             flags[r["id"]] = "not_a_person" if NAME_REVIEW[(nm, r["title"] or "")] == "not_person" else "not_admin"
         elif (o["district_id"], nm.lower()) in NOT_ADMIN:
             flags[r["id"]] = "not_admin"

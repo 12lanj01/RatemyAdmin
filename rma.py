@@ -699,11 +699,16 @@ def cmd_export(a):
     # a principal (supervisors and office staff on a district directory).
     district_pages = {k for k, v in page_schools.items() if len(v) >= 3}
     two_school_pages = {k for k, v in page_schools.items() if len(v) == 2}
-    unshared = 0
+    unshared = rescued = 0
     for name, title, role, dom, src, ts, kind, oname, did, district, city, st, web, source, oid, aid in rows:
         if aid in flagged:
             dropped += 1
             continue
+        fixed = audit.rescue(name, title) if source in ("scrape", "agent") else None
+        if fixed:       # page text whose title names the real person ("Laura Pawson, Principal")
+            name, title = fixed
+            role = classify(title) or role
+            rescued += 1
         if name.isupper() or name.islower():
             name = fix_case(name)
         if source == "state":
@@ -826,6 +831,7 @@ def cmd_export(a):
           f"(same first name, same one-person job; list in {a.out}/name_changes.csv)")
     print(f"placed {placed} principals found on district sites at their school (named in the title, or the only school at that level)")
     print(f"moved {unshared} listings off schools: their page gave people to {len(district_pages)} district pages shared by several schools")
+    print(f"rescued {rescued} listings whose name was page text but whose title named the person (\"Laura Pawson, Principal\")")
     admins = []
     for (st, did, n), r in best.items():
         r["id"] = re.sub(r"[^a-z0-9]+", "-", f"{st}-{did}-{n}-{r['role']}".lower()).strip("-")[:120]
