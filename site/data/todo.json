@@ -2173,6 +2173,18 @@
 },
 {
 "st": "AZ",
+"lid": "0400789",
+"name": "Kaizen Education Foundation dba Liberty Arts Acade (90334)",
+"web": "http://www.libertyartsacademy.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
 "lid": "0400792",
 "name": "Vector School District Inc. (90317)",
 "web": "http://vectorprepandarts.com/",
@@ -18961,6 +18973,18 @@
 },
 {
 "st": "NJ",
+"lid": "3400765",
+"name": "Paterson Arts and Science Charter School",
+"web": "http://ilearnschools.org/paterson-arts-science-charter-school/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
 "lid": "3400781",
 "name": "Empowerment Academy Charter School",
 "web": "http://www.empacad.org",
@@ -29830,6 +29854,42 @@
 "schools": 3,
 "blockedSchools": 0,
 "hasSup": true
+},
+{
+"st": "TX",
+"lid": "4830870",
+"name": "MILLSAP ISD",
+"web": "http://www.millsapisd.net",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4841400",
+"name": "STAMFORD ISD",
+"web": "http://www.stamford.esc14.net/",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "TX",
+"lid": "4842900",
+"name": "TOLAR ISD",
+"web": "http://www.tolarisd.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
 },
 {
 "st": "UT",

@@ -4129,6 +4129,333 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2600006",
+   "name": "Bessemer Area School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bessemer.k12.mi.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600079",
+   "name": "Cole Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.coleacademy.org/",
+    "https://www.coleacademy.org/about-us/administration/",
+    "https://www.coleacademy.org/east-lansing-campus/east-staff-directory/",
+    "https://www.coleacademy.org/lansing-campus/lansing-staff-directory/",
+    "https://www.coleacademy.org/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600088",
+   "name": "Da Vinci Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.davincik12.org/",
+    "https://www.davincik12.org/abc-directory",
+    "https://www.davincik12.org/da-vinci-ms/copy-of-primary-school-teacher-directory",
+    "https://www.davincik12.org/da-vinci-ms/high-school-teacher-directory",
+    "https://www.davincik12.org/da-vinci-ms/middle-school-teacher-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600210",
+   "name": "Michigan Collegiate",
+   "status": "none_listed",
+   "pages": [
+    "https://michcol.org/",
+    "https://michcol.org/middle-and-high-school/academics/curriculum/",
+    "https://michcol.org/?page_id=4670",
+    "https://michcol.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600211",
+   "name": "Huron Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.huronacademy.org/",
+    "https://www.huronacademy.org/curriculum/",
+    "https://www.huronacademy.org/food-service-department/",
+    "https://www.huronacademy.org/huronacademy.org/curriculum/",
+    "http://huronacademy.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600228",
+   "name": "Star International Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.starpsa.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600234",
+   "name": "David Ellis Academy",
+   "status": "none_listed",
+   "pages": [
+    "http://davidellisacademy.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600243",
+   "name": "Hope of Detroit Academy",
+   "status": "found",
+   "pages": [
+    "https://www.hopeofdetroit.com/",
+    "https://www.hopeofdetroit.com/curriculum",
+    "https://www.hopeofdetroit.com/special-education",
+    "https://www.hopeofdetroit.com/contact-us",
+    "https://www.hopeofdetroit.com/our-team"
+   ],
+   "people": [
+    {
+     "name": "Nichole Markusic",
+     "title": "Student Service Coordinator",
+     "where": "district",
+     "source": "https://www.hopeofdetroit.com/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Kevin Clarke",
+     "title": "Data Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.hopeofdetroit.com/our-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600249",
+   "name": "George Washington Carver Academy",
+   "status": "found",
+   "pages": [
+    "https://www.gwcarveracademy.org/",
+    "https://www.gwcarveracademy.org/special-education",
+    "https://www.gwcarveracademy.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Christal Malone",
+     "title": "SPED Coordinator",
+     "where": "district",
+     "source": "https://www.gwcarveracademy.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600264",
+   "name": "State Street Academy",
+   "status": "found",
+   "pages": [
+    "https://www.statestreetacademy.org/",
+    "https://www.statestreetacademy.org/our-team"
+   ],
+   "people": [
+    {
+     "name": "Heather Bohlinger",
+     "title": "GSRP Lead Teacher & Director",
+     "where": "district",
+     "source": "https://www.statestreetacademy.org/our-team",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600274",
+   "name": "Outlook Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.outlookacademy.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600301",
+   "name": "Frontier International Academy",
+   "status": "found",
+   "pages": [
+    "https://www.gee-edu.com/schools/frontier-detroit/index",
+    "https://www.gee-edu.com/schools/frontier-detroit/curriculum/great-start-readiness-program-gsrp",
+    "https://www.gee-edu.com/schools/frontier-detroit/curriculum/index",
+    "https://www.gee-edu.com/schools/frontier-detroit/curriculum/specific-learning-disability",
+    "https://www.gee-edu.com/schools/frontier-detroit/index"
+   ],
+   "people": [
+    {
+     "name": "Sandy Norton",
+     "title": "Special Education Coordinators for all schools",
+     "where": "district",
+     "source": "https://www.gee-edu.com/schools/frontier-detroit/curriculum/specific-learning-disability",
+     "confidence": "high"
+    },
+    {
+     "name": "Mohamad Alsanai",
+     "title": "Academy 504 Coordinators",
+     "where": "Frontier International Academy (Detroit)",
+     "source": "https://www.gee-edu.com/schools/frontier-detroit/curriculum/specific-learning-disability",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Mariena Pickens",
+     "title": "Lead Teacher/ Director",
+     "where": "Frontier International Academy (Detroit)",
+     "source": "https://www.gee-edu.com/schools/frontier-detroit/curriculum/great-start-readiness-program-gsrp",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600312",
+   "name": "American Montessori Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.americanmontessori.net/en-US",
+    "https://www.americanmontessori.net/en-US/pages/422b029f-f608-4c07-b017-26c83ed9f79d"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600967",
+   "name": "Michigan Mathematics and Science Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mimmsa.org/",
+    "https://www.mimmsa.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600983",
+   "name": "The Greenspire School",
+   "status": "none_listed",
+   "pages": [
+    "https://greenspireschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601036",
+   "name": "Tipton Academy",
+   "status": "found",
+   "pages": [
+    "https://www.tipton-academy.org/",
+    "https://www.tipton-academy.org/index.php/tipton-academy-school-staff/tipton-academy-administrative-team",
+    "https://www.tipton-academy.org/index.php/contact-tipton-academy"
+   ],
+   "people": [
+    {
+     "name": "Denise Antongiorgi",
+     "title": "Director of Enrollment and Pupil Accounting",
+     "where": "Tipton Academy East Campus",
+     "source": "https://www.tipton-academy.org/index.php/contact-tipton-academy",
+     "confidence": "high"
+    },
+    {
+     "name": "Nikki McLaughlin",
+     "title": "Director of Truancy and Human Resources",
+     "where": "Tipton Academy West Campus",
+     "source": "https://www.tipton-academy.org/index.php/contact-tipton-academy",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2601048",
+   "name": "Detroit Achievement Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.detroitachievement.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601050",
+   "name": "Great Lakes Learning Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.connectionsacademy.com/great-lakes-learning-academy/",
+    "https://www.connectionsacademy.com/great-lakes-learning-academy/academics/",
+    "https://www.connectionsacademy.com/great-lakes-learning-academy/academics/curriculum/",
+    "https://www.connectionsacademy.com/great-lakes-learning-academy/academics/curriculum/alternative-school/",
+    "https://www.connectionsacademy.com/great-lakes-learning-academy/academics/special-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601072",
+   "name": "Blended Learning Academies Credit Recovery High School",
+   "status": "found",
+   "pages": [
+    "https://www.blendedlearningacademies.org/",
+    "https://www.blendedlearningacademies.org/contact/",
+    "https://www.blendedlearningacademies.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Marcelle Monchanin",
+     "title": "School Leader | Curriculum | ELL District Coordinator",
+     "where": "district",
+     "source": "https://www.blendedlearningacademies.org/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Travis",
+     "title": "Director of School Services & Chief Administrative Officer",
+     "where": "district",
+     "source": "https://www.blendedlearningacademies.org/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2601117",
+   "name": "Flex High School of Michigan",
+   "status": "none_listed",
+   "pages": [
+    "https://flint.flexhigh.org/",
+    "https://flint.flexhigh.org/contact/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

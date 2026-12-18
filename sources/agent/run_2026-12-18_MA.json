@@ -2470,6 +2470,477 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2500058",
+   "name": "Sturgis Charter Public (District)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sturgischarterschool.com/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.sturgischarterschool.com/staff-leadership",
+    "https://www.sturgischarterschool.com/student-support/",
+    "https://www.sturgischarterschool.com/?page_id=16340&preview=true"
+   ],
+   "people": [],
+   "note": "JSONDecodeError: Expecting ',' delimiter: line 1 column 633 (char 632)"
+  },
+  {
+   "id": "2500089",
+   "name": "Martin Luther King Jr. Charter School of Excellence (Distri",
+   "status": "found",
+   "pages": [
+    "https://www.mlkcs.org/en-US",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.mlkcs.org/en-US/pages/6f8a4ba0-58b4-483b-a452-d4eee83beb13"
+   ],
+   "people": [
+    {
+     "name": "Nichole Lopez",
+     "title": "Director of Student Support",
+     "where": "district",
+     "source": "https://www.mlkcs.org/en-US/pages/6f8a4ba0-58b4-483b-a452-d4eee83beb13",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Nelsy A. Peppler",
+     "title": "Director of Multilingual Learners",
+     "where": "district",
+     "source": "https://www.mlkcs.org/en-US/pages/6f8a4ba0-58b4-483b-a452-d4eee83beb13",
+     "confidence": "high"
+    },
+    {
+     "name": "Emma Pullano",
+     "title": "Director of Math and Science",
+     "where": "district",
+     "source": "https://www.mlkcs.org/en-US/pages/6f8a4ba0-58b4-483b-a452-d4eee83beb13",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500526",
+   "name": "Boston Green Academy Horace Mann Charter School (District)",
+   "status": "found",
+   "pages": [
+    "https://www.bostongreenacademy.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.bostongreenacademy.org/district-meetings-and-services",
+    "https://www.bostongreenacademy.org/special-education",
+    "https://www.bostongreenacademy.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Alissa Long",
+     "title": "Director of Special Education",
+     "where": "Boston Green Academy",
+     "source": "https://www.bostongreenacademy.org/district-meetings-and-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500541",
+   "name": "Somerset Berkley Regional School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.somersetschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.somersetschools.org/Departments/Business-and-Finance/index.html",
+    "https://www.somersetschools.org/Departments/Facilities/",
+    "https://www.somersetschools.org/Departments/Health-Services/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500549",
+   "name": "UP Academy Charter School of Dorchester (District)",
+   "status": "found",
+   "pages": [
+    "https://www.upeducationnetwork.org/our-schools#uad-snapshot/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.upeducationnetwork.org/our-team"
+   ],
+   "people": [
+    {
+     "name": "Krista Macari",
+     "title": "Director of Student Supports",
+     "where": "district",
+     "source": "https://www.upeducationnetwork.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Peteraf",
+     "title": "Director of Math",
+     "where": "district",
+     "source": "https://www.upeducationnetwork.org/our-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500550",
+   "name": "Baystate Academy Charter Public School (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://bacps.net/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500552",
+   "name": "Argosy Collegiate Charter School (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.argosycollegiate.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500555",
+   "name": "Phoenix Academy Public Charter High School Springfield (Dis",
+   "status": "none_listed",
+   "pages": [
+    "https://phoenixcharteracademy.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://phoenixcharteracademy.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500589",
+   "name": "Map Academy Charter School (District)",
+   "status": "found",
+   "pages": [
+    "https://themapacademy.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://themapacademy.org/about-map/leadership/",
+    "https://themapacademy.org/about-map/student-services/"
+   ],
+   "people": [
+    {
+     "name": "Ryan McLaughlin",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://themapacademy.org/about-map/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500590",
+   "name": "Phoenix Academy Public Charter High School Lawrence (Distri",
+   "status": "found",
+   "pages": [
+    "https://phoenixcharteracademy.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://phoenixcharteracademy.org/who-we-are/our-staff/",
+    "https://phoenixcharteracademy.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Rachel Aierstuck",
+     "title": "Instructional Coach & English Language Development Supervisor",
+     "where": "Phoenix Charter Academy Springfield",
+     "source": "https://phoenixcharteracademy.org/who-we-are/our-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Zandrina Atherley",
+     "title": "Director of Post-Secondary Success",
+     "where": "Phoenix Charter Academy Springfield",
+     "source": "https://phoenixcharteracademy.org/who-we-are/our-staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kelly Bragan",
+     "title": "Director of Little Scholars Program & Operations & Technology",
+     "where": "Phoenix Charter Academy Springfield",
+     "source": "https://phoenixcharteracademy.org/who-we-are/our-staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Maripaz Casas Bombardelli",
+     "title": "Director of Curriculum & Instruction (Assistant)",
+     "where": "Phoenix Charter Academy Chelsea",
+     "source": "https://phoenixcharteracademy.org/who-we-are/our-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Eric Frauwirth",
+     "title": "Director of Post Secondary Success",
+     "where": "Phoenix Charter Academy Lawrence",
+     "source": "https://phoenixcharteracademy.org/who-we-are/our-staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jessica Stucker",
+     "title": "Director of Operations & Special Education Liaison",
+     "where": "Phoenix Charter Academy Lawrence",
+     "source": "https://phoenixcharteracademy.org/who-we-are/our-staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kayla Case",
+     "title": "Director of Curriculum & Instruction",
+     "where": "Phoenix Charter Academy Lawrence",
+     "source": "https://phoenixcharteracademy.org/who-we-are/our-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Justin Zullo",
+     "title": "Director of Post-Secondary Success",
+     "where": "Phoenix Charter Academy Chelsea",
+     "source": "https://phoenixcharteracademy.org/who-we-are/our-staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Adam Cutler",
+     "title": "Director of Post Secondary Education & Workforce Development",
+     "where": "district",
+     "source": "https://phoenixcharteracademy.org/who-we-are/our-staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "E. Leigh Zongrone",
+     "title": "Network Director of Student Services",
+     "where": "district",
+     "source": "https://phoenixcharteracademy.org/who-we-are/our-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2502110",
+   "name": "Assabet Valley Regional Vocational Technical",
+   "status": "found",
+   "pages": [
+    "https://www.assabet.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.assabet.org/Consider-More/Student-Services/Special-Education/index.html",
+    "https://www.assabet.org/Consider-More/Student-Services/index.html",
+    "https://www.assabet.org/Do-More/Administration/Assistant-Principals-Offices/index.html"
+   ],
+   "people": [
+    {
+     "name": "Dixie Diamond",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.assabet.org/Consider-More/Student-Services/Special-Education/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Alyssia Berghaus",
+     "title": "Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.assabet.org/Consider-More/Student-Services/index.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2502710",
+   "name": "Blackstone Valley Regional Vocational Technical",
+   "status": "none_listed",
+   "pages": [
+    "https://www.valleytech.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2503080",
+   "name": "Bristol-Plymouth Regional Vocational Technical",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bptech.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2503310",
+   "name": "Cape Cod Regional Vocational Technical",
+   "status": "found",
+   "pages": [
+    "https://www.capetech.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.capetech.us/about/departments/administration",
+    "https://www.capetech.us/about/departments/business-office",
+    "https://www.capetech.us/about/departments/human-resources"
+   ],
+   "people": [
+    {
+     "name": "Paul Smith",
+     "title": "Cooperative Education Cooridinator",
+     "where": "district",
+     "source": "https://www.capetech.us/about/departments/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Anne Wagner",
+     "title": "Director Of Curriculum, Instruction And Assessment",
+     "where": "district",
+     "source": "https://www.capetech.us/about/departments/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Francesca Cusack",
+     "title": "Director Of Student Services",
+     "where": "district",
+     "source": "https://www.capetech.us/about/departments/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Diane Rose",
+     "title": "Technical Studies Director",
+     "where": "district",
+     "source": "https://www.capetech.us/about/departments/administration",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2505100",
+   "name": "Frontier",
+   "status": "found",
+   "pages": [
+    "https://www.frsu38.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.frsu38.org/student-services",
+    "https://www.frsu38.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Karen Ferrandino",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.frsu38.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2505480",
+   "name": "Greater Lowell Regional Vocational Technical",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gltech.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2505485",
+   "name": "Greater Fall River Regional Vocational Technical",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dimanregional.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2505740",
+   "name": "Hampshire",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hr-k12.org/en-US",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.hr-k12.org/pages/07b825de-06b0-4bef-bdef-e270709bf6f9"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2507985",
+   "name": "Minuteman Regional Vocational Technical",
+   "status": "found",
+   "pages": [
+    "https://www.minuteman.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.minuteman.org/departments",
+    "https://www.minuteman.org/leadership-timeline",
+    "https://www.minuteman.org/special-education"
+   ],
+   "people": [
+    {
+     "name": "Richard Pelletier",
+     "title": "Interim Special Education Director",
+     "where": "district",
+     "source": "https://www.minuteman.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2508440",
+   "name": "Greater New Bedford Regional Vocational Technical",
+   "status": "found",
+   "pages": [
+    "https://www.gnbvt.edu/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.gnbvt.edu/district-administration",
+    "https://www.gnbvt.edu/english-department",
+    "https://www.gnbvt.edu/history-department"
+   ],
+   "people": [
+    {
+     "name": "Carmen Amaral",
+     "title": "Academic Programs Director / EL Coordinator",
+     "where": "district",
+     "source": "https://www.gnbvt.edu/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Calvao",
+     "title": "Special Services Coordinator",
+     "where": "district",
+     "source": "https://www.gnbvt.edu/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Carreiro",
+     "title": "Supervisor of Attendance",
+     "where": "district",
+     "source": "https://www.gnbvt.edu/district-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

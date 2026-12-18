@@ -3963,6 +3963,322 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2740860",
+   "name": "UPSALA PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.upsala.k12.mn.us/",
+    "https://www.upsala.k12.mn.us/article/3250613",
+    "https://www.upsala.k12.mn.us/page/contact-us",
+    "https://www.upsala.k12.mn.us/staff"
+   ],
+   "people": [
+    {
+     "name": "MINDY ARNZEN",
+     "title": "Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.upsala.k12.mn.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2742330",
+   "name": "Wheaton Area Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.wheaton.k12.mn.us/",
+    "https://wheaton.k12.mn.us/athletic-departments",
+    "https://www.wheaton.k12.mn.us/athletic-departments",
+    "https://www.wheaton.k12.mn.us/special-education-student-support",
+    "https://wheaton.k12.mn.us/425229_2"
+   ],
+   "people": [
+    {
+     "name": "Brett Frafford-Olson",
+     "title": "6th Grade Teacher/Curriculum Coordinator",
+     "where": "district",
+     "source": "https://wheaton.k12.mn.us/425229_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2742750",
+   "name": "WILLOW RIVER PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd577.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2791450",
+   "name": "MESABI EAST SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd2711.org/",
+    "https://www.isd2711.org/academic-departments",
+    "https://www.isd2711.org/district-departments",
+    "https://www.isd2711.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2791451",
+   "name": "JANESVILLE-WALDORF-PEMBERTON",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd2835.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2791459",
+   "name": "Surad Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.suradacademy.org/",
+    "https://www.suradacademy.org/about-us/contact",
+    "https://www.suradacademy.org/about-us/faculty-staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2791462",
+   "name": "Delta Academy of Technology & Innov",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.deltatechacademy.org/\", waiting until \"domconte"
+  },
+  {
+   "id": "2700031",
+   "name": "NORTH COUNTRY VOC. COOP. CTR.",
+   "status": "none_listed",
+   "pages": [
+    "http://www.ncvccbemidji.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700039",
+   "name": "NW Region Interdistrict Council",
+   "status": "found",
+   "pages": [
+    "https://www.nwric.com/",
+    "https://www.nwric.com/contact-nwric.html",
+    "https://www.nwric.com/staff-directory.html"
+   ],
+   "people": [
+    {
+     "name": "Kim Johnson",
+     "title": "Executive Director/Director of Special Education",
+     "where": "district",
+     "source": "https://www.nwric.com/staff-directory.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Becky Levenhagen",
+     "title": "Assistant Director/ECSE Cooridnator",
+     "where": "district",
+     "source": "https://www.nwric.com/staff-directory.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700041",
+   "name": "Midwest Special Education Co-op",
+   "status": "found",
+   "pages": [
+    "https://www.midwestspecedcoop.net/",
+    "https://www.midwestspecedcoop.net/contact-us",
+    "https://www.midwestspecedcoop.net/team-3"
+   ],
+   "people": [
+    {
+     "name": "Todd Travis",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.midwestspecedcoop.net/team-3",
+     "confidence": "high"
+    },
+    {
+     "name": "Chelsea Albers",
+     "title": "Work Experience/Evaluation Coordinator",
+     "where": "district",
+     "source": "https://www.midwestspecedcoop.net/team-3",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700096",
+   "name": "Athlos Leadership Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.athlosbrooklynpark.org/",
+    "https://www.athlosbrooklynpark.org/apps/departments/index.jsp?show=TDE",
+    "https://www.athlosbrooklynpark.org/apps/pages/index.jsp?uREC_ID=218893&type=d&pREC_ID=528715",
+    "https://www.athlosbrooklynpark.org/apps/pages/index.jsp?uREC_ID=218893&type=d&pREC_ID=528716",
+    "https://www.athlosbrooklynpark.org/apps/pages/index.jsp?uREC_ID=218893&type=d&pREC_ID=528717"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700116",
+   "name": "WORLD LEARNER CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.wlschaska.org/",
+    "https://www.wlschaska.org/contact-us.html"
+   ],
+   "people": [
+    {
+     "name": "Alicia St Cyr",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.wlschaska.org/contact-us.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700118",
+   "name": "Achieve Language Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.achievemn.org/",
+    "https://www.achievemn.org/programs/special-education",
+    "https://www.achievemn.org/about-us/contact-us",
+    "https://www.achievemn.org/about-us/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700159",
+   "name": "Sojourner Truth Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://sojournertruthacademy.org/",
+    "https://sojournertruthacademy.org/about-us/curriculum",
+    "https://sojournertruthacademy.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700167",
+   "name": "MATH AND SCIENCE ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://www.mnmsa.org/",
+    "https://www.mnmsa.org/page/counseling-department",
+    "https://www.mnmsa.org/page/special-education",
+    "https://www.mnmsa.org/o/msa/page/our-staff"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jillynne Raymond",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.mnmsa.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Jillynne Raymond",
+     "title": "Special Services Director 504 Coordinator",
+     "where": "district",
+     "source": "https://www.mnmsa.org/o/msa/page/our-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700173",
+   "name": "NORTHWEST PASSAGE HIGH SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://nwphs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700184",
+   "name": "Excell Academy Charter",
+   "status": "none_listed",
+   "pages": [
+    "https://excellacademy.org/",
+    "https://excellacademy.org/executive-leadership-team/",
+    "https://excellacademy.org/staff/special-education/",
+    "https://excellacademy.org/about/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700190",
+   "name": "Friendship Academy of the Arts",
+   "status": "none_listed",
+   "pages": [
+    "https://www.friendshipacademy.org/",
+    "https://www.friendshipacademy.org/curriculum",
+    "https://www.friendshipacademy.org/schoolleadership"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700192",
+   "name": "Discovery Public School - Faribault",
+   "status": "found",
+   "pages": [
+    "https://isd4081.org/"
+   ],
+   "people": [
+    {
+     "name": "Sharon Hansen",
+     "title": "Instructional Leader",
+     "where": "district",
+     "source": "https://isd4081.org/",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700193",
+   "name": "BlueSky Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.blueskyschool.org/",
+    "https://www.blueskyschool.org/board/committees/curriculum/",
+    "https://www.blueskyschool.org/student-support/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

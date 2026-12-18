@@ -4201,6 +4201,356 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3910027",
+   "name": "Portsmouth City",
+   "status": "none_listed",
+   "pages": [
+    "https://www.portsmouthtrojans.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900537",
+   "name": "Manchester Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mlsd.us/",
+    "https://www.mlsd.us/departments.aspx",
+    "https://www.mlsd.us/contactus.aspx",
+    "https://www.mlsd.us/staff.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904399",
+   "name": "Fostoria City",
+   "status": "found",
+   "pages": [
+    "https://www.fostoriaschools.org/",
+    "https://www.fostoriaschools.org/page/curriculum-director",
+    "https://www.fostoriaschools.org/page/food-service-department",
+    "https://www.fostoriaschools.org/page/operations-department",
+    "https://www.fostoriaschools.org/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Tera Matz",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.fostoriaschools.org/page/curriculum-director",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Linda Bertch-Uveges",
+     "title": "District Gifted Coordinator/Dyslexia Specialist",
+     "where": "district",
+     "source": "https://www.fostoriaschools.org/page/curriculum-director",
+     "confidence": "high"
+    },
+    {
+     "name": "Beth Utz",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.fostoriaschools.org/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904423",
+   "name": "Lockland Local",
+   "status": "found",
+   "pages": [
+    "https://www.locklandschools.org/",
+    "https://www.locklandschools.org/page/athletic-department",
+    "https://www.locklandschools.org/page/departments",
+    "https://www.locklandschools.org/page/student-services",
+    "https://www.locklandschools.org/page/student-wellness-department"
+   ],
+   "people": [
+    {
+     "name": "Justin Gibson",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.locklandschools.org/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904443",
+   "name": "Napoleon Area City",
+   "status": "none_listed",
+   "pages": [
+    "http://www.napoleon.k12.oh.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904518",
+   "name": "Ada Exempted Village",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ada.k12.oh.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904522",
+   "name": "Bradford Exempted Village",
+   "status": "found",
+   "pages": [
+    "https://www.bradford.k12.oh.us/",
+    "https://www.bradford.k12.oh.us/BradfordMusicDepartment.aspx",
+    "https://www.bradford.k12.oh.us/SenateBill29Information.aspx",
+    "https://www.bradford.k12.oh.us/SpecialEducation.aspx",
+    "https://www.bradford.k12.oh.us/StaffDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Lisa Giuffre",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.bradford.k12.oh.us/SpecialEducation.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904524",
+   "name": "Harrison Hills City",
+   "status": "found",
+   "pages": [
+    "https://www.hhcsd.org/",
+    "https://www.hhcsd.org/curriculum-assessments-notices",
+    "https://www.hhcsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=57996844",
+    "http://hhcsd.org/270645_2",
+    "https://www.hhcsd.org/directory"
+   ],
+   "people": [
+    {
+     "name": "Todd Dunlap",
+     "title": "Assistant Principal, Director of Instructional Technology and Assessment",
+     "where": "district",
+     "source": "https://www.hhcsd.org/curriculum-assessments-notices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904525",
+   "name": "Caldwell Exempted Village",
+   "status": "found",
+   "pages": [
+    "https://www.caldwell.k12.oh.us/",
+    "https://www.caldwell.k12.oh.us/staff"
+   ],
+   "people": [
+    {
+     "name": "CAREY BLOCK",
+     "title": "Spec Ed./Federal Programs Director",
+     "where": "district",
+     "source": "https://www.caldwell.k12.oh.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904526",
+   "name": "Carey Exempted Village Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.careyschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904537",
+   "name": "Georgetown Exempted Village",
+   "status": "found",
+   "pages": [
+    "https://www.gtown.k12.oh.us/",
+    "https://www.gtown.k12.oh.us/page/special-education",
+    "https://www.gtown.k12.oh.us/page/student-services",
+    "https://www.gtown.k12.oh.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Melissa O'Connor",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.gtown.k12.oh.us/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Sebastian",
+     "title": "Director of Pupil & Staff Services",
+     "where": "district",
+     "source": "https://www.gtown.k12.oh.us/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "KRISTA CAHALL",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.gtown.k12.oh.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904590",
+   "name": "Alexander Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.alexanderschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904594",
+   "name": "Minster Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.minsterschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904596",
+   "name": "New Knoxville Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nk.k12.oh.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904626",
+   "name": "Northwestern Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.northwestern.k12.oh.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904636",
+   "name": "Williamsburg Local",
+   "status": "found",
+   "pages": [
+    "https://www.burgschools.org/",
+    "https://www.burgschools.org/o/wls/page/board-of-education",
+    "https://www.burgschools.org/o/wls/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Morgan Eilerman",
+     "title": "College and Career Coordinator",
+     "where": "Williamsburg Middle/High School",
+     "source": "https://www.burgschools.org/o/wls/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Jason Moberly",
+     "title": "Athletic Director",
+     "where": "Williamsburg Middle/High School",
+     "source": "https://www.burgschools.org/o/wls/page/contact-us",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Tina Reichert",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.burgschools.org/o/wls/page/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904645",
+   "name": "United Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eaglepride.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904679",
+   "name": "Kelleys Island Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kelleys.k12.oh.us/",
+    "https://www.kelleys.k12.oh.us/board-directory",
+    "https://www.kelleys.k12.oh.us/board-directory/",
+    "https://www.kelleys.k12.oh.us/staff-directory",
+    "https://www.kelleys.k12.oh.us/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904680",
+   "name": "Margaretta Local",
+   "status": "found",
+   "pages": [
+    "https://www.margarettaschooldistrict.com/",
+    "https://www.margarettaschooldistrict.com/MargarettaMusic.aspx",
+    "https://www.margarettaschooldistrict.com/USDepartmentofEducation-OfficeofCivilRights1.aspx",
+    "https://www.margarettaschooldistrict.com/ContactUs.aspx"
+   ],
+   "people": [
+    {
+     "name": "Belak, Dana",
+     "title": "Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.margarettaschooldistrict.com/ContactUs.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Grahl, Drew",
+     "title": "Athletic Director/TCS Compliance Officer",
+     "where": "district",
+     "source": "https://www.margarettaschooldistrict.com/ContactUs.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904690",
+   "name": "Walnut Township Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.walnuttsd.org/",
+    "https://www.walnuttsd.org/about_us/departments",
+    "https://www.walnuttsd.org/about_us/departments/food_services",
+    "https://www.walnuttsd.org/about_us/departments/food_services/breakfast_provides_benefits",
+    "https://www.walnuttsd.org/about_us/departments/food_services/nutrition_and_fitness"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

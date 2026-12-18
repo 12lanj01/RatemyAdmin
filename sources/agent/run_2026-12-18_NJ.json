@@ -4591,6 +4591,538 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3400087",
+   "name": "Paterson Charter School for Science and Technology",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pcsst.org/",
+    "https://www.pcsst.org/curriculum/",
+    "https://www.pcsst.org/departments/athletic-department/",
+    "https://www.pcsst.org/departments/buildings-and-grounds/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3400690",
+   "name": "Alexandria Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.alexandriaschools.org/",
+    "https://www.alexandriaschools.org/o/ats/page/student-services",
+    "https://www.alexandriaschools.org/page/student-services",
+    "https://www.alexandriaschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "DR. CARLY BERGSTROM-ROSELLINI",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.alexandriaschools.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://co.hunterdon.nj.us/DocumentCenter/View/16215/2025-2026-Public-School-Directory-PDF: Error; "
+  },
+  {
+   "id": "3400734",
+   "name": "Hoboken Dual Language Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://holahoboken.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3400765",
+   "name": "Paterson Arts and Science Charter School",
+   "status": "thin_page",
+   "pages": [
+    "https://ilearnschools.org/paterson-arts-science-charter-school/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'ilearnschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3400773",
+   "name": "Link Community Charter School",
+   "status": "found",
+   "pages": [
+    "https://linkschool.org/",
+    "https://linkschool.org/about-us/staff-directory/",
+    "https://linkschool.org/about-us/administration-faculty-staff/join-the-team/",
+    "https://linkschool.org/special-education/",
+    "https://linkschool.org/connect/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Gina Schiano, M.S.",
+     "title": "Instructional Supervisor, Kindergarten - Grade 4",
+     "where": "Link Community Charter School Kindergarten - Grade 4",
+     "source": "https://linkschool.org/about-us/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Greg Silver",
+     "title": "Director of High School Placement and Student Life",
+     "where": "district",
+     "source": "https://linkschool.org/about-us/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Qunita Whiteley, Ed.D",
+     "title": "Special Education Coordinator and Supervisor",
+     "where": "district",
+     "source": "https://linkschool.org/about-us/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeannette Rios, M.A.",
+     "title": "ESL Coordinator",
+     "where": "district",
+     "source": "https://linkschool.org/about-us/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Suzanne Dandie-Lashley, M.S.W.",
+     "title": "Anti-bullying Coordinator",
+     "where": "district",
+     "source": "https://linkschool.org/about-us/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3400791",
+   "name": "College Achieve Greater Asbury Park Charter School Distr",
+   "status": "found",
+   "pages": [
+    "https://collegeachieveasbury.org/",
+    "https://collegeachieveasbury.org/who-we-are/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Mr. Dave Boff",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://collegeachieveasbury.org/who-we-are/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Nicole Ruckert",
+     "title": "Instructional Supervisor",
+     "where": "district",
+     "source": "https://collegeachieveasbury.org/who-we-are/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Hilary Canzoneri",
+     "title": "Supervisor of Multilingual Learners",
+     "where": "district",
+     "source": "https://collegeachieveasbury.org/who-we-are/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Melissa Ferrari",
+     "title": "Lower School Supervisor",
+     "where": "College Achieve Greater Asbury Park",
+     "source": "https://collegeachieveasbury.org/who-we-are/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3401110",
+   "name": "Avalon School District",
+   "status": "found",
+   "pages": [
+    "https://www.avalonstoneharborschools.org/",
+    "http://www.avalonstoneharborschools.org/administration",
+    "https://www.avalonstoneharborschools.org/208778_3",
+    "https://www.avalonstoneharborschools.org/208779_3",
+    "https://www.avalonstoneharborschools.org/administration"
+   ],
+   "people": [
+    {
+     "name": "Kelly Vandermark",
+     "title": "Supervisor of Student Assessment and Achievement",
+     "where": "district",
+     "source": "http://www.avalonstoneharborschools.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3401410",
+   "name": "Belmar Elementary School District",
+   "status": "found",
+   "pages": [
+    "https://www.belmar.k12.nj.us/",
+    "https://www.belmar.k12.nj.us/staff"
+   ],
+   "people": [
+    {
+     "name": "ANNA BRUZZESE",
+     "title": "Supervisor of Preschool and Student Services",
+     "where": "district",
+     "source": "https://www.belmar.k12.nj.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Anna Bruzzese",
+     "title": "Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.belmar.k12.nj.us/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3401740",
+   "name": "Beverly City School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.beverlycityschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3401800",
+   "name": "Blairstown Elementary Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.blairstownelem.net/",
+    "https://www.blairstownelem.net/page/administration",
+    "https://www.blairstownelem.net/page/business-administrator",
+    "https://www.blairstownelem.net/page/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Alyssa Emili",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.blairstownelem.net/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3402130",
+   "name": "Bradley Beach School District",
+   "status": "found",
+   "pages": [
+    "https://www.bbesnj.org/bbes/",
+    "https://www.bbesnj.org/bbes/Administration%20%26%20Staff%20Directory/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Morgan Maclearie Gonzalez",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.bbesnj.org/bbes/Administration%20%26%20Staff%20Directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Courtney Hammell",
+     "title": "Acting Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.bbesnj.org/bbes/Administration%20%26%20Staff%20Directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Alison Zylinski",
+     "title": "Supervisor of Special Services School Social Worker",
+     "where": "district",
+     "source": "https://www.bbesnj.org/bbes/Administration%20%26%20Staff%20Directory/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3402310",
+   "name": "Brielle Boro School District",
+   "status": "found",
+   "pages": [
+    "https://www.brielleschool.org/",
+    "http://www.brielleschool.org/school-information/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Nancy Pearson",
+     "title": "Director of Student Personnel Services/Guidance",
+     "where": "Brielle Elementary School",
+     "source": "http://www.brielleschool.org/school-information/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3402700",
+   "name": "Cape May City School District",
+   "status": "found",
+   "pages": [
+    "https://www.cmcboe.org/",
+    "https://www.cmcboe.org/staff"
+   ],
+   "people": [
+    {
+     "name": "LEE ANNE TARR",
+     "title": "Supervisor, Early Childhood Education",
+     "where": "district",
+     "source": "https://www.cmcboe.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "PATRICIA MARTEN",
+     "title": "Teacher, BSI & Testing Coordinator",
+     "where": "district",
+     "source": "https://www.cmcboe.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "ANDREW BONGIOVANNI",
+     "title": "STEM & Technology Coordinator",
+     "where": "district",
+     "source": "https://www.cmcboe.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3402790",
+   "name": "Carlstadt Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.carlstadt.org/",
+    "http://www.carlstadt.org/about/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3402880",
+   "name": "Sterling Regional School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sterling.k12.nj.us/",
+    "https://www.sterling.k12.nj.us/Parents/Curriculum",
+    "https://www.sterling.k12.nj.us/Parents/Curriculum/curriculum_information",
+    "https://www.sterling.k12.nj.us/Parents/Curriculum/curriculum_resources"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3403620",
+   "name": "Cumberland Regional School District",
+   "status": "found",
+   "pages": [
+    "https://www.crhsd.org/",
+    "https://www.crhsd.org/page/contactstaff-information",
+    "https://www.crhsd.org/page/contact-us",
+    "https://www.crhsd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Valerie Sheppard",
+     "title": "Counseling Supervisor",
+     "where": "district",
+     "source": "https://www.crhsd.org/page/contactstaff-information",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3403720",
+   "name": "Delaware Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.dtsk8.org/",
+    "https://www.dtsk8.org/curriculum",
+    "https://www.dtsk8.org/special_services",
+    "https://www.dtsk8.org/directory/class"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Guenther",
+     "title": "HIB Coordinator",
+     "where": "district",
+     "source": "https://www.dtsk8.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Guenther",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.dtsk8.org/special_services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3403960",
+   "name": "Downe Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.downeschool.org/dts/",
+    "https://www.downeschool.org/dts/Staff/"
+   ],
+   "people": [
+    {
+     "name": "Sherri Miller",
+     "title": "Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.downeschool.org/dts/",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Alysia Thomson",
+     "title": "Supervisor",
+     "where": "Downe Township Elementary School",
+     "source": "https://www.downeschool.org/dts/Staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Eileen Culver",
+     "title": "CST Director / Psychologist",
+     "where": "Downe Township Elementary School",
+     "source": "https://www.downeschool.org/dts/Staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3404200",
+   "name": "East Newark School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastnewarkschool.org/",
+    "https://www.eastnewarkschool.org/health_services/medical_forms/medication_administration_authorization",
+    "https://www.eastnewarkschool.org/student_support",
+    "https://www.eastnewarkschool.org/student_support/home_-_student_support"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3404380",
+   "name": "Eastern Camden County Regional School District",
+   "status": "found",
+   "pages": [
+    "https://www.eccrsd.us/",
+    "http://www.eccrsd.us/academics/school-administration"
+   ],
+   "people": [
+    {
+     "name": "Dr. Kristin E. Borda",
+     "title": "Director of Academic Programs and Student Performance",
+     "where": "district",
+     "source": "http://www.eccrsd.us/academics/school-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Jason Hill",
+     "title": "Vice Principal - 11th and 12th (H-R) Grade Discipline (Health & Physical Education Supervisor)",
+     "where": "district",
+     "source": "http://www.eccrsd.us/academics/school-administration",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Dr. Susan G. Roth",
+     "title": "Director of Special Services, Eastern Learning Academy, Homeless Liaison",
+     "where": "district",
+     "source": "http://www.eccrsd.us/academics/school-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Jason Susko",
+     "title": "Supervisor of Guidance",
+     "where": "district",
+     "source": "http://www.eccrsd.us/academics/school-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Steve Picot",
+     "title": "Vice Principal - Supervisor of Athletics and Student Activities",
+     "where": "district",
+     "source": "http://www.eccrsd.us/academics/school-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Robyn Clarke",
+     "title": "Vice Principal - 11th and 12th (S-Z) Grade Discipline (English, World Languages, Media Center Supervisor)",
+     "where": "district",
+     "source": "http://www.eccrsd.us/academics/school-administration",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Dr. Michael Ostroff",
+     "title": "Vice Principal - 9th and 10th (S-Z) Grade Discipline (Science, Industrial Arts, Computer Science Supervisor)",
+     "where": "district",
+     "source": "http://www.eccrsd.us/academics/school-administration",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Mr. Stephen Young",
+     "title": "Vice Principal - 9th and 10th (H-R) Grade Discipline (GT, Performing Arts, Social Studies Supervisor)",
+     "where": "district",
+     "source": "http://www.eccrsd.us/academics/school-administration",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Mrs. Alice Ryan",
+     "title": "Vice Principal - 9th and 10th (A-G) Grade Discipline (Math, Family & Consumer Sciences Supervisor)",
+     "where": "district",
+     "source": "http://www.eccrsd.us/academics/school-administration",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Ms. Jena Clark",
+     "title": "Vice Principal - 11th and 12th (A-G) Grade Discipline (Business, World Language, Visual Arts Supervisor)",
+     "where": "district",
+     "source": "http://www.eccrsd.us/academics/school-administration",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
   }
  ]
 }
