@@ -1108,6 +1108,251 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0624230",
+   "name": "McFarland Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mcfarlandusd.com/",
+    "http://mcfarlandusd.com/District/Department/1458-Special-Education/153928-Untitled.html",
+    "http://mcfarlandusd.com/District/Department/925-Superintendent/152344-Untitled.html",
+    "https://mcfarlandusd.com/District/Department/1460-Child-Welfare-Attendance/154177-Directions-for-Online-Enrollment.html",
+    "https://mcfarlandusd.com/District/Department/1658-Adult-Education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0625770",
+   "name": "Moreland",
+   "status": "unreachable",
+   "pages": [
+    "https://www.moreland.org/",
+    "https://www.moreland.org/apps/pages/index.jsp?uREC_ID=4462708&type=d",
+    "https://www.moreland.org/apps/pages/index.jsp?uREC_ID=4462715&type=d",
+    "https://www.moreland.org/apps/contact/",
+    "https://www.moreland.org/apps/pages/index.jsp?uREC_ID=427285&type=d&pREC_ID=1021563"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0629910",
+   "name": "Parlier Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.parlierunified.org/",
+    "https://www.parlierunified.org/apps/pages/index.jsp?uREC_ID=1208232&type=d",
+    "https://www.parlierunified.org/apps/pages/index.jsp?uREC_ID=4464071&type=d"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0630330",
+   "name": "Piedmont City Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.piedmont.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.piedmont.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0632310",
+   "name": "Rescue Union Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rescueusd.org/",
+    "http://www.rescueusd.org/Departments/Transportation/index.html",
+    "https://www.rescueusd.org/",
+    "https://www.rescueusd.org/About-RUSD/Contact-Us/Leadership/index.html",
+    "https://www.rescueusd.org/Departments/Business-Services/Budget-Documents/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0632610",
+   "name": "Rim of the World Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rimsd.k12.ca.us/",
+    "https://www.rimsd.k12.ca.us/10445_2",
+    "https://www.rimsd.k12.ca.us/1124_4",
+    "https://www.rimsd.k12.ca.us/3354_1",
+    "https://www.rimsd.k12.ca.us/6180_3"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0632880",
+   "name": "Ripon Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.riponusd.net/",
+    "https://www.riponusd.net/apps/pages/index.jsp?uREC_ID=4454807&type=d&pREC_ID=2713068",
+    "https://www.riponusd.net/apps/pages/index.jsp?uREC_ID=4459584&type=d",
+    "https://www.riponusd.net/apps/contact/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0633390",
+   "name": "Romoland Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.romoland.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.romoland.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "0635220",
+   "name": "San Ysidro Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sysdschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sysdschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0635790",
+   "name": "Santa Rita Union Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.santaritaschools.org/",
+    "https://www.santaritaschools.org/32545_2",
+    "https://www.santaritaschools.org/32565_2",
+    "https://www.santaritaschools.org/8487_1",
+    "https://www.santaritaschools.org/95227_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0636990",
+   "name": "Solana Beach Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sbsd.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sbsd.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0637200",
+   "name": "Sonoma Valley Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sonomaschools.org/",
+    "https://www.sonomaschools.org/20244_1",
+    "https://www.sonomaschools.org/68018_2",
+    "https://www.sonomaschools.org/87997_2",
+    "https://www.sonomaschools.org/cac"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0638880",
+   "name": "Tehachapi Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tehachapiusd.com/",
+    "https://www.tehachapiusd.com/Departments/Business/index.html",
+    "https://www.tehachapiusd.com/Departments/Daycare/index.html",
+    "https://www.tehachapiusd.com/Departments/Food-Services/index.html",
+    "https://www.tehachapiusd.com/Departments/Health-Services/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0639000",
+   "name": "Templeton Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.templetonusd.org/",
+    "https://www.templetonusd.org/",
+    "https://www.templetonusd.org/board-of-trustees/board-policies-and-administrative-regulations",
+    "https://www.templetonusd.org/departments/business/index",
+    "https://www.templetonusd.org/departments/curriculum-and-instruction"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0639930",
+   "name": "Tulare Joint Union High",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.tulare.k12.ca.us/\", waiting until \"domcontentlo"
+  },
+  {
+   "id": "0641250",
+   "name": "Walnut Creek Elementary",
+   "status": "unreachable",
+   "pages": [
+    "https://www.walnutcreeksd.org/",
+    "https://www.walnutcreeksd.org/departments",
+    "https://www.walnutcreeksd.org/special-education",
+    "https://www.walnutcreeksd.org/special-education-overview",
+    "https://www.walnutcreeksd.org/student-support"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0642480",
+   "name": "Whittier Union High",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.wuhsd.k12.ca.us/\", waiting until \"domcontentloa"
+  },
+  {
+   "id": "0642560",
+   "name": "Willits Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.willitsunified.com/",
+    "https://www.willitsunified.com/departments",
+    "https://www.willitsunified.com/fiscal-department",
+    "https://www.willitsunified.com/it-department",
+    "https://www.willitsunified.com/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0691020",
+   "name": "Merced County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mcoe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mcoe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0600045",
+   "name": "Orland Joint Unified",
+   "status": "unreachable",
+   "pages": [
+    "https://www.orlandusd.net/",
+    "http://www.orlandusd.net/Departments/Educational-Services/Accountability/Local-Control--Accountability-LCAP/index.html",
+    "https://www.orlandusd.net/Departments/Business-Services/Business-Services/Budget/index.html",
+    "https://www.orlandusd.net/Departments/Business-Services/Business-Services/Citizens-Bond-Oversight-Committee-CBOC/index.html",
+    "https://www.orlandusd.net/Departments/Business-Services/Business-Services/Developer-Fees/index.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

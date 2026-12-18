@@ -701,6 +701,217 @@
    ],
    "people": [],
    "note": "title: ''; text: ''"
+  },
+  {
+   "id": "3025140",
+   "name": "Centerville H S",
+   "status": "unreachable",
+   "pages": [
+    "https://www.centerville.k12.mt.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3025560",
+   "name": "Sweet Grass County H S",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sgchs.com/",
+    "https://www.sgchs.com/page/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3026100",
+   "name": "Thompson Falls H S",
+   "status": "thin_page",
+   "pages": [
+    "https://www.thompsonfalls.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.thompsonfalls.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3026190",
+   "name": "Three Forks H S",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tfschools.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3026460",
+   "name": "Trego Elem",
+   "status": "unreachable",
+   "pages": [
+    "https://www.tregoschool.org/",
+    "https://www.tregoschool.org/general-resources/curriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3026490",
+   "name": "Trinity Elem",
+   "status": "unreachable",
+   "pages": [
+    "http://te-k12.mt.schoolloop.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3026580",
+   "name": "Troy H S",
+   "status": "unreachable",
+   "pages": [
+    "https://www.troyk12.org/",
+    "https://www.troyk12.org/staff?filter_ids=321501"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3026670",
+   "name": "Turner H S",
+   "status": "unreachable",
+   "pages": [
+    "https://turner.k12.mt.us/",
+    "https://turner.k12.mt.us/contact/",
+    "https://turner.k12.mt.us/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3027150",
+   "name": "Valley View Elem",
+   "status": "thin_page",
+   "pages": [
+    "http://valleyviewschool.net/index.html"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'valleyviewschool.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3027790",
+   "name": "Whitefish H S",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3027840",
+   "name": "Whitehall H S",
+   "status": "unreachable",
+   "pages": [
+    "https://www.whitehallschools.org/",
+    "https://www.whitehallschools.org/apps/pages/index.jsp?uREC_ID=4449732&type=d&pREC_ID=2699914",
+    "https://www.whitehallschools.org/apps/staff/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3028170",
+   "name": "Willow Creek H S",
+   "status": "unreachable",
+   "pages": [
+    "https://www.willowcreek.k12.mt.us/",
+    "https://www.willowcreek.k12.mt.us/page/core-curriculum",
+    "https://www.willowcreek.k12.mt.us/page/special-education",
+    "https://www.willowcreek.k12.mt.us/page/special-education-elementary"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3028550",
+   "name": "Wolf Creek Elem",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wolfcreekschool.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3028620",
+   "name": "Wolf Point H S",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wolfpointschools.org/",
+    "https://www.wolfpointschools.org/page/publishedcurriculummaps"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3028830",
+   "name": "Yaak Elem",
+   "status": "unreachable",
+   "pages": [
+    "https://yaakschool.org/",
+    "https://yaakschool.org/contact/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3028911",
+   "name": "Rocky Boy H S",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rockyboy.k12.mt.us/",
+    "https://www.rockyboy.k12.mt.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3000009",
+   "name": "Beaverhead",
+   "status": "unreachable",
+   "pages": [
+    "https://beaverheadcountymt.gov/",
+    "https://beaverheadcountymt.gov/",
+    "https://beaverheadcountymt.gov/departments/county-contacts-directory/",
+    "https://beaverheadcountymt.gov/departments/schools/",
+    "https://beaverheadcountymt.gov/road-department/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3000013",
+   "name": "Broadwater",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.co.broadwater.mt.us/\nCall log:\nnavigating to \"http://www.co.broadwat"
+  },
+  {
+   "id": "3000016",
+   "name": "Cascade",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.co.cascade.mt.us/\", waiting until \"domcontentlo"
+  },
+  {
+   "id": "3000018",
+   "name": "Chouteau",
+   "status": "thin_page",
+   "pages": [
+    "http://www.co.chouteau.mt.us/"
+   ],
+   "people": [],
+   "note": "title: ''; text: '403 Forbidden'"
   }
  ]
 }

@@ -958,6 +958,86 @@
    ],
    "people": [],
    "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0500394",
+   "name": "ARKANSAS VIRTUAL ACADEMY",
+   "status": "unreachable",
+   "pages": [
+    "https://arva.k12.com/",
+    "https://arva.k12.com/counseling-center/special-services/",
+    "https://arva.k12.com/about-our-school/meet-our-team/",
+    "https://arva.k12.com/contact-us/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0509480",
+   "name": "SEARCY COUNTY SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://scsd.info/en-US"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0500420",
+   "name": "EXCEL CENTER",
+   "status": "unreachable",
+   "pages": [
+    "https://www.goodwilltec.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0502730",
+   "name": "BARTON SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bartonsd.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0512660",
+   "name": "SPRINGDALE SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.sdale.org/",
+    "https://www.sdale.org/page/departments",
+    "https://www.sdale.org/page/more",
+    "https://www.sdale.org/page/springdale-special-services"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0503690",
+   "name": "BRYANT SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bryantschools.org/",
+    "https://www.bryantschools.org/article/3248062",
+    "https://bryantschools.org/staff"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0509000",
+   "name": "LITTLE ROCK SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.lrsd.org/",
+    "https://www.lrsd.org/o/lrsd/page/contact-us",
+    "https://www.lrsd.org/o/lrsd/page/instructional-technology"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

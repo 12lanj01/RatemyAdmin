@@ -825,6 +825,239 @@
    ],
    "people": [],
    "note": "title: ''; text: 'www.htsd.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "3405190",
+   "name": "Flemington-Raritan Regional School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.frsd.k12.nj.us/\nCall log:\nnavigating to \"http://www.frsd.k12.nj.us/\""
+  },
+  {
+   "id": "3407530",
+   "name": "Hopewell Valley Regional School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hvrsd.org/",
+    "https://www.hvrsd.org/page/curriculum-instruction",
+    "https://www.hvrsd.org/page/math-curriculum",
+    "https://www.hvrsd.org/page/pupil-services",
+    "https://www.hvrsd.org/page/science-curriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3414130",
+   "name": "Rockaway Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.rocktwp.net/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3416470",
+   "name": "Barnegat Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.barnegatschools.com/",
+    "https://www.barnegatschools.com/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3417430",
+   "name": "West Deptford Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wdeptford.k12.nj.us/",
+    "https://www.wdeptford.k12.nj.us/administration",
+    "https://www.wdeptford.k12.nj.us/administration/admin_info",
+    "https://www.wdeptford.k12.nj.us/administration/admin_info/administrative_forms",
+    "https://www.wdeptford.k12.nj.us/administration/admin_info/administrative_forms/annual_evaluation_forms"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3402030",
+   "name": "Bordentown Regional School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bordentown.k12.nj.us/",
+    "https://www.bordentown.k12.nj.us/247519_3",
+    "https://www.bordentown.k12.nj.us/administration-2000",
+    "https://www.bordentown.k12.nj.us/administrative-team",
+    "https://www.bordentown.k12.nj.us/brsd-curriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3402400",
+   "name": "Buena Regional School District",
+   "status": "unreachable",
+   "pages": [
+    "https://buenaschools.org/",
+    "https://buenaschools.org/academics/curriculum/",
+    "https://buenaschools.org/academics/schoolcounselingdepartment/",
+    "https://buenaschools.org/academics/special-education/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3403990",
+   "name": "Dumont Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.dumontnj.org/",
+    "http://www.dumontnj.org/apps/staff/",
+    "https://www.dumontnj.org/apps/pages/index.jsp?uREC_ID=2725409&type=d&pREC_ID=2292143",
+    "https://www.dumontnj.org/apps/pages/index.jsp?uREC_ID=2748294&type=d&pREC_ID=2291782",
+    "https://www.dumontnj.org/apps/pages/index.jsp?uREC_ID=2792754&type=d&pREC_ID=2309881"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3409240",
+   "name": "Madison Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.madisonpublicschools.org/",
+    "https://www.madisonpublicschools.org/page/administrator-info",
+    "https://www.madisonpublicschools.org/page/curriculum-instruction",
+    "https://www.madisonpublicschools.org/page/special-services",
+    "https://www.madisonpublicschools.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3413590",
+   "name": "Ramsey School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.ramsey.k12.nj.us/",
+    "https://www.ramsey.k12.nj.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3418360",
+   "name": "Wyckoff Township Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wyckoffps.org/",
+    "https://www.wyckoffps.org/events?id=59522264",
+    "https://www.wyckoffps.org/events?id=59522576"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3402430",
+   "name": "Burlington City Public School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3402850",
+   "name": "Cedar Grove Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cgschools.org/",
+    "https://www.cgschools.org/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3404410",
+   "name": "Eatontown Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.eatontown.org/",
+    "https://www.eatontown.org/news?filter_id=652320",
+    "https://www.eatontown.org/page/about-special-services",
+    "https://www.eatontown.org/page/curriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3406300",
+   "name": "Hackettstown Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hackettstown.org/",
+    "https://www.hackettstown.org/apps/pages/index.jsp?uREC_ID=1548333&type=d",
+    "https://www.hackettstown.org/apps/pages/index.jsp?uREC_ID=1551682&type=d&pREC_ID=1677570"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3406330",
+   "name": "HADDON HEIGHTS School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3406690",
+   "name": "Hanover Township School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hanovertwpschools.com/",
+    "http://www.hanovertwpschools.com/our-district/administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3412390",
+   "name": "Palmyra Public School District",
+   "status": "unreachable",
+   "pages": [
+    "https://palmyraschools.com/",
+    "https://palmyraschools.com/administration",
+    "https://palmyraschools.com/childstudyteam",
+    "https://palmyraschools.com/curriculum-instruction",
+    "https://palmyraschools.com/department"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3415990",
+   "name": "Swedesboro-Woolwich School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.swedesboro-woolwich.com/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.swedesboro-woolwich.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "3417640",
+   "name": "Woodland Park School District",
+   "status": "unreachable",
+   "pages": [
+    "https://www.wpschools.org/",
+    "http://www.wpschools.org/our-district/district-administration"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

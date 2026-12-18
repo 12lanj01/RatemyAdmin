@@ -1860,6 +1860,90 @@
 "hasSup": false
 },
 {
+"st": "AZ",
+"lid": "0400280",
+"name": "Mohave Accelerated Learning Center (79498)",
+"web": "http://www.mohavelearning.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400330",
+"name": "Compass High School Inc. (79467)",
+"web": "http://www.compasshighschool.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400351",
+"name": "Kaizen Education Foundation dba Vista Grove Prepar (79871)",
+"web": "http://www.vistagroveprep.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400352",
+"name": "American Charter Schools Foundation d.b.a. Estrell (79873)",
+"web": "http://www.estrellahs.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400353",
+"name": "American Charter Schools Foundation d.b.a. Peoria  (79875)",
+"web": "http://www.peoriabulldogs.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400354",
+"name": "American Charter Schools Foundation d.b.a. Sun Val (79877)",
+"web": "http://www.sunvalleymesa.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0400355",
+"name": "American Charter Schools Foundation d.b.a. West Ph (79879)",
+"web": "http://www.westphoenixhs.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "BI",
 "lid": "5900027",
 "name": "Flandreau Indian Boarding School",
@@ -3676,6 +3760,66 @@
 "lid": "0620460",
 "name": "Pacifica",
 "web": "http://www.pacificasd.org",
+"why": [
+"ai"
+],
+"schools": 7,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0630330",
+"name": "Piedmont City Unified",
+"web": "http://www.piedmont.k12.ca.us",
+"why": [
+"ai"
+],
+"schools": 7,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0633390",
+"name": "Romoland Elementary",
+"web": "http://www.romoland.net",
+"why": [
+"ai"
+],
+"schools": 7,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0635220",
+"name": "San Ysidro Elementary",
+"web": "http://www.sysdschools.org",
+"why": [
+"ai"
+],
+"schools": 7,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0636990",
+"name": "Solana Beach Elementary",
+"web": "http://www.sbsd.k12.ca.us",
+"why": [
+"ai"
+],
+"schools": 7,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691020",
+"name": "Merced County Office of Education",
+"web": "http://www.mcoe.org",
 "why": [
 "ai"
 ],
@@ -7656,6 +7800,18 @@
 "hasSup": false
 },
 {
+"st": "IL",
+"lid": "1713050",
+"name": "East Dubuque USD 119",
+"web": "http://www.eastdbqschools.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "IN",
 "lid": "1803630",
 "name": "Fort Wayne Community Schools",
@@ -8608,6 +8764,18 @@
 "lid": "1800137",
 "name": "Enlace Academy",
 "web": "http://enlaceacademy.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IN",
+"lid": "1800189",
+"name": "Otwell Miller Academy",
+"web": "http://www.otwellmilleracademy.school/",
 "why": [
 "ai"
 ],
@@ -11148,6 +11316,18 @@
 "hasSup": false
 },
 {
+"st": "MI",
+"lid": "2618540",
+"name": "Homer Community School District",
+"web": "http://www.homerschools.net",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "MN",
 "lid": "2721240",
 "name": "Minneapolis Public School District",
@@ -12689,7 +12869,7 @@
 "name": "BRAHAM PUBLIC SCHOOL DISTRICT",
 "web": "http://www.braham.k12.mn.us/",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 2,
 "blockedSchools": 2,
@@ -12701,10 +12881,22 @@
 "name": "Browns Valley Public School Dist",
 "web": "http://www.brownsvalley.k12.mn.us/",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 2,
 "blockedSchools": 2,
+"hasSup": false
+},
+{
+"st": "MN",
+"lid": "2707450",
+"name": "Campbell-Tintah Public Schools",
+"web": "http://www.campbell.k12.mn.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
 "hasSup": false
 },
 {
@@ -12713,7 +12905,7 @@
 "name": "EDGERTON PUBLIC SCHOOL DISTRICT",
 "web": "http://www.edgertonpublic.com",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 2,
 "blockedSchools": 1,
@@ -12725,7 +12917,7 @@
 "name": "ELLSWORTH PUBLIC SCHOOL DISTRICT",
 "web": "http://www.ellsworth.mntm.org/",
 "why": [
-"schools"
+"ai"
 ],
 "schools": 2,
 "blockedSchools": 1,
@@ -14748,6 +14940,42 @@
 "hasSup": false
 },
 {
+"st": "MT",
+"lid": "3026100",
+"name": "Thompson Falls H S",
+"web": "http://www.thompsonfalls.net",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MT",
+"lid": "3027150",
+"name": "Valley View Elem",
+"web": "http://valleyviewschool.net/index.html",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MT",
+"lid": "3000018",
+"name": "Chouteau",
+"web": "http://www.co.chouteau.mt.us",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "NC",
 "lid": "3704720",
 "name": "Wake County Schools",
@@ -16528,6 +16756,18 @@
 "lid": "3415540",
 "name": "Spotswood Public School District",
 "web": "http://www.spsd.us",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3415990",
+"name": "Swedesboro-Woolwich School District",
+"web": "http://www.swedesboro-woolwich.com",
 "why": [
 "ai"
 ],
@@ -18864,6 +19104,42 @@
 "hasSup": false
 },
 {
+"st": "NY",
+"lid": "3600007",
+"name": "JASPER-TROUPSBURG CENTRAL SCHOOL DISTRICT",
+"web": "http://www.jtcsd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3600015",
+"name": "ALLEGANY-LIMESTONE CENTRAL SCHOOL DISTRICT",
+"web": "http://www.alcsny.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3600017",
+"name": "GENESEE VALLEY CENTRAL SCHOOL DISTRICT",
+"web": "http://www.genvalley.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OH",
 "lid": "3904380",
 "name": "Columbus City Schools District",
@@ -20568,6 +20844,30 @@
 "hasSup": false
 },
 {
+"st": "OH",
+"lid": "3904888",
+"name": "West Muskingum Local",
+"web": "http://www.westmschools.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904918",
+"name": "Crestwood Local",
+"web": "http://www.crestwoodschools.org/",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OK",
 "lid": "4030240",
 "name": "TULSA",
@@ -20872,6 +21172,30 @@
 "lid": "4010440",
 "name": "EAGLETOWN",
 "web": "http://www.eagletownisd.org/index.htm",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OK",
+"lid": "4020040",
+"name": "MILL CREEK",
+"web": "http://www.millcreek.k12.ok.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OK",
+"lid": "4020910",
+"name": "MULHALL-ORLANDO",
+"web": "http://www.mulhall-orlando.k12.ok.us/",
 "why": [
 "ai"
 ],
@@ -23216,6 +23540,102 @@
 "ai"
 ],
 "schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4202310",
+"name": "Allegheny-Clarion Valley SD",
+"web": "http://www.acvsd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4202760",
+"name": "Avella Area SD",
+"web": "http://www.avellasd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4203690",
+"name": "Blacklick Valley SD",
+"web": "http://www.bvsd.k12.pa.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4204500",
+"name": "Burgettstown Area SD",
+"web": "http://www.burgettstown.k12.pa.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4204920",
+"name": "Canton Area SD",
+"web": "http://www.canton.k12.pa.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4204980",
+"name": "Carbondale Area SD",
+"web": "http://www.carbondalearea.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4205430",
+"name": "Central Greene SD",
+"web": "http://www.cgsd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4206030",
+"name": "Clairton City SD",
+"web": "http://www.clairton.k12.pa.us",
+"why": [
+"ai"
+],
+"schools": 2,
 "blockedSchools": 0,
 "hasSup": false
 },
@@ -26008,6 +26428,30 @@
 "lid": "4801409",
 "name": "TEXAS LEADERSHIP PUBLIC SCHOOLS",
 "web": "http://www.texasleadership.net",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4809410",
+"name": "BANQUETE ISD",
+"web": "http://www.banqueteisd.net/",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4811340",
+"name": "BRIDGEPORT ISD",
+"web": "http://www.bridgeportisd.net",
 "why": [
 "ai"
 ],

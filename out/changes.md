@@ -1,27 +1,27 @@
-# Changes in this export (2026-12-18 05:29)
+# Changes in this export (2026-12-18 06:36)
 
 ## By state
 
 | State | Before | After | Added | Removed | Superintendents changed |
 |---|---|---|---|---|---|
-| ID | 1566 | 1562 | +0 | -4 | 0 |
-| MN | 2810 | 2808 | +6 | -8 | 20 |
-| NJ | 10718 | 10716 | +0 | -2 | 0 |
+| ID | 1562 | 1566 | +4 | -0 | 0 |
+| MN | 2808 | 2810 | +8 | -6 | 18 |
+| NJ | 10716 | 10718 | +2 | -0 | 0 |
 
 ## Superintendent changes (up to 15 per state)
 
-- MN BEMIDJI REGIONAL INTERDIST. COUNCIL: renae l. donaghue → renae donaghue
-- MN Murray County Central Schools: joe w. meyer → joe meyer
-- MN Pipestone Area School District: klint w. willert → klint willert
-- MN Long Prairie-Grey Eagle School Dist: daniel r ludvigson → daniel ludvigson
-- MN HOWARD LAKE-WAVERLY-WINSTED: dan edwards ed. d. → dan edwards
-- MN DULUTH PUBLIC SCHOOLS ACADEMY: melissa peterson → (none listed)
-- MN Renville County West Schools: peyton edward mills → peyton mills
-- MN KIPP Minnesota Charter School: isreal moses iv → isreal moses
-- MN Harvest Best Academy: emily matter peterson → emily peterson
-- MN PIM Arts High School: matthew e mcfarlane → matthew mcfarlane
-- MN Innovation Sci & Tech Academy: omotoke a olatoye → omotoke olatoye
-- MN ADRIAN PUBLIC SCHOOL DISTRICT: molly r schilling → molly schilling
-- MN BERTHA-HEWITT PUBLIC SCHOOL DIST.: david g fjeldheim → david fjeldheim
-- MN EAST CENTRAL SCHOOL DISTRICT: stef youngberg → (none listed)
-- MN FOLEY PUBLIC SCHOOL DISTRICT: daniel w. posthumus → daniel posthumus
+- MN BEMIDJI REGIONAL INTERDIST. COUNCIL: renae donaghue → renae l. donaghue
+- MN Murray County Central Schools: joe meyer → joe w. meyer
+- MN Pipestone Area School District: klint willert → klint w. willert
+- MN Long Prairie-Grey Eagle School Dist: daniel ludvigson → daniel r ludvigson
+- MN HOWARD LAKE-WAVERLY-WINSTED: dan edwards → dan edwards ed. d.
+- MN Renville County West Schools: peyton mills → peyton edward mills
+- MN KIPP Minnesota Charter School: isreal moses → isreal moses iv
+- MN Harvest Best Academy: emily peterson → emily matter peterson
+- MN PIM Arts High School: matthew mcfarlane → matthew e mcfarlane
+- MN Innovation Sci & Tech Academy: omotoke olatoye → omotoke a olatoye
+- MN ADRIAN PUBLIC SCHOOL DISTRICT: molly schilling → molly r schilling
+- MN BERTHA-HEWITT PUBLIC SCHOOL DIST.: david fjeldheim → david g fjeldheim
+- MN FOLEY PUBLIC SCHOOL DISTRICT: daniel posthumus → daniel w. posthumus
+- MN LEROY-OSTRANDER PUBLIC SCHOOLS: jefferson tietje → jefferson gerald tietje
+- MN NEW HEIGHTS SCHOOL INC.: thomas kearney → thomas m. kearney

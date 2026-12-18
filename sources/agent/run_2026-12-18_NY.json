@@ -1020,6 +1020,257 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.bpcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3600007",
+   "name": "JASPER-TROUPSBURG CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.jtcsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.jtcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3600015",
+   "name": "ALLEGANY-LIMESTONE CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.alcsny.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.alcsny.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3600017",
+   "name": "GENESEE VALLEY CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.genvalley.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.genvalley.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3600019",
+   "name": "UNADILLA VALLEY CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.uvstorm.org/",
+    "https://www.uvstorm.org/departments",
+    "https://www.uvstorm.org/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3600020",
+   "name": "CAMPBELL-SAVONA CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cscsd.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3600021",
+   "name": "MATTITUCK-CUTCHOGUE UNION FREE SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mufsd.com/",
+    "https://www.mufsd.com/18116_3",
+    "https://www.mufsd.com/24928_2",
+    "https://www.mufsd.com/24943_2",
+    "https://www.mufsd.com/28954_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3600023",
+   "name": "SULLIVAN WEST CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.swcsd.org/",
+    "https://www.swcsd.org/apps/pages/index.jsp?uREC_ID=4382583&type=d",
+    "https://www.swcsd.org/apps/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3600124",
+   "name": "CANISTEO-GREENWOOD CSD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.cgcsd.org/",
+    "https://www.cgcsd.org/page/curriculum-and-instruction",
+    "https://www.cgcsd.org/page/instructional-activities-and-resources-for-preparing-high-engagement-learning-for-students",
+    "https://www.cgcsd.org/page/special-education-homepage",
+    "https://www.cgcsd.org/page/transportation"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3601107",
+   "name": "OPPENHEIM-EPHRATAH-ST. JOHNSVILLE CSD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.oesj.org/",
+    "https://www.oesj.org/117056_2",
+    "https://www.oesj.org/117145_2",
+    "https://www.oesj.org/117150_2",
+    "https://www.oesj.org/curriculum"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3601189",
+   "name": "BOQUET VALLEY CSD",
+   "status": "unreachable",
+   "pages": [
+    "https://boquetvalleycsd.org/home/",
+    "https://boquetvalleycsd.org/home/",
+    "https://boquetvalleycsd.org/home/?page_id=4563",
+    "https://boquetvalleycsd.org/home/?page_id=4595",
+    "https://boquetvalleycsd.org/contact-us-2/directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3602400",
+   "name": "AFTON CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.aftoncsd.org/",
+    "http://www.aftoncsd.org/forms/1581"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3602580",
+   "name": "ALEXANDER CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.alexandercsd.org/",
+    "https://www.alexandercsd.org/21379_3",
+    "https://www.alexandercsd.org/29952_2",
+    "https://www.alexandercsd.org/29954_2",
+    "https://www.alexandercsd.org/29957_2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3602670",
+   "name": "ALEXANDRIA CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.alexandriacentral.org/",
+    "https://www.alexandriacentral.org/about/administration",
+    "https://www.alexandriacentral.org/departments/athletics/index",
+    "https://www.alexandriacentral.org/departments/business-office/forms",
+    "https://www.alexandriacentral.org/departments/business-office/index"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3602700",
+   "name": "ALFRED-ALMOND CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.aacsapps.com/",
+    "https://www.aacsapps.com/departments",
+    "https://www.aacsapps.com/departments-home",
+    "https://www.aacsapps.com/ferpa-directory-info-protection-of",
+    "https://www.aacsapps.com/special-education"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3602820",
+   "name": "ALTMAR-PARISH-WILLIAMSTOWN CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.apwschools.org/",
+    "https://www.apwschools.org/90890_3",
+    "https://www.apwschools.org/departments",
+    "https://www.apwschools.org/jshs-guidance-department",
+    "https://www.apwschools.org/jshs-guidance-department-home"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3603210",
+   "name": "ARGYLE CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.argylecsd.org/",
+    "https://www.argylecsd.org/39940?articleID=88744",
+    "https://www.argylecsd.org/departments-and-services",
+    "https://www.argylecsd.org/37795",
+    "https://www.argylecsd.org/staff-directory-2"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3604530",
+   "name": "BEMUS POINT CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.bemusptcsd.org/",
+    "https://www.bemusptcsd.org/departments",
+    "https://www.bemusptcsd.org/departments/athletics",
+    "https://www.bemusptcsd.org/departments/cafeteria",
+    "https://www.bemusptcsd.org/departments/curriculum_and_assessment"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3604620",
+   "name": "BERLIN CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://berlincentral.org/",
+    "https://berlincentral.org/2025/11/20/art-department-fundraiser-one-week-only-11-8-11-16/",
+    "https://berlincentral.org/2025/11/30/bmhs-music-department-announcements/",
+    "https://berlincentral.org/2026/03/09/bmhs-counseling-department-message-about-social-media-use/",
+    "https://berlincentral.org/2026/05/10/notice-from-the-bcsd-counseling-department-regarding-summer-camps-programs/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3604757",
+   "name": "GILBERTSVILLE-MOUNT UPTON CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [
+    "https://www.gmucsd.org/",
+    "https://www.gmucsd.org/",
+    "https://www.gmucsd.org/StaffDirectory.aspx"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "3605520",
+   "name": "BRUNSWICK CENTRAL SCHOOL DISTRICT (BRITTONKILL)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.brunswickcsd.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

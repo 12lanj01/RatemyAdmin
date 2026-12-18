@@ -456945,6 +456945,66 @@
 "id": "id-1600156-parker-zach-supervisor"
 },
 {
+"name": "Kathleen Hunter",
+"title": "Principal",
+"role": "principal",
+"school": "SAGE INTERNATIONAL SCHOOL OF BOISE",
+"district": "THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH",
+"schoolId": "S160015601007",
+"districtId": "1600156",
+"city": "BOISE",
+"state": "ID",
+"source": "opra",
+"sourceUrl": "records:id-sde-staff-2025-26",
+"scrapedAt": "2026-07-07",
+"id": "id-1600156-hunter-kathleen-principal"
+},
+{
+"name": "Zachery Parker",
+"title": "Principal",
+"role": "principal",
+"school": "SAGE INTERNATIONAL SCHOOL OF BOISE",
+"district": "THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH",
+"schoolId": "S160015601007",
+"districtId": "1600156",
+"city": "BOISE",
+"state": "ID",
+"source": "opra",
+"sourceUrl": "records:id-sde-staff-2025-26",
+"scrapedAt": "2026-07-07",
+"id": "id-1600156-parker-zachery-principal"
+},
+{
+"name": "Tammie Anderson",
+"title": "Special Education Director",
+"role": "central_office",
+"school": "",
+"district": "CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA)",
+"schoolId": "",
+"districtId": "1600152",
+"city": "WILDER",
+"state": "ID",
+"source": "opra",
+"sourceUrl": "records:id-sde-staff-2025-26",
+"scrapedAt": "2026-07-07",
+"id": "id-1600152-anderson-tammie-central-office"
+},
+{
+"name": "Stephen Hill",
+"title": "Principal",
+"role": "principal",
+"school": "STRICKER ELEMENTARY SCHOOL",
+"district": "KIMBERLY DISTRICT",
+"schoolId": "S160171001103",
+"districtId": "1601710",
+"city": "KIMBERLY",
+"state": "ID",
+"source": "opra",
+"sourceUrl": "records:id-sde-staff-2025-26",
+"scrapedAt": "2026-07-07",
+"id": "id-1601710-hill-stephen-principal"
+},
+{
 "name": "Casey Hartman",
 "title": "Director of Curriculum & Instruction Elementary School",
 "role": "central_office",
@@ -797175,7 +797235,7 @@
 "id": "mn-2700399-bahrey-hagos-assistant-principal"
 },
 {
-"name": "Jason Stockwell",
+"name": "Jason R Stockwell",
 "title": "Director",
 "role": "superintendent",
 "school": "Twin Lakes STEM Academy",
@@ -797185,8 +797245,8 @@
 "city": "BROOKLYN CENTER",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2700415-jason-stockwell-superintendent"
 },
 {
@@ -798240,7 +798300,7 @@
 "id": "mn-2720580-hedstrom-john-assistant-principal"
 },
 {
-"name": "Thomas Kearney",
+"name": "Thomas M. Kearney",
 "title": "Director",
 "role": "superintendent",
 "school": "",
@@ -798250,8 +798310,8 @@
 "city": "STILLWATER",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2723380-kearney-thomas-superintendent"
 },
 {
@@ -800715,7 +800775,7 @@
 "id": "mn-2700051-heidi-ryan-central-office"
 },
 {
-"name": "Renae Donaghue",
+"name": "Renae L. Donaghue",
 "title": "Director",
 "role": "superintendent",
 "school": "",
@@ -800725,8 +800785,8 @@
 "city": "BEMIDJI",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2700051-donaghue-renae-superintendent"
 },
 {
@@ -806372,7 +806432,7 @@
 {
 "name": "Earnisa Wilkins",
 "title": "Director",
-"role": "principal",
+"role": "superintendent",
 "school": "ACADEMIC ARTS HIGH SCHOOL",
 "district": "ACADEMIC ARTS HIGH SCHOOL",
 "schoolId": "S270036104105",
@@ -806380,9 +806440,9 @@
 "city": "WEST SAINT PAUL",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
-"id": "mn-2700361-earnisa-wilkins-principal"
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
+"id": "mn-2700361-earnisa-wilkins-superintendent"
 },
 {
 "name": "Ashley Ruka",
@@ -807270,7 +807330,7 @@
 "id": "mn-2711040-jackson-tanya-assistant-principal"
 },
 {
-"name": "Cindy Stolp",
+"name": "Cindy R Stolp",
 "title": "Superintendent",
 "role": "superintendent",
 "school": "",
@@ -807280,8 +807340,8 @@
 "city": "PINE CITY",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2728380-cindy-stolp-superintendent"
 },
 {
@@ -808800,21 +808860,6 @@
 "id": "mn-2703450-knudsen-sarah-central-office"
 },
 {
-"name": "Isreal Moses",
-"title": "Director",
-"role": "superintendent",
-"school": "",
-"district": "KIPP Minnesota Charter School",
-"schoolId": "",
-"districtId": "2700308",
-"city": "MINNEAPOLIS",
-"state": "MN",
-"source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
-"id": "mn-2700308-isreal-moses-superintendent"
-},
-{
 "name": "Amy Ernst",
 "title": "Director of Special Education",
 "role": "central_office",
@@ -809595,7 +809640,7 @@
 "id": "mn-2703060-chad-duwenhoegger-principal"
 },
 {
-"name": "Klint Willert",
+"name": "Klint W. Willert",
 "title": "Superintendent",
 "role": "superintendent",
 "school": "",
@@ -809605,8 +809650,8 @@
 "city": "PIPESTONE",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2700108-klint-willert-superintendent"
 },
 {
@@ -811065,7 +811110,7 @@
 "id": "mn-2738850-josh-watne-principal"
 },
 {
-"name": "Orlend Menze",
+"name": "Orlend H. Menze",
 "title": "Director",
 "role": "superintendent",
 "school": "Northern Lights Community School",
@@ -811075,8 +811120,8 @@
 "city": "WARBA",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2700256-menze-orlend-superintendent"
 },
 {
@@ -811093,21 +811138,6 @@
 "sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
 "scrapedAt": "2026-12-18",
 "id": "mn-2721420-ahmed-david-assistant-principal"
-},
-{
-"name": "Emily Peterson",
-"title": "Director",
-"role": "superintendent",
-"school": "",
-"district": "Harvest Best Academy",
-"schoolId": "",
-"districtId": "2700309",
-"city": "MINNEAPOLIS",
-"state": "MN",
-"source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
-"id": "mn-2700309-emily-peterson-superintendent"
 },
 {
 "name": "Stacey Dahlby",
@@ -811395,7 +811425,7 @@
 "id": "mn-2723550-ken-wiggs-principal"
 },
 {
-"name": "Daniel Ludvigson",
+"name": "Daniel R Ludvigson",
 "title": "Superintendent",
 "role": "superintendent",
 "school": "",
@@ -811405,8 +811435,8 @@
 "city": "LONG PRAIRIE",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2700109-daniel-ludvigson-superintendent"
 },
 {
@@ -814065,7 +814095,7 @@
 "id": "mn-2723850-cavett-jeff-principal"
 },
 {
-"name": "David Fjeldheim",
+"name": "David G Fjeldheim",
 "title": "Superintendent",
 "role": "superintendent",
 "school": "",
@@ -814075,8 +814105,8 @@
 "city": "BERTHA",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2705430-david-fjeldheim-superintendent"
 },
 {
@@ -814185,7 +814215,7 @@
 "id": "mn-2721240-gao-xiong-principal"
 },
 {
-"name": "Ryan Krominga",
+"name": "Ryan T Krominga",
 "title": "Superintendent",
 "role": "superintendent",
 "school": "",
@@ -814195,8 +814225,8 @@
 "city": "PILLAGER",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2728350-krominga-ryan-superintendent"
 },
 {
@@ -818070,21 +818100,6 @@
 "id": "mn-2700081-mark-schmitz-superintendent"
 },
 {
-"name": "Peyton Mills",
-"title": "Superintendent",
-"role": "superintendent",
-"school": "",
-"district": "Renville County West Schools",
-"schoolId": "",
-"districtId": "2700163",
-"city": "RENVILLE",
-"state": "MN",
-"source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
-"id": "mn-2700163-mills-peyton-superintendent"
-},
-{
 "name": "Angie Lichy",
 "title": "Principal",
 "role": "principal",
@@ -818700,7 +818715,7 @@
 "id": "mn-2713110-jackie-ward-central-office"
 },
 {
-"name": "Heidi Anderson",
+"name": "Heidi E Anderson",
 "title": "Director",
 "role": "superintendent",
 "school": "AUGSBURG FAIRVIEW ACADEMY",
@@ -818710,8 +818725,8 @@
 "city": "MINNEAPOLIS",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2700350-anderson-heidi-superintendent"
 },
 {
@@ -819855,7 +819870,7 @@
 "id": "mn-2738160-courtney-gehling-central-office"
 },
 {
-"name": "Bob Jaszczak",
+"name": "Bob J Jaszczak",
 "title": "Superintendent",
 "role": "superintendent",
 "school": "",
@@ -819865,8 +819880,8 @@
 "city": "RED WING",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2730480-bob-jaszczak-superintendent"
 },
 {
@@ -823200,7 +823215,7 @@
 "id": "mn-2718940-teske-tiffany-principal"
 },
 {
-"name": "Joe Meyer",
+"name": "Joe W. Meyer",
 "title": "Superintendent",
 "role": "superintendent",
 "school": "",
@@ -823210,8 +823225,8 @@
 "city": "SLAYTON",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2700090-joe-meyer-superintendent"
 },
 {
@@ -824280,7 +824295,7 @@
 "id": "mn-2700355-laura-stelter-superintendent"
 },
 {
-"name": "Daniel Posthumus",
+"name": "Daniel W. Posthumus",
 "title": "Superintendent",
 "role": "superintendent",
 "school": "",
@@ -824290,8 +824305,8 @@
 "city": "FOLEY",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2712240-daniel-posthumus-superintendent"
 },
 {
@@ -826920,7 +826935,7 @@
 "id": "mn-2732250-bryce-lingen-principal"
 },
 {
-"name": "Molly Schilling",
+"name": "Molly R Schilling",
 "title": "Superintendent",
 "role": "superintendent",
 "school": "",
@@ -826930,8 +826945,8 @@
 "city": "ADRIAN",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2702730-molly-schilling-superintendent"
 },
 {
@@ -826965,7 +826980,7 @@
 "id": "mn-2731800-heidi-lee-assistant-principal"
 },
 {
-"name": "Omotoke Olatoye",
+"name": "Omotoke A Olatoye",
 "title": "Director",
 "role": "superintendent",
 "school": "",
@@ -826975,8 +826990,8 @@
 "city": "COON RAPIDS",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2700464-olatoye-omotoke-superintendent"
 },
 {
@@ -829860,21 +829875,6 @@
 "id": "mn-2703180-jeff-leach-principal"
 },
 {
-"name": "Jefferson Tietje",
-"title": "Superintendent",
-"role": "superintendent",
-"school": "",
-"district": "LEROY-OSTRANDER PUBLIC SCHOOLS",
-"schoolId": "",
-"districtId": "2718060",
-"city": "LEROY",
-"state": "MN",
-"source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
-"id": "mn-2718060-jefferson-tietje-superintendent"
-},
-{
 "name": "Tanya Peterson",
 "title": "Principal",
 "role": "principal",
@@ -831090,7 +831090,7 @@
 "id": "mn-2714220-andrade-lara-oscar-assistant-principal"
 },
 {
-"name": "Matthew McFarlane",
+"name": "Matthew E McFarlane",
 "title": "Director",
 "role": "superintendent",
 "school": "",
@@ -831100,8 +831100,8 @@
 "city": "EDEN PRAIRIE",
 "state": "MN",
 "source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
 "id": "mn-2700349-matthew-mcfarlane-superintendent"
 },
 {
@@ -831673,21 +831673,6 @@
 "sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
 "scrapedAt": "2026-12-18",
 "id": "mn-2712270-jason-miller-principal"
-},
-{
-"name": "Dan Edwards",
-"title": "Superintendent",
-"role": "superintendent",
-"school": "",
-"district": "HOWARD LAKE-WAVERLY-WINSTED",
-"schoolId": "",
-"districtId": "2700123",
-"city": "HOWARD LAKE",
-"state": "MN",
-"source": "state",
-"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
-"scrapedAt": "2026-12-18",
-"id": "mn-2700123-dan-edwards-superintendent"
 },
 {
 "name": "Christopher Staloch",
@@ -837688,6 +837673,111 @@
 "sourceUrl": "https://pub.education.mn.gov/MdeOrgView/tag/extractContacts/MDE_ACTIVE?description=",
 "scrapedAt": "2026-12-18",
 "id": "mn-2715540-hennen-walker-principal"
+},
+{
+"name": "Melissa Peterson",
+"title": "Director",
+"role": "superintendent",
+"school": "",
+"district": "DULUTH PUBLIC SCHOOLS ACADEMY",
+"schoolId": "",
+"districtId": "2700133",
+"city": "DULUTH",
+"state": "MN",
+"source": "state",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
+"id": "mn-2700133-melissa-peterson-superintendent"
+},
+{
+"name": "Stef Youngberg",
+"title": "Superintendent",
+"role": "superintendent",
+"school": "",
+"district": "EAST CENTRAL SCHOOL DISTRICT",
+"schoolId": "",
+"districtId": "2711085",
+"city": "FINLAYSON",
+"state": "MN",
+"source": "state",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
+"id": "mn-2711085-stef-youngberg-superintendent"
+},
+{
+"name": "Emily Matter Peterson",
+"title": "Director",
+"role": "superintendent",
+"school": "",
+"district": "Harvest Best Academy",
+"schoolId": "",
+"districtId": "2700309",
+"city": "MINNEAPOLIS",
+"state": "MN",
+"source": "state",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
+"id": "mn-2700309-emily-matter-peterson-superintendent"
+},
+{
+"name": "Dan Edwards Ed. D.",
+"title": "Superintendent",
+"role": "superintendent",
+"school": "",
+"district": "HOWARD LAKE-WAVERLY-WINSTED",
+"schoolId": "",
+"districtId": "2700123",
+"city": "HOWARD LAKE",
+"state": "MN",
+"source": "state",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
+"id": "mn-2700123-dan-ed-edwards-superintendent"
+},
+{
+"name": "Jefferson Gerald Tietje",
+"title": "Superintendent",
+"role": "superintendent",
+"school": "",
+"district": "LEROY-OSTRANDER PUBLIC SCHOOLS",
+"schoolId": "",
+"districtId": "2718060",
+"city": "LEROY",
+"state": "MN",
+"source": "state",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
+"id": "mn-2718060-gerald-jefferson-tietje-superintendent"
+},
+{
+"name": "Isreal Moses IV",
+"title": "Director",
+"role": "superintendent",
+"school": "",
+"district": "KIPP Minnesota Charter School",
+"schoolId": "",
+"districtId": "2700308",
+"city": "MINNEAPOLIS",
+"state": "MN",
+"source": "state",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
+"id": "mn-2700308-isreal-iv-moses-superintendent"
+},
+{
+"name": "Peyton Edward Mills",
+"title": "Superintendent",
+"role": "superintendent",
+"school": "",
+"district": "Renville County West Schools",
+"schoolId": "",
+"districtId": "2700163",
+"city": "RENVILLE",
+"state": "MN",
+"source": "state",
+"sourceUrl": "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList",
+"scrapedAt": "2026-12-16",
+"id": "mn-2700163-edward-mills-peyton-superintendent"
 },
 {
 "name": "Kate McDowell",
@@ -1115158,6 +1115248,36 @@
 "sourceUrl": "https://co.hunterdon.nj.us/DocumentCenter/View/16215/2025-2026-Public-School-Directory-PDF",
 "scrapedAt": "2026-12-18",
 "id": "nj-3416440-carolyn-marano-central-office"
+},
+{
+"name": "Michael Tota",
+"title": "Director of Athletics",
+"role": "supervisor",
+"school": "River Dell Regional High School",
+"district": "River Dell Regional School District",
+"schoolId": "S341226000786",
+"districtId": "3412260",
+"city": "ORADELL",
+"state": "NJ",
+"source": "opra",
+"sourceUrl": "opra:nj-doe-staff-2025-26",
+"scrapedAt": "2025-10-15",
+"id": "nj-3412260-michael-tota-supervisor"
+},
+{
+"name": "Kathleen Firkser",
+"title": "Supervisor of Special Education",
+"role": "supervisor",
+"school": "Clearview Regional High School",
+"district": "Clearview Regional High School District",
+"schoolId": "S340321002506",
+"districtId": "3403210",
+"city": "MULLICA HILL",
+"state": "NJ",
+"source": "opra",
+"sourceUrl": "opra:nj-doe-staff-2025-26",
+"scrapedAt": "2025-10-15",
+"id": "nj-3403210-firkser-kathleen-supervisor"
 },
 {
 "name": "Julie Velluzzi",

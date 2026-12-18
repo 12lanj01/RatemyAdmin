@@ -880,6 +880,237 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2912630",
+   "name": "GALENA R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.galena.k12.mo.us/",
+    "https://www.galena.k12.mo.us/55566_3",
+    "https://www.galena.k12.mo.us/81283_2",
+    "https://www.galena.k12.mo.us/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=99873774",
+    "https://www.galena.k12.mo.us/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=99879921"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2912690",
+   "name": "GRUNDY CO. R-V",
+   "status": "unreachable",
+   "pages": [
+    "https://www.grundyr5.k12.mo.us/",
+    "https://www.grundyr5.k12.mo.us/article/2559353",
+    "https://www.grundyr5.k12.mo.us/page/contact-us",
+    "https://www.grundyr5.k12.mo.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2912780",
+   "name": "GIDEON 37",
+   "status": "unreachable",
+   "pages": [
+    "https://www.gideon.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2912870",
+   "name": "GILMAN CITY R-IV",
+   "status": "unreachable",
+   "pages": [
+    "https://www.gilman.k12.mo.us/",
+    "https://www.gilman.k12.mo.us/elementary/staff-directory",
+    "https://www.gilman.k12.mo.us/high-school/staff-directory"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2912900",
+   "name": "GLASGOW",
+   "status": "unreachable",
+   "pages": [
+    "https://www.glasgow.k12.mo.us/",
+    "https://www.glasgow.k12.mo.us/resources/special-education-compliance"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2913230",
+   "name": "GREEN CITY R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.greencity.k12.mo.us/index.html",
+    "https://www.greencity.k12.mo.us/vnews/display.v/SEC/Departments",
+    "https://www.greencity.k12.mo.us/vnews/display.v/SEC/Departments%7CCounselor",
+    "https://www.greencity.k12.mo.us/vnews/display.v/SEC/Departments%7CCounselor%3E%3EScholarships",
+    "https://www.greencity.k12.mo.us/vnews/display.v/SEC/Departments%7CFood%20Service"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2913500",
+   "name": "HALE R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.haleschooldistrict.com/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2913530",
+   "name": "HALFWAY R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://www.halfwayschools.org/",
+    "https://www.halfwayschools.org/contact.html"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2913800",
+   "name": "HAYTI R-II",
+   "status": "unreachable",
+   "pages": [
+    "https://www.haytir2.org/",
+    "https://www.haytir2.org/elementary_school/elementary_curriculum",
+    "https://www.haytir2.org/high_school/curriculum",
+    "https://www.haytir2.org/high_school/school_counseling_department"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2914460",
+   "name": "HOLCOMB R-III",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://holcomb.k12.mo.us/\", waiting until \"domcontentloade"
+  },
+  {
+   "id": "2915270",
+   "name": "PETTIS CO. R-V",
+   "status": "unreachable",
+   "pages": [
+    "https://www.northwest.k12.mo.us/",
+    "https://www.northwest.k12.mo.us/browse/180499",
+    "https://www.northwest.k12.mo.us/page/special-education",
+    "https://www.northwest.k12.mo.us/browse/180584",
+    "https://www.northwest.k12.mo.us/staff"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2915330",
+   "name": "HUME R-VIII",
+   "status": "unreachable",
+   "pages": [
+    "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/a/humer8.k12.mo.us/hume-r-viii-school/home&followup=https://sites.google.com/a/humer8.k12.mo.us/hume-r-viii-school/home&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S19552609:1797573650677440"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2915390",
+   "name": "HURLEY R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.hurleytigers.org/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2915420",
+   "name": "IBERIA R-V",
+   "status": "unreachable",
+   "pages": [
+    "https://www.iberia.k12.mo.us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2915510",
+   "name": "IRON CO. C-4",
+   "status": "unreachable",
+   "pages": [
+    "http://ironc4.k12.mo.us/",
+    "http://ironc4.k12.mo.us/?page_id=146",
+    "http://ironc4.k12.mo.us/?page_id=4532",
+    "http://ironc4.k12.mo.us/?page_id=98"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2915630",
+   "name": "NORTH DAVIESS R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://www.northdaviessr-iii.com/",
+    "https://www.northdaviessr-iii.com/page/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2916140",
+   "name": "JASPER CO. R-V",
+   "status": "unreachable",
+   "pages": [
+    "https://www.jasper.k12.mo.us/",
+    "https://www.jasper.k12.mo.us/page/student-services",
+    "https://www.jasper.k12.mo.us/page/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2916200",
+   "name": "JEFFERSON C-123",
+   "status": "unreachable",
+   "pages": [
+    "https://www.jeffersonc123.org/",
+    "https://www.jeffersonc123.org/vnews/display.v/StaffDirectory"
+   ],
+   "people": [],
+   "note": "skip https://www.jeffersonc123.org/vimages/shared/vnews/stories/5e3307ee479b8/Virtual%20Instruction.docx: Error; HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2916530",
+   "name": "KEYTESVILLE R-III",
+   "status": "unreachable",
+   "pages": [
+    "https://www.keytesville.k12.mo.us/",
+    "https://www.keytesville.k12.mo.us/staff-category/administration/",
+    "https://www.keytesville.k12.mo.us/staff-category/special-services/",
+    "https://www.keytesville.k12.mo.us/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "2916590",
+   "name": "KING CITY R-I",
+   "status": "unreachable",
+   "pages": [
+    "https://www.kingcityschools.org/",
+    "https://www.kingcityschools.org/page/district-office"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }

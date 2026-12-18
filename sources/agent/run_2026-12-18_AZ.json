@@ -733,6 +733,223 @@
    ],
    "people": [],
    "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400279",
+   "name": "West Gilbert Charter Elementary School Inc. (79497)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400280",
+   "name": "Mohave Accelerated Learning Center (79498)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mohavelearning.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mohavelearning.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0400281",
+   "name": "Masada Charter School Inc. (79499)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.masadaschool.org/",
+    "https://www.masadaschool.org/administration",
+    "https://www.masadaschool.org/business-department",
+    "https://www.masadaschool.org/contact-us",
+    "https://www.masadaschool.org/elementary-instruction"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400284",
+   "name": "Omega Alpha Academy (79503)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.oaa-k12.org/\nCall log:\nnavigating to \"http://www.oaa-k12.org/\", wait"
+  },
+  {
+   "id": "0400310",
+   "name": "Calibre Academy (79055)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.calibreacademy.com/",
+    "https://www.calibreacademy.com/about-us/our-curriculum",
+    "https://www.calibreacademy.com/about-us/our-locations",
+    "https://www.calibreacademy.com/contact-us"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400317",
+   "name": "Khalsa Family Services (79420)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://khalsamontessori.com/\nCall log:\nnavigating to \"http://khalsamontessori.c"
+  },
+  {
+   "id": "0400318",
+   "name": "Aprender Tucson (79426)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.scstucson.org/",
+    "https://www.scstucson.org/special-education-sped/",
+    "https://www.scstucson.org/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400322",
+   "name": "Desert Rose AcademyInc. (79441)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.go2rose.com/",
+    "https://www.go2rose.com/what-makes-rose-different-infographic/the-curriculum/",
+    "https://www.go2rose.com/contact/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400326",
+   "name": "Success School (79453)",
+   "status": "unreachable",
+   "pages": [
+    "https://azcharter.com/",
+    "https://azcharter.com/board-and-administration/",
+    "https://azcharter.com/contact/",
+    "https://azcharter.com/staff-directory/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400329",
+   "name": "Primavera Virtual Academy (79461)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.primaveraonline.com/",
+    "https://www.primaveraonline.com/enrollment/special-programs/",
+    "https://www.primaveraonline.com/contact-us/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400330",
+   "name": "Compass High School Inc. (79467)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.compasshighschool.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.compasshighschool.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "0400332",
+   "name": "James Sandoval Preparatory High School (79475)",
+   "status": "unreachable",
+   "pages": [
+    "https://crownpoinths.cimlearn.com/",
+    "https://crownpoinths.cimlearn.com/administration/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400339",
+   "name": "Destiny School Inc. (6258)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mydestinyschool.org/",
+    "https://www.mydestinyschool.org/students-and-parents",
+    "https://www.mydestinyschool.org/contact-us",
+    "https://www.mydestinyschool.org/online-instruction"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400340",
+   "name": "Noah Webster Schools - Mesa (10760)",
+   "status": "unreachable",
+   "pages": [
+    "https://www.noahwebster.org/",
+    "https://www.noahwebster.org/",
+    "https://www.noahwebster.org/schedule-tour/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
+  },
+  {
+   "id": "0400351",
+   "name": "Kaizen Education Foundation dba Vista Grove Prepar (79871)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.newheightsmesa.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.newheightsmesa.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0400352",
+   "name": "American Charter Schools Foundation d.b.a. Estrell (79873)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.estrellahs.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.estrellahs.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0400353",
+   "name": "American Charter Schools Foundation d.b.a. Peoria  (79875)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.peoriabulldogs.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.peoriabulldogs.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0400354",
+   "name": "American Charter Schools Foundation d.b.a. Sun Val (79877)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sunvalleymesa.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sunvalleymesa.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0400355",
+   "name": "American Charter Schools Foundation d.b.a. West Ph (79879)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.westphoenixhs.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.westphoenixhs.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0400356",
+   "name": "Nosotros Inc (79881)",
+   "status": "unreachable",
+   "pages": [
+    "https://nosotrosacademy.com/",
+    "https://nosotrosacademy.com/contact/"
+   ],
+   "people": [],
+   "note": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.anthropic.com/v1/messages'\nFor more information check: https://devel"
   }
  ]
 }
