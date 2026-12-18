@@ -1,0 +1,339 @@
+{
+ "state": "IA",
+ "districts": [
+  {
+   "id": "1926640",
+   "name": "South Hamilton Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.shhawks.net/en-US"
+   ],
+   "people": [
+    {
+     "name": "Trever Ryen",
+     "title": "Activities Director",
+     "where": "district",
+     "source": "https://www.shhawks.net/en-US",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1926850",
+   "name": "Southeast Warren Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.se-warren.k12.ia.us/en-US",
+    "https://www.se-warren.k12.ia.us/en-US/pages/039c29d9-d778-4268-a06d-ad4b01842ec8"
+   ],
+   "people": [
+    {
+     "name": "Haley Seuferer",
+     "title": "K-6 Instructional Coach / Technology Integrationist/ Curriculum Director",
+     "where": "district",
+     "source": "https://www.se-warren.k12.ia.us/en-US/pages/039c29d9-d778-4268-a06d-ad4b01842ec8",
+     "confidence": "high"
+    },
+    {
+     "name": "Shane Rowlands",
+     "title": "Athletic Director/JH Language Arts Teacher/JH-HS Health Teacher",
+     "where": "district",
+     "source": "https://www.se-warren.k12.ia.us/en-US/pages/039c29d9-d778-4268-a06d-ad4b01842ec8",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Baughman",
+     "title": "Daycare Supervisor",
+     "where": "district",
+     "source": "https://www.se-warren.k12.ia.us/en-US/pages/039c29d9-d778-4268-a06d-ad4b01842ec8",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Pam McCombs",
+     "title": "7th Grade Reading Teacher & Odyssey Class Coordinator",
+     "where": "district",
+     "source": "https://www.se-warren.k12.ia.us/en-US/pages/039c29d9-d778-4268-a06d-ad4b01842ec8",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1927060",
+   "name": "Springville Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.springville.k12.ia.us/",
+    "https://www.springville.k12.ia.us/resources/student_support/",
+    "https://www.springville.k12.ia.us/directory/",
+    "https://www.springville.k12.ia.us/elementary/directory/",
+    "https://www.springville.k12.ia.us/secondary/directory/"
+   ],
+   "people": [
+    {
+     "name": "Austin Neuendorf",
+     "title": "Instructional Coach/Student Progress Coordinator",
+     "where": "district",
+     "source": "https://www.springville.k12.ia.us/directory/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Joe Martin",
+     "title": "Activities Director HS Physical Education",
+     "where": "district",
+     "source": "https://www.springville.k12.ia.us/directory/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1927240",
+   "name": "Stanton Comm School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.stantonschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.stantonschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "1928020",
+   "name": "Tri-County Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.tri-countyschools.com/",
+    "https://www.tri-countyschools.com/vnews/display.v/ART/6a88932dbb643",
+    "https://www.tri-countyschools.com/vnews/display.v/ContactUs",
+    "https://www.tri-countyschools.com/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Andy Thomas",
+     "title": "Activities Director & Junior High Teacher",
+     "where": "district",
+     "source": "https://www.tri-countyschools.com/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1928050",
+   "name": "Tripoli Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.tripoli.k12.ia.us/",
+    "https://www.tripoli.k12.ia.us/curriculum",
+    "https://www.tripoli.k12.ia.us/staffdir"
+   ],
+   "people": [
+    {
+     "name": "Sarah Figanbaum",
+     "title": "Principal, School Improvement Coordinator",
+     "where": "district",
+     "source": "https://www.tripoli.k12.ia.us/staffdir",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1928110",
+   "name": "Turkey Valley Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.turkey-v.k12.ia.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1928170",
+   "name": "Twin Cedars Comm School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.twincedars.k12.ia.us/\nCall log:\nnavigating to \"http://www.twincedars"
+  },
+  {
+   "id": "1929280",
+   "name": "Villisca Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southwestvalley.org/",
+    "https://www.southwestvalley.org/directory/",
+    "https://www.southwestvalley.org/directory/corning_elementary/",
+    "https://www.southwestvalley.org/directory/enarson_elementary/",
+    "https://www.southwestvalley.org/directory/high_school/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1929490",
+   "name": "WACO Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wacocsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1929580",
+   "name": "East Sac County Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastsac.k12.ia.us/",
+    "https://www.eastsac.k12.ia.us/article/2605475",
+    "https://www.eastsac.k12.ia.us/o/esccsd/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1930560",
+   "name": "Wayne Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.wayne.k12.ia.us/",
+    "https://www.wayne.k12.ia.us/administration",
+    "https://www.wayne.k12.ia.us/103201_1",
+    "https://www.wayne.k12.ia.us/districtoffice",
+    "https://www.wayne.k12.ia.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Adam Hysell",
+     "title": "Talented and Gifted, TLS Director, Curriculum Director",
+     "where": "district",
+     "source": "https://www.wayne.k12.ia.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Aaron Cooper",
+     "title": "Athletic Director, Girls Track Coach, Cross Country Coach, Substitute Teacher",
+     "where": "district",
+     "source": "https://www.wayne.k12.ia.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea McConahay",
+     "title": "Secondary Art Teacher, Homeschool Coordinator, Secondary Instructional Strategist",
+     "where": "district",
+     "source": "https://www.wayne.k12.ia.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1930780",
+   "name": "West Burlington Ind School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wbisd.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1930870",
+   "name": "West Central Comm School District",
+   "status": "found",
+   "pages": [
+    "https://www.w-central.k12.ia.us/",
+    "https://www.w-central.k12.ia.us/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Kathleen Block",
+     "title": "At-Risk Coordinator",
+     "where": "district",
+     "source": "https://www.w-central.k12.ia.us/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1930960",
+   "name": "West Harrison Comm School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.w-harrison.k12.ia.us/\nCall log:\nnavigating to \"http://www.w-harrison"
+  },
+  {
+   "id": "1931470",
+   "name": "Westwood Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wcsdrebels.com/",
+    "https://www.wcsdrebels.com/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1931620",
+   "name": "Whiting Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.whitingcsd.org/",
+    "https://www.whitingcsd.org/iowa-department-of-health-and-human-services",
+    "https://www.whitingcsd.org/contact",
+    "https://www.whitingcsd.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1931800",
+   "name": "Wilton Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wiltoncsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1931830",
+   "name": "Winfield-Mt Union Comm School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wmucsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wmucsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "1931920",
+   "name": "Woodbine Comm School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.woodbine.k12.ia.us/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,324 @@
+{
+ "state": "IN",
+ "districts": [
+  {
+   "id": "1800011",
+   "name": "Community Montessori Inc",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shiningminds.com/",
+    "https://www.shiningminds.com/363918_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800013",
+   "name": "Timothy L Johnson Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hugedomains.com/domain_profile.cfm?d=johnsonacademy.com"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hugedomains.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "1800014",
+   "name": "Irvington Community School",
+   "status": "none_listed",
+   "pages": [
+    "https://ics-charter.org/",
+    "https://ics-charter.org/leadership/",
+    "https://ics-charter.org/leadership/board-approved-policies/",
+    "https://ics-charter.org/leadership/board-of-governors/",
+    "https://ics-charter.org/leadership/strategic-plan/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800021",
+   "name": "Signature School Inc",
+   "status": "found",
+   "pages": [
+    "https://signature.edu/",
+    "https://signature.edu/college-prep/curriculum",
+    "https://signature.edu/about/foundation-board-directory",
+    "https://signature.edu/about/staff-directory",
+    "https://signature.edu/contact"
+   ],
+   "people": [
+    {
+     "name": "Kristen Cirino",
+     "title": "Head of Enrollment Academic Services Coordinator",
+     "where": "district",
+     "source": "https://signature.edu/about/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Shannon Hughes",
+     "title": "IB Coordinator and Curriculum Coordinator Chair: Math, Science, Technology",
+     "where": "district",
+     "source": "https://signature.edu/about/staff-directory",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Shane Thread",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://signature.edu/about/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800023",
+   "name": "IN Sch for the Blind & Vis Imprd",
+   "status": "found",
+   "pages": [
+    "https://www.in.gov/isbvi/",
+    "http://www.in.gov/legislative/iac/",
+    "https://www.in.gov/isbvi/about-isbvi/administration",
+    "https://www.in.gov/isbvi/about-isbvi/enrollmentcurriculum",
+    "https://www.in.gov/isbvi/ierc/policies-and-procedures/ordering-large-print-and-braille-instructional-materials"
+   ],
+   "people": [
+    {
+     "name": "Jason Askren",
+     "title": "Director of Related Services",
+     "where": "district",
+     "source": "https://www.in.gov/isbvi/about-isbvi/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800024",
+   "name": "Indiana School For The Deaf",
+   "status": "none_listed",
+   "pages": [
+    "https://www.deafhoosiers.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800025",
+   "name": "Thea Bowman Leadership Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://theabowman.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "1800027",
+   "name": "Charter School of the Dunes",
+   "status": "found",
+   "pages": [
+    "https://www.csdunes.org/",
+    "https://www.csdunes.org/about-us/contact-us/",
+    "https://www.csdunes.org/about-us/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "SHERRY KNIGHT-COOK",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.csdunes.org/about-us/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800028",
+   "name": "KIPP Indy College Prep Middle",
+   "status": "thin_page",
+   "pages": [
+    "http://www.kippindy.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "1800033",
+   "name": "SE Neighborhood Sch of Excellence",
+   "status": "none_listed",
+   "pages": [
+    "https://www.senseindy.org/",
+    "https://www.senseindy.org/academics-curriculum-and-instructio",
+    "https://www.senseindy.org/curriculum-high-ability-maps",
+    "https://www.senseindy.org/curriculum-maps",
+    "https://www.senseindy.org/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800034",
+   "name": "Area 30 Career Center Edu Inter",
+   "status": "found",
+   "pages": [
+    "https://www.area30.k12.in.us/",
+    "https://www.area30.k12.in.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Madison Pershing",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.area30.k12.in.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800037",
+   "name": "Joshua Academy",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800038",
+   "name": "Burris Laboratory School",
+   "status": "thin_page",
+   "pages": [
+    "http://www.bsu.edu/burris"
+   ],
+   "people": [],
+   "note": "title: 'Access Denied'; text: 'Access Denied You don\\'t have permission to access \"http://www.bsu.edu/burris\" on this server. Reference #18.525ed617.1797554553.b1311d7 https://errors.edgesuite'"
+  },
+  {
+   "id": "1800041",
+   "name": "Indiana Academy for Sci Math Hmn",
+   "status": "thin_page",
+   "pages": [
+    "http://www.bsu.edu/academy"
+   ],
+   "people": [],
+   "note": "title: 'Access Denied'; text: 'Access Denied You don\\'t have permission to access \"http://www.bsu.edu/academy\" on this server. Reference #18.ce63ca17.1797554946.7a91e97 https://errors.edgesuit'"
+  },
+  {
+   "id": "1800042",
+   "name": "Andrew J Brown Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/ajbrown",
+    "https://www.nhaschools.com/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800045",
+   "name": "Charles A Tindley Accelerated Sch",
+   "status": "found",
+   "pages": [
+    "https://www.tindley.org/",
+    "https://www.tindley.org/apps/pages/index.jsp?uREC_ID=1612438&type=d",
+    "https://www.tindley.org/apps/pages/Staff-Directory",
+    "https://www.tindley.org/apps/pages/index.jsp?uREC_ID=1612483&type=d&pREC_ID=2551976"
+   ],
+   "people": [
+    {
+     "name": "Eric Gaspard",
+     "title": "Director of Special Education & ELL",
+     "where": "district",
+     "source": "https://www.tindley.org/apps/pages/index.jsp?uREC_ID=1612483&type=d&pREC_ID=2551976",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Ana Faget",
+     "title": "Director of Testing and Data",
+     "where": "district",
+     "source": "https://www.tindley.org/apps/pages/index.jsp?uREC_ID=1612483&type=d&pREC_ID=2551976",
+     "confidence": "high"
+    },
+    {
+     "name": "Tyrone Anderson",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.tindley.org/apps/pages/index.jsp?uREC_ID=1612483&type=d&pREC_ID=2551976",
+     "confidence": "high"
+    },
+    {
+     "name": "Marcel Bonds",
+     "title": "Athletic Director",
+     "where": "Charles A. Tindley Accelerated School",
+     "source": "https://www.tindley.org/apps/pages/Staff-Directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Brandon Barnett",
+     "title": "Band/Early College Coord.",
+     "where": "Charles A. Tindley Accelerated School",
+     "source": "https://www.tindley.org/apps/pages/Staff-Directory",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800046",
+   "name": "21st Century Charter Sch of Gary",
+   "status": "none_listed",
+   "pages": [
+    "http://www.geoacademies.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1800048",
+   "name": "East Chicago Urban Enterprise Academy",
+   "status": "found",
+   "pages": [
+    "https://www.ecuea.com/",
+    "https://www.ecuea.com/curriculum",
+    "https://www.ecuea.com/special-education",
+    "https://www.ecuea.com/contact-us",
+    "https://www.ecuea.com/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Rosado",
+     "title": "EL Director",
+     "where": "East Chicago Urban Enterprise Academy",
+     "source": "https://www.ecuea.com/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1800051",
+   "name": "Victory College Prep Elementary School",
+   "status": "thin_page",
+   "pages": [
+    "https://victorycollegeprep.org/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human\""
+  },
+  {
+   "id": "1800052",
+   "name": "Gary Lighthouse Charter School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.lighthouse-academies.org/schools/garyla/\nCall log:\nnavigating to \"ht"
+  }
+ ]
+}

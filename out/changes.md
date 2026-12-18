@@ -1,48 +1,27 @@
-# Changes in this export (2026-12-17 23:29)
+# Changes in this export (2026-12-18 01:30)
 
 ## By state
 
 | State | Before | After | Added | Removed | Superintendents changed |
 |---|---|---|---|---|---|
-| AR | 3127 | 3133 | +6 | -0 | 0 |
-| AZ | 1794 | 1806 | +12 | -0 | 0 |
-| CA | 10600 | 10628 | +28 | -0 | 0 |
-| CO | 1832 | 1841 | +9 | -0 | 0 |
-| IA | 1658 | 1667 | +9 | -0 | 0 |
-| ID | 1562 | 1566 | +4 | -0 | 0 |
-| IL | 4638 | 4647 | +9 | -0 | 0 |
-| IN | 2417 | 2424 | +7 | -0 | 0 |
-| KS | 1366 | 1368 | +2 | -0 | 0 |
-| MA | 4041 | 4046 | +5 | -0 | 0 |
-| ME | 1739 | 1741 | +2 | -0 | 0 |
-| MI | 3657 | 3664 | +7 | -0 | 0 |
-| MN | 2774 | 2778 | +10 | -6 | 18 |
-| MO | 3459 | 3474 | +15 | -0 | 0 |
-| MT | 971 | 978 | +7 | -0 | 0 |
-| NC | 3465 | 3477 | +12 | -0 | 0 |
-| NJ | 10706 | 10709 | +4 | -1 | 0 |
-| NY | 7906 | 7922 | +16 | -0 | 0 |
-| OH | 5220 | 5237 | +17 | -0 | 0 |
-| OK | 2139 | 2143 | +4 | -0 | 0 |
-| PA | 3995 | 4003 | +8 | -0 | 0 |
-| TX | 12104 | 12121 | +18 | -1 | 0 |
-| WA | 2573 | 2575 | +2 | -0 | 0 |
-| WI | 4534 | 4535 | +1 | -0 | 0 |
-
-## Superintendent changes (up to 15 per state)
-
-- MN BEMIDJI REGIONAL INTERDIST. COUNCIL: renae donaghue → renae l. donaghue
-- MN Murray County Central Schools: joe meyer → joe w. meyer
-- MN Pipestone Area School District: klint willert → klint w. willert
-- MN Long Prairie-Grey Eagle School Dist: daniel ludvigson → daniel r ludvigson
-- MN HOWARD LAKE-WAVERLY-WINSTED: dan edwards → dan edwards ed. d.
-- MN Renville County West Schools: peyton mills → peyton edward mills
-- MN KIPP Minnesota Charter School: isreal moses → isreal moses iv
-- MN Harvest Best Academy: emily peterson → emily matter peterson
-- MN PIM Arts High School: matthew mcfarlane → matthew e mcfarlane
-- MN Innovation Sci & Tech Academy: omotoke olatoye → omotoke a olatoye
-- MN ADRIAN PUBLIC SCHOOL DISTRICT: molly schilling → molly r schilling
-- MN BERTHA-HEWITT PUBLIC SCHOOL DIST.: david fjeldheim → david g fjeldheim
-- MN FOLEY PUBLIC SCHOOL DISTRICT: daniel posthumus → daniel w. posthumus
-- MN LEROY-OSTRANDER PUBLIC SCHOOLS: jefferson tietje → jefferson gerald tietje
-- MN NEW HEIGHTS SCHOOL INC.: thomas kearney → thomas m. kearney
+| AR | 3133 | 3137 | +4 | -0 | 0 |
+| AZ | 1806 | 1811 | +5 | -0 | 0 |
+| CA | 10628 | 10644 | +16 | -0 | 0 |
+| CO | 1841 | 1856 | +15 | -0 | 0 |
+| IA | 1667 | 1678 | +11 | -0 | 0 |
+| IL | 4647 | 4658 | +11 | -0 | 0 |
+| IN | 2424 | 2434 | +10 | -0 | 0 |
+| KS | 1368 | 1400 | +32 | -0 | 0 |
+| MA | 4046 | 4062 | +16 | -0 | 0 |
+| MI | 3664 | 3677 | +13 | -0 | 0 |
+| MN | 2778 | 2787 | +9 | -0 | 0 |
+| MO | 3474 | 3479 | +5 | -0 | 0 |
+| MT | 978 | 981 | +3 | -0 | 0 |
+| NC | 3477 | 3495 | +18 | -0 | 0 |
+| NJ | 10709 | 10711 | +2 | -0 | 0 |
+| NY | 7922 | 7926 | +4 | -0 | 0 |
+| OH | 5237 | 5246 | +9 | -0 | 0 |
+| OK | 2143 | 2146 | +3 | -0 | 0 |
+| PA | 4003 | 4025 | +22 | -0 | 0 |
+| TX | 12121 | 12144 | +23 | -0 | 0 |
+| WI | 4535 | 4541 | +6 | -0 | 0 |

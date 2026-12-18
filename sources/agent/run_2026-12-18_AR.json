@@ -1,0 +1,315 @@
+{
+ "state": "AR",
+ "districts": [
+  {
+   "id": "0509570",
+   "name": "MAYNARD SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.maynard.nesc.k12.ar.us/",
+    "https://www.maynard.nesc.k12.ar.us/article/3154336",
+    "https://www.maynard.nesc.k12.ar.us/page/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0509600",
+   "name": "MCCRORY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://mccroryschools.org/",
+    "https://mccroryschools.org/",
+    "https://www.mccroryschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Scott Waymire",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://mccroryschools.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0509720",
+   "name": "MELBOURNE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bearkatz.k12.ar.us/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0509780",
+   "name": "MINERAL SPRINGS SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.msisd.net/",
+    "https://www.msisd.net/14026_1",
+    "https://www.msisd.net/48312_2",
+    "https://www.msisd.net/48347_2"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0509990",
+   "name": "MOUNT IDA SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mountidaschools.com/",
+    "https://www.mountidaschools.com/administrator-teacher-salary-and-be"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0510080",
+   "name": "MOUNT VERNON ENOLA SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mvewarhawks.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0510170",
+   "name": "MOUNTAIN PINE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.mpsdrd.com/",
+    "https://www.mpsdrd.com/30380_1",
+    "https://www.mpsdrd.com/408082_2",
+    "https://www.mpsdrd.com/99465_2"
+   ],
+   "people": [
+    {
+     "name": "Dana Janush",
+     "title": "Director of Federal Programs",
+     "where": "district",
+     "source": "https://www.mpsdrd.com/99465_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Denise Smith",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.mpsdrd.com/99465_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Lesa Blees",
+     "title": "LEA Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.mpsdrd.com/99465_2",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0510320",
+   "name": "SOUTH PIKE COUNTY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rattlers.org/",
+    "https://www.rattlers.org/documents/standards%2Fcurriculum/373834"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0510560",
+   "name": "NORFORK SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://norforkschools.org/",
+    "https://norforkschools.org/administration-home"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0510920",
+   "name": "OMAHA SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.omaha.school/",
+    "https://www.omaha.school/page/curriculum",
+    "https://www.omaha.school/staff"
+   ],
+   "people": [
+    {
+     "name": "SHELLY COLLINS",
+     "title": "Elementary Principal, ELL Coordinator, 504 Coordinator",
+     "where": "district",
+     "source": "https://www.omaha.school/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "MISSY CRINER",
+     "title": "Federal Programs Coordinator, Title IX Coordinator, Special Education Director, McKinney Vento",
+     "where": "district",
+     "source": "https://www.omaha.school/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "JACLYN CURTIS",
+     "title": "DLC, Virtual School Coordinator",
+     "where": "Omaha High School",
+     "source": "https://www.omaha.school/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0510980",
+   "name": "OUACHITA SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ouachitasd.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0511070",
+   "name": "PANGBURN SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pangburnschools.org/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0511220",
+   "name": "PARKERS CHAPEL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.parkerschapelschool.com/",
+    "https://www.parkerschapelschool.com/staff"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0511340",
+   "name": "PERRYVILLE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.perryvilleschool.org/",
+    "https://www.perryvilleschool.org/page/administration-home",
+    "https://www.perryvilleschool.org/page/school-of-conservation-leadership",
+    "https://www.perryvilleschool.org/staff"
+   ],
+   "people": [
+    {
+     "name": "CHRIS NORTON",
+     "title": "Principal / Athletic Director",
+     "where": "Perryville High School",
+     "source": "https://www.perryvilleschool.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0511370",
+   "name": "PIGGOTT SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.piggottschools.net/"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0511730",
+   "name": "POYEN SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.poyenschool.com/",
+    "https://www.poyenschool.com/317869_2",
+    "https://www.poyenschool.com/66282_3",
+    "https://www.poyenschool.com/29927_1"
+   ],
+   "people": [
+    {
+     "name": "Amy Thompson",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.poyenschool.com/317869_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Davis",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.poyenschool.com/317869_2",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0512000",
+   "name": "ROSE BUD SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rosebudschools.com/",
+    "https://www.rosebudschools.com/o/district/page/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0512090",
+   "name": "SALEM SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.salemschools.net/",
+    "https://www.salemschools.net/district/sped",
+    "https://www.salemschools.net/district/state-required-information/administrator-and-teacher-salary-and-benefit-expenditure",
+    "https://www.salemschools.net/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0512180",
+   "name": "SCRANTON SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.scrantonrockets.net/",
+    "https://www.scrantonrockets.net/article/3081385"
+   ],
+   "people": [
+    {
+     "name": "Ashley Debes",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.scrantonrockets.net/article/3081385",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName: Error; "
+  },
+  {
+   "id": "0512420",
+   "name": "SHIRLEY SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_EMPTY_RESPONSE at http://shirley.k12.ar.us/\nCall log:\nnavigating to \"http://shirley.k12.ar.us/\", wai"
+  }
+ ]
+}

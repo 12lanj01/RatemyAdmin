@@ -1,0 +1,314 @@
+{
+ "state": "MO",
+ "districts": [
+  {
+   "id": "2930330",
+   "name": "TIPTON R-VI",
+   "status": "found",
+   "pages": [
+    "https://www.tipton.k12.mo.us/",
+    "https://www.tipton.k12.mo.us/vnews/display.v/ART/5bb65cb2ae12c",
+    "https://www.tipton.k12.mo.us/vnews/display.v/ART/68c85506442d7",
+    "https://www.tipton.k12.mo.us/vnews/display.v/SEC/District%20R-VI%7CTipton%20R-VI%20Mission%20Statement",
+    "https://www.tipton.k12.mo.us/vnews/display.v/SEC/Special%20Services"
+   ],
+   "people": [
+    {
+     "name": "Roxanne Whitworth",
+     "title": "Process Coordinator",
+     "where": "district",
+     "source": "https://www.tipton.k12.mo.us/vnews/display.v/ART/5bb65cb2ae12c",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2930420",
+   "name": "EAST NEWTON CO. R-VI",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastnewton.org/",
+    "https://www.eastnewton.org/115945_1",
+    "https://www.eastnewton.org/423080_2",
+    "https://www.eastnewton.org/423376_2",
+    "https://www.eastnewton.org/429958_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2930600",
+   "name": "UNION STAR R-II",
+   "status": "none_listed",
+   "pages": [
+    "https://www.usr2.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2930690",
+   "name": "VALLEY PARK",
+   "status": "none_listed",
+   "pages": [
+    "https://www.vpschools.org/",
+    "https://www.vpschools.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2930870",
+   "name": "MARIES CO. R-I",
+   "status": "found",
+   "pages": [
+    "https://mariesr1.k12.mo.us/",
+    "https://mariesr1.k12.mo.us/administration",
+    "https://mariesr1.k12.mo.us/administrator-directory",
+    "https://mariesr1.k12.mo.us/contact-special-services-director",
+    "https://mariesr1.k12.mo.us/departments"
+   ],
+   "people": [
+    {
+     "name": "Joe Edwards",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://mariesr1.k12.mo.us/contact-special-services-director",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2931710",
+   "name": "WEST PLATTE CO. R-II",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wpsd.net/",
+    "https://www.wpsd.net/departments",
+    "https://www.wpsd.net/departments/building___maintenance",
+    "https://www.wpsd.net/departments/communications",
+    "https://www.wpsd.net/departments/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2931830",
+   "name": "OSAGE CO. R-III",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fatimacomets.org/",
+    "https://www.fatimacomets.org/13510_1",
+    "http://fatimacomets.org/46920_2",
+    "https://fatimacomets.org/contactus",
+    "https://www.fatimacomets.org/40322_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2931860",
+   "name": "WESTRAN R-I",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westran.k12.mo.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2932070",
+   "name": "WILLOW SPRINGS R-IV",
+   "status": "none_listed",
+   "pages": [
+    "https://www.willowbears.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2900003",
+   "name": "PORTAGEVILLE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.portageville.k12.mo.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2900024",
+   "name": "BROOKSIDE CHARTER SCH.",
+   "status": "thin_page",
+   "pages": [
+    "http://www.brooksidecharter.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "2900031",
+   "name": "KIPP: ENDEAVOR ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kippendeavor.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2900585",
+   "name": "CITY GARDEN MONTESSORI",
+   "status": "none_listed",
+   "pages": [
+    "https://citygardenschool.org/",
+    "https://citygardenschool.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2900589",
+   "name": "NORTH SIDE COMMUNITY SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://northsidecommunityschool.org/\", waiting until \"domc"
+  },
+  {
+   "id": "2900593",
+   "name": "DELASALLE CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://delasallekc.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'delasallekc.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "2900612",
+   "name": "CITIZENS OF THE WORLD CHARTER",
+   "status": "found",
+   "pages": [
+    "https://www.midtowncommunityschool.org/",
+    "https://www.midtowncommunityschool.org/contact/",
+    "https://www.midtowncommunityschool.org/team/"
+   ],
+   "people": [
+    {
+     "name": "Donna Denney",
+     "title": "Chief Academic Officer & Director of Special Education",
+     "where": "district",
+     "source": "https://www.midtowncommunityschool.org/team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Johanna Chambers",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.midtowncommunityschool.org/team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Latasha Roland",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.midtowncommunityschool.org/team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ivette De La Paz",
+     "title": "Coordinator - Language Services",
+     "where": "district",
+     "source": "https://www.midtowncommunityschool.org/team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Carl Stafford",
+     "title": "Forensics & Debate Teacher / Activities Coordinator",
+     "where": "district",
+     "source": "https://www.midtowncommunityschool.org/team/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Melinda Chandler-Nash",
+     "title": "Special Education Process Coordinator",
+     "where": "district",
+     "source": "https://www.midtowncommunityschool.org/team/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Colette Williams",
+     "title": "Special Education Process Coordinator",
+     "where": "district",
+     "source": "https://www.midtowncommunityschool.org/team/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2900616",
+   "name": "KAIROS ACADEMIES",
+   "status": "found",
+   "pages": [
+    "https://www.kairosacademies.org/",
+    "https://www.kairosacademies.org/connect",
+    "https://www.kairosacademies.org/team/network"
+   ],
+   "people": [
+    {
+     "name": "Carla Leggett",
+     "title": "Director of Student Support Services, McKinney-Vento Coordinator, Foster Care Liaison",
+     "where": "district",
+     "source": "https://www.kairosacademies.org/team/network",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2903000",
+   "name": "SANTA FE R-X",
+   "status": "none_listed",
+   "pages": [
+    "https://www.santafechiefs.k12.mo.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2903060",
+   "name": "ALTON R-IV",
+   "status": "none_listed",
+   "pages": [
+    "https://www.alton.k12.mo.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2904170",
+   "name": "BALLARD R-II",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ballardr2.net/",
+    "https://www.ballardr2.net/vnews/display.v/SEC/Special%20Education",
+    "https://www.ballardr2.net/vnews/display.v/SEC/Teachers/Staff%7CSpecial%20Education-Mrs.%20Scott",
+    "https://www.ballardr2.net/vnews/display.v/ContactUs",
+    "https://www.ballardr2.net/vnews/display.v/StaffDirectory"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

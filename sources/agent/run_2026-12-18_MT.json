@@ -1,0 +1,235 @@
+{
+ "state": "MT",
+ "districts": [
+  {
+   "id": "3007710",
+   "name": "Creston Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.crestonschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3007860",
+   "name": "Culbertson H S",
+   "status": "thin_page",
+   "pages": [
+    "https://www.culbertsonschool.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.culbertsonschool.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3007930",
+   "name": "Custer County H S",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at http://www.milescity.k12.mt.us/\nCall log:\nnavigating to \"http://www.milescity.k"
+  },
+  {
+   "id": "3008340",
+   "name": "Dawson H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dchsglendive.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3008850",
+   "name": "Denton H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.denton.k12.mt.us/",
+    "https://www.denton.k12.mt.us/District/Department/13-DGSG.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3009000",
+   "name": "Divide Elem",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.divideschool.education/\nCall log:\nnavigating to \"http://www.dividesc"
+  },
+  {
+   "id": "3009210",
+   "name": "Drummond H S",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://drummondschool.blackfoot.net/dhs\nCall log:\nnavigating to \"http://drummon"
+  },
+  {
+   "id": "3009510",
+   "name": "East Glacier Park Elem",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastglacierschool.com/",
+    "https://www.eastglacierschool.com/contact",
+    "https://www.eastglacierschool.com/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3010170",
+   "name": "Fairfield H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fairfield.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3010290",
+   "name": "Fairview H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3011190",
+   "name": "Forsyth H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.forsythpublicschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3011260",
+   "name": "Fort Benton H S",
+   "status": "found",
+   "pages": [
+    "https://www.fortbentonschools.com/",
+    "https://www.fortbentonschools.com/staff-directory.html",
+    "https://www.fortbentonschools.com/staff-directory1.html"
+   ],
+   "people": [
+    {
+     "name": "Jamie Ball",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.fortbentonschools.com/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3011460",
+   "name": "Frazer H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.frazer.k12.mt.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3011580",
+   "name": "Froid H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.froidschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3011850",
+   "name": "Gardiner H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gardiner.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3011880",
+   "name": "Garfield County H S",
+   "status": "found",
+   "pages": [
+    "https://www.jordanpublicschools.org/",
+    "https://www.jordanpublicschools.org/contactus",
+    "https://www.jordanpublicschools.org/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Beth Lawrence",
+     "title": "Athletic Director Business",
+     "where": "district",
+     "source": "https://www.jordanpublicschools.org/staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3012990",
+   "name": "Grass Range H S",
+   "status": "none_listed",
+   "pages": [
+    "http://www.grps.k12.mt.us/",
+    "http://www.grps.k12.mt.us/staff/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3013360",
+   "name": "Plenty Coups H S",
+   "status": "found",
+   "pages": [
+    "https://pryorwarriors.org/",
+    "https://pryorwarriors.org/quick-links/"
+   ],
+   "people": [
+    {
+     "name": "David Turns Plenty",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://pryorwarriors.org/quick-links/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3013400",
+   "name": "Harlem H S",
+   "status": "none_listed",
+   "pages": [
+    "https://www.harlem-hs.k12.mt.us/",
+    "https://www.harlem-hs.k12.mt.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3013590",
+   "name": "Havre H S",
+   "status": "thin_page",
+   "pages": [
+    "https://www.blueponyk12.com/havrek12"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.blueponyk12.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "state": "MA",
+ "districts": [
+  {
+   "id": "2500079",
+   "name": "Berkshire Arts and Technology Charter Public (District)",
+   "status": "found",
+   "pages": [
+    "https://www.bartcharter.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.bartcharter.org/apps/pages/index.jsp?uREC_ID=1573225&type=d",
+    "https://www.bartcharter.org/apps/pages/index.jsp?uREC_ID=1573307&type=d&pREC_ID=2360415&tota11y=true",
+    "https://www.bartcharter.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Clay Connor",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.bartcharter.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Maselli",
+     "title": "Director of Counseling Services",
+     "where": "district",
+     "source": "https://www.bartcharter.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Shapiro-Van Dusen",
+     "title": "Director of Academic Operations",
+     "where": "district",
+     "source": "https://www.bartcharter.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christopher Hantman",
+     "title": "College & Career Readiness Coordinator",
+     "where": "district",
+     "source": "https://www.bartcharter.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Summers",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.bartcharter.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500083",
+   "name": "Hill View Montessori Charter Public (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hillviewmontessori.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.hillviewmontessori.org/special-education",
+    "https://www.hillviewmontessori.org/specialeducation"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500087",
+   "name": "Holyoke Community Charter (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://hccs.sabis.net/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://hccs.sabis.net/testimonials",
+    "https://hccs.sabis.net/contact-us"
+   ],
+   "people": [],
+   "note": "skip https://hccs.sabis.net/downloads/important-documents/special-education-manual.doc: Error; "
+  },
+  {
+   "id": "2500517",
+   "name": "Pioneer Valley Chinese Immersion Charter (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://pvcics.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://pvcics.org/student-resources/contact-us",
+    "https://pvcics.org/about-pvcics/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500518",
+   "name": "Pioneer Charter School of Science (District)",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500519",
+   "name": "Global Learning Charter Public (District)",
+   "status": "found",
+   "pages": [
+    "https://www.glcps.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.glcps.org/apps/pages/index.jsp?uREC_ID=1461008&type=d&pREC_ID=1617210",
+    "https://www.glcps.org/apps/pages/index.jsp?uREC_ID=298727&type=d&pREC_ID=2380593",
+    "https://www.glcps.org/apps/pages/index.jsp?uREC_ID=302063&type=d&pREC_ID=staff"
+   ],
+   "people": [
+    {
+     "name": "Ashley McPherson",
+     "title": "Director of College/Career Center",
+     "where": "district",
+     "source": "https://www.glcps.org/apps/pages/index.jsp?uREC_ID=1461008&type=d&pREC_ID=1617210",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristina Wade",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.glcps.org/apps/pages/index.jsp?uREC_ID=298727&type=d&pREC_ID=2380593",
+     "confidence": "high"
+    },
+    {
+     "name": "Rachel Lambauer",
+     "title": "Assistant Director of Student Services",
+     "where": "district",
+     "source": "https://www.glcps.org/apps/pages/index.jsp?uREC_ID=298727&type=d&pREC_ID=2380593",
+     "confidence": "high"
+    },
+    {
+     "name": "Kayleigh Rezendes",
+     "title": "Director of Multilingual Learner Education",
+     "where": "district",
+     "source": "https://www.glcps.org/apps/pages/index.jsp?uREC_ID=298727&type=d&pREC_ID=2380593",
+     "confidence": "high"
+    },
+    {
+     "name": "Adonis Ferreira",
+     "title": "Director of Student, Family & Community Life",
+     "where": "district",
+     "source": "https://www.glcps.org/apps/pages/index.jsp?uREC_ID=302063&type=d&pREC_ID=staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Derek Michael",
+     "title": "Director of Academics",
+     "where": "district",
+     "source": "https://www.glcps.org/apps/pages/index.jsp?uREC_ID=302063&type=d&pREC_ID=staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500522",
+   "name": "Hampden Charter School of Science (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hampdencharter.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500545",
+   "name": "Collegiate Charter School of Lowell (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.collegiatelowell.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.collegiatelowell.org/155226_2",
+    "https://www.collegiatelowell.org/57057_4",
+    "https://www.collegiatelowell.org/8337_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500557",
+   "name": "Springfield Preparatory Charter School (District)",
+   "status": "found",
+   "pages": [
+    "https://www.springfieldprep.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.springfieldprep.org/instructional-resources",
+    "https://www.springfieldprep.org/meet-our-team"
+   ],
+   "people": [
+    {
+     "name": "Pamela Haywood",
+     "title": "DIRECTOR OF STUDENT SUPPORT",
+     "where": "district",
+     "source": "https://www.springfieldprep.org/meet-our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Maggie Collins",
+     "title": "ESL COORDINATOR",
+     "where": "district",
+     "source": "https://www.springfieldprep.org/meet-our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Major",
+     "title": "DIRECTOR OF ACADEMIC OPERATIONS",
+     "where": "district",
+     "source": "https://www.springfieldprep.org/meet-our-team",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dionna Boyd",
+     "title": "DEAN OF CULTURE & ATHLETICS COORDINATOR",
+     "where": "district",
+     "source": "https://www.springfieldprep.org/meet-our-team",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500586",
+   "name": "Libertas Academy Charter School (District)",
+   "status": "none_listed",
+   "pages": [
+    "http://libertasacademy.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2503070",
+   "name": "Bristol County Agricultural",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bristolaggie.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2503330",
+   "name": "Carlisle",
+   "status": "none_listed",
+   "pages": [
+    "https://www.carlisle.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2503900",
+   "name": "Conway",
+   "status": "found",
+   "pages": [
+    "https://www.frsu38.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.frsu38.org/student-services",
+    "https://www.frsu38.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Karen Ferrandino",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.frsu38.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2504080",
+   "name": "Deerfield",
+   "status": "found",
+   "pages": [
+    "https://www.frsu38.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.frsu38.org/student-services",
+    "https://www.frsu38.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Karen Ferrandino",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.frsu38.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2504650",
+   "name": "Oak Bluffs",
+   "status": "found",
+   "pages": [
+    "https://mvyps.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://mvyps.org/student-services/",
+    "https://mvyps.org/student-services/directors-of-student-services/",
+    "https://mvyps.org/student-services/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Hope T. MacLeod, M.Ed., BCBA",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://mvyps.org/student-services/directors-of-student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2505020",
+   "name": "Franklin County Regional Vocational Technical",
+   "status": "found",
+   "pages": [
+    "https://www.fcts.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.fcts.us/apps/pages/index.jsp?uREC_ID=3465851&type=d&pREC_ID=2528369",
+    "https://www.fcts.us/apps/pages/index.jsp?uREC_ID=3466799&type=d&pREC_ID=2390269",
+    "https://www.fcts.us/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Maggie Nugent",
+     "title": "CTE Director",
+     "where": "district",
+     "source": "https://www.fcts.us/apps/pages/index.jsp?uREC_ID=3465851&type=d&pREC_ID=2528369",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Heroux",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.fcts.us/apps/pages/index.jsp?uREC_ID=3465851&type=d&pREC_ID=2528369",
+     "confidence": "high"
+    },
+    {
+     "name": "Joseph Gamache",
+     "title": "Dean of Students / Athletic Director",
+     "where": "district",
+     "source": "https://www.fcts.us/apps/pages/index.jsp?uREC_ID=3465851&type=d&pREC_ID=2528369",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mark Mathews",
+     "title": "Director of Accountability Technology & Data",
+     "where": "district",
+     "source": "https://www.fcts.us/apps/pages/index.jsp?uREC_ID=3465851&type=d&pREC_ID=2528369",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mark Amstein",
+     "title": "Cooperative Education Coordinator",
+     "where": "district",
+     "source": "https://www.fcts.us/apps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2505470",
+   "name": "Greater Lawrence Regional Vocational Technical",
+   "status": "none_listed",
+   "pages": [
+    "https://www.glts.net/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2508050",
+   "name": "Montachusett Regional Vocational Technical",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation"
+  },
+  {
+   "id": "2508320",
+   "name": "Nashoba Valley Regional Vocational Technical",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nashobatech.net/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2508650",
+   "name": "Norfolk County Agricultural",
+   "status": "found",
+   "pages": [
+    "https://www.norfolkaggie.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.norfolkaggie.org/about-us/about-our-school/administration",
+    "https://www.norfolkaggie.org/departments",
+    "https://www.norfolkaggie.org/departments/academics"
+   ],
+   "people": [
+    {
+     "name": "MS. KIM CATTAN-SKELLY",
+     "title": "DIRECTOR OF SPECIAL EDUCATION",
+     "where": "district",
+     "source": "https://www.norfolkaggie.org/about-us/about-our-school/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

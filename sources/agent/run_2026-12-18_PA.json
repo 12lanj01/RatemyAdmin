@@ -1,0 +1,448 @@
+{
+ "state": "PA",
+ "districts": [
+  {
+   "id": "4215360",
+   "name": "Millersburg Area SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mlbgsd.k12.pa.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4215510",
+   "name": "Minersville Area SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.battlinminers.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.battlinminers.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "4215540",
+   "name": "Mohawk Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.mohawk.k12.pa.us/",
+    "https://www.mohawk.k12.pa.us/information/tech-department",
+    "https://www.mohawk.k12.pa.us/special-education",
+    "https://www.mohawk.k12.pa.us/special-education/special-education-plan",
+    "https://www.mohawk.k12.pa.us/district/district-office"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Carla Krisuk",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.mohawk.k12.pa.us/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4215600",
+   "name": "Monessen City SD",
+   "status": "found",
+   "pages": [
+    "https://www.monessenschooldistrict.com/",
+    "https://www.monessenschooldistrict.com/apps/departments/index.jsp?show=TDE",
+    "https://www.monessenschooldistrict.com/apps/pages/index.jsp?uREC_ID=1300704&type=d&pREC_ID=1821828",
+    "https://www.monessenschooldistrict.com/apps/pages/index.jsp?uREC_ID=1503568&type=d",
+    "https://www.monessenschooldistrict.com/apps/pages/index.jsp?uREC_ID=1503571&type=d&pREC_ID=2743136"
+   ],
+   "people": [
+    {
+     "name": "Dr. Christy DeCarlo",
+     "title": "Director of Special Education & Student Services",
+     "where": "district",
+     "source": "https://www.monessenschooldistrict.com/apps/pages/index.jsp?uREC_ID=1300704&type=d&pREC_ID=1821828",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Gina Naccarato",
+     "title": "Director of Athletics, Activities, Transportation, & Cyber Academy Principal",
+     "where": "district",
+     "source": "https://www.monessenschooldistrict.com/apps/pages/index.jsp?uREC_ID=1300704&type=d&pREC_ID=1821828",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4215720",
+   "name": "Montour SD",
+   "status": "found",
+   "pages": [
+    "https://www.montourschools.com/",
+    "https://www.montourschools.com/apps/pages/index.jsp?uREC_ID=349012&type=d&pREC_ID=758109",
+    "https://www.montourschools.com/apps/pages/index.jsp?uREC_ID=4407143&type=d&pREC_ID=2635691",
+    "https://www.montourschools.com/apps/pages/index.jsp?uREC_ID=379279&type=d&pREC_ID=859336"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jessica Weister",
+     "title": "Manager of Exceptional Student Services / Coordinator of Student Housing & Resources",
+     "where": "district",
+     "source": "https://www.montourschools.com/apps/pages/index.jsp?uREC_ID=379279&type=d&pREC_ID=859336",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenna Brown",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "https://www.montourschools.com/apps/pages/index.jsp?uREC_ID=349012&type=d&pREC_ID=758109",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Lou Cerro",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.montourschools.com/apps/pages/index.jsp?uREC_ID=379279&type=d&pREC_ID=859336",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4215810",
+   "name": "Montrose Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.masd.info/",
+    "https://www.masd.info/curriculum-and-instruction",
+    "https://www.masd.info/departments",
+    "https://www.masd.info/special-education",
+    "https://masd.info/112301"
+   ],
+   "people": [
+    {
+     "name": "Christine Kresge, Ed.D.",
+     "title": "Director of Curriculum, Instruction and Assessment",
+     "where": "district",
+     "source": "https://www.masd.info/curriculum-and-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Patrick Matthews",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.masd.info/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4215900",
+   "name": "Morrisville Borough SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mv.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mv.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ver'"
+  },
+  {
+   "id": "4215990",
+   "name": "Mount Carmel Area SD",
+   "status": "found",
+   "pages": [
+    "http://www.mca.k12.pa.us/wp/",
+    "http://www.mca.k12.pa.us/wp/special-education/",
+    "http://www.mca.k12.pa.us/wp/",
+    "http://www.mca.k12.pa.us/wp/mcaes/faculty-directory/"
+   ],
+   "people": [
+    {
+     "name": "Nicole Lucas Edmondson",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "http://www.mca.k12.pa.us/wp/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Miss Anina Ditchey",
+     "title": "Elementary Data Specialist/ MTSS Coordinator",
+     "where": "Mount Carmel Area Elementary School",
+     "source": "http://www.mca.k12.pa.us/wp/mcaes/faculty-directory/",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4216530",
+   "name": "New Brighton Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.nbasd.org/",
+    "https://www.nbasd.org/curriculum",
+    "https://www.nbasd.org/districtdepartments",
+    "https://www.nbasd.org/studentservices",
+    "https://www.nbasd.org/fid"
+   ],
+   "people": [
+    {
+     "name": "Mr. Nicholas Long",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.nbasd.org/districtdepartments",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Jerrod Planitzer",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.nbasd.org/districtdepartments",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4216890",
+   "name": "Newport SD",
+   "status": "found",
+   "pages": [
+    "https://www.newportsd.org/",
+    "https://www.newportsd.org/apps/pages/index.jsp?uREC_ID=4386722&type=d&pREC_ID=2594408",
+    "https://www.newportsd.org/apps/pages/index.jsp?uREC_ID=4387116&type=d&pREC_ID=2594835",
+    "https://www.newportsd.org/apps/staff",
+    "https://www.newportsd.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Angela Quigley-Jones",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.newportsd.org/apps/pages/index.jsp?uREC_ID=4387116&type=d&pREC_ID=2594835",
+     "confidence": "high"
+    },
+    {
+     "name": "ANGELA QUIGLEY-JONES",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.newportsd.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "KAREN SMITH",
+     "title": "Career/Transition Coordinator",
+     "where": "district",
+     "source": "https://www.newportsd.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "SHAWN LESH",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.newportsd.org/apps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4217160",
+   "name": "North East SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nesd1.org/",
+    "https://www.nesd1.org/160336_3",
+    "https://www.nesd1.org/175615_3",
+    "https://www.nesd1.org/271399_2",
+    "https://www.nesd1.org/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4217430",
+   "name": "Riverside Beaver County SD",
+   "status": "found",
+   "pages": [
+    "https://www.riverside.k12.pa.us/",
+    "https://www.riverside.k12.pa.us/apps/pages/index.jsp?uREC_ID=912455&type=d&pREC_ID=1253596",
+    "https://www.riverside.k12.pa.us/apps/pages/index.jsp?uREC_ID=912907&type=d&pREC_ID=1253868",
+    "https://www.riverside.k12.pa.us/apps/pages/index.jsp?uREC_ID=930449&type=d&pREC_ID=staff",
+    "https://www.riverside.k12.pa.us/apps/pages/index.jsp?uREC_ID=2540950&type=d"
+   ],
+   "people": [
+    {
+     "name": "Emily Smith",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.riverside.k12.pa.us/apps/pages/index.jsp?uREC_ID=930449&type=d&pREC_ID=staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4217580",
+   "name": "Northern Bedford County SD",
+   "status": "found",
+   "pages": [
+    "https://www.nbcsd.org/",
+    "https://www.nbcsd.org/departments",
+    "https://www.nbcsd.org/special-education",
+    "http://www.nbcsd.org/staff-directory",
+    "https://www.nbcsd.org/73038"
+   ],
+   "people": [
+    {
+     "name": "Lindsay Cherry",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "http://www.nbcsd.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan Cherry",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "http://www.nbcsd.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4217610",
+   "name": "Northern Cambria SD",
+   "status": "found",
+   "pages": [
+    "https://www.ncsd.k12.pa.us/",
+    "https://www.ncsd.k12.pa.us/apps/pages/index.jsp?uREC_ID=2861564&type=d&pREC_ID=2328174",
+    "https://www.ncsd.k12.pa.us/apps/pages/index.jsp?uREC_ID=2861956&type=d",
+    "https://www.ncsd.k12.pa.us/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Bob Truscello",
+     "title": "Special Education Director (Interim)",
+     "where": "district",
+     "source": "https://www.ncsd.k12.pa.us/apps/pages/index.jsp?uREC_ID=2861956&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Dan Pajak",
+     "title": "Athletic director",
+     "where": "district",
+     "source": "https://www.ncsd.k12.pa.us/apps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4217770",
+   "name": "Northgate SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.northgatesd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.northgatesd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "4217790",
+   "name": "Northwest Area SD",
+   "status": "found",
+   "pages": [
+    "https://www.nasdedu.com/",
+    "https://www.nasdedu.com/apps/pages/index.jsp?uREC_ID=4384464&type=d&pREC_ID=2591426",
+    "https://www.nasdedu.com/apps/pages/index.jsp?uREC_ID=4384788&type=d",
+    "https://www.nasdedu.com/apps/pages/index.jsp?uREC_ID=4384839&type=d",
+    "https://www.nasdedu.com/apps/contact"
+   ],
+   "people": [
+    {
+     "name": "Mary Agnes Kratz",
+     "title": "Director Of Spec. Educ.",
+     "where": "district",
+     "source": "https://www.nasdedu.com/apps/pages/index.jsp?uREC_ID=4384464&type=d&pREC_ID=2591426",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4218150",
+   "name": "Oley Valley SD",
+   "status": "found",
+   "pages": [
+    "https://www.oleyvalleysd.org/en-US"
+   ],
+   "people": [
+    {
+     "name": "Tim Rhoads",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.oleyvalleysd.org/en-US",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4218450",
+   "name": "Panther Valley SD",
+   "status": "found",
+   "pages": [
+    "https://www.panthervalley.org/",
+    "https://www.panthervalley.org/administration",
+    "https://www.panthervalley.org/curriculum-and-instruction",
+    "https://www.panthervalley.org/curriculum-and-instruction-home",
+    "https://www.panthervalley.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Christine Forte",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.panthervalley.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristin Black",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.panthervalley.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4218570",
+   "name": "Pen Argyl Area SD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.penargylschooldistrict.org/penargyl/",
+    "https://www.penargylschooldistrict.org/penargyl/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4218590",
+   "name": "Penn Hills SD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.phsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.phsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  }
+ ]
+}

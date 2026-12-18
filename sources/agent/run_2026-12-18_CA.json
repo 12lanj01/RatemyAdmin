@@ -1,0 +1,412 @@
+{
+ "state": "CA",
+ "districts": [
+  {
+   "id": "0634290",
+   "name": "San Carlos Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.scsdk8.org/",
+    "https://www.scsdk8.org/apps/pages/index.jsp?uREC_ID=1101467&type=d&pREC_ID=1394174",
+    "https://www.scsdk8.org/apps/pages/index.jsp?uREC_ID=1121720&type=d",
+    "https://www.scsdk8.org/apps/pages/index.jsp?uREC_ID=1121720&type=d&pREC_ID=1394423",
+    "https://www.scsdk8.org/apps/pages/index.jsp?uREC_ID=4096472&type=d&pREC_ID=2482817"
+   ],
+   "people": [
+    {
+     "name": "Maeve Mulholland",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.scsdk8.org/apps/pages/index.jsp?uREC_ID=1121720&type=d&pREC_ID=1394423",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0635090",
+   "name": "San Rafael City Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.srcs.org/",
+    "https://www.srcs.org/12831_2",
+    "https://www.srcs.org/2288_4",
+    "https://www.srcs.org/2291_4",
+    "https://www.srcs.org/24004_2"
+   ],
+   "people": [
+    {
+     "name": "Jason Symkowick",
+     "title": "Director of Special Education, High School District",
+     "where": "district",
+     "source": "https://www.srcs.org/24004_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Leigh-Anna Booher",
+     "title": "Director of Special Education, Elementary School District",
+     "where": "district",
+     "source": "https://www.srcs.org/24004_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0635600",
+   "name": "Santa Cruz City High",
+   "status": "found",
+   "pages": [
+    "https://www.sccs.net/",
+    "https://www.sccs.net/departments",
+    "https://www.sccs.net/special-education",
+    "https://www.sccs.net/student-supports",
+    "https://www.sccs.net/"
+   ],
+   "people": [
+    {
+     "name": "Casey O'Brien",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.sccs.net/student-supports",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0636820",
+   "name": "Silver Valley Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.svusdk12.net/",
+    "https://www.svusdk12.net/district_office_departments",
+    "https://www.svusdk12.net/district_office_departments/business",
+    "https://www.svusdk12.net/district_office_departments/business/Purchasing"
+   ],
+   "people": [],
+   "note": "skip https://www.svusdk12.net/district_office_departments/business/educational_protection_account___e_p_a__requirements: Error; "
+  },
+  {
+   "id": "0638980",
+   "name": "Temple City Unified",
+   "status": "found",
+   "pages": [
+    "https://www.tcusd.net/",
+    "https://www.tcusd.net/216592_2",
+    "https://www.tcusd.net/curriculum-and-instruction",
+    "https://www.tcusd.net/curriculum-and-instruction-2"
+   ],
+   "people": [
+    {
+     "name": "Mickie Wong",
+     "title": "Director of Child Development Programs",
+     "where": "district",
+     "source": "https://www.tcusd.net/216592_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Gerling",
+     "title": "Coordinator of Curriculum",
+     "where": "district",
+     "source": "https://www.tcusd.net/216592_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Crystal Pabalan",
+     "title": "Coordinator of Health Services",
+     "where": "district",
+     "source": "https://www.tcusd.net/216592_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Lourdes Flores",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tcusd.net/216592_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Daryl Topalian",
+     "title": "Director of Student Support and Engagement",
+     "where": "district",
+     "source": "https://www.tcusd.net/216592_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0691030",
+   "name": "San Diego County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sdcoe.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sdcoe.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0691078",
+   "name": "Los Angeles County Office of Education",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lacoe.edu/",
+    "https://www.lacoe.edu/about/about-lacoe/dept.html",
+    "https://www.lacoe.edu/about/departments",
+    "https://www.lacoe.edu/about/events/womens-conference.html",
+    "https://www.lacoe.edu/news/2026-11-10-lacoe-honored-by-la-county-public-health-for-leadership-in-childrens-health-and-wellbeing.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600025",
+   "name": "Manhattan Beach Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mbusd.org/",
+    "https://www.mbusd.org/documents/departments/educational-services/summer-reading/27572999",
+    "https://www.mbusd.org/documents/departments/personnel-commission/personnel-commission-agendas-and-minutes/27537886",
+    "https://www.mbusd.org/page/administrator-of-the-year",
+    "https://www.mbusd.org/page/special-education-advisory-committee-seac"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600034",
+   "name": "Windsor Unified",
+   "status": "found",
+   "pages": [
+    "https://www.wusd.org/",
+    "https://www.wusd.org/19491_2",
+    "https://www.wusd.org/24200_2",
+    "https://www.wusd.org/243880_2",
+    "https://www.wusd.org/38713_2"
+   ],
+   "people": [
+    {
+     "name": "Debra Ryan",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.wusd.org/24200_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Debra Ryan",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.wusd.org/243880_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Debra Ryan",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.wusd.org/38713_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0600052",
+   "name": "Eureka City Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.eurekacityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.eurekacityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "0600069",
+   "name": "Valley Center-Pauma Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.vcpusd.org/",
+    "https://www.vcpusd.org/o/vcpusd/page/schooldirectory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0606480",
+   "name": "Burlingame Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.burlingameschools.org/",
+    "https://www.burlingameschools.org/apps/pages/index.jsp?uREC_ID=3584988&type=d",
+    "https://www.burlingameschools.org/apps/pages/index.jsp?uREC_ID=3585130&type=d"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0607900",
+   "name": "Center Joint Unified",
+   "status": "found",
+   "pages": [
+    "https://www.centerusd.org/",
+    "https://www.centerusd.org/Departments/Academics/CAASPP-Testing-and-Assessments/index.html",
+    "https://www.centerusd.org/Departments/Academics/California-State-Content-Standards/Common-Core/index.html",
+    "https://www.centerusd.org/Departments/Academics/California-State-Content-Standards/index.html",
+    "https://www.centerusd.org/Departments/Academics/Career-Technical-Education-CTE/index.html"
+   ],
+   "people": [
+    {
+     "name": "Brina Jope",
+     "title": "CHS CTE Coordinator",
+     "where": "Center High School",
+     "source": "https://www.centerusd.org/Departments/Academics/Career-Technical-Education-CTE/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike Jordan",
+     "title": "District CTE Coordinator",
+     "where": "district",
+     "source": "https://www.centerusd.org/Departments/Academics/Career-Technical-Education-CTE/index.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0608070",
+   "name": "Centralia Elementary",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0609690",
+   "name": "Corcoran Joint Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.corcoranunified.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.corcoranunified.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "0610350",
+   "name": "Cutler-Orosi Joint Unified",
+   "status": "found",
+   "pages": [
+    "https://www.cojusd.org/",
+    "https://www.cojusd.org/documents/curriculum-and-instruction/511004",
+    "https://www.cojusd.org/documents/departments/district-redistricting/510899",
+    "https://www.cojusd.org/documents/departments/food-services/forms/510953",
+    "https://www.cojusd.org/page/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Raigoza",
+     "title": "Dual Immersion Director",
+     "where": "district",
+     "source": "https://www.cojusd.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0614760",
+   "name": "Fullerton Joint Union High",
+   "status": "found",
+   "pages": [
+    "https://www.fjuhsd.org/",
+    "https://www.fjuhsd.org/180068_3",
+    "https://www.fjuhsd.org/administrative-services",
+    "https://www.fjuhsd.org/department-overview",
+    "https://www.fjuhsd.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Megan Castaneda",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.fjuhsd.org/180068_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Naomi Brush",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.fjuhsd.org/180068_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Allen Whitten",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.fjuhsd.org/department-overview",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0618030",
+   "name": "Huntington Beach City Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hbcsd.us/",
+    "https://www.hbcsd.us/10862_3",
+    "https://www.hbcsd.us/11560_3",
+    "https://www.hbcsd.us/11614_3",
+    "https://www.hbcsd.us/11625_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0620640",
+   "name": "Lake Tahoe Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ltusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ltusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0621330",
+   "name": "Lemon Grove",
+   "status": "found",
+   "pages": [
+    "https://www.lemongrovesd.net/",
+    "https://www.lemongrovesd.net/apps/pages/index.jsp?uREC_ID=1324746&type=d&pREC_ID=1449086",
+    "https://www.lemongrovesd.net/apps/pages/index.jsp?uREC_ID=2787669&type=d",
+    "https://www.lemongrovesd.net/apps/pages/index.jsp?uREC_ID=2787672&type=d",
+    "https://www.lemongrovesd.net/apps/pages/index.jsp?uREC_ID=1383679&type=d&pREC_ID=1565136"
+   ],
+   "people": [
+    {
+     "name": "Amy Fulinara",
+     "title": "Executive Director - Educational Services",
+     "where": "district",
+     "source": "https://www.lemongrovesd.net/apps/pages/index.jsp?uREC_ID=1324746&type=d&pREC_ID=1449086",
+     "confidence": "high"
+    },
+    {
+     "name": "Kaitlin Malcolm",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.lemongrovesd.net/apps/pages/index.jsp?uREC_ID=2787669&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Leanne Gattegno",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.lemongrovesd.net/apps/pages/index.jsp?uREC_ID=2787672&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

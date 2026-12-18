@@ -1,0 +1,298 @@
+{
+ "state": "NJ",
+ "districts": [
+  {
+   "id": "3409030",
+   "name": "The Lower Alloways Creek School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3409480",
+   "name": "Mannington Township School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3409550",
+   "name": "North Warren Regional",
+   "status": "found",
+   "pages": [
+    "https://www.northwarren.org/",
+    "https://www.northwarren.org/curriculum-guide",
+    "https://www.northwarren.org/special-education",
+    "https://www.northwarren.org/activity-advisor-directory-new",
+    "https://www.northwarren.org/coach-directory"
+   ],
+   "people": [
+    {
+     "name": "Sam Scocozza",
+     "title": "Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.northwarren.org/",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3409780",
+   "name": "Maurice River Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mrtes.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3410350",
+   "name": "Mine Hill Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.minehillcas.org/",
+    "https://www.minehillcas.org/Our-School/CAS-Curriculum/index.html",
+    "https://www.minehillcas.org/Our-School/CAS-Preschool/Curriculum/index.html",
+    "https://www.minehillcas.org/Our-School/Special-Services/index.html",
+    "https://www.minehillcas.org/__catapult_pages/5cffbfcd-b323-4a64-a112-4a07e3a720a8/CAS-Curriculum.html"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Marie Giantomasi",
+     "title": "Director (Consultant)",
+     "where": "Canfield Avenue School",
+     "source": "https://www.minehillcas.org/Our-School/Special-Services/index.html",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3410380",
+   "name": "Monmouth Beach School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3410440",
+   "name": "Monmouth Regional High School",
+   "status": "found",
+   "pages": [
+    "https://www.monmouthregional.net/",
+    "https://www.monmouthregional.net/o/mrhs/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Dr. Ted Wardell",
+     "title": "HIB Coordinator",
+     "where": "district",
+     "source": "https://www.monmouthregional.net/",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3410530",
+   "name": "Montague Township School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.montagueschool.org/\", waiting until \"domcontent"
+  },
+  {
+   "id": "3411100",
+   "name": "National Park Borough School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.npelem.com/",
+    "https://www.npelem.com/117913_1",
+    "https://www.npelem.com/432359_2",
+    "https://www.npelem.com/432416_2",
+    "https://www.npelem.com/432381_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3411250",
+   "name": "New Hanover Township",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newhanover.k12.nj.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3411670",
+   "name": "North Wildwood School District",
+   "status": "found",
+   "pages": [
+    "https://www.mmace.com/",
+    "https://www.mmace.com/curriculum",
+    "https://www.mmace.com/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Morey, Carolyn",
+     "title": "Supervisor of Pupil Personnel/Supervisor of Child Study Team",
+     "where": "district",
+     "source": "https://www.mmace.com/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Shaw, Michelle",
+     "title": "Student Counselor/Anti Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.mmace.com/staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3411730",
+   "name": "Northern Highlands Regional High School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.northernhighlands.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3412030",
+   "name": "Ocean Gate School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oceangateschool.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3412300",
+   "name": "Oxford Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.oxfordcentral.org/",
+    "https://www.oxfordcentral.org/o/ocs/page/ocs-curriculum"
+   ],
+   "people": [
+    {
+     "name": "Courtney Bublitz",
+     "title": "Anti-Bullying Specialist, 504 Coordinator",
+     "where": "Oxford Central School",
+     "source": "https://www.oxfordcentral.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Renee Hart",
+     "title": "Anti-Bullying Coordinator",
+     "where": "Oxford Central School",
+     "source": "https://www.oxfordcentral.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3413380",
+   "name": "Port Republic School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.portnj.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.portnj.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3413500",
+   "name": "Quinton Township School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.quintonschool.info/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.quintonschool.info Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3414040",
+   "name": "Riverton School District",
+   "status": "none_listed",
+   "pages": [
+    "https://rivertonschool.com/",
+    "https://rivertonschool.com/administration/",
+    "https://rivertonschool.com/?page_id=2097",
+    "https://rivertonschool.com/contact-us/",
+    "https://rivertonschool.com/ferpa-ppra-directory-information/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3414220",
+   "name": "Roosevelt Borough Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rps1.org/",
+    "https://www.rps1.org/board_of_ed/administration",
+    "https://www.rps1.org/curriculum",
+    "https://www.rps1.org/cms/One.aspx?portalId=948874&pageId=948904&action=design",
+    "https://www.rps1.org/staff_directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3414940",
+   "name": "Shore Regional High School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3415000",
+   "name": "Somerdale School District",
+   "status": "found",
+   "pages": [
+    "https://www.somerdale-park.org/",
+    "https://www.somerdale-park.org/administration",
+    "https://www.somerdale-park.org/administration/administrators",
+    "https://www.somerdale-park.org/administration/business_office",
+    "https://www.somerdale-park.org/administration/business_office/advertisements"
+   ],
+   "people": [
+    {
+     "name": "Mr. Greg Cesare",
+     "title": "Director of Special Education",
+     "where": "Somerdale Park School",
+     "source": "https://www.somerdale-park.org/administration/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Natalie Cordivari",
+     "title": "Supervisor of Curriculum & Instruction",
+     "where": "Somerdale Park School",
+     "source": "https://www.somerdale-park.org/administration/administrators",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

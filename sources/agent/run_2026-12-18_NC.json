@@ -1,0 +1,430 @@
+{
+ "state": "NC",
+ "districts": [
+  {
+   "id": "3705071",
+   "name": "Mountain City Public Montessori",
+   "status": "none_listed",
+   "pages": [
+    "https://mountaincitypublic.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3705073",
+   "name": "NC School for the Deaf",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ncsd.net/",
+    "https://www.ncsd.net/",
+    "https://www.ncsd.net/apps/form/form.NORCSFTDE.vxQjHIa.2my_?_=1791813088204",
+    "https://www.ncsd.net/apps/news/article/2215359?categoryId=26120"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3705075",
+   "name": "Movement School Northwest",
+   "status": "none_listed",
+   "pages": [
+    "https://www.movementschools.org/",
+    "https://www.movementschools.org/leadership/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3705079",
+   "name": "Wayne STEM Academy",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://ynestem.org/\nCall log:\nnavigating to \"http://ynestem.org/\", waiting unti"
+  },
+  {
+   "id": "3705080",
+   "name": "Riverside Leadership Academy",
+   "status": "found",
+   "pages": [
+    "https://www.riversideleadershipacademy.org/",
+    "https://www.riversideleadershipacademy.org/",
+    "https://www.riversideleadershipacademy.org/about-us",
+    "https://www.riversideleadershipacademy.org/administration",
+    "https://www.riversideleadershipacademy.org/admissions"
+   ],
+   "people": [
+    {
+     "name": "Annie Galban",
+     "title": "Director of Lower Grades",
+     "where": "Riverside Leadership Academy",
+     "source": "https://www.riversideleadershipacademy.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Peyton Jenkins",
+     "title": "Director of Upper Grades",
+     "where": "Riverside Leadership Academy",
+     "source": "https://www.riversideleadershipacademy.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kimberly Kramer-Glanton",
+     "title": "EC Coordinator",
+     "where": "district",
+     "source": "https://www.riversideleadershipacademy.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3705082",
+   "name": "Honor Prep",
+   "status": "found",
+   "pages": [
+    "https://www.honorprep.org/",
+    "https://www.honorprep.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Kendall Jinwright",
+     "title": "STUDENT SERVICES COORDINATOR",
+     "where": "district",
+     "source": "https://www.honorprep.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3705084",
+   "name": "ALA Monroe",
+   "status": "thin_page",
+   "pages": [
+    "https://www.alaschools.org/nc/monroe-k-8"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.alaschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3705085",
+   "name": "Anderson Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://andersonacademyws.org/",
+    "https://andersonacademyws.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3705086",
+   "name": "Liberty Charter Academy",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3705088",
+   "name": "Carolina Achieve",
+   "status": "found",
+   "pages": [
+    "https://carolina-achieve.org/",
+    "https://carolina-achieve.org/contact-us/",
+    "https://carolina-achieve.org/our-staff/"
+   ],
+   "people": [
+    {
+     "name": "Dustin Squibb",
+     "title": "EC Coordinator",
+     "where": "district",
+     "source": "https://carolina-achieve.org/our-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Mauck",
+     "title": "Guidance Counselor / Testing Coordinator",
+     "where": "district",
+     "source": "https://carolina-achieve.org/our-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3705089",
+   "name": "Sledge Institute",
+   "status": "found",
+   "pages": [
+    "https://www.sledgeinstitute.org/",
+    "https://www.sledgeinstitute.org/contact-us",
+    "https://www.sledgeinstitute.org/team-1-1"
+   ],
+   "people": [
+    {
+     "name": "Jared Mack",
+     "title": "Director of Operations & Human Resources/ Athletic Director",
+     "where": "district",
+     "source": "https://www.sledgeinstitute.org/team-1-1",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Eboni Maynard",
+     "title": "Director of Exceptional Children",
+     "where": "district",
+     "source": "https://www.sledgeinstitute.org/team-1-1",
+     "confidence": "high"
+    },
+    {
+     "name": "Christian Salinas",
+     "title": "Director of Academics & Instruction",
+     "where": "district",
+     "source": "https://www.sledgeinstitute.org/team-1-1",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700001",
+   "name": "NC Health and Human Services",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ncdhhs.gov/divisions/state-operated-healthcare-facilities",
+    "https://www.ncdhhs.gov/about/administrative-divisions-and-offices",
+    "https://www.ncdhhs.gov/about/administrative-offices/office-secretary/secretarial-directives",
+    "https://www.ncdhhs.gov/about/department-initiatives",
+    "https://www.ncdhhs.gov/about/leadership"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700148",
+   "name": "Fort Bragg",
+   "status": "thin_page",
+   "pages": [
+    "http://www.dodea.edu/Americas/midAtlantic/FortBragg/index.cfm"
+   ],
+   "people": [],
+   "note": "title: 'Access Denied'; text: 'Access Denied You don\\'t have permission to access \"http://www.dodea.edu/Americas/midAtlantic/FortBragg/index.cfm\" on this server. Reference #18.545ed617.1797554'"
+  },
+  {
+   "id": "3700153",
+   "name": "Cherokee Central Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ccs-nc.org/",
+    "https://www.ccs-nc.org/apps/pages/index.jsp?uREC_ID=369162&type=d&pREC_ID=829143",
+    "https://www.ccs-nc.org/apps/pages/index.jsp?uREC_ID=369163&type=d&pREC_ID=829146",
+    "https://www.ccs-nc.org/apps/pages/index.jsp?uREC_ID=369188&type=d&pREC_ID=829187",
+    "https://www.ccs-nc.org/apps/pages/index.jsp?uREC_ID=391393&type=d&pREC_ID=888037"
+   ],
+   "people": [
+    {
+     "name": "Heath Robertson",
+     "title": "CTE/STEAM Director",
+     "where": "district",
+     "source": "https://www.ccs-nc.org/apps/pages/index.jsp?uREC_ID=391393&type=d&pREC_ID=888037",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth Younce",
+     "title": "Exceptional Students Services Director",
+     "where": "district",
+     "source": "https://www.ccs-nc.org/apps/pages/index.jsp?uREC_ID=391393&type=d&pREC_ID=888037",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelsey Jackson",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.ccs-nc.org/apps/pages/index.jsp?uREC_ID=391393&type=d&pREC_ID=888037",
+     "confidence": "high"
+    },
+    {
+     "name": "Sebastien Brun",
+     "title": "Director of Testing & Accountability",
+     "where": "district",
+     "source": "https://www.ccs-nc.org/apps/pages/index.jsp?uREC_ID=391393&type=d&pREC_ID=888037",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Martens",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.ccs-nc.org/apps/pages/index.jsp?uREC_ID=391393&type=d&pREC_ID=888037",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700157",
+   "name": "NCDPS Juvenile Education Services",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ncdps.gov/our-organization/juvenile-justice/juvenile-education-services",
+    "https://www.ncdps.gov/about-dps/administrative-rules",
+    "https://www.ncdps.gov/contact-us/report-fraud-waste-or-financial-mismanagement-department-assets",
+    "https://www.ncdps.gov/contact-us",
+    "https://www.ncdps.gov/employee-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700383",
+   "name": "Camp Lejeune",
+   "status": "thin_page",
+   "pages": [
+    "http://www.dodea.edu/Americas/midAtlantic/campLejeune/index.cfm"
+   ],
+   "people": [],
+   "note": "title: 'Access Denied'; text: 'Access Denied You don\\'t have permission to access \"http://www.dodea.edu/Americas/midAtlantic/campLejeune/index.cfm\" on this server. Reference #18.c563ca17.17975'"
+  },
+  {
+   "id": "3704590",
+   "name": "Tyrrell County Schools",
+   "status": "found",
+   "pages": [
+    "https://www.tyrrell.k12.nc.us/",
+    "https://www.tyrrell.k12.nc.us/apps/pages/index.jsp?uREC_ID=1575138&type=d&pREC_ID=1701427",
+    "https://www.tyrrell.k12.nc.us/apps/pages/index.jsp?uREC_ID=1558350&type=d",
+    "https://www.tyrrell.k12.nc.us/apps/pages/index.jsp?uREC_ID=1558451&type=d&pREC_ID=1684346",
+    "https://www.tyrrell.k12.nc.us/apps/pages/index.jsp?uREC_ID=1575138&type=d"
+   ],
+   "people": [
+    {
+     "name": "Kristy Christenberry",
+     "title": "Interim CFO, Director of Career & Technical Education, Technology and Auxiliary Services, Operations and Transportation",
+     "where": "district",
+     "source": "https://www.tyrrell.k12.nc.us/apps/pages/index.jsp?uREC_ID=1575138&type=d&pREC_ID=1701427",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Christina Harris",
+     "title": "Director of Exceptional Children, Federal Programs, and NC Pre-K",
+     "where": "district",
+     "source": "https://www.tyrrell.k12.nc.us/apps/pages/index.jsp?uREC_ID=1575138&type=d&pREC_ID=1701427",
+     "confidence": "high"
+    },
+    {
+     "name": "Shelia Cumiskey",
+     "title": "Director of Curriculum and Instruction, Testing and Accountability, and School Improvement",
+     "where": "district",
+     "source": "https://www.tyrrell.k12.nc.us/apps/pages/index.jsp?uREC_ID=1575138&type=d&pREC_ID=1701427",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Hall",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.tyrrell.k12.nc.us/apps/pages/index.jsp?uREC_ID=1575138&type=d&pREC_ID=1701427",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Harris",
+     "title": "Exceptional Children, PreK, & Federal Programs Coordinator",
+     "where": "district",
+     "source": "https://www.tyrrell.k12.nc.us/apps/pages/index.jsp?uREC_ID=1558451&type=d&pREC_ID=1684346",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700322",
+   "name": "Bear Grass Charter School",
+   "status": "found",
+   "pages": [
+    "https://beargrasscharter.org/",
+    "https://beargrasscharter.org/staff-1",
+    "https://beargrasscharter.org/"
+   ],
+   "people": [
+    {
+     "name": "Lauren Foell",
+     "title": "Student Services, Testing Coordinator",
+     "where": "district",
+     "source": "https://beargrasscharter.org/staff-1",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Jones",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://beargrasscharter.org/staff-1",
+     "confidence": "high"
+    },
+    {
+     "name": "Lynsey Pierce",
+     "title": "ISS Coordinator",
+     "where": "district",
+     "source": "https://beargrasscharter.org/staff-1",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lynsey Pierce",
+     "title": "Media Coordinator",
+     "where": "district",
+     "source": "https://beargrasscharter.org/staff-1",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3700429",
+   "name": "D.C. Virgo Preparatory Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.uncw.edu/academics/colleges/wce/partnerships-centers/school-partnerships/dc-virgo/?utm_source=virgo&utm_medium=301&utm_id=REDIR1",
+    "https://www.uncw.edu/myuncw/about/university-administration/administrative-units/human-resources/team",
+    "https://www.uncw.edu/about/leadership/index.html",
+    "https://www.uncw.edu/about/leadership/strategic-plan/index.html",
+    "https://www.uncw.edu/about/university-administration/administrative-units/human-resources/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3700487",
+   "name": "Aggie Academy",
+   "status": "found",
+   "pages": [
+    "https://www.ncat.edu/aggieacademy/",
+    "https://www.ncat.edu/employee-directory.php",
+    "https://www.ncat.edu/about/administrative-offices.php",
+    "https://www.ncat.edu/about/leadership/chancellor/university-relations/index.php",
+    "https://www.ncat.edu/about/leadership/index.php"
+   ],
+   "people": [
+    {
+     "name": "Allen-Norris, Katrina",
+     "title": "Director, Student Athlete Academic Enhancement Program",
+     "where": "district",
+     "source": "https://www.ncat.edu/employee-directory.php",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

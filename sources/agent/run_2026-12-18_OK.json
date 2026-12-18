@@ -1,0 +1,279 @@
+{
+ "state": "OK",
+ "districts": [
+  {
+   "id": "4005760",
+   "name": "BUFFALO",
+   "status": "found",
+   "pages": [
+    "http://www.buffalo.k12.ok.us/",
+    "http://www.buffalo.k12.ok.us/",
+    "http://www.buffalo.k12.ok.us/StaffDirectory.html"
+   ],
+   "people": [
+    {
+     "name": "Dusty Yauk",
+     "title": "Principal / Athletic Director / History",
+     "where": "district",
+     "source": "http://www.buffalo.k12.ok.us/StaffDirectory.html",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4005910",
+   "name": "BURLINGTON",
+   "status": "none_listed",
+   "pages": [
+    "https://www.burlingtonschool.com/",
+    "https://www.burlingtonschool.com/page/administration",
+    "https://www.burlingtonschool.com/page/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4006000",
+   "name": "BUTNER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.butnerpublicschools.com/",
+    "https://www.butnerpublicschools.com/146085_2",
+    "https://www.butnerpublicschools.com/41101_1",
+    "https://www.butnerpublicschools.com/36660_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4006150",
+   "name": "CADDO",
+   "status": "none_listed",
+   "pages": [
+    "https://www.caddoisd.org/",
+    "https://www.caddoisd.org/188468_3",
+    "https://www.caddoisd.org/administration",
+    "https://www.caddoisd.org/administrator-directory",
+    "https://www.caddoisd.org/administrator-pages"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4006180",
+   "name": "CALERA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.caleraisd.org/",
+    "https://www.caleraisd.org/293746_2",
+    "https://www.caleraisd.org/293749_2",
+    "https://www.caleraisd.org/district-directory",
+    "https://www.caleraisd.org/pre-k-3rd-faculty-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4006240",
+   "name": "CALUMET",
+   "status": "none_listed",
+   "pages": [
+    "https://www.chs.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4006270",
+   "name": "CALVIN",
+   "status": "none_listed",
+   "pages": [
+    "https://www.calvin.k12.ok.us/",
+    "https://www.calvin.k12.ok.us/27055_1",
+    "https://www.calvin.k12.ok.us/89286_2",
+    "https://www.calvin.k12.ok.us/89287_2",
+    "https://www.calvin.k12.ok.us/89299_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4006330",
+   "name": "CAMERON",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cameronps.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4006390",
+   "name": "CANADIAN",
+   "status": "none_listed",
+   "pages": [
+    "https://www.canadian.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4006420",
+   "name": "CANEY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.caneyisd.org/",
+    "https://www.caneyisd.org/188910_3",
+    "https://www.caneyisd.org/administration",
+    "https://www.caneyisd.org/osdespeceduc",
+    "https://www.caneyisd.org/special-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4006480",
+   "name": "CANTON",
+   "status": "none_listed",
+   "pages": [
+    "https://www.canton.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4006510",
+   "name": "CANUTE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.canuteschools.com/",
+    "https://www.canuteschools.com/324362_2",
+    "https://www.canuteschools.com/special-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4006690",
+   "name": "CARNEY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.carney.k12.ok.us/",
+    "https://www.carney.k12.ok.us/apps/departments/index.jsp?show=CLU",
+    "https://www.carney.k12.ok.us/apps/departments/index.jsp?show=TDE",
+    "https://www.carney.k12.ok.us/apps/maps/",
+    "https://www.carney.k12.ok.us/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4006930",
+   "name": "CAVE SPRINGS",
+   "status": "found",
+   "pages": [
+    "https://www.cavesprings.k12.ok.us/",
+    "https://www.cavesprings.k12.ok.us/o/csps/page/administration",
+    "https://www.cavesprings.k12.ok.us/page/administration",
+    "https://www.cavesprings.k12.ok.us/page/special-education-services",
+    "https://www.cavesprings.k12.ok.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Melissa Newman",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.cavesprings.k12.ok.us/page/special-education-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Glen Cone",
+     "title": "Drivers' Education/Athletic Director",
+     "where": "district",
+     "source": "https://www.cavesprings.k12.ok.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Tera Lockhart",
+     "title": "21st CCLC Director",
+     "where": "district",
+     "source": "https://www.cavesprings.k12.ok.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4006960",
+   "name": "CEMENT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cement.k12.ok.us/",
+    "https://www.cement.k12.ok.us/326636_2",
+    "https://www.cement.k12.ok.us/administration",
+    "https://www.cement.k12.ok.us/osde-child-nutrition-programs-admin",
+    "https://cement.k12.ok.us/326636_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4007140",
+   "name": "CENTRAL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.centralps.k12.ok.us/",
+    "https://www.centralps.k12.ok.us/staff/staff_directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4007320",
+   "name": "CHATTANOOGA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.chatty.k12.ok.us/",
+    "https://www.chatty.k12.ok.us/page/school-administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4007500",
+   "name": "CHEYENNE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cheyenne.k12.ok.us/",
+    "https://www.cheyenne.k12.ok.us/page/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4007710",
+   "name": "CIMARRON",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cimarron.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4007800",
+   "name": "CLAYTON",
+   "status": "none_listed",
+   "pages": [
+    "https://www.clayton.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

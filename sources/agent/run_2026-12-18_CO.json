@@ -1,0 +1,341 @@
+{
+ "state": "CO",
+ "districts": [
+  {
+   "id": "0804950",
+   "name": "Weld County School District No. Re-7",
+   "status": "found",
+   "pages": [
+    "https://www.pvre7.org/",
+    "https://www.pvre7.org/apps/staff/",
+    "https://www.pvre7.org/apps/pages/index.jsp?uREC_ID=4436003&type=d&pREC_ID=2759685",
+    "https://www.pvre7.org/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Catherine Abrego",
+     "title": "BOCES Child Find Coordinator",
+     "where": "district",
+     "source": "https://www.pvre7.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Fulenwider",
+     "title": "BOCES SWAP Coordinator",
+     "where": "district",
+     "source": "https://www.pvre7.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Gail Halley",
+     "title": "BOCES Transition Coordinator",
+     "where": "district",
+     "source": "https://www.pvre7.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiffany Loeffler",
+     "title": "Director of Student Achievement/District GT Coordinator",
+     "where": "district",
+     "source": "https://www.pvre7.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Bradley Schultz",
+     "title": "BOCES Assistant Special Education Director",
+     "where": "district",
+     "source": "https://www.pvre7.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0805190",
+   "name": "Lake County School District No. R-1",
+   "status": "found",
+   "pages": [
+    "https://www.lakecountyschools.net/",
+    "https://www.lakecountyschools.net/staff-directory/",
+    "https://www.lakecountyschools.net/administration/",
+    "https://www.lakecountyschools.net/administrative-policies/",
+    "https://www.lakecountyschools.net/administrative-policies/section-j-students/code-of-conduct/"
+   ],
+   "people": [
+    {
+     "name": "Marcia Cates",
+     "title": "SPED Director",
+     "where": "district",
+     "source": "https://www.lakecountyschools.net/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Raquel Contreras",
+     "title": "Project Dream Site Supervisor",
+     "where": "district",
+     "source": "https://www.lakecountyschools.net/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tanya Lenhard",
+     "title": "Director",
+     "where": "Lake County Elementary School",
+     "source": "https://www.lakecountyschools.net/administration/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Marissa Martinez",
+     "title": "Assistant Preschool Director",
+     "where": "Lake County Elementary School",
+     "source": "https://www.lakecountyschools.net/administration/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mike Adler",
+     "title": "Out of School Time Director",
+     "where": "district",
+     "source": "https://www.lakecountyschools.net/administration/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0806750",
+   "name": "Strasburg School District 31J",
+   "status": "thin_page",
+   "pages": [
+    "https://www.strasburg31j.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.strasburg31j.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0803510",
+   "name": "Kiowa County School District No. Re-1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eadseagles.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0803810",
+   "name": "Estes Park School District R-3",
+   "status": "thin_page",
+   "pages": [
+    "https://www.estesschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.estesschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0805610",
+   "name": "Meeker School District Re1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.meeker.k12.co.us/",
+    "https://www.meeker.k12.co.us/browse/232906",
+    "https://www.meeker.k12.co.us/page/our-schools"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0800017",
+   "name": "Wray RD-2 School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wrayschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0800018",
+   "name": "Idalia RJ-3 School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.idaliaco.us/",
+    "https://www.idaliaco.us/vnews/display.v/SEC/School%7CAdministration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0800292",
+   "name": "Colorado River BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.crboces.org/",
+    "https://www.crboces.org/exceptional-student-services",
+    "https://www.crboces.org/contact",
+    "https://www.crboces.org/joinourteam"
+   ],
+   "people": [
+    {
+     "name": "Julie Goldberg-Haims",
+     "title": "Director of ESS",
+     "where": "district",
+     "source": "https://www.crboces.org/exceptional-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "David Baugh",
+     "title": "Garfield School District 16 ESS Coordinator",
+     "where": "district",
+     "source": "https://www.crboces.org/exceptional-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Jodene Brennan",
+     "title": "Garfield RE-2 ESS Coordinator",
+     "where": "district",
+     "source": "https://www.crboces.org/exceptional-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Shelby Burke",
+     "title": "Plateau Valley, DeBeque, and Garfield School District 16 ESS Coordinator",
+     "where": "district",
+     "source": "https://www.crboces.org/exceptional-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Hills",
+     "title": "Local Child Find Coordinator (Garfield School District 16)",
+     "where": "district",
+     "source": "https://www.crboces.org/exceptional-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Kosht",
+     "title": "Local Child Find Coordinator (Garfield RE-2)",
+     "where": "district",
+     "source": "https://www.crboces.org/exceptional-student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0802130",
+   "name": "South Conejos School District No. Re10",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southconejos.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0802730",
+   "name": "Calhan District No. RJ1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.calhanschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0803270",
+   "name": "Deer Trail School District No. 26J",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0805280",
+   "name": "Limon School District No. Re 4J",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0806270",
+   "name": "Rocky Ford School District No. R2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rockyfordk12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0806930",
+   "name": "Kiowa County School District No. Re-2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.plainviewhawks.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0807140",
+   "name": "School District No. Re-20 Weldon Valley",
+   "status": "none_listed",
+   "pages": [
+    "https://www.weldonvalley.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0802460",
+   "name": "Bethune School District No. R- 5",
+   "status": "none_listed",
+   "pages": [
+    "https://bethuneschool.com/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0804680",
+   "name": "Holly School District No. Re-3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hollyschool.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0804740",
+   "name": "Genoa-Hugo School District No. C-113",
+   "status": "thin_page",
+   "pages": [
+    "https://www.genoahugo.org/en-US"
+   ],
+   "people": [],
+   "note": "title: 'Home - Genoa-Hugo School District No. C-113'; text: 'Language Skip to Navigation Login Genoa-Hugo School District No. C-113 View Homepage Main Menu HomeDistrict InformationSchool BoardCalendarsStaff ListingContact'"
+  },
+  {
+   "id": "0806300",
+   "name": "Mountain Valley School District No. Re 1",
+   "status": "none_listed",
+   "pages": [
+    "https://mountainvalleyschool.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

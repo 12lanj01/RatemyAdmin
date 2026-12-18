@@ -1,0 +1,347 @@
+{
+ "state": "IL",
+ "districts": [
+  {
+   "id": "1743110",
+   "name": "Woodland CCSD 50",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dist50.net/",
+    "https://www.dist50.net/o/dist50/page/multilingual-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700001",
+   "name": "River Ridge CUSD 210",
+   "status": "found",
+   "pages": [
+    "https://www.riverridge210.org/",
+    "https://www.riverridge210.org/page/agdepartment",
+    "https://www.riverridge210.org/page/special-education",
+    "https://www.riverridge210.org/staff"
+   ],
+   "people": [
+    {
+     "name": "SHEAN ALBRECHT",
+     "title": "athletic director",
+     "where": "district",
+     "source": "https://www.riverridge210.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700003",
+   "name": "Blue Ridge CUSD 18",
+   "status": "none_listed",
+   "pages": [
+    "https://www.blueridge18.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700041",
+   "name": "Gibson City-Melvin-Sibley CUSD 5",
+   "status": "found",
+   "pages": [
+    "https://www.gcmsk12.org/",
+    "https://www.gcmsk12.org/departments",
+    "https://www.gcmsk12.org/special-education",
+    "https://www.gcmsk12.org/special-education-home",
+    "http://www.gcmsk12.org/unit-office-staff"
+   ],
+   "people": [
+    {
+     "name": "Jesse McFarling",
+     "title": "Director, Ford County Special Education Cooperative (Director of Special Education)",
+     "where": "district",
+     "source": "https://www.gcmsk12.org/special-education-home",
+     "confidence": "high"
+    },
+    {
+     "name": "Jesse McFarling",
+     "title": "Director - Ford County Special Education Cooperati ...",
+     "where": "district",
+     "source": "http://www.gcmsk12.org/unit-office-staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700044",
+   "name": "Farmington Central CUSD 265",
+   "status": "found",
+   "pages": [
+    "https://www.dist265.com/",
+    "https://www.dist265.com/page/district265-curriculum",
+    "https://www.dist265.com/page/student-services",
+    "https://www.dist265.com/staff"
+   ],
+   "people": [
+    {
+     "name": "TYLER SOUTHWOOD",
+     "title": "Director of Academy",
+     "where": "district",
+     "source": "https://www.dist265.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "POLLY GREENWAY",
+     "title": "Special Ed Coordinator",
+     "where": "district",
+     "source": "https://www.dist265.com/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700045",
+   "name": "Gallatin CUSD 7",
+   "status": "thin_page",
+   "pages": [
+    "http://www.roe20.k12.il.us/"
+   ],
+   "people": [],
+   "note": "title: 'Error 404 (Not Found)!!1'; text: '404. That\u2019s an error. The requested URL / was not found on this server. That\u2019s all we know.'"
+  },
+  {
+   "id": "1700077",
+   "name": "Marengo-Union E Cons D 165",
+   "status": "none_listed",
+   "pages": [
+    "https://www.marengo165.org/",
+    "https://www.marengo165.org/apps/pages/index.jsp?uREC_ID=4473808&type=d&pREC_ID=2751836",
+    "https://www.marengo165.org/apps/pages/index.jsp?uREC_ID=4473810&type=d&pREC_ID=2751841"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700092",
+   "name": "Georgetown-Ridge Farm CUD 4",
+   "status": "found",
+   "pages": [
+    "https://www.grf.k12.il.us/",
+    "https://www.grf.k12.il.us/page/curriculum-and-instruction",
+    "https://www.grf.k12.il.us/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Ashley Vaughn",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.grf.k12.il.us/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700105",
+   "name": "A-C Central CUSD 262",
+   "status": "none_listed",
+   "pages": [
+    "https://www.a-ccentral.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700109",
+   "name": "Ridgeview CUSD 19",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ridgeview19.org/",
+    "https://www.ridgeview19.org/o/ridgeview-cusd-19/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700112",
+   "name": "Streator ESD 44",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ses44.net/",
+    "https://www.ses44.net/board_of_education/school_board_policies/section_3",
+    "https://www.ses44.net/departments",
+    "https://www.ses44.net/departments/finance_and_business_office"
+   ],
+   "people": [],
+   "note": "skip https://www.ses44.net/departments/finance_and_business_office/AdminTeacherCompensationReportFY26: Error; "
+  },
+  {
+   "id": "1700114",
+   "name": "South Central CUD 401",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southcentralschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700123",
+   "name": "Meridian CUSD 15",
+   "status": "none_listed",
+   "pages": [
+    "https://www.meridianhawks.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700126",
+   "name": "Midland CUSD 7",
+   "status": "none_listed",
+   "pages": [
+    "https://www.midland-7.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700178",
+   "name": "De Kalb ROE",
+   "status": "none_listed",
+   "pages": [
+    "https://dekalbcounty.org/calendar-event/roe-board-meeting/",
+    "https://dekalbcounty.org/departments/",
+    "https://dekalbcounty.org/departments/administration-office/",
+    "https://dekalbcounty.org/departments/assessment-office/",
+    "https://dekalbcounty.org/departments/circuit-clerk/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700179",
+   "name": "DuPage ROE",
+   "status": "found",
+   "pages": [
+    "https://www.dupageroe.org/",
+    "https://www.dupageroe.org/o/roe/page/administrators-academy",
+    "https://www.dupageroe.org/page/administrative-collaboratives",
+    "https://www.dupageroe.org/page/administrative-team-cpl",
+    "https://www.dupageroe.org/page/administrators-academy"
+   ],
+   "people": [
+    {
+     "name": "Dr. Beth Sullivan",
+     "title": "Administrator Academy Coordinator",
+     "where": "district",
+     "source": "https://www.dupageroe.org/page/administrators-academy",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Christine Zelaya",
+     "title": "Assistant Director of Professional Development",
+     "where": "district",
+     "source": "https://www.dupageroe.org/page/administrative-team-cpl",
+     "confidence": "high"
+    },
+    {
+     "name": "Paula Kennedy",
+     "title": "Director of School Culture, Climate, SEL & Area 1 SEL Hub",
+     "where": "district",
+     "source": "https://www.dupageroe.org/page/administrative-team-cpl",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Baumbach",
+     "title": "TIDE Program Coordinator",
+     "where": "district",
+     "source": "https://www.dupageroe.org/page/administrative-team-cpl",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700189",
+   "name": "Iroquois/Kankakee ROE",
+   "status": "found",
+   "pages": [
+    "https://i-kan.org/",
+    "https://i-kan.org/professional-learning/professional-development-administrator-academy-and-coaching",
+    "https://i-kan.org/about/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Swank",
+     "title": "SEL Coordinator Lead Social Worker",
+     "where": "I-KAN Schools Regional Alternative Attendance Center (RAAC) and Students All Learning Together (SALT)",
+     "source": "https://i-kan.org/about/staff-directory",
+     "confidence": "medium",
+     "checked": "2026-12-18"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700204",
+   "name": "Rock Island ROE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.riroe.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700220",
+   "name": "Region 05 North Cook ISC 1",
+   "status": "thin_page",
+   "pages": [
+    "https://ncisc.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'ncisc.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website veri'"
+  },
+  {
+   "id": "1700222",
+   "name": "Nippersink SD 2",
+   "status": "found",
+   "pages": [
+    "https://www.nippersinkdistrict2.org/",
+    "https://www.nippersinkdistrict2.org/page/curriculum-department",
+    "https://www.nippersinkdistrict2.org/page/student-services",
+    "https://www.nippersinkdistrict2.org/o/district/page/contact-us",
+    "https://www.nippersinkdistrict2.org/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jackie Miller",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.nippersinkdistrict2.org/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Jen Brunswick",
+     "title": "Assistant Special Education Director",
+     "where": "district",
+     "source": "https://www.nippersinkdistrict2.org/page/student-services",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

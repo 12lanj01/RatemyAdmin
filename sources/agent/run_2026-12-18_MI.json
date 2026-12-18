@@ -1,0 +1,340 @@
+{
+ "state": "MI",
+ "districts": [
+  {
+   "id": "2632220",
+   "name": "South Lake Schools",
+   "status": "found",
+   "pages": [
+    "https://www.solake.org/",
+    "https://www.solake.org/apps/pages/index.jsp?uREC_ID=769469&type=d&pREC_ID=1171331",
+    "https://www.solake.org/apps/staff",
+    "https://www.solake.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Jen Stern",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.solake.org/apps/pages/index.jsp?uREC_ID=769469&type=d&pREC_ID=1171331",
+     "confidence": "high"
+    },
+    {
+     "name": "John Thero",
+     "title": "Director of Instruction",
+     "where": "district",
+     "source": "https://www.solake.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Louna Obeid",
+     "title": "English Learner Coordinator/Teacher",
+     "where": "district",
+     "source": "https://www.solake.org/apps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2632370",
+   "name": "Sparta Area Schools",
+   "status": "found",
+   "pages": [
+    "https://www.spartaschools.org//",
+    "https://www.spartaschools.org/about/departments/",
+    "https://www.spartaschools.org/about/departments/administration/",
+    "https://www.spartaschools.org/about/departments/adult-education/",
+    "https://www.spartaschools.org/about/departments/boardofeducation/"
+   ],
+   "people": [
+    {
+     "name": "Heather Holland",
+     "title": "Director of Adult Education",
+     "where": "district",
+     "source": "https://www.spartaschools.org/about/departments/adult-education/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2632880",
+   "name": "St. Louis Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.stlouisschools.net/",
+    "https://www.stlouisschools.net/o/slps/page/athletics-department"
+   ],
+   "people": [
+    {
+     "name": "Joseph Passalacqua",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.stlouisschools.net/o/slps/page/athletics-department",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2633900",
+   "name": "Trenton Public Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.trentonschools.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.trentonschools.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "2634710",
+   "name": "Vassar Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.vassar.k12.mi.us/",
+    "https://www.vassar.k12.mi.us/o/vmhs/page/hs-counseling-department",
+    "https://www.vassar.k12.mi.us/page/student-support-programs"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2635850",
+   "name": "West Branch-Rose City Area Schools",
+   "status": "found",
+   "pages": [
+    "https://www.wbrc.k12.mi.us/",
+    "https://www.wbrc.k12.mi.us/academics-curriculum/",
+    "https://www.wbrc.k12.mi.us/our-district/central-office/",
+    "https://www.wbrc.k12.mi.us/our-district/special-education/",
+    "https://www.wbrc.k12.mi.us/our-schools/ogemaw-heights-high-school/ohhs-staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Winter",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.wbrc.k12.mi.us/academics-curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Korey Kripli",
+     "title": "Athletic Director",
+     "where": "Ogemaw Heights High School",
+     "source": "https://www.wbrc.k12.mi.us/our-schools/ogemaw-heights-high-school/ohhs-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Klein",
+     "title": "CTE Director",
+     "where": "Ogemaw Heights High School",
+     "source": "https://www.wbrc.k12.mi.us/our-schools/ogemaw-heights-high-school/ohhs-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Timo, Nicol",
+     "title": "Director",
+     "where": "Ogemaw Heights High School",
+     "source": "https://www.wbrc.k12.mi.us/our-schools/ogemaw-heights-high-school/ohhs-staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2636420",
+   "name": "Williamston Community Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.gowcs.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.gowcs.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2680820",
+   "name": "Monroe ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.monroeisd.us/",
+    "https://www.monroeisd.us/buildings/admin/",
+    "https://www.monroeisd.us/buildings/specialed/",
+    "https://www.monroeisd.us/departments/",
+    "https://www.monroeisd.us/departments/buildingsgroundstransportation/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2680900",
+   "name": "Ottawa Area ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oaisd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oaisd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "2680930",
+   "name": "Saginaw ISD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.sisd.com/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "2680985",
+   "name": "Van Buren ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.vbisd.org/",
+    "https://www.vbisd.org/o/se",
+    "https://www.vbisd.org/o/is"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600007",
+   "name": "Harbor Beach Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.hbpirates.org/"
+   ],
+   "people": [
+    {
+     "name": "Mr. Schelke",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.hbpirates.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600012",
+   "name": "St. Ignace Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://stignace.eupschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600100",
+   "name": "Charyl Stockwell Academy",
+   "status": "found",
+   "pages": [
+    "https://www.csaschool.org/",
+    "https://www.csaschool.org/leadership-team",
+    "https://www.csaschool.org/student-leadership",
+    "https://www.csaschool.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Lisa Pick",
+     "title": "Director of Curriculum, Instruction, Assessment & Accountability",
+     "where": "district",
+     "source": "https://www.csaschool.org/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Deborah Skolnik",
+     "title": "CSA District Director of Education Services",
+     "where": "district",
+     "source": "https://www.csaschool.org/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Cynthia Richardson",
+     "title": "Director of the Student Enrichment Program/CSMA Preschool",
+     "where": "Charyl Stockwell Montessori Academy Preschool (CSMA)",
+     "source": "https://www.csaschool.org/leadership-team",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Laurie DeLorenzo",
+     "title": "CSA District Athletic Director",
+     "where": "district",
+     "source": "https://www.csaschool.org/leadership-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600168",
+   "name": "Chandler Park Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://chandlerparkacademy.net/",
+    "https://chandlerparkacademy.net/curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600174",
+   "name": "Detroit Academy of Arts and Sciences",
+   "status": "none_listed",
+   "pages": [
+    "https://www.daasdistrict.org/",
+    "https://www.daasdistrict.org/apps/pages/index.jsp?uREC_ID=4369492&type=d",
+    "https://www.daasdistrict.org/apps/pages/index.jsp?uREC_ID=4369505&type=d&pREC_ID=2571269",
+    "https://www.daasdistrict.org/apps/pages/index.jsp?uREC_ID=4369505&type=d&pREC_ID=2571314",
+    "https://www.daasdistrict.org/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600217",
+   "name": "Oakland International Academy",
+   "status": "none_listed",
+   "pages": [
+    "http://www.oiacademy.net/",
+    "http://www.oiacademy.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600225",
+   "name": "Summit Academy North",
+   "status": "none_listed",
+   "pages": [
+    "https://www.summitacademy.com/district/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600239",
+   "name": "Detroit Service Learning Academy",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation"
+  },
+  {
+   "id": "2600242",
+   "name": "Old Redford Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oradistrict.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oradistrict.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  }
+ ]
+}

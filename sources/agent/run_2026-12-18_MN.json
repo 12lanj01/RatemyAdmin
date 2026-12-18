@@ -1,0 +1,295 @@
+{
+ "state": "MN",
+ "districts": [
+  {
+   "id": "2700043",
+   "name": "Fergus Falls Area Sp. Ed. Coop.",
+   "status": "found",
+   "pages": [
+    "https://www.isd935.org/",
+    "https://www.isd935.org/",
+    "https://www.isd935.org/935_staff/staff_directory",
+    "https://www.isd935.org/our_district/contact_us",
+    "https://www.isd935.org/our_district/staff_directory"
+   ],
+   "people": [
+    {
+     "name": "Ali Braukmann",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.isd935.org/our_district/contact_us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700083",
+   "name": "REGION 4-LAKES COUNTRY SERVICE COOP",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lcsc.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lcsc.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "2700088",
+   "name": "LAKEVIEW SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lakeview2167.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lakeview2167.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2700089",
+   "name": "NRHEG School District",
+   "status": "thin_page",
+   "pages": [
+    "https://nrheg.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'nrheg.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "2700091",
+   "name": "MACCRAY School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.maccray.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.maccray.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "2700092",
+   "name": "Minnesota New Country School",
+   "status": "found",
+   "pages": [
+    "https://www.newcountryschool.com/",
+    "https://www.newcountryschool.com/page/special-education",
+    "https://www.newcountryschool.com/staff?filter=88501"
+   ],
+   "people": [
+    {
+     "name": "Katie Zehowski",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.newcountryschool.com/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Diann Wiederich",
+     "title": "High School Advisor, Special Education, STARRS Coordinator",
+     "where": "district",
+     "source": "https://www.newcountryschool.com/staff?filter=88501",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700099",
+   "name": "YELLOW MEDICINE EAST",
+   "status": "thin_page",
+   "pages": [
+    "https://www.isd2190.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.isd2190.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "2700101",
+   "name": "NORMAN COUNTY EAST SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nce.k12.mn.us/",
+    "https://www.nce.k12.mn.us/page/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700103",
+   "name": "CLEARBROOK-GONVICK SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.clearbrook-gonvick.k12.mn.us/",
+    "https://www.clearbrook-gonvick.k12.mn.us/vnews/display.v/SEC/District%7CAdministration",
+    "https://www.clearbrook-gonvick.k12.mn.us/vnews/display.v/SEC/High%20School%7CSpecial%20Services",
+    "https://www.clearbrook-gonvick.k12.mn.us/vnews/display.v/SEC/District%7CStaff%20Directory"
+   ],
+   "people": [
+    {
+     "name": "Heather Brandt",
+     "title": "American Indian Education Program Coordinator",
+     "where": "district",
+     "source": "https://www.clearbrook-gonvick.k12.mn.us/vnews/display.v/SEC/District%7CStaff%20Directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Chelsey Juberian",
+     "title": "School Readiness Teacher/Coordinator",
+     "where": "district",
+     "source": "https://www.clearbrook-gonvick.k12.mn.us/vnews/display.v/SEC/District%7CStaff%20Directory",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brittany Beckstrand",
+     "title": "Computer Office/HS Admin. Assistant/Testing Coordinator",
+     "where": "district",
+     "source": "https://www.clearbrook-gonvick.k12.mn.us/vnews/display.v/SEC/District%7CStaff%20Directory",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700107",
+   "name": "Greenbush Middle River Schools",
+   "status": "thin_page",
+   "pages": [
+    "https://www.middleriver.k12.mn.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.middleriver.k12.mn.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "2700109",
+   "name": "Long Prairie-Grey Eagle School Dist",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700110",
+   "name": "CEDAR MOUNTAIN SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.cms.mntm.org/",
+    "https://www.cms.mntm.org/american-indian-education-department/",
+    "https://www.cms.mntm.org/index.php/staff-directory/",
+    "https://www.cms.mntm.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Jody Rose",
+     "title": "Daycare Director",
+     "where": "district",
+     "source": "https://www.cms.mntm.org/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mariah Heffner",
+     "title": "Dakota lapi Revitalization Coordinator",
+     "where": "district",
+     "source": "https://www.cms.mntm.org/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700124",
+   "name": "FAIRMONT AREA SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fairmont.k12.mn.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700132",
+   "name": "Red Rock Central School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.redrockcentral.org/",
+    "https://www.redrockcentral.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700133",
+   "name": "DULUTH PUBLIC SCHOOLS ACADEMY",
+   "status": "thin_page",
+   "pages": [
+    "http://duluthedison.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.119:1797555200.360"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'duluthedison.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable c'"
+  },
+  {
+   "id": "2700139",
+   "name": "E.C.H.O. Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.echo.charter.k12.mn.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700148",
+   "name": "GLENVILLE-EMMONS SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.geschools.com/\", waiting until \"domcontentloade"
+  },
+  {
+   "id": "2700152",
+   "name": "Jennings Community School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jenningsclc.org/",
+    "https://www.jenningsclc.org/about-us/our-staff",
+    "https://www.jenningsclc.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700157",
+   "name": "FACE TO FACE ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://f2facademy.org/",
+    "https://f2facademy.org/contact-us/",
+    "https://f2facademy.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Plum",
+     "title": "Academic Director, 7-12 Language Arts",
+     "where": "district",
+     "source": "https://f2facademy.org/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700160",
+   "name": "HIGH SCHOOL FOR RECORDING ARTS",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

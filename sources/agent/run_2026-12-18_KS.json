@@ -1,0 +1,503 @@
+{
+ "state": "KS",
+ "districts": [
+  {
+   "id": "2000035",
+   "name": "Tri County Special Education Coop",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tricounty607.com/",
+    "https://www.tricounty607.com/directory",
+    "https://www.tricounty607.com/instructional-video-para-inservice-",
+    "https://www.tricounty607.com/instructions-to-register-for-infini"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000037",
+   "name": "Doniphan Co Education Coop",
+   "status": "thin_page",
+   "pages": [
+    "https://ksdcec.org/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human\""
+  },
+  {
+   "id": "2000039",
+   "name": "Northeast KS Education Serv Cntr",
+   "status": "none_listed",
+   "pages": [
+    "http://www.keystonelearning.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000040",
+   "name": "Marion County Special Education",
+   "status": "found",
+   "pages": [
+    "https://www.mcsec.org/",
+    "https://www.mcsec.org/",
+    "https://www.mcsec.org/vnews/display.v/SEC/About%20Us%7CCentral%20Office",
+    "https://www.mcsec.org/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Lori Soo Hoo",
+     "title": "Infant Toddler Coordinator",
+     "where": "district",
+     "source": "https://www.mcsec.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Steiner",
+     "title": "Executive Director / Oasis Coordinator",
+     "where": "district",
+     "source": "https://www.mcsec.org/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2000041",
+   "name": "Southeast KS Education Serv Center",
+   "status": "found",
+   "pages": [
+    "https://www.greenbush.org/",
+    "https://www.greenbush.org/ccs/youth-leadership-coaching/",
+    "https://www.greenbush.org/educator-professional-development/",
+    "https://www.greenbush.org/educator-professional-development/curriculum-instruction-and-assessment-leader-forums/",
+    "https://www.greenbush.org/educator-professional-development/leadership-administrative-services/"
+   ],
+   "people": [
+    {
+     "name": "JEANNA SCHEVE",
+     "title": "DIRECTOR OF PROFESSIONAL LEARNING AND SCHOOL IMPROVEMENT",
+     "where": "district",
+     "source": "https://www.greenbush.org/educator-professional-development/curriculum-instruction-and-assessment-leader-forums/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2000042",
+   "name": "Reno County Education Cooperative",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rcec610.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000043",
+   "name": "Sumner Co Educational Services",
+   "status": "none_listed",
+   "pages": [
+    "https://www.d619.org/",
+    "https://www.d619.org/home"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000044",
+   "name": "High Plains Educational Cooperative",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hpec611.net/",
+    "https://www.hpec611.net/central-office-resources",
+    "https://www.hpec611.net/contact-us",
+    "https://www.hpec611.net/staff-directory-fy25"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000045",
+   "name": "Three Lakes Educational Cooperative",
+   "status": "found",
+   "pages": [
+    "https://www.three-lakes.org/",
+    "https://www.three-lakes.org/our-staff/administrative-office"
+   ],
+   "people": [
+    {
+     "name": "Bill Clark",
+     "title": "Executive Director",
+     "where": "district",
+     "source": "https://www.three-lakes.org/our-staff/administrative-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Heiman",
+     "title": "Assistant Director",
+     "where": "district",
+     "source": "https://www.three-lakes.org/our-staff/administrative-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Janine Henry",
+     "title": "ECSE Coordinator",
+     "where": "district",
+     "source": "https://www.three-lakes.org/our-staff/administrative-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2000046",
+   "name": "Northwest KS Educational Serv Cntr",
+   "status": "found",
+   "pages": [
+    "https://www.nkesc.org/",
+    "https://www.nkesc.org/371142_2",
+    "https://www.nkesc.org/405442_2",
+    "https://www.nkesc.org/programs",
+    "https://nkesc.org/401588_2"
+   ],
+   "people": [
+    {
+     "name": "Amy Ricker",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.nkesc.org/371142_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Amity Ihrig",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.nkesc.org/371142_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Maria Benefield",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.nkesc.org/371142_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Mindy Christensen",
+     "title": "Head Start Director",
+     "where": "district",
+     "source": "https://www.nkesc.org/371142_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Carrie Starns",
+     "title": "Early Head Start Director",
+     "where": "district",
+     "source": "https://nkesc.org/401588_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Ostmeyer",
+     "title": "Head Start Assistant Director",
+     "where": "district",
+     "source": "https://nkesc.org/401588_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Abby Stewart",
+     "title": "Staff Development Coordinator",
+     "where": "district",
+     "source": "https://nkesc.org/401588_2",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2000047",
+   "name": "Southwest Kansas Area Cooperative",
+   "status": "found",
+   "pages": [
+    "https://www.skacd.com/",
+    "http://www.skacd.com/departments",
+    "https://www.skacd.com/departments-home",
+    "https://www.skacd.com/leadership",
+    "https://www.skacd.com/secondary-sped"
+   ],
+   "people": [
+    {
+     "name": "Sharon Stockton",
+     "title": "Gifted Education Coordinator",
+     "where": "district",
+     "source": "https://www.skacd.com/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Ewy",
+     "title": "Secondary Coordinator",
+     "where": "district",
+     "source": "https://www.skacd.com/leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2000048",
+   "name": "ANW Special Education Cooperative",
+   "status": "found",
+   "pages": [
+    "https://www.anwcoop.com/",
+    "https://www.anwcoop.com/codirectory",
+    "https://www.anwcoop.com/cohub"
+   ],
+   "people": [
+    {
+     "name": "KORENNE WOLKEN",
+     "title": "Director & Coordinator; Coordinator for Virtual & Gifted",
+     "where": "district",
+     "source": "https://www.anwcoop.com/",
+     "confidence": "high"
+    },
+    {
+     "name": "EMILY WILLIAMS",
+     "title": "Coordinator for Related Service & Erie District",
+     "where": "district",
+     "source": "https://www.anwcoop.com/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2000049",
+   "name": "South Central KS Education Serv Cnt (ORION)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.orioneducation.org/",
+    "https://orioneducation.org/408231_2",
+    "https://orioneducation.org/408232_2",
+    "https://www.orioneducation.org/contact-us",
+    "https://www.orioneducation.org/our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000051",
+   "name": "East Central KS Coop in Educ",
+   "status": "found",
+   "pages": [
+    "https://www.eckce.com/",
+    "https://eckce.com/contact"
+   ],
+   "people": [
+    {
+     "name": "Sara Hoepner",
+     "title": "Director",
+     "where": "district",
+     "source": "https://eckce.com/contact",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2000052",
+   "name": "North Central Kansas Sp. Ed. Coop. Interlocal",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ncksec.net/",
+    "https://www.ncksec.net/325107_2",
+    "https://www.ncksec.net/88760",
+    "https://www.ncksec.net/88760_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000053",
+   "name": "South Central KS Spec Ed Coop",
+   "status": "found",
+   "pages": [
+    "https://www.scksec.com/",
+    "https://www.scksec.com/programs/academic-curriculum-and-instruction",
+    "https://www.scksec.com/staff-directory/administrative-team",
+    "https://www.scksec.com/staff-directory",
+    "https://www.scksec.com/staff-directory/scksec-office-team"
+   ],
+   "people": [
+    {
+     "name": "Dr. Meagan Etheridge",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.scksec.com/staff-directory/administrative-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Ellen McCloskey",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.scksec.com/staff-directory/administrative-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Topaz Krehbiel",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.scksec.com/staff-directory/administrative-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2000347",
+   "name": "Southwest Plains Regional Svc Ctr",
+   "status": "none_listed",
+   "pages": [
+    "https://www.swprsc.org/",
+    "https://www.swprsc.org/events?id=57300848",
+    "https://www.swprsc.org/events?id=62520840"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2000354",
+   "name": "Butler Co Special Education Interlocal",
+   "status": "found",
+   "pages": [
+    "https://bcsbc.org/",
+    "https://bcsbc.org/325822_2",
+    "https://bcsbc.org/administration",
+    "https://bcsbc.org/departments",
+    "https://bcsbc.org/special-education-process-handbook"
+   ],
+   "people": [
+    {
+     "name": "Lisa Arndt",
+     "title": "Assistant Director",
+     "where": "district",
+     "source": "https://bcsbc.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Coons",
+     "title": "Assistant Director",
+     "where": "district",
+     "source": "https://bcsbc.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "April Hilyard",
+     "title": "Director",
+     "where": "district",
+     "source": "https://bcsbc.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Shelley Jonas",
+     "title": "Assistant Director",
+     "where": "district",
+     "source": "https://bcsbc.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Linn",
+     "title": "Assistant Director",
+     "where": "district",
+     "source": "https://bcsbc.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Molly Tallman",
+     "title": "Related Services Coordinator",
+     "where": "district",
+     "source": "https://bcsbc.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2000355",
+   "name": "Central Kansas Cooperative in Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.305ckcie.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.305ckcie.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "2000356",
+   "name": "Beloit Special Education Cooperative",
+   "status": "found",
+   "pages": [
+    "https://www.usd273.org/",
+    "https://www.usd273.org/department-contacts",
+    "https://www.usd273.org/leadership-staff",
+    "https://www.usd273.org/post/usd-273-board-of-education-names-new-director-of-the-beloit-special-education-cooperative",
+    "https://www.usd273.org/special-ed-coop"
+   ],
+   "people": [
+    {
+     "name": "Cassie Kopsa",
+     "title": "Director of the Beloit Special Education Cooperative",
+     "where": "district",
+     "source": "https://www.usd273.org/post/usd-273-board-of-education-names-new-director-of-the-beloit-special-education-cooperative",
+     "confidence": "high"
+    },
+    {
+     "name": "Christie Gerdes",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.usd273.org/department-contacts",
+     "confidence": "high"
+    },
+    {
+     "name": "Christie Gerdes",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.usd273.org/special-ed-coop",
+     "confidence": "high"
+    },
+    {
+     "name": "Charissa Brummer",
+     "title": "Director MCPC",
+     "where": "district",
+     "source": "https://www.usd273.org/department-contacts",
+     "confidence": "high"
+    },
+    {
+     "name": "Brady Dean",
+     "title": "Co-Director/Social Emotional Provider",
+     "where": "district",
+     "source": "https://www.usd273.org/department-contacts",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Karen MacCrory",
+     "title": "Co-Director/School Readiness Parents as Teachers",
+     "where": "district",
+     "source": "https://www.usd273.org/department-contacts",
+     "confidence": "high",
+     "checked": "2026-12-18",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}
