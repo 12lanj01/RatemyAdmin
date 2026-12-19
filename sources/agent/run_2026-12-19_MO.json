@@ -1926,6 +1926,581 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2927520",
+   "name": "SALISBURY R-IV",
+   "status": "found",
+   "pages": [
+    "https://www.salisbury.k12.mo.us/",
+    "https://www.salisbury.k12.mo.us/staff"
+   ],
+   "people": [
+    {
+     "name": "KATRINA STEWART",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.salisbury.k12.mo.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "MITCHELL GREEN",
+     "title": "Technology Director/Athletic Director",
+     "where": "High School",
+     "source": "https://www.salisbury.k12.mo.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "ROBIN GEBHARDT",
+     "title": "K-6 Principal/ Federal Programs Director",
+     "where": "Elementary School",
+     "source": "https://www.salisbury.k12.mo.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "CHRISTINA BALL",
+     "title": "School Counselor/ K-6 Test Coordinator",
+     "where": "Elementary School",
+     "source": "https://www.salisbury.k12.mo.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2928290",
+   "name": "SILEX R-I",
+   "status": "found",
+   "pages": [
+    "https://www.silex.k12.mo.us/",
+    "https://www.silex.k12.mo.us/staff"
+   ],
+   "people": [
+    {
+     "name": "REBECCA PRALLE",
+     "title": "Special Education Director/HS Softball Head Coach",
+     "where": "district",
+     "source": "https://www.silex.k12.mo.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "TONY FRANCIS",
+     "title": "Activities Director/P.E./HS Boys Head Basketball Coach/Head Golf Coach",
+     "where": "district",
+     "source": "https://www.silex.k12.mo.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2928360",
+   "name": "SLATER",
+   "status": "found",
+   "pages": [
+    "https://www.slaterschools.net/",
+    "https://www.slaterschools.net/staff"
+   ],
+   "people": [
+    {
+     "name": "JACKIE MARSHALL",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.slaterschools.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "JOEY GOCHENOUR",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.slaterschools.net/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2928680",
+   "name": "SOUTHWEST LIVINGSTON CO. R-I",
+   "status": "found",
+   "pages": [
+    "https://www.southwestr1.org/",
+    "https://www.southwestr1.org/staff"
+   ],
+   "people": [
+    {
+     "name": "KYLE LARSON",
+     "title": "History/Athletic Director",
+     "where": "district",
+     "source": "https://www.southwestr1.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2929130",
+   "name": "ST. ELIZABETH R-IV",
+   "status": "found",
+   "pages": [
+    "https://www.ste.k12.mo.us/",
+    "https://www.ste.k12.mo.us/staff"
+   ],
+   "people": [
+    {
+     "name": "SHEILA HECKEMEYER",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.ste.k12.mo.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2930750",
+   "name": "VAN BUREN R-I",
+   "status": "found",
+   "pages": [
+    "https://www.vanburen.k12.mo.us/",
+    "https://www.vanburen.k12.mo.us/athletics-home",
+    "https://www.vanburen.k12.mo.us/central-office",
+    "https://www.vanburen.k12.mo.us/special-education-and-federal-progr"
+   ],
+   "people": [
+    {
+     "name": "Shelley Dougherty",
+     "title": "K-12 Special Education Director",
+     "where": "district",
+     "source": "https://www.vanburen.k12.mo.us/special-education-and-federal-progr",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2931920",
+   "name": "WHEATLAND R-II",
+   "status": "found",
+   "pages": [
+    "https://www.wheatlandschool.com/",
+    "https://www.wheatlandschool.com/staff"
+   ],
+   "people": [
+    {
+     "name": "Pat Dougherty",
+     "title": "Athletic Director - HS",
+     "where": "district",
+     "source": "https://www.wheatlandschool.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2931950",
+   "name": "WHEATON R-III",
+   "status": "found",
+   "pages": [
+    "https://www.wheatonschools.org/",
+    "https://www.wheatonschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "ROBERT CREEKMORE",
+     "title": "Student Services Director/Homeless Liaison",
+     "where": "district",
+     "source": "https://www.wheatonschools.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "SEAN CRANE",
+     "title": "Athletic Director / Social Studies",
+     "where": "Jr/Sr High",
+     "source": "https://www.wheatonschools.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2932110",
+   "name": "HENRY CO. R-I",
+   "status": "found",
+   "pages": [
+    "https://www.henrycountyr1.k12.mo.us/",
+    "https://www.henrycountyr1.k12.mo.us/athletics",
+    "https://www.henrycountyr1.k12.mo.us/contact"
+   ],
+   "people": [
+    {
+     "name": "Nancy Rhoads",
+     "title": "Activities Director",
+     "where": "Windsor High School",
+     "source": "https://www.henrycountyr1.k12.mo.us/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2932250",
+   "name": "WINSTON R-VI",
+   "status": "found",
+   "pages": [
+    "https://winstonredbirds.org/",
+    "https://winstonredbirds.org/directory/"
+   ],
+   "people": [
+    {
+     "name": "Nichole Polley",
+     "title": "Special Education Process Coordinator",
+     "where": "district",
+     "source": "https://winstonredbirds.org/directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Alan Koch",
+     "title": "Athletic/Activities Director",
+     "where": "district",
+     "source": "https://winstonredbirds.org/directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2900016",
+   "name": "GENESIS SCHOOL INC.",
+   "status": "found",
+   "pages": [
+    "https://www.genesisschool.org/",
+    "https://www.genesisschool.org/apps/staff/",
+    "https://www.genesisschool.org/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Kevin Wilson",
+     "title": "Director of Counseling",
+     "where": "district",
+     "source": "https://www.genesisschool.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2900586",
+   "name": "ST. LOUIS LANG IMMERSION SCH",
+   "status": "found",
+   "pages": [
+    "https://www.sllis.org/",
+    "https://www.sllis.org/page/curriculum",
+    "https://www.sllis.org/page/sllis-leadership"
+   ],
+   "people": [
+    {
+     "name": "Samantha Shiver",
+     "title": "Special Programs Director",
+     "where": "district",
+     "source": "https://www.sllis.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Beth Williams",
+     "title": "Process Coordinator",
+     "where": "district",
+     "source": "https://www.sllis.org/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2900606",
+   "name": "LAFAYETTE PREPARATORY ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://lafayetteprep.org/",
+    "https://lafayetteprep.org/staff/governing-board/",
+    "https://lafayetteprep.org/admissions/curriculum/",
+    "https://lafayetteprep.org/lpas-student-supports-highlighted-on-kmov/",
+    "https://lafayetteprep.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2912450",
+   "name": "SPRING BLUFF R-XV",
+   "status": "found",
+   "pages": [
+    "https://www.springbluffpirates.com/",
+    "https://www.springbluffpirates.com/staff"
+   ],
+   "people": [
+    {
+     "name": "KALLIE DACE",
+     "title": "Director of Student Services / Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.springbluffpirates.com/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "CHASE HALL",
+     "title": "P.E./Athletic Director",
+     "where": "district",
+     "source": "https://www.springbluffpirates.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "JOAN HELLEBUSCH",
+     "title": "Process Coordinator",
+     "where": "district",
+     "source": "https://www.springbluffpirates.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2913260",
+   "name": "GREEN FOREST R-II",
+   "status": "found",
+   "pages": [
+    "https://www.gfr2.k12.mo.us/",
+    "https://www.gfr2.k12.mo.us/staff",
+    "https://www.gfr2.k12.mo.us/article/3672487"
+   ],
+   "people": [
+    {
+     "name": "Brooke Adams",
+     "title": "Physical Education/Athletic Director",
+     "where": "district",
+     "source": "https://www.gfr2.k12.mo.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2926670",
+   "name": "RIVERVIEW GARDENS",
+   "status": "found",
+   "pages": [
+    "https://www.rgsd.k12.mo.us/",
+    "https://www.rgsd.k12.mo.us/staff",
+    "https://www.rgsd.k12.mo.us/o/rghs/page/rghs-athletics",
+    "https://www.rgsd.k12.mo.us/events?id=67607102",
+    "https://www.rgsd.k12.mo.us/events?id=67608452"
+   ],
+   "people": [
+    {
+     "name": "Tonya Ross",
+     "title": "ELA CURRICULUM COORDINATOR",
+     "where": "district",
+     "source": "https://www.rgsd.k12.mo.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiffany Hunter",
+     "title": "Exec Dir of Assessment",
+     "where": "district",
+     "source": "https://www.rgsd.k12.mo.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Deirdre Liddell",
+     "title": "Executive Director of School, Student and Community Support",
+     "where": "district",
+     "source": "https://www.rgsd.k12.mo.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Zac Thurwalker",
+     "title": "Athletic Director",
+     "where": "Riverview Gardens High School",
+     "source": "https://www.rgsd.k12.mo.us/o/rghs/page/rghs-athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2907120",
+   "name": "CAPE GIRARDEAU 63",
+   "status": "found",
+   "pages": [
+    "https://www.capetigers.com/",
+    "https://www.capetigers.com/staff",
+    "https://www.capetigers.com/page/special-education",
+    "https://www.capetigers.com/page/special-services-department",
+    "https://www.capetigers.com/page/technology-department"
+   ],
+   "people": [
+    {
+     "name": "NICHOLAS CATO",
+     "title": "Secondary Academic Services Coordinator",
+     "where": "district",
+     "source": "https://www.capetigers.com/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2905940",
+   "name": "BROOKFIELD R-III",
+   "status": "found",
+   "pages": [
+    "https://www.brookfieldr3.org/",
+    "https://www.brookfieldr3.org/employee-directory",
+    "https://www.brookfieldr3.org/districtathletics",
+    "https://www.brookfieldr3.org/assessmentplan",
+    "https://www.brookfieldr3.org/schoolboarddirectory"
+   ],
+   "people": [
+    {
+     "name": "Denise Carlson",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.brookfieldr3.org/employee-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Carey Smith",
+     "title": "LCACTC Director",
+     "where": "LCACTC",
+     "source": "https://www.brookfieldr3.org/employee-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Shane Thudium",
+     "title": "LCACTC Adult Education Coordinator",
+     "where": "LCACTC",
+     "source": "https://www.brookfieldr3.org/employee-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Stevens",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.brookfieldr3.org/districtathletics",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2929250",
+   "name": "ST. JAMES R-I",
+   "status": "found",
+   "pages": [
+    "https://www.stjschools.org/",
+    "https://www.stjschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "CHAD SHOCKLEY",
+     "title": "Athletics/Activities Director",
+     "where": "district",
+     "source": "https://www.stjschools.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "AMANDA GIBSON",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.stjschools.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "CHARLYNN GRAY",
+     "title": "Process Coordinator",
+     "where": "district",
+     "source": "https://www.stjschools.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "LAURA JONES",
+     "title": "Process Coordinator",
+     "where": "district",
+     "source": "https://www.stjschools.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "KATI CRAFT",
+     "title": "504 Coordinator and Psychological Examiner",
+     "where": "district",
+     "source": "https://www.stjschools.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "LISA HARTLEY",
+     "title": "Curriculum and Assessment Director",
+     "where": "district",
+     "source": "https://www.stjschools.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "DEBORAH HALE",
+     "title": "KVC Process Coordinator",
+     "where": "district",
+     "source": "https://www.stjschools.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2919230",
+   "name": "LONE JACK C-6",
+   "status": "found",
+   "pages": [
+    "https://www.lonejackc6.net/",
+    "https://www.lonejackc6.net/staff",
+    "https://www.lonejackc6.net/page/leadership"
+   ],
+   "people": [
+    {
+     "name": "ZACH BRADY",
+     "title": "District Athletic/Activities Director",
+     "where": "district",
+     "source": "https://www.lonejackc6.net/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

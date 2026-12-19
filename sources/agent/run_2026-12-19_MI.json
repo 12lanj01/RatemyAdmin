@@ -1658,6 +1658,327 @@
    ],
    "people": [],
    "note": "title: '404 Error: Page Not Found'; text: 'ERROR: PAGE NOT FOUND 404 This page isn\u2019t available. Go to Homepage'"
+  },
+  {
+   "id": "2600245",
+   "name": "West Village Academy",
+   "status": "found",
+   "pages": [
+    "https://www.westvillageacademy.org/",
+    "https://www.westvillageacademy.org/pages/contact",
+    "https://www.westvillageacademy.org/pages/staff"
+   ],
+   "people": [
+    {
+     "name": "Dr. Tania Danforth",
+     "title": "Curriculum Leader/Testing Coordinator",
+     "where": "district",
+     "source": "https://www.westvillageacademy.org/pages/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Michelle Smiley",
+     "title": "Head of Intervention",
+     "where": "district",
+     "source": "https://www.westvillageacademy.org/pages/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600250",
+   "name": "Marshall Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.marshallacademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600251",
+   "name": "Burton Glen Charter Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/burtonglen/en/pages/default.aspx",
+    "https://www.nhaschools.com/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600252",
+   "name": "Grand Rapids Child Discovery Center",
+   "status": "found",
+   "pages": [
+    "https://www.childdiscoverycenter.org/",
+    "https://childdiscoverycenter.org/leadership-and-staff-directory",
+    "https://www.childdiscoverycenter.org/curriculum-overview",
+    "https://www.childdiscoverycenter.org/leadership-and-governance",
+    "https://www.childdiscoverycenter.org/leadership-and-staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Sarah Cooper",
+     "title": "Pedagogista & Instructional Leader",
+     "where": "district",
+     "source": "https://childdiscoverycenter.org/leadership-and-staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600254",
+   "name": "Walton Charter Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/walton-charter-academy",
+    "https://www.nhaschools.com/schools/walton-charter-academy/leadership",
+    "https://www.nhaschools.com/schools/walton-charter-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600262",
+   "name": "Metro Charter Academy",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: Navigation to \"http://www.nhaschools.com/schools/metro-charter-academy/en\" is interrupted by another navigati"
+  },
+  {
+   "id": "2600263",
+   "name": "Canton Charter Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/canton/en/pages/default.aspx",
+    "https://www.nhaschools.com/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600265",
+   "name": "Grand Traverse Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mygta.us/",
+    "https://www.mygta.us/page/current-positions-available"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600267",
+   "name": "Arts and Technology Academy of Pontiac",
+   "status": "none_listed",
+   "pages": [
+    "https://www.atappontiac.com/",
+    "https://www.atappontiac.com/about-us/administration-and-leadership-organizational-chart",
+    "https://www.atappontiac.com/student-life/student-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600269",
+   "name": "Presque Isle Academy",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.presqueisleacademy.com/\", waiting until \"domcon"
+  },
+  {
+   "id": "2600270",
+   "name": "Creative Montessori Academy",
+   "status": "found",
+   "pages": [
+    "https://creative-montessori.com/",
+    "https://creative-montessori.com/parents-students/staff-directory/",
+    "https://creative-montessori.com/why-choose-cma/beyond-the-curriculum/latchkey/",
+    "https://creative-montessori.com/why-choose-cma/beyond-the-curriculum/student-activities/",
+    "https://creative-montessori.com/why-choose-cma/curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Nick Stage",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://creative-montessori.com/parents-students/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Allison Goroni",
+     "title": "EL Coordinator",
+     "where": "district",
+     "source": "https://creative-montessori.com/parents-students/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlee Floyd",
+     "title": "Director",
+     "where": "district",
+     "source": "https://creative-montessori.com/parents-students/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600271",
+   "name": "Warrendale Charter Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/warrendale-charter-academy",
+    "https://www.nhaschools.com/schools/warrendale-charter-academy/leadership",
+    "https://www.nhaschools.com/schools/warrendale-charter-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600273",
+   "name": "Arts Academy in the Woods",
+   "status": "none_listed",
+   "pages": [
+    "https://artsacad.net/",
+    "https://artsacad.net/about-aaw/special-services/",
+    "https://artsacad.net/curriculum/",
+    "https://artsacad.net/curriculum/middle-school/",
+    "https://artsacad.net/curriculum/teacher-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600275",
+   "name": "Battle Creek Area Learning Center",
+   "status": "none_listed",
+   "pages": [
+    "https://calhounhs.org/",
+    "http://calhounhs.org/contact",
+    "https://calhounhs.org/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600277",
+   "name": "Trillium Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.trilliumacademy.us/",
+    "https://www.trilliumacademy.us/index.php/home/our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600278",
+   "name": "Detroit Merit Charter Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/detroit-merit-charter-academy",
+    "https://www.nhaschools.com/schools/detroit-merit-charter-academy/leadership",
+    "https://www.nhaschools.com/schools/detroit-merit-charter-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600280",
+   "name": "Michigan School for the Deaf",
+   "status": "found",
+   "pages": [
+    "https://www.michiganschoolforthedeaf.org/",
+    "https://www.michiganschoolforthedeaf.org/o/michigan-school-for-the-deaf/page/athletics",
+    "https://www.michiganschoolforthedeaf.org/page/administrative-team",
+    "https://www.michiganschoolforthedeaf.org/page/special-education-resources",
+    "https://www.michiganschoolforthedeaf.org/page/student-services"
+   ],
+   "people": [
+    {
+     "name": "Kara Deschler",
+     "title": "Supervisor Of Special Education",
+     "where": "district",
+     "source": "https://www.michiganschoolforthedeaf.org/page/administrative-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Alvin Shaw",
+     "title": "RCA Supervisor",
+     "where": "district",
+     "source": "https://www.michiganschoolforthedeaf.org/page/administrative-team",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Lindsay Lantagne",
+     "title": "Athletics/Activities Director",
+     "where": "district",
+     "source": "https://www.michiganschoolforthedeaf.org/o/michigan-school-for-the-deaf/page/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600281",
+   "name": "Merritt Academy",
+   "status": "found",
+   "pages": [
+    "https://www.merritt-academy.org/",
+    "https://www.merritt-academy.org/index.php/merritt-academy-school-staff/merritt-academy-administrative-team",
+    "https://www.merritt-academy.org/index.php/merritt-academy-school-staff/merritt-academy-student-services",
+    "https://www.merritt-academy.org/index.php/contact-merritt-academy"
+   ],
+   "people": [
+    {
+     "name": "Kyle Hyde",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.merritt-academy.org/index.php/merritt-academy-school-staff/merritt-academy-administrative-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600283",
+   "name": "Mt. Clemens Montessori Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://mtclemensmontessori.com/",
+    "https://mtclemensmontessori.com/contact-us/",
+    "https://mtclemensmontessori.com/pages/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600284",
+   "name": "Bradford Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://bradfordacademy.com/",
+    "https://bradfordacademy.com/personal-curriculum/",
+    "https://bradfordacademy.com/why-choose-bradford/k-6-curriculum/",
+    "https://bradfordacademy.com/why-choose-bradford/special-education/",
+    "https://bradfordacademy.com/contact/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

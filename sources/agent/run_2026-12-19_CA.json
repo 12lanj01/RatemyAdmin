@@ -1883,6 +1883,383 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0642350",
+   "name": "Wheatland Union High",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wheatlandhigh.org/",
+    "https://www.wheatlandhigh.org/page/district-administration",
+    "https://www.wheatlandhigh.org/page/english-department",
+    "https://www.wheatlandhigh.org/page/foreign-language-department",
+    "https://www.wheatlandhigh.org/page/math-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0642580",
+   "name": "Laytonville Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lusd.us/",
+    "https://www.lusd.us/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0642810",
+   "name": "Wilsona Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.wilsonasd.org/en-US",
+    "https://www.wilsonasd.org/en-US/pages/0cfb4c10-09f3-4cc7-91fc-ecb5a69bce8f"
+   ],
+   "people": [
+    {
+     "name": "Yanira Garibay",
+     "title": "ELOP Coordinator",
+     "where": "district",
+     "source": "https://www.wilsonasd.org/en-US/pages/0cfb4c10-09f3-4cc7-91fc-ecb5a69bce8f",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Mejia",
+     "title": "Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.wilsonasd.org/en-US/pages/0cfb4c10-09f3-4cc7-91fc-ecb5a69bce8f",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0643200",
+   "name": "Wright Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.wrightesd.org/",
+    "https://www.wrightesd.org/17566_1",
+    "https://www.wrightesd.org/58842_2",
+    "https://www.wrightesd.org/58843_2",
+    "https://www.wrightesd.org/13758_4"
+   ],
+   "people": [
+    {
+     "name": "Virginia DiGirolamo",
+     "title": "Director of Educational Services",
+     "where": "district",
+     "source": "https://www.wrightesd.org/58843_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0643410",
+   "name": "Yreka Union High",
+   "status": "found",
+   "pages": [
+    "https://www.yuhsd.net/",
+    "https://www.yuhsd.net/District/37-Special-Education.html"
+   ],
+   "people": [
+    {
+     "name": "Josh Car",
+     "title": "Director of Categorical Programs, Yreka Adult School",
+     "where": "Yreka Adult School",
+     "source": "https://www.yuhsd.net/District/37-Special-Education.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Maria Haywood",
+     "title": "YUHSD Director of Psychological Services / Special Education",
+     "where": "district",
+     "source": "https://www.yuhsd.net/District/37-Special-Education.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0691013",
+   "name": "Kings County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kingscoe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.kingscoe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "0691015",
+   "name": "Lassen County Office of Education",
+   "status": "found",
+   "pages": [
+    "https://www.lcoe.org/",
+    "https://lcoe.org/",
+    "https://www.lcoe.org/Services/Departments/Administration/index.html",
+    "https://www.lcoe.org/Services/Departments/Business-Services/LCAP/index.html",
+    "https://www.lcoe.org/Services/Departments/District-Support/index.html"
+   ],
+   "people": [
+    {
+     "name": "Bobbie Kirkpatrick",
+     "title": "Director of District Support & Continuous Improvement",
+     "where": "district",
+     "source": "https://www.lcoe.org/Services/Departments/District-Support/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Jodi Neuenschwander",
+     "title": "Director of District Support & Continuous Improvement",
+     "where": "district",
+     "source": "https://www.lcoe.org/Services/Departments/District-Support/index.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0691018",
+   "name": "Marin County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.marinschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.marinschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0691029",
+   "name": "San Bernardino County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sbcss.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sbcss.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0691031",
+   "name": "San Joaquin County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sjcoe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sjcoe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0691034",
+   "name": "Santa Barbara County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sbceo.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sbceo.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0691040",
+   "name": "Sonoma County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.scoe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.scoe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0691042",
+   "name": "Sutter County Office of Education",
+   "status": "found",
+   "pages": [
+    "https://www.sutter.k12.ca.us/",
+    "https://www.sutter.k12.ca.us/Departments/%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8BSchool-Based-Medi-Cal-Administrative-Activities/S-B--Invoice-Training/index.html",
+    "https://www.sutter.k12.ca.us/Departments/%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8BSchool-Based-Medi-Cal-Administrative-Activities/SMAA-FAQ/index.html",
+    "https://www.sutter.k12.ca.us/Departments/%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8BSchool-Based-Medi-Cal-Administrative-Activities/SMAA-Forms/index.html",
+    "https://www.sutter.k12.ca.us/Departments/%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8BSchool-Based-Medi-Cal-Administrative-Activities/index.html"
+   ],
+   "people": [
+    {
+     "name": "Caitlin Kinney",
+     "title": "Region 3 LEC SMAA Coordinator",
+     "where": "district",
+     "source": "https://www.sutter.k12.ca.us/Departments/%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8BSchool-Based-Medi-Cal-Administrative-Activities/index.html",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0691043",
+   "name": "Tehama County Department of Education",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tehamaschools.org/",
+    "https://www.tehamaschools.org/Services/Administrative-Services/Business-Services/Business-and-Non-instructional-Operations/index.html",
+    "https://www.tehamaschools.org/Services/Administrative-Services/Business-Services/Chart-of-Accounts/index.html",
+    "https://www.tehamaschools.org/Services/Administrative-Services/Business-Services/District-Fiscal-Services/index.html",
+    "https://www.tehamaschools.org/Services/Administrative-Services/Business-Services/Escape-Online/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0691049",
+   "name": "Yolo County Office of Education",
+   "status": "found",
+   "pages": [
+    "https://www.ycoe.org/",
+    "https://www.ycoe.org/About/Leadership-Team/index.html",
+    "https://www.ycoe.org/Divisions/Administrative-Services/External-Business-Services/Attendance/index.html",
+    "https://www.ycoe.org/Divisions/Administrative-Services/External-Business-Services/CALPADS/index.html",
+    "https://www.ycoe.org/Divisions/Administrative-Services/External-Business-Services/District-Forms/index.html"
+   ],
+   "people": [
+    {
+     "name": "Jenny Pinedo",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.ycoe.org/About/Leadership-Team/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Shannon McClarin",
+     "title": "Director of Early Childhood Education",
+     "where": "district",
+     "source": "https://www.ycoe.org/About/Leadership-Team/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Cathie Irwin",
+     "title": "Director, Prevention and Wellness",
+     "where": "district",
+     "source": "https://www.ycoe.org/About/Leadership-Team/index.html",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Marlene Hernandez",
+     "title": "Head Start Site Coordinator",
+     "where": "district",
+     "source": "https://www.ycoe.org/About/Leadership-Team/index.html",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Connie Luna",
+     "title": "Early Head Start/Head Start Site Coordinator",
+     "where": "district",
+     "source": "https://www.ycoe.org/About/Leadership-Team/index.html",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Maria Robles",
+     "title": "Head Start Site Coordinator",
+     "where": "district",
+     "source": "https://www.ycoe.org/About/Leadership-Team/index.html",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sandra Hernandez",
+     "title": "Head Start Site Coordinator",
+     "where": "district",
+     "source": "https://www.ycoe.org/About/Leadership-Team/index.html",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0691090",
+   "name": "Mariposa County Office of Education",
+   "status": "found",
+   "pages": [
+    "https://www.mcusd.org/",
+    "https://mcusd.org/District/Department/3-Educational-Services",
+    "https://www.mcusd.org/",
+    "https://www.mcusd.org/District/Department/1-Business-Services",
+    "https://www.mcusd.org/District/Department/18-School-Board"
+   ],
+   "people": [
+    {
+     "name": "Stormi Smith",
+     "title": "Educational Services Coordinator",
+     "where": "district",
+     "source": "https://mcusd.org/District/Department/3-Educational-Services",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lori Vegely",
+     "title": "TUPE Coordinator / Student Attendance and Welfare TOSA",
+     "where": "district",
+     "source": "https://mcusd.org/District/Department/3-Educational-Services",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0691136",
+   "name": "Aromas - San Juan Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.asjusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.asjusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0691137",
+   "name": "Big Oak Flat-Groveland Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://qqwin4dn.com/",
+    "https://qqwin4dn.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600037",
+   "name": "Ferndale Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ferndalek12.org/",
+    "https://www.ferndalek12.org/departments",
+    "https://www.ferndalek12.org/district-administration",
+    "https://www.ferndalek12.org/public-hearing-regarding-the-suffic"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602010",
+   "name": "Alpaugh Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.alpaughusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.alpaughusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
   }
  ]
 }

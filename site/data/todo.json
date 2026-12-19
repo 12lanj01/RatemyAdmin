@@ -2520,6 +2520,30 @@
 "hasSup": false
 },
 {
+"st": "AZ",
+"lid": "0400849",
+"name": "EAGLE College Prep Harmony LLC (91170)",
+"web": "http://eagleprep.org/arizona/phoenix-south",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0409734",
+"name": "Arizona Department of Juvenile Corrections (8326)",
+"web": "http://adjc.az.gov/",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "BI",
 "lid": "5900027",
 "name": "Flandreau Indian Boarding School",
@@ -5132,6 +5156,102 @@
 "ai"
 ],
 "schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691013",
+"name": "Kings County Office of Education",
+"web": "http://www.kingscoe.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691018",
+"name": "Marin County Office of Education",
+"web": "http://www.marinschools.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691029",
+"name": "San Bernardino County Office of Education",
+"web": "http://www.sbcss.k12.ca.us",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691031",
+"name": "San Joaquin County Office of Education",
+"web": "http://www.sjcoe.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691034",
+"name": "Santa Barbara County Office of Education",
+"web": "http://www.sbceo.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691040",
+"name": "Sonoma County Office of Education",
+"web": "http://www.scoe.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691136",
+"name": "Aromas - San Juan Unified",
+"web": "http://www.asjusd.org",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602010",
+"name": "Alpaugh Unified",
+"web": "http://www.alpaughusd.org",
+"why": [
+"ai"
+],
+"schools": 2,
 "blockedSchools": 0,
 "hasSup": false
 },
@@ -9424,6 +9544,30 @@
 "lid": "1732770",
 "name": "Princeville CUSD 326",
 "web": "http://www.princeville326.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1734290",
+"name": "Rochelle Twp HSD 212",
+"web": "http://www.rthsd212.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1734710",
+"name": "Roselle SD 12",
+"web": "http://www.sd12.org/",
 "why": [
 "ai"
 ],
@@ -19021,6 +19165,18 @@
 },
 {
 "st": "NJ",
+"lid": "3405610",
+"name": "Freehold Regional High School District",
+"web": "http://www.frhsd.com",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
 "lid": "3409330",
 "name": "Mahwah Township Public School District",
 "web": "http://www.mahwah.k12.nj.us",
@@ -20026,6 +20182,18 @@
 "schools": 0,
 "blockedSchools": 0,
 "hasSup": false
+},
+{
+"st": "NJ",
+"lid": "3480364",
+"name": "Northern Region Educational Services Commission",
+"web": "http://www.nresc.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": true
 },
 {
 "st": "NM",
@@ -22312,6 +22480,30 @@
 "lid": "3600986",
 "name": "GIRLS PREPARATORY CHARTER SCHOOL OF THE BRONX",
 "web": "http://www.excellenceschools.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3601027",
+"name": "DR RICHARD IZQUIERDO HEALTH AND SCIENCE CHARTER SCHOOL",
+"web": "http://www.healthscienceschool.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3601029",
+"name": "BEDFORD STUYVESANT NEW BEGINNINGS CHARTER SCHOOL",
+"web": "http://www.bsnbcs.org",
 "why": [
 "ai"
 ],
@@ -24616,6 +24808,18 @@
 "lid": "3900344",
 "name": "Summit Academy Alternative LearnersWarren Middle & Secondary",
 "web": "http://summitacademies.org/schools/warren-middle-secondary/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3900350",
+"name": "Summit Academy-Youngstown",
+"web": "http://summitacademies.org/schools/youngstown-elementary/",
 "why": [
 "ai"
 ],
@@ -28140,6 +28344,90 @@
 "hasSup": false
 },
 {
+"st": "PA",
+"lid": "4280030",
+"name": "McKeesport Area Technology Center",
+"web": "http://www.mckasd.net",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4280050",
+"name": "Steel Center for Career and Technical Education",
+"web": "http://www.steelcentertech.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4280080",
+"name": "Greater Altoona Career and Technology Center",
+"web": "http://www.gactc.edu",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4280090",
+"name": "Bucks County Technical High School",
+"web": "http://www.bcths.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4280220",
+"name": "Connellsville Area Career & Technical Center",
+"web": "http://www.casdfalcons.org/schools/ctc.php",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4280250",
+"name": "Huntingdon County Career and Technology Center",
+"web": "http://www.hcctc.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4280260",
+"name": "Career Technology Center of Lackawanna County",
+"web": "http://www.ctclc.edu",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "SC",
 "lid": "4501440",
 "name": "Charleston 01",
@@ -31426,6 +31714,18 @@
 "schools": 1,
 "blockedSchools": 0,
 "hasSup": true
+},
+{
+"st": "TX",
+"lid": "4829370",
+"name": "MATAGORDA ISD",
+"web": "http://www.matagordaisd.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
 },
 {
 "st": "UT",

@@ -1382,6 +1382,258 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "1733300",
+   "name": "Red Bud CUSD 132",
+   "status": "none_listed",
+   "pages": [
+    "https://www.redbud132.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1733420",
+   "name": "Rich Twp HSD 227",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rich227.org/",
+    "https://www.rich227.org/o/rthsd/page/contact-us-1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1734290",
+   "name": "Rochelle Twp HSD 212",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rthsd212.org/"
+   ],
+   "people": [],
+   "note": "title: 'Reconnect Your Domain | Wix.com'; text: \"Create a Website This domain isn't connected to a site If this domain is yours, head to the Domains page in your Wix dashboard. Dreaming of your own domain? Cla\""
+  },
+  {
+   "id": "1734710",
+   "name": "Roselle SD 12",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sd12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sd12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1734870",
+   "name": "Rossville-Alvin CUSD 7",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://rossville.k12.il.us/\", waiting until \"domcontentloa"
+  },
+  {
+   "id": "1735160",
+   "name": "Salem SD 111",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://www.salem111.com/\nCall log:\nnavigating to \"http://www.salem111.com/\", w"
+  },
+  {
+   "id": "1735820",
+   "name": "Seneca CCSD 170",
+   "status": "found",
+   "pages": [
+    "https://www.sgs170.org/",
+    "https://www.sgs170.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Rachel Cialoni",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.sgs170.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1736210",
+   "name": "Shiloh Village SD 85",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shi85.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1736360",
+   "name": "Silvis SD 34",
+   "status": "none_listed",
+   "pages": [
+    "https://www.silvisrockets.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1736610",
+   "name": "Southeastern CUSD 337",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southeastern337.com/",
+    "https://www.southeastern337.com/district/administrator_and_teacher_salary_and_benefits",
+    "https://www.southeastern337.com/district/special_services",
+    "https://www.southeastern337.com/contact_us",
+    "https://www.southeastern337.com/district/contact_district_office"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1736640",
+   "name": "South Fork SD 14",
+   "status": "found",
+   "pages": [
+    "https://www.southforkschools.com/",
+    "https://www.southforkschools.com/vnews/display.v/SEC/District%7CAdministration"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Ippolito",
+     "title": "Athletic Director SIS Coordinator",
+     "where": "district",
+     "source": "https://www.southforkschools.com/vnews/display.v/SEC/District%7CAdministration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1737380",
+   "name": "St Joseph CCSD 169",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stjoe.k12.il.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1737650",
+   "name": "Steeleville CUSD 138",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1737830",
+   "name": "Stewardson-Strasburg CUD 5A",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stew-stras.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1738070",
+   "name": "Woodland CUSD 5",
+   "status": "none_listed",
+   "pages": [
+    "https://www.woodland5.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1738370",
+   "name": "Sunnybrook SD 171",
+   "status": "found",
+   "pages": [
+    "https://www.sd171.org/",
+    "https://www.sd171.org/138656_2",
+    "https://www.sd171.org/138766_2",
+    "https://www.sd171.org/139762_2",
+    "https://www.sd171.org/257223_3"
+   ],
+   "people": [
+    {
+     "name": "Julianne Greene",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.sd171.org/138656_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1738400",
+   "name": "Sunset Ridge SD 29",
+   "status": "found",
+   "pages": [
+    "https://www.sunsetridge29.org/",
+    "https://www.sunsetridge29.org/13852_4",
+    "https://www.sunsetridge29.org/13901_4",
+    "https://www.sunsetridge29.org/13904_4",
+    "https://www.sunsetridge29.org/40353_3"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Evans",
+     "title": "Director of Student Services and 504 Coordinator",
+     "where": "district",
+     "source": "https://www.sunsetridge29.org/13901_4",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1739630",
+   "name": "Century CUSD 100",
+   "status": "none_listed",
+   "pages": [
+    "https://www.centuryschool100.com/",
+    "https://www.centuryschool100.com/school/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1740530",
+   "name": "Wallace CCSD 195",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wallacegs.org/",
+    "https://www.wallacegs.org/academics-technology/special-education-student-services",
+    "https://www.wallacegs.org/required-postingsnotices/destruction-of-temporary-special-education-records-information",
+    "https://www.wallacegs.org/covid-19-information/covid-19-2020-2021/remote-learning-instruction-request",
+    "https://www.wallacegs.org/covid-19-information/covid-19-2021-2022/full-remote-instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1740650",
+   "name": "Waltonville CUSD 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wcusd1.org/",
+    "https://www.wcusd1.org/vnews/display.v/SEC/District%7CAdministration",
+    "https://www.wcusd1.org/vnews/display.v/SEC/High%20School%7CGuidance%20Department",
+    "https://www.wcusd1.org/vnews/display.v/SEC/High%20School%7CGuidance%20Department%3E%3ECareer%20%26%20Military%20Information",
+    "https://www.wcusd1.org/vnews/display.v/SEC/High%20School%7CGuidance%20Department%3E%3EDual%20Credit/Dual%20Enrollment%20Information"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

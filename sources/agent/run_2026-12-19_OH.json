@@ -1526,6 +1526,317 @@
    ],
    "people": [],
    "note": "title: ''; text: '404 Not Found. We can not find the page you are looking for.'"
+  },
+  {
+   "id": "3900348",
+   "name": "Summit Academy School?Dayton",
+   "status": "none_listed",
+   "pages": [
+    "https://summitacademies.org/dayton/",
+    "https://summitacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900350",
+   "name": "Summit Academy-Youngstown",
+   "status": "thin_page",
+   "pages": [
+    "http://summitacademies.org/schools/youngstown-elementary/"
+   ],
+   "people": [],
+   "note": "title: ''; text: '404 Not Found. We can not find the page you are looking for.'"
+  },
+  {
+   "id": "3900361",
+   "name": "Summit Academy Secondary School - Middletown",
+   "status": "none_listed",
+   "pages": [
+    "https://summitacademies.org/blog/2021/02/02/middletown-secondary-student-artists-work-showcased-at-juried-art-show/",
+    "https://summitacademies.org/academics/curriculum-approach/",
+    "https://summitacademies.org/about-us/our-team/",
+    "https://summitacademies.org/academics/technology/",
+    "https://summitacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900366",
+   "name": "Rittman Academy",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.rittmanacademy.org/\", waiting until \"domcontent"
+  },
+  {
+   "id": "3900381",
+   "name": "Capital City Career Prep High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.careerprepschool.org/capital-city"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900385",
+   "name": "Schnee Learning Center",
+   "status": "none_listed",
+   "pages": [
+    "https://www.schneelearningcenter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900396",
+   "name": "Zenith Academy",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://zenithacademy.org/zan.html\", waiting until \"domcont"
+  },
+  {
+   "id": "3900399",
+   "name": "Phoenix Village Academy Primary 2 dba Wings Academy 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wingsacademies.org/",
+    "https://www.wingsacademies.org/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900428",
+   "name": "Maritime Academy of Toledo The",
+   "status": "found",
+   "pages": [
+    "https://www.maritimeacademy.us//",
+    "https://www.maritimeacademy.us/student-portal/staffdirectory/",
+    "https://www.maritimeacademy.us/aboutus/staffdirectory/"
+   ],
+   "people": [
+    {
+     "name": "Emily Rice",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.maritimeacademy.us/aboutus/staffdirectory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jacob Lofton",
+     "title": "Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.maritimeacademy.us/aboutus/staffdirectory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900435",
+   "name": "Midnimo Cross Cultural Middle School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://edsolns.ncoesc.org/midnimo\", waiting until \"domcont"
+  },
+  {
+   "id": "3900441",
+   "name": "Horizon Science Academy-Cincinnati",
+   "status": "none_listed",
+   "pages": [
+    "https://www.horizoncincy.org/",
+    "https://www.horizoncincy.org/apps/pages/index.jsp?uREC_ID=2779965&type=d&pREC_ID=2271743",
+    "https://www.horizoncincy.org/apps/contact/",
+    "https://www.horizoncincy.org/apps/pages/index.jsp?uREC_ID=2637276&type=d&pREC_ID=2746608",
+    "https://www.horizoncincy.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900444",
+   "name": "Horizon Science Academy-Dayton",
+   "status": "none_listed",
+   "pages": [
+    "https://es.horizondayton.org/",
+    "https://es.horizondayton.org/apps/pages/index.jsp?uREC_ID=2780058&type=d&pREC_ID=2269400",
+    "https://es.horizondayton.org/apps/contact/",
+    "https://es.horizondayton.org/apps/pages/index.jsp?uREC_ID=2627390&type=d&pREC_ID=2746811",
+    "https://es.horizondayton.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900448",
+   "name": "Gem City Career Prep High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.careerprepschool.org/gem-city"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900451",
+   "name": "Horizon Science Academy-Springfield",
+   "status": "none_listed",
+   "pages": [
+    "https://www.horizonspringfield.org/",
+    "https://www.horizonspringfield.org/apps/pages/index.jsp?uREC_ID=2779946&type=d&pREC_ID=2273012",
+    "https://www.horizonspringfield.org/apps/contact/",
+    "https://www.horizonspringfield.org/apps/pages/index.jsp?uREC_ID=2641713&type=d&pREC_ID=2740412",
+    "https://www.horizonspringfield.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900454",
+   "name": "Horizon Science Academy-Denison Middle School",
+   "status": "found",
+   "pages": [
+    "https://www.horizondenison.org/",
+    "https://www.horizondenison.org/apps/pages/index.jsp?uREC_ID=2637831&type=d&pREC_ID=2768940",
+    "https://www.horizondenison.org/apps/contact/",
+    "https://www.horizondenison.org/apps/pages/index.jsp?uREC_ID=2635696&type=d&pREC_ID=2730137",
+    "https://www.horizondenison.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Donna Bort",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.horizondenison.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900457",
+   "name": "Bennett Venture Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/bennett-venture-academy",
+    "https://www.nhaschools.com/schools/bennett-venture-academy/leadership",
+    "https://www.nhaschools.com/schools/bennett-venture-academy/leadership/principal-video",
+    "https://www.nhaschools.com/schools/bennett-venture-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900467",
+   "name": "Stambaugh Charter Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/stambaugh-charter-academy",
+    "https://www.nhaschools.com/schools/stambaugh-charter-academy/leadership",
+    "https://www.nhaschools.com/schools/stambaugh-charter-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900470",
+   "name": "Horizon Science Academy-Cleveland Middle School",
+   "status": "found",
+   "pages": [
+    "https://www.hsaes.org/",
+    "https://www.hsaes.org/apps/contact/",
+    "https://www.hsaes.org/apps/pages/index.jsp?uREC_ID=2641263&type=d&pREC_ID=2741143",
+    "https://www.hsaes.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Rabar Ali",
+     "title": "CTE & IT Coordinator",
+     "where": "Horizon Science Academy Cleveland Elementary School",
+     "source": "https://www.hsaes.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lori Lilllard",
+     "title": "ISS Coordinator",
+     "where": "Horizon Science Academy Cleveland Elementary School",
+     "source": "https://www.hsaes.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900474",
+   "name": "Westside Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westside-academy.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900488",
+   "name": "Greater Ohio Virtual School",
+   "status": "found",
+   "pages": [
+    "https://www.mygovs.com/",
+    "https://www.mygovs.com/about/leadership-staff",
+    "https://www.mygovs.com/academics/vla-curriculum",
+    "https://www.mygovs.com/current-students/student-services"
+   ],
+   "people": [
+    {
+     "name": "Greg Finke",
+     "title": "Testing Coordinator & Graduation Pathways",
+     "where": "district",
+     "source": "https://www.mygovs.com/about/leadership-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Duggan",
+     "title": "Transition Coordinator & Intervention Specialist (Part Time)",
+     "where": "district",
+     "source": "https://www.mygovs.com/about/leadership-staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jackie Rusche",
+     "title": "Mental Health Coordinator",
+     "where": "district",
+     "source": "https://www.mygovs.com/current-students/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Grace Hill",
+     "title": "Resource Coordinator",
+     "where": "district",
+     "source": "https://www.mygovs.com/current-students/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Billy Simms",
+     "title": "Work Force Development Coordinator",
+     "where": "district",
+     "source": "https://www.mygovs.com/current-students/student-services",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }
