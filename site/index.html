@@ -233,6 +233,18 @@ body.sheeted{padding-bottom:52vh}
 button.linkbtn[data-rate]{border:1.5px solid var(--blue);border-radius:99px;padding:4px 14px;text-decoration:none;font-size:13.5px}
 button.linkbtn[data-rate]:hover{background:var(--blue);color:var(--bg)}
 .rvh{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:18px 0 6px;font-family:Inter,sans-serif}.rvh:first-child{margin-top:0}
+.rvgrp{font:800 22px/1.1 "Inter Tight",Inter,sans-serif;margin:26px 0 12px;color:var(--ink)}.rvgrp:first-child{margin-top:4px}
+.rvsec{border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:0 0 10px;background:var(--bg)}
+.rvsec>.rvh,.rvsec summary .rvh{display:flex;align-items:center;gap:8px;margin:0}
+.rvsec>.rvh+div,.rvsec>.rvh+input{margin-top:6px}.rvsec .revitem:first-child{padding-top:8px}.rvsec .revitem:last-child{padding-bottom:4px}
+.rvn{font:600 12px/1.6 Inter,sans-serif;letter-spacing:0;padding:0 8px;border-radius:99px;background:var(--land);color:var(--mute)}.rvn:empty{display:none}.rvn.hot{background:var(--hl);color:#fff}
+details.rvsec{background:var(--soft);border-color:transparent}details.rvsec[open]{background:var(--bg);border-color:var(--line)}
+details.rvsec>summary{list-style:none;cursor:pointer;display:grid;gap:2px;padding-right:28px;position:relative;min-height:28px}details.rvsec>summary::-webkit-details-marker{display:none}
+details.rvsec>summary::after{content:"";position:absolute;right:4px;top:8px;width:8px;height:8px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);transition:transform .15s}
+details.rvsec[open]>summary::after{transform:rotate(-135deg);top:12px}
+.rvnote{font-size:13px;color:var(--mute)}details.rvsec[open]>summary{margin-bottom:6px}
+.hist .revitem{padding:10px 0}.rvnote{font-weight:400}#revLive .revitem{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:center}#revLive .revitem>.btns{grid-column:2;grid-row:1/span 2;margin:0!important}
+@media(prefers-reduced-motion:reduce){details.rvsec>summary::after{transition:none}}
 .rpbox{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px;font-size:13px}.rpbox b{width:100%;font-weight:600}.rpbox button:not(.tiny){font:500 13px Inter,sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:4px 10px;cursor:pointer}.rpbox button:not(.tiny):hover{border-color:var(--blue)}
 .ppage{padding-block:28px 64px}
 .prose{max-width:720px;line-height:1.65;font-size:16px}.prose h1{font-size:clamp(30px,5vw,42px);line-height:1.1;margin-bottom:10px}.prose h2{font-size:20px;margin:28px 0 8px}
@@ -3268,16 +3280,11 @@ async function conStats(){
   }catch(e){console.error(e);el.innerHTML=""}
 }
 async function conReview(){
-  $("cBody").innerHTML=`<h3 class="rvh">Comments held by the automatic check</h3><div id="revHeld"><p class="sub">Loading…</p></div>
-  <h3 class="rvh">Reported comments</h3><div id="revRep"><p class="sub">Loading…</p></div>
-  <h3 class="rvh">Messages</h3><div id="revMsg"><p class="sub">Loading…</p></div>
-  <h3 class="rvh">Unusual activity</h3><div id="revOdd"><p class="sub">Loading…</p></div>
-  <h3 class="rvh">Additions and corrections</h3><div id="revAdd"><p class="sub">Loading…</p></div>
-  <h3 class="rvh">Past decisions</h3><input class="tin" id="revQ" placeholder="Search by name, school or state" aria-label="Search past decisions" style="max-width:340px;margin:4px 0 10px"><div id="revPast"><p class="sub">Loading…</p></div>
-  <h3 class="rvh">On the site from approvals</h3><p class="sub" style="margin:0 0 8px">Approved additions, corrections and moves, newest first. Undo takes one back off the site.</p><div id="revLive"><p class="sub">Loading…</p></div>
-  <h3 class="rvh">The daily moderator's recent decisions</h3><div id="revMod"><p class="sub">Loading…</p></div>`;
-  await Promise.all([loadHeld(),loadReported(),loadMessages(),loadAdditions(),loadModLog(),loadOdd(),loadLive()]);revCount();conStats();
+  $("cBody").innerHTML=`<h2 class="rvgrp">Needs your attention</h2><section class="rvsec"><h3 class="rvh">Comments held by the automatic check<span class="rvn" data-for="revHeld"></span></h3><div id="revHeld"><p class="sub">Loading…</p></div></section><section class="rvsec"><h3 class="rvh">Reported comments<span class="rvn" data-for="revRep"></span></h3><div id="revRep"><p class="sub">Loading…</p></div></section><section class="rvsec"><h3 class="rvh">Messages<span class="rvn" data-for="revMsg"></span></h3><div id="revMsg"><p class="sub">Loading…</p></div></section><section class="rvsec"><h3 class="rvh">Unusual activity<span class="rvn" data-for="revOdd"></span></h3><div id="revOdd"><p class="sub">Loading…</p></div></section><section class="rvsec"><h3 class="rvh">Additions and corrections<span class="rvn" data-for="revAdd"></span></h3><div id="revAdd"><p class="sub">Loading…</p></div></section>
+  <h2 class="rvgrp">History</h2><p class="sub" style="margin:-4px 0 10px">Click a heading to open it.</p><details class="rvsec hist"><summary><span class="rvh">Past decisions<span class="rvn" data-for="revPast"></span></span><span class="rvnote">Additions and corrections you or the moderator decided</span></summary><input class="tin" id="revQ" placeholder="Search by name, school or state" aria-label="Search past decisions" style="max-width:340px;margin:10px 0 4px"><div id="revPast"><p class="sub">Loading…</p></div></details><details class="rvsec hist"><summary><span class="rvh">On the site from approvals<span class="rvn" data-for="revLive"></span></span><span class="rvnote">Approved changes now showing. Undo takes one back off the site.</span></summary><div id="revLive"><p class="sub">Loading…</p></div></details><details class="rvsec hist"><summary><span class="rvh">The daily moderator’s recent decisions<span class="rvn" data-for="revMod"></span></span><span class="rvnote">What the moderator did each morning, and why</span></summary><div id="revMod"><p class="sub">Loading…</p></div></details>`;
+  await Promise.all([loadHeld(),loadReported(),loadMessages(),loadAdditions(),loadModLog(),loadOdd(),loadLive()]);revCount();conStats();rvCounts();
 }
+function rvCounts(){document.querySelectorAll(".rvn[data-for]").forEach(b=>{const el=$(b.dataset.for);if(!el)return;const n=el.querySelectorAll(":scope>.revitem").length;b.textContent=n;b.classList.toggle("hot",n>0&&!b.closest(".hist"))})}
 // a pile-on: many new ratings on one person in a few days, or a run of one-star ratings. Ratings can't be linked
 // to the person who gave them (on purpose), so this looks at each administrator, not at visitors.
 async function loadOdd(){
