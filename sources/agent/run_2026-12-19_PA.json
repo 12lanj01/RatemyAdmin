@@ -2478,6 +2478,496 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.ctclc.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4280280",
+   "name": "Lebanon County Career and Technology Center",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lcctc.edu//",
+    "https://www.lcctc.edu/about-us/administration/",
+    "https://www.lcctc.edu/programs-curriculums/",
+    "https://www.lcctc.edu/programs-curriculums/architecture/",
+    "https://www.lcctc.edu/programs-curriculums/architecture/carpentry/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4280290",
+   "name": "Lehigh Career and Technical Institute",
+   "status": "found",
+   "pages": [
+    "https://www.lcti.org/",
+    "https://www.lcti.org/contact/"
+   ],
+   "people": [
+    {
+     "name": "Matthew Zampetti",
+     "title": "Director of Career & Technical Education",
+     "where": "district",
+     "source": "https://www.lcti.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kathie Murray",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.lcti.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Regina Naradko",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.lcti.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sandra Joseph",
+     "title": "Supervisor of Career & Technical Education & Special Education",
+     "where": "district",
+     "source": "https://www.lcti.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Faust",
+     "title": "Supervisor of Career & Technical Education",
+     "where": "district",
+     "source": "https://www.lcti.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jamie Carr",
+     "title": "Supervisor of Career & Technical Education",
+     "where": "district",
+     "source": "https://www.lcti.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Patrick Maley",
+     "title": "Supervisor of Career & Technical Education",
+     "where": "district",
+     "source": "https://www.lcti.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Barto",
+     "title": "School to Career Coordinator",
+     "where": "district",
+     "source": "https://www.lcti.org/contact/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4280300",
+   "name": "Wilkes-Barre Area Career & Technical Center",
+   "status": "found",
+   "pages": [
+    "http://www.wbactc.org/",
+    "http://www.wbactc.org/admin.html"
+   ],
+   "people": [
+    {
+     "name": "Ms. Amy Patton",
+     "title": "Curriculum and Instruction Coordinator",
+     "where": "district",
+     "source": "http://www.wbactc.org/admin.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Gail Holby, MSN, BSRN",
+     "title": "Practical Nursing Director/Coordinator",
+     "where": "district",
+     "source": "http://www.wbactc.org/admin.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Annie Barsh",
+     "title": "PN Assistant Nursing Director",
+     "where": "district",
+     "source": "http://www.wbactc.org/admin.html",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4280310",
+   "name": "Mercer County Career Center",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mercerccc.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4280320",
+   "name": "Monroe Career and Technical Institute",
+   "status": "thin_page",
+   "pages": [
+    "https://www.monroecti.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.monroecti.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "4280330",
+   "name": "Central Montco Technical HS",
+   "status": "found",
+   "pages": [
+    "https://www.cmths.org/",
+    "https://www.cmths.org/special-education",
+    "https://www.cmths.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Kendall Wilson",
+     "title": "Coordinator of Student and Behavioral Supports",
+     "where": "district",
+     "source": "https://www.cmths.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Kathy Slattery",
+     "title": "Coordinator of Work Based Learning",
+     "where": "district",
+     "source": "https://www.cmths.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Michele Ruhl",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.cmths.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4280340",
+   "name": "Eastern Center for Arts and Technology",
+   "status": "thin_page",
+   "pages": [
+    "https://www.eastech.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.eastech.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "4280360",
+   "name": "Western Montgomery Career and Technology Center",
+   "status": "thin_page",
+   "pages": [
+    "https://www.westerncenter.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.westerncenter.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "4280370",
+   "name": "Bethlehem Area Vocational-Technical School",
+   "status": "found",
+   "pages": [
+    "http://bethlehemavts.org/",
+    "https://bethlehemavts.org/?page_id=1154"
+   ],
+   "people": [
+    {
+     "name": "Dana Huber",
+     "title": "Supervisor of Lifelong Learning",
+     "where": "district",
+     "source": "https://bethlehemavts.org/?page_id=1154",
+     "confidence": "high"
+    },
+    {
+     "name": "Janelle Schaeffer",
+     "title": "Supervisor of CTE Programs",
+     "where": "district",
+     "source": "https://bethlehemavts.org/?page_id=1154",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenifer Stilgenbauer",
+     "title": "Supervisor of Adult Education",
+     "where": "district",
+     "source": "https://bethlehemavts.org/?page_id=1154",
+     "confidence": "high"
+    },
+    {
+     "name": "Tracy Snyder",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://bethlehemavts.org/?page_id=1154",
+     "confidence": "high"
+    },
+    {
+     "name": "Craig Mosser",
+     "title": "Instructor Fast Track Coordinator",
+     "where": "district",
+     "source": "https://bethlehemavts.org/?page_id=1154",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4280380",
+   "name": "Career Institute of Technology",
+   "status": "none_listed",
+   "pages": [
+    "https://www.citvt.com/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4280400",
+   "name": "Somerset County Technology Center",
+   "status": "none_listed",
+   "pages": [
+    "https://sctc.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4280420",
+   "name": "SUN Area Technical Institute",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sun-tech.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4280430",
+   "name": "Venango Technology Center",
+   "status": "thin_page",
+   "pages": [
+    "https://www.vtc1.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.vtc1.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4280440",
+   "name": "Warren County Area Vocational-Technical School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wcsdpa.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4280450",
+   "name": "Mon Valley Career and Technology Center",
+   "status": "none_listed",
+   "pages": [
+    "https://monvalleyctc.org/",
+    "https://www.monvalleyctc.org/directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4280460",
+   "name": "Western Area Career and Technology Center",
+   "status": "found",
+   "pages": [
+    "https://www.wactc.net/",
+    "https://www.wactc.net/contacts/",
+    "https://www.wactc.net/programs/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Kimberly Cowden",
+     "title": "Perkins Coordinator/Career Counselor",
+     "where": "district",
+     "source": "https://www.wactc.net/programs/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Janet McClain",
+     "title": "Adult Education/Financial Aid Coordinator",
+     "where": "district",
+     "source": "https://www.wactc.net/programs/staff-directory/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4280470",
+   "name": "Central Westmoreland Career and Technology Center",
+   "status": "found",
+   "pages": [
+    "https://www.cwctc.org/",
+    "https://www.cwctc.org/index.php/administration/",
+    "https://www.cwctc.org/index.php/student-services-2/",
+    "https://www.cwctc.org/index.php/staff-directory-2/"
+   ],
+   "people": [
+    {
+     "name": "Rain-O\u2019Dell, Donna",
+     "title": "Supervisor of Workforce Education",
+     "where": "district",
+     "source": "https://www.cwctc.org/index.php/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Deluca, Michelle",
+     "title": "Adult Education Coordinator",
+     "where": "district",
+     "source": "https://www.cwctc.org/index.php/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Szymkiewicz, Darcy",
+     "title": "Assistant Director of Career & Technical Education",
+     "where": "district",
+     "source": "https://www.cwctc.org/index.php/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Szymkiewicz, Darcy",
+     "title": "Director of Career & Technical Education",
+     "where": "district",
+     "source": "https://www.cwctc.org/index.php/staff-directory-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ponsonby, Paige",
+     "title": "Supervisor of Workforce Education",
+     "where": "district",
+     "source": "https://www.cwctc.org/index.php/staff-directory-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Grindle, Debbie",
+     "title": "Cooperative Education Coordinator",
+     "where": "district",
+     "source": "https://www.cwctc.org/index.php/staff-directory-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Bartlow, Taylor",
+     "title": "Workforce Education Coordinator",
+     "where": "district",
+     "source": "https://www.cwctc.org/index.php/staff-directory-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Long, Mark",
+     "title": "Workforce Ed Coordinator",
+     "where": "district",
+     "source": "https://www.cwctc.org/index.php/staff-directory-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ewing, Luke",
+     "title": "Workforce Education Coordinator",
+     "where": "district",
+     "source": "https://www.cwctc.org/index.php/staff-directory-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stoup, April",
+     "title": "Workforce Education Coordinator",
+     "where": "district",
+     "source": "https://www.cwctc.org/index.php/staff-directory-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Testa, Joshua",
+     "title": "Assistant Director of Career & Technical Education",
+     "where": "district",
+     "source": "https://www.cwctc.org/index.php/staff-directory-2/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lehnhardt, Kenneth",
+     "title": "Construction Trades Instructor/Work based Learning Coordinator",
+     "where": "district",
+     "source": "https://www.cwctc.org/index.php/staff-directory-2/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Miller, Brandon",
+     "title": "Construction Trades Instructor/Work Based Learning Coordinator",
+     "where": "district",
+     "source": "https://www.cwctc.org/index.php/staff-directory-2/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Richards, Christine",
+     "title": "Restoration & Design Instructor/Work Based Learning Coordinator",
+     "where": "district",
+     "source": "https://www.cwctc.org/index.php/staff-directory-2/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Walter, Terri",
+     "title": "Culinary Arts Instructor/Workbased Learning Coordinator",
+     "where": "district",
+     "source": "https://www.cwctc.org/index.php/staff-directory-2/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4280480",
+   "name": "Eastern Westmoreland Career and Technology Center",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ewctc.net/",
+    "https://www.ewctc.net/186169_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4280490",
+   "name": "Northern Westmoreland Career and Technology Center",
+   "status": "thin_page",
+   "pages": [
+    "https://northwmctc.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'northwmctc.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "4280491",
+   "name": "Northumberland County Career and Technology Center",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ncavts.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ncavts.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
   }
  ]
 }

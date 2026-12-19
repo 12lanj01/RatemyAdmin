@@ -2804,6 +2804,104 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2700105",
+   "name": "BELGRADE-BROOTEN-ELROSA SCHOOL DIST",
+   "status": "found",
+   "pages": [
+    "https://www.bbejaguars.org/",
+    "https://www.bbejaguars.org/staff-directory",
+    "https://www.bbejaguars.org/student-services"
+   ],
+   "people": [
+    {
+     "name": "Alyssa Zacharias",
+     "title": "Jagways Coordinator / SEL Teacher",
+     "where": "district",
+     "source": "https://www.bbejaguars.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2738880",
+   "name": "Esko Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.esko.k12.mn.us/",
+    "https://www.esko.k12.mn.us/staff_directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2717880",
+   "name": "LANCASTER PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.lancaster.k12.mn.us/",
+    "https://www.lancaster.k12.mn.us/staff-classroom-details/school-board",
+    "https://www.lancaster.k12.mn.us/staff-classroom-details/all-staff-directory",
+    "https://www.lancaster.k12.mn.us/activities-athletics",
+    "https://www.lancaster.k12.mn.us/staff-classroom-details/administrationstaff"
+   ],
+   "people": [
+    {
+     "name": "Mark Bernstrom",
+     "title": "Activities Director",
+     "where": "district",
+     "source": "https://www.lancaster.k12.mn.us/activities-athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700093",
+   "name": "PACT CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.pactcharter.org/",
+    "https://www.pactcharter.org/staff-directory",
+    "https://www.pactcharter.org/425744_2",
+    "https://www.pactcharter.org/curriculum-instruction",
+    "https://www.pactcharter.org/leadership-governance"
+   ],
+   "people": [
+    {
+     "name": "Dr. Teresa Widen",
+     "title": "Executive Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.pactcharter.org/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenelle Moehn",
+     "title": "Assistant Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.pactcharter.org/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Hannah Scholten",
+     "title": "MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.pactcharter.org/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "AnnaRae Klopfer",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.pactcharter.org/425744_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

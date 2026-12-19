@@ -1634,6 +1634,242 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "1740740",
+   "name": "Warren CUSD 205",
+   "status": "thin_page",
+   "pages": [
+    "https://205warren.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: '205warren.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1740890",
+   "name": "Warsaw CUSD 316",
+   "status": "none_listed",
+   "pages": [
+    "https://www.warsawschool.com/",
+    "https://www.warsawschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1740920",
+   "name": "Lowpoint-Washburn CUSD 21",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://washburn.k12.il.us/\", waiting until \"domcontentload"
+  },
+  {
+   "id": "1741010",
+   "name": "District 50 Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.d50schools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1741040",
+   "name": "Washington SD 52",
+   "status": "found",
+   "pages": [
+    "https://www.d52schools.com/",
+    "https://www.d52schools.com/page/curriculum-programs",
+    "https://www.d52schools.com/page/student-services",
+    "https://www.d52schools.com/article/3256695"
+   ],
+   "people": [
+    {
+     "name": "Becky Hopkins",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.d52schools.com/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1741280",
+   "name": "Waverly CUSD 6",
+   "status": "found",
+   "pages": [
+    "https://www.wsd6.org/",
+    "https://www.wsd6.org/apps/pages/index.jsp?uREC_ID=4436078&type=d&pREC_ID=2677534",
+    "https://www.wsd6.org/apps/pages/index.jsp?uREC_ID=4436389&type=d&pREC_ID=2677796",
+    "https://www.wsd6.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Scott Hendricks",
+     "title": "JH/HS Principal & Athletic Director",
+     "where": "Jr. High / High School",
+     "source": "https://www.wsd6.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1741360",
+   "name": "Wayne City CUSD 100",
+   "status": "none_listed",
+   "pages": [
+    "https://www.waynecity100.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1741700",
+   "name": "West Northfield SD 31",
+   "status": "thin_page",
+   "pages": [
+    "https://www.district31.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.district31.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1741750",
+   "name": "West Washington Co CUD 10",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/a/okawvillek12.org/district10/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1742060",
+   "name": "Wethersfield CUSD 230",
+   "status": "none_listed",
+   "pages": [
+    "https://www.geese230.com/",
+    "https://www.geese230.com/page/guidance-department",
+    "https://www.geese230.com/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1742240",
+   "name": "North Greene CUSD 3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.northgreene.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1742660",
+   "name": "Winchester CUSD 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.winchesterschools.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1742690",
+   "name": "Windsor CUSD 1",
+   "status": "none_listed",
+   "pages": [
+    "https://windsorcusd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1742900",
+   "name": "Winthrop Harbor SD 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.whsd1.org/",
+    "https://www.whsd1.org/apps/pages/index.jsp?uREC_ID=1753311&type=d",
+    "https://www.whsd1.org/apps/pages/index.jsp?uREC_ID=1786900&type=d&pREC_ID=2731484",
+    "https://www.whsd1.org/apps/pages/index.jsp?uREC_ID=1787526&type=d&pREC_ID=1961958",
+    "https://www.whsd1.org/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1742960",
+   "name": "Wolf Branch SD 113",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wbsd113.org/",
+    "https://www.wbsd113.org/page/special-education",
+    "https://www.wbsd113.org/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1743890",
+   "name": "Zion-Benton Twp HSD 126",
+   "status": "thin_page",
+   "pages": [
+    "https://www.zb126.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.zb126.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1700065",
+   "name": "Saunemin CCSD 438",
+   "status": "none_listed",
+   "pages": [
+    "https://www.saunemin.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700103",
+   "name": "New Holland-Middletown ED 88",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhm88.com/",
+    "https://www.nhm88.com/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700120",
+   "name": "Lostant CUSD 425",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lostantcomets.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700218",
+   "name": "Prairie Crossing Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://prairiecrossingcharterschool.org/",
+    "https://prairiecrossingcharterschool.org/curriculum/",
+    "https://prairiecrossingcharterschool.org/curriculum/assessments/",
+    "https://prairiecrossingcharterschool.org/curriculum/band/",
+    "https://prairiecrossingcharterschool.org/curriculum/before-after-school-programs/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

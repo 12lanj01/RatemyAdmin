@@ -1877,6 +1877,287 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3601053",
+   "name": "ACADEMY OF THE CITY CHARTER SCHOOL",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601054",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL - BED STUY 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601055",
+   "name": "WEST BUFFALO CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westbuffalocharter.org/",
+    "https://www.westbuffalocharter.org/Academics/Special-Education",
+    "https://www.westbuffalocharter.org/Staff-Directory/Curriculum-Extension-Teachers",
+    "https://www.westbuffalocharter.org/Contact-Us",
+    "https://www.westbuffalocharter.org/Staff-Directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601057",
+   "name": "URBAN DOVE TEAM CHARTER SCHOOL IV",
+   "status": "none_listed",
+   "pages": [
+    "https://urbandove.org/",
+    "https://urbandove.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601059",
+   "name": "LAUNCH EXPEDITIONARY LEARNING CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.launchschool.net/\nCall log:\nnavigating to \"http://www.launchschool.n"
+  },
+  {
+   "id": "3601060",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-COBBLE HILL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601061",
+   "name": "NEW DAWN CHARTER HIGH SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://newdawncharterschools.org/brooklyn/",
+    "https://newdawncharterschools.org/school-leadership",
+    "https://newdawncharterschools.org/brooklyn/staff-directory-brooklyn-campus/",
+    "https://newdawncharterschools.org/contact",
+    "https://newdawncharterschools.org/queens/staff-directory-queens-campus/"
+   ],
+   "people": [
+    {
+     "name": "Alliyah Dookie",
+     "title": "Internship Coordinator",
+     "where": "New Dawn Charter High School (Brooklyn)",
+     "source": "https://newdawncharterschools.org/brooklyn/staff-directory-brooklyn-campus/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kevin Naitram",
+     "title": "Internship Coordinator",
+     "where": "New Dawn Charter High School (Brooklyn)",
+     "source": "https://newdawncharterschools.org/brooklyn/staff-directory-brooklyn-campus/",
+     "confidence": "high"
+    },
+    {
+     "name": "Daneil Chambers",
+     "title": "Internship Coordinator",
+     "where": "New Dawn Charter High School (Brooklyn)",
+     "source": "https://newdawncharterschools.org/brooklyn/staff-directory-brooklyn-campus/",
+     "confidence": "high"
+    },
+    {
+     "name": "Diamond Onomake",
+     "title": "Lead School Counselor",
+     "where": "New Dawn Charter High School (Brooklyn)",
+     "source": "https://newdawncharterschools.org/brooklyn/staff-directory-brooklyn-campus/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Clintonia Coleman",
+     "title": "College and Career Readiness Coordinator",
+     "where": "New Dawn Charter High School II (Queens)",
+     "source": "https://newdawncharterschools.org/queens/staff-directory-queens-campus/",
+     "confidence": "high"
+    },
+    {
+     "name": "Emara Grainger",
+     "title": "College and Career Readiness Coordinator",
+     "where": "New Dawn Charter High School II (Queens)",
+     "source": "https://newdawncharterschools.org/queens/staff-directory-queens-campus/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sanman Thapa",
+     "title": "Lead Counselor",
+     "where": "New Dawn Charter High School II (Queens)",
+     "source": "https://newdawncharterschools.org/queens/staff-directory-queens-campus/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601062",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-WILLIAMSBURG",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601063",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-BED STUY 2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601064",
+   "name": "BEGINNING WITH CHILDREN CHARTER SCHOOL II",
+   "status": "none_listed",
+   "pages": [
+    "https://bwccs2.org/",
+    "https://bwccs2.org/elementary-overview/elementary-programs/elementary-core-curriculum/",
+    "https://bwccs2.org/elementary-overview/elementary-programs/elementary-student-supports/",
+    "https://bwccs2.org/middle-overview/middle-programs/middle-student-supports/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601065",
+   "name": "URBAN DOVE TEAM CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.urbandove.org/\", waiting until \"domcontentloade"
+  },
+  {
+   "id": "3601066",
+   "name": "CHILDREN'S AID COLLEGE PREPARATORY CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://www.childrensaidcollegeprep.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.childrensaidcollegeprep.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed '"
+  },
+  {
+   "id": "3601067",
+   "name": "URBAN DOVE TEAM CHARTER SCHOOL III",
+   "status": "none_listed",
+   "pages": [
+    "https://urbandove.org/",
+    "https://urbandove.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601069",
+   "name": "ICAHN CHARTER SCHOOL 6",
+   "status": "none_listed",
+   "pages": [
+    "https://www.icahncharterschool6.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601070",
+   "name": "FAMILY LIFE ACADEMY CHARTER SCHOOL II",
+   "status": "none_listed",
+   "pages": [
+    "https://www.flacsnyc.com/",
+    "https://www.flacsnyc.com/apps/contact/",
+    "https://www.flacsnyc.com/apps/pages/index.jsp?uREC_ID=2001078&type=d&pREC_ID=2093203",
+    "https://www.flacsnyc.com/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601071",
+   "name": "MOTT HALL CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://www.motthallcs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.motthallcs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3601072",
+   "name": "UNITED CHARTER HIGH SCHOOL FOR ADVANCED MATH AND SCIENCE II",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://unitedcharter.org.amsii/\nCall log:\nnavigating to \"http://unitedcharter.o"
+  },
+  {
+   "id": "3601073",
+   "name": "UNITED CHARTER HIGH SCHOOL FOR THE HUMANITIES II",
+   "status": "found",
+   "pages": [
+    "https://unitedcharter.org/humii-900-tinton-avenue-bronx-ny-10456/",
+    "https://unitedcharter.org/hbcutour/legacy/",
+    "https://unitedcharter.org/about-us/uchs-staff/",
+    "https://unitedcharter.org/humii-staff/"
+   ],
+   "people": [
+    {
+     "name": "Angie Torres",
+     "title": "Director of Special Populations",
+     "where": "district",
+     "source": "https://unitedcharter.org/about-us/uchs-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601075",
+   "name": "KIPP NYC WASHINGTON HEIGHTS ACADEMY CHARTER SCHOOL",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
   }
  ]
 }

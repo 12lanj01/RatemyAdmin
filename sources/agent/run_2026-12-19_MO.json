@@ -2501,6 +2501,365 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2922140",
+   "name": "NEWBURG R-II",
+   "status": "found",
+   "pages": [
+    "https://newburg.k12.mo.us/",
+    "https://newburg.k12.mo.us/staff-directory",
+    "https://newburg.k12.mo.us/departments",
+    "http://newburg.k12.mo.us/staff-directory",
+    "https://newburg.k12.mo.us/303881_2"
+   ],
+   "people": [
+    {
+     "name": "Dalton York",
+     "title": "SPED Director",
+     "where": "district",
+     "source": "https://newburg.k12.mo.us/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "John Simily",
+     "title": "Athletic Director, Teacher",
+     "where": "district",
+     "source": "https://newburg.k12.mo.us/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2929580",
+   "name": "STOUTLAND R-II",
+   "status": "found",
+   "pages": [
+    "https://www.stoutlandschools.com/",
+    "https://www.stoutlandschools.com/vnews/display.v/StaffDirectory",
+    "https://www.stoutlandschools.com/vnews/display.v/StaffDirectory?sd=5b69efd4a516b"
+   ],
+   "people": [
+    {
+     "name": "Lori Caffey",
+     "title": "SLC, ISS, Dual-Credit Supervisor, Elementary Specials",
+     "where": "district",
+     "source": "https://www.stoutlandschools.com/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jaime Rieke",
+     "title": "Director of Federal Programs, PK Principal",
+     "where": "district",
+     "source": "https://www.stoutlandschools.com/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Alex Nicholson",
+     "title": "Business, Athletic Director, JH/HS Girls Basketball, Golf",
+     "where": "district",
+     "source": "https://www.stoutlandschools.com/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2929940",
+   "name": "TARKIO R-I",
+   "status": "found",
+   "pages": [
+    "https://tarkio.k12.mo.us/",
+    "https://tarkio.k12.mo.us/middle-school-and-high-school/jh-hs-staff-directory/",
+    "https://tarkio.k12.mo.us/elementary/elementary-staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Kari Taylor",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://tarkio.k12.mo.us/middle-school-and-high-school/jh-hs-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Joe Unternahrer",
+     "title": "6-8 History/Athletic Director",
+     "where": "district",
+     "source": "https://tarkio.k12.mo.us/middle-school-and-high-school/jh-hs-staff-directory/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Kari Taylor",
+     "title": "Special Education Director Federal Programs Coordinator Foster Care Liaison",
+     "where": "district",
+     "source": "https://tarkio.k12.mo.us/elementary/elementary-staff-directory/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2905580",
+   "name": "BOONVILLE R-I",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bpsk12.net/",
+    "https://www.bpsk12.net/66056_1",
+    "https://www.bpsk12.net/175981_3",
+    "https://bpsk12.net/66056",
+    "https://www.bpsk12.net/mocap-sign-up-instructions"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2900597",
+   "name": "EWING MARION KAUFFMAN SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.kauffmanschool.org/",
+    "https://www.kauffmanschool.org/apps/pages/index.jsp?uREC_ID=1091962&type=d&pREC_ID=1395916",
+    "https://www.kauffmanschool.org/apps/pages/index.jsp?uREC_ID=1094583&type=d&pREC_ID=1401462",
+    "https://www.kauffmanschool.org/apps/pages/index.jsp?uREC_ID=1067993&type=d&pREC_ID=1395902",
+    "https://www.kauffmanschool.org/apps/pages/index.jsp?uREC_ID=1094582&type=d&pREC_ID=1786288"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Debra (Jules) Fox",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.kauffmanschool.org/apps/pages/index.jsp?uREC_ID=1091962&type=d&pREC_ID=1395916",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Laura (Ashley) Squires",
+     "title": "Director of College Access and Success",
+     "where": "district",
+     "source": "https://www.kauffmanschool.org/apps/pages/index.jsp?uREC_ID=1091962&type=d&pREC_ID=1395916",
+     "confidence": "high"
+    },
+    {
+     "name": "Deronne Wilson",
+     "title": "Director of Athletics and Activities",
+     "where": "district",
+     "source": "https://www.kauffmanschool.org/apps/pages/index.jsp?uREC_ID=1094583&type=d&pREC_ID=1401462",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Wellyna Patterson",
+     "title": "Manager of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.kauffmanschool.org/apps/pages/index.jsp?uREC_ID=1091962&type=d&pREC_ID=1395916",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ms. Alexandra (Allie) Duncan",
+     "title": "English Learner Program Manager",
+     "where": "district",
+     "source": "https://www.kauffmanschool.org/apps/pages/index.jsp?uREC_ID=1091962&type=d&pREC_ID=1395916",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mrs. Ellen Ruckman",
+     "title": "Manager of Data and Assessment",
+     "where": "district",
+     "source": "https://www.kauffmanschool.org/apps/pages/index.jsp?uREC_ID=1091962&type=d&pREC_ID=1395916",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2923730",
+   "name": "RAYMORE-PECULIAR R-II",
+   "status": "found",
+   "pages": [
+    "https://www.raypec.org/",
+    "https://www.raypec.org/staff",
+    "https://www.raypec.org/documents/departments/health-services/medical-forms/315704",
+    "https://www.raypec.org/o/rpsd/page/special-education",
+    "https://www.raypec.org/page/curriculum"
+   ],
+   "people": [
+    {
+     "name": "GLENNA BULT",
+     "title": "Director-Secondary Education",
+     "where": "district",
+     "source": "https://www.raypec.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "JENNIFER CHASTAIN",
+     "title": "Director-Elementary Education",
+     "where": "district",
+     "source": "https://www.raypec.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "AMANDA COLEMAN",
+     "title": "Director-Early Learning & Special Education",
+     "where": "district",
+     "source": "https://www.raypec.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "CRAIG DIERKING",
+     "title": "Director-Assessment & Accountability",
+     "where": "district",
+     "source": "https://www.raypec.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Amanda Coleman",
+     "title": "Director of Special Education and Early Learning",
+     "where": "district",
+     "source": "https://www.raypec.org/o/rpsd/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Tucker",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.raypec.org/o/rpsd/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2921840",
+   "name": "NEVADA R-V",
+   "status": "found",
+   "pages": [
+    "https://www.nevada.k12.mo.us/",
+    "https://www.nevada.k12.mo.us/staff/professional-development",
+    "https://www.nevada.k12.mo.us/district/administrators",
+    "https://www.nevada.k12.mo.us/district/curriculum-instruction",
+    "https://www.nevada.k12.mo.us/staff/administrative-forms"
+   ],
+   "people": [
+    {
+     "name": "Kristy Beshore",
+     "title": "PD & Elementary Curriculum Director",
+     "where": "district",
+     "source": "https://www.nevada.k12.mo.us/district/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Townsend",
+     "title": "PD & Secondary Curriculum Director",
+     "where": "district",
+     "source": "https://www.nevada.k12.mo.us/district/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Myers",
+     "title": "Director, Special Services",
+     "where": "district",
+     "source": "https://www.nevada.k12.mo.us/district/administrators",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Toby Thorp",
+     "title": "Nevada R-V Homeless Coordinator",
+     "where": "district",
+     "source": "https://www.nevada.k12.mo.us/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2928560",
+   "name": "SOUTHERN BOONE CO. R-I",
+   "status": "found",
+   "pages": [
+    "https://www.sbschools.us/",
+    "https://www.sbschools.us/page/administration",
+    "https://www.sbschools.us/page/curriculum",
+    "https://www.sbschools.us/page/special-services",
+    "https://www.sbschools.us/o/sbcsd/page/staff-directories"
+   ],
+   "people": [
+    {
+     "name": "Karen Pfingsten",
+     "title": "Director of School Improvement",
+     "where": "district",
+     "source": "https://www.sbschools.us/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Breena Eddy",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.sbschools.us/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen Long",
+     "title": "Assistant Director of Special Programs",
+     "where": "district",
+     "source": "https://www.sbschools.us/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2900021",
+   "name": "MO SCHOOL FOR THE BLIND",
+   "status": "found",
+   "pages": [
+    "https://msb.dese.mo.gov/",
+    "https://msb.dese.mo.gov/contact-us/",
+    "https://msb.dese.mo.gov/curriculum/",
+    "https://msb.dese.mo.gov/curriculum/2016-capstone/",
+    "https://msb.dese.mo.gov/curriculum/2017-capstone/"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Rosen",
+     "title": "School Supervisor",
+     "where": "district",
+     "source": "https://msb.dese.mo.gov/contact-us/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Molly Lawhorn",
+     "title": "School Supervisor",
+     "where": "district",
+     "source": "https://msb.dese.mo.gov/contact-us/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }
