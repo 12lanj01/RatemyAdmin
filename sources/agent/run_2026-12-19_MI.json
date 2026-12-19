@@ -5569,6 +5569,695 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2617550",
+   "name": "Hancock Public Schools",
+   "status": "found",
+   "pages": [
+    "https://hancockpublicschools.org/",
+    "https://hancockpublicschools.org/middle-school-directory.php",
+    "https://hancockpublicschools.org/contact.php",
+    "https://hancockpublicschools.org/elementary-school-directory.php",
+    "https://hancockpublicschools.org/high-school-directory.php"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Kristen Huffman",
+     "title": "MTSS/PBIS Coord.",
+     "where": "Hancock Middle School",
+     "source": "https://hancockpublicschools.org/middle-school-directory.php",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Ryan Towles",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://hancockpublicschools.org/middle-school-directory.php",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Ryan Towles",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://hancockpublicschools.org/contact.php",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Ryan Towles",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://hancockpublicschools.org/high-school-directory.php",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2624000",
+   "name": "Mio-AuSable Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.miok12.net/lander",
+    "https://www.miok12.net/athletics/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2627180",
+   "name": "Owendale-Gagetown Area School District",
+   "status": "found",
+   "pages": [
+    "https://www.owengage.org/",
+    "https://www.owengage.org/athletics/",
+    "https://www.owengage.org/personal-curriculum-alternative/"
+   ],
+   "people": [
+    {
+     "name": "Kristie Baker",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.owengage.org/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2629400",
+   "name": "Reading Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.readingrangers.org/",
+    "https://www.readingrangers.org/schools/owens-high-school/owens-staff-directory/",
+    "https://www.readingrangers.org/contact-us/",
+    "https://www.readingrangers.org/schools/reynolds-elementary/reynolds-staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Mitch Hubbard",
+     "title": "Athletic Director",
+     "where": "Owens High School",
+     "source": "https://www.readingrangers.org/schools/owens-high-school/owens-staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2630060",
+   "name": "Rogers City Area Schools",
+   "status": "found",
+   "pages": [
+    "https://www.rcashurons.org/",
+    "https://www.rcashurons.org/vnews/display.v/SEC/Middle%20%26%20High%20School%7CAthletics",
+    "https://www.rcashurons.org/vnews/display.v/SEC/Departments",
+    "https://www.rcashurons.org/vnews/display.v/SEC/Departments%7CCounseling%20Services",
+    "https://www.rcashurons.org/vnews/display.v/SEC/Departments%7CFood%20Service"
+   ],
+   "people": [
+    {
+     "name": "Karl Grambau",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.rcashurons.org/vnews/display.v/SEC/Middle%20%26%20High%20School%7CAthletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2624600",
+   "name": "Morley Stanwood Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.morleystanwood.org/",
+    "https://www.morleystanwood.org/districtinfo/staffdirectory/",
+    "https://www.morleystanwood.org/athletics/",
+    "https://www.morleystanwood.org/departments/",
+    "https://www.morleystanwood.org/departments/curriculum-instruction--assessments/"
+   ],
+   "people": [
+    {
+     "name": "Clark Huntey",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.morleystanwood.org/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2629160",
+   "name": "Potterville Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ppsvikings.org/",
+    "https://www.ppsvikings.org/departments/athletics/",
+    "https://www.ppsvikings.org/departments/",
+    "https://www.ppsvikings.org/departments/academics/",
+    "https://www.ppsvikings.org/departments/facilities/"
+   ],
+   "people": [
+    {
+     "name": "Hunter Geisenhaver",
+     "title": "ATHLETIC DIRECTOR",
+     "where": "district",
+     "source": "https://www.ppsvikings.org/departments/athletics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mark McGarry",
+     "title": "DISTRICT PROGRAM DIRECTOR",
+     "where": "district",
+     "source": "https://www.ppsvikings.org/departments/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2629370",
+   "name": "Ravenna Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ravennaschools.org//",
+    "https://www.ravennaschools.org/departments/athletics/",
+    "https://www.ravennaschools.org/departments/",
+    "https://www.ravennaschools.org/departments/academics/",
+    "https://www.ravennaschools.org/departments/athletics/ravenna-athletics/"
+   ],
+   "people": [
+    {
+     "name": "Kyle Jawor",
+     "title": "High School Athletic Director",
+     "where": "Ravenna High School",
+     "source": "https://www.ravennaschools.org/departments/athletics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nate Smith",
+     "title": "Middle School Athletic Director",
+     "where": "district",
+     "source": "https://www.ravennaschools.org/departments/athletics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Robin Brands",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.ravennaschools.org/departments/academics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680504",
+   "name": "Bay-Arenac ISD",
+   "status": "found",
+   "pages": [
+    "https://www.baisd.net//",
+    "https://www.baisd.net/learning/career-center/contact-us/",
+    "https://www.baisd.net/learning/early-childhood/early-childhood-special-education/",
+    "https://www.baisd.net/learning/special-education/",
+    "https://www.baisd.net/learning/special-education/programs--curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Joshua Little",
+     "title": "Director of Career and Technical Education",
+     "where": "district",
+     "source": "https://www.baisd.net/learning/career-center/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Joshua Little",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.baisd.net/learning/career-center/contact-us/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nolan Mizner",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.baisd.net/learning/career-center/contact-us/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tiffany Sheppard",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.baisd.net/learning/career-center/contact-us/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Becky Smith",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.baisd.net/learning/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Ayers",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.baisd.net/learning/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Bailey",
+     "title": "Supervisor",
+     "where": "district",
+     "source": "https://www.baisd.net/learning/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kimberly Deering",
+     "title": "Supervisor",
+     "where": "district",
+     "source": "https://www.baisd.net/learning/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kari King",
+     "title": "Supervisor",
+     "where": "district",
+     "source": "https://www.baisd.net/learning/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alisha Vislosky",
+     "title": "Supervisor",
+     "where": "district",
+     "source": "https://www.baisd.net/learning/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "MaryKate Wright-Burger",
+     "title": "Supervisor",
+     "where": "district",
+     "source": "https://www.baisd.net/learning/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600227",
+   "name": "Voyageur Academy",
+   "status": "found",
+   "pages": [
+    "https://www.voyageuracademy.com/",
+    "https://www.voyageuracademy.com/about-voyageur-academy/school-leaders-staff",
+    "https://www.voyageuracademy.com/resources/special-education"
+   ],
+   "people": [
+    {
+     "name": "Joseph Gagnon",
+     "title": "Director of Intervention",
+     "where": "district",
+     "source": "https://www.voyageuracademy.com/about-voyageur-academy/school-leaders-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Burris",
+     "title": "Director of CTE",
+     "where": "district",
+     "source": "https://www.voyageuracademy.com/about-voyageur-academy/school-leaders-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Anthony Tolbert",
+     "title": "VCP Behavior Coordinator",
+     "where": "district",
+     "source": "https://www.voyageuracademy.com/about-voyageur-academy/school-leaders-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Francois Herard",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.voyageuracademy.com/about-voyageur-academy/school-leaders-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricky Gonzalez",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.voyageuracademy.com/about-voyageur-academy/school-leaders-staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2601123",
+   "name": "Ivywood Classical Academy",
+   "status": "found",
+   "pages": [
+    "https://ivywoodclassicalacademy.com/",
+    "https://ivywoodclassicalacademy.com/staff-directory/",
+    "https://ivywoodclassicalacademy.com/athletics/",
+    "https://ivywoodclassicalacademy.com/lower-school-curriculum/",
+    "https://ivywoodclassicalacademy.com/upper-school-curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Kendra Henley",
+     "title": "Student Services Coordinator Lower School",
+     "where": "Lower School",
+     "source": "https://ivywoodclassicalacademy.com/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Benjermin Ransier",
+     "title": "Athletic and Facility Director",
+     "where": "district",
+     "source": "https://ivywoodclassicalacademy.com/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Desiree McMahon",
+     "title": "Assistant Athletic Director",
+     "where": "district",
+     "source": "https://ivywoodclassicalacademy.com/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2607040",
+   "name": "Brown City Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.browncityschools.org/",
+    "https://www.browncityschools.org/athletics-home",
+    "https://www.browncityschools.org/417211_2"
+   ],
+   "people": [
+    {
+     "name": "Tony Burton",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.browncityschools.org/athletics-home",
+     "confidence": "high"
+    },
+    {
+     "name": "Cindy Burton",
+     "title": "Athletic Director / Science Teacher",
+     "where": "district",
+     "source": "https://www.browncityschools.org/athletics-home",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2612960",
+   "name": "Montabella Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.montabella.com//",
+    "https://montabellaathletics.com/AthleticDepartment",
+    "https://www.montabella.com/departments/",
+    "https://www.montabella.com/our-buildings/central-office/",
+    "https://www.montabella.com/resources/powerschool/administrators/"
+   ],
+   "people": [
+    {
+     "name": "Amanda Acker",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.montabella.com/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Candance Nielsen",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.montabella.com/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tom Wilcox",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://montabellaathletics.com/AthleticDepartment",
+     "confidence": "high"
+    },
+    {
+     "name": "Tom Wilcox",
+     "title": "AD/Dean of Students",
+     "where": "Montabella Jr/Sr High",
+     "source": "https://www.montabella.com/departments/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2614700",
+   "name": "Fowler Public Schools",
+   "status": "found",
+   "pages": [
+    "https://fowlerschools.net/",
+    "https://fowlerschools.net/staff-directory/",
+    "https://fowlerschools.net/athletics-director/",
+    "https://fowlerschools.net/administration/",
+    "https://fowlerschools.net/contact/"
+   ],
+   "people": [
+    {
+     "name": "Kris Ernst",
+     "title": "Athletic Director/Assistant Principal",
+     "where": "Fowler High School",
+     "source": "https://fowlerschools.net/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike Spicer",
+     "title": "Athletic Director",
+     "where": "Waldron School",
+     "source": "https://fowlerschools.net/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2614790",
+   "name": "Frankfort-Elberta Area Schools",
+   "status": "found",
+   "pages": [
+    "https://www.frankfort.k12.mi.us/",
+    "https://www.frankfort.k12.mi.us/high-school/athletics",
+    "https://www.frankfort.k12.mi.us/home/administration",
+    "https://www.frankfort.k12.mi.us/home/education-foundation/contact-us",
+    "https://www.frankfort.k12.mi.us/home/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Joe Hollenbeck",
+     "title": "Athletic Director",
+     "where": "Frankfort High School",
+     "source": "https://www.frankfort.k12.mi.us/high-school/athletics",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brenna Nugent",
+     "title": "Athletic Director / Dean of Students",
+     "where": "Frankfort High School",
+     "source": "https://www.frankfort.k12.mi.us/high-school/athletics",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2623280",
+   "name": "Mayville Community School District",
+   "status": "found",
+   "pages": [
+    "https://www.mayvilleschools.org/",
+    "https://www.mayvilleschools.org/middle-and-high-school-staffb40f4205",
+    "https://www.mayvilleschools.org/administrativestaff"
+   ],
+   "people": [
+    {
+     "name": "Mike Campbell",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.mayvilleschools.org/administrativestaff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2630840",
+   "name": "Sandusky Community School District",
+   "status": "found",
+   "pages": [
+    "https://www.sandusky.k12.mi.us/",
+    "https://www.sandusky.k12.mi.us/apps/pages/index.jsp?uREC_ID=854824&type=d&pREC_ID=2782439",
+    "https://www.sandusky.k12.mi.us/apps/pages/index.jsp?uREC_ID=854896&type=d&pREC_ID=1219835",
+    "https://www.sandusky.k12.mi.us/apps/pages/index.jsp?uREC_ID=855249&type=d&pREC_ID=1220112",
+    "https://www.sandusky.k12.mi.us/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Al Demott",
+     "title": "Athletic Director",
+     "where": "Sandusky Jr/Sr. High School",
+     "source": "https://www.sandusky.k12.mi.us/apps/pages/index.jsp?uREC_ID=854824&type=d&pREC_ID=2782439",
+     "confidence": "high"
+    },
+    {
+     "name": "Margaret Salowitz",
+     "title": "Jr/Sr High Teacher - Virtual/Online Learning Director",
+     "where": "Sandusky Jr/Sr. High School",
+     "source": "https://www.sandusky.k12.mi.us/apps/pages/index.jsp?uREC_ID=854824&type=d&pREC_ID=2782439",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2625800",
+   "name": "North Muskegon Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.nmps.net//",
+    "https://www.nmps.net/parents--community/staff-directory/",
+    "https://www.nmps.net/our-district/food-services/",
+    "https://www.nmps.net/our-district/administration/",
+    "http://nmps.net/our-district/administration/financial/"
+   ],
+   "people": [
+    {
+     "name": "Cody Liverance",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.nmps.net/parents--community/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Molly Moser",
+     "title": "Counselor & 504 Coordinator",
+     "where": "High School",
+     "source": "https://www.nmps.net/parents--community/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Elizabeth Gannon",
+     "title": "Social Worker - 504 Coordinator",
+     "where": "Elementary",
+     "source": "https://www.nmps.net/parents--community/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2635730",
+   "name": "Webberville Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.webbervilleschools.org/",
+    "https://websites.eventlink.com/s/spartans/AthleticDepartment",
+    "https://www.webbervilleschools.org/district/administration-team/",
+    "https://www.webbervilleschools.org/departments/",
+    "https://www.webbervilleschools.org/departments/food-service/"
+   ],
+   "people": [
+    {
+     "name": "Becky Goodman",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.webbervilleschools.org/district/administration-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Derian",
+     "title": "Director of Preschool and Child Care",
+     "where": "district",
+     "source": "https://www.webbervilleschools.org/district/administration-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "ANDREW SMITH",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://websites.eventlink.com/s/spartans/AthleticDepartment",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600317",
+   "name": "Madison Academy",
+   "status": "found",
+   "pages": [
+    "https://www.madison-academy.org/",
+    "https://www.madison-academy.org/index.php/madison-academy-school-staff/madison-academy-administrative-team",
+    "https://www.madison-academy.org/index.php/contact-madison-academy",
+    "https://www.madison-academy.org/index.php/contact-trillium-academy"
+   ],
+   "people": [
+    {
+     "name": "Renee Krueger",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.madison-academy.org/index.php/madison-academy-school-staff/madison-academy-administrative-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Gerald Rose",
+     "title": "Athletic Director",
+     "where": "Madison Academy Elementary/Middle School",
+     "source": "https://www.madison-academy.org/index.php/madison-academy-school-staff/madison-academy-administrative-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Omar Dasuqi",
+     "title": "Athletic Director",
+     "where": "Madison Academy High School",
+     "source": "https://www.madison-academy.org/index.php/madison-academy-school-staff/madison-academy-administrative-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

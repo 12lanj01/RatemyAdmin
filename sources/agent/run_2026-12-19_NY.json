@@ -4765,6 +4765,360 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3615870",
+   "name": "JOHNSBURG CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.johnsburgcsd.org/",
+    "https://www.johnsburgcsd.org/272655_2",
+    "https://www.johnsburgcsd.org/337378_2",
+    "https://www.johnsburgcsd.org/337379_2",
+    "https://www.johnsburgcsd.org/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3616140",
+   "name": "KEENE CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.keenecentralschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.keenecentralschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "3616380",
+   "name": "LA FARGEVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lafargevillecsd.org/",
+    "https://www.lafargevillecsd.org/departments/counseling/index",
+    "https://www.lafargevillecsd.org/departments/food-services/index",
+    "https://www.lafargevillecsd.org/departments/health-wellness/index",
+    "https://www.lafargevillecsd.org/departments/index"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3616530",
+   "name": "LAKE PLEASANT CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lpschool.com/",
+    "https://lpschool.com/22406"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3616800",
+   "name": "LAURENS CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.laurenscs.org/",
+    "https://www.laurenscs.org/StaffDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Steve West",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.laurenscs.org/StaffDirectory.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3617400",
+   "name": "LITTLE FLOWER UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.littleflowerufsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.littleflowerufsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3617430",
+   "name": "LISBON CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lisboncsd.org/",
+    "https://www.lisboncsd.org/browse/266781",
+    "https://www.lisboncsd.org/page/about-us",
+    "https://www.lisboncsd.org/page/committee-on-special-education",
+    "https://www.lisboncsd.org/page/curriculum-and-assessments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3617760",
+   "name": "LONG LAKE CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.longlakecsd.org/",
+    "https://www.longlakecsd.org/curriculum_prof_dev_tools",
+    "https://www.longlakecsd.org/directory/faculty"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3617880",
+   "name": "LYME CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lymecsd.org/",
+    "https://www.lymecsd.org/about-us/administrative-team",
+    "https://www.lymecsd.org/departments/athletics/index",
+    "https://www.lymecsd.org/departments/athletics/practice-schedule",
+    "https://www.lymecsd.org/departments/business-office/human-resources"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3617940",
+   "name": "LYNCOURT UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.lyncourtschool.org/",
+    "https://www.lyncourtschool.org/",
+    "https://www.lyncourtschool.org/districtpage.cfm?pageid=104",
+    "https://www.lyncourtschool.org/districtpage.cfm?pageid=449"
+   ],
+   "people": [
+    {
+     "name": "Katie Mahoney",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.lyncourtschool.org/districtpage.cfm?pageid=104",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3618080",
+   "name": "MADISON CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.madisoncentralny.org/",
+    "https://www.madisoncentralny.org/about-us/administration",
+    "https://www.madisoncentralny.org/about-us/people",
+    "https://www.madisoncentralny.org/departments/athletics",
+    "https://www.madisoncentralny.org/departments/budget-finance/index"
+   ],
+   "people": [
+    {
+     "name": "Brenda Jenkins",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.madisoncentralny.org/about-us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Rotach",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.madisoncentralny.org/about-us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike Lee",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.madisoncentralny.org/departments/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3618510",
+   "name": "MARGARETVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.margaretvillecs.org/",
+    "https://www.margaretvillecs.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Katie Cannon",
+     "title": "CSE/CPSE & 504 Committee Chairperson & Dignity Act Coordinator",
+     "where": "district",
+     "source": "https://www.margaretvillecs.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Gregory Binfield",
+     "title": "Athletic Coordinator & Special Education Teacher",
+     "where": "district",
+     "source": "https://www.margaretvillecs.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Khristen Balcom",
+     "title": "Guidance Secretary, CSE/CPSE/504 Secretary, and CROP Director",
+     "where": "district",
+     "source": "https://www.margaretvillecs.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3619350",
+   "name": "MILFORD CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.milfordcentral.org/",
+    "https://www.milfordcentral.org/curriculum-and-instruction",
+    "https://www.milfordcentral.org/curriculum-and-instruction-2",
+    "https://www.milfordcentral.org/middleandhighschoolstudentservices",
+    "https://www.milfordcentral.org/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3619710",
+   "name": "MONTAUK UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.montaukschool.org/",
+    "https://www.montaukschool.org/62883_2",
+    "https://www.montaukschool.org/directory"
+   ],
+   "people": [
+    {
+     "name": "Christine Fromm",
+     "title": "PPS Director",
+     "where": "district",
+     "source": "https://www.montaukschool.org/directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3619860",
+   "name": "MORRIS CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.morriscsd.org/",
+    "https://www.morriscsd.org/Departments.aspx",
+    "https://www.morriscsd.org/StudentServices.aspx",
+    "https://www.morriscsd.org/StaffDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Rolande Karn",
+     "title": "DASA Coordinator",
+     "where": "district",
+     "source": "https://www.morriscsd.org/StudentServices.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Carolyn Cooper",
+     "title": "Director of Pupil Personnel",
+     "where": "district",
+     "source": "https://www.morriscsd.org/StaffDirectory.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike Iannelli",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.morriscsd.org/StaffDirectory.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3619890",
+   "name": "MORRISTOWN CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.greenrockets.org/",
+    "https://www.greenrockets.org/apps/pages/index.jsp?uREC_ID=2065248&type=d&pREC_ID=2133687",
+    "https://www.greenrockets.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Tiffany Irish",
+     "title": "CSE/CPSE Chairperson, Director of Pupil Personnel, and Athletic Director",
+     "where": "district",
+     "source": "https://www.greenrockets.org/apps/pages/index.jsp?uREC_ID=2065248&type=d&pREC_ID=2133687",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3620170",
+   "name": "MOUNT PLEASANT-BLYTHEDALE UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.mpbschools.org/",
+    "https://www.mpbschools.org/classes/30858/guidance_department/home",
+    "https://www.mpbschools.org/curriculum_and_instruction",
+    "https://www.mpbschools.org/directory/faculty"
+   ],
+   "people": [
+    {
+     "name": "Kate Garcia",
+     "title": "Director of Guidance/Assistant Principal",
+     "where": "district",
+     "source": "https://www.mpbschools.org/directory/faculty",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3620610",
+   "name": "NEW YORK MILLS UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.newyorkmills.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.newyorkmills.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3620730",
+   "name": "NEWCOMB CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newcombcsd.org/",
+    "https://www.newcombcsd.org/district/administration",
+    "https://www.newcombcsd.org/district/contact_us"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

@@ -5844,6 +5844,372 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4832490",
+   "name": "NEW HOME ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newhomeisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.newhomeisd.org/306671_2",
+    "https://www.newhomeisd.org/departments",
+    "https://www.newhomeisd.org/staff-directory-2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4832970",
+   "name": "NORTH HOPKINS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.northhopkins.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "http://northhopkins.net/departments",
+    "https://www.northhopkins.net/338346_2"
+   ],
+   "people": [],
+   "note": "skip https://www.northhopkins.net/305940_2: Error; "
+  },
+  {
+   "id": "4833340",
+   "name": "OAKWOOD ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oakwoodisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.oakwoodisd.net/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4834410",
+   "name": "PAWNEE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pawneeisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.pawneeisd.net/curriculum",
+    "https://www.pawneeisd.net/curriculuminstruction",
+    "https://www.pawneeisd.net/department-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4834560",
+   "name": "PENELOPE ISD",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4834710",
+   "name": "PETROLIA CISD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://petroliaisd.org/\", waiting until \"domcontentloaded\""
+  },
+  {
+   "id": "4835700",
+   "name": "PRAIRIE LEA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.plisd.net/",
+    "https://www.plisd.net/staff"
+   ],
+   "people": [
+    {
+     "name": "NATHAN JIMENEZ",
+     "title": "Athletic Director | Head Football Coach | PE Athletics",
+     "where": "district",
+     "source": "https://www.plisd.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "DAVID UNDERWOOD",
+     "title": "Principal | Federal Programs Director Administration",
+     "where": "district",
+     "source": "https://www.plisd.net/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4835760",
+   "name": "PREMONT ISD",
+   "status": "found",
+   "pages": [
+    "https://www.premontisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.premontisd.net/118383_2",
+    "https://www.premontisd.net/29486_1",
+    "https://www.premontisd.net/29488_1"
+   ],
+   "people": [
+    {
+     "name": "Gonzalez, Dr. Kristina",
+     "title": "Executive Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.premontisd.net/118383_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Cantu, Ashley",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.premontisd.net/118383_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Cantu, Ruben",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.premontisd.net/118383_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4836630",
+   "name": "RED LICK ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.redlickisd.com/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4837230",
+   "name": "RISING STAR ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.risingstarisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.risingstarisd.org/apps/pages/index.jsp?uREC_ID=1684163&type=d",
+    "https://www.risingstarisd.org/apps/pages/index.jsp?uREC_ID=1567528&type=d&pREC_ID=1696072",
+    "https://www.risingstarisd.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4838100",
+   "name": "ROUND TOP-CARMINE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.rtcisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.rtcisd.net/staff"
+   ],
+   "people": [
+    {
+     "name": "AMY WEINERT",
+     "title": "Principal and Campus Behavior Coordinator",
+     "where": "RT-C ISD Elementary",
+     "source": "https://www.rtcisd.net/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4838490",
+   "name": "SABINE PASS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sabinepass.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4838520",
+   "name": "SAINT JO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.saintjoisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.saintjoisd.net/177529_3",
+    "https://www.saintjoisd.net/58081_3",
+    "https://www.saintjoisd.net/58056_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4838640",
+   "name": "SAM RAYBURN ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.srisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.srisd.org/22788_1",
+    "https://www.srisd.org/52485_3",
+    "https://www.srisd.org/76876_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4838760",
+   "name": "SAN AUGUSTINE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.saisd.us/",
+    "https://www.saisd.us/apps/pages/index.jsp?uREC_ID=1694844&type=u&pREC_ID=2496048",
+    "https://www.saisd.us/apps/pages/index.jsp?uREC_ID=1098633&type=u&pREC_ID=1712785",
+    "https://www.saisd.us/apps/pages/index.jsp?uREC_ID=2173942&type=u&pREC_ID=2478617",
+    "https://www.saisd.us/apps/pages/index.jsp?uREC_ID=222023&type=d&pREC_ID=486869"
+   ],
+   "people": [
+    {
+     "name": "Lisa Stewart",
+     "title": "Human Resources and Federal Programs Director, Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.saisd.us/apps/pages/index.jsp?uREC_ID=1694844&type=u&pREC_ID=2496048",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Deborah Evans",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.saisd.us/apps/pages/index.jsp?uREC_ID=1098633&type=u&pREC_ID=1712785",
+     "confidence": "high"
+    },
+    {
+     "name": "Janiece Metcalf",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.saisd.us/apps/pages/index.jsp?uREC_ID=2173942&type=u&pREC_ID=2478617",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4839450",
+   "name": "SAVOY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.savoyisd.org/",
+    "https://www.savoyisd.org/athletics",
+    "https://www.savoyisd.org/departments",
+    "https://www.savoyisd.org/special-education",
+    "https://www.savoyisd.org/student-services"
+   ],
+   "people": [
+    {
+     "name": "Brian Baccus",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.savoyisd.org/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4839540",
+   "name": "SCHULENBURG ISD",
+   "status": "found",
+   "pages": [
+    "https://www.schulenburgisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.schulenburgisd.net/22355_1",
+    "https://www.schulenburgisd.net/51291_3",
+    "https://www.schulenburgisd.net/51330_3"
+   ],
+   "people": [
+    {
+     "name": "Rodney Williams",
+     "title": "Head Football Coach and Men's Athletic Coordinator",
+     "where": "district",
+     "source": "https://www.schulenburgisd.net/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brittany Bigham",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.schulenburgisd.net/51291_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4840500",
+   "name": "SLOCUM ISD",
+   "status": "found",
+   "pages": [
+    "https://www.slocumisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.slocumisd.org/departments",
+    "https://www.slocumisd.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Shawna Gardner",
+     "title": "Testing Coordinator",
+     "where": "district",
+     "source": "https://www.slocumisd.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4840620",
+   "name": "SNOOK ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.snookisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.snookisd.org/116286",
+    "https://www.snookisd.org/burlesoncountyresoursedirectory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4840800",
+   "name": "SONORA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.sonoraisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.sonoraisd.net/departments",
+    "https://www.sonoraisd.net/departments/athletics",
+    "https://www.sonoraisd.net/departments/athletics/athletic_schedules__2026-27_"
+   ],
+   "people": [
+    {
+     "name": "Blake Weston",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.sonoraisd.net/departments/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

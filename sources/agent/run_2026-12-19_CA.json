@@ -5483,6 +5483,263 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "0601585",
+   "name": "King-Chavez Academy of Excellence District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sandiegoneighborhoodofschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601586",
+   "name": "Valley Charter Elementary District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.valleycharterschool.org/",
+    "https://www.valleycharterschool.org/apps/pages/index.jsp?uREC_ID=1984898&type=d&pREC_ID=2087066",
+    "https://www.valleycharterschool.org/apps/pages/index.jsp?uREC_ID=1984898&type=d&pREC_ID=2103214",
+    "https://www.valleycharterschool.org/apps/pages/index.jsp?uREC_ID=1984905&type=d"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601587",
+   "name": "Golden Valley Orchard District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.goldenvalleycharter.org/\", waiting until \"domco"
+  },
+  {
+   "id": "0601588",
+   "name": "Edison-Bethune Charter Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://myebca.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601589",
+   "name": "Alliance College-Ready Middle Academy 8 District",
+   "status": "thin_page",
+   "pages": [
+    "https://crma8.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'crma8.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website veri'"
+  },
+  {
+   "id": "0601590",
+   "name": "Heartland Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://heartlandcharterschool.com/",
+    "https://heartlandcharterschool.com/academics/curriculum",
+    "https://heartlandcharterschool.com/contact/department-contacts",
+    "https://heartlandcharterschool.com/contact/school-leadership"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601591",
+   "name": "Discovery Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.discoveryk8.org/",
+    "http://discoveryk8.org/161404_2",
+    "https://www.discoveryk8.org/our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601592",
+   "name": "JCS - Pine Hills District",
+   "status": "none_listed",
+   "pages": [
+    "https://pinehills.jcs-inc.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601593",
+   "name": "Clear Passage Educational Center District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.cpecschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Error 404 (Not Found)!!1'; text: '404. That\u2019s an error. The requested URL / was not found on this server. That\u2019s all we know.'"
+  },
+  {
+   "id": "0601594",
+   "name": "Santa Monica Boulevard Community Charter District",
+   "status": "thin_page",
+   "pages": [
+    "https://smbccs.fentoncharter.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'smbccs.fentoncharter.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "0601595",
+   "name": "Redding STEM Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rstem.org/",
+    "https://www.rstem.org/apps/pages/index.jsp?uREC_ID=4478622&type=d",
+    "https://www.rstem.org/apps/pages/index.jsp?uREC_ID=4478622&type=d&pREC_ID=2760086",
+    "https://www.rstem.org/apps/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601596",
+   "name": "Birmingham Community Charter High District",
+   "status": "thin_page",
+   "pages": [
+    "https://birminghamcharter.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'birminghamcharter.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0601598",
+   "name": "Aspire Capitol Heights Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://aspirepublicschools.org/schools/regions/california-schools/aspire-capitol"
+   ],
+   "people": [],
+   "note": "title: ''; text: '404 Not Found. We can not find the page you are looking for.'"
+  },
+  {
+   "id": "0601599",
+   "name": "ISANA Nascent Academy District",
+   "status": "found",
+   "pages": [
+    "https://isana.org/",
+    "https://isana.org/the-five/special-education/",
+    "https://isana.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Anthony Castellanos",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://isana.org/the-five/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rosemary Garcia",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://isana.org/the-five/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Ifeyinwa Njubigbo",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://isana.org/the-five/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601600",
+   "name": "Scholarship Prep - Oceanside District",
+   "status": "thin_page",
+   "pages": [
+    "https://scholarshipschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'scholarshipschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0601601",
+   "name": "Mojave River Academy - Gold Canyon District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mojaveriver.net/",
+    "https://www.mojaveriver.net/apps/contact/",
+    "https://www.mojaveriver.net/apps/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601602",
+   "name": "Piner-Olivet Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.pousd.org/",
+    "https://www.pousd.org/departments.html",
+    "https://www.pousd.org/student-support-services.html",
+    "https://www.pousd.org/contact-us.html",
+    "https://www.pousd.org/district-office-staff.html"
+   ],
+   "people": [
+    {
+     "name": "Tracy Whitaker",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.pousd.org/student-support-services.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Olga Venegas",
+     "title": "Director of Innovative Learning",
+     "where": "district",
+     "source": "https://www.pousd.org/district-office-staff.html",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601603",
+   "name": "Oasis Charter Public District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oasischarterschool.com/lander"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601604",
+   "name": "Aspire East Palo Alto Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://aspirepublicschools.org/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601606",
+   "name": "Northern United - Siskiyou Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nucharters.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
