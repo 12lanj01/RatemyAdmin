@@ -2786,7 +2786,7 @@ function renderSchoolPage(){
   const sups=d.people.filter(a=>a.role===0&&!/assistant|associate|deputy|area|regional|chief|executive|director/i.test(a.title||""));
   $("schoolPage").innerHTML=`${crumbs([["State",stName(s.st),"#"+s.abbr],...(s.name!==d.name?[["District",d.name,distHref(d)]]:[]),["School",s.name,""]])}
   <div class="dtop"><div><h1>${esc(s.name)}</h1><div class="sub">${s.addr?esc(s.addr)+", ":""}${esc(s.city)}, ${esc(s.abbr)} · <a href="${esc(distHref(d))}">${esc(d.name)}</a></div></div>
-    <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn" data-add-s="${s.i}">+ Add an administrator</button></div></div>
+    <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn pri" data-add-s="${s.i}">+ Add an administrator</button></div></div>
   <p class="fine" style="margin:6px 0 0"><button class="linkbtn" data-fixs="${s.i}" style="font-size:inherit;color:var(--mute);font-weight:500">Suggest a correction</button></p>
   <div class="drow">
     <section class="box supbox" aria-labelledby="slh"><h2 id="slh" style="font-size:20px;margin-bottom:4px">School leaders</h2>
@@ -3599,7 +3599,7 @@ function renderDistrictPage(){
   $("distPage").innerHTML=`
   ${crumbs([["State",stName,"#"+st.st],["District",d.name,""]])}
   <div class="dtop"><div><h1>${esc(d.name)}</h1><div class="sub">${sch.length} school${sch.length===1?"":"s"} · ${everyone.length} administrator${everyone.length===1?"":"s"}${city?` · ${esc(city)}, ${esc(st.st)}`:` · ${esc(st.st)}`}${web?` · <a href="${esc(web)}" target="_blank" rel="noopener">${esc(d.web.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a>`:""}</div>${ds.n>=3?`<div class="dsum"><span class="st" aria-hidden="true">★</span><b>${ds.o.toFixed(1)}</b><span>across ${ds.n.toLocaleString()} ratings of district leaders</span></div>`:""}</div>
-    <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn" data-add-d="${districts.indexOf(d)}">+ Add an administrator</button></div></div>
+    <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn pri" data-add-d="${districts.indexOf(d)}">+ Add an administrator</button></div></div>
   <p class="fine" style="margin:6px 0 0"><button class="linkbtn" data-fixd="${districts.indexOf(d)}" style="font-size:inherit;color:var(--mute);font-weight:500">Suggest a correction</button></p>
   <section class="box" style="margin-top:24px" aria-label="District leadership">
     <div class="eyebrow">${sups.length>1?"Superintendents":"Superintendent"}</div>

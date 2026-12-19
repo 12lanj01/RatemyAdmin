@@ -74,6 +74,7 @@ def tc(s):
         return s
     t = s.title()
     t = re.sub(r"[A-Za-z0-9.\-]+", lambda m: m.group(0).upper() if m.group(0).lower() in ACRO else m.group(0), t)
+    t = re.sub(r"(?<=-)[IVXivx]{2,}\b", lambda m: m.group(0).upper() if re.fullmatch(r"x{0,3}(ix|iv|v?i{0,3})", m.group(0).lower()) else m.group(0), t)   # Missouri "R-Ii" -> "R-II"
     return re.sub(r"(?<=[a-z])'S\b", "'s", re.sub(r"\bMc([a-z])", lambda m: "Mc" + m.group(1).upper(), t))
 
 
