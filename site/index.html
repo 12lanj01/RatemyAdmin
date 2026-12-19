@@ -160,6 +160,7 @@ header .logo{color:var(--ink);text-decoration:none}
 .qwrap.big .qicon{position:absolute;left:18px;top:50%;transform:translateY(-50%);color:var(--mute);pointer-events:none}
 .qwrap.big input{font-size:18px;padding:17px 18px 17px 52px;border:2px solid var(--blue);border-radius:14px;box-shadow:0 8px 24px color-mix(in srgb,var(--blue) 12%,transparent)}
 .hero .stats{text-align:center}
+.tagline{margin:0;font:700 clamp(20px,2.6vw,26px)/1.2 "Inter Tight",Inter,sans-serif;letter-spacing:-.015em;color:var(--blue);text-align:center;max-width:30ch;text-wrap:balance}
 .dpage,.apage{padding-block:22px 56px}
 .dcrumb{font-size:14px;color:var(--mute);display:flex;gap:8px;flex-wrap:wrap}.dcrumb a{color:var(--mute)}
 .dtop{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 24px;flex-wrap:wrap;margin-top:18px}
@@ -457,6 +458,7 @@ a.rsum{text-decoration:none}
 <main id="vHome">
 <section class="hero" aria-label="Search">
   <div class="wrap">
+    <p class="tagline">Rate your principal, superintendent or supervisor, anonymously.</p>
     <div class="qwrap big">
       <svg class="qicon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       <input id="q" type="search" placeholder="Search a name, school, district or town" aria-label="Search people, schools, districts and towns" role="combobox" aria-autocomplete="list" aria-controls="sugg" aria-expanded="false" autocomplete="off" spellcheck="false"><div class="sugg" id="sugg" role="listbox" aria-label="Suggestions" hidden></div>
