@@ -3933,6 +3933,414 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "4816020",
+   "name": "CUMBY COLLEGIATE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.cumbyisd.net/"
+   ],
+   "people": [
+    {
+     "name": "Kasey Erck",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.cumbyisd.net/",
+     "confidence": "high"
+    },
+    {
+     "name": "Coach Ronnie Green",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.cumbyisd.net/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4816440",
+   "name": "DE LEON ISD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.deleon.esc14.net/\nCall log:\nnavigating to \"http://www.deleon.esc14.n"
+  },
+  {
+   "id": "4816890",
+   "name": "DETROIT ISD",
+   "status": "found",
+   "pages": [
+    "https://www.detroiteagles.net/",
+    "https://www.detroiteagles.net/administration",
+    "https://www.detroiteagles.net/administration/administrative-regulations",
+    "https://www.detroiteagles.net/administration/district-information-and-postings",
+    "https://www.detroiteagles.net/administration/elections"
+   ],
+   "people": [
+    {
+     "name": "Kelly Pickle",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.detroiteagles.net/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4818480",
+   "name": "ELYSIAN FIELDS ISD",
+   "status": "found",
+   "pages": [
+    "https://www.efisd.net/",
+    "https://www.efisd.net/280604_3",
+    "https://www.efisd.net/282513_3",
+    "https://www.efisd.net/470152_2",
+    "https://www.efisd.net/470172_2"
+   ],
+   "people": [
+    {
+     "name": "Randi Searle",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.efisd.net/280604_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Valerie Lampkin",
+     "title": "HCSSA Director",
+     "where": "district",
+     "source": "https://www.efisd.net/282513_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Bo Maines",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.efisd.net/470172_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4818690",
+   "name": "EULA ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eulaisd.us/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.eulaisd.us/page/administration-home",
+    "https://www.eulaisd.us/page/elem-couns-curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4819020",
+   "name": "FALLS CITY ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fcisd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fcisd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4819820",
+   "name": "FREER ISD",
+   "status": "found",
+   "pages": [
+    "https://www.freerisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.freerisd.org/",
+    "https://www.freerisd.org/oit",
+    "https://www.freerisd.org/specialeducation"
+   ],
+   "people": [
+    {
+     "name": "Elaina Perez",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.freerisd.org/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4820310",
+   "name": "GANADO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ganadoisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4821000",
+   "name": "GOLDTHWAITE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.goldisd.net/",
+    "https://www.goldisd.net/page/special-education-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4821090",
+   "name": "GOODRICH ISD",
+   "status": "found",
+   "pages": [
+    "https://www.goodrichisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.goodrichisd.net/article/3102048",
+    "https://www.goodrichisd.net/page/administration",
+    "https://www.goodrichisd.net/page/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Greg Devers",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.goodrichisd.net/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4821270",
+   "name": "GORMAN ISD",
+   "status": "found",
+   "pages": [
+    "https://www.gormanisd.net/",
+    "https://www.gormanisd.net/apps/staff/",
+    "https://www.gormanisd.net/apps/pages/index.jsp?uREC_ID=4377117&type=d",
+    "https://www.gormanisd.net/apps/pages/index.jsp?uREC_ID=4377117&type=d&pREC_ID=2580448",
+    "https://www.gormanisd.net/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Brady Hibbitts",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.gormanisd.net/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4821590",
+   "name": "GRANGER ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.grangerisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4821630",
+   "name": "GRAPELAND ISD",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4821930",
+   "name": "GRUVER ISD",
+   "status": "found",
+   "pages": [
+    "https://www.gruverisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.gruverisd.net/113554_2",
+    "https://www.gruverisd.net/113557_2"
+   ],
+   "people": [
+    {
+     "name": "Kurtis Haberthur",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.gruverisd.net/113554_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashly",
+     "title": "District Testing Coordinator",
+     "where": "district",
+     "source": "https://www.gruverisd.net/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4822230",
+   "name": "HAMILTON ISD",
+   "status": "found",
+   "pages": [
+    "https://www.hamiltonisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.hamiltonisd.org/page/athletic-dept",
+    "https://www.hamiltonisd.org/page/technology-department"
+   ],
+   "people": [
+    {
+     "name": "Ryan Marwitz",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.hamiltonisd.org/page/athletic-dept",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4822380",
+   "name": "HARDIN ISD",
+   "status": "found",
+   "pages": [
+    "https://www.hardinisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.hardinisd.net/35455_2",
+    "https://www.hardinisd.net/35875_2",
+    "https://www.hardinisd.net/67784_3"
+   ],
+   "people": [
+    {
+     "name": "Chad Taylor",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.hardinisd.net/35455_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacy Tucker",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.hardinisd.net/35455_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Goodwin",
+     "title": "Coordinator of Transportation and Secondary Discipline",
+     "where": "district",
+     "source": "https://www.hardinisd.net/35455_2",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Stacy Tucker",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.hardinisd.net/35875_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4822710",
+   "name": "HARTS BLUFF ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hbisd.net/",
+    "https://www.hbisd.net/15919_1",
+    "https://www.hbisd.net/52994_2",
+    "https://www.hbisd.net/54695_3",
+    "https://www.hbisd.net/80129_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4822740",
+   "name": "HASKELL CISD",
+   "status": "found",
+   "pages": [
+    "https://www.haskell.esc14.net/",
+    "https://www.haskell.esc14.net/page/admin_home",
+    "https://www.haskell.esc14.net/page/spec_ed",
+    "https://www.haskell.esc14.net/runtime/widgets/",
+    "https://www.haskell.esc14.net/page/Staff_Directory"
+   ],
+   "people": [
+    {
+     "name": "Hollingsworth, Tara",
+     "title": "District Sp. Ed. Director",
+     "where": "district",
+     "source": "https://www.haskell.esc14.net/page/Staff_Directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Henderson, Creighton",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.haskell.esc14.net/page/Staff_Directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4822980",
+   "name": "HENRIETTA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.henrietta-isd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.henrietta-isd.net/documents/parent-information/policies-and-campus-specific-information/500007",
+    "https://www.henrietta-isd.net/page/administration",
+    "https://www.henrietta-isd.net/page/curriculum-instruction"
+   ],
+   "people": [
+    {
+     "name": "Jay Jones",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.henrietta-isd.net/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Paige Liggett",
+     "title": "Testing Coordinator",
+     "where": "district",
+     "source": "https://www.henrietta-isd.net/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4823400",
+   "name": "HOLLIDAY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hollidayisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.hollidayisd.net/159344_2",
+    "http://hollidayisd.net/182217_2",
+    "https://www.hollidayisd.net/182217_2"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

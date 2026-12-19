@@ -3925,6 +3925,248 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "0600123",
+   "name": "Coastline ROP",
+   "status": "none_listed",
+   "pages": [
+    "https://coastlinerop.org/",
+    "https://coastlinerop.org/?page_id=890"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600126",
+   "name": "WIlliam (R) Rouse ROP",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://sierra-coe.k12.ca.us/\nCall log:\nnavigating to \"http://sierra-coe.k12.ca."
+  },
+  {
+   "id": "0600130",
+   "name": "Colton-Redlands-Yucaipa ROP",
+   "status": "thin_page",
+   "pages": [
+    "https://cryrop.edu/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'cryrop.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ver'"
+  },
+  {
+   "id": "0600131",
+   "name": "Baldy View ROP",
+   "status": "thin_page",
+   "pages": [
+    "https://www.baldyviewrop.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.baldyviewrop.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0600138",
+   "name": "San Diego County ROP",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sdcoe.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sdcoe.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0600145",
+   "name": "Tri-County ROP",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sutter.k12.ca.us/subsites/Tri-County-ROP/index.html",
+    "https://www.sutter.k12.ca.us/Departments/Feather-River-Academy/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601440",
+   "name": "California Advancing Pathways Students in LA County ROC/P",
+   "status": "thin_page",
+   "pages": [
+    "https://www.calaps.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.calaps.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0601461",
+   "name": "Magnolia Science Academy Santa Ana District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601463",
+   "name": "Vista Springs Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://springscs.org/",
+    "https://springscs.org/about-us/leadership",
+    "https://springscs.org/about-us/leadership-administrative-staff/leadership/pupil-services",
+    "https://springscs.org/contact/administration-contacts",
+    "https://springscs.org/programs/homeschool/homeschool-k-12/curriculum-warehouse"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601464",
+   "name": "Community Montessori District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cmcharter.org/",
+    "https://www.cmcharter.org/administrative-files",
+    "https://www.cmcharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601466",
+   "name": "Girls Athletic Leadership School Los Angeles District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')\n    at eval (eval at evaluate (:234:30), "
+  },
+  {
+   "id": "0601467",
+   "name": "Pacific Community Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://pacificcharterschool.org/",
+    "https://pacificcharterschool.org/2026/10/16/join-our-team-meals-program-manager/",
+    "https://pacificcharterschool.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601468",
+   "name": "America's Finest Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.myafcs.org/",
+    "https://www.myafcs.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601469",
+   "name": "Sycamore Valley Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sycamorevalleyacademy.org/",
+    "https://www.sycamorevalleyacademy.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601471",
+   "name": "Accelerated Charter Elementary District",
+   "status": "found",
+   "pages": [
+    "http://www.accelerated.org/our-schools/aces/",
+    "http://www.accelerated.org/about-us/",
+    "https://www.accelerated.org/family-resources/special-education/",
+    "http://www.accelerated.org/about-us/contact-us/",
+    "https://www.accelerated.org/about-us/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Amelia Rosenfeld",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "http://www.accelerated.org/about-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Estela Cuevas",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.accelerated.org/family-resources/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601472",
+   "name": "Ocean Grove Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://ogcs.org/",
+    "https://ogcs.org/categories/departments/communications/es-spotlight/staff-spotlight-chandra-larose",
+    "https://ogcs.org/categories/departments/communications/student-spotlight/student-spotlight-name-elliot-s",
+    "https://ogcs.org/categories/departments/enrollment-parentsupport/winter-gift-drive",
+    "https://ogcs.org/categories/departments/teacher-services/og-spelling"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601473",
+   "name": "Classical Academy Vista District",
+   "status": "found",
+   "pages": [
+    "https://www.classicalacademy.com/",
+    "https://www.classicalacademy.com/leadership"
+   ],
+   "people": [
+    {
+     "name": "Becky Cannon",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.classicalacademy.com/leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601474",
+   "name": "B. Roberto Cruz Leadership Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sjrcla.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sjrcla.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0601477",
+   "name": "New Heights Charter District",
+   "status": "thin_page",
+   "pages": [
+    "https://newheightscharter.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'newheightscharter.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0601479",
+   "name": "AIMS College Prep Middle District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aimsk12.org/",
+    "https://www.aimsk12.org/our-leadership",
+    "https://www.aimsk12.org/special-education-sped-2",
+    "https://www.aimsk12.org/424094_2",
+    "https://www.aimsk12.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

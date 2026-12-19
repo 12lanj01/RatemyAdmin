@@ -2998,6 +2998,276 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "1721780",
+   "name": "Lake Forest CHSD 115",
+   "status": "none_listed",
+   "pages": [
+    "http://lfhs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1722110",
+   "name": "La Salle-Peru Twp HSD 120",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lphs.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lphs.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1722500",
+   "name": "Lemont Twp HSD 210",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lhs210.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lhs210.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "1722860",
+   "name": "Lick Creek CCSD 16",
+   "status": "none_listed",
+   "pages": [
+    "https://lickcreekccsd.schoolinsites.com/",
+    "https://lickcreekccsd.schoolinsites.com/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1722920",
+   "name": "Limestone Walters CCSD 316",
+   "status": "none_listed",
+   "pages": [
+    "https://www.limestonewalters.com/",
+    "https://www.limestonewalters.com/page/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1723050",
+   "name": "Lincoln CHSD 404",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.lchs.k12.il.us/\nCall log:\nnavigating to \"http://www.lchs.k12.il.us/\""
+  },
+  {
+   "id": "1723160",
+   "name": "Lisbon CCSD 90",
+   "status": "none_listed",
+   "pages": [
+    "https://lisbon.k12.il.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1723350",
+   "name": "Lockport Twp HSD 205",
+   "status": "found",
+   "pages": [
+    "https://www.lths.org/",
+    "https://www.lths.org/page/administration",
+    "https://www.lths.org/page/curriculum-instruction",
+    "https://www.lths.org/page/lths-student-services",
+    "https://www.lths.org/page/special-education-department"
+   ],
+   "people": [
+    {
+     "name": "Grant Ferkaluk",
+     "title": "STUDENT SERVICES DEPARTMENT CHAIR",
+     "where": "district",
+     "source": "https://www.lths.org/page/lths-student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1723700",
+   "name": "Ludlow CCSD 142",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roe9.k12.il.us/",
+    "https://www.roe9.k12.il.us/article/3079908",
+    "https://www.roe9.k12.il.us/page/roe-9-administrator-networking-pd",
+    "https://www.roe9.k12.il.us/page/out-of-state-and-out-of-country-applicant-instructions"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1724120",
+   "name": "Malden CCSD 84",
+   "status": "thin_page",
+   "pages": [
+    "http://maldengradeschool.org/administration/index.htm"
+   ],
+   "people": [],
+   "note": "title: ''; text: '404 Not Found. We can not find the page you are looking for.'"
+  },
+  {
+   "id": "1725260",
+   "name": "McClellan CCSD 12",
+   "status": "none_listed",
+   "pages": [
+    "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/mcclellanccschool/home&followup=https://sites.google.com/site/mcclellanccschool/home&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S287063270:1797682355299716"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1725320",
+   "name": "McHenry CHSD 156",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dist156.org/",
+    "https://www.dist156.org/o/curriculum-and-instruction/page/act"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1725740",
+   "name": "Metamora CCSD 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mgsredbirds.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1725770",
+   "name": "County of Woodford School",
+   "status": "found",
+   "pages": [
+    "https://www.mths.us/",
+    "https://www.mths.us/page/administrators",
+    "https://www.mths.us/page/departments",
+    "https://www.mths.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Jewell",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.mths.us/page/administrators",
+     "confidence": "high"
+    },
+    {
+     "name": "Jared Hart",
+     "title": "Assistant Principal/Athletic Director",
+     "where": "district",
+     "source": "https://www.mths.us/page/administrators",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1726180",
+   "name": "Fairfield Comm H S Dist 225",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fchsmules.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1726250",
+   "name": "Miller Twp CCSD 210",
+   "status": "none_listed",
+   "pages": [
+    "https://www.miltonpope.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1726340",
+   "name": "Minooka CHSD 111",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mchs.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1726490",
+   "name": "Monroe SD 70",
+   "status": "found",
+   "pages": [
+    "https://www.monroe70.org/",
+    "https://www.monroe70.org/384232_2",
+    "https://www.monroe70.org/92598",
+    "https://www.monroe70.org/101325_1"
+   ],
+   "people": [
+    {
+     "name": "Haffner, Evan",
+     "title": "Athletic Director / PE Teacher",
+     "where": "district",
+     "source": "https://www.monroe70.org/101325_1",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1726590",
+   "name": "Montmorency CCSD 145",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mgs145.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1726640",
+   "name": "Morris CHSD 101",
+   "status": "found",
+   "pages": [
+    "https://www.morrishs.org/",
+    "http://www.morrishs.org/apps/pages/index.jsp?uREC_ID=1958007&type=d",
+    "https://www.morrishs.org/apps/departments/index.jsp?show=CLU",
+    "https://www.morrishs.org/apps/pages/index.jsp?uREC_ID=1182280&type=d&pREC_ID=2143074",
+    "https://www.morrishs.org/apps/pages/index.jsp?uREC_ID=1231591&type=d&pREC_ID=1459840"
+   ],
+   "people": [
+    {
+     "name": "Lori Dite",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.morrishs.org/apps/pages/index.jsp?uREC_ID=1182280&type=d&pREC_ID=2143074",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeffrey Johnson",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.morrishs.org/apps/pages/index.jsp?uREC_ID=1182280&type=d&pREC_ID=2143074",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }
