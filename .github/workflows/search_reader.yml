@@ -9,7 +9,7 @@ on:
       min_schools: {description: "Only districts with at least this many schools", default: "20"}
       apply: {description: "Add the people it keeps to the data", type: boolean, default: false}
       model: {description: "Claude model", default: "claude-haiku-5-5"}
-concurrency: {group: supervisors-ai, cancel-in-progress: false}
+concurrency: {group: search-reader, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
   search:
