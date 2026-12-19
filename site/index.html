@@ -2409,6 +2409,7 @@ function addCta(ctx,label){
   return`<button class="addcta" type="button" ${attr}><span class="plus" aria-hidden="true">+</span><span><b>${esc(label||"Add an administrator")}</b></span></button>`;
 }
 document.addEventListener("click",e=>{
+  const pl=e.target.closest("[data-place]");if(pl){e.preventDefault();e.stopPropagation();openPlace(admins[+pl.dataset.place]);return}
   const fx=e.target.closest("[data-fixs],[data-fixd]");
   if(fx){e.preventDefault();e.stopPropagation();if(fx.dataset.fixs!=null){const s=schools[+fx.dataset.fixs];openFixPlace(s,s.d)}else openFixPlace(null,districts[+fx.dataset.fixd]);return}
   const b=e.target.closest("[data-add-s],[data-add-d],[data-add-r]");if(!b)return;
@@ -2466,6 +2467,39 @@ function openFix(a){
         {const me=goneId(key),w={w:me};await(sn.exists?(sn.data().gone||{})[me]?null:ref.update({...w,gone:{[me]:true}}):ref.set({...meta,...w,r:{},gone:{[me]:true}}))}}
       dlg.close();toast("Thanks. We'll check it.");
     }catch(err){console.error(err);$("fxErr").textContent=writeErr(err);btn.disabled=false}
+  };
+  dlg.showModal();dlg.scrollTop=0;
+}
+// an administrator we couldn't place at a school: visitors pick the school (this district's schools first, or search), or tell us about one we don't list
+function openPlace(a){
+  if(!needDb())return;
+  const dlg=$("addDlg"),d=a.d,all_=schools.filter(x=>x.d===d),mine=all_.length<=15?all_.sort((x,y)=>x.name.localeCompare(y.name)):[];let pick=null;   // big districts: just search
+
+  dlg.innerHTML=`<form method="dialog" novalidate><div class="shd"><div><h2 id="addTitle">Which school is ${esc(a.name)} at?</h2><div class="sub">${esc(a.title||ROLES[a.role])} · ${esc(d.name)}. We check every suggestion before it changes the site.</div></div><button type="button" class="btn sm" data-x>Close</button></div>
+  <div class="sbody">${mine.length?`<div class="fld"><label>Schools in ${esc(d.name)}</label><div class="fixopts" role="radiogroup" aria-label="Schools in this district">${mine.map((x,i)=>`<label class="fixopt"><input type="radio" name="pl" value="${i}"><span>${esc(x.name)}</span></label>`).join("")}</div></div>`:""}
+    <div class="fld" style="margin-top:14px"><label for="plIn">${mine.length?"A school somewhere else":"Find the school"}</label><input id="plIn" autocomplete="off" placeholder="Start typing the school's name"><div id="plList" role="listbox"></div><div id="plPick" class="where" hidden style="margin-top:8px"></div></div>
+    <p class="fine" style="margin:10px 0 0"><button type="button" class="linkbtn" data-newschool>Their school isn't listed? Tell us about it</button></p>
+    <div class="fld" style="margin-top:14px"><label for="plHow">How do you know?</label><select id="plHow">${HOW.map((h,i)=>`<option value="${i}">${esc(h)}</option>`).join("")}</select></div></div>
+  <div class="sfoot"><span class="err" id="plErr" role="alert"></span><button type="submit" class="btn pri" disabled>Send</button></div></form>`;
+  const form=dlg.querySelector("form"),btn=form.querySelector("[type=submit]");
+  form.querySelector("[data-x]").onclick=()=>dlg.close();
+  form.querySelector("[data-newschool]").onclick=()=>{dlg.close();openAddSchool("",d)};
+  const showPick=()=>{const b=$("plPick");b.hidden=!pick||mine.includes(pick.s);btn.disabled=!pick;if(b.hidden)return;const m=pick.s||pick.d,dd=pick.s?pick.s.d:pick.d;
+    b.innerHTML=`<b>${esc(m.name)}</b><div class="sub">${pick.s?esc(dd.name)+" · ":""}${esc(info(dd.fips).st)} · <button type="button" class="linkbtn" data-unpick>Change</button></div>`;
+    b.querySelector("[data-unpick]").onclick=()=>{pick=null;showPick();$("plIn").hidden=false;$("plIn").value="";$("plIn").focus()}};
+  form.querySelectorAll("input[name=pl]").forEach(r=>r.onchange=()=>{pick={s:mine[+r.value]};$("plIn").hidden=false;$("plIn").value="";$("plList").innerHTML="";showPick()});
+  placeSearch($("plIn"),$("plList"),p=>{pick=p;$("plList").innerHTML="";$("plIn").hidden=true;form.querySelectorAll("input[name=pl]").forEach(r=>r.checked=false);showPick()},{missing:nm=>{dlg.close();openAddSchool(nm,d)}});
+  form.onsubmit=async e=>{
+    e.preventDefault();if(!pick){$("plErr").textContent="Pick a school first.";return}
+    const to=pick.s||pick.d,toD=pick.s?pick.s.d:pick.d,at=new Date().toISOString();
+    const item={fips:d.fips,lid:d.id,nces:"",st:a.abbr,where:d.name,dname:d.name,replaces:rkey(a),replacesName:a.name,how:+$("plHow").value,url:"",status:"pending",at,label:"Works at a different school",
+      kind:"move",name:a.name,role:a.role,title:a.title||ROLES[a.role],toFips:toD.fips,toLid:toD.id,toNces:pick.s?pick.s.id:"",toSt:info(toD.fips).st,toWhere:to.name,toDname:toD.name};
+    btn.disabled=true;
+    try{const id="a"+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+      if(!(await needUid()))throw new Error("no id");
+      await RT.db.doc(`suggestions/${RT.uid}`).set({at});await RT.db.doc(`suggestions/${RT.uid}/items/${id}`).set(item);
+      dlg.close();toast("Thanks. We'll check it, then move them.");
+    }catch(err){console.error(err);$("plErr").textContent=writeErr(err);btn.disabled=false}
   };
   dlg.showModal();dlg.scrollTop=0;
 }
@@ -2565,7 +2599,7 @@ function placeSearch(input,list,onPick,opts={}){
   input.oninput=()=>{clearTimeout(t);t=setTimeout(run,120)};
 }
 // a school we don't list (new this year, or missing from the federal list): a note for the owner to add
-function openAddSchool(name=""){
+function openAddSchool(name="",startDist=null){
   if(!needDb())return;
   const dlg=$("addDlg");let dist=null;
   dlg.innerHTML=`<form method="dialog" novalidate><div class="shd"><div><h2 id="addTitle">Suggest a school</h2><div class="sub">For a public or charter school we don't list yet. We check it, then add it.</div></div><button type="button" class="btn sm" data-x>Close</button></div>
@@ -2592,7 +2626,8 @@ function openAddSchool(name=""){
       url:web.slice(0,300),fips,lid:dist?dist.id:"",nces:"",st:info(fips).st,where:nm.slice(0,120),dname:dist?dist.name:($("nsDist").value.trim().slice(0,120)||"(no district given)"),replaces:"",replacesName:"",how:-1,status:"pending",at,label:"Missing school"};
     try{if(!(await needUid()))throw new Error("no id");await RT.db.doc(`suggestions/${RT.uid}`).set({at});await RT.db.doc(`suggestions/${RT.uid}/items/${id}`).set(item);dlg.close();toast("Thanks. We'll check it and add the school.")}
     catch(err){$("nsErr").textContent=writeErr(err)}};
-  dlg.showModal();$(name?"nsDist":"nsName").focus();
+  if(startDist){dist=startDist;$("nsDist").value=startDist.name;$("nsSt").value=startDist.fips}
+  dlg.showModal();$(name&&!startDist?"nsDist":"nsName").focus();
 }
 // adding someone from search: first find the school or district they work at
 function pickPlace(ctx){
@@ -3628,7 +3663,7 @@ function renderDistrictPage(){
         ${others.length?`<a class="seeall" href="${esc(schoolHref(s))}">See all ${s.people.length} people at ${esc(s.name)} <span aria-hidden="true">›</span></a>`:""}
       </div>`}).join("")}
     </div>
-    ${loose.length?`<div class="box loose"><b>Principals we haven't matched to a school yet</b><div class="offgrid">${loose.map(a=>{const ps=personStats([a]);return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a><div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div class="oract">${ps.n?`<button class="rsum" data-prof="${a.i}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></button>`:`<span class="nor">No ratings yet</span>`}<button class="btn go" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate now"}</button></div></div>`}).join("")}</div></div>`:""}
+    ${loose.length?`<div class="box loose"><b>Principals we haven't matched to a school yet</b><p class="sub" style="margin:2px 0 4px">Know where one of them works? Tap <b>Which school?</b> and we'll check it and move them there.</p><div class="offgrid">${loose.map(a=>{const ps=personStats([a]);return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a><div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div class="oract">${ps.n?`<button class="rsum" data-prof="${a.i}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></button>`:`<span class="nor">No ratings yet</span>`}<button class="btn" data-place="${a.i}">Which school?</button><button class="btn go" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate now"}</button></div></div>`}).join("")}</div></div>`:""}
     ${rows.length>shown.length?`<p class="sub" style="margin-top:10px">Showing ${shown.length} of ${rows.length} schools · <button class="linkbtn" data-more>Show all</button></p>`:""}`:`<p class="sub">No schools on file for this district.</p>`}
   </section>
 `;
