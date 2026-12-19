@@ -1870,6 +1870,259 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "1700323",
+   "name": "Crescent Iroquois CUSD 249",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.ccgshawks.net/\nCall log:\nnavigating to \"http://www.ccgshawks."
+  },
+  {
+   "id": "1701381",
+   "name": "La Harpe CSD 347",
+   "status": "none_listed",
+   "pages": [
+    "https://www.laharpeeagles.org/",
+    "https://www.laharpeeagles.org/vnews/display.v/SEC/District%20%23%20347%7CContact%20Us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1701384",
+   "name": "Illini West H S Dist 307",
+   "status": "found",
+   "pages": [
+    "https://www.illiniwest.org/",
+    "https://www.illiniwest.org/vnews/display.v/SEC/Contact%20Us",
+    "https://www.illiniwest.org/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Jessica Knicl",
+     "title": "Asst. Principal/Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.illiniwest.org/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Grant Surprenant",
+     "title": "Student Services Director/Athletic Director",
+     "where": "district",
+     "source": "https://www.illiniwest.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1701388",
+   "name": "Dallas ESD 327",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dcbulldogs.com/",
+    "https://www.dcbulldogs.com/vnews/display.v/SEC/Curriculum",
+    "https://www.dcbulldogs.com/vnews/display.v/SEC/Curriculum%7CAssessments",
+    "https://www.dcbulldogs.com/vnews/display.v/SEC/Curriculum%7CIllinois%20Learning%20Standards",
+    "https://www.dcbulldogs.com/vnews/display.v/SEC/Contact%20Us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1701400",
+   "name": "Southland College Prep Charter High School",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sd162.org/southland"
+   ],
+   "people": [],
+   "note": "title: '404 Page Not Found'; text: \"404 UH OH... Looks like you're in a pickle. Return to Homepage\""
+  },
+  {
+   "id": "1701410",
+   "name": "Horizon Science Acad-McKinley Park Charter Sch",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hsamckinley.org/",
+    "https://www.hsamckinley.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1701411",
+   "name": "East Coloma - Nelson CESD 20",
+   "status": "none_listed",
+   "pages": [
+    "https://ecolomanelson.net/lander"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1701412",
+   "name": "Horizon Science Acad-Belmont Charter Sch",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hsabelmont.org/",
+    "https://www.hsabelmont.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1701423",
+   "name": "LEARN John and Kathy Schreiber Charter School",
+   "status": "found",
+   "pages": [
+    "https://www.learncharter.org/",
+    "http://www.learncharter.org/leadership/",
+    "http://www.learncharter.org/contact/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Princy Abraham",
+     "title": "Sr. Director of Student Support Services",
+     "where": "district",
+     "source": "http://www.learncharter.org/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jon Bennett",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "http://www.learncharter.org/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Cagadas",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "http://www.learncharter.org/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rene Rodriguez",
+     "title": "Director of Early Childhood",
+     "where": "district",
+     "source": "http://www.learncharter.org/leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1701426",
+   "name": "ACE Amandla Charter School",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1701435",
+   "name": "Elgin Math and Science Academy Charter School",
+   "status": "thin_page",
+   "pages": [
+    "https://www.elginmathandscience.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.elginmathandscience.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "1703210",
+   "name": "Akin CCSD 91",
+   "status": "none_listed",
+   "pages": [
+    "https://www.akin91.com/",
+    "https://www.akin91.com/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1703270",
+   "name": "Albers SD 63",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.albersschool.dyndns.org/\", waiting until \"domco"
+  },
+  {
+   "id": "1703420",
+   "name": "Allen-Otter Creek CCSD 65",
+   "status": "thin_page",
+   "pages": [
+    "https://ransomgradeschool.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'ransomgradeschool.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1703450",
+   "name": "Allendale CCSD 17",
+   "status": "none_listed",
+   "pages": [
+    "https://www.allendaleschool.net/",
+    "https://www.allendaleschool.net/article/2192539"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1703780",
+   "name": "Anna Jonesboro CHSD 81",
+   "status": "thin_page",
+   "pages": [
+    "https://aj81.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'aj81.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verif'"
+  },
+  {
+   "id": "1704020",
+   "name": "Argo CHSD 217",
+   "status": "thin_page",
+   "pages": [
+    "https://www.argohs.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.argohs.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "1704230",
+   "name": "Armstrong Twp HSD 225",
+   "status": "none_listed",
+   "pages": [
+    "https://www.armstrong.k12.il.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1704340",
+   "name": "Ashley CCSD 15",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ashleyccsd15.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1704740",
+   "name": "Aviston SD 21",
+   "status": "none_listed",
+   "pages": [
+    "https://www.avistonk-8.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

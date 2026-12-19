@@ -2158,6 +2158,308 @@
    "pages": [],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3601076",
+   "name": "GLOBAL COMMUNITY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://globalcommunitycs.org/",
+    "https://globalcommunitycs.org/curriculum",
+    "https://globalcommunitycs.org/curriculum/",
+    "https://globalcommunitycs.org/contact-us/",
+    "https://globalcommunitycs.org/gccs-staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Abdias Rivas",
+     "title": "Academic Support and Operations Coordinator",
+     "where": "district",
+     "source": "https://globalcommunitycs.org/gccs-staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601077",
+   "name": "NEIGHBORHOOD CHARTER SCHOOL OF HARLEM",
+   "status": "none_listed",
+   "pages": [
+    "https://ncschools.org/",
+    "https://ncschools.org/6-8-curriculum/",
+    "https://ncschools.org/k-5-curriculum/",
+    "https://ncschools.org/our-schools/6-8-curriculum/",
+    "https://ncschools.org/our-schools/k-5-curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601078",
+   "name": "DEMOCRACY PREP ENDURANCE CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://democracyprep.org/",
+    "https://democracyprep.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Teddy Alvaro",
+     "title": "Director of Middle School Academics",
+     "where": "district",
+     "source": "https://democracyprep.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601079",
+   "name": "MANHATTAN CHARTER SCHOOL II",
+   "status": "none_listed",
+   "pages": [
+    "https://manhattancharterschool.org/",
+    "https://manhattancharterschool.org/elementary-curriculum/",
+    "https://manhattancharterschool.org/",
+    "https://manhattancharterschool.org/call-or-email-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601082",
+   "name": "MIDDLE VILLAGE PREPARATORY CHARTER SCHOOL",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601083",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-UNION SQUARE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601084",
+   "name": "UTICA ACADEMY OF SCIENCE CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.uascs.org/",
+    "https://www.uascs.org/",
+    "https://www.uascs.org/academics/junior-senior-high-school-curriculum-overview/alumni-advisory-board",
+    "https://www.uascs.org/academics/junior-senior-high-school-curriculum-overview/junior-senior-high-school-supply-list",
+    "https://www.uascs.org/academics/junior-senior-high-school-curriculum-overview/junior-senior-school-extracurriculars"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601085",
+   "name": "GREAT OAKS KATHLEEN SHERRY CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://www.northshorelodgeidaho.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.northshorelodgeidaho.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "3601086",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL - SHEEPSHEAD BAY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601088",
+   "name": "UNITED CHARTER HIGH SCHOOL FOR ADVANCED MATH AND SCIENCE III",
+   "status": "found",
+   "pages": [
+    "https://unitedcharter.org/amsiii-3000-avenue-x-brooklyn-ny-11235/",
+    "https://unitedcharter.org/hbcutour/legacy/",
+    "https://unitedcharter.org/about-us/uchs-staff/",
+    "https://unitedcharter.org/amsiii-staff/"
+   ],
+   "people": [
+    {
+     "name": "Angie Torres",
+     "title": "Director of Special Populations",
+     "where": "district",
+     "source": "https://unitedcharter.org/about-us/uchs-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Berline Bastien-Teelucksingh",
+     "title": "Director of Instruction",
+     "where": "AMS III",
+     "source": "https://unitedcharter.org/amsiii-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601089",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-PROSPECT HEIGHTS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601090",
+   "name": "EAST HARLEM SCHOLARS ACADEMY CHARTER SCHOOL II",
+   "status": "found",
+   "pages": [
+    "https://www.eastharlemscholars.org/",
+    "https://www.eastharlemscholars.org/board",
+    "https://www.eastharlemscholars.org/leadership",
+    "https://www.eastharlemscholars.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Kristan Justice",
+     "title": "MANAGING DIRECTOR OF CURRICULUM, INSTRUCTION, AND ASSESSMENT",
+     "where": "district",
+     "source": "https://www.eastharlemscholars.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Veronika Herrera Mojica",
+     "title": "MANAGING DIRECTOR OF EDUCATOR & LEADERSHIP DEVELOPMENT AND EQUITY",
+     "where": "district",
+     "source": "https://www.eastharlemscholars.org/leadership",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601091",
+   "name": "ICAHN CHARTER SCHOOL 7",
+   "status": "none_listed",
+   "pages": [
+    "https://www.icahncharterschool7.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601092",
+   "name": "NEW AMERICAN ACADEMY CHARTER SCHOOL (THE)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tnaacs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601094",
+   "name": "UNITY PREPARATORY CHARTER SCHOOL OF BROOKLYN",
+   "status": "none_listed",
+   "pages": [
+    "https://www.unityprep.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601095",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-CROWN HEIGHTS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601096",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-BRONX 3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601099",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-HELL'S KITCHEN",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601100",
+   "name": "BROOKLYN URBAN GARDEN CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.bugsbrooklyn.org/",
+    "https://www.bugsbrooklyn.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Daniel Nee",
+     "title": "Director of Inclusion",
+     "where": "district",
+     "source": "https://www.bugsbrooklyn.org/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Nee",
+     "title": "Director of Inclusion & Assessments",
+     "where": "district",
+     "source": "https://www.bugsbrooklyn.org/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

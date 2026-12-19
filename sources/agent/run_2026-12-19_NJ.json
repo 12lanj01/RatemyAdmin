@@ -3852,6 +3852,686 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3480180",
+   "name": "Educational Services Commission of New Jersey",
+   "status": "found",
+   "pages": [
+    "https://www.escnj.us/",
+    "http://www.escnj.us/escnj-schools/nonpublic-department/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Nandieta Itwaru, Ed.D",
+     "title": "Director of Non-Public School Services",
+     "where": "district",
+     "source": "http://www.escnj.us/escnj-schools/nonpublic-department/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Carol Sparmo",
+     "title": "Supervisor of Non-Public School Services",
+     "where": "district",
+     "source": "http://www.escnj.us/escnj-schools/nonpublic-department/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3407800",
+   "name": "Jefferson Township Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.jefftwp.org/",
+    "http://www.jefftwp.org/academics/jths-academies/academy-for-environmental-science/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Chris Hiben",
+     "title": "K-12 Supervisor of Science, JTPS",
+     "where": "district",
+     "source": "http://www.jefftwp.org/academics/jths-academies/academy-for-environmental-science/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Josephine Ramirez",
+     "title": "District Anti-Bullying Coordinator, Title XI Coordinator",
+     "where": "district",
+     "source": "http://www.jefftwp.org/academics/jths-academies/academy-for-environmental-science/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3414460",
+   "name": "Rutherford School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rutherfordschools.org/",
+    "https://www.rutherfordschools.org/",
+    "https://www.rutherfordschools.org/curriculum-guides/"
+   ],
+   "people": [],
+   "note": "skip https://www.rutherfordschools.org/specialservices/: TimeoutError; skip https://www.rutherfordschools.org/rhs/about-rutherford-high-school/guidance-department/: TimeoutError; "
+  },
+  {
+   "id": "3413800",
+   "name": "Ridgefield Park Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.rpps.net/",
+    "https://www.rpps.net/staff"
+   ],
+   "people": [
+    {
+     "name": "Simone Aynilian",
+     "title": "Supervisor of Elementary Education",
+     "where": "district",
+     "source": "https://www.rpps.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Michele Gonzalez",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.rpps.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Deanne Guastello",
+     "title": "Director of Early Childhood Education",
+     "where": "district",
+     "source": "https://www.rpps.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Nancy Alkin",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.rpps.net/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3413740",
+   "name": "Red Bank Borough Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.rbb.k12.nj.us/",
+    "http://www.rbb.k12.nj.us/preschool/staff",
+    "http://www.rbb.k12.nj.us/district/i/directory"
+   ],
+   "people": [
+    {
+     "name": "Morgan Cassella",
+     "title": "Supervisor of Preschool",
+     "where": "Preschool",
+     "source": "http://www.rbb.k12.nj.us/preschool/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3413750",
+   "name": "Red Bank Regional School District",
+   "status": "found",
+   "pages": [
+    "https://www.rbrhs.org/",
+    "https://www.rbrhs.org/student-services/special-services2/special-services",
+    "https://www.rbrhs.org/athletics-activities/about-athletics",
+    "https://www.rbrhs.org/academics/departments/mathematics"
+   ],
+   "people": [
+    {
+     "name": "Dr. Sharlene Pinto",
+     "title": "Supervisor",
+     "where": "Red Bank Regional High School",
+     "source": "https://www.rbrhs.org/student-services/special-services2/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Michele Blanco",
+     "title": "Director of School Counseling - 504 Officer",
+     "where": "district",
+     "source": "https://www.rbrhs.org/student-services/special-services2/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3415060",
+   "name": "Somerset County Vocational and Technical School District",
+   "status": "found",
+   "pages": [
+    "https://www.scvths.org/",
+    "http://www.scvths.org/directory2",
+    "http://www.scvths.org/programs/the-academy-for-health-medical-sciences/academy-staff"
+   ],
+   "people": [
+    {
+     "name": "Randee Benaksas",
+     "title": "Supervisor of Academics",
+     "where": "district",
+     "source": "http://www.scvths.org/directory2",
+     "confidence": "high"
+    },
+    {
+     "name": "Robert Carrig",
+     "title": "Supervisor of CTE",
+     "where": "district",
+     "source": "http://www.scvths.org/directory2",
+     "confidence": "high"
+    },
+    {
+     "name": "Janet Cantore-Watson",
+     "title": "Creative Arts Coordinator",
+     "where": "district",
+     "source": "http://www.scvths.org/directory2",
+     "confidence": "high"
+    },
+    {
+     "name": "Gerald Mazzetta",
+     "title": "Cooperative Education Coordinator",
+     "where": "district",
+     "source": "http://www.scvths.org/directory2",
+     "confidence": "high"
+    },
+    {
+     "name": "Elaine Howe",
+     "title": "Director School Based Program",
+     "where": "district",
+     "source": "http://www.scvths.org/directory2",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Maria Johnson",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "http://www.scvths.org/directory2",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Lemongelli",
+     "title": "Supervisor of Alternative Education Program (TOPS)",
+     "where": "district",
+     "source": "http://www.scvths.org/directory2",
+     "confidence": "high"
+    },
+    {
+     "name": "Jaime Morales",
+     "title": "Director of Athletics/Student Discipline",
+     "where": "district",
+     "source": "http://www.scvths.org/directory2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3409720",
+   "name": "Marlboro Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.mtps.org/",
+    "http://www.mtps.org/apps/pages/index.jsp?uREC_ID=806613&type=d&pREC_ID=1194391",
+    "https://www.mtps.org/apps/pages/index.jsp?uREC_ID=807492&type=d&pREC_ID=1322118",
+    "https://www.mtps.org/apps/pages/index.jsp?uREC_ID=807492&type=d&pREC_ID=1407929",
+    "https://www.mtps.org/apps/pages/index.jsp?uREC_ID=807492&type=d&pREC_ID=2139959"
+   ],
+   "people": [
+    {
+     "name": "Dana Tardio",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.mtps.org/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3409870",
+   "name": "Medford Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.medford.k12.nj.us/",
+    "http://www.medford.k12.nj.us/apps/staff/",
+    "https://www.medford.k12.nj.us/apps/pages/index.jsp?uREC_ID=1759643&type=d&pREC_ID=1941006",
+    "https://www.medford.k12.nj.us/apps/pages/index.jsp?uREC_ID=1754389&type=d&pREC_ID=1879896",
+    "http://www.medford.k12.nj.us/apps/form/form.MEDTSD.s0jADjO.1kt"
+   ],
+   "people": [
+    {
+     "name": "Megan Celli",
+     "title": "Supervisor of Instruction - Literacy",
+     "where": "district",
+     "source": "http://www.medford.k12.nj.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christy Green",
+     "title": "Supervisor of Instruction - STEM",
+     "where": "district",
+     "source": "http://www.medford.k12.nj.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Little",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "http://www.medford.k12.nj.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Espenberg",
+     "title": "Director, Educational Support Services",
+     "where": "district",
+     "source": "http://www.medford.k12.nj.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Helen Saul",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "http://www.medford.k12.nj.us/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3416890",
+   "name": "Wall Township Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.wallpublicschools.org/",
+    "http://www.wallpublicschools.org/departments/curriculum-instruction/staff",
+    "http://www.wallpublicschools.org/departments/special-services/staff"
+   ],
+   "people": [
+    {
+     "name": "Stacey Cammarano",
+     "title": "Supervisor of World Language/ESL K-12 and Art & Music 6-12",
+     "where": "district",
+     "source": "http://www.wallpublicschools.org/departments/curriculum-instruction/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Kurmin",
+     "title": "Supervisor of Mathematics, Business and Family Life 6-12",
+     "where": "district",
+     "source": "http://www.wallpublicschools.org/departments/curriculum-instruction/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Erin Embon",
+     "title": "Director of Curriculum K-5",
+     "where": "district",
+     "source": "http://www.wallpublicschools.org/departments/curriculum-instruction/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Weiner",
+     "title": "Supervisor of English Language Arts and Social Studies 6-12",
+     "where": "district",
+     "source": "http://www.wallpublicschools.org/departments/curriculum-instruction/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Krystyne Kennedy",
+     "title": "Supervisor of Science, Technology, and TV & Library Media 6-12",
+     "where": "district",
+     "source": "http://www.wallpublicschools.org/departments/curriculum-instruction/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3401530",
+   "name": "Berkeley Heights School District",
+   "status": "found",
+   "pages": [
+    "https://www.bhpsnj.org/",
+    "https://www.bhpsnj.org/staff",
+    "https://www.bhpsnj.org/article/3160682"
+   ],
+   "people": [
+    {
+     "name": "MILLENNI BASUMATARY",
+     "title": "District Supervisor 6-12 Language Arts, K-12 Media Specialists, K-12 Music",
+     "where": "district",
+     "source": "https://www.bhpsnj.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "DR. KELLY CURTISS",
+     "title": "Interim Director of STEAM",
+     "where": "district",
+     "source": "https://www.bhpsnj.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "CARLOS HENDRICKS",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.bhpsnj.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3405970",
+   "name": "Glen Rock Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.glenrocknj.org/",
+    "https://www.glenrocknj.org/page/grps-departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3410080",
+   "name": "Middlesex County Vocational and Technical School District",
+   "status": "found",
+   "pages": [
+    "https://www.mcmsnj.net/",
+    "http://www.mcmsnj.net/district-administration/administrative-directory/district-leadership"
+   ],
+   "people": [
+    {
+     "name": "Renee Davis, Ed.D.",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "http://www.mcmsnj.net/district-administration/administrative-directory/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Lee Neamand",
+     "title": "Director of Career and Technical Education",
+     "where": "district",
+     "source": "http://www.mcmsnj.net/district-administration/administrative-directory/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Adam Recktenwald",
+     "title": "Supervisor of Career and Technical Education",
+     "where": "district",
+     "source": "http://www.mcmsnj.net/district-administration/administrative-directory/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Eugene Catanzaro",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "http://www.mcmsnj.net/district-administration/administrative-directory/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Gallant",
+     "title": "Supervisor of Educational Technology",
+     "where": "district",
+     "source": "http://www.mcmsnj.net/district-administration/administrative-directory/district-leadership",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Katherine Dennison",
+     "title": "Supervisor of ELA, History, and World Languages",
+     "where": "district",
+     "source": "http://www.mcmsnj.net/district-administration/administrative-directory/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Zenia De La Cruz",
+     "title": "Supervisor of Math and Science",
+     "where": "district",
+     "source": "http://www.mcmsnj.net/district-administration/administrative-directory/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Zachary Levine",
+     "title": "Director of Adult Education",
+     "where": "district",
+     "source": "http://www.mcmsnj.net/district-administration/administrative-directory/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Pede",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "http://www.mcmsnj.net/district-administration/administrative-directory/district-leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3402100",
+   "name": "Bound Brook School District",
+   "status": "none_listed",
+   "pages": [
+    "https://bbrook.org/",
+    "https://bbrook.org/curriculum-instruction",
+    "https://bbrook.org/curriculum-instruction-home",
+    "https://bbrook.org/department-of-technology",
+    "https://bbrook.org/department-of-technology-home"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3404660",
+   "name": "Elmwood Park School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.elmwoodparkschools.org/www.elmwoodparkschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3410590",
+   "name": "Montgomery Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mtsd.k12.nj.us/",
+    "http://www.mtsd.k12.nj.us/our-district/district-administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3412900",
+   "name": "Pequannock Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.pequannock.org/",
+    "https://www.pequannock.org/staff"
+   ],
+   "people": [
+    {
+     "name": "ANN MARIE VANSICKLE",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.pequannock.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "HELENA BRANCO-GONZALEZ",
+     "title": "Director of Student Services, PreK-5, District 504 Coordinator",
+     "where": "district",
+     "source": "https://www.pequannock.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "CHRISTOPHER FOGLIO",
+     "title": "Director of Student Services, 6-12",
+     "where": "district",
+     "source": "https://www.pequannock.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "JANINE BARBOZA",
+     "title": "Supervisor of Science, STEM, & Aviation PreK-12",
+     "where": "district",
+     "source": "https://www.pequannock.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "ALYSSA COMPETIELLO",
+     "title": "Supervisor of English Language Arts and Media Services, PreK-12",
+     "where": "district",
+     "source": "https://www.pequannock.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "KEITH DENNISON",
+     "title": "Interim Supervisor of Social Studies, World Language, ELL & Business, PreK-12",
+     "where": "district",
+     "source": "https://www.pequannock.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "JILL MAROTTA",
+     "title": "Supervisor of Math & Allied Health, PreK-12",
+     "where": "district",
+     "source": "https://www.pequannock.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3400930",
+   "name": "Asbury Park School District",
+   "status": "found",
+   "pages": [
+    "https://www.asburypark.k12.nj.us/",
+    "http://www.asburypark.k12.nj.us/departments/early_childhood/early_childhood_staff",
+    "http://www.asburypark.k12.nj.us",
+    "https://www.asburypark.k12.nj.us/About_APSD/AllStaff/central"
+   ],
+   "people": [
+    {
+     "name": "Jackie Philhower",
+     "title": "Supervisor of Early Childhood (P-3)",
+     "where": "district",
+     "source": "http://www.asburypark.k12.nj.us/departments/early_childhood/early_childhood_staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3403780",
+   "name": "Delran Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.delranschools.org/",
+    "https://www.delranschools.org/administration",
+    "https://www.delranschools.org/administration/administrative_team",
+    "https://www.delranschools.org/administration/administrative_team/superintendent_s_office",
+    "https://www.delranschools.org/administration/business_office"
+   ],
+   "people": [
+    {
+     "name": "Ms. Holly Corsanico",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.delranschools.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Jennifer Lowe",
+     "title": "Director of Accountability & Special Projects",
+     "where": "district",
+     "source": "https://www.delranschools.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3411010",
+   "name": "Mountain Lakes Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.mlschools.org/district",
+    "http://www.mlschools.org/our-district/district-leadership"
+   ],
+   "people": [
+    {
+     "name": "Keri Ciasulli",
+     "title": "Supervisor of Special Education for Deaf & Hard of Hearing",
+     "where": "district",
+     "source": "http://www.mlschools.org/our-district/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Kerry DiGiacinto",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "http://www.mlschools.org/our-district/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Darrell Fusco",
+     "title": "Social Studies Supervisor",
+     "where": "district",
+     "source": "http://www.mlschools.org/our-district/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Darrell Fusco",
+     "title": "World Languages Supervisor",
+     "where": "district",
+     "source": "http://www.mlschools.org/our-district/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Paul Henry",
+     "title": "English Language Arts/Visual & Performing Arts Supervisor",
+     "where": "district",
+     "source": "http://www.mlschools.org/our-district/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Paul Henry",
+     "title": "Visual & Performing Arts Supervisor",
+     "where": "district",
+     "source": "http://www.mlschools.org/our-district/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Ray Searles",
+     "title": "Director of Guidance",
+     "where": "High School",
+     "source": "http://www.mlschools.org/our-district/district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "David Sica",
+     "title": "Science & STEM Supervisor",
+     "where": "district",
+     "source": "http://www.mlschools.org/our-district/district-leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }
