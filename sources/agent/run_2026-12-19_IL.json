@@ -3268,6 +3268,413 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1726850",
+   "name": "Morton Grove SD 70",
+   "status": "found",
+   "pages": [
+    "https://www.mgsd70.org/",
+    "https://www.mgsd70.org/about-us/leadership-team",
+    "https://www.mgsd70.org/teaching-and-learning/index",
+    "https://www.mgsd70.org/teaching-and-learning/special-education",
+    "https://www.mgsd70.org/about-us/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Nicole Cardillo-Kerr",
+     "title": "Director of Professional Development and Curriculum",
+     "where": "district",
+     "source": "https://www.mgsd70.org/about-us/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Katherine McKee",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.mgsd70.org/about-us/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Nikki Kerr",
+     "title": "Director of Professional Development and Curriculum",
+     "where": "district",
+     "source": "https://www.mgsd70.org/teaching-and-learning/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie McKee",
+     "title": "director of student services",
+     "where": "district",
+     "source": "https://www.mgsd70.org/teaching-and-learning/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie McKee",
+     "title": "PUNS Coordinator for the District",
+     "where": "district",
+     "source": "https://www.mgsd70.org/teaching-and-learning/special-education",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1727570",
+   "name": "Mundelein Cons HSD 120",
+   "status": "found",
+   "pages": [
+    "https://www.d120.org/",
+    "http://www.d120.org/academics/curriculum-objection-form/",
+    "http://www.d120.org/academics/departments/deans-office/",
+    "https://www.d120.org/about-mhs/administration/",
+    "https://www.d120.org/academics/departments/career-technical-education"
+   ],
+   "people": [
+    {
+     "name": "Kimberly Goldberg",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.d120.org/about-mhs/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kat McCreery",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.d120.org/about-mhs/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kandace Tyrrell",
+     "title": "Assistant Director Special Education",
+     "where": "district",
+     "source": "https://www.d120.org/about-mhs/administration/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Bank, Michelle",
+     "title": "Transition Coordinator",
+     "where": "Mundelein High School",
+     "source": "https://www.d120.org/about-mhs/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Buenik, Tom",
+     "title": "Division Chair of Counseling & Careers",
+     "where": "Mundelein High School",
+     "source": "https://www.d120.org/about-mhs/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Graef, Autumn",
+     "title": "Division Chair of Multilingual Education",
+     "where": "Mundelein High School",
+     "source": "https://www.d120.org/about-mhs/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Horwitz, Ben",
+     "title": "Division Chair of English & Media",
+     "where": "Mundelein High School",
+     "source": "https://www.d120.org/about-mhs/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kazimer, Jennifer",
+     "title": "Division Chair of Social Studies & Business",
+     "where": "Mundelein High School",
+     "source": "https://www.d120.org/about-mhs/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lindahl, Dan",
+     "title": "Division Chair of Math & Computer Science",
+     "where": "Mundelein High School",
+     "source": "https://www.d120.org/about-mhs/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Philipp, Joey",
+     "title": "Division Chair of Science & Engineering",
+     "where": "Mundelein High School",
+     "source": "https://www.d120.org/about-mhs/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stiles, Rich",
+     "title": "Division Chair of Fine Arts & Physical Wellness",
+     "where": "Mundelein High School",
+     "source": "https://www.d120.org/about-mhs/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kapotas, Alexander",
+     "title": "Teacher-Internship, Career Exploration Coordinator",
+     "where": "Mundelein High School",
+     "source": "https://www.d120.org/academics/departments/career-technical-education",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1727720",
+   "name": "Nashville CCSD 49",
+   "status": "thin_page",
+   "pages": [
+    "http://www.nashville49.org/"
+   ],
+   "people": [],
+   "note": "title: 'Nashville Public Schools'; text: '\"The Mission of Nashville #49 is to inspire students to work hard, celebrate success, and achieve their dreams.\"'"
+  },
+  {
+   "id": "1727740",
+   "name": "Nashville CHSD 99",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nashville-k12.org/",
+    "https://www.nashville-k12.org/staff/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1727780",
+   "name": "Nauvoo-Colusa CUSD 325",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nauvoo-colusa.com/",
+    "https://www.nauvoo-colusa.com/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1727930",
+   "name": "Nettle Creek CCSD 24C",
+   "status": "found",
+   "pages": [
+    "https://www.nettlecreek.org/",
+    "https://www.nettlecreek.org/page/academics-curriculum-instruction-assessment",
+    "https://www.nettlecreek.org/staff"
+   ],
+   "people": [
+    {
+     "name": "MICHAEL GORHAM",
+     "title": "6-8 Math Teacher & Athletic Director",
+     "where": "district",
+     "source": "https://www.nettlecreek.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1728110",
+   "name": "New Hope CCSD 6",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newhopepanthers.com/",
+    "https://www.newhopepanthers.com/home/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1728160",
+   "name": "New Simpson Hill SD 32",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newsimpsonhill.com/",
+    "https://www.newsimpsonhill.com/administration",
+    "https://www.newsimpsonhill.com/special-education-services",
+    "https://www.newsimpsonhill.com/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1728260",
+   "name": "Newark CHSD 18",
+   "status": "thin_page",
+   "pages": [
+    "http://www.newarkhs.k12.il.us/"
+   ],
+   "people": [],
+   "note": "title: 'Not Found'; text: 'Not Found HTTP Error 404. The requested resource is not found.'"
+  },
+  {
+   "id": "1728500",
+   "name": "Niles ESD 71",
+   "status": "found",
+   "pages": [
+    "https://www.niles71.org/",
+    "https://www.niles71.org/administration",
+    "https://www.niles71.org/curriculum/index",
+    "https://www.niles71.org/student-services/index",
+    "https://www.niles71.org/about-us/contact-information"
+   ],
+   "people": [
+    {
+     "name": "Laura Guarraci",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.niles71.org/student-services/index",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1729100",
+   "name": "Oak Grove SD 68  Bartonville",
+   "status": "found",
+   "pages": [
+    "https://www.og68.org/",
+    "https://www.og68.org/page/administration",
+    "https://www.og68.org/page/curriculum-instruction-assessment"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Natalie Almasi",
+     "title": "Director of Curriculum, Instruction & Assessment",
+     "where": "district",
+     "source": "https://www.og68.org/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1729130",
+   "name": "Oak Grove SD 68 Green Oaks",
+   "status": "found",
+   "pages": [
+    "https://www.ogschool.org/",
+    "https://www.ogschool.org/",
+    "https://www.ogschool.org/staff/special-education/index",
+    "https://www.ogschool.org/staff/student-services/index",
+    "https://www.ogschool.org/about/contact"
+   ],
+   "people": [
+    {
+     "name": "Angela Phillips",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.ogschool.org/staff/student-services/index",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1729220",
+   "name": "Oak Lawn CHSD 229",
+   "status": "thin_page",
+   "pages": [
+    "https://www.olchs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.olchs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1729280",
+   "name": "Oak Park - River Forest SD 200",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oprfhs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oprfhs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "1729310",
+   "name": "Oakdale CCSD 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oakdalegs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1729520",
+   "name": "Odell CCSD 435",
+   "status": "none_listed",
+   "pages": [
+    "https://www.odellschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1729700",
+   "name": "Ohio CCSD 17",
+   "status": "none_listed",
+   "pages": [
+    "http://ohiocommunityschooldistricts.com/",
+    "http://ohiocommunityschooldistricts.com/special-education-504-plans"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1729730",
+   "name": "Ohio CHSD 505",
+   "status": "none_listed",
+   "pages": [
+    "http://ohiocommunityschooldistricts.com/",
+    "http://ohiocommunityschooldistricts.com/special-education-504-plans"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1729790",
+   "name": "O Fallon Twp HSD 203",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oths.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oths.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "1730900",
+   "name": "Gen George Patton SD 133",
+   "status": "found",
+   "pages": [
+    "https://www.district133.org/",
+    "https://www.district133.org/apps/pages/index.jsp?uREC_ID=2859861&type=d&pREC_ID=2327876",
+    "https://www.district133.org/apps/pages/index.jsp?uREC_ID=2859868&type=d&pREC_ID=2533540",
+    "https://www.district133.org/apps/pages/index.jsp?uREC_ID=2859868&type=d&pREC_ID=2709672",
+    "https://www.district133.org/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Samantha Rubalcava",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.district133.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Sabrina Curry",
+     "title": "Student Success Coordinator",
+     "where": "district",
+     "source": "https://www.district133.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

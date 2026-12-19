@@ -4042,6 +4042,293 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2605690",
+   "name": "Big Bay De Noc School District",
+   "status": "found",
+   "pages": [
+    "https://www.bigbayschool.com/",
+    "https://www.bigbayschool.com/news_info/what_is_title_v_i-_american_indian_education/confederation_of_michigan_tribal_education_departments",
+    "https://www.bigbayschool.com/school_dist/curriculum",
+    "https://www.bigbayschool.com/school_dist/contact_us",
+    "https://www.bigbayschool.com/staff_directory"
+   ],
+   "people": [
+    {
+     "name": "Barnhizer, Rachel",
+     "title": "Title VI Director",
+     "where": "district",
+     "source": "https://www.bigbayschool.com/staff_directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2606300",
+   "name": "Bois Blanc Pines School District",
+   "status": "thin_page",
+   "pages": [
+    "https://boisblanc.eupschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'boisblanc.eupschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "2606510",
+   "name": "Boyne Falls Public School District",
+   "status": "found",
+   "pages": [
+    "https://boynefalls.org/",
+    "https://boynefalls.org/staff-links/powerschool-administration/",
+    "https://boynefalls.org/our-school/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Mitchell Klooster",
+     "title": "Preschool Program Director/ Lead Teacher",
+     "where": "district",
+     "source": "https://boynefalls.org/our-school/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Matthew Bolinger",
+     "title": "Athletic & Transportation Director",
+     "where": "district",
+     "source": "https://boynefalls.org/our-school/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2606900",
+   "name": "Brimley Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://brimley.eupschools.org/",
+    "https://brimley.eupschools.org/page/michigan-merit-curriculum-overview",
+    "https://brimley.eupschools.org/page/reproductive-health-curriculums",
+    "https://brimley.eupschools.org/page/special-education1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2607170",
+   "name": "Buckley Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.buckleyschools.com/",
+    "https://www.buckleyschools.com/curriculum/",
+    "https://www.buckleyschools.com/about/staff/"
+   ],
+   "people": [
+    {
+     "name": "Todd Frazee",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.buckleyschools.com/about/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2607710",
+   "name": "Camden-Frontier School",
+   "status": "found",
+   "pages": [
+    "https://www.camdenfrontier.org/",
+    "https://www.camdenfrontier.org/",
+    "https://www.camdenfrontier.org/counseling",
+    "https://www.camdenfrontier.org/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Tennille Fenstermaker",
+     "title": "McKinney-Vento Coordinator",
+     "where": "district",
+     "source": "https://www.camdenfrontier.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2608610",
+   "name": "Central Lake Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://centrallake.org/",
+    "https://centrallake.org/district/administrative-responsibility-flowchart/",
+    "https://centrallake.org/district/contact-us/",
+    "https://centrallake.org/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2608880",
+   "name": "Chassell Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.chassellschools.org/",
+    "https://www.chassellschools.org/page/administrators"
+   ],
+   "people": [
+    {
+     "name": "Casana Ryynanen",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.chassellschools.org/page/administrators",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2610560",
+   "name": "Fairview Area School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fask12.org/"
+   ],
+   "people": [],
+   "note": "title: '403 Forbidden'; text: \"Forbidden You don't have permission to access this resource. Additionally, a 403 Forbidden error was encountered while trying to use an ErrorDocument to handle \""
+  },
+  {
+   "id": "2611190",
+   "name": "Forest Park School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2612660",
+   "name": "Easton Township S/D #6",
+   "status": "none_listed",
+   "pages": [
+    "http://haynorschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2613140",
+   "name": "Elm River Township School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.elmriver.k12.mi.us/\nCall log:\nnavigating to \"http://www.elmriver.k12"
+  },
+  {
+   "id": "2613680",
+   "name": "Excelsior Township S/D #1",
+   "status": "thin_page",
+   "pages": [
+    "https://crawfordschool.com/"
+   ],
+   "people": [],
+   "note": "title: 'Crawford School | New Website Coming Soon'; text: 'Crawford School EXCELSIOR TOWNSHIP DISTRICT #1 SINCE 1875 Our new website is coming soon For information about the school, please contact the office. 231-258-29'"
+  },
+  {
+   "id": "2615510",
+   "name": "Glenn Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.glennpublicschool.org/",
+    "https://www.glennpublicschool.org/contact-us-1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2616020",
+   "name": "Glen Lake Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.glenlakeschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2616560",
+   "name": "Grant Township S/D #2",
+   "status": "none_listed",
+   "pages": [
+    "https://copperharborschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2617340",
+   "name": "Hagar Township S/D #6",
+   "status": "thin_page",
+   "pages": [
+    "https://www.riversidehagar.org/"
+   ],
+   "people": [],
+   "note": "title: 'Riverside School Hagar Township District #6'; text: 'Skip to main content Skip to navigation Riverside School Hagar Township District #6 Riverside School Hagar Township District #6 Visit our new website: \ud83d\udc49 riversi'"
+  },
+  {
+   "id": "2617370",
+   "name": "Hale Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.haleschools.net/",
+    "https://www.haleschools.net/ourdistrict/administration/",
+    "https://www.haleschools.net/ourdistrict/specialeducation/",
+    "https://www.haleschools.net/"
+   ],
+   "people": [],
+   "note": "skip https://www.haleschools.net/ourdistrict/district-literacy-curriculum-information/: Error; "
+  },
+  {
+   "id": "2619290",
+   "name": "Ionia Township S/D #2",
+   "status": "thin_page",
+   "pages": [
+    "http://www.northlevalleyschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'WordPress \u203a Error'; text: 'There has been a critical error on this website. Learn more about troubleshooting WordPress.'"
+  },
+  {
+   "id": "2620700",
+   "name": "Lake Linden-Hubbell School District",
+   "status": "found",
+   "pages": [
+    "https://lakelindenschools.org/",
+    "https://lakelindenschools.org/contact.php"
+   ],
+   "people": [
+    {
+     "name": "Kumpula, Jack",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://lakelindenschools.org/contact.php",
+     "confidence": "high"
+    },
+    {
+     "name": "Kumpula, Kathy",
+     "title": "Elementary Building & Student Support Coordinator / SEL Teacher",
+     "where": "Elementary School",
+     "source": "https://lakelindenschools.org/contact.php",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

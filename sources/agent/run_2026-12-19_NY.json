@@ -3594,6 +3594,311 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3601191",
+   "name": "HARLEM VILLAGE ACADEMY WEST CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://harlemvillageacademies.org/",
+    "https://harlemvillageacademies.org/contact/",
+    "https://harlemvillageacademies.org/opportunities/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601192",
+   "name": "STOREFRONT ACADEMY HARLEM CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.storefrontacademycs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601193",
+   "name": "NEIGHBORHOOD CHARTER SCHOOL-BRONX",
+   "status": "none_listed",
+   "pages": [
+    "https://ncschools.org/",
+    "https://ncschools.org/6-8-curriculum/",
+    "https://ncschools.org/k-5-curriculum/",
+    "https://ncschools.org/our-schools/6-8-curriculum/",
+    "https://ncschools.org/our-schools/k-5-curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601194",
+   "name": "CREO COLLEGE PREPARATORY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.creoprep.org/",
+    "https://www.creoprep.org/team"
+   ],
+   "people": [
+    {
+     "name": "Bishop",
+     "title": "Restorative Coordinator",
+     "where": "district",
+     "source": "https://www.creoprep.org/team",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Gowdie",
+     "title": "Restorative Coordinator",
+     "where": "district",
+     "source": "https://www.creoprep.org/team",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Rozon",
+     "title": "Restorative Coordinator",
+     "where": "district",
+     "source": "https://www.creoprep.org/team",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601195",
+   "name": "AECI II:  NYC CHARTER HS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aeci2charterhs.org/",
+    "https://www.aeci2charterhs.org/counseling-department.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601196",
+   "name": "DREAM CHARTER SCHOOL MOTT HAVEN",
+   "status": "none_listed",
+   "pages": [
+    "https://wearedream.org/",
+    "https://wearedream.org/our-leadership/",
+    "https://wearedream.org/contact-dream/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601197",
+   "name": "UNIVERSITY PREP CHARTER MIDDLE SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.uppublicschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601198",
+   "name": "BOLD CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://boldschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601199",
+   "name": "BRONX ARTS AND SCIENCE CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://ilearnschools.org/bronx-arts-science-charter-school/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'ilearnschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3601200",
+   "name": "BRONX CHARTER SCHOOL FOR EXCELLENCE 5",
+   "status": "thin_page",
+   "pages": [
+    "https://www.excellenceschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.excellenceschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3601201",
+   "name": "CARDINAL MCCLOSKEY COMMUNITY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://cmccs.org/",
+    "https://cmccs.org/",
+    "https://cmccs.org/contact-us/",
+    "https://cmccs.org/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Wildalis Moreta",
+     "title": "ELL Coordinator & Teacher",
+     "where": "district",
+     "source": "https://cmccs.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christian Adamkiewicz",
+     "title": "Director of School Culture",
+     "where": "district",
+     "source": "https://cmccs.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Fabiana Pignataro",
+     "title": "Special Education Parent Coordinator",
+     "where": "district",
+     "source": "https://cmccs.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601204",
+   "name": "BROOKLYN RISE CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.brooklynrise.org/",
+    "https://www.brooklynrise.org/contact-us",
+    "https://www.brooklynrise.org/our-team-1"
+   ],
+   "people": [
+    {
+     "name": "Shelby Everett",
+     "title": "Founding Director of Inclusive Learning",
+     "where": "district",
+     "source": "https://www.brooklynrise.org/our-team-1",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601205",
+   "name": "LEEP DUAL LANGUAGE ACADEMY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://leepschools.org/",
+    "https://leepschools.org/who-we-are/leadership-team/",
+    "https://leepschools.org/"
+   ],
+   "people": [
+    {
+     "name": "Yaritza Mendez",
+     "title": "Director of Student Services & School Support",
+     "where": "district",
+     "source": "https://leepschools.org/who-we-are/leadership-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601206",
+   "name": "BROOKLYN PROSPECT CHARTER SCHOOL - CSD 15.2",
+   "status": "found",
+   "pages": [
+    "https://www.brooklynprospect.org/",
+    "https://www.brooklynprospect.org/our-leadership/",
+    "https://www.brooklynprospect.org/contact/",
+    "https://www.brooklynprospect.org/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Marchena",
+     "title": "DIRECTOR OF STEAM, CLINTON HILL MIDDLE SCHOOL",
+     "where": "Clinton Hill Middle School",
+     "source": "https://www.brooklynprospect.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Thaddeus Evans",
+     "title": "Director of K-1 at our Downtown Elementary School (DTES)",
+     "where": "Downtown Elementary School",
+     "source": "https://www.brooklynprospect.org/our-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601207",
+   "name": "FLATBUSH ASCEND CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ascendlearning.org/",
+    "https://www.ascendlearning.org/our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601208",
+   "name": "EAST FLATBUSH ASCEND CHARTER SCHOOL (EFACS)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ascendlearning.org/",
+    "https://www.ascendlearning.org/our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601209",
+   "name": "IVY HILL PREPARATORY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://ivyhillprep.org/",
+    "https://ivyhillprep.org/academics/",
+    "https://ivyhillprep.org/",
+    "https://ivyhillprep.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601210",
+   "name": "EAST BROOKLYN ASCEND CHARTER SCHOOL (EBACS)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ascendlearning.org/",
+    "https://www.ascendlearning.org/our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601211",
+   "name": "NEW DAWN CHARTER HIGH SCHOOL II",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.newdawnchsqueens.org/\nCall log:\nnavigating to \"http://www.newdawnchs"
   }
  ]
 }

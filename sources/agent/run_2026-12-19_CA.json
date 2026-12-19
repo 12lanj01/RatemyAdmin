@@ -4167,6 +4167,350 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0601480",
+   "name": "Sol Aureus College Preparatory District",
+   "status": "found",
+   "pages": [
+    "https://www.sacprep.org/",
+    "https://www.sacprep.org/o/sac/page/selpaplan",
+    "https://www.sacprep.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Keshia Holford",
+     "title": "Director of Preschool",
+     "where": "district",
+     "source": "https://www.sacprep.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Madison Hooper",
+     "title": "SPED Director",
+     "where": "district",
+     "source": "https://www.sacprep.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Madison Hooper",
+     "title": "Program Director",
+     "where": "district",
+     "source": "https://www.sacprep.org/o/sac/page/selpaplan",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601481",
+   "name": "SOAR Charter Academy District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601483",
+   "name": "San Diego Global Vision Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sdgva.org/",
+    "https://www.sdgva.org/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601484",
+   "name": "PUC Triumph Charter Acad and PUC Triumph Charter High DIST",
+   "status": "found",
+   "pages": [
+    "https://www.puctca.org/",
+    "https://www.puctca.org/apps/pages/index.jsp?uREC_ID=3822926&type=d&pREC_ID=2471077",
+    "https://www.puctca.org/apps/pages/sped-inclusion",
+    "https://www.puctca.org/apps/contact/",
+    "https://www.puctca.org/apps/pages/index.jsp?uREC_ID=3822915&type=d&pREC_ID=2471046"
+   ],
+   "people": [
+    {
+     "name": "Leslie Aguilar",
+     "title": "Student Services Coordinator",
+     "where": "PUC Triumph Charter Academy",
+     "source": "https://www.puctca.org/apps/pages/index.jsp?uREC_ID=3822915&type=d&pREC_ID=2471046",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisseth Velasquez",
+     "title": "Student Services Coordinator",
+     "where": "PUC Triumph Charter Academy",
+     "source": "https://www.puctca.org/apps/pages/index.jsp?uREC_ID=3822915&type=d&pREC_ID=2471046",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrew Estep",
+     "title": "Learning and Engagement Coordinator",
+     "where": "PUC Triumph Charter Academy",
+     "source": "https://www.puctca.org/apps/pages/index.jsp?uREC_ID=3822915&type=d&pREC_ID=2471046",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Luz Mora",
+     "title": "Site Coordinator",
+     "where": "PUC Triumph Charter Academy",
+     "source": "https://www.puctca.org/apps/pages/index.jsp?uREC_ID=3822915&type=d&pREC_ID=2471046",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601485",
+   "name": "Crescent Valley Public Charter II District",
+   "status": "none_listed",
+   "pages": [
+    "https://crescentvalley2.org/",
+    "https://crescentvalley2.org/",
+    "https://crescentvalley2.org/special-education/",
+    "https://crescentvalley2.org/contact-us",
+    "https://crescentvalley2.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601486",
+   "name": "Palm Lane Global Academy District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.palmlaneglobalacademy.org/\", waiting until \"dom"
+  },
+  {
+   "id": "0601487",
+   "name": "Mojave River Academy - Route 66 District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mojaveriver.net/",
+    "https://www.mojaveriver.net/apps/contact/",
+    "https://www.mojaveriver.net/apps/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601488",
+   "name": "Palisades Charter High District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601490",
+   "name": "CHIME Institute's Schwarzenegger Community District",
+   "status": "found",
+   "pages": [
+    "https://chimeinstitute.org/",
+    "https://chimeinstitute.org/about/leadership/",
+    "https://chimeinstitute.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Annie Cox",
+     "title": "Executive Director, Early Education Programs",
+     "where": "district",
+     "source": "https://chimeinstitute.org/about/leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601493",
+   "name": "Downtown Charter Academy District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601494",
+   "name": "Los Angeles Leadership Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.laleadership.org/",
+    "https://www.laleadership.org/",
+    "https://www.laleadership.org/apps/album/",
+    "https://www.laleadership.org/apps/bell_schedules/",
+    "https://www.laleadership.org/apps/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601496",
+   "name": "Aspire Triumph Technology Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://aspirepublicschools.org/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601497",
+   "name": "Willits Elementary Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://willitselementarycharter.com/",
+    "https://willitselementarycharter.com/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601498",
+   "name": "KIPP Bayview Elementary District",
+   "status": "found",
+   "pages": [
+    "https://kippnorcal.org/school/kipp-bayview-elementary/",
+    "https://kippnorcal.org/about-us/our-leadership/",
+    "https://kippnorcal.org/special-education-program/",
+    "https://kippnorcal.org/contact-us/",
+    "https://kippnorcal.org/work-at-kipp/"
+   ],
+   "people": [
+    {
+     "name": "Allan Plews",
+     "title": "High School Athletic Director",
+     "where": "district",
+     "source": "https://kippnorcal.org/work-at-kipp/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601499",
+   "name": "Sierra Expeditionary Learning District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sels.ttusd.org/",
+    "https://www.sels.ttusd.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601500",
+   "name": "Options for Youth-Acton District",
+   "status": "none_listed",
+   "pages": [
+    "https://ofyoflschools.org/",
+    "https://ofyoflschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601501",
+   "name": "Olive Grove Charter - Buellton District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.olivegrovecharter.org/",
+    "https://www.olivegrovecharter.org/contacts/special-education-2/",
+    "https://www.olivegrovecharter.org/events/governance-documents/student-services-policies/",
+    "https://www.olivegrovecharter.org/online-curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601502",
+   "name": "Making Waves Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://makingwavesacademy.org/",
+    "https://makingwavesacademy.org/parents/parent-leadership-team/",
+    "https://makingwavesacademy.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601503",
+   "name": "Elevate District",
+   "status": "found",
+   "pages": [
+    "https://www.elevateschool.com/",
+    "https://www.elevateschool.com/academic-support-mtss",
+    "https://www.elevateschool.com/leadership",
+    "https://www.elevateschool.com/leadership-days",
+    "https://www.elevateschool.com/lighthouse-leadership-teams"
+   ],
+   "people": [
+    {
+     "name": "Juel Copeland",
+     "title": "Instructional Coordinator",
+     "where": "district",
+     "source": "https://www.elevateschool.com/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Sara Kazmierski",
+     "title": "Lighthouse Coordinator",
+     "where": "district",
+     "source": "https://www.elevateschool.com/leadership",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601507",
+   "name": "ISANA Himalia Academy District",
+   "status": "found",
+   "pages": [
+    "https://isana.org/",
+    "https://isana.org/the-five/special-education/",
+    "https://isana.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Anthony Castellanos",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://isana.org/the-five/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rosemary Garcia",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://isana.org/the-five/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Ifeyinwa Njubigbo",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://isana.org/the-five/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }
