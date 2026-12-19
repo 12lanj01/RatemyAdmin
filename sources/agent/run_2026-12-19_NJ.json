@@ -408,6 +408,485 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3405670",
+   "name": "Frelinghuysen Township School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.frelinghuysenschool.org/\", waiting until \"domco"
+  },
+  {
+   "id": "3407710",
+   "name": "Island Heights School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.islandheights.k12.nj.us/\", waiting until \"domco"
+  },
+  {
+   "id": "3413770",
+   "name": "Ridgefield School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ridgefieldschools.com/",
+    "https://www.ridgefieldschools.com/apps/pages/index.jsp?uREC_ID=4387572&type=d",
+    "https://www.ridgefieldschools.com/apps/pages/index.jsp?uREC_ID=4387703&type=d",
+    "https://www.ridgefieldschools.com/apps/pages/index.jsp?uREC_ID=4386526&type=d"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3415120",
+   "name": "South Amboy School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sapublicschools.com/",
+    "https://www.sapublicschools.com/staff-directory",
+    "https://www.sapublicschools.com/departments/special-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3400007",
+   "name": "South  Bergen Jointure Commission School District",
+   "status": "found",
+   "pages": [
+    "https://www.njsbjc.org/",
+    "http://www.njsbjc.org/district/leadership-team"
+   ],
+   "people": [
+    {
+     "name": "Ashley Vaughan",
+     "title": "Director of Curriculum and Assessment",
+     "where": "district",
+     "source": "http://www.njsbjc.org/district/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Chris Hughes",
+     "title": "Director of Special Projects, Outreach, & Related Services",
+     "where": "district",
+     "source": "http://www.njsbjc.org/district/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Stephanie McGowan",
+     "title": "Director of District Transition for Community-Based Instruction and Work-Based Learning",
+     "where": "district",
+     "source": "http://www.njsbjc.org/district/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Reji George",
+     "title": "Supervisor of Paraprofessionals, Nursing, and Outreach",
+     "where": "district",
+     "source": "http://www.njsbjc.org/district/leadership-team",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Lorraine Rake",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "http://www.njsbjc.org/district/leadership-team",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Ashley Vaughan",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "http://www.njsbjc.org/district/leadership-team",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3400009",
+   "name": "Somerset Hills Regional School District",
+   "status": "found",
+   "pages": [
+    "https://www.shsd.org/",
+    "http://www.shsd.org/staffresources/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Lindsay Barna",
+     "title": "Supervisor of Language Arts Literacy K-12",
+     "where": "district",
+     "source": "http://www.shsd.org/staffresources/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Catelli",
+     "title": "Director of Academic Support, Enrichment and Multilingual Education",
+     "where": "district",
+     "source": "http://www.shsd.org/staffresources/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Olga Edgerton",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "http://www.shsd.org/staffresources/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3402490",
+   "name": "Burlington County Institute of Technology School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.burlcoschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Home | BURLINGTON COUNTY SCHOOLS'; text: 'Skip to content BURLINGTON COUNTY SCHOOLS DISCOVER YOUR POTENTIAL PLEASE SELECT YOUR DISTRICT Burlington County Institute Of Technology Burlington County Specia'"
+  },
+  {
+   "id": "3402520",
+   "name": "Butler Public School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.butlerboe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.butlerboe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3404020",
+   "name": "Dunellen Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.dunellenschools.org/",
+    "http://www.dunellenschools.org/prekstaff",
+    "https://www.dunellenschools.org/13776_1",
+    "https://www.dunellenschools.org/176492_3",
+    "https://www.dunellenschools.org/34172_3"
+   ],
+   "people": [
+    {
+     "name": "Melissa VanRaes",
+     "title": "Supervisor of Early Childhood Education",
+     "where": "district",
+     "source": "http://www.dunellenschools.org/prekstaff",
+     "confidence": "high"
+    },
+    {
+     "name": "Meagan Drapkin",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.dunellenschools.org/34172_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Robert Altmire",
+     "title": "Director of Accountability",
+     "where": "district",
+     "source": "https://www.dunellenschools.org/34172_3",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3404170",
+   "name": "East Hanover Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.easthanoverschools.org/",
+    "https://www.easthanoverschools.org/staff",
+    "https://www.easthanoverschools.org/page/departments"
+   ],
+   "people": [
+    {
+     "name": "DANA AAGAARD",
+     "title": "Supervisor of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.easthanoverschools.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "MICHAEL CALOMINO",
+     "title": "Director of Planning, Research, and Evaluation",
+     "where": "district",
+     "source": "https://www.easthanoverschools.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "ALEXIS PIOMBINO",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.easthanoverschools.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3405220",
+   "name": "Florence Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.florence.k12.nj.us/",
+    "https://www.florence.k12.nj.us/staff",
+    "https://www.florence.k12.nj.us/o/ftsd/page/curriculum-copy"
+   ],
+   "people": [
+    {
+     "name": "Katie Mallon",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.florence.k12.nj.us/o/ftsd/page/curriculum-copy",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Greco",
+     "title": "Early Childhood Supervisor",
+     "where": "district",
+     "source": "https://www.florence.k12.nj.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Lauren Pica",
+     "title": "District Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.florence.k12.nj.us/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3405430",
+   "name": "Township of Franklin School District",
+   "status": "found",
+   "pages": [
+    "https://www.franklintwpschools.org/",
+    "https://www.franklintwpschools.org/documents/curriculum/curriculum-by-grade/572773",
+    "https://www.franklintwpschools.org/page/curriculum-office",
+    "https://www.franklintwpschools.org/page/special-services"
+   ],
+   "people": [
+    {
+     "name": "Jaime Doldan",
+     "title": "Supervisor of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.franklintwpschools.org/page/curriculum-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Zachary Slaven",
+     "title": "Instructional Supervisor",
+     "where": "district",
+     "source": "https://www.franklintwpschools.org/page/curriculum-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3411580",
+   "name": "North Hanover Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.nhanover.com/",
+    "https://www.nhanover.com/for_parents/curriculum___instruction",
+    "https://www.nhanover.com/for_parents/new_jersey_department_of_children_and_families",
+    "https://www.nhanover.com/for_parents/special_services",
+    "https://www.nhanover.com/military_families/SpecialServices"
+   ],
+   "people": [
+    {
+     "name": "Deniese Guinan",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.nhanover.com/for_parents/curriculum___instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Adell Valasek",
+     "title": "Director Special Services",
+     "where": "district",
+     "source": "https://www.nhanover.com/for_parents/special_services",
+     "confidence": "high"
+    },
+    {
+     "name": "Adell Valasek",
+     "title": "Director Special Services",
+     "where": "district",
+     "source": "https://www.nhanover.com/military_families/SpecialServices",
+     "confidence": "high"
+    },
+    {
+     "name": "Adell Valasek",
+     "title": "Department of Child Protection & Permanency (DCPP) Stability Coordinator",
+     "where": "district",
+     "source": "https://www.nhanover.com/for_parents/new_jersey_department_of_children_and_families",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3413950",
+   "name": "River Vale Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rivervaleschools.com/",
+    "https://www.rivervaleschools.com/o/rvpsd/page/departments",
+    "https://www.rivervaleschools.com/page/departments",
+    "https://www.rivervaleschools.com/o/rvpsd/page/contacts-hours-of-operation"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3414010",
+   "name": "Riverside Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.riverside.k12.nj.us/",
+    "http://www.riverside.k12.nj.us/district-administration",
+    "https://www.riverside.k12.nj.us/190956_3",
+    "https://www.riverside.k12.nj.us/309834_2",
+    "https://www.riverside.k12.nj.us/departments"
+   ],
+   "people": [
+    {
+     "name": "Stacy Saia",
+     "title": "Supervisor of Curriculum & Instruction",
+     "where": "district",
+     "source": "http://www.riverside.k12.nj.us/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Erika Ruff",
+     "title": "Director of Child Study Team / 504 Compliance Officer / Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "http://www.riverside.k12.nj.us/district-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Taylor Trost",
+     "title": "I&RS High School Coordinator",
+     "where": "RHS",
+     "source": "http://www.riverside.k12.nj.us/district-administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Megan O'Halloran",
+     "title": "Athletic Director",
+     "where": "RHS",
+     "source": "http://www.riverside.k12.nj.us/district-administration",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3415090",
+   "name": "Somerville Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.somervilleschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3415420",
+   "name": "Southampton Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.stsdwarriors.org/",
+    "http://www.stsdwarriors.org/district/administration"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Casey Noble",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "http://www.stsdwarriors.org/district/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Maureen Walsh",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "http://www.stsdwarriors.org/district/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3416920",
+   "name": "Wallington Boro School District",
+   "status": "found",
+   "pages": [
+    "https://www.wboe.org/",
+    "https://www.wboe.org/staff"
+   ],
+   "people": [
+    {
+     "name": "DINA MOHAMED",
+     "title": "Supervisor of Special Services / LDTC",
+     "where": "district",
+     "source": "https://www.wboe.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3418300",
+   "name": "Wood-Ridge School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wood-ridgeschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3480300",
+   "name": "Essex Regional Educational Services Commission",
+   "status": "found",
+   "pages": [
+    "https://www.eresc.org/",
+    "https://www.eresc.org/administrative-team-2/",
+    "https://www.eresc.org/senior-administrative-team/",
+    "https://www.eresc.org/special-programs-and-grants/",
+    "https://www.eresc.org/transportation-department/"
+   ],
+   "people": [
+    {
+     "name": "Pheobie Thomas",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.eresc.org/special-programs-and-grants/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

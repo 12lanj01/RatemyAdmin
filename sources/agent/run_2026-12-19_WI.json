@@ -342,6 +342,336 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "5516860",
+   "name": "Winter School District",
+   "status": "found",
+   "pages": [
+    "https://www.winter.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.winter.k12.wi.us/page/special-education-program-and-resources",
+    "https://www.winter.k12.wi.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Jack Delabar",
+     "title": "Athletic Director/Coach",
+     "where": "district",
+     "source": "https://www.winter.k12.wi.us/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5517190",
+   "name": "Wrightstown Community School District",
+   "status": "found",
+   "pages": [
+    "https://www.wrightstown.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.wrightstown.k12.wi.us/departments",
+    "https://www.wrightstown.k12.wi.us/specialeducation",
+    "https://www.wrightstown.k12.wi.us/studentservices"
+   ],
+   "people": [
+    {
+     "name": "Angie Sanderfoot-McNabb",
+     "title": "Director of Special Education and Student Services",
+     "where": "district",
+     "source": "https://www.wrightstown.k12.wi.us/specialeducation",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Sanderfoot-Mcnabb",
+     "title": "DIRECTOR OF STUDENT SERVICES",
+     "where": "district",
+     "source": "https://www.wrightstown.k12.wi.us/studentservices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5500030",
+   "name": "Abbotsford School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.abbotsford.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5500600",
+   "name": "Auburndale School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aubschools.com/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5501800",
+   "name": "Brown Deer School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.browndeerschools.com/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5503840",
+   "name": "Durand-Arkansaw School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.durand.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.durand.k12.wi.us/browse/271781",
+    "https://www.durand.k12.wi.us/page/curriculum-resources",
+    "https://www.durand.k12.wi.us/page/instructional-curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5504800",
+   "name": "Fox Point J2 School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.foxbay.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5505580",
+   "name": "Goodman-Armstrong Creek School District",
+   "status": "found",
+   "pages": [
+    "https://www.goodman.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.goodman.k12.wi.us/page/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Becky Ruechel",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.goodman.k12.wi.us/page/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Esqueda, CAA",
+     "title": "K-12 Physical Ed Teacher/Athletic Director",
+     "where": "district",
+     "source": "https://www.goodman.k12.wi.us/page/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5507830",
+   "name": "Laona School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.laona.k12.wi.us/en-US",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5509360",
+   "name": "Merton Community School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.merton.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5509630",
+   "name": "Lakeland UHS School District",
+   "status": "found",
+   "pages": [
+    "https://www.luhs.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.luhs.k12.wi.us/page/about-student-services",
+    "https://www.luhs.k12.wi.us/page/district-administrator",
+    "https://www.luhs.k12.wi.us/page/district-office"
+   ],
+   "people": [
+    {
+     "name": "Savel, Jen",
+     "title": "Director of Student Services and Special Ed",
+     "where": "district",
+     "source": "https://www.luhs.k12.wi.us/page/about-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Rein, Katie",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.luhs.k12.wi.us/page/district-office",
+     "confidence": "high"
+    },
+    {
+     "name": "Savel, Jen",
+     "title": "Director of Special Education/Pupil Services",
+     "where": "district",
+     "source": "https://www.luhs.k12.wi.us/page/district-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5511550",
+   "name": "Beecher-Dunbar-Pembine School District",
+   "status": "found",
+   "pages": [
+    "https://www.pembine.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.pembine.k12.wi.us/administration",
+    "https://www.pembine.k12.wi.us/curriculum",
+    "https://www.pembine.k12.wi.us/departments"
+   ],
+   "people": [
+    {
+     "name": "Vince Czahor",
+     "title": "district assessment coordinator",
+     "where": "district",
+     "source": "https://www.pembine.k12.wi.us/administration",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5512030",
+   "name": "South Shore School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sshore.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5512690",
+   "name": "Reedsville School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.reedsville.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5500013",
+   "name": "Lake Country School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mylakecountryschool.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5500018",
+   "name": "Brown County CDEB",
+   "status": "found",
+   "pages": [
+    "https://www.syblehopp.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.syblehopp.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Caroline Mihalski",
+     "title": "Director of Student Services",
+     "where": "Syble Hopp School",
+     "source": "https://www.syblehopp.org/contact",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5500052",
+   "name": "Trevor-Wilmot Consolidated School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.trevorwilmotschool.net/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5500092",
+   "name": "The Lincoln Academy Inc",
+   "status": "found",
+   "pages": [
+    "https://www.thelincolnacademybeloit.com/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.thelincolnacademybeloit.com/curriculum",
+    "https://www.thelincolnacademybeloit.com/leadershipteams",
+    "https://www.thelincolnacademybeloit.com/request"
+   ],
+   "people": [
+    {
+     "name": "Heather Wilson",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.thelincolnacademybeloit.com/leadershipteams",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5501530",
+   "name": "North Lakeland School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nles.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5505490",
+   "name": "Nicolet Union High School School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nicolet.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.nicolet.us/o/nhs/page/academic-department",
+    "https://www.nicolet.us/o/recreation",
+    "https://www.nicolet.us/staff"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

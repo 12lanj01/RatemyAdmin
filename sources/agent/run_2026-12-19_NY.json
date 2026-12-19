@@ -240,6 +240,335 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3600149",
+   "name": "ACHIEVEMENT FIRST EAST NEW YORK CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.achievementfirst.org/",
+    "https://www.achievementfirst.org/about-us/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600155",
+   "name": "CHARTER SCHOOL OF EDUCATIONAL EXCELLENCE",
+   "status": "found",
+   "pages": [
+    "https://www.charterschoolofeducationalexcellence.org/",
+    "https://www.charterschoolofeducationalexcellence.org/apps/pages/index.jsp?uREC_ID=383084&type=d&pREC_ID=1046984",
+    "https://www.charterschoolofeducationalexcellence.org/apps/pages/index.jsp?uREC_ID=383404&type=d&pREC_ID=2661474",
+    "https://www.charterschoolofeducationalexcellence.org/apps/directory/",
+    "https://www.charterschoolofeducationalexcellence.org/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Lindsey Jackson (Conti)",
+     "title": "Director of Student Support Services K-12",
+     "where": "district",
+     "source": "https://www.charterschoolofeducationalexcellence.org/apps/pages/index.jsp?uREC_ID=383404&type=d&pREC_ID=2661474",
+     "confidence": "high"
+    },
+    {
+     "name": "Dwain Palmer",
+     "title": "Director of Mathematics",
+     "where": "district",
+     "source": "https://www.charterschoolofeducationalexcellence.org/apps/pages/index.jsp?uREC_ID=383084&type=d&pREC_ID=1046984",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Jennifer Spina",
+     "title": "Title I Director",
+     "where": "district",
+     "source": "https://www.charterschoolofeducationalexcellence.org/apps/pages/index.jsp?uREC_ID=383084&type=d&pREC_ID=1046984",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600157",
+   "name": "EXPLORE CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.exploreschools.org/",
+    "https://www.exploreschools.org/meet-our-team"
+   ],
+   "people": [
+    {
+     "name": "Jarren Kanze",
+     "title": "Senior Director of Special Populations",
+     "where": "district",
+     "source": "https://www.exploreschools.org/meet-our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brittany Michelle",
+     "title": "Senior Director of Humanities",
+     "where": "district",
+     "source": "https://www.exploreschools.org/meet-our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Sabrina del Sherpa",
+     "title": "Senior Director of Literacy",
+     "where": "district",
+     "source": "https://www.exploreschools.org/meet-our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Jodian Thomas",
+     "title": "Director of Science, Technology, & Mathematics",
+     "where": "district",
+     "source": "https://www.exploreschools.org/meet-our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Eun Mee Willm",
+     "title": "Senior Director of Science, Technology, & Mathematics",
+     "where": "district",
+     "source": "https://www.exploreschools.org/meet-our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Joel Tracy",
+     "title": "Senior Director of Leadership Development",
+     "where": "district",
+     "source": "https://www.exploreschools.org/meet-our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600158",
+   "name": "DEMOCRACY PREPARATORY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://democracyprep.org/",
+    "https://democracyprep.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Teddy Alvaro",
+     "title": "Director of Middle School Academics",
+     "where": "district",
+     "source": "https://democracyprep.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600160",
+   "name": "ELMWOOD VILLAGE CHARTER SCHOOL DAYS PARK",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.elmwoodvillageschool.org/\nCall log:\nnavigating to \"http://www.elmwoo"
+  },
+  {
+   "id": "3600161",
+   "name": "SOUTH BRONX CLASSICAL CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://classicalcharterschools.org/",
+    "https://classicalcharterschools.org/about/blog/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600162",
+   "name": "KIPP ALBANY COMMUNITY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kippcapital.org/",
+    "https://www.kippcapital.org/contact-us/",
+    "https://www.kippcapital.org/join-our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600163",
+   "name": "INTERNATIONAL LEADERSHIP CHARTER  HIGH SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ilchs.org/",
+    "https://ilchs.org/news/2026-international-leadership-charter-high-school-20-year-anniversary",
+    "https://www.ilchs.org/curriculum",
+    "https://www.ilchs.org/ilchs-leadership-team",
+    "https://www.ilchs.org/news/2026-international-leadership-charter-high-school-20-year-anniversary"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600164",
+   "name": "NIAGARA CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.niagaracharterschool.org/",
+    "https://www.niagaracharterschool.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Christie Granto",
+     "title": "DASA Coordinator",
+     "where": "district",
+     "source": "https://www.niagaracharterschool.org/contact-us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600165",
+   "name": "LEADERS IN OUR NEIGHBORHOOD CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://lioncharterschool.org/",
+    "https://lioncharterschool.org/athletics/",
+    "https://lioncharterschool.org/leadership-board/",
+    "https://lioncharterschool.org/middle-school/"
+   ],
+   "people": [
+    {
+     "name": "LIZ MARTIN",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://lioncharterschool.org/leadership-board/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600166",
+   "name": "ACHIEVEMENT FIRST-BUSHWICK CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.achievementfirst.org/",
+    "https://www.achievementfirst.org/about-us/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600167",
+   "name": "NEW HEIGHTS ACADEMY CHARTER SCHOOL",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600169",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-HARLEM 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600170",
+   "name": "ACHIEVEMENT FIRST ENDEAVOR CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.achievementfirst.org/",
+    "https://www.achievementfirst.org/about-us/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600172",
+   "name": "UNCOMMON BED-STUY WEST CHARTER SCHOOL NYC",
+   "status": "none_listed",
+   "pages": [
+    "http://leadershipprepbedstuy.uncommonschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600173",
+   "name": "ROCHESTER PREP CHARTER SCHOOL 1",
+   "status": "none_listed",
+   "pages": [
+    "https://rochesterprep.uncommonschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600943",
+   "name": "ICAHN CHARTER SCHOOL 2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.icahncharterschool2.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600944",
+   "name": "UNCOMMON KINGS CHARTER SCHOOL NYC",
+   "status": "none_listed",
+   "pages": [
+    "https://nyc.uncommonschools.org/kings-schools/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600945",
+   "name": "GREEN TECH HIGH CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.greentechhigh.org/",
+    "https://www.greentechhigh.org/resources/leadership",
+    "https://www.greentechhigh.org/enroll"
+   ],
+   "people": [
+    {
+     "name": "Lyndrell Randle",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.greentechhigh.org/resources/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephen France",
+     "title": "Athletic Director & Physical Education Teacher",
+     "where": "district",
+     "source": "https://www.greentechhigh.org/resources/leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

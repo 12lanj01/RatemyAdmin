@@ -1028,6 +1028,28 @@
     }
    ],
    "note": "skip https://www.foxborough.k12.ma.us/cms/One.aspx?portalId=1548092&pageId=3731207: Error; "
+  },
+  {
+   "id": "2507380",
+   "name": "Martha's Vineyard",
+   "status": "found",
+   "pages": [
+    "https://mvrhs.org/",
+    "https://mvrhs.org/staff-directory/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://mvrhs.org/academics/",
+    "https://mvrhs.org/administration/"
+   ],
+   "people": [
+    {
+     "name": "Jared Andrews",
+     "title": "Director of Student Affairs",
+     "where": "Martha's Vineyard Regional High School",
+     "source": "https://mvrhs.org/administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

@@ -374,6 +374,388 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2680860",
+   "name": "Newaygo County RESA",
+   "status": "found",
+   "pages": [
+    "https://www.ncresa.org/page1.aspx",
+    "https://www.ncresa.org/page/department-of-learning-services",
+    "https://www.ncresa.org/page/finance-department",
+    "https://www.ncresa.org/page/special-education-department",
+    "https://www.ncresa.org/o/newaygo-resa/page/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Amy Silsbe",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.ncresa.org/page/special-education-department",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Melius",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.ncresa.org/page/special-education-department",
+     "confidence": "high"
+    },
+    {
+     "name": "Audrey Fosburg",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.ncresa.org/page/special-education-department",
+     "confidence": "high"
+    },
+    {
+     "name": "Lynette Hodges",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.ncresa.org/page/special-education-department",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680980",
+   "name": "Tuscola ISD",
+   "status": "found",
+   "pages": [
+    "https://www.tuscolaisd.org/",
+    "https://www.tuscolaisd.org/o/tisd/page/special-education",
+    "https://www.tuscolaisd.org/o/tisd/page/about-us",
+    "https://www.tuscolaisd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Nathan Carter",
+     "title": "Supervisor, Technical Assistance Coordinator",
+     "where": "district",
+     "source": "https://www.tuscolaisd.org/o/tisd/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Tracy Robinson",
+     "title": "Regional School Health Coordinator",
+     "where": "district",
+     "source": "https://www.tuscolaisd.org/o/tisd/page/about-us",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jennifer VanTol",
+     "title": "Whole Child Systems Coordinator",
+     "where": "district",
+     "source": "https://www.tuscolaisd.org/o/tisd/page/about-us",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680998",
+   "name": "SER YouthBuild Learning Academy",
+   "status": "found",
+   "pages": [
+    "https://www.serlearningacademy.org/",
+    "https://www.serlearningacademy.org/leadership/",
+    "https://www.serlearningacademy.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Rocio Campos",
+     "title": "Director of Education & Vocations/Superintendent",
+     "where": "district",
+     "source": "https://www.serlearningacademy.org/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600014",
+   "name": "Ewen-Trout Creek Consolidated School District",
+   "status": "found",
+   "pages": [
+    "https://www.etc.k12.mi.us/",
+    "https://www.etc.k12.mi.us/administration/"
+   ],
+   "people": [
+    {
+     "name": "Jacky Besonen",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.etc.k12.mi.us/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Samantha Schutz",
+     "title": "Assistant Athletic Director",
+     "where": "district",
+     "source": "https://www.etc.k12.mi.us/administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600018",
+   "name": "L'Anse Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lanseschools.org/",
+    "https://www.lanseschools.org/district-administration.php"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600019",
+   "name": "Superior Central School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.superiorcentralschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600020",
+   "name": "Windover High School",
+   "status": "thin_page",
+   "pages": [
+    "https://www.windover.org/"
+   ],
+   "people": [],
+   "note": "title: 'Windover High School'; text: 'Skip To Main Content Site Map + - Sharing Search Alert Login Windover High School Home About Our Staff Calendars Parent/Student Contact Parent & Student Informa'"
+  },
+  {
+   "id": "2600067",
+   "name": "Bay-Arenac Community High School",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600068",
+   "name": "Pansophia Academy",
+   "status": "found",
+   "pages": [
+    "https://www.pansophiaacademy.org/",
+    "https://www.pansophiaacademy.org/staff"
+   ],
+   "people": [
+    {
+     "name": "EMILY DULANEY",
+     "title": "ELL/Title 3 Coordinator",
+     "where": "district",
+     "source": "https://www.pansophiaacademy.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600069",
+   "name": "Concord Academy - Boyne",
+   "status": "none_listed",
+   "pages": [
+    "https://concordboyne.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600071",
+   "name": "Joseph K. Lumsden Bahweting Anishnabe Academy",
+   "status": "found",
+   "pages": [
+    "https://www.jklschool.org/jklschool/site/default.asp",
+    "https://www.jklschool.org/page/administrative-staff",
+    "https://www.jklschool.org/page/dr-chris-gordon",
+    "https://www.jklschool.org/page/special-education",
+    "https://www.jklschool.org/page/special-educationdirector"
+   ],
+   "people": [
+    {
+     "name": "Dr. Chris Gordon",
+     "title": "Director of Curriculum, Instruction, Federal and State Programs",
+     "where": "district",
+     "source": "https://www.jklschool.org/page/dr-chris-gordon",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Holly Traynor",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.jklschool.org/page/special-educationdirector",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600073",
+   "name": "Island City Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://islandcity.org/",
+    "https://islandcity.org/curriculum/",
+    "https://islandcity.org/special-education/",
+    "https://islandcity.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600074",
+   "name": "Concord Academy - Petoskey",
+   "status": "none_listed",
+   "pages": [
+    "https://www.concordpetoskey.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600076",
+   "name": "Woodland Park Academy",
+   "status": "found",
+   "pages": [
+    "https://www.woodlandparkacademy.org/",
+    "https://www.woodlandparkacademy.org/apps/contact/",
+    "https://www.woodlandparkacademy.org/apps/pages/index.jsp?uREC_ID=2933762&type=d&pREC_ID=2337633",
+    "https://www.woodlandparkacademy.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Halle Phillips",
+     "title": "GSRP Director & Lead Teacher",
+     "where": "district",
+     "source": "https://www.woodlandparkacademy.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Scott Bishop",
+     "title": "Bridges to Success Director",
+     "where": "district",
+     "source": "https://www.woodlandparkacademy.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Carey Shemes",
+     "title": "Intervention Coordinator",
+     "where": "district",
+     "source": "https://www.woodlandparkacademy.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600078",
+   "name": "Woodland School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.woodlandschooltc.org/",
+    "https://www.woodlandschooltc.org/contact",
+    "https://www.woodlandschooltc.org/instructional-staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600082",
+   "name": "Mid-Michigan Leadership Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mmlalions.org/",
+    "https://www.mmlalions.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600087",
+   "name": "Renaissance Public School Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://renaissancepsa.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600090",
+   "name": "New Branches Charter Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://newbranches.org/",
+    "https://newbranches.org/curriculum/",
+    "https://newbranches.org/school-news/an-inspiring-day-of-sustainability-leadership-and-learning-at-the-michigan-student-sustainability-summit/",
+    "https://newbranches.org/special-education/",
+    "https://newbranches.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600092",
+   "name": "West MI Academy of Environmental Science",
+   "status": "found",
+   "pages": [
+    "https://wma-es.com/",
+    "https://wma-es.com/contact-us/",
+    "https://wma-es.com/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Jamieson Shultz",
+     "title": "GSRP PROGRAM DIRECTOR",
+     "where": "district",
+     "source": "https://wma-es.com/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacy Goodman",
+     "title": "ELL COORDINATOR",
+     "where": "district",
+     "source": "https://wma-es.com/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tara Baxter",
+     "title": "MTSS COORDINATOR",
+     "where": "district",
+     "source": "https://wma-es.com/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600093",
+   "name": "Excel Charter Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/endeavor-charter-academy",
+    "https://www.nhaschools.com/schools/endeavor-charter-academy/leadership",
+    "https://www.nhaschools.com/schools/endeavor-charter-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
