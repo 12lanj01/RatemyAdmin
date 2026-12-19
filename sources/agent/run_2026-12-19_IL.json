@@ -1050,6 +1050,338 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1728810",
+   "name": "North Clay CUSD 25",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/northclayschools.com/nccusd25",
+    "https://sites.google.com/northclayschools.com/nccusd25/elementary/contact-us",
+    "https://sites.google.com/northclayschools.com/nccusd25/high-school/contact-us",
+    "https://sites.google.com/northclayschools.com/nccusd25/jr-high/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1729340",
+   "name": "Oakland CUSD 5",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.oak.k12.il.us/\nCall log:\nnavigating to \"http://www.oak.k12.il"
+  },
+  {
+   "id": "1729420",
+   "name": "Oblong CUSD 4",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oblongschools.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1729670",
+   "name": "Oglesby ESD 125",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ops125.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1729940",
+   "name": "R O W V A CUSD 208",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rowva.k12.il.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1730330",
+   "name": "Ottawa Twp HSD 140",
+   "status": "found",
+   "pages": [
+    "https://www.ottawahigh.com/",
+    "https://www.ottawahigh.com/page/ottawa-police-department-sro",
+    "https://www.ottawahigh.com/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Sally Taliani",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.ottawahigh.com/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1730480",
+   "name": "Palestine CUSD 3",
+   "status": "found",
+   "pages": [
+    "https://www.palestinecusd3.net/",
+    "https://www.palestinecusd3.net/administration",
+    "https://www.palestinecusd3.net/special-services",
+    "https://www.palestinecusd3.net/support-staff"
+   ],
+   "people": [
+    {
+     "name": "Shara Keen",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.palestinecusd3.net/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1730510",
+   "name": "CCSD 180",
+   "status": "found",
+   "pages": [
+    "https://www.ccsd180.org/",
+    "https://www.ccsd180.org/article/2726631",
+    "https://www.ccsd180.org/browse/271501",
+    "https://www.ccsd180.org/page/student-services",
+    "https://www.ccsd180.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Nicole Keefer",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.ccsd180.org/article/2726631",
+     "confidence": "high"
+    },
+    {
+     "name": "Tameka Coffie",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.ccsd180.org/article/2726631",
+     "confidence": "high"
+    },
+    {
+     "name": "TAMEKA COFFIE",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.ccsd180.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "KANISHA EVANS",
+     "title": "Assistant Director of Early Childhood and Family Engagement",
+     "where": "district",
+     "source": "https://www.ccsd180.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "NICOLE KEEFER",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.ccsd180.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1730990",
+   "name": "Payson CUSD 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cusd1.org/",
+    "https://www.cusd1.org/District/Department/292-Payson-Seymour-JRH-HS",
+    "https://www.cusd1.org/District/Department/293-Payson-Seymour-Elementary",
+    "https://www.cusd1.org/District/Departments/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1731270",
+   "name": "Peoria Heights CUSD 325",
+   "status": "found",
+   "pages": [
+    "https://www.ph325.org/",
+    "https://www.ph325.org/page/curriculum",
+    "https://www.ph325.org/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Erin Stout",
+     "title": "Bright Futures Program Director",
+     "where": "district",
+     "source": "https://www.ph325.org/page/contact-us",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1731380",
+   "name": "Peru ESD 124",
+   "status": "found",
+   "pages": [
+    "https://www.perued.net/",
+    "https://www.perued.net/vnews/display.v/SEC/Northview%7CTeam%20Pages%3E%3ESpecial%20Education",
+    "https://www.perued.net/vnews/display.v/SEC/Northview%7CTeam%20Pages%3E%3ESpecial%20Services",
+    "https://www.perued.net/vnews/display.v/SEC/Contact%20Us",
+    "https://www.perued.net/vnews/display.v/SEC/District%7CStaff%20Directory"
+   ],
+   "people": [
+    {
+     "name": "Kim Strube",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.perued.net/vnews/display.v/SEC/District%7CStaff%20Directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Abby Schenck",
+     "title": "Bilingual/ELL Coordinator",
+     "where": "district",
+     "source": "https://www.perued.net/vnews/display.v/SEC/District%7CStaff%20Directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1731890",
+   "name": "Pleasant Hill CUSD 3",
+   "status": "found",
+   "pages": [
+    "https://www.phwolves.com/",
+    "https://www.phwolves.com/vnews/display.v/SEC/Elementary%7CCurriculum%20and%20Instruction",
+    "https://www.phwolves.com/vnews/display.v/SEC/Elementary%7CSpecial%20Education",
+    "https://www.phwolves.com/vnews/display.v/SEC/High%20School%7CCurriculum%20and%20Instruction",
+    "https://www.phwolves.com/vnews/display.v/ContactUs"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Beth Arnold",
+     "title": "special education coordinator",
+     "where": "district",
+     "source": "https://www.phwolves.com/vnews/display.v/SEC/Elementary%7CSpecial%20Education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1731950",
+   "name": "Pleasant Valley SD 62",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pv62.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1732040",
+   "name": "Pleasantdale SD 107",
+   "status": "none_listed",
+   "pages": [
+    "https://www.d107.org/",
+    "https://d107.org/11434_1",
+    "https://www.d107.org/11434_1",
+    "https://www.d107.org/29154_3",
+    "https://www.d107.org/29156_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1732190",
+   "name": "Pontiac-W Holliday SD 105",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pwh105.org/",
+    "https://www.pwh105.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1732280",
+   "name": "Pope Co CUD 1",
+   "status": "found",
+   "pages": [
+    "https://www.popek12.org/",
+    "https://www.popek12.org/",
+    "https://www.popek12.org/contact",
+    "https://www.popek12.org/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Bailey Climer",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.popek12.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Krysta Graves",
+     "title": "Assistant Principal/Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.popek12.org/staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1732520",
+   "name": "Prairie Grove CSD 46",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dist46.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1732580",
+   "name": "Adlai E Stevenson HSD 125",
+   "status": "thin_page",
+   "pages": [
+    "https://www.d125.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.d125.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1732770",
+   "name": "Princeville CUSD 326",
+   "status": "thin_page",
+   "pages": [
+    "http://www.princeville326.org/"
+   ],
+   "people": [],
+   "note": "title: 'Web Page Under Construction'; text: 'This Site Is Under Construction and Coming Soon. This Domain Is Registered with Network Solutions'"
+  },
+  {
+   "id": "1733090",
+   "name": "Ramsey CUSD 204",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ramsey.fayette.k12.il.us/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

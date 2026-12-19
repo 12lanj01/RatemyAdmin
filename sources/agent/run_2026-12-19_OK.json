@@ -1072,6 +1072,118 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4030990",
+   "name": "VARNUM",
+   "status": "found",
+   "pages": [
+    "https://varnum.k12.ok.us/",
+    "https://varnum.k12.ok.us/athletics/",
+    "https://varnum.k12.ok.us/district/administration/",
+    "https://varnum.k12.ok.us/staff/"
+   ],
+   "people": [
+    {
+     "name": "Stacey Barton",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://varnum.k12.ok.us/district/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Hallea Votaw",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://varnum.k12.ok.us/district/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Gaylan Parsons",
+     "title": "CCLC-21st Century Program Director",
+     "where": "district",
+     "source": "https://varnum.k12.ok.us/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "April Harjo",
+     "title": "JOM & Indian Ed Director",
+     "where": "district",
+     "source": "https://varnum.k12.ok.us/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "April Harjo",
+     "title": "CCLC Site Coordinator",
+     "where": "district",
+     "source": "https://varnum.k12.ok.us/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Heather White",
+     "title": "Ell Coordinator",
+     "where": "district",
+     "source": "https://varnum.k12.ok.us/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather White",
+     "title": "District Test Coordinator",
+     "where": "district",
+     "source": "https://varnum.k12.ok.us/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4031650",
+   "name": "WARNER",
+   "status": "found",
+   "pages": [
+    "https://www.warner.k12.ok.us/",
+    "https://www.warner.k12.ok.us/vnews/display.v/StaffDirectory",
+    "https://www.warner.k12.ok.us/vnews/display.v/SEC/About%20Us%7CAdministration",
+    "https://www.warner.k12.ok.us/vnews/display.v/SEC/Elem.%20School%7CSpecial%20Education",
+    "https://www.warner.k12.ok.us/vnews/display.v/SEC/High%20School%7CLeadership%20Team"
+   ],
+   "people": [
+    {
+     "name": "Charla Jackson",
+     "title": "Elementary Counselor | Curriculum Director",
+     "where": "district",
+     "source": "https://www.warner.k12.ok.us/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Collin Henderson",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.warner.k12.ok.us/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Courtney Vernnon",
+     "title": "Warner Virtual School Director, Warner Alternative Education Director",
+     "where": "district",
+     "source": "https://www.warner.k12.ok.us/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tyson Hume",
+     "title": "Athletic Director, Head Wrestling Coach, Graphic Design",
+     "where": "district",
+     "source": "https://www.warner.k12.ok.us/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

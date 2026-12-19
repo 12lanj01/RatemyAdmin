@@ -1565,6 +1565,514 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2740665",
+   "name": "TRITON SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.triton.k12.mn.us/",
+    "https://www.triton.k12.mn.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Brandon Neseth",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.triton.k12.mn.us/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2791467",
+   "name": "Tracy Area Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.tracy.k12.mn.us/",
+    "https://www.tracy.k12.mn.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Katie Gervais",
+     "title": "Testing Coordinator / Technology Department",
+     "where": "district",
+     "source": "https://www.tracy.k12.mn.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Bill Tauer",
+     "title": "Activities Director",
+     "where": "district",
+     "source": "https://www.tracy.k12.mn.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700127",
+   "name": "STEPHEN-ARGYLE CENTRAL SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sac.k12.mn.us/",
+    "https://www.sac.k12.mn.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700352",
+   "name": "Spero Academy",
+   "status": "found",
+   "pages": [
+    "https://www.spero.academy/",
+    "https://www.spero.academy/about-us/administration",
+    "https://www.spero.academy/program/curriculum-and-assessment",
+    "https://www.spero.academy/program/services/special-education"
+   ],
+   "people": [
+    {
+     "name": "Susan Scheller",
+     "title": "Academic Director",
+     "where": "district",
+     "source": "https://www.spero.academy/about-us/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kelly Tiedemann",
+     "title": "Licensed Special Education Director",
+     "where": "district",
+     "source": "https://www.spero.academy/about-us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Hannah Stoesz",
+     "title": "Special Education Coordinator - Minneapolis",
+     "where": "Spero Academy Minneapolis",
+     "source": "https://www.spero.academy/about-us/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Allie Stevens",
+     "title": "Assistant Special Education Director - Brooklyn Park",
+     "where": "Spero Academy Brooklyn Park",
+     "source": "https://www.spero.academy/about-us/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Rosalynn \"Roz\" Strand",
+     "title": "Academic Coordinator - Brooklyn Park",
+     "where": "Spero Academy Brooklyn Park",
+     "source": "https://www.spero.academy/about-us/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700438",
+   "name": "The Journey School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.thejourneyschool.org/",
+    "https://www.thejourneyschool.org/student-support",
+    "https://www.thejourneyschool.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700468",
+   "name": "Gentry Academy Charter School",
+   "status": "found",
+   "pages": [
+    "https://gentryacademy.org/",
+    "https://gentryacademy.org/about/index.html"
+   ],
+   "people": [
+    {
+     "name": "Morgan Underwood",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://gentryacademy.org/about/index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenee Nordstrom",
+     "title": "Education Director",
+     "where": "district",
+     "source": "https://gentryacademy.org/about/index.html",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700480",
+   "name": "Ada-Borup-West Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.ada.k12.mn.us/",
+    "https://www.ada.k12.mn.us/o/ada-borup-school-district/staff?filter=34320"
+   ],
+   "people": [
+    {
+     "name": "Kenley Wahlin",
+     "title": "Activities Director",
+     "where": "district",
+     "source": "https://www.ada.k12.mn.us/o/ada-borup-school-district/staff?filter=34320",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2703690",
+   "name": "BARNUM PUBLIC SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isd91.org/",
+    "https://www.isd91.org/o/bps/page/contact-us-info"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2703750",
+   "name": "BATTLE LAKE PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.battlelake.k12.mn.us/",
+    "https://www.battlelake.k12.mn.us/page/administration"
+   ],
+   "people": [
+    {
+     "name": "Mr. Eric VanErp",
+     "title": "Activities Director",
+     "where": "district",
+     "source": "https://www.battlelake.k12.mn.us/page/administration",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2709360",
+   "name": "CLIMAX-SHELLY PUBLIC SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.isd592.org/",
+    "https://www.isd592.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Guy Finstrom",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.isd592.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2712210",
+   "name": "FLOODWOOD PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.isd698.org/",
+    "https://www.isd698.org/staff"
+   ],
+   "people": [
+    {
+     "name": "FRANK BARTSCH",
+     "title": "Athletic Director/PE & Health Teacher",
+     "where": "district",
+     "source": "https://www.isd698.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "SARAH LINDSTROM",
+     "title": "MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.isd698.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2712900",
+   "name": "GOODHUE PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.goodhue.k12.mn.us/",
+    "https://www.goodhue.k12.mn.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Josh Wieme",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.goodhue.k12.mn.us/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2717220",
+   "name": "KIMBALL PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.kimball.k12.mn.us/",
+    "https://www.kimball.k12.mn.us/staff",
+    "https://www.kimball.k12.mn.us/page/recruitment"
+   ],
+   "people": [
+    {
+     "name": "ERIN DURGA",
+     "title": "STEM DAC, Curriculum Coordinator",
+     "where": "Elementary",
+     "source": "https://www.kimball.k12.mn.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2718570",
+   "name": "MADELIA PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.madelia.k12.mn.us/",
+    "https://www.madelia.k12.mn.us/district/staff-directory/",
+    "https://www.madelia.k12.mn.us/schools/high-school/curriculum-information/"
+   ],
+   "people": [
+    {
+     "name": "Landis Froehling",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.madelia.k12.mn.us/district/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2732550",
+   "name": "RUSH CITY PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.rushcity.k12.mn.us/",
+    "https://www.rushcity.k12.mn.us/apps/staff/",
+    "https://www.rushcity.k12.mn.us/apps/pages/index.jsp?uREC_ID=4433730&type=d&pREC_ID=2674075",
+    "https://www.rushcity.k12.mn.us/apps/pages/index.jsp?uREC_ID=4433730&type=d&pREC_ID=2674076",
+    "https://www.rushcity.k12.mn.us/apps/pages/index.jsp?uREC_ID=4433742&type=d&pREC_ID=2723663"
+   ],
+   "people": [
+    {
+     "name": "Sara Sieling",
+     "title": "Preschool Teacher/Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.rushcity.k12.mn.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Samantha Sauter",
+     "title": "Program Coordinator",
+     "where": "district",
+     "source": "https://www.rushcity.k12.mn.us/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lee Rood",
+     "title": "Activities Director/Community Ed",
+     "where": "district",
+     "source": "https://www.rushcity.k12.mn.us/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2733210",
+   "name": "SLEEPY EYE PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.sleepyeyeschools.com/",
+    "https://www.sleepyeyeschools.com/elem-administrative-assistant/",
+    "https://www.sleepyeyeschools.com/district-administrative-assistant/",
+    "https://www.sleepyeyeschools.com/high-school-office-administrative-assistant/",
+    "https://www.sleepyeyeschools.com/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Whittington, Samantha",
+     "title": "Title One Director/Interventions",
+     "where": "district",
+     "source": "https://www.sleepyeyeschools.com/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Moore, Nancy",
+     "title": "Media Specialist/Testing Coordinator",
+     "where": "district",
+     "source": "https://www.sleepyeyeschools.com/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rossing, Sarah",
+     "title": "HS Intervention Coordinator",
+     "where": "High School",
+     "source": "https://www.sleepyeyeschools.com/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2740920",
+   "name": "VERNDALE PUBLIC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.verndaleschool.org/home",
+    "https://www.verndaleschool.org/administration",
+    "https://www.verndaleschool.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Katie Bolland",
+     "title": "K-12 Principal, District Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.verndaleschool.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Greg Johnson",
+     "title": "Activities Director, Dean of Students",
+     "where": "district",
+     "source": "https://www.verndaleschool.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2791446",
+   "name": "TRI-COUNTY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "http://tricounty.k12.mn.us/",
+    "https://tricounty.k12.mn.us/district/contact-information/",
+    "https://tricounty.k12.mn.us/activities/drama-department/",
+    "https://tricounty.k12.mn.us/activities/music-department/",
+    "https://tricounty.k12.mn.us/district/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Mr. Gary Taylor",
+     "title": "Activities Director",
+     "where": "district",
+     "source": "https://tricounty.k12.mn.us/district/contact-information/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2791449",
+   "name": "WIN-E-MAC SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://wemschools.org/",
+    "https://wemschools.org/activities/athletics/",
+    "https://wemschools.org/schools/family-services/",
+    "https://wemschools.org/schools/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Brady Langemo",
+     "title": "AD",
+     "where": "district",
+     "source": "https://wemschools.org/activities/athletics/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700051",
+   "name": "BEMIDJI REGIONAL INTERDIST. COUNCIL",
+   "status": "found",
+   "pages": [
+    "https://www.bric-k12.com/",
+    "https://www.bric-k12.com/staff",
+    "https://www.bric-k12.com/",
+    "https://www.bric-k12.com/page/seac",
+    "https://www.bric-k12.com/page/special-education-trends"
+   ],
+   "people": [
+    {
+     "name": "Renae Donaghue",
+     "title": "Executive Director/Director of Special Education",
+     "where": "district",
+     "source": "https://www.bric-k12.com/",
+     "confidence": "high"
+    },
+    {
+     "name": "Heidi Ryan",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.bric-k12.com/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike Parry",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.bric-k12.com/",
+     "confidence": "high"
+    },
+    {
+     "name": "Steve Ballard",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.bric-k12.com/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

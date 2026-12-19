@@ -1212,6 +1212,320 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3900250",
+   "name": "Ohio Connections Academy Inc",
+   "status": "none_listed",
+   "pages": [
+    "https://www.connectionsacademy.com/",
+    "https://www.connectionsacademy.com/",
+    "https://www.connectionsacademy.com/program/curriculum/",
+    "https://www.connectionsacademy.com/program/curriculum/online-elementary-school/",
+    "https://www.connectionsacademy.com/program/curriculum/online-high-school/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900276",
+   "name": "West Central Learning Academy II",
+   "status": "found",
+   "pages": [
+    "https://wclaohio.org/",
+    "https://wclaohio.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Chris Clark",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://wclaohio.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900277",
+   "name": "Lake Erie International High School",
+   "status": "none_listed",
+   "pages": [
+    "https://lakeeriehigh.org/",
+    "https://lakeeriehigh.org/leadership-2/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900285",
+   "name": "Canton Harbor High School",
+   "status": "found",
+   "pages": [
+    "https://www.cantonharbor.org/",
+    "https://www.cantonharbor.org/adminstaff"
+   ],
+   "people": [
+    {
+     "name": "McKayla Gannon",
+     "title": "Test Coordinator/ Administrative Assistant",
+     "where": "district",
+     "source": "https://www.cantonharbor.org/adminstaff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900286",
+   "name": "C.A.S.T.L.E High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.castlehsedu.org/",
+    "https://www.castlehsedu.org/contact-main-campus"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900291",
+   "name": "Constellation Schools: Puritas Community Middle",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://puritascommunitymiddle.constellationschools.com/\nCall log:\nnavigating to"
+  },
+  {
+   "id": "3900299",
+   "name": "Pinnacle Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/pinnacle-academy",
+    "https://www.nhaschools.com/schools/pinnacle-academy/leadership",
+    "https://www.nhaschools.com/schools/pinnacle-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900302",
+   "name": "Winterfield Venture Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/winterfield-venture-academy",
+    "https://www.nhaschools.com/schools/winterfield-venture-academy/leadership",
+    "https://www.nhaschools.com/schools/winterfield-venture-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900304",
+   "name": "Columbus Humanities Arts and Technology Academy",
+   "status": "found",
+   "pages": [
+    "https://columbushumanitiesata.org/",
+    "https://columbushumanitiesata.org/about/team",
+    "https://columbushumanitiesata.org/contact",
+    "https://columbushumanitiesata.org/schedule-a-tour"
+   ],
+   "people": [
+    {
+     "name": "Amanda Garner",
+     "title": "Director of Academics",
+     "where": "Columbus Humanities Arts and Technology Academy",
+     "source": "https://columbushumanitiesata.org/about/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Shelby Castle",
+     "title": "Title I Coordinator",
+     "where": "Columbus Humanities Arts and Technology Academy",
+     "source": "https://columbushumanitiesata.org/about/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Sheila Chung",
+     "title": "ESL (TESOL) Coordinator",
+     "where": "Columbus Humanities Arts and Technology Academy",
+     "source": "https://columbushumanitiesata.org/about/team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900306",
+   "name": "Columbus Arts & Technology Academy",
+   "status": "found",
+   "pages": [
+    "https://columbusata.org/",
+    "https://columbusata.org/about/team",
+    "https://columbusata.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Marcy Drafts",
+     "title": "Director of Academics/District Testing Coordinator",
+     "where": "Columbus Arts & Technology Academy",
+     "source": "https://columbusata.org/about/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Snider",
+     "title": "CTE Coordinator/School Counselor",
+     "where": "Columbus Arts & Technology Academy",
+     "source": "https://columbusata.org/about/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Irina Curenton",
+     "title": "Student Wellness Coordinator/Family Liaison",
+     "where": "Columbus Arts & Technology Academy",
+     "source": "https://columbusata.org/about/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Steven Degraffenreid",
+     "title": "Phys. Ed Teacher / Athletic Director",
+     "where": "Columbus Arts & Technology Academy",
+     "source": "https://columbusata.org/about/team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900307",
+   "name": "Columbus Preparatory Academy",
+   "status": "thin_page",
+   "pages": [
+    "http://columbuspreparatoryacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Error: Active domain connection for this domain not found'; text: \"Something unexpected happened while accessing this website. It looks like it doesn't have an active domain connection upgrade to link the requested domain name \""
+  },
+  {
+   "id": "3900308",
+   "name": "Orion Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/orion-academy",
+    "https://www.nhaschools.com/schools/orion-academy/leadership",
+    "https://www.nhaschools.com/schools/orion-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900309",
+   "name": "Apex Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/apex/en/pages/default.aspx",
+    "https://www.nhaschools.com/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900313",
+   "name": "Northwest School of the Arts",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://acanwest.com/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "3900315",
+   "name": "Emerson Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/emerson-academy",
+    "https://www.nhaschools.com/schools/emerson-academy/leadership",
+    "https://www.nhaschools.com/schools/emerson-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900331",
+   "name": "Coshocton Opportunity School",
+   "status": "found",
+   "pages": [
+    "https://coshoctonopportunityschool.com/"
+   ],
+   "people": [
+    {
+     "name": "Gavin Vought",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://coshoctonopportunityschool.com/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900337",
+   "name": "Summit Academy School - Cincinnati",
+   "status": "found",
+   "pages": [
+    "https://summitacademies.org/cincinnati/",
+    "https://summitacademies.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Ms. Lindsey Petrovich",
+     "title": "IEP Coordinator K-8",
+     "where": "Summit Academy School \u2013 Cincinnati",
+     "source": "https://summitacademies.org/cincinnati/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Carly McGee",
+     "title": "IEP Coordinator 9th \u2013 12th",
+     "where": "Summit Academy School \u2013 Cincinnati",
+     "source": "https://summitacademies.org/cincinnati/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900341",
+   "name": "Heir Force Community School",
+   "status": "none_listed",
+   "pages": [
+    "https://heirforcecs.com/",
+    "https://heirforcecs.com/",
+    "https://heirforcecs.com/general-information/instruction-continuity-of-services-plan/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900342",
+   "name": "Summit Academy School?Columbus",
+   "status": "none_listed",
+   "pages": [
+    "https://summitacademies.org/columbus/",
+    "https://summitacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900344",
+   "name": "Summit Academy Alternative LearnersWarren Middle & Secondary",
+   "status": "thin_page",
+   "pages": [
+    "http://summitacademies.org/schools/warren-middle-secondary/"
+   ],
+   "people": [],
+   "note": "title: ''; text: '404 Not Found. We can not find the page you are looking for.'"
   }
  ]
 }

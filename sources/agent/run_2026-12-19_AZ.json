@@ -1240,6 +1240,302 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0409735",
+   "name": "Desert Sage School (1001917)",
+   "status": "none_listed",
+   "pages": [
+    "https://desertsageschool.org/",
+    "https://desertsageschool.org/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0409736",
+   "name": "Legacy Traditional School-San Tan (1001927)",
+   "status": "none_listed",
+   "pages": [
+    "https://legacytraditional.org/arizona/santan/",
+    "https://legacytraditional.org/arizona/programs-curriculum/",
+    "https://legacytraditional.org/arizona/santan/",
+    "https://legacytraditional.org/arizona/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0409737",
+   "name": "Archway Classical Academy Trivium West (1001937)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://greatheartsonline.org/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "0409738",
+   "name": "Arizona Goodwill Education Services (1001949)",
+   "status": "none_listed",
+   "pages": [
+    "https://excelcenteraz.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0409744",
+   "name": "Premier Prep Online Academy (1002029)",
+   "status": "found",
+   "pages": [
+    "https://www.premierpreponline.com/",
+    "https://www.premierpreponline.com/curriculum",
+    "https://www.premierpreponline.com/contact-us",
+    "https://www.premierpreponline.com/premier-staff"
+   ],
+   "people": [
+    {
+     "name": "Sarah Williams",
+     "title": "Director of Education",
+     "where": "district",
+     "source": "https://www.premierpreponline.com/premier-staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Colleen Baker",
+     "title": "Director of Exceptional Student Services",
+     "where": "district",
+     "source": "https://www.premierpreponline.com/premier-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Lonnie Tvrdy",
+     "title": "Academic Coordinator; Athletics",
+     "where": "district",
+     "source": "https://www.premierpreponline.com/premier-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jesse Brown",
+     "title": "Academic Coordinator; Athletics",
+     "where": "district",
+     "source": "https://www.premierpreponline.com/premier-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0409745",
+   "name": "Arizona Collaborative Learning Partners Inc. (1002079)",
+   "status": "found",
+   "pages": [
+    "https://arizona.virtualpreparatoryacademy.com/",
+    "https://arizona.virtualpreparatoryacademy.com/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Devon Green",
+     "title": "TESTING COORDINATOR/INTERVENTION SPECIALIST",
+     "where": "Virtual Preparatory Academy of Arizona",
+     "source": "https://arizona.virtualpreparatoryacademy.com/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Kowal",
+     "title": "SPECIAL EDUCATION COORDINATOR",
+     "where": "Virtual Preparatory Academy of Arizona",
+     "source": "https://arizona.virtualpreparatoryacademy.com/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Peters",
+     "title": "ELL COORDINATOR",
+     "where": "Virtual Preparatory Academy of Arizona",
+     "source": "https://arizona.virtualpreparatoryacademy.com/our-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0409747",
+   "name": "Heritage Academy Pointe Inc. (1002101)",
+   "status": "none_listed",
+   "pages": [
+    "https://hapointe.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0409754",
+   "name": "Unbound Academic Institute (1002639)",
+   "status": "none_listed",
+   "pages": [
+    "https://unbound.school/",
+    "https://unbound.school/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400055",
+   "name": "EduPreneurship Inc. (4341)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.escswarm.com/lander"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'This domain has expired. If you owned this name, contact your registration provider for assistance. To identify your provider, CLICK HERE. escswarm.com Related '"
+  },
+  {
+   "id": "0400067",
+   "name": "Victory High School Inc. (4358)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.victoryhigh.com/"
+   ],
+   "people": [],
+   "note": "title: 'victoryhigh.com | 502: Bad gateway'; text: 'Bad gateway Error code 502 Visit cloudflare.com for more information. 2026-12-19 05:55:03 UTC You Browser Working Ashburn Cloudflare Working www.victoryhigh.com'"
+  },
+  {
+   "id": "0400094",
+   "name": "Az-Tec High School (4508)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.aztechs.org/\nCall log:\nnavigating to \"http://www.aztechs.org/\", wait"
+  },
+  {
+   "id": "0400109",
+   "name": "Phoenix Advantage Charter School Inc. (4338)",
+   "status": "none_listed",
+   "pages": [
+    "https://zurich-casino.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400145",
+   "name": "Gem Charter School Inc. (6372)",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.gemcharter.com/\nCall log:\nnavigating to \"http://www.gemcharter.com/\""
+  },
+  {
+   "id": "0400237",
+   "name": "Paramount Education Studies Inc (79205)",
+   "status": "thin_page",
+   "pages": [
+    "https://forsale.godaddy.com/forsale/www.paramountacademy.com?utm_source=TDFS_DASLNC&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-daslnc_base&traffic_type=TDFS_DASLNC&traffic_id=daslnc&"
+   ],
+   "people": [],
+   "note": "title: 'Access Denied'; text: 'Access Denied You don\\'t have permission to access \"http://forsale.godaddy.com/forsale/www.paramountacademy.com?\" on this server. Reference #18.f6c83017.17976604'"
+  },
+  {
+   "id": "0400327",
+   "name": "Pointe Schools (79455)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isic2023.semintelligence.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400350",
+   "name": "PEAK School Inc. The (79866)",
+   "status": "none_listed",
+   "pages": [
+    "http://www.peakschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400396",
+   "name": "All Aboard Charter School (79969)",
+   "status": "none_listed",
+   "pages": [
+    "https://allaboardcharter.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400458",
+   "name": "Yuma County Juvenile Justice Center (79524)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.yumacountyaz.gov/government/courts/juvenile-justice-center/about-con"
+   ],
+   "people": [],
+   "note": "title: 'Page not found'; text: 'We couldn\u2019t find the page you\u2019re looking for Please check the address and try again.'"
+  },
+  {
+   "id": "0400656",
+   "name": "RSD Charter School Inc. (81033)",
+   "status": "none_listed",
+   "pages": [
+    "https://expireddomains.com/domain/rsdcharterschool.com?utm_source=redi"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400764",
+   "name": "ASU Preparatory Academy (89949)",
+   "status": "found",
+   "pages": [
+    "https://asuprep.asu.edu/",
+    "https://asuprep.asu.edu/k-12-curriculum/",
+    "https://asuprep.asu.edu/leadership",
+    "https://asuprep.asu.edu/sss"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jill Loveall",
+     "title": "Executive Director of Academic Leadership",
+     "where": "district",
+     "source": "https://asuprep.asu.edu/leadership",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "May Prince",
+     "title": "Executive Director of Student Advisement",
+     "where": "district",
+     "source": "https://asuprep.asu.edu/leadership",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nicole Garvey",
+     "title": "Executive Director of Digital Academics",
+     "where": "district",
+     "source": "https://asuprep.asu.edu/leadership",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Laura Maloney",
+     "title": "Executive Director of Digital Academics",
+     "where": "district",
+     "source": "https://asuprep.asu.edu/leadership",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

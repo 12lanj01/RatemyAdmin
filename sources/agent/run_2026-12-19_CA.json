@@ -1576,6 +1576,313 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://district.lassenhigh.org/\nCall log:\nnavigating to \"http://district.lassen"
+  },
+  {
+   "id": "0621540",
+   "name": "Liberty Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.libertysd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0622860",
+   "name": "Los Molinos Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lmusd.net/",
+    "https://www.lmusd.net/Departments/Administration/index.html",
+    "https://www.lmusd.net/Departments/Athletics-/index.html",
+    "https://www.lmusd.net/Departments/Business-Services/Bids--Requests-for-Proposals/index.html",
+    "https://www.lmusd.net/Departments/Business-Services/Education-Protection-Account-EPA/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0623820",
+   "name": "Maricopa Unified",
+   "status": "found",
+   "pages": [
+    "https://www.maricopaschools.org/",
+    "https://www.maricopaschools.org/District/36-Contact-Us.html"
+   ],
+   "people": [
+    {
+     "name": "Brock Miller",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.maricopaschools.org/District/36-Contact-Us.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0623970",
+   "name": "Mark Twain Union Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mtwain.k12.ca.us/",
+    "https://www.mtwain.k12.ca.us/apps/pages/index.jsp?uREC_ID=4480783&type=d&pREC_ID=2767045",
+    "https://www.mtwain.k12.ca.us/apps/pages/index.jsp?uREC_ID=4480780&type=d&pREC_ID=2767032",
+    "https://www.mtwain.k12.ca.us/apps/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0624150",
+   "name": "Maxwell Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.maxwellusd.net/",
+    "https://www.maxwellusd.net/",
+    "https://www.maxwellusd.net/Departments/Business-Services/index.html",
+    "https://www.maxwellusd.net/Departments/Facilities-and-Transportation/index.html",
+    "https://www.maxwellusd.net/Departments/Food-Services/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0624300",
+   "name": "McKinleyville Union Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mckusd.org/",
+    "https://www.mckusd.org/departments",
+    "https://www.mckusd.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0625980",
+   "name": "Mother Lode Union Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.mlusd.net/",
+    "https://www.mlusd.net/page/student-support-services",
+    "https://www.mlusd.net/page/instructional-programs",
+    "https://www.mlusd.net/page/instructional-resources",
+    "https://www.mlusd.net/staff"
+   ],
+   "people": [
+    {
+     "name": "DANIELLE HORNEMAN",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.mlusd.net/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0626310",
+   "name": "Mountain View-Los Altos Union High",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mvla.net/",
+    "https://www.mvla.net/curriculum",
+    "https://www.mvla.net/curriculum-home",
+    "https://www.mvla.net/curriculum-institute",
+    "https://www.mvla.net/curriculum-institute-home"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0630510",
+   "name": "Pioneer Union Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.pioneerunion.org//",
+    "https://www.pioneerunion.org/administration/",
+    "https://www.pioneerunion.org/administration/board/",
+    "https://www.pioneerunion.org/administration/board/agendas/",
+    "https://www.pioneerunion.org/administration/superintendent/"
+   ],
+   "people": [
+    {
+     "name": "Nicole Hester",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.pioneerunion.org/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Ruch",
+     "title": "Child Care Director",
+     "where": "district",
+     "source": "https://www.pioneerunion.org/administration/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0630780",
+   "name": "Placerville Union Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.pusdk8.us/",
+    "https://www.pusdk8.us/staff"
+   ],
+   "people": [
+    {
+     "name": "MARY ANN MEYERS",
+     "title": "Director Of Special Programs",
+     "where": "district",
+     "source": "https://www.pusdk8.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0631620",
+   "name": "Princeton Joint Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pjusd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0632160",
+   "name": "Reed Union Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.reedschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.reedschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0633510",
+   "name": "Roseland",
+   "status": "thin_page",
+   "pages": [
+    "https://www.roselandsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.roselandsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0633720",
+   "name": "Round Valley Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.roundvalleyschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.roundvalleyschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "0635110",
+   "name": "San Rafael City High",
+   "status": "found",
+   "pages": [
+    "https://www.srcs.org/",
+    "https://www.srcs.org/12831_2",
+    "https://www.srcs.org/2288_4",
+    "https://www.srcs.org/2291_4",
+    "https://www.srcs.org/24004_2"
+   ],
+   "people": [
+    {
+     "name": "Jason Symkowick",
+     "title": "Director of Special Education, High School District",
+     "where": "district",
+     "source": "https://www.srcs.org/24004_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Leigh-Anna Booher",
+     "title": "Director of Special Education, Elementary School District",
+     "where": "district",
+     "source": "https://www.srcs.org/24004_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0636450",
+   "name": "Shandon Joint Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shandonschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0637260",
+   "name": "Sonora Union High",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sonorahigh.org/",
+    "https://www.sonorahigh.org/13326_1",
+    "https://www.sonorahigh.org/46522_2",
+    "https://sonorahigh.org/23568",
+    "https://www.sonorahigh.org/46535_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0637350",
+   "name": "South Bay Union Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southbayusd.org/",
+    "https://www.southbayusd.org/26845_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0638550",
+   "name": "Susanville Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.susanvillesd.org/",
+    "https://www.susanvillesd.org/Departments/Business-Services/index.html",
+    "https://www.susanvillesd.org/Departments/District-Administration/index.html",
+    "https://www.susanvillesd.org/Departments/Educational-Services/English-Learners/index.html",
+    "https://www.susanvillesd.org/Departments/Educational-Services/index.html"
+   ],
+   "people": [
+    {
+     "name": "Salome Shaw",
+     "title": "District EL Coordinator",
+     "where": "district",
+     "source": "https://www.susanvillesd.org/Departments/Educational-Services/English-Learners/index.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0639940",
+   "name": "Tulelake Basin Joint Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tbjusd.org/",
+    "https://www.tbjusd.org/article/2791778"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

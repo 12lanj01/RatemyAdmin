@@ -1247,6 +1247,303 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3601003",
+   "name": "HEBREW LANGUAGE ACADEMY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://hebrewpublic.org/schools/hla/",
+    "https://hebrewpublic.org/program/curriculum/",
+    "https://hebrewpublic.org/schools/hla/"
+   ],
+   "people": [
+    {
+     "name": "Chelsea Gorski Halpern",
+     "title": "DIRECTOR OF SPECIAL EDUCATION",
+     "where": "Hebrew Language Academy Charter School",
+     "source": "https://hebrewpublic.org/schools/hla/",
+     "confidence": "high"
+    },
+    {
+     "name": "Camilla Mardechaiev",
+     "title": "DIRECTOR OF HEBREW STUDIES",
+     "where": "Hebrew Language Academy Charter School",
+     "source": "https://hebrewpublic.org/schools/hla/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601004",
+   "name": "CONEY ISLAND PREPARATORY PUBLIC CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://coneyislandprep.org/",
+    "https://coneyislandprep.org/about-us/leadership/",
+    "https://coneyislandprep.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601005",
+   "name": "EQUALITY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.equalitycharterschool.org/",
+    "https://www.equalitycharterschool.org/about-us/our-leadership/",
+    "https://www.equalitycharterschool.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Emily Collins",
+     "title": "Director of Scholar Services, High School",
+     "where": "High School",
+     "source": "https://www.equalitycharterschool.org/about-us/our-leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Danna",
+     "title": "Elementary School Director of Instruction Grades 3-5",
+     "where": "Elementary School",
+     "source": "https://www.equalitycharterschool.org/about-us/our-leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Deanna Lindsay",
+     "title": "Elementary School Director of Instruction Grades K-3",
+     "where": "Elementary School",
+     "source": "https://www.equalitycharterschool.org/about-us/our-leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lauren Nilsson",
+     "title": "Director of Scholar Services, Middle School",
+     "where": "Middle School",
+     "source": "https://www.equalitycharterschool.org/about-us/our-leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan Smith",
+     "title": "Director of Instruction, High School",
+     "where": "High School",
+     "source": "https://www.equalitycharterschool.org/about-us/our-leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601006",
+   "name": "ALBANY LEADERSHIP CHARTER SCHOOL FOR GIRLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.albanyleadership.org/",
+    "https://www.albanyleadership.org/",
+    "https://www.albanyleadership.org/2024-2025-school-year-information/",
+    "https://www.albanyleadership.org/?p=23",
+    "https://www.albanyleadership.org/about-our-school/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601008",
+   "name": "UNIVERSITY PREPARATORY CHARTER SCHOOL FOR YOUNG MEN",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pleasepasstheindie.com/",
+    "https://www.pleasepasstheindie.com/",
+    "https://www.pleasepasstheindie.com/blogs.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601009",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-HARLEM 5",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601010",
+   "name": "DEMOCRACY PREP HARLEM CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://democracyprep.org/",
+    "https://democracyprep.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Teddy Alvaro",
+     "title": "Director of Middle School Academics",
+     "where": "district",
+     "source": "https://democracyprep.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601011",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-BRONX 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601012",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-BRONX 2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601014",
+   "name": "CULTURAL ARTS ACADEMY CHARTER SCHOOL AT SPRING CREEK",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601015",
+   "name": "BROOKLYN DREAMS CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/brooklyn-dreams-charter-school",
+    "https://www.nhaschools.com/schools/brooklyn-dreams-charter-school/leadership",
+    "https://www.nhaschools.com/schools/brooklyn-dreams-charter-school/leadership/principal-video",
+    "https://www.nhaschools.com/schools/brooklyn-dreams-charter-school/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601016",
+   "name": "UNCOMMON BROWNSVILLE SOUTH CHARTER SCHOOL NYC",
+   "status": "none_listed",
+   "pages": [
+    "http://leadershipprepbrownsville.uncommonschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601017",
+   "name": "BUSHWICK ASCEND CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ascendlearning.org/",
+    "https://www.ascendlearning.org/our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601018",
+   "name": "CHALLENGE PREPARATORY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://challengeprepcharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601019",
+   "name": "NEW WORLD PREPARATORY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "http://www.newworldcharter.org/",
+    "http://www.newworldcharter.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Nadia Al-Mansoor",
+     "title": "ENL & Multilingual Programs Coordinator",
+     "where": "district",
+     "source": "http://www.newworldcharter.org/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christopher Doyle",
+     "title": "Special Education ICT Coordinator",
+     "where": "district",
+     "source": "http://www.newworldcharter.org/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601022",
+   "name": "HEALTH SCIENCES CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.healthsciencescharterschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601023",
+   "name": "NEW YORK FRENCH-AMERICAN CHARTER SCHOOL",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601024",
+   "name": "INWOOD ACADEMY FOR LEADERSHIP CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://inwoodacademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601025",
+   "name": "NUASIN NEXT GENERATION CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://nngcs.org/",
+    "https://nngcs.org/join-our-team/",
+    "https://nngcs.org/our-school/contact-us/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
