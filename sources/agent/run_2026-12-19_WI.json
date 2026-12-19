@@ -1176,6 +1176,252 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "5500022",
+   "name": "Cooperative Ed Serv Agcy 01",
+   "status": "none_listed",
+   "pages": [
+    "https://cesa1.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5500024",
+   "name": "Cooperative Ed Serv Agcy 03",
+   "status": "found",
+   "pages": [
+    "https://www.cesa3.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.cesa3.org/staff"
+   ],
+   "people": [
+    {
+     "name": "LISA ARNESON",
+     "title": "Director of School Improvement",
+     "where": "district",
+     "source": "https://www.cesa3.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "MEREDITH BIBA",
+     "title": "Elem. Literacy Specialist/Title I Network Coordinator/GT",
+     "where": "district",
+     "source": "https://www.cesa3.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "DARLA BURTON",
+     "title": "Rural Health Careers Academy Coordinator/Academic and Career Plan (ACP) Coordinator",
+     "where": "district",
+     "source": "https://www.cesa3.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Ned Lease",
+     "title": "Regional Youth Apprenticeship Coordinator",
+     "where": "district",
+     "source": "https://www.cesa3.org/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5500021",
+   "name": "Walworth County CDEB",
+   "status": "found",
+   "pages": [
+    "https://www.co.walworth.wi.us/1168/Lakeland-School",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.co.walworth.wi.us/m/directory/department?did=63",
+    "https://www.co.walworth.wi.us/1168/Lakeland-School"
+   ],
+   "people": [
+    {
+     "name": "Matthew Huettl",
+     "title": "Director of Special Education",
+     "where": "Lakeland School",
+     "source": "https://www.co.walworth.wi.us/m/directory/department?did=63",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Singleton",
+     "title": "Assistant Director of Special Education",
+     "where": "Lakeland School",
+     "source": "https://www.co.walworth.wi.us/m/directory/department?did=63",
+     "confidence": "high"
+    },
+    {
+     "name": "Holly Smith",
+     "title": "Principal/Director of Curriculum",
+     "where": "Lakeland School",
+     "source": "https://www.co.walworth.wi.us/m/directory/department?did=63",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://www.co.walworth.wi.us/DocumentCenter/View/15199/Middle-School-Classroom-Supply-List: Error; "
+  },
+  {
+   "id": "5500029",
+   "name": "Cooperative Ed Serv Agcy 08",
+   "status": "found",
+   "pages": [
+    "https://www.cesa8.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.cesa8.org/page/administration",
+    "https://www.cesa8.org/page/career-and-life-ready-department",
+    "https://www.cesa8.org/page/curriculum-instruction-assessment"
+   ],
+   "people": [
+    {
+     "name": "Brooke Holbrook",
+     "title": "Director of Career and Life Ready Department",
+     "where": "district",
+     "source": "https://www.cesa8.org/page/career-and-life-ready-department",
+     "confidence": "high"
+    },
+    {
+     "name": "Valerie Brooks",
+     "title": "Career and Technical Education Coordinator",
+     "where": "district",
+     "source": "https://www.cesa8.org/page/career-and-life-ready-department",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Feldner",
+     "title": "Director of Curriculum Instruction & Assessment",
+     "where": "district",
+     "source": "https://www.cesa8.org/page/curriculum-instruction-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Jamee Belland",
+     "title": "Co-Director of CIA",
+     "where": "district",
+     "source": "https://www.cesa8.org/page/curriculum-instruction-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Terri Schultz",
+     "title": "Co-Director of CIA",
+     "where": "district",
+     "source": "https://www.cesa8.org/page/curriculum-instruction-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Tammy Moynihan",
+     "title": "Associate Director of CIA",
+     "where": "district",
+     "source": "https://www.cesa8.org/page/curriculum-instruction-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Christine Polzin",
+     "title": "Associate Director of CIA",
+     "where": "district",
+     "source": "https://www.cesa8.org/page/curriculum-instruction-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Crystal Beaman",
+     "title": "Associate Director of CIA / Literacy",
+     "where": "district",
+     "source": "https://www.cesa8.org/page/curriculum-instruction-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Valerie Brooks",
+     "title": "Associate Director of CIA",
+     "where": "district",
+     "source": "https://www.cesa8.org/page/curriculum-instruction-assessment",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5500032",
+   "name": "Cooperative Ed Serv Agcy 10",
+   "status": "found",
+   "pages": [
+    "https://www.cesa10.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.cesa10.k12.wi.us/page/special-education-director-leadership-se1a",
+    "https://www.cesa10.k12.wi.us/page/special-education-financials",
+    "https://www.cesa10.k12.wi.us/page/special-education-pupil-services"
+   ],
+   "people": [
+    {
+     "name": "Tonia Anderson Ruskin",
+     "title": "Executive Director of Special Education and Pupil Services",
+     "where": "district",
+     "source": "https://www.cesa10.k12.wi.us/page/special-education-director-leadership-se1a",
+     "confidence": "high"
+    },
+    {
+     "name": "Tonia Anderson Ruskin",
+     "title": "Executive Director of Special Education and Pupil Services",
+     "where": "district",
+     "source": "https://www.cesa10.k12.wi.us/page/special-education-pupil-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5513620",
+   "name": "Shawano School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shawanoschools.com/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5510060",
+   "name": "Mukwonago School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.masd.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.masd.k12.wi.us/Departments/District-Departments/Buildings--Grounds/Building-and-Grounds-Staff/index.html",
+    "https://www.masd.k12.wi.us/Departments/District-Departments/Buildings--Grounds/Facility-Use-Request/index.html",
+    "https://www.masd.k12.wi.us/Departments/District-Departments/Buildings--Grounds/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5500026",
+   "name": "Cooperative Ed Serv Agcy 05",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cesa5.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5500073",
+   "name": "La Casa De Esperanza Inc",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lacasadeesperanza.org/",
+    "https://www.lacasadeesperanza.org/about-us/boards/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.lacasadeesperanza.org/staff/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

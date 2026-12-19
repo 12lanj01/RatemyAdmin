@@ -779,6 +779,299 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "4032670",
+   "name": "WHITEBEAD",
+   "status": "found",
+   "pages": [
+    "https://www.whitebead.net/",
+    "https://www.whitebead.net/page/contact",
+    "https://www.whitebead.net/staff"
+   ],
+   "people": [
+    {
+     "name": "EMILY ISERN",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.whitebead.net/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4032700",
+   "name": "WHITEFIELD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.whitefield.k12.ok.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4032760",
+   "name": "WICKLIFFE",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wickliffeschool.com/"
+   ],
+   "people": [],
+   "note": "title: 'Home'; text: 'Skip to main content Skip to navigation Wickliffe Public School Under Construction Page updated Report abuse'"
+  },
+  {
+   "id": "4033090",
+   "name": "WOODALL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.woodall.k12.ok.us/",
+    "https://www.woodall.k12.ok.us/vnews/display.v/ContactUs"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4033540",
+   "name": "ZANEIS",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/zaneis.k12.ok.us/zaneispublicschool/home"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4033600",
+   "name": "ZION",
+   "status": "none_listed",
+   "pages": [
+    "https://www.zionjets.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4033604",
+   "name": "WK JACKSON LEADERSHIP CHARTER ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wkjackson.org/",
+    "https://www.wkjackson.org/",
+    "https://www.wkjackson.org/article/3035345",
+    "https://www.wkjackson.org/o/wkjla/page/come-join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4033608",
+   "name": "PROUD TO PARTNER LEADERSHIP CHARTER ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ptpla.org/",
+    "https://www.ptpla.org/fli"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4033609",
+   "name": "RISE STEAM ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.risesteamacademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4033610",
+   "name": "UNDER THE CANOPY SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.underthecanopy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000757",
+   "name": "TRI-COUNTY ILC",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ringling.k12.ok.us/",
+    "https://www.ringling.k12.ok.us/administration",
+    "https://www.ringling.k12.ok.us/us-department-of-education-hotline-",
+    "https://www.ringling.k12.ok.us/elementary-faculty-directory",
+    "https://www.ringling.k12.ok.us/high-school-faculty-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000758",
+   "name": "OSAGE COUNTY ILC",
+   "status": "thin_page",
+   "pages": [
+    "http://ocic.k12.ok.us/"
+   ],
+   "people": [],
+   "note": "title: 'Error 404 (Not Found)!!1'; text: '404. That\u2019s an error. The requested URL / was not found on this server. That\u2019s all we know.'"
+  },
+  {
+   "id": "4000759",
+   "name": "SEMINOLE COUNTY ILC",
+   "status": "none_listed",
+   "pages": [
+    "https://www.butnerpublicschools.com/",
+    "https://www.butnerpublicschools.com/146085_2",
+    "https://www.butnerpublicschools.com/41101_1",
+    "https://www.butnerpublicschools.com/36660_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000762",
+   "name": "FIVE-STAR ILC",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fsilc.k12.ok.us/",
+    "https://www.fsilc.k12.ok.us/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4000763",
+   "name": "CHOCTAW NATION ILC",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.choctawinterlocal.org/\nCall log:\nnavigating to \"http://www.choctawin"
+  },
+  {
+   "id": "4025050",
+   "name": "PRESTON",
+   "status": "found",
+   "pages": [
+    "https://prestonps.com/",
+    "https://prestonps.com/about-us/staff/"
+   ],
+   "people": [
+    {
+     "name": "Kim McCullah",
+     "title": "VIRTUAL COORDINATOR",
+     "where": "district",
+     "source": "https://prestonps.com/about-us/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Cassie Jones",
+     "title": "SPECIAL EDUCATION DIRECTOR",
+     "where": "district",
+     "source": "https://prestonps.com/about-us/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan Hudson",
+     "title": "ATHLETIC DIRECTOR",
+     "where": "district",
+     "source": "https://prestonps.com/about-us/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4025920",
+   "name": "RINGWOOD",
+   "status": "found",
+   "pages": [
+    "https://www.ringwood.k12.ok.us/",
+    "https://www.ringwood.k12.ok.us/vnews/display.v/SEC/Students%7CAthletics",
+    "https://www.ringwood.k12.ok.us/vnews/display.v/SEC/District%7CSpecial%20Education",
+    "https://www.ringwood.k12.ok.us/vnews/display.v/SEC/District%7CSuicide%20Prevention%20Curriculum",
+    "https://www.ringwood.k12.ok.us/vnews/display.v/SEC/Staff%7CAdministration"
+   ],
+   "people": [
+    {
+     "name": "Amanda Stinnett",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.ringwood.k12.ok.us/vnews/display.v/SEC/Students%7CAthletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4027330",
+   "name": "SENTINEL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sentinel.k12.ok.us/",
+    "https://oklahoma.gov/education/services/literacy-policy-and-programs.html",
+    "http://www.sentinel.k12.ok.us/administration-other-resources",
+    "https://www.sentinel.k12.ok.us/271274_2",
+    "https://www.sentinel.k12.ok.us/271308_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4028350",
+   "name": "SPRINGER",
+   "status": "found",
+   "pages": [
+    "https://www.springerschools.com/",
+    "https://www.springerschools.com/athletics",
+    "https://www.springerschools.com/administration",
+    "https://www.springerschools.com/241588_2",
+    "https://www.springerschools.com/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Mr. Bobby Moore III",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.springerschools.com/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4029820",
+   "name": "TEXHOMA",
+   "status": "found",
+   "pages": [
+    "https://www.texhoma61.net/",
+    "https://www.texhoma61.net/apps/staff/",
+    "https://www.texhoma61.net/apps/maps/",
+    "https://www.texhoma61.net/apps/pages/index.jsp?uREC_ID=1461228&type=d&pREC_ID=1617407",
+    "https://www.texhoma61.net/apps/pages/index.jsp?uREC_ID=4417622&type=d"
+   ],
+   "people": [
+    {
+     "name": "Mandi Berry",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.texhoma61.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Greg Higgins",
+     "title": "Athletic Director, Driver's Ed",
+     "where": "district",
+     "source": "https://www.texhoma61.net/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

@@ -1430,6 +1430,667 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3405670",
+   "name": "Frelinghuysen Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.frelinghuysenschool.org/fs/",
+    "https://www.frelinghuysenschool.org/fs/Administration/",
+    "https://www.frelinghuysenschool.org/fs/Curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Hilary Beirne",
+     "title": "Supervisor of Student Services",
+     "where": "district",
+     "source": "https://www.frelinghuysenschool.org/fs/Administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3407710",
+   "name": "Island Heights School District",
+   "status": "found",
+   "pages": [
+    "https://www.islandheights.k12.nj.us/ihsd/",
+    "https://www.islandheights.k12.nj.us/ihsd/Staff/",
+    "https://www.islandheights.k12.nj.us/ihsd/Contact%20Us/"
+   ],
+   "people": [
+    {
+     "name": "Amanda Andrews",
+     "title": "Supervisor of Student Services",
+     "where": "district",
+     "source": "https://www.islandheights.k12.nj.us/ihsd/Staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3400042",
+   "name": "Pace Charter School of Hamilton",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pacecharter.com/pcs/",
+    "https://www.pacecharter.com/pcs/Contact%20Us/"
+   ],
+   "people": [],
+   "note": "skip http://www.pacecharter.com/pcs/About%20Us/: TimeoutError; "
+  },
+  {
+   "id": "3400078",
+   "name": "LEAP Academy University Charter School",
+   "status": "found",
+   "pages": [
+    "https://www.leapacademycharter.org/",
+    "https://www.leapacademycharter.org/about/our-team/",
+    "https://www.leapacademycharter.org/centers-of-excellence/family-student-support-center/",
+    "https://www.leapacademycharter.org/district-curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Kia Gore",
+     "title": "ELA Supervisor K-8",
+     "where": "district",
+     "source": "https://www.leapacademycharter.org/about/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Emmanuelle Olius",
+     "title": "Math Supervisor K-5",
+     "where": "district",
+     "source": "https://www.leapacademycharter.org/about/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Dawn Fichera",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.leapacademycharter.org/about/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Charles Benito",
+     "title": "Director of Data and Assessment",
+     "where": "district",
+     "source": "https://www.leapacademycharter.org/about/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Siomara Wedderburn",
+     "title": "Director of Family & Student Support, Health & Wellness",
+     "where": "district",
+     "source": "https://www.leapacademycharter.org/about/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tamika Rice",
+     "title": "Director of College Access",
+     "where": "district",
+     "source": "https://www.leapacademycharter.org/about/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Christine Skalka",
+     "title": "Director of Early College",
+     "where": "district",
+     "source": "https://www.leapacademycharter.org/about/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tugba Cinar Shapiro, M. Ed",
+     "title": "Director of ESL and Special Services",
+     "where": "district",
+     "source": "https://www.leapacademycharter.org/about/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shameka Shoultz",
+     "title": "College Access Coordinator 6-8",
+     "where": "district",
+     "source": "https://www.leapacademycharter.org/about/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3400789",
+   "name": "Ocean Academy Charter School",
+   "status": "found",
+   "pages": [
+    "https://www.oceanacademycharter.com/",
+    "https://www.oceanacademycharter.com/support-staff-and-administration",
+    "https://www.oceanacademycharter.com/curriculum-and-instruction",
+    "https://www.oceanacademycharter.com/curriculum-guides-k-11",
+    "https://www.oceanacademycharter.com/high-school-staff-administration"
+   ],
+   "people": [
+    {
+     "name": "Kathy Connell",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.oceanacademycharter.com/support-staff-and-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Robert Klaslo",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.oceanacademycharter.com/support-staff-and-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Didi Yencer",
+     "title": "Director of Whole School Reform & Elementary Academic Supervisor",
+     "where": "district",
+     "source": "https://www.oceanacademycharter.com/support-staff-and-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Elise Dugan",
+     "title": "Assistant Principal & Secondary Academic Supervisor",
+     "where": "district",
+     "source": "https://www.oceanacademycharter.com/support-staff-and-administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Oscar Orellana",
+     "title": "Guidance Counselor & Athletic Director",
+     "where": "Ocean Academy Charter School High School",
+     "source": "https://www.oceanacademycharter.com/high-school-staff-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3402610",
+   "name": "Califon Borough School District",
+   "status": "found",
+   "pages": [
+    "https://www.califonschool.org/",
+    "https://www.califonschool.org/childstudyteam",
+    "https://www.califonschool.org/",
+    "https://www.califonschool.org/curriculumcorner"
+   ],
+   "people": [
+    {
+     "name": "Dr. Ruthann Champagne",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.califonschool.org/childstudyteam",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://co.hunterdon.nj.us/DocumentCenter/View/16215/2025-2026-Public-School-Directory-PDF: Error; "
+  },
+  {
+   "id": "3403660",
+   "name": "Deerfield Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.deerfield.k12.nj.us/",
+    "https://www.deerfield.k12.nj.us/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Louis Apalucci",
+     "title": "Curriculum Supervisor",
+     "where": "district",
+     "source": "https://www.deerfield.k12.nj.us/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3403750",
+   "name": "Delaware Valley Regional High School District",
+   "status": "found",
+   "pages": [
+    "https://www.dvrhs.org/",
+    "https://www.dvrhs.org/page/administration",
+    "https://www.dvrhs.org/page/athletics-department-directory",
+    "https://www.dvrhs.org/page/fine-and-performing-arts"
+   ],
+   "people": [
+    {
+     "name": "Lance Jacobs",
+     "title": "Athletic Supervisor",
+     "where": "district",
+     "source": "https://www.dvrhs.org/page/athletics-department-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://co.hunterdon.nj.us/DocumentCenter/View/16215/2025-2026-Public-School-Directory-PDF: Error; "
+  },
+  {
+   "id": "3405820",
+   "name": "Gateway Regional High School District",
+   "status": "found",
+   "pages": [
+    "https://www.gatewayhs.com/",
+    "http://www.gatewayhs.com/district/staff_directory",
+    "https://www.gatewayhs.com/curriculum",
+    "https://www.gatewayhs.com/parent_students/homebound_instruction_info",
+    "https://www.gatewayhs.com/parent_students/parent_rights_in_special_education"
+   ],
+   "people": [
+    {
+     "name": "Dr. Amy Mount",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "http://www.gatewayhs.com/district/staff_directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Carol O'Connell",
+     "title": "Director of Guidance",
+     "where": "district",
+     "source": "http://www.gatewayhs.com/district/staff_directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristy Green",
+     "title": "Gateway Group Director of Special Services",
+     "where": "district",
+     "source": "http://www.gatewayhs.com/district/staff_directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael DiCicco",
+     "title": "Director of Athletics & Student Activities",
+     "where": "district",
+     "source": "http://www.gatewayhs.com/district/staff_directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Lou Raba",
+     "title": "Anti-Bullying District Coordinator",
+     "where": "district",
+     "source": "http://www.gatewayhs.com/district/staff_directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3408190",
+   "name": "Lakeland Regional High School District",
+   "status": "found",
+   "pages": [
+    "https://www.lakeland.k12.nj.us/",
+    "https://www.lakeland.k12.nj.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Damiano Conforti",
+     "title": "HIB Coordinator/504 Coordinator",
+     "where": "district",
+     "source": "https://www.lakeland.k12.nj.us/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dianna Angelli",
+     "title": "Supervisor Family & Consumer Sciences, Math, Science, Tech Ed , Media Center, STEM",
+     "where": "district",
+     "source": "https://www.lakeland.k12.nj.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jamie Cawley",
+     "title": "Supervisor of Art, English, Social Studies, Testing Coordinator, Grant Manager",
+     "where": "district",
+     "source": "https://www.lakeland.k12.nj.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Timothy Conway",
+     "title": "Dir. Guidance",
+     "where": "district",
+     "source": "https://www.lakeland.k12.nj.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3408310",
+   "name": "Lavallette Borough School District",
+   "status": "found",
+   "pages": [
+    "https://www.lavallettek12.org/",
+    "https://www.lavallettek12.org/staff",
+    "https://www.lavallettek12.org/"
+   ],
+   "people": [
+    {
+     "name": "LINDSEY KNEHR",
+     "title": "Supervisor of RTI and Instructional Technology",
+     "where": "Lavallette Elementary School",
+     "source": "https://www.lavallettek12.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3409360",
+   "name": "Mainland Regional High School",
+   "status": "found",
+   "pages": [
+    "https://www.mainlandregional.net/",
+    "http://MAINLANDREGIONAL.NET/apps/staff/",
+    "https://www.mainlandregional.net/apps/pages/index.jsp?uREC_ID=1344066&type=d&pREC_ID=1535796",
+    "https://www.mainlandregional.net/apps/pages/index.jsp?uREC_ID=1345684&type=d&pREC_ID=1536673"
+   ],
+   "people": [
+    {
+     "name": "MARISA KANE",
+     "title": "SAC Coordinator",
+     "where": "district",
+     "source": "http://MAINLANDREGIONAL.NET/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "NATHAN LICHTENWALNER",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "http://MAINLANDREGIONAL.NET/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "VICTORIA TIRADO",
+     "title": "Supervisor of Instruction and Testing",
+     "where": "district",
+     "source": "http://MAINLANDREGIONAL.NET/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "WILLIAM KERN",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "http://MAINLANDREGIONAL.NET/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Billy Kern",
+     "title": "Director of Athletics & Student Activities",
+     "where": "district",
+     "source": "https://www.mainlandregional.net/apps/pages/index.jsp?uREC_ID=1344066&type=d&pREC_ID=1535796",
+     "confidence": "high"
+    },
+    {
+     "name": "Kaitlyn Sorochka, Ed.D",
+     "title": "Director of Instruction - STEM (Math, Science, Computer Science, Engineering)",
+     "where": "district",
+     "source": "https://www.mainlandregional.net/apps/pages/index.jsp?uREC_ID=1344066&type=d&pREC_ID=1535796",
+     "confidence": "high"
+    },
+    {
+     "name": "Victoria Tirado",
+     "title": "Director of District Assessment & Instruction (Physical Education/Wellness, World Language, Performing Arts, Practical Arts)",
+     "where": "district",
+     "source": "https://www.mainlandregional.net/apps/pages/index.jsp?uREC_ID=1344066&type=d&pREC_ID=1535796",
+     "confidence": "high"
+    },
+    {
+     "name": "Lyndsey Williscroft",
+     "title": "Director of Instruction - Humanities (English Language Arts, Social Studies, Business, Library/Media)",
+     "where": "district",
+     "source": "https://www.mainlandregional.net/apps/pages/index.jsp?uREC_ID=1344066&type=d&pREC_ID=1535796",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3409960",
+   "name": "Merchantville School District",
+   "status": "found",
+   "pages": [
+    "https://www.merchantvilleschool.org/",
+    "http://www.merchantvilleschool.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Meizinger",
+     "title": "Early Childhood & Special Education Supervisor",
+     "where": "district",
+     "source": "http://www.merchantvilleschool.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Krista Travaglini",
+     "title": "Director of Equity, Curriculum, and Instruction",
+     "where": "district",
+     "source": "http://www.merchantvilleschool.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3410170",
+   "name": "Milford Borough School District",
+   "status": "found",
+   "pages": [
+    "https://www.milfordpublicschool.com/",
+    "https://www.milfordpublicschool.com/page/administration",
+    "https://www.milfordpublicschool.com/o/mps/staff",
+    "https://www.milfordpublicschool.com/documents/departments/board-of-education/27914455",
+    "https://www.milfordpublicschool.com/documents/departments/board-of-education/policies-and-bylaws/27914502"
+   ],
+   "people": [
+    {
+     "name": "David Moscowitz",
+     "title": "Supervisor Special Services/School Social Worker",
+     "where": "district",
+     "source": "https://www.milfordpublicschool.com/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "DAVID MOSCOWITZ",
+     "title": "Child Study Team Supervisor",
+     "where": "district",
+     "source": "https://www.milfordpublicschool.com/o/mps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3412570",
+   "name": "Passaic Valley Regional High School District",
+   "status": "found",
+   "pages": [
+    "https://www.pvrhs.org/",
+    "http://www.pvrhs.org/apps/staff/",
+    "https://www.pvrhs.org/apps/pages/index.jsp?uREC_ID=4430192&type=d&pREC_ID=2669094",
+    "https://www.pvrhs.org/apps/pages/index.jsp?uREC_ID=4430217&type=d",
+    "https://www.pvrhs.org/apps/pages/index.jsp?uREC_ID=4430496&type=d"
+   ],
+   "people": [
+    {
+     "name": "Joseph Benvenuti",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "http://www.pvrhs.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly O'Brien",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "http://www.pvrhs.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tara Torres",
+     "title": "Director of School Counseling",
+     "where": "district",
+     "source": "http://www.pvrhs.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Morris",
+     "title": "Student Assistance Coordinator",
+     "where": "district",
+     "source": "http://www.pvrhs.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3415180",
+   "name": "South Bound Brook Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.southboundbrookk8.org/",
+    "https://www.southboundbrookk8.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Lisa Butynes",
+     "title": "Curriculum Supervisor/Instructional Technology Coordinator",
+     "where": "district",
+     "source": "https://www.southboundbrookk8.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Christine Flaccavento",
+     "title": "Special Service Supervisor",
+     "where": "Robert Morris School",
+     "source": "https://www.southboundbrookk8.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3409270",
+   "name": "Old Bridge Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.oldbridgeadmin.org/",
+    "https://www.oldbridgeadmin.org/page/department-of-special-services-staff-and-administration",
+    "https://www.oldbridgeadmin.org/o/ases/page/welcome-information",
+    "https://www.oldbridgeadmin.org/o/obtps/browse/285660",
+    "https://www.oldbridgeadmin.org/page/administration"
+   ],
+   "people": [
+    {
+     "name": "Dr. Denise Lombardi",
+     "title": "Supervisor of Secondary Special Education",
+     "where": "district",
+     "source": "https://www.oldbridgeadmin.org/page/department-of-special-services-staff-and-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Adinolfi, M.A.",
+     "title": "Supervisor of Elementary Special Education, K-5 ELA",
+     "where": "district",
+     "source": "https://www.oldbridgeadmin.org/page/department-of-special-services-staff-and-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel DiMino",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.oldbridgeadmin.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Caitlin Colandrea, Psy.D.",
+     "title": "Director of Grants, Intervention and Student Services",
+     "where": "district",
+     "source": "https://www.oldbridgeadmin.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeff Caulfield",
+     "title": "District Supervisor - Science/Assessment GNC",
+     "where": "district",
+     "source": "https://www.oldbridgeadmin.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Rocco Celentano",
+     "title": "District Supervisor - English Language Arts/Social Studies GNC",
+     "where": "district",
+     "source": "https://www.oldbridgeadmin.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Denise Lomardi, Psy.D.",
+     "title": "District Supervisor - Special Education - Secondary GNC",
+     "where": "district",
+     "source": "https://www.oldbridgeadmin.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacy Winters",
+     "title": "District Supervisor - Mathematics GNC",
+     "where": "district",
+     "source": "https://www.oldbridgeadmin.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Karen Hicks",
+     "title": "District Supervisor - Business, Design Technology and Family Consumer Science GNC",
+     "where": "district",
+     "source": "https://www.oldbridgeadmin.org/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3409450",
+   "name": "Manchester Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.manchestertwp.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3410050",
+   "name": "Middlesex Borough School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.middlesex.k12.nj.us/\nCall log:\nnavigating to \"http://www.midd"
+  },
+  {
+   "id": "3416710",
+   "name": "Vernon Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.vtsd.com/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

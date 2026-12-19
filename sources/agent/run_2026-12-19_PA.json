@@ -1271,6 +1271,475 @@
     }
    ],
    "note": "skip https://www.theacademy.net/volunteer-instructions: Error; "
+  },
+  {
+   "id": "4200879",
+   "name": "Executive Education Academy CS",
+   "status": "none_listed",
+   "pages": [
+    "https://ee-schools.org/",
+    "https://ee-schools.org/about/charter-school-administration/",
+    "https://ee-schools.org/about/charter-school-administration/school-founders/",
+    "https://ee-schools.org/special-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200880",
+   "name": "Propel CS-Hazelwood",
+   "status": "thin_page",
+   "pages": [
+    "https://www.propelschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.propelschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "4200882",
+   "name": "Passport Academy CS",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200883",
+   "name": "Arts Academy Elementary CS",
+   "status": "found",
+   "pages": [
+    "https://www.artsacademyecs.org/",
+    "https://www.artsacademyecs.org/apps/pages/index.jsp?uREC_ID=4402812&type=d&pREC_ID=2698800",
+    "https://www.artsacademyecs.org/apps/pages/index.jsp?uREC_ID=4402826&type=d&pREC_ID=2628074",
+    "https://www.artsacademyecs.org/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Dan Guthrie",
+     "title": "Special Education Cr.",
+     "where": "district",
+     "source": "https://www.artsacademyecs.org/apps/pages/index.jsp?uREC_ID=4402812&type=d&pREC_ID=2698800",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200884",
+   "name": "Young Scholars of Greater Allegheny CS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ysga.org/",
+    "https://www.ysga.org/",
+    "https://www.ysga.org/academics/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200885",
+   "name": "Vision Academy CS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.vacharter.org/",
+    "https://www.vacharter.org/academic-programs/",
+    "https://www.vacharter.org/special-education/",
+    "https://www.vacharter.org/contact-us/",
+    "https://www.vacharter.org/flexible-instructional-day/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200886",
+   "name": "KIPP DuBois CS",
+   "status": "none_listed",
+   "pages": [
+    "http://kippphiladelphia.org/our-schools/kipp-dubois-collegiate-academy/",
+    "https://kippphiladelphia.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200887",
+   "name": "Reach Cyber CS",
+   "status": "found",
+   "pages": [
+    "https://www.reachcyber.org/",
+    "https://www.reachcyber.org/academics/special-education/",
+    "https://www.reachcyber.org/meet-us/senior-leadership",
+    "https://www.reachcyber.org/connect/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Danielle Leibig",
+     "title": "Director of STEM Education",
+     "where": "district",
+     "source": "https://www.reachcyber.org/meet-us/senior-leadership",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "JD Smith",
+     "title": "Director of Careers and Belonging",
+     "where": "district",
+     "source": "https://www.reachcyber.org/meet-us/senior-leadership",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Gregory McCurdy",
+     "title": "Chief of Special Education and Diverse Learners",
+     "where": "district",
+     "source": "https://www.reachcyber.org/meet-us/senior-leadership",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Andy Gribbin",
+     "title": "Chief Learning Officer",
+     "where": "district",
+     "source": "https://www.reachcyber.org/meet-us/senior-leadership",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200889",
+   "name": "Mastery CS John Wister Elementary",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.masterycharter.org/\", waiting until \"domcontent"
+  },
+  {
+   "id": "4200890",
+   "name": "Provident CS",
+   "status": "found",
+   "pages": [
+    "https://www.providentcharterschool.org/",
+    "https://www.providentcharterschool.org/administration/",
+    "https://www.providentcharterschool.org/curriculum/",
+    "https://www.providentcharterschool.org/special-education-services/",
+    "https://www.providentcharterschool.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Ms. Shannon Iachini",
+     "title": "Director of Curriculum, Instruction & Assessment",
+     "where": "district",
+     "source": "https://www.providentcharterschool.org/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Devon DeJesus",
+     "title": "Science and Future Ready Instructional Coordinator, PCS Central & PCS West",
+     "where": "district",
+     "source": "https://www.providentcharterschool.org/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Leah Bollinger",
+     "title": "ELA & Social Studies Instructional Coordinator, PCS Central",
+     "where": "PCS Central",
+     "source": "https://www.providentcharterschool.org/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Lisa Auther",
+     "title": "Mathematics Instructional Coordinator, PCS Central",
+     "where": "PCS Central",
+     "source": "https://www.providentcharterschool.org/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Jillian Lohner",
+     "title": "Structured Literacy Instructional Coordinator, PCS West",
+     "where": "PCS West",
+     "source": "https://www.providentcharterschool.org/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Betta Risa",
+     "title": "Structured Literacy Instructional Coordinator, PCS Central",
+     "where": "PCS Central",
+     "source": "https://www.providentcharterschool.org/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Teresa Bishop",
+     "title": "Mathematics Instructional Coordinator, PCS West",
+     "where": "PCS West",
+     "source": "https://www.providentcharterschool.org/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Kaila Taylor",
+     "title": "ELA & Social Studies Instructional Coordinator, PCS West",
+     "where": "PCS West",
+     "source": "https://www.providentcharterschool.org/curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Jennie Smith",
+     "title": "Classroom Environment Coordinator, PCS Central",
+     "where": "PCS Central",
+     "source": "https://www.providentcharterschool.org/curriculum/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ms. Brittany Hebert",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.providentcharterschool.org/special-education-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Kailee Caulfield",
+     "title": "Special Education Coordinator, PCS Central",
+     "where": "PCS Central",
+     "source": "https://www.providentcharterschool.org/special-education-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Armetta Denk",
+     "title": "Special Education Coordinator, PCS West",
+     "where": "PCS West",
+     "source": "https://www.providentcharterschool.org/special-education-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200891",
+   "name": "MaST Community CS II",
+   "status": "found",
+   "pages": [
+    "https://www.mastschools.org/o/mastii",
+    "https://www.mastschools.org/o/mastii/page/special-education",
+    "https://www.mastschools.org/staff?filter_ids=528783"
+   ],
+   "people": [
+    {
+     "name": "Kimberly Barth",
+     "title": "Network - Head of Special Education",
+     "where": "district",
+     "source": "https://www.mastschools.org/staff?filter_ids=528783",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200892",
+   "name": "Global Leadership Academy CS Southwest at Huey",
+   "status": "none_listed",
+   "pages": [
+    "https://glacharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200893",
+   "name": "Impact CS West",
+   "status": "none_listed",
+   "pages": [
+    "https://icswest.org/",
+    "https://icswest.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200894",
+   "name": "Innovative Arts Academy CS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.iaacslv.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.iaacslv.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "4200895",
+   "name": "TECH Freire CS",
+   "status": "found",
+   "pages": [
+    "https://www.freireschools.org/tech",
+    "https://www.freireschools.org/contact",
+    "https://www.freireschools.org/tech-staff"
+   ],
+   "people": [
+    {
+     "name": "COLLEEN CHURCH",
+     "title": "Director of Student Services - Compliance",
+     "where": "TECH Freire Charter School",
+     "source": "https://www.freireschools.org/tech-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "DEVANTE WILLIAMS",
+     "title": "Director of STEM",
+     "where": "TECH Freire Charter School",
+     "source": "https://www.freireschools.org/tech-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "JACKIE CASTORINO",
+     "title": "Director of Science and Innovation",
+     "where": "TECH Freire Charter School",
+     "source": "https://www.freireschools.org/tech-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "QUINETTE WILLIAMS",
+     "title": "Director of Emotional Supports",
+     "where": "TECH Freire Charter School",
+     "source": "https://www.freireschools.org/tech-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "TIMOTHY KINKOPF",
+     "title": "Director of Student Services- Academics",
+     "where": "TECH Freire Charter School",
+     "source": "https://www.freireschools.org/tech-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "GENNOAH WALDRON",
+     "title": "Restorative Practices Coordinator",
+     "where": "TECH Freire Charter School",
+     "source": "https://www.freireschools.org/tech-staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "ERIN SIEBER",
+     "title": "Makerspace Coordinator",
+     "where": "TECH Freire Charter School",
+     "source": "https://www.freireschools.org/tech-staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "CALEB FLOYD",
+     "title": "Special Education Admin",
+     "where": "TECH Freire Charter School",
+     "source": "https://www.freireschools.org/tech-staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200896",
+   "name": "Westinghouse Arts Academy CS",
+   "status": "none_listed",
+   "pages": [
+    "https://westinghousearts.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200897",
+   "name": "Easton Arts Academy Elementary CS",
+   "status": "thin_page",
+   "pages": [
+    "https://www.eaaecs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.eaaecs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "4200898",
+   "name": "Insight PA Cyber CS",
+   "status": "found",
+   "pages": [
+    "https://insightpaschool.org/",
+    "https://insightpaschool.org/about-insight-pa/leadership-team/",
+    "https://insightpaschool.org/academics/special-education/",
+    "https://insightpaschool.org/contact-information/"
+   ],
+   "people": [
+    {
+     "name": "Macaela Collins",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://insightpaschool.org/academics/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Carolyn Hockman",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://insightpaschool.org/academics/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Mack",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://insightpaschool.org/academics/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tracy McDonald",
+     "title": "Special Ed Compliance & Services Coordinator",
+     "where": "district",
+     "source": "https://insightpaschool.org/academics/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200899",
+   "name": "Deep Roots CS",
+   "status": "thin_page",
+   "pages": [
+    "https://deeprootscs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'deeprootscs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "4200900",
+   "name": "Mastery Prep Elementary CS",
+   "status": "found",
+   "pages": [
+    "https://masterycharter.org/elementary-schools/mastery-prep",
+    "https://masterycharter.org/leadership"
+   ],
+   "people": [
+    {
+     "name": "Lisa Brown",
+     "title": "Attendance Coordinator",
+     "where": "Mastery Prep Elementary",
+     "source": "https://masterycharter.org/elementary-schools/mastery-prep",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

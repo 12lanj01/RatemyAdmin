@@ -816,6 +816,240 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1722080",
+   "name": "La Salle ESD 122",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lasalleschools.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1722300",
+   "name": "Lebanon CUSD 9",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lcusd9.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1722350",
+   "name": "Paw Paw CUSD 271",
+   "status": "none_listed",
+   "pages": [
+    "https://www.2paws.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1722740",
+   "name": "Leyden CHSD 212",
+   "status": "thin_page",
+   "pages": [
+    "https://www.leyden212.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.leyden212.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "1722770",
+   "name": "Liberty CUSD 2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.libertyschool.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1722950",
+   "name": "Limestone CHSD 310",
+   "status": "none_listed",
+   "pages": [
+    "https://www.limestone310.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1724900",
+   "name": "Martinsville CUSD 3C",
+   "status": "none_listed",
+   "pages": [
+    "https://www.martinsville.k12.il.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1726100",
+   "name": "Millburn CCSD 24",
+   "status": "thin_page",
+   "pages": [
+    "https://www.millburn24.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.millburn24.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1726190",
+   "name": "Millstadt CCSD 160",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mccsd160.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1726610",
+   "name": "Morris SD 54",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://dist54.mornet.org/\nCall log:\nnavigating to \"http://dist54.mornet.org/\", "
+  },
+  {
+   "id": "1726820",
+   "name": "Golf ESD 67",
+   "status": "thin_page",
+   "pages": [
+    "https://www.golf67.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.golf67.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "1726970",
+   "name": "Meridian CUSD 101",
+   "status": "none_listed",
+   "pages": [
+    "https://www.meridian101.com/",
+    "https://www.meridian101.com/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1727180",
+   "name": "Mount Olive CUSD 5",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mtoliveschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1727290",
+   "name": "Mt Pulaski CUSD 23",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mtpulaski.k12.il.us/",
+    "https://www.mtpulaski.k12.il.us/page/district-office-personnel-contact-information"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1727360",
+   "name": "Mt Vernon Twp HSD 201",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mvths.org/",
+    "https://www.mvths.org/browse/237037",
+    "https://www.mvths.org/events?id=51920825",
+    "https://www.mvths.org/page/meet-our-admin-team",
+    "https://www.mvths.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1727840",
+   "name": "Neoga CUSD 3",
+   "status": "found",
+   "pages": [
+    "https://www.neoga.k12.il.us/",
+    "https://www.neoga.k12.il.us/faculty-staff-directory",
+    "https://www.neoga.k12.il.us/technology-hub"
+   ],
+   "people": [
+    {
+     "name": "Mike Taylor",
+     "title": "Dean of Students; Athletic Director",
+     "where": "Jr-Sr High School",
+     "source": "https://www.neoga.k12.il.us/faculty-staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1728200",
+   "name": "New Trier Twp HSD 203",
+   "status": "thin_page",
+   "pages": [
+    "https://www.newtrier.k12.il.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.newtrier.k12.il.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "1728270",
+   "name": "Newark CCSD 66",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ngsd66.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1728560",
+   "name": "Nokomis CUSD 22",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nokomis.k12.il.us/",
+    "https://www.nokomis.k12.il.us/article/3228908"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1728650",
+   "name": "Norridge SD 80",
+   "status": "found",
+   "pages": [
+    "https://www.norridge80.net/",
+    "https://www.norridge80.net/view.asp?page=registration-curriculum-fees",
+    "https://www.norridge80.net/view.asp?page=student-services",
+    "https://www.norridge80.net/view.asp?page=contact-us",
+    "https://www.norridge80.net/view.asp?page=directory"
+   ],
+   "people": [
+    {
+     "name": "Jaqueline Payne",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.norridge80.net/view.asp?page=directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Sean Rabiola",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.norridge80.net/view.asp?page=directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

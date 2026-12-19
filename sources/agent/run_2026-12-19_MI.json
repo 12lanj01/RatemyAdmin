@@ -1020,6 +1020,369 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2600152",
+   "name": "Casman Alternative Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://casman.org/",
+    "https://casman.org/index.php/administration/",
+    "https://casman.org/index.php/administration/board-of-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600153",
+   "name": "North Star Montessori Academy",
+   "status": "found",
+   "pages": [
+    "https://northstaracademymqt.com/",
+    "https://northstaracademymqt.com/special-education/",
+    "https://northstaracademymqt.com/contact-us/",
+    "https://northstaracademymqt.com/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Mary Vandermolen",
+     "title": "Director of Special Ed & Educational Consultant",
+     "where": "district",
+     "source": "https://northstaracademymqt.com/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600157",
+   "name": "Great Lakes Academy",
+   "status": "found",
+   "pages": [
+    "https://greatlakesacademy.org/",
+    "https://greatlakesacademy.org/pages/curriculum/",
+    "https://greatlakesacademy.org/contact-us/",
+    "https://greatlakesacademy.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Lomnicki",
+     "title": "Reading Interventionist & Testing Coordinator",
+     "where": "Great Lakes Academy",
+     "source": "https://greatlakesacademy.org/staff-directory/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600159",
+   "name": "Eagle Crest Charter Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/eagle-crest-charter-academy",
+    "https://www.nhaschools.com/schools/eagle-crest-charter-academy/leadership",
+    "https://www.nhaschools.com/schools/eagle-crest-charter-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600161",
+   "name": "Saginaw Preparatory Academy",
+   "status": "found",
+   "pages": [
+    "https://www.saginawprepacademy.com/",
+    "https://www.saginawprepacademy.com/special-education",
+    "https://www.saginawprepacademy.com/contact-us",
+    "https://www.saginawprepacademy.com/meet-our-team"
+   ],
+   "people": [
+    {
+     "name": "Brittney Cantu",
+     "title": "MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.saginawprepacademy.com/meet-our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Darrin Overton",
+     "title": "Behavioral Services Coord",
+     "where": "district",
+     "source": "https://www.saginawprepacademy.com/meet-our-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600164",
+   "name": "Washtenaw Technical Middle College",
+   "status": "found",
+   "pages": [
+    "https://www.wccnet.edu/wtmc/",
+    "https://www.wccnet.edu/directory/index.php"
+   ],
+   "people": [
+    {
+     "name": "Marisol Adelmann",
+     "title": "Coordinator of Enrollment, Assessment, & Data - Adult Transitions",
+     "where": "district",
+     "source": "https://www.wccnet.edu/directory/index.php",
+     "confidence": "high"
+    },
+    {
+     "name": "Cathy Andrews",
+     "title": "PT Student Affairs Coordinator",
+     "where": "district",
+     "source": "https://www.wccnet.edu/directory/index.php",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600171",
+   "name": "Henry Ford Academy",
+   "status": "found",
+   "pages": [
+    "https://hfa-dearborn.org/",
+    "https://hfa-dearborn.org/parentstudent-resources/special-education/",
+    "https://hfa-dearborn.org/quicklinks/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Pamela Clemons",
+     "title": "Special Education Coordinator and Teacher Consultant Grades 10-12",
+     "where": "district",
+     "source": "https://hfa-dearborn.org/parentstudent-resources/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600173",
+   "name": "The Dearborn Academy",
+   "status": "found",
+   "pages": [
+    "https://thedearbornacademy.org/",
+    "https://thedearbornacademy.org/pages/our-leadership-team"
+   ],
+   "people": [
+    {
+     "name": "Kristin Diroff",
+     "title": "PBIS Coordinator",
+     "where": "district",
+     "source": "https://thedearbornacademy.org/pages/our-leadership-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600175",
+   "name": "Dove Academy of Detroit",
+   "status": "found",
+   "pages": [
+    "https://doveacademy.net/",
+    "https://doveacademy.net/choose-dove/curriculum/",
+    "https://doveacademy.net/choose-dove/curriculum/gsrp-preschool/",
+    "https://doveacademy.net/contact/"
+   ],
+   "people": [
+    {
+     "name": "D'Onashea Washington",
+     "title": "GSRP Director",
+     "where": "district",
+     "source": "https://doveacademy.net/choose-dove/curriculum/gsrp-preschool/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600178",
+   "name": "Barack Obama Leadership Academy",
+   "status": "found",
+   "pages": [
+    "https://barackobamaleadershipacademy.org/",
+    "https://barackobamaleadershipacademy.org/",
+    "https://barackobamaleadershipacademy.org/about-our-principal/",
+    "https://barackobamaleadershipacademy.org/about-us/",
+    "https://barackobamaleadershipacademy.org/admissions/"
+   ],
+   "people": [
+    {
+     "name": "Cheryl Williams",
+     "title": "Director, Special Educ.",
+     "where": "district",
+     "source": "https://barackobamaleadershipacademy.org/about-our-principal/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600181",
+   "name": "Arbor Academy",
+   "status": "thin_page",
+   "pages": [
+    "http://www.arboracademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.arboracademy.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "2600182",
+   "name": "Will Carleton Charter School Academy",
+   "status": "found",
+   "pages": [
+    "https://willcarletonacademy.com/",
+    "https://willcarletonacademy.com/personal-curriculum/",
+    "https://willcarletonacademy.com/contact/",
+    "https://willcarletonacademy.com/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Lucas Westblade",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://willcarletonacademy.com/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600184",
+   "name": "Oakland Academy",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.oakland-academy.org/\nCall log:\nnavigating to \"http://www.oakland-aca"
+  },
+  {
+   "id": "2600185",
+   "name": "William C. Abney Academy",
+   "status": "found",
+   "pages": [
+    "https://www.thewcaa.org/",
+    "https://www.thewcaa.org/general-6-2",
+    "https://www.thewcaa.org/contact",
+    "https://www.thewcaa.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Neico Jones",
+     "title": "PBIS/MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.thewcaa.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Cebelak",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.thewcaa.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tammy Russell",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.thewcaa.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600186",
+   "name": "Crossroads Charter Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ccabr.org/",
+    "https://www.ccabr.org/apps/pages/index.jsp?uREC_ID=380651&type=d&pREC_ID=863493",
+    "http://www.ccabr.org/apps/contact/",
+    "https://www.ccabr.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600191",
+   "name": "Benton Harbor Charter School Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://bentonharborcharter.com/",
+    "https://bentonharborcharter.com/celebrating-excellence-and-leadership-at-benton-harbor-charter-school-academy/",
+    "https://bentonharborcharter.com/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600192",
+   "name": "Endeavor Charter Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/endeavor-charter-academy",
+    "https://www.nhaschools.com/schools/endeavor-charter-academy/leadership",
+    "https://www.nhaschools.com/schools/endeavor-charter-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600193",
+   "name": "Grand Blanc Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gbacademy.org/",
+    "https://www.gbacademy.org/documents/curriculum/508204",
+    "https://www.gbacademy.org/page/contact-us",
+    "https://www.gbacademy.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2600194",
+   "name": "Northridge Academy",
+   "status": "found",
+   "pages": [
+    "https://www.northridgeflint.com/",
+    "https://www.northridgeflint.com/cirriculum",
+    "https://www.northridgeflint.com/special-education",
+    "https://www.northridgeflint.com/contact-us",
+    "https://www.northridgeflint.com/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Ashanti Walker",
+     "title": "Community/Parent/Homeless/ Foster Care Liaison Coordinator",
+     "where": "district",
+     "source": "https://www.northridgeflint.com/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600195",
+   "name": "International Academy of Flint",
+   "status": "none_listed",
+   "pages": [
+    "https://www.iafphoenix.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

@@ -1043,6 +1043,539 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.baker.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0605040",
+   "name": "Biggs Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.biggs.org/",
+    "https://www.biggs.org/Departments/Administration/Superintendent/Awards/index.html",
+    "https://www.biggs.org/Departments/Administration/Superintendent/index.html",
+    "https://www.biggs.org/Departments/Administration/index.html",
+    "https://www.biggs.org/Departments/Business-Services/Accounts-Payable/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0605820",
+   "name": "Brawley Union High",
+   "status": "found",
+   "pages": [
+    "https://www.brawleyhigh.org/",
+    "https://www.brawleyhigh.org/page/curriculum-instruction",
+    "https://www.brawleyhigh.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Bonnie Munguia",
+     "title": "Director of Educational Services (BUHS)",
+     "where": "Brawley Union High School",
+     "source": "https://www.brawleyhigh.org/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Julie Fernandez-Kerns, Psy. D.",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.brawleyhigh.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Kurt Leptich",
+     "title": "SST/Section 504 Coordinator",
+     "where": "district",
+     "source": "https://www.brawleyhigh.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0606060",
+   "name": "Brisbane Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brisbanesd.org/",
+    "https://www.brisbanesd.org/apps/pages/index.jsp?uREC_ID=2699097&type=d",
+    "https://www.brisbanesd.org/apps/contact/",
+    "https://www.brisbanesd.org/apps/pages/index.jsp?uREC_ID=4455169&type=d&pREC_ID=2654689",
+    "https://www.brisbanesd.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0607020",
+   "name": "Calistoga Joint Unified",
+   "status": "found",
+   "pages": [
+    "https://www.calistogaschools.org/",
+    "https://www.calistogaschools.org/documents/departments/business-services/district-financial-reports/655604",
+    "https://www.calistogaschools.org/page/contact-us",
+    "https://www.calistogaschools.org/staff"
+   ],
+   "people": [
+    {
+     "name": "DENNIS ROSSI",
+     "title": "Athletics Supervisor - CJSHS",
+     "where": "Calistoga Junior/Senior High School",
+     "source": "https://www.calistogaschools.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0609450",
+   "name": "Columbia Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.columbiasd.com/",
+    "https://www.columbiasd.com/District/Maintenance-Operations-and-Transportation-Department/index.html",
+    "https://www.columbiasd.com/Staff-Directory/Panther-Counseling-Corner/Suicide-Prevention/index.html",
+    "https://www.columbiasd.com/__catapult_pages/cf51c195-3d13-4829-af13-90aeeb85dbe9/Staff-Directory.html"
+   ],
+   "people": [
+    {
+     "name": "ANSTINE, SHELLEY",
+     "title": "PRESCHOOL DIRECTOR",
+     "where": "Lion Cubs Preschool",
+     "source": "https://www.columbiasd.com/__catapult_pages/cf51c195-3d13-4829-af13-90aeeb85dbe9/Staff-Directory.html",
+     "confidence": "high"
+    },
+    {
+     "name": "BROGOITTI, ALLISON",
+     "title": "DIRECTOR OF TEACHER RESIDENCY",
+     "where": "district",
+     "source": "https://www.columbiasd.com/__catapult_pages/cf51c195-3d13-4829-af13-90aeeb85dbe9/Staff-Directory.html",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "PETERS, CORENA",
+     "title": "ELOP COORDINATOR / CARE PROGRAM",
+     "where": "district",
+     "source": "https://www.columbiasd.com/__catapult_pages/cf51c195-3d13-4829-af13-90aeeb85dbe9/Staff-Directory.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0609810",
+   "name": "Corning Union High",
+   "status": "thin_page",
+   "pages": [
+    "https://www.corninghs.org/corninghsd/site/default.asp"
+   ],
+   "people": [],
+   "note": "title: '404 - File or directory not found.'; text: 'Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name changed, or is temporarily unavailable.'"
+  },
+  {
+   "id": "0609990",
+   "name": "Cottonwood Union Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cwusd.com/",
+    "https://www.cwusd.com/documents/departments/technology/documents/849832"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0611730",
+   "name": "Durham Unified",
+   "status": "found",
+   "pages": [
+    "https://www.durhamunified.org/"
+   ],
+   "people": [
+    {
+     "name": "Marilyn Bertolucci",
+     "title": "Director of Student Supports and Services",
+     "where": "district",
+     "source": "https://www.durhamunified.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0611760",
+   "name": "Earlimart Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.earlimart.k12.ca.us/",
+    "https://www.earlimart.k12.ca.us/article/3044361",
+    "https://www.earlimart.k12.ca.us/article/3088861"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0612630",
+   "name": "Emery Unified",
+   "status": "found",
+   "pages": [
+    "https://www.emeryusd.org/",
+    "https://www.emeryusd.org/curriculum--instruction.html",
+    "https://www.emeryusd.org/departments.html",
+    "https://www.emeryusd.org/it-department.html",
+    "https://www.emeryusd.org/leadership.html"
+   ],
+   "people": [
+    {
+     "name": "Anjali Kamat",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.emeryusd.org/curriculum--instruction.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Deanna Yasaki",
+     "title": "Special Education and Student Services Director",
+     "where": "district",
+     "source": "https://www.emeryusd.org/leadership.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0614190",
+   "name": "Fortuna Union High",
+   "status": "found",
+   "pages": [
+    "https://www.fuhsdistrict.org/",
+    "https://www.fuhsdistrict.org/parent-involvement-administrative-r",
+    "https://www.fuhsdistrict.org/fortuna-union-high-school-staff"
+   ],
+   "people": [
+    {
+     "name": "Sandra Dale",
+     "title": "Cte Director",
+     "where": "district",
+     "source": "https://www.fuhsdistrict.org/fortuna-union-high-school-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0615150",
+   "name": "Geyserville Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://gusd.com/",
+    "https://gusd.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0616570",
+   "name": "Happy Valley Union Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hvusd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hvusd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0617160",
+   "name": "Hickman Community Charter",
+   "status": "found",
+   "pages": [
+    "https://www.hickmanschools.org/",
+    "https://www.hickmanschools.org/contact",
+    "https://www.hickmanschools.org/copy-of-about"
+   ],
+   "people": [
+    {
+     "name": "Kristin Alarid",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Arianne Allen",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Cynthia Arrigotti",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Chantal Avant",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Kristi Barrett",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Natalia Bettencourt",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Colleen Blomenkamp",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Chelsea Cabral",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Brandi Erickson",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Janna Fisher",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Julie Freeby",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Trevor Friesen",
+     "title": "English Teacher / Sports Director",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Jacob Giffen",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Beth Johnson",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Joanne Kenoyer",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Lori Maddox",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Rachel Magana",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "David Meyer",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Gina Michael",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Julia Perryman",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Jared Weichert",
+     "title": "Education Coordinator",
+     "where": "district",
+     "source": "https://www.hickmanschools.org/copy-of-about",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0617490",
+   "name": "Hope Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.hopesdk6.org/",
+    "https://www.hopesdk6.org/administration",
+    "https://www.hopesdk6.org/departments",
+    "https://www.hopesdk6.org/job-descriptions-by-department"
+   ],
+   "people": [
+    {
+     "name": "Kristin Lindquist",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.hopesdk6.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0619590",
+   "name": "Kernville Union Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kernvilleusd.org/",
+    "https://www.kernvilleusd.org/65171_2",
+    "https://www.kernvilleusd.org/98241_2",
+    "https://www.kernvilleusd.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0619620",
+   "name": "Keyes Union",
+   "status": "found",
+   "pages": [
+    "https://www.keyes.k12.ca.us/",
+    "https://www.keyes.k12.ca.us/apps/departments/index.jsp?show=CLU",
+    "https://www.keyes.k12.ca.us/apps/contact/",
+    "https://www.keyes.k12.ca.us/apps/pages/index.jsp?uREC_ID=2175008&type=d",
+    "https://www.keyes.k12.ca.us/apps/pages/index.jsp?uREC_ID=2175008&type=d&pREC_ID=2180189"
+   ],
+   "people": [
+    {
+     "name": "Kari Souza",
+     "title": "Special Education & Support Coordinator",
+     "where": "district",
+     "source": "https://www.keyes.k12.ca.us/apps/pages/index.jsp?uREC_ID=2175008&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Leticia Rosales",
+     "title": "Instructional Support Service Coordinator",
+     "where": "district",
+     "source": "https://www.keyes.k12.ca.us/apps/pages/index.jsp?uREC_ID=2175008&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0620220",
+   "name": "La Honda-Pescadero Unified",
+   "status": "found",
+   "pages": [
+    "https://www.lhpusd.com/",
+    "https://www.lhpusd.com/page/special-education-services",
+    "https://www.lhpusd.com/page/contact-us",
+    "https://www.lhpusd.com/staff"
+   ],
+   "people": [
+    {
+     "name": "CHRISTOPHER GEORGE",
+     "title": "Director of Curriculum, Instruction, Assessment & Design",
+     "where": "district",
+     "source": "https://www.lhpusd.com/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "KRISTEN LINDSTROM",
+     "title": "Director of Special Education/Preschool Director/Big Lift Coordinator",
+     "where": "district",
+     "source": "https://www.lhpusd.com/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0620910",
+   "name": "Larkspur-Corte Madera",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lcmschools.org/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0621060",
+   "name": "Lassen Union High",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://district.lassenhigh.org/\nCall log:\nnavigating to \"http://district.lassen"
   }
  ]
 }

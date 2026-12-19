@@ -858,6 +858,395 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3600967",
+   "name": "BGLIG-SHIRLEY RODRIGUEZ-REMENESKI CS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bgligschool.org/",
+    "https://www.bgligschool.org/curriculum.html",
+    "https://www.bgligschool.org/special-education.html",
+    "https://www.bgligschool.org/contact.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600968",
+   "name": "BRONX COMMUNITY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.bronxcommunity.org/",
+    "https://www.bronxcommunity.org/about/contact",
+    "https://www.bronxcommunity.org/about/staff-directory",
+    "https://www.bronxcommunity.org/support"
+   ],
+   "people": [
+    {
+     "name": "Bonnie Massey",
+     "title": "Youth Develoment Coordinator",
+     "where": "district",
+     "source": "https://www.bronxcommunity.org/about/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tynesha Pringle",
+     "title": "SpEd Coordinator",
+     "where": "district",
+     "source": "https://www.bronxcommunity.org/about/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Khalid Hill",
+     "title": "Dance Teacher/Special Coordinator",
+     "where": "district",
+     "source": "https://www.bronxcommunity.org/about/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600969",
+   "name": "ACHIEVEMENT FIRST BROWNSVILLE CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.achievementfirst.org/",
+    "https://www.achievementfirst.org/about-us/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600984",
+   "name": "BROWNSVILLE COLLEGIATE  CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://nyc.uncommonschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600986",
+   "name": "GIRLS PREPARATORY CHARTER SCHOOL OF THE BRONX",
+   "status": "thin_page",
+   "pages": [
+    "https://www.excellenceschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.excellenceschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3600987",
+   "name": "GROWING UP GREEN CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.gugcs.org/",
+    "https://www.gugcs.org/about/leadership/",
+    "https://www.gugcs.org/join-our-team/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Nancy Wong",
+     "title": "DIRECTOR OF ASSESSMENT",
+     "where": "district",
+     "source": "https://www.gugcs.org/about/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Anabel Schmelz",
+     "title": "INTERIM DIRECTOR OF NEW LEADER DEVELOPMENT",
+     "where": "district",
+     "source": "https://www.gugcs.org/about/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600988",
+   "name": "EVERGREEN CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://ecsli.org/",
+    "https://ecsli.org/administration/",
+    "https://ecsli.org/contact/"
+   ],
+   "people": [
+    {
+     "name": "LISA CAMILLI",
+     "title": "Director of Curriculum and Instruction & Elementary School Assistant Principal Grades K-1",
+     "where": "district",
+     "source": "https://ecsli.org/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "MATTHEW BARUCH",
+     "title": "Director of Data, Attendance & Assessments",
+     "where": "district",
+     "source": "https://ecsli.org/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "BRIAN A. HILLMAN",
+     "title": "Director of Curriculum and Instruction Grades 6-12",
+     "where": "district",
+     "source": "https://ecsli.org/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ana Castro",
+     "title": "District Art Coordinator & Art Teacher",
+     "where": "district",
+     "source": "https://ecsli.org/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Levitan",
+     "title": "District Physical Education Coordinator & P.E. Teacher",
+     "where": "district",
+     "source": "https://ecsli.org/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shaun Skariah",
+     "title": "District Special Education Coordinator",
+     "where": "district",
+     "source": "https://ecsli.org/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Brianna Golio",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://ecsli.org/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alicia Morera",
+     "title": "Spanish Coordinator",
+     "where": "district",
+     "source": "https://ecsli.org/administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600989",
+   "name": "BROOKLYN SCHOLARS CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/brooklyn-scholars-charter-school",
+    "https://www.nhaschools.com/schools/brooklyn-scholars-charter-school/leadership",
+    "https://www.nhaschools.com/schools/brooklyn-scholars-charter-school/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600990",
+   "name": "NEW ROOTS CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://newrootsschool.org/",
+    "https://newrootsschool.org/contact/",
+    "https://newrootsschool.org/join-our-team",
+    "https://newrootsschool.org/join-our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600991",
+   "name": "BROOKLYN PROSPECT CHARTER SCHOOL-CSD 15",
+   "status": "found",
+   "pages": [
+    "https://www.brooklynprospect.org/",
+    "https://www.brooklynprospect.org/our-leadership/",
+    "https://www.brooklynprospect.org/contact/",
+    "https://www.brooklynprospect.org/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Marchena",
+     "title": "DIRECTOR OF STEAM, CLINTON HILL MIDDLE SCHOOL",
+     "where": "Clinton Hill Middle School",
+     "source": "https://www.brooklynprospect.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Thaddeus Evans",
+     "title": "Director of K-1",
+     "where": "Downtown Elementary School",
+     "source": "https://www.brooklynprospect.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600992",
+   "name": "KIPP TROY PREPARATORY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kippcapital.org/",
+    "https://www.kippcapital.org/contact-us/",
+    "https://www.kippcapital.org/join-our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600993",
+   "name": "UNCOMMON BROWNSVILLE NORTH CHARTER SCHOOL NYC",
+   "status": "none_listed",
+   "pages": [
+    "https://leadershipprepoceanhill.uncommonschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600994",
+   "name": "EXPLORE EMPOWER CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.exploreschools.org/",
+    "https://www.exploreschools.org/meet-our-team"
+   ],
+   "people": [
+    {
+     "name": "Jarren Kanze",
+     "title": "Senior Director of Special Populations",
+     "where": "district",
+     "source": "https://www.exploreschools.org/meet-our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Brittany Michelle",
+     "title": "Senior Director of Humanities",
+     "where": "district",
+     "source": "https://www.exploreschools.org/meet-our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Sabrina del Sherpa",
+     "title": "Senior Director of Literacy",
+     "where": "district",
+     "source": "https://www.exploreschools.org/meet-our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Jodian Thomas",
+     "title": "Director of Science, Technology, & Mathematics",
+     "where": "district",
+     "source": "https://www.exploreschools.org/meet-our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Eun Mee Willm",
+     "title": "Senior Director of Science, Technology, & Mathematics",
+     "where": "district",
+     "source": "https://www.exploreschools.org/meet-our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Joel Tracy",
+     "title": "Senior Director of Leadership Development",
+     "where": "district",
+     "source": "https://www.exploreschools.org/meet-our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600995",
+   "name": "ICAHN CHARTER SCHOOL 4",
+   "status": "none_listed",
+   "pages": [
+    "https://www.icahncharterschool4.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600996",
+   "name": "JOHN W LAVELLE PREPARATORY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://integrationcharterschools.org/our-schools/lavelle-prep/",
+    "https://integrationcharterschools.org/our-schools/lavelle-prep/our-staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600997",
+   "name": "ACADEMY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://academycharterschool.org/",
+    "https://academycharterschool.org/leadership/",
+    "https://academycharterschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601000",
+   "name": "UNCOMMON EXCELLENCE GIRLS CHARTER SCHOOL NYC",
+   "status": "none_listed",
+   "pages": [
+    "https://uncommonschools.org/",
+    "https://uncommonschools.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601001",
+   "name": "ACADEMIC LEADERSHIP CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.alcsbronx.org/",
+    "https://www.alcsbronx.org/about/school-leadership",
+    "https://www.alcsbronx.org/directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601002",
+   "name": "BROWNSVILLE ASCEND CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ascendlearning.org/",
+    "https://www.ascendlearning.org/our-team/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

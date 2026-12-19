@@ -812,6 +812,309 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "4801466",
+   "name": "BLOOM ACADEMY CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bloomacademy.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: ''"
+  },
+  {
+   "id": "4801468",
+   "name": "BETTY M CONDRA SCHOOL FOR EDUCATION INNOVATION",
+   "status": "none_listed",
+   "pages": [
+    "https://www.condraschool.com/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801469",
+   "name": "HOUSTON CLASSICAL CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')\n    at eval (eval at evaluate (:234:30), "
+  },
+  {
+   "id": "4801470",
+   "name": "ELEVATE COLLEGIATE CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.elevatecollegiate.org/",
+    "https://www.elevatecollegiate.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801475",
+   "name": "BRILLANTE ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://brillanteacademy.org/",
+    "https://brillanteacademy.org/about/team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801476",
+   "name": "PRELUDE PREPARATORY CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://preludeprep.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'preludeprep.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "4801479",
+   "name": "ESSENCE PREPARATORY CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "http://www.essenceprepsa.org/cgi-sys/suspendedpage.cgi"
+   ],
+   "people": [],
+   "note": "title: 'Account Suspended'; text: 'Account Suspended This Account has been suspended. Contact your hosting provider for more information.'"
+  },
+  {
+   "id": "4801481",
+   "name": "THRIVE CENTER FOR SUCCESS",
+   "status": "found",
+   "pages": [
+    "https://thrivesuccess.org/",
+    "https://thrivesuccess.org/leadership-staff/",
+    "https://thrivesuccess.org/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Alyssa Dietrich Coleman",
+     "title": "Lead LSSP / SpEd Director/Foster Care Liaison",
+     "where": "district",
+     "source": "https://thrivesuccess.org/leadership-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Elizabeth Mueller",
+     "title": "Director of Operations and Curriculum",
+     "where": "district",
+     "source": "https://thrivesuccess.org/leadership-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Lauren Link",
+     "title": "BCBA Director and CABAS\u00ae Instructional Coach",
+     "where": "district",
+     "source": "https://thrivesuccess.org/leadership-staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4807500",
+   "name": "ADRIAN ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.adrianisd.net/",
+    "https://www.adrianisd.net/administration",
+    "https://www.adrianisd.net/cafeteria-application-instructions",
+    "https://www.adrianisd.net/contact-us",
+    "https://www.adrianisd.net/return-to-in-person-instruction-con"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4808160",
+   "name": "AMHERST ISD",
+   "status": "found",
+   "pages": [
+    "https://www.amherstisd.com/",
+    "https://www.amherstisd.com/directory"
+   ],
+   "people": [
+    {
+     "name": "Daniel Hinojosa",
+     "title": "Athletic Director/Disciplinarian",
+     "where": "district",
+     "source": "https://www.amherstisd.com/directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4809030",
+   "name": "AVALON ISD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://avalonisd.net/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "4810170",
+   "name": "BIG SANDY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bigsandyisd.net/",
+    "https://www.bigsandyisd.net/121334_3",
+    "https://www.bigsandyisd.net/188037_2",
+    "https://www.bigsandyisd.net/administration",
+    "https://www.bigsandyisd.net/administrative"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4810620",
+   "name": "BLUFF DALE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.bdisd.net/",
+    "https://www.bdisd.net/238827_2",
+    "https://www.bdisd.net/49924_1",
+    "https://www.bdisd.net/65113_1",
+    "https://www.bdisd.net/136219_3"
+   ],
+   "people": [
+    {
+     "name": "Cooley, Gaeron",
+     "title": "AD / Head FB & BSB",
+     "where": "district",
+     "source": "https://www.bdisd.net/136219_3",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4811400",
+   "name": "FORT ELLIOTT CISD",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4811490",
+   "name": "BRONTE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bronteisd.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4811850",
+   "name": "BUCKHOLTS ISD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://buckholts.gabbarthost.com/\", waiting until \"domcont"
+  },
+  {
+   "id": "4812540",
+   "name": "CALVERT ISD",
+   "status": "found",
+   "pages": [
+    "https://www.calvertisd.com/",
+    "https://www.calvertisd.com/apps/pages/index.jsp?uREC_ID=1987012&type=d&pREC_ID=2708576",
+    "https://www.calvertisd.com/apps/contact",
+    "https://www.calvertisd.com/apps/staff",
+    "https://www.calvertisd.com/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Chrystal Cargill",
+     "title": "504 Coordinator / Dyslexia Specialist",
+     "where": "district",
+     "source": "https://www.calvertisd.com/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Leslie Taff",
+     "title": "Teacher Elementary ELA and ESL Coordinator",
+     "where": "district",
+     "source": "https://www.calvertisd.com/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Marcus Wortham",
+     "title": "Athletic Director/CTE",
+     "where": "district",
+     "source": "https://www.calvertisd.com/apps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4813380",
+   "name": "CENTERVILLE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://centervilleisd.net/",
+    "https://centervilleisd.net/departments/",
+    "https://centervilleisd.net/departments/administration/",
+    "https://centervilleisd.net/departments/athletics/",
+    "https://centervilleisd.net/departments/curriculum-and-assessments/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4813620",
+   "name": "CHANNING ISD",
+   "status": "found",
+   "pages": [
+    "https://www.channingisd.net/",
+    "https://www.channingisd.net/page/administration",
+    "https://www.channingisd.net/staff"
+   ],
+   "people": [
+    {
+     "name": "Nichole Perez",
+     "title": "Elementary P.E. / Athletic Director",
+     "where": "district",
+     "source": "https://www.channingisd.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Lukas",
+     "title": "Special Education Para / One Act Director",
+     "where": "district",
+     "source": "https://www.channingisd.net/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4814250",
+   "name": "CLAUDE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.claudeisd.net/",
+    "https://www.claudeisd.net/specialeducation",
+    "https://claudeisd.net/directory",
+    "https://www.claudeisd.net/directory"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
