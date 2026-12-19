@@ -2606,6 +2606,523 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4899139",
+   "name": "INFINITE MINDS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.infinitemindstx.org/",
+    "https://www.infinitemindstx.org/contact-us",
+    "https://www.infinitemindstx.org/our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4899140",
+   "name": "UNPARALLELED PREPARATORY ACADEMY",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.upcareerprep.org/\nCall log:\nnavigating to \"http://www.upcareerprep.o"
+  },
+  {
+   "id": "4899141",
+   "name": "THE TEXAS GIRLS SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://texasgirlsschool.org/",
+    "https://texasgirlsschool.org/leadership/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4899144",
+   "name": "FRANK LIU JR ACADEMY FOR MUSIC & ARTS",
+   "status": "found",
+   "pages": [
+    "https://www.flama.org/",
+    "https://www.flama.org/leadership",
+    "https://www.flama.org/about",
+    "https://www.flama.org/join"
+   ],
+   "people": [
+    {
+     "name": "Cora Neely",
+     "title": "Director of Music & Arts",
+     "where": "district",
+     "source": "https://www.flama.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4899146",
+   "name": "THE POSSABLE DREAM",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800083",
+   "name": "REG 20 EDUCATION SERVICE CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.esc20.net/",
+    "https://www.esc20.net/apps/pages/index.jsp?uREC_ID=1667481&type=d&pREC_ID=2400814",
+    "https://www.esc20.net/apps/pages/index.jsp?uREC_ID=1667844&type=d&pREC_ID=1817336",
+    "https://www.esc20.net/apps/pages/index.jsp?uREC_ID=1668049&type=d",
+    "https://www.esc20.net/apps/pages/index.jsp?uREC_ID=1668312&type=d"
+   ],
+   "people": [
+    {
+     "name": "Lindsey Vela",
+     "title": "Component Director, Instructional Services",
+     "where": "district",
+     "source": "https://www.esc20.net/apps/pages/index.jsp?uREC_ID=1667844&type=d&pREC_ID=1817336",
+     "confidence": "high"
+    },
+    {
+     "name": "Janna Poth",
+     "title": "Chief Instructional Officer, Instructional Services and LIFT",
+     "where": "district",
+     "source": "https://www.esc20.net/apps/pages/index.jsp?uREC_ID=1668049&type=d",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Carolina Gonzales",
+     "title": "Component Director, LIFT",
+     "where": "district",
+     "source": "https://www.esc20.net/apps/pages/index.jsp?uREC_ID=1668049&type=d",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lindsey Vela",
+     "title": "Component Director, Instructional Services",
+     "where": "district",
+     "source": "https://www.esc20.net/apps/pages/index.jsp?uREC_ID=1668049&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Allen Wilson",
+     "title": "Coordinator I, Instructional Services",
+     "where": "district",
+     "source": "https://www.esc20.net/apps/pages/index.jsp?uREC_ID=1668312&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800104",
+   "name": "REG 10 EDUCATION SERVICE CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.region10.org/",
+    "https://www.region10.org/o/r10esc/page/403b-third-party-administrator-tpa",
+    "https://www.region10.org/o/r10esc/page/administrative-leadership-training-alt-overview",
+    "https://www.region10.org/o/r10esc/page/assistant-principal-leadership-academy-apla-overview",
+    "https://www.region10.org/o/r10esc/page/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Stacie Wilson",
+     "title": "Program Coordinator",
+     "where": "district",
+     "source": "https://www.region10.org/o/r10esc/page/administrative-leadership-training-alt-overview",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Karen Barnes",
+     "title": "Assistant Director",
+     "where": "district",
+     "source": "https://www.region10.org/o/r10esc/page/assistant-principal-leadership-academy-apla-overview",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Amy Hopkins",
+     "title": "Program Coordinator",
+     "where": "district",
+     "source": "https://www.region10.org/o/r10esc/page/assistant-principal-leadership-academy-apla-overview",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800107",
+   "name": "REG 19 EDUCATION SERVICE CENTER",
+   "status": "thin_page",
+   "pages": [
+    "https://www.esc19.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.esc19.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4800110",
+   "name": "REG 7 EDUCATION SERVICE CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.esc7.net/",
+    "https://www.esc7.net/apps/news/article/2260846?categoryId=18138",
+    "https://www.esc7.net/apps/pages/cte-leadership-development",
+    "https://www.esc7.net/apps/pages/cte-training-for-admins",
+    "https://www.esc7.net/apps/pages/first-time-admin"
+   ],
+   "people": [
+    {
+     "name": "Lisa Schwartz",
+     "title": "Coordinator, Center for Effective Schools",
+     "where": "district",
+     "source": "https://www.esc7.net/apps/pages/first-time-admin",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Larena Brooks",
+     "title": "Coordinator, Center for Effective Schools",
+     "where": "district",
+     "source": "https://www.esc7.net/apps/pages/first-time-admin",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800130",
+   "name": "REG 4 EDUCATION SERVICE CENTER",
+   "status": "found",
+   "pages": [
+    "https://esc4.net/",
+    "https://esc4.net/administrative-support/",
+    "https://esc4.net/centraloffice/",
+    "https://esc4.net/event/cte-leadership-summit/",
+    "https://esc4.net/service/agc/"
+   ],
+   "people": [
+    {
+     "name": "Jan Cook, MEd, C-SLDS",
+     "title": "Assistant Director \u2013 Dyslexia, Literacy and Language",
+     "where": "district",
+     "source": "https://esc4.net/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "LaTonya Amboree",
+     "title": "Assistant Director \u2013 Social Studies and MTSS",
+     "where": "district",
+     "source": "https://esc4.net/service/agc/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Edrice Bell, EdD",
+     "title": "Department Director",
+     "where": "district",
+     "source": "https://esc4.net/service/agc/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800136",
+   "name": "REG 1 EDUCATION SERVICE CENTER",
+   "status": "thin_page",
+   "pages": [
+    "https://www.esc1.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.esc1.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4800144",
+   "name": "REG 17 EDUCATION SERVICE CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.esc17.net/",
+    "https://www.esc17.net/page/Homepage%20-%20Admin%20Services",
+    "https://www.esc17.net/page/admin.contactus",
+    "https://www.esc17.net/page/admin.escstaff"
+   ],
+   "people": [
+    {
+     "name": "Hilton, Michelle",
+     "title": "Director of Educational Services",
+     "where": "district",
+     "source": "https://www.esc17.net/page/admin.escstaff",
+     "confidence": "high"
+    },
+    {
+     "name": "Rodriguez, Francisco",
+     "title": "Coordinator for Continuous Improvement & Accountability",
+     "where": "district",
+     "source": "https://www.esc17.net/page/admin.escstaff",
+     "confidence": "high"
+    },
+    {
+     "name": "Phillips, Anna",
+     "title": "Coordinator, Special Student Populations",
+     "where": "district",
+     "source": "https://www.esc17.net/page/admin.escstaff",
+     "confidence": "high"
+    },
+    {
+     "name": "Nelson, Ashley",
+     "title": "Education Specialist, Regional Testing Coordinator",
+     "where": "district",
+     "source": "https://www.esc17.net/page/admin.escstaff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800146",
+   "name": "REG 12 EDUCATION SERVICE CENTER",
+   "status": "thin_page",
+   "pages": [
+    "https://www.esc12.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.esc12.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4800150",
+   "name": "REG 18 EDUCATION SERVICE CENTER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.esc18.net/",
+    "http://esc18.net/113132_3",
+    "https://esc18.net/180233_2",
+    "https://www.esc18.net/113884_3",
+    "https://www.esc18.net/181692_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800154",
+   "name": "REG 2 EDUCATION SERVICE CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.esc2.net/",
+    "https://www.esc2.net/apps/news/article/2051969?categoryId=20216",
+    "https://www.esc2.net/apps/pages/index.jsp?uREC_ID=4281116&type=d",
+    "https://www.esc2.net/apps/pages/index.jsp?uREC_ID=4323036&type=d&pREC_ID=2531780&tota11y=true",
+    "https://www.esc2.net/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Amie Chase",
+     "title": "Associate Director for Curriculum & Instruction, Interim",
+     "where": "district",
+     "source": "https://www.esc2.net/apps/pages/index.jsp?uREC_ID=4281116&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Melody Pro-Smith",
+     "title": "Associate Director - Counseling & Mental Health",
+     "where": "district",
+     "source": "https://www.esc2.net/apps/pages/index.jsp?uREC_ID=4281116&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristina Sandoval",
+     "title": "Associate Director - Assessment-Accountability & State-Federal Programs",
+     "where": "district",
+     "source": "https://www.esc2.net/apps/pages/index.jsp?uREC_ID=4281116&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "John Eric Salinas",
+     "title": "Associate Director for School Improvement and Special Education",
+     "where": "district",
+     "source": "https://www.esc2.net/apps/pages/index.jsp?uREC_ID=4281116&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Rochelle Cortino",
+     "title": "Associate Director for Education Preparation Programs and Leadership Development - Interim",
+     "where": "district",
+     "source": "https://www.esc2.net/apps/pages/index.jsp?uREC_ID=4281116&type=d",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Paul Castorena",
+     "title": "Administrator for Accountability",
+     "where": "district",
+     "source": "https://www.esc2.net/apps/pages/index.jsp?uREC_ID=4281116&type=d",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michael Elbert",
+     "title": "Administrator for Special Education",
+     "where": "district",
+     "source": "https://www.esc2.net/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Cynthia Garcia",
+     "title": "Instructional Design Coordinator",
+     "where": "district",
+     "source": "https://www.esc2.net/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800155",
+   "name": "REG 5 EDUCATION SERVICE CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.esc5.net/",
+    "https://www.esc5.net/page/administrative-leadership",
+    "https://www.esc5.net/page/curriculum-instruction-and-assessment",
+    "https://www.esc5.net/page/early-childhood-special-education",
+    "https://www.esc5.net/page/special-programs"
+   ],
+   "people": [
+    {
+     "name": "David Hicks",
+     "title": "Program Coordinator",
+     "where": "district",
+     "source": "https://www.esc5.net/page/administrative-leadership",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lisa Yoes",
+     "title": "Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://www.esc5.net/page/curriculum-instruction-and-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Hannah Jobe",
+     "title": "Program Coordinator",
+     "where": "district",
+     "source": "https://www.esc5.net/page/early-childhood-special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Corrin Gonzales",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.esc5.net/page/special-programs",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800156",
+   "name": "REG 16 EDUCATION SERVICE CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.esc16.net/home",
+    "https://www.esc16.net/instructional-leadership",
+    "https://www.esc16.net/leadership",
+    "https://www.esc16.net/texas-strategic-leadership",
+    "https://www.esc16.net/directory-of-isds-in-region-16"
+   ],
+   "people": [
+    {
+     "name": "Leslie Callahan",
+     "title": "Senior Director, Head Start & Early Childhood Development",
+     "where": "district",
+     "source": "https://www.esc16.net/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Ren\u00e9 Cano, Ed.D.",
+     "title": "Senior Director, School Support and Academic Services & ESC Strategy",
+     "where": "district",
+     "source": "https://www.esc16.net/leadership",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800162",
+   "name": "REG 11 EDUCATION SERVICE CENTER",
+   "status": "thin_page",
+   "pages": [
+    "https://www.esc11.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.esc11.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "4800164",
+   "name": "REG 14 EDUCATION SERVICE CENTER",
+   "status": "found",
+   "pages": [
+    "https://www.esc14.net/",
+    "https://www.esc14.net/117055_3",
+    "https://www.esc14.net/162217_3",
+    "https://www.esc14.net/162785_3",
+    "https://www.esc14.net/162791_3"
+   ],
+   "people": [
+    {
+     "name": "Kriste O'Dell",
+     "title": "Director of Curriculum, Accountability & Leadership",
+     "where": "district",
+     "source": "https://www.esc14.net/117055_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa White",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.esc14.net/117055_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800165",
+   "name": "REG 8 EDUCATION SERVICE CENTER",
+   "status": "thin_page",
+   "pages": [
+    "https://www.reg8.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.reg8.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
   }
  ]
 }

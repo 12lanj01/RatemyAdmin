@@ -2123,6 +2123,283 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "1704770",
+   "name": "Central CHSD 71",
+   "status": "none_listed",
+   "pages": [
+    "https://www.centralcougars.org/",
+    "https://www.centralcougars.org/district_information/f_o_i_a_information/administrative_procedures",
+    "https://www.centralcougars.org/faculty_staff/staff_directory",
+    "https://www.centralcougars.org/students_parents/staff_directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1705160",
+   "name": "Bartelso SD 57",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bartelsobraves.com/",
+    "https://www.bartelsobraves.com/special-education-mrs-sutton.html",
+    "http://www.bartelsobraves.com/faculty--staff-directory.html",
+    "https://www.bartelsobraves.com/contact-us.html",
+    "https://www.bartelsobraves.com/faculty--staff-directory.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1705466",
+   "name": "Marseilles ESD 150",
+   "status": "thin_page",
+   "pages": [
+    "https://mes150.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'mes150.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ver'"
+  },
+  {
+   "id": "1705570",
+   "name": "Opdyke-Belle-Rive CCSD 5",
+   "status": "found",
+   "pages": [
+    "https://www.obr5.org/",
+    "https://www.obr5.org/staff"
+   ],
+   "people": [
+    {
+     "name": "BRANDON COOK",
+     "title": "Middle School Math Teacher/Athletic Director",
+     "where": "district",
+     "source": "https://www.obr5.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1705580",
+   "name": "Belle Valley SD 119",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bv119.org/",
+    "https://www.bv119.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1705970",
+   "name": "Benton Cons HSD 103",
+   "status": "found",
+   "pages": [
+    "https://www.bentonhighschool.org/",
+    "https://www.bentonhighschool.org/staff"
+   ],
+   "people": [
+    {
+     "name": "AMY KOLODZIEJ",
+     "title": "Special Services Coordinator",
+     "where": "Benton Consolidated High School",
+     "source": "https://www.bentonhighschool.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1706180",
+   "name": "Bethel SD 82",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bethelschool.net/",
+    "https://www.bethelschool.net/documents/administration/budget/649138",
+    "https://www.bethelschool.net/documents/administration/salary-compensation-reports/649175",
+    "https://www.bethelschool.net/documents/administration/teacher-and-administrative-salaries-reports/650276",
+    "https://www.bethelschool.net/page/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1706840",
+   "name": "Braceville SD 75",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://bes75.us/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "1706960",
+   "name": "Bradley Bourbonnais CHSD 307",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bbchs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bbchs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "1707860",
+   "name": "Burnham SD 154-5",
+   "status": "none_listed",
+   "pages": [
+    "https://www.d1545.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1708100",
+   "name": "Lincoln ESD 156",
+   "status": "none_listed",
+   "pages": [
+    "https://www.l156.org/",
+    "https://www.l156.org/o/lesd/page/multilingual-department-home",
+    "https://www.l156.org/page/curriculum-instruction-and-assessment",
+    "https://www.l156.org/page/student-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1708310",
+   "name": "Carbon Cliff-Barstow SD 36",
+   "status": "found",
+   "pages": [
+    "https://www.ccb36.com/",
+    "https://www.ccb36.com/contact",
+    "https://www.ccb36.com/staff"
+   ],
+   "people": [
+    {
+     "name": "Carri Anderson",
+     "title": "District Administrative Assistant / Human Resources / Pre-K Coordinator",
+     "where": "district",
+     "source": "https://www.ccb36.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tim Eastman",
+     "title": "Restorative Justice Coordinator",
+     "where": "district",
+     "source": "https://www.ccb36.com/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Ted Trueblood",
+     "title": "Principal / Athletic Director",
+     "where": "Eagle Ridge School",
+     "source": "https://www.ccb36.com/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1708370",
+   "name": "Carbondale CHSD 165",
+   "status": "thin_page",
+   "pages": [
+    "https://www.cchs165.jacksn.k12.il.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.cchs165.jacksn.k12.il.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whi'"
+  },
+  {
+   "id": "1709180",
+   "name": "Central City SD 133",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ccs133.com/",
+    "https://www.ccs133.com/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1709510",
+   "name": "Chaney-Monge SD 88",
+   "status": "none_listed",
+   "pages": [
+    "https://chaneymonge.us/",
+    "https://chaneymonge.us/index.php/form/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1709850",
+   "name": "Chester-East Lincoln CCSD 61",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cel61.com/",
+    "https://www.cel61.com/staff/staff_directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1710690",
+   "name": "Colona SD 190",
+   "status": "found",
+   "pages": [
+    "https://www.csd190.org/",
+    "https://www.csd190.org/about-us/administrative-office-staff"
+   ],
+   "people": [
+    {
+     "name": "Ms. Amanda Pease",
+     "title": "Assistant Principal/Athletic Director",
+     "where": "Colona Grade School",
+     "source": "https://www.csd190.org/about-us/administrative-office-staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1710860",
+   "name": "Cornell CCSD 426",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cornellgradeschool.org/",
+    "https://www.cornellgradeschool.org/page/administration",
+    "https://www.cornellgradeschool.org/page/special-education-services",
+    "https://www.cornellgradeschool.org/article/2842730"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1711220",
+   "name": "Creston CCSD 161",
+   "status": "none_listed",
+   "pages": [
+    "https://crestonschool.org/",
+    "https://crestonschool.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1711520",
+   "name": "Cypress SD 64",
+   "status": "none_listed",
+   "pages": [
+    "http://cypressgradeschool.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

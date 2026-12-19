@@ -5328,6 +5328,66 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0622440",
+"name": "Lone Pine Unified",
+"web": "http://www.lpusd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0622800",
+"name": "Los Gatos-Saratoga Union High",
+"web": "http://www.lgsuhsd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0627840",
+"name": "Oak Grove Union Elementary",
+"web": "http://www.ogusd.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0631470",
+"name": "Portola Valley Elementary",
+"web": "http://www.pvsd.net",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0631740",
+"name": "Rancho Santa Fe Elementary",
+"web": "http://rsfschool.net",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
@@ -9736,6 +9796,42 @@
 "lid": "1704020",
 "name": "Argo CHSD 217",
 "web": "http://www.argohs.net",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1705466",
+"name": "Marseilles ESD 150",
+"web": "http://mes150.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1706960",
+"name": "Bradley Bourbonnais CHSD 307",
+"web": "http://www.bbchs.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1708370",
+"name": "Carbondale CHSD 165",
+"web": "http://www.cchs165.jacksn.k12.il.us",
 "why": [
 "ai"
 ],
@@ -19933,6 +20029,18 @@
 },
 {
 "st": "NJ",
+"lid": "3412510",
+"name": "Pascack Valley Regional High School District",
+"web": "http://www.pascack.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
 "lid": "3413560",
 "name": "Ramapo Indian Hills Regional High School District",
 "web": "http://www.rih.org",
@@ -22764,6 +22872,30 @@
 "hasSup": false
 },
 {
+"st": "NY",
+"lid": "3601108",
+"name": "BRILLA COLLEGE PREPARATORY CHARTER SCHOOL",
+"web": "http://brillacollegeprep.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3601115",
+"name": "BOYS PREPARATORY CHARTER SCHOOL OF NEW YORK",
+"web": "http://www.excellenceschools.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OH",
 "lid": "3904380",
 "name": "Columbus City Schools District",
@@ -25132,6 +25264,30 @@
 "lid": "3900573",
 "name": "Toledo Preparatory and Fitness Academy",
 "web": "http://www.performanceacademies.com/ohio-schools/toledo/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3901302",
+"name": "Dayton Early College Academy Inc",
+"web": "http://www.daytonearlycollege.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3901363",
+"name": "Lakeland Academy Community School",
+"web": "http://www.lakeland-academy.org/index.htm",
 "why": [
 "ai"
 ],
@@ -28860,6 +29016,114 @@
 "hasSup": false
 },
 {
+"st": "PA",
+"lid": "4200754",
+"name": "Pittsburgh AVTS",
+"web": "http://www.pps.k12.pa.us/14311047133448663/site/default.asp",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4289130",
+"name": "Allegheny IU 3",
+"web": "http://www.aiu3.net",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4289140",
+"name": "Midwestern IU 4",
+"web": "http://www.miu4.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4289160",
+"name": "Riverview IU 6",
+"web": "http://www.riu6.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4289200",
+"name": "Central IU 10",
+"web": "http://www.ciu10.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4289220",
+"name": "Lincoln IU 12",
+"web": "http://www.iu12.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4289250",
+"name": "Capital Area IU 15",
+"web": "http://www.caiu.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4289260",
+"name": "Central Susquehanna IU 16",
+"web": "http://www.csiu.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4289270",
+"name": "BLaST IU 17",
+"web": "http://www.iu17.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "SC",
 "lid": "4501440",
 "name": "Charleston 01",
@@ -32242,6 +32506,66 @@
 "schools": 1,
 "blockedSchools": 0,
 "hasSup": true
+},
+{
+"st": "TX",
+"lid": "4800107",
+"name": "REG 19 EDUCATION SERVICE CENTER",
+"web": "http://www.esc19.net",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4800136",
+"name": "REG 1 EDUCATION SERVICE CENTER",
+"web": "http://www.esc1.net",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4800146",
+"name": "REG 12 EDUCATION SERVICE CENTER",
+"web": "http://www.esc12.net",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4800162",
+"name": "REG 11 EDUCATION SERVICE CENTER",
+"web": "http://www.esc11.net",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4800165",
+"name": "REG 8 EDUCATION SERVICE CENTER",
+"web": "http://www.reg8.net",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
 },
 {
 "st": "UT",
