@@ -3463,6 +3463,468 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0642060",
+   "name": "West Park Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.catapultk12.com/"
+   ],
+   "people": [],
+   "note": "title: 'Catapult K12 | Integrated Communication Solutions for K12 Schools'; text: 'Skip to content WELCOME TO Looking for CatapultCMS, CONNECT or CatapultEMS solutions or support? You\u2019re in the right place. How can we help? CMS, CONNECT OR APP'"
+  },
+  {
+   "id": "0691004",
+   "name": "Colusa County Office of Education",
+   "status": "found",
+   "pages": [
+    "https://www.ccoe.net/",
+    "https://www.ccoe.net/administrative-services",
+    "https://www.ccoe.net/administrative-services-home",
+    "https://www.ccoe.net/childrens-services-home"
+   ],
+   "people": [
+    {
+     "name": "Vicki Markss",
+     "title": "Director, Children's Services",
+     "where": "district",
+     "source": "https://www.ccoe.net/childrens-services-home",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": "skip https://ccoe.net/resources: TimeoutError; "
+  },
+  {
+   "id": "0691011",
+   "name": "Inyo County Office of Education",
+   "status": "found",
+   "pages": [
+    "https://www.inyocoe.org/",
+    "https://inyocoe.org/298577_2",
+    "https://www.inyocoe.org/special-education",
+    "https://inyocoe.org/298568_2",
+    "https://www.inyocoe.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Heather Carr",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.inyocoe.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0691014",
+   "name": "Lake County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lakecoe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lakecoe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0691058",
+   "name": "Alpine County Office of Education",
+   "status": "found",
+   "pages": [
+    "https://www.alpinestudents.org/",
+    "https://www.alpinestudents.org/",
+    "https://www.alpinestudents.org/District/1417-Special-Education-Overview.html",
+    "https://www.alpinestudents.org/District/47-Student-Support-Services.html",
+    "https://www.alpinestudents.org/District/49-Untitled.html"
+   ],
+   "people": [
+    {
+     "name": "Bill Roderick",
+     "title": "SELPA Director, Tahoe-Alpine SELPA; ACOE/ACUSD Director of Special Education",
+     "where": "district",
+     "source": "https://www.alpinestudents.org/District/1417-Special-Education-Overview.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Bill Roderick",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.alpinestudents.org/District/47-Student-Support-Services.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Bill Roderick",
+     "title": "Executive Director of Human Resources, Student Services and SELPA",
+     "where": "district",
+     "source": "https://www.alpinestudents.org/District/49-Untitled.html",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Hannah Bonano",
+     "title": "Director of Early Learning",
+     "where": "district",
+     "source": "https://www.alpinestudents.org/District/49-Untitled.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Katia Colorado",
+     "title": "Community/Native Liaison & Foster Youth Services Coordinating Program Coordinator",
+     "where": "district",
+     "source": "https://www.alpinestudents.org/District/49-Untitled.html",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0691063",
+   "name": "Del Norte County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.dncoe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.dncoe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0600002",
+   "name": "California School for the Blind (State Special Schl)",
+   "status": "found",
+   "pages": [
+    "https://www.csb-cde.ca.gov/",
+    "https://www.csb-cde.ca.gov/about/newsletters/administrativeaward.aspx",
+    "https://www.csb-cde.ca.gov/academics/education/index.aspx",
+    "https://www.csb-cde.ca.gov/academics/transition/index.aspx",
+    "https://www.csb-cde.ca.gov/instruction/assistivetech/computersciencecurriculum.aspx"
+   ],
+   "people": [
+    {
+     "name": "Adrian Amandi",
+     "title": "Director of the California Education Resource Center and Statewide Outreach Services",
+     "where": "district",
+     "source": "https://www.csb-cde.ca.gov/about/newsletters/administrativeaward.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0600021",
+   "name": "Sunol Glen Unified",
+   "status": "found",
+   "pages": [
+    "https://www.sunol.k12.ca.us/",
+    "https://www.sunol.k12.ca.us/special-education",
+    "https://www.sunol.k12.ca.us/contact-us",
+    "https://www.sunol.k12.ca.us/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Kirsten Collier -Kotsakis",
+     "title": "Eagle's Nest/Preschool Director",
+     "where": "district",
+     "source": "https://www.sunol.k12.ca.us/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Karen Jeffries",
+     "title": "Program Coordinator",
+     "where": "district",
+     "source": "https://www.sunol.k12.ca.us/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0600031",
+   "name": "Big Sur Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bigsurunified.org/",
+    "https://www.bigsurunified.org/administration-staff",
+    "https://www.bigsurunified.org/departments",
+    "https://www.bigsurunified.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600075",
+   "name": "Kern County ROP",
+   "status": "none_listed",
+   "pages": [
+    "https://kern.org/",
+    "https://kern.org/",
+    "https://kern.org/california-school-leadership-academy/",
+    "https://kern.org/curriculum-instruction/",
+    "https://kern.org/educator-development/administrator-credentialing-program/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600086",
+   "name": "Mission Valley ROC/P",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mvrop.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mvrop.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0600090",
+   "name": "Butte County ROP",
+   "status": "none_listed",
+   "pages": [
+    "https://cte.bcoe.org/",
+    "https://cte.bcoe.org/contact-us.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600097",
+   "name": "Valley ROP",
+   "status": "found",
+   "pages": [
+    "https://valleyrop.net/",
+    "https://valleyrop.net/contact",
+    "https://valleyrop.net/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Barry Rambonga",
+     "title": "Instructional Coordinator",
+     "where": "district",
+     "source": "https://valleyrop.net/contact",
+     "confidence": "high"
+    },
+    {
+     "name": "Dawn Pearson",
+     "title": "Instructional Coordinator",
+     "where": "district",
+     "source": "https://valleyrop.net/contact",
+     "confidence": "high"
+    },
+    {
+     "name": "Tim Garrison",
+     "title": "Urban & Wildland Fire Science Administrator",
+     "where": "district",
+     "source": "https://valleyrop.net/contact",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Johanna Liliana Velazquez",
+     "title": "Health Science Administrator",
+     "where": "district",
+     "source": "https://valleyrop.net/contact",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Rodnie Roberts",
+     "title": "EMT Coordinator",
+     "where": "district",
+     "source": "https://valleyrop.net/contact",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0600105",
+   "name": "San Gabriel Valley Regional Occupational Program",
+   "status": "found",
+   "pages": [
+    "https://www.sgvrop.org/",
+    "https://www.sgvrop.org/superintendents-office-2/",
+    "https://www.sgvrop.org/contact-us/",
+    "https://www.sgvrop.org/san-gabriel-valley-rop-district-staff/"
+   ],
+   "people": [
+    {
+     "name": "Nelson Chen, M.A., M.S., ATC",
+     "title": "EXECUTIVE DIRECTOR OF EDUCATIONAL SERVICES",
+     "where": "district",
+     "source": "https://www.sgvrop.org/san-gabriel-valley-rop-district-staff/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0600106",
+   "name": "Tri-Cities ROP",
+   "status": "found",
+   "pages": [
+    "https://www.tricitiesrop.org/",
+    "https://www.tricitiesrop.org/",
+    "https://www.tricitiesrop.org/student-services/"
+   ],
+   "people": [
+    {
+     "name": "Candice Marsano",
+     "title": "Work-Based Learning & Pathway Coordinator",
+     "where": "district",
+     "source": "https://www.tricitiesrop.org/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0600107",
+   "name": "Southern California ROC",
+   "status": "found",
+   "pages": [
+    "https://www.socalroc.com/",
+    "https://www.socalroc.com/apps/contact/",
+    "https://www.socalroc.com/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Norlean Cedeno",
+     "title": "Coordinator - Health Science Programs",
+     "where": "district",
+     "source": "https://www.socalroc.com/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0600112",
+   "name": "Antelope Valley ROP",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.avrop.avhsd.org/\nCall log:\nnavigating to \"http://www.avrop.avhsd.org"
+  },
+  {
+   "id": "0600119",
+   "name": "Merced County ROP",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mcoe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mcoe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "0600121",
+   "name": "North Orange County ROP-Adult",
+   "status": "found",
+   "pages": [
+    "https://nocrop.org/",
+    "https://nocrop.org/about-us/meet-our-staff/administration/"
+   ],
+   "people": [
+    {
+     "name": "Casey Riggs, Ph.D.",
+     "title": "Director, Educational Programs",
+     "where": "district",
+     "source": "https://nocrop.org/about-us/meet-our-staff/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ligia Hallstrom, Ed.D.",
+     "title": "Administrator, Instructional Programs",
+     "where": "district",
+     "source": "https://nocrop.org/about-us/meet-our-staff/administration/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Russell Harrison",
+     "title": "Administrator, Instructional Programs",
+     "where": "district",
+     "source": "https://nocrop.org/about-us/meet-our-staff/administration/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Thomas Metcalf",
+     "title": "Administrator, Instructional Programs",
+     "where": "district",
+     "source": "https://nocrop.org/about-us/meet-our-staff/administration/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Burgundy Kowalski",
+     "title": "Administrator, Instructional Programs",
+     "where": "district",
+     "source": "https://nocrop.org/about-us/meet-our-staff/administration/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Marc Trocchio",
+     "title": "Administrator, Instructional Programs",
+     "where": "district",
+     "source": "https://nocrop.org/about-us/meet-our-staff/administration/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lourdes Amador",
+     "title": "Administrator, Innovation & Instructional Support",
+     "where": "district",
+     "source": "https://nocrop.org/about-us/meet-our-staff/administration/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0600122",
+   "name": "College and Career Advantage",
+   "status": "found",
+   "pages": [
+    "https://cca.capousd.org/",
+    "https://cca.capousd.org/About/Board-Information/Board-Policies/Article-2---Administration/index.html",
+    "https://cca.capousd.org/About/Board-Information/Board-Policies/Article-3---Business-Non-Instructional-Services/index.html",
+    "https://cca.capousd.org/About/Board-Information/Board-Policies/Article-6---Instruction/index.html",
+    "https://cca.capousd.org/Staff-Directory/"
+   ],
+   "people": [
+    {
+     "name": "Kim Thomas",
+     "title": "Director, Instructional Programs, Title IX Coordinator",
+     "where": "district",
+     "source": "https://cca.capousd.org/Staff-Directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Nicole Berkman",
+     "title": "Director, Student Support Services",
+     "where": "district",
+     "source": "https://cca.capousd.org/Staff-Directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

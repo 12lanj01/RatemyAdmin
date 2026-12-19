@@ -2729,6 +2729,275 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1716530",
+   "name": "Germantown SD 60",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ges60.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1716590",
+   "name": "Giant City CCSD 130",
+   "status": "found",
+   "pages": [
+    "https://www.gcs130.org/en-US",
+    "https://www.gcs130.org/en-US/pages/03760629-8ccb-44fa-84e5-be30a48c20b7"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Apgar",
+     "title": "Assistant Principal, Athletic Director, & McKinney-Vento District Liaison",
+     "where": "district",
+     "source": "https://www.gcs130.org/en-US/pages/03760629-8ccb-44fa-84e5-be30a48c20b7",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ashley Booth",
+     "title": "Social Worker & 504 Coordinator",
+     "where": "district",
+     "source": "https://www.gcs130.org/en-US/pages/03760629-8ccb-44fa-84e5-be30a48c20b7",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1716650",
+   "name": "Gifford CCSD 188",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gifford.k12.il.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1717220",
+   "name": "Grand Ridge CCSD 95",
+   "status": "none_listed",
+   "pages": [
+    "https://www.grgs95.org/",
+    "https://www.grgs95.org/o/grccsd/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1717340",
+   "name": "Grant CHSD 124",
+   "status": "thin_page",
+   "pages": [
+    "https://www.grantbulldogs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.grantbulldogs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "1717490",
+   "name": "Grass Lake SD 36",
+   "status": "found",
+   "pages": [
+    "https://www.gls36.org/",
+    "https://www.gls36.org/administration",
+    "https://www.gls36.org/administration/Strategic-Planning",
+    "https://www.gls36.org/administration/chromebook-help-desk",
+    "https://www.gls36.org/administration/director-of-student-services"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Donna Plath",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.gls36.org/administration/director-of-student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1718030",
+   "name": "Hall HSD 502",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hallhighschool502.com/",
+    "https://www.hallhighschool502.com/district-content/administrator-and-teacher-compensation"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1718090",
+   "name": "Hampton SD 29",
+   "status": "found",
+   "pages": [
+    "https://www.hampton29.com/",
+    "https://www.hampton29.com/apps/staff",
+    "https://www.hampton29.com/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Bob Neal",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.hampton29.com/apps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1718360",
+   "name": "Harrison SD 36",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hsd36.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1718960",
+   "name": "High Mount SD 116",
+   "status": "none_listed",
+   "pages": [
+    "https://www.highmountschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1719230",
+   "name": "Hillside SD 93",
+   "status": "found",
+   "pages": [
+    "https://www.hillside93.org/",
+    "https://www.hillside93.org/page/curriculum-instruction-assessment1",
+    "https://www.hillside93.org/page/student-services",
+    "https://www.hillside93.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Bridget Gainer",
+     "title": "Director of Curriculum and Assessment",
+     "where": "district",
+     "source": "https://www.hillside93.org/page/curriculum-instruction-assessment1",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer McGuire",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.hillside93.org/page/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1719420",
+   "name": "Hollis Cons SD 328",
+   "status": "none_listed",
+   "pages": [
+    "https://hollis328.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1720190",
+   "name": "Irvington CCSD 11",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://irvingtongradeschool.com/\nCall log:\nnavigating to \"http://irvingtongrade"
+  },
+  {
+   "id": "1720250",
+   "name": "Iuka CCSD 7",
+   "status": "none_listed",
+   "pages": [
+    "https://www.iukaschool.com/",
+    "https://www.iukaschool.com/page/administration",
+    "https://www.iukaschool.com/page/administration-contracts-over-25-000",
+    "https://www.iukaschool.com/page/administrative-teacher-compensation-report",
+    "https://www.iukaschool.com/page/leadership-training"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1720370",
+   "name": "Jasper CCSD 17",
+   "status": "none_listed",
+   "pages": [
+    "http://www.jasperpolecats.com/",
+    "http://www.jasperpolecats.com/index.php/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1720640",
+   "name": "County of Union Sch Dist No43",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jonesboro43.com/",
+    "https://www.jonesboro43.com/page/music-department",
+    "https://www.jonesboro43.com/staff?filter_ids=109369"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1720970",
+   "name": "Kenilworth SD 38",
+   "status": "thin_page",
+   "pages": [
+    "https://www.kenilworth38.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.kenilworth38.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1721130",
+   "name": "Kings Cons SD 144",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kings144.org/",
+    "https://www.kings144.org/about1-cnwt",
+    "https://www.kings144.org/about1-c6zr"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1721420",
+   "name": "Komarek SD 94",
+   "status": "none_listed",
+   "pages": [
+    "https://ycp7z02x.minum-air.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1721510",
+   "name": "Ladd CCSD 94",
+   "status": "none_listed",
+   "pages": [
+    "https://www.laddccsd94.com/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

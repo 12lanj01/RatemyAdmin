@@ -3035,6 +3035,287 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3901415",
+   "name": "West Cleveland Drop Back In dba Frederick Douglass High Scho",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fdhigh.org/",
+    "https://www.fdhigh.org/leadership/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901416",
+   "name": "Capital High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.capitalhsedu.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901417",
+   "name": "Patriot Preparatory Academy",
+   "status": "found",
+   "pages": [
+    "https://patriotprep.com/",
+    "https://patriotprep.com/resources/",
+    "https://patriotprep.com/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Marty Dwyer",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://patriotprep.com/resources/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3901427",
+   "name": "Southside Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southsideedu.org/",
+    "https://www.southsideedu.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901428",
+   "name": "Akros Middle School",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901430",
+   "name": "Broadway Academy",
+   "status": "found",
+   "pages": [
+    "https://acabroadway.com/",
+    "https://acabroadway.com/about/team",
+    "https://acabroadway.com/contact",
+    "https://acabroadway.com/schedule-a-tour"
+   ],
+   "people": [
+    {
+     "name": "Dawn James",
+     "title": "Senior Director of Academics",
+     "where": "Broadway Academy at Willow",
+     "source": "https://acabroadway.com/about/team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3901432",
+   "name": "Constellation Schools: Eastside Arts Academy",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://eastsideartsacademy.constellationschools.com/\nCall log:\nnavigating to \"h"
+  },
+  {
+   "id": "3901433",
+   "name": "The Academy for Urban Scholars",
+   "status": "none_listed",
+   "pages": [
+    "https://ausohio.com/",
+    "https://ausohio.com/curriculum/",
+    "https://ausohio.com/contact/",
+    "https://ausohio.com/our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901434",
+   "name": "STEAM Academy of Warren",
+   "status": "none_listed",
+   "pages": [
+    "https://steamacademywarren.org/",
+    "https://steamacademywarren.org/about/team",
+    "https://steamacademywarren.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901450",
+   "name": "Townsend Community School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.townsendcs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901451",
+   "name": "Focus North High School",
+   "status": "found",
+   "pages": [
+    "https://focuslearn.org/",
+    "https://focuslearn.org/special-education/",
+    "https://focuslearn.org/admin-team/",
+    "https://focuslearn.org/contact/"
+   ],
+   "people": [
+    {
+     "name": "Natalie Murphy",
+     "title": "Director Academic Development \u2013 All Schools",
+     "where": "district",
+     "source": "https://focuslearn.org/admin-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan Thompson",
+     "title": "CTE Director \u2013 All Schools",
+     "where": "district",
+     "source": "https://focuslearn.org/admin-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alyssa Harmon",
+     "title": "Intervention Director \u2013 All Schools",
+     "where": "district",
+     "source": "https://focuslearn.org/admin-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kati Eberhart",
+     "title": "Media Arts Director \u2013 All Schools",
+     "where": "district",
+     "source": "https://focuslearn.org/admin-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3901457",
+   "name": "University of Cleveland Preparatory School",
+   "status": "none_listed",
+   "pages": [
+    "https://uniclevelandprep.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901463",
+   "name": "Beacon Hill Community School AKA Beacon Hill Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.beaconhillschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901465",
+   "name": "Global Village Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.globalvillageacademy.net/",
+    "https://www.globalvillageacademy.net/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901470",
+   "name": "Canton College Preparatory School",
+   "status": "found",
+   "pages": [
+    "https://cantoncollegeprep.org/",
+    "https://cantoncollegeprep.org/about/team",
+    "https://cantoncollegeprep.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Wendy Bartschy",
+     "title": "Director of Academics",
+     "where": "Canton College Preparatory School",
+     "source": "https://cantoncollegeprep.org/about/team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3901472",
+   "name": "Academy for Urban Scholars Youngstown",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: Navigation to \"http://www.ausohio.com/\" is interrupted by another navigation to \"chrome-error://chromewebdata"
+  },
+  {
+   "id": "3901473",
+   "name": "The Brilliance School",
+   "status": "thin_page",
+   "pages": [
+    "https://thebrillianceschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'The Brilliance School \u2013 Experience the Brilliance Difference'; text: 'Skip to content The Brilliance School Please visit our new website: https://www.thebrillianceschooledu.org/ Address 10608 Penfield, Ave Garfield Heights, OH, 44'"
+  },
+  {
+   "id": "3901475",
+   "name": "SunBridge Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://performanceacademies.com/",
+    "https://performanceacademies.com/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901480",
+   "name": "A+ Children's Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://apcacad.org/",
+    "https://apcacad.org/about/team",
+    "https://apcacad.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901482",
+   "name": "STEAM Academy of Warrensville Heights",
+   "status": "found",
+   "pages": [
+    "https://steamwarrensville.org/",
+    "https://steamwarrensville.org/about/team",
+    "https://steamwarrensville.org/contact",
+    "https://steamwarrensville.org/schedule-a-tour"
+   ],
+   "people": [
+    {
+     "name": "Jordan Pressman",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://steamwarrensville.org/about/team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

@@ -4304,6 +4304,187 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4212420",
+   "name": "Jenkintown SD",
+   "status": "found",
+   "pages": [
+    "https://jenkintowndrakes.org/",
+    "https://jenkintowndrakes.org/staff-directory/",
+    "https://jenkintowndrakes.org/athletics/",
+    "https://jenkintowndrakes.org/administration/",
+    "https://jenkintowndrakes.org/curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Michele Glennon",
+     "title": "Director of Special Education/Pupil Services",
+     "where": "district",
+     "source": "https://jenkintowndrakes.org/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Steven Van Mater",
+     "title": "Director of Human Relations/Curriculum",
+     "where": "district",
+     "source": "https://jenkintowndrakes.org/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Aubrie Breisblatt",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://jenkintowndrakes.org/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4216230",
+   "name": "Muncy SD",
+   "status": "found",
+   "pages": [
+    "https://www.muncysd.org/",
+    "https://www.muncysd.org/teacher-staff-directory/",
+    "https://www.muncysd.org/administrators-and-supervisors/",
+    "https://www.muncysd.org/curriculum-textbooks-professional-development/",
+    "https://www.muncysd.org/special-education/"
+   ],
+   "people": [
+    {
+     "name": "April Farrell",
+     "title": "Coordinator of Special Education",
+     "where": "district",
+     "source": "https://www.muncysd.org/administrators-and-supervisors/",
+     "confidence": "high"
+    },
+    {
+     "name": "Curt Chilson",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.muncysd.org/administrators-and-supervisors/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4217700",
+   "name": "Northern Potter SD",
+   "status": "found",
+   "pages": [
+    "https://northernpottersd.org/",
+    "https://northernpottersd.org/administration/",
+    "https://northernpottersd.org/extracurricular-activities/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Jackie Erway",
+     "title": "PIMS Administrator/Title 1 Coordinator",
+     "where": "district",
+     "source": "https://northernpottersd.org/administration/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Brian McCorkle",
+     "title": "Athletic Director",
+     "where": "Northern Potter Middle & High School",
+     "source": "https://northernpottersd.org/administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://northernpottersd.org/wp-content/uploads/2026/03/Special-Education-_-2026-2029.docx: Error; "
+  },
+  {
+   "id": "4221180",
+   "name": "Shade-Central City SD",
+   "status": "found",
+   "pages": [
+    "https://www.shade.k12.pa.us/",
+    "https://www.shade.k12.pa.us/apps/staff/",
+    "https://www.shade.k12.pa.us/apps/pages/index.jsp?uREC_ID=805181&type=d&pREC_ID=staff",
+    "https://www.shade.k12.pa.us/apps/departments/index.jsp?show=CLU",
+    "https://www.shade.k12.pa.us/apps/pages/index.jsp?uREC_ID=4411616&type=d"
+   ],
+   "people": [
+    {
+     "name": "Amy Pierce",
+     "title": "School Psychologist/Director of Special Education",
+     "where": "district",
+     "source": "https://www.shade.k12.pa.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Paul Leonard",
+     "title": "CAA Athletic Director",
+     "where": "district",
+     "source": "https://www.shade.k12.pa.us/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4226400",
+   "name": "Williams Valley SD",
+   "status": "found",
+   "pages": [
+    "https://www.wvschools.net/",
+    "https://www.wvschools.net/apps/staff/",
+    "https://www.wvschools.net/apps/pages/index.jsp?uREC_ID=2220396&type=d&pREC_ID=2475767",
+    "https://www.wvschools.net/apps/news/article/2256646?categoryId=18271",
+    "https://www.wvschools.net/apps/pages/index.jsp?uREC_ID=2218120&type=d"
+   ],
+   "people": [
+    {
+     "name": "Mr. Benjamin Ancheff",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.wvschools.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Heather Hornung",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.wvschools.net/apps/pages/index.jsp?uREC_ID=2218120&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4217100",
+   "name": "Moniteau SD",
+   "status": "found",
+   "pages": [
+    "https://www.moniteau.org/",
+    "https://www.moniteau.org/coaching-staff",
+    "https://www.moniteau.org/administration",
+    "https://www.moniteau.org/departments",
+    "https://www.moniteau.org/special-education"
+   ],
+   "people": [
+    {
+     "name": "Dustin Thompson",
+     "title": "Coordinator of Student Support Services",
+     "where": "district",
+     "source": "https://www.moniteau.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dylan Beachem",
+     "title": "Director of Athletics and Activities",
+     "where": "district",
+     "source": "https://www.moniteau.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }
