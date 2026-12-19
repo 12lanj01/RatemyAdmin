@@ -5029,6 +5029,546 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2680960",
+   "name": "St. Joseph County ISD",
+   "status": "found",
+   "pages": [
+    "https://sjcisd.org/",
+    "https://sjcisd.org/departments/",
+    "https://sjcisd.org/departments/business-office/",
+    "https://sjcisd.org/departments/career-and-technical-education/",
+    "https://sjcisd.org/departments/early-childhood/"
+   ],
+   "people": [
+    {
+     "name": "Ginelle Boyle",
+     "title": "Director of Early Childhood Services",
+     "where": "district",
+     "source": "https://sjcisd.org/departments/early-childhood/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ben Karle",
+     "title": "Behavioral Health Program Coordinator",
+     "where": "district",
+     "source": "https://sjcisd.org/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680999",
+   "name": "Gerald Dawkins Academy",
+   "status": "found",
+   "pages": [
+    "https://dawkinsacademy.org/",
+    "https://dawkinsacademy.org/contact-us/",
+    "https://dawkinsacademy.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Kate Alles",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://dawkinsacademy.org/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Deborah Rodriguez",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://dawkinsacademy.org/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2681002",
+   "name": "Mill Creek Academy",
+   "status": "found",
+   "pages": [
+    "https://millcreekpsa.com/",
+    "https://millcreekpsa.com/academics/curriculum/",
+    "https://millcreekpsa.com/contact-us/",
+    "https://millcreekpsa.com/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Rachael Birgy",
+     "title": "Early Childhood Supervisor",
+     "where": "Mill Creek Academy",
+     "source": "https://millcreekpsa.com/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rachael Birgy",
+     "title": "Way to Grow Coordinator",
+     "where": "Mill Creek Academy",
+     "source": "https://millcreekpsa.com/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2681003",
+   "name": "Grove Montessori: A Wildflower Public School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.grovemontessori.org/",
+    "https://www.grovemontessori.org/academics"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2618330",
+   "name": "Highland Park City Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.resa.net/highlandpark/",
+    "https://www.resa.net/about/administration/",
+    "https://www.resa.net/administrative-support/",
+    "https://www.resa.net/administrative-support/crisis-management/",
+    "https://www.resa.net/administrative-support/crisis-management/wayne-county-prosecutor-resources/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2624870",
+   "name": "Muskegon Heights School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mhpsnet.org/"
+   ],
+   "people": [],
+   "note": "title: 'Service Unavailable'; text: 'Service Unavailable HTTP Error 503. The service is unavailable.'"
+  },
+  {
+   "id": "2680995",
+   "name": "Wayne RESA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.resa.net//",
+    "https://www.resa.net/about/administration/",
+    "https://www.resa.net/administrative-support/",
+    "https://www.resa.net/administrative-support/crisis-management/",
+    "https://www.resa.net/administrative-support/crisis-management/wayne-county-prosecutor-resources/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2624690",
+   "name": "Mount Clemens Community School District",
+   "status": "found",
+   "pages": [
+    "https://www.mtcps.org//",
+    "https://www.mtcps.org/schools/mount-clemens-high-school-9-12/athletics/",
+    "https://www.mtcps.org/schools/seminole-academy-k-5/esce/",
+    "https://www.mtcps.org/services/",
+    "https://www.mtcps.org/services/academics/"
+   ],
+   "people": [
+    {
+     "name": "Ricardia Lewis",
+     "title": "Director of Curriculum & Grants Coordinator",
+     "where": "district",
+     "source": "https://www.mtcps.org/services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardia Lewis",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.mtcps.org/services/academics/",
+     "confidence": "high"
+    },
+    {
+     "name": "John Pittman",
+     "title": "Pupil Accounting Coordinator & Athletic Director",
+     "where": "Mount Clemens High School (9-12)",
+     "source": "https://www.mtcps.org/schools/mount-clemens-high-school-9-12/athletics/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2632940",
+   "name": "Standish-Sterling Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.standish-sterling.org/",
+    "https://www.standish-sterling.org/o/athletics"
+   ],
+   "people": [
+    {
+     "name": "Keeley Peace",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.standish-sterling.org/o/athletics",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680200",
+   "name": "Calhoun Intermediate School District",
+   "status": "found",
+   "pages": [
+    "https://www.calhounisd.org//",
+    "https://www.calhounisd.org/yourisd/divisions/early-childhood-services/",
+    "https://www.calhounisd.org/teaching--learning/special-education/",
+    "https://www.calhounisd.org/yourisd/divisions/",
+    "https://www.calhounisd.org/yourisd/divisions/specialeducation/"
+   ],
+   "people": [
+    {
+     "name": "Susan Clark",
+     "title": "Early Childhood Supervisor",
+     "where": "district",
+     "source": "https://www.calhounisd.org/yourisd/divisions/early-childhood-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680380",
+   "name": "Eaton RESA",
+   "status": "found",
+   "pages": [
+    "https://www.eatonresa.org//",
+    "https://www.eatonresa.org/how-we-help/curriculum-instructional-support/",
+    "https://www.eatonresa.org/what-we-offer/special-education/",
+    "https://www.eatonresa.org/pub/forms/contact-us",
+    "https://www.eatonresa.org/who-we-are/join-our-team/"
+   ],
+   "people": [
+    {
+     "name": "Amy Lowrie",
+     "title": "Director of Early Childhood Special Education",
+     "where": "district",
+     "source": "https://www.eatonresa.org//",
+     "confidence": "high"
+    },
+    {
+     "name": "Harriett Dean",
+     "title": "Truancy Coordinator",
+     "where": "district",
+     "source": "https://www.eatonresa.org/who-we-are/join-our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600142",
+   "name": "Countryside Academy",
+   "status": "found",
+   "pages": [
+    "https://www.countrysideacademy.org/",
+    "https://www.countrysideacademy.org/apps/staff/",
+    "https://www.countrysideacademy.org/apps/pages/index.jsp?uREC_ID=4449366&type=d"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Melissa Beckmann",
+     "title": "Title/Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.countrysideacademy.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Tim Sena",
+     "title": "Co-Athletic Director and Phys. Ed Teacher",
+     "where": "district",
+     "source": "https://www.countrysideacademy.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Dan Ho",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.countrysideacademy.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Brian Lightner",
+     "title": "High School Credit Recovery and ISS Coordinator",
+     "where": "district",
+     "source": "https://www.countrysideacademy.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jen Peterson",
+     "title": "Elementary Special Education Co-Coordinator",
+     "where": "district",
+     "source": "https://www.countrysideacademy.org/apps/pages/index.jsp?uREC_ID=4449366&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Rita Seay",
+     "title": "MS/HS Special Education Co-Coordinator",
+     "where": "district",
+     "source": "https://www.countrysideacademy.org/apps/pages/index.jsp?uREC_ID=4449366&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600156",
+   "name": "Pontiac Academy for Excellence",
+   "status": "found",
+   "pages": [
+    "https://www.pontiacacademy.org/",
+    "https://www.pontiacacademy.org/middle-high-staff",
+    "https://www.pontiacacademy.org/special-education",
+    "https://www.pontiacacademy.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Veda Thomas",
+     "title": "College and Career Coordinator",
+     "where": "Middle/High School",
+     "source": "https://www.pontiacacademy.org/middle-high-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeffrey Johnson",
+     "title": "Athletic Director",
+     "where": "Middle/High School",
+     "source": "https://www.pontiacacademy.org/middle-high-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Angelia Green",
+     "title": "Behavior Coordinator",
+     "where": "Middle/High School",
+     "source": "https://www.pontiacacademy.org/middle-high-staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2600974",
+   "name": "Detroit Leadership Academy",
+   "status": "found",
+   "pages": [
+    "https://www.detroitleadership.org/",
+    "https://www.detroitleadership.org/apps/pages/index.jsp?uREC_ID=4429609&type=d&pREC_ID=2668142",
+    "https://www.detroitleadership.org/",
+    "https://www.detroitleadership.org/apps/directory/",
+    "https://www.detroitleadership.org/apps/events/"
+   ],
+   "people": [
+    {
+     "name": "Ashely Knight",
+     "title": "Athletic Director",
+     "where": "Detroit Leadership Academy High School",
+     "source": "https://www.detroitleadership.org/apps/pages/index.jsp?uREC_ID=4429609&type=d&pREC_ID=2668142",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2601000",
+   "name": "Bay City Academy",
+   "status": "found",
+   "pages": [
+    "https://www.baycityacademy.com/",
+    "https://www.baycityacademy.com/about/staff-directory/",
+    "https://www.baycityacademy.com/about/our-curriculum/",
+    "https://www.baycityacademy.com/about/join-our-team/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Sherri Thompson",
+     "title": "District Student Data & Accountability Coordinator",
+     "where": "district",
+     "source": "https://www.baycityacademy.com/about/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Nicole Lopez",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.baycityacademy.com/about/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Jason Newsham",
+     "title": "Athletic Director/K-12 Director of Security & Safety",
+     "where": "district",
+     "source": "https://www.baycityacademy.com/about/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Lori France",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.baycityacademy.com/about/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Bridget Rochelle",
+     "title": "Title 1 Director/Title 1 Teacher",
+     "where": "district",
+     "source": "https://www.baycityacademy.com/about/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2601890",
+   "name": "Adams Township School District",
+   "status": "found",
+   "pages": [
+    "https://adamstownshipschools.org/",
+    "https://adamstownshipschools.org/high-school-directory.php",
+    "https://adamstownshipschools.org/elementary-directory.php"
+   ],
+   "people": [
+    {
+     "name": "Mr. Steve Nordstrom",
+     "title": "Business Manager Athletic Director",
+     "where": "district",
+     "source": "https://adamstownshipschools.org/high-school-directory.php",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2603510",
+   "name": "Athens Area Schools",
+   "status": "found",
+   "pages": [
+    "https://www.athensk12.org//",
+    "https://www.athensk12.org/athletics/",
+    "https://www.athensk12.org/academics/curriculum-instruction/",
+    "https://www.athensk12.org/academics/special-education/",
+    "https://www.athensk12.org/district/board-of-education/administrative-guidelines-policies/"
+   ],
+   "people": [
+    {
+     "name": "Kathy Parlin",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.athensk12.org/athletics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Walter Dubbeld",
+     "title": "Our Assessment and Compliance Director",
+     "where": "district",
+     "source": "https://www.athensk12.org/academics/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2604620",
+   "name": "Bellaire Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.bellairek12.org/",
+    "https://www.bellairek12.org/athletics",
+    "https://www.bellairek12.org/district/services__support/special_education",
+    "https://bellairek12.org/contact_us",
+    "https://www.bellairek12.org/contact_us"
+   ],
+   "people": [
+    {
+     "name": "Brad Fischer",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.bellairek12.org/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2606930",
+   "name": "Britton Deerfield Schools",
+   "status": "found",
+   "pages": [
+    "https://www.bdschools.us/",
+    "https://www.bdschools.us/athletics/",
+    "https://www.bdschools.us/departments/",
+    "https://www.bdschools.us/departments/administration/",
+    "https://www.bdschools.us/departments/business-office/"
+   ],
+   "people": [
+    {
+     "name": "Erik Johnson",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.bdschools.us/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2608010",
+   "name": "Carney-Nadeau Public Schools",
+   "status": "found",
+   "pages": [
+    "https://cnps.us/",
+    "https://cnps.us/staff/",
+    "https://cnps.us/parent-sign-on-instructions/"
+   ],
+   "people": [
+    {
+     "name": "Paul Polfus",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://cnps.us/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Kalhoefer",
+     "title": "Anti Harassment Compliant Coordinator / Student Services",
+     "where": "district",
+     "source": "https://cnps.us/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

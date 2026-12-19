@@ -4494,6 +4494,277 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3609240",
+   "name": "DOWNSVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.dcseagles.org/",
+    "https://www.dcseagles.org/page/departments",
+    "https://www.dcseagles.org/page/special-education-504-department"
+   ],
+   "people": [
+    {
+     "name": "Corin Bonsick",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.dcseagles.org/page/special-education-504-department",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3609900",
+   "name": "EAST QUOGUE UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.eastquogue.k12.ny.us/",
+    "https://www.eastquogue.k12.ny.us/administration",
+    "https://www.eastquogue.k12.ny.us/curriculum",
+    "https://www.eastquogue.k12.ny.us/curriculum-1",
+    "https://www.eastquogue.k12.ny.us/student-services"
+   ],
+   "people": [
+    {
+     "name": "Kelly Freeborn",
+     "title": "Assistant Principal/Director of Student Services",
+     "where": "district",
+     "source": "https://www.eastquogue.k12.ny.us/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3610230",
+   "name": "EDINBURG COMMON SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "http://www.edinburgcs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.edinburgcs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3610260",
+   "name": "EDMESTON CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.edmestoncentralschool.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3611070",
+   "name": "FILLMORE CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fillmorecsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fillmorecsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3611100",
+   "name": "FISHERS ISLAND UNION FREE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fischool.com/",
+    "https://www.fischool.com/page/school-counseling-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3611310",
+   "name": "FORT EDWARD UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fortedward.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fortedward.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3611430",
+   "name": "FRANKLIN CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.franklincsd.org/",
+    "https://www.franklincsd.org/25172_1",
+    "https://www.franklincsd.org/57341_3",
+    "https://www.franklincsd.org/83874_2",
+    "https://www.franklincsd.org/222692_3"
+   ],
+   "people": [
+    {
+     "name": "Michael Ames",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.franklincsd.org/83874_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3611640",
+   "name": "FRIENDSHIP CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.friendship.wnyric.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3611860",
+   "name": "GARRISON UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.gufs.org/",
+    "https://www.gufs.org/44295_2",
+    "https://www.gufs.org/44304_2",
+    "https://www.gufs.org/74682_2"
+   ],
+   "people": [
+    {
+     "name": "Michael McDonald",
+     "title": "Director of Innovation & Learning",
+     "where": "district",
+     "source": "https://www.gufs.org/44304_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3612120",
+   "name": "GILBOA-CONESVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.gilboa-conesville.k12.ny.us/",
+    "https://www.gilboa-conesville.k12.ny.us/30420_1",
+    "https://www.gilboa-conesville.k12.ny.us/67925_3",
+    "https://www.gilboa-conesville.k12.ny.us/99619_2",
+    "https://www.gilboa-conesville.k12.ny.us/288397_2"
+   ],
+   "people": [
+    {
+     "name": "Mary Hinkley",
+     "title": "7-12 Principal/ Dir. of Special Education",
+     "where": "district",
+     "source": "https://www.gilboa-conesville.k12.ny.us/67925_3",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3612660",
+   "name": "GREEN ISLAND UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.greenisland.org/",
+    "https://greenisland.org/departments-services/",
+    "https://greenisland.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Jodi Mazzeo",
+     "title": "Director of Behavioral Health",
+     "where": "district",
+     "source": "https://greenisland.org/contact-us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3613440",
+   "name": "HAMMOND CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.hammond.sllboces.org/\nCall log:\nnavigating to \"http://www.hammond.sl"
+  },
+  {
+   "id": "3614250",
+   "name": "HERMON-DEKALB CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.hdcsk12.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hdcsk12.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "3614490",
+   "name": "HINSDALE CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hinsdalebobcats.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3614880",
+   "name": "SACKETS HARBOR CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sacketspatriots.org/",
+    "https://www.sacketspatriots.org/17070_1",
+    "https://sacketspatriots.org/16896",
+    "https://sacketspatriots.org/66594_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3615030",
+   "name": "GEORGE JUNIOR REPUBLIC UNION FREE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://georgejuniorrepublic.com/",
+    "https://georgejuniorrepublic.com/Contact%20Us.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3615270",
+   "name": "INDIAN LAKE CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ilcsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3615720",
+   "name": "JEFFERSON CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jeffersoncs.org/",
+    "https://www.jeffersoncs.org/o/jcs/page/contact-school"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

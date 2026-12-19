@@ -4620,6 +4620,507 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3905112",
+   "name": "Jefferson County",
+   "status": "found",
+   "pages": [
+    "https://www.jeffjvs.org/",
+    "https://www.jeffjvs.org/administration",
+    "https://www.jeffjvs.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Mr. Jim Hilton",
+     "title": "Adult Education Director",
+     "where": "district",
+     "source": "https://www.jeffjvs.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905114",
+   "name": "Knox County JVSD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.knoxcc.org/",
+    "https://www.knoxcc.org/page/map-directions"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3905133",
+   "name": "Ohio Hi-Point Career Center",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ohiohipoint.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3905143",
+   "name": "Pickaway-Ross County JVSD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pickawayross.com/",
+    "https://www.pickawayross.com/article/3657398",
+    "https://www.pickawayross.com/page/health-administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3905160",
+   "name": "Tri-County Career Center",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tricounty.cc/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.tricounty.cc Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "3905163",
+   "name": "Trumbull Career & Tech Ctr",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tctchome.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3905169",
+   "name": "Washington County Career Center District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.thecareercenter.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3906204",
+   "name": "Heartland Technical Education Center",
+   "status": "found",
+   "pages": [
+    "https://www.heartlandtech.org/",
+    "https://www.heartlandtech.org/o/acwhcc/page/administration"
+   ],
+   "people": [
+    {
+     "name": "John Davis",
+     "title": "Satellite Supervisor/Testing Coordinator",
+     "where": "district",
+     "source": "https://www.heartlandtech.org/o/acwhcc/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3906210",
+   "name": "Medina County Joint Vocational School District",
+   "status": "found",
+   "pages": [
+    "https://mcjvs.edu/",
+    "https://mcjvs.edu/?author=1",
+    "https://mcjvs.edu/?page_id=756",
+    "https://mcjvs.edu/?page_id=9548",
+    "https://mcjvs.edu/?page_id=240"
+   ],
+   "people": [
+    {
+     "name": "Cindy Grice",
+     "title": "Director of Adult Education",
+     "where": "district",
+     "source": "https://mcjvs.edu/?page_id=240",
+     "confidence": "high"
+    },
+    {
+     "name": "Diane Adams",
+     "title": "Certified Nurse Aide Coordinator",
+     "where": "district",
+     "source": "https://mcjvs.edu/?page_id=240",
+     "confidence": "high"
+    },
+    {
+     "name": "Darlene Cavett",
+     "title": "Vocational Special Education Coordinators",
+     "where": "district",
+     "source": "https://mcjvs.edu/?page_id=756",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Leah Boczek",
+     "title": "Vocational Special Education Coordinators",
+     "where": "district",
+     "source": "https://mcjvs.edu/?page_id=756",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Brianne Indorf",
+     "title": "Vocational Special Education Coordinators",
+     "where": "district",
+     "source": "https://mcjvs.edu/?page_id=756",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Devon O'Brien",
+     "title": "Vocational Special Education Coordinators",
+     "where": "district",
+     "source": "https://mcjvs.edu/?page_id=756",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3906212",
+   "name": "Upper Valley Career Center",
+   "status": "found",
+   "pages": [
+    "https://www.uppervalleycc.org/",
+    "https://www.uppervalleycc.org/page/administration",
+    "https://www.uppervalleycc.org/page/contact",
+    "https://www.uppervalleycc.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Matt Meyer",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.uppervalleycc.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Timothy Cordonnier",
+     "title": "Attendance, Discipline and Safety Supervisor",
+     "where": "district",
+     "source": "https://www.uppervalleycc.org/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sara Plozay",
+     "title": "Instructional Supervisor",
+     "where": "district",
+     "source": "https://www.uppervalleycc.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan McCoart",
+     "title": "Instructional Supervisor - PLTW, Agriculture and Consumer Science Education",
+     "where": "district",
+     "source": "https://www.uppervalleycc.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan Tremblay",
+     "title": "Instructional Supervisor - Academics",
+     "where": "district",
+     "source": "https://www.uppervalleycc.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Roger Voisard",
+     "title": "Instructional Supervisor - Trades and Industry",
+     "where": "district",
+     "source": "https://www.uppervalleycc.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Duane Caudill",
+     "title": "Adult Education Director",
+     "where": "district",
+     "source": "https://www.uppervalleycc.org/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sarah Quick",
+     "title": "Adult Aspire & Diploma Pathways Supervisor",
+     "where": "district",
+     "source": "https://www.uppervalleycc.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Davidson",
+     "title": "Adult PN Program Administrator, Health Science Center Supervisor",
+     "where": "district",
+     "source": "https://www.uppervalleycc.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Wendell Meyers",
+     "title": "Adult Trade and Industry Supervisor",
+     "where": "district",
+     "source": "https://www.uppervalleycc.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Tristin Thompson",
+     "title": "Adult Workforce and Customized Training Supervisor",
+     "where": "district",
+     "source": "https://www.uppervalleycc.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Danielle Barhorst",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "https://www.uppervalleycc.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3906280",
+   "name": "U S Grant",
+   "status": "none_listed",
+   "pages": [
+    "https://www.grantcareer.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3906351",
+   "name": "Tolles Career & Technical Center",
+   "status": "found",
+   "pages": [
+    "https://www.tollestech.com/DistrictProfile.aspx",
+    "https://www.tollestech.com/page/contact-us",
+    "https://www.tollestech.com/staff"
+   ],
+   "people": [
+    {
+     "name": "KELLEY BRAZEAU",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.tollestech.com/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "STEVE CAWLEY",
+     "title": "Internship Coordinator",
+     "where": "district",
+     "source": "https://www.tollestech.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3906496",
+   "name": "College Corner Local",
+   "status": "found",
+   "pages": [
+    "https://www.uc.k12.in.us/",
+    "https://www.uc.k12.in.us/",
+    "https://www.uc.k12.in.us/administrative-office",
+    "https://www.uc.k12.in.us/ccus-staff-directory",
+    "https://www.uc.k12.in.us/les-staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Paige Kruthaupt",
+     "title": "Instructional Coach / Test Coordinator",
+     "where": "Liberty Elementary School",
+     "source": "https://www.uc.k12.in.us/les-staff-directory",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910035",
+   "name": "IDEA Greater Cincinnati Inc",
+   "status": "found",
+   "pages": [
+    "https://ideapublicschools.org/regions/greater-cincinnati/",
+    "https://ideapublicschools.org/our-approach/curriculum/",
+    "https://ideapublicschools.org/our-approach/curriculum/academy/",
+    "https://ideapublicschools.org/our-approach/curriculum/college-prep/",
+    "https://ideapublicschools.org/our-approach/special-programs/"
+   ],
+   "people": [
+    {
+     "name": "Daniel Allen",
+     "title": "Sr. Regional Director of Exceptional Children Services, Cincinnati",
+     "where": "district",
+     "source": "https://ideapublicschools.org/regions/greater-cincinnati/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sharonda Dailey",
+     "title": "Regional Director of Student Support Services, Cincinnati",
+     "where": "district",
+     "source": "https://ideapublicschools.org/regions/greater-cincinnati/",
+     "confidence": "high"
+    },
+    {
+     "name": "Phillip Oneal",
+     "title": "Regional Director of Program Innovation",
+     "where": "district",
+     "source": "https://ideapublicschools.org/regions/greater-cincinnati/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Margaret Kyle",
+     "title": "Regional Director of Academics",
+     "where": "district",
+     "source": "https://ideapublicschools.org/regions/greater-cincinnati/",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Allen",
+     "title": "Regional Director of Special Programs",
+     "where": "district",
+     "source": "https://ideapublicschools.org/our-approach/special-programs/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910037",
+   "name": "Solon Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://solonacademy.org/",
+    "https://solonacademy.org/about/team",
+    "https://solonacademy.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910038",
+   "name": "Westlake Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://wlakeacademy.org/",
+    "https://wlakeacademy.org/about/team",
+    "https://wlakeacademy.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910039",
+   "name": "Gateway Online Academy of Ohio",
+   "status": "found",
+   "pages": [
+    "https://ohio.gatewayonlineacademy.com/",
+    "https://ohio.gatewayonlineacademy.com/guidance-department/",
+    "https://ohio.gatewayonlineacademy.com/our-leadership/",
+    "https://ohio.gatewayonlineacademy.com/special-education/",
+    "https://ohio.gatewayonlineacademy.com/student-services/"
+   ],
+   "people": [
+    {
+     "name": "Taylor McIntyre",
+     "title": "Assistant Principal and Career Tech Coordinator",
+     "where": "district",
+     "source": "https://ohio.gatewayonlineacademy.com/our-leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristal Lockwood",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://ohio.gatewayonlineacademy.com/our-leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristal Lockwood",
+     "title": "Special Education Coordinator, M.Ed.",
+     "where": "district",
+     "source": "https://ohio.gatewayonlineacademy.com/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jocelyn Harper",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://ohio.gatewayonlineacademy.com/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth Schneps",
+     "title": "IDENTIFICATION OF ENGLISH LEARNERS (EL) COORDINATOR AND IDENTIFICATION OF SECTION 504, HOMELESSNESS, FOSTER CARE, AND UNACCOMPANIED YOUTH COORDINATOR",
+     "where": "district",
+     "source": "https://ohio.gatewayonlineacademy.com/student-services/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Kristal Lockwood",
+     "title": "IDENTIFICATION OF AMERICAN WITH DISABILITIES (ADA) COMPLIANCE ACT COORDINATOR/SPECIAL EDUCATION COORDINATOR",
+     "where": "district",
+     "source": "https://ohio.gatewayonlineacademy.com/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910040",
+   "name": "Legacy Academy of Excellence",
+   "status": "none_listed",
+   "pages": [
+    "https://legacy1870.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910041",
+   "name": "Sheffield Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://sheffieldacademy.org/",
+    "https://sheffieldacademy.org/about/team",
+    "https://sheffieldacademy.org/contact",
+    "https://sheffieldacademy.org/schedule-a-tour"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910042",
+   "name": "Lorain Preparatory High School",
+   "status": "none_listed",
+   "pages": [
+    "https://lorainprephs.org/",
+    "https://lorainprephs.org/about/team",
+    "https://lorainprephs.org/contact"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
