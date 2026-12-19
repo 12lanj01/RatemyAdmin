@@ -1,0 +1,378 @@
+{
+ "state": "AZ",
+ "districts": [
+  {
+   "id": "0400879",
+   "name": "Scottsdale Country Day School (91110)",
+   "status": "none_listed",
+   "pages": [
+    "https://scdsaz.com/",
+    "https://scdsaz.com/academics"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400880",
+   "name": "Southwest Leadership Academy (92043)",
+   "status": "found",
+   "pages": [
+    "https://southwestleadershipacademy.com/",
+    "https://southwestleadershipacademy.com/",
+    "https://southwestleadershipacademy.com/?page_id=3749",
+    "https://southwestleadershipacademy.com/about-us/",
+    "https://southwestleadershipacademy.com/author/mark/"
+   ],
+   "people": [
+    {
+     "name": "Mr. Peters",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://southwestleadershipacademy.com/about-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Jackson",
+     "title": "Student Support Coach/Athletic Director",
+     "where": "district",
+     "source": "https://southwestleadershipacademy.com/about-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Leyva",
+     "title": "Education Compliance Coordinator",
+     "where": "district",
+     "source": "https://southwestleadershipacademy.com/about-us/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400881",
+   "name": "BASIS Charter Schools Inc. (92349)",
+   "status": "none_listed",
+   "pages": [
+    "https://enrollbasis.com/phoenix-landing-page/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400885",
+   "name": "Incito Schools (91326)",
+   "status": "none_listed",
+   "pages": [
+    "https://www.incitoschools.org/",
+    "https://www.incitoschools.org/about-1-1",
+    "https://www.incitoschools.org/about-9",
+    "https://www.incitoschools.org/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400886",
+   "name": "Archway Classical Academy Cicero (92314)",
+   "status": "none_listed",
+   "pages": [
+    "https://archwaycicero.greatheartsamerica.org/",
+    "https://archwaycicero.greatheartsamerica.org/academics/curriculum-2/",
+    "https://archwaycicero.greatheartsamerica.org/academics/curriculum/",
+    "https://archwaycicero.greatheartsamerica.org/about-us/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400888",
+   "name": "Archway Classical Academy Arete (92312)",
+   "status": "none_listed",
+   "pages": [
+    "https://archwayarete.greatheartsamerica.org/",
+    "https://archwayarete.greatheartsamerica.org/academics/curriculum/",
+    "https://archwayarete.greatheartsamerica.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400892",
+   "name": "Legacy Traditional School - Casa Grande (92199)",
+   "status": "none_listed",
+   "pages": [
+    "https://legacytraditional.org/",
+    "https://legacytraditional.org/programs-curriculum/",
+    "https://legacytraditional.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400897",
+   "name": "BASIS Charter Schools Inc. (91339)",
+   "status": "found",
+   "pages": [
+    "https://enrollbasis.com/ahwatukee/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Star Partee",
+     "title": "DIRECTOR OF ACADEMIC PROGRAMS",
+     "where": "BASIS Ahwatukee",
+     "source": "https://enrollbasis.com/ahwatukee/",
+     "confidence": "high"
+    },
+    {
+     "name": "Molly Ryan",
+     "title": "DIRECTOR OF STUDENT AFFAIRS",
+     "where": "BASIS Ahwatukee",
+     "source": "https://enrollbasis.com/ahwatukee/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400898",
+   "name": "BASIS Charter Schools Inc. (91949)",
+   "status": "found",
+   "pages": [
+    "https://enrollbasis.com/mesa/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Brandi Emory",
+     "title": "DIRECTOR OF STUDENT AFFAIRS",
+     "where": "BASIS Mesa",
+     "source": "https://enrollbasis.com/mesa/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Beaver",
+     "title": "DIRECTOR OF STUDENT AFFAIRS",
+     "where": "BASIS Mesa",
+     "source": "https://enrollbasis.com/mesa/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400899",
+   "name": "Legacy Traditional School - Gilbert (92047)",
+   "status": "none_listed",
+   "pages": [
+    "https://legacytraditional.org/",
+    "https://legacytraditional.org/programs-curriculum/",
+    "https://legacytraditional.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400900",
+   "name": "Cicero Preparatory Academy (92316)",
+   "status": "none_listed",
+   "pages": [
+    "https://ciceroprep.greatheartsamerica.org/",
+    "https://ciceroprep.greatheartsamerica.org/academics/curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400903",
+   "name": "BASIS Charter Schools Inc. (92320)",
+   "status": "found",
+   "pages": [
+    "https://enrollbasis.com/prescott/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Griffin Firrantello",
+     "title": "DIRECTOR OF ACADEMIC PROGRAMS",
+     "where": "BASIS Prescott",
+     "source": "https://enrollbasis.com/prescott/",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth Andrews",
+     "title": "DIRECTOR OF STUDENT AFFAIRS",
+     "where": "BASIS Prescott",
+     "source": "https://enrollbasis.com/prescott/",
+     "confidence": "high"
+    },
+    {
+     "name": "Diane Smith",
+     "title": "DIRECTOR OF UPPER SCHOOL PROGRAMS",
+     "where": "BASIS Prescott",
+     "source": "https://enrollbasis.com/prescott/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400937",
+   "name": "BASIS Charter Schools Inc. (92863)",
+   "status": "found",
+   "pages": [
+    "https://enrollbasis.com/scottsdale-primary-east/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Amber MacRobbie",
+     "title": "DIRECTOR OF ACADEMIC PROGRAMS",
+     "where": "BASIS Scottsdale Primary East",
+     "source": "https://enrollbasis.com/scottsdale-primary-east/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christine Anselmi",
+     "title": "DIRECTOR OF STUDENT AFFAIRS",
+     "where": "BASIS Scottsdale Primary East",
+     "source": "https://enrollbasis.com/scottsdale-primary-east/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400939",
+   "name": "Espiritu Schools (92902)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.espiritu.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.espiritu.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "0400941",
+   "name": "BASIS Charter Schools Inc. (92734)",
+   "status": "found",
+   "pages": [
+    "https://enrollbasis.com/goodyear/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Marcos Guillen M.S.",
+     "title": "DIRECTOR OF ACADEMIC PROGRAMS",
+     "where": "BASIS Goodyear",
+     "source": "https://enrollbasis.com/goodyear/",
+     "confidence": "high"
+    },
+    {
+     "name": "Harold Horn",
+     "title": "DIRECTOR OF STUDENT AFFAIRS 6-12",
+     "where": "BASIS Goodyear",
+     "source": "https://enrollbasis.com/goodyear/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400943",
+   "name": "BASIS Charter Schools Inc. (92736)",
+   "status": "found",
+   "pages": [
+    "https://enrollbasis.com/goodyear/",
+    "https://enrollbasis.com/curriculum/",
+    "https://enrollbasis.com/curriculum/grades-1-3-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-4-7-curriculum/",
+    "https://enrollbasis.com/curriculum/grades-8-12-curriculum/"
+   ],
+   "people": [
+    {
+     "name": "Marcos Guillen M.S.",
+     "title": "DIRECTOR OF ACADEMIC PROGRAMS",
+     "where": "BASIS Goodyear",
+     "source": "https://enrollbasis.com/goodyear/",
+     "confidence": "high"
+    },
+    {
+     "name": "Harold Horn",
+     "title": "DIRECTOR OF STUDENT AFFAIRS 6-12",
+     "where": "BASIS Goodyear",
+     "source": "https://enrollbasis.com/goodyear/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0400945",
+   "name": "Pensar Academy (92972)",
+   "status": "thin_page",
+   "pages": [
+    "https://www.pensaracademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.pensaracademy.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0400948",
+   "name": "Legacy Traditional School - Glendale (850100)",
+   "status": "none_listed",
+   "pages": [
+    "https://legacytraditional.org/",
+    "https://legacytraditional.org/programs-curriculum/",
+    "https://legacytraditional.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400950",
+   "name": "Pathways In Education-Arizona Inc. (92983)",
+   "status": "none_listed",
+   "pages": [
+    "https://az.pathwaysineducation.org/",
+    "https://az.pathwaysineducation.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0400951",
+   "name": "Legacy Traditional School - Peoria (850099)",
+   "status": "none_listed",
+   "pages": [
+    "https://legacytraditional.org/",
+    "https://legacytraditional.org/programs-curriculum/",
+    "https://legacytraditional.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

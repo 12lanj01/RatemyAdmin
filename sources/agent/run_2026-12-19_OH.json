@@ -1,0 +1,292 @@
+{
+ "state": "OH",
+ "districts": [
+  {
+   "id": "3904938",
+   "name": "Ottoville Local",
+   "status": "found",
+   "pages": [
+    "https://www.ottovilleschools.org/",
+    "https://www.ottovilleschools.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Mark Odenweller",
+     "title": "Athletic Director / HS Social Studies Teacher",
+     "where": "district",
+     "source": "https://www.ottovilleschools.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904976",
+   "name": "Botkins Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.botkins.k12.oh.us/",
+    "https://www.botkins.k12.oh.us/faculty/administration",
+    "https://www.botkins.k12.oh.us/faculty/staff-directory/staff-directory",
+    "https://www.botkins.k12.oh.us/faculty/staff-directory",
+    "https://www.botkins.k12.oh.us/faculty/staff-directory/elementary"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904977",
+   "name": "Fairlawn Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fairlawn.k12.oh.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904978",
+   "name": "Fort Loramie Local",
+   "status": "found",
+   "pages": [
+    "https://www.loramie.k12.oh.us/",
+    "https://www.loramie.k12.oh.us/StudentServices.aspx",
+    "https://www.loramie.k12.oh.us/ContactUs.aspx",
+    "https://www.loramie.k12.oh.us/ProgressBookParentAccessInstructions.aspx",
+    "https://www.loramie.k12.oh.us/StaffDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Amy McGuffey",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.loramie.k12.oh.us/StudentServices.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905100",
+   "name": "Eastland-Fairfield Career & Technical Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastlandfairfield.com/o/efct/page/about"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3905130",
+   "name": "Mid-East Career and Technology Centers",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mideastctc.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mideastctc.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3905147",
+   "name": "Warren County Vocational School",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mywccc.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mywccc.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3910007",
+   "name": "Leetonia Exempted Village School District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.leetonia.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.leetonia.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3910013",
+   "name": "East Knox Local",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.eastknox.k12.oh.us/\nCall log:\nnavigating to \"http://www.eastknox.k12"
+  },
+  {
+   "id": "3910021",
+   "name": "Old Fort Local",
+   "status": "found",
+   "pages": [
+    "https://www.oldfortschools.org/",
+    "https://www.oldfortschools.org/o/old-fort-local-school-district/staff"
+   ],
+   "people": [
+    {
+     "name": "GARRETT BEAN",
+     "title": "Athletic Director",
+     "where": "Old Fort High School",
+     "source": "https://www.oldfortschools.org/o/old-fort-local-school-district/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910022",
+   "name": "Lincolnview Local",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lincolnview.k12.oh.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lincolnview.k12.oh.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3910031",
+   "name": "Marion Local",
+   "status": "found",
+   "pages": [
+    "https://www.marionlocal.org/",
+    "https://www.marionlocal.org/",
+    "https://www.marionlocal.org/District.aspx",
+    "https://www.marionlocal.org/Default.aspx",
+    "https://www.marionlocal.org/Directory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Sue Bruns",
+     "title": "Assistant Elementary Principal and Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.marionlocal.org/Directory.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900017",
+   "name": "Youngstown Community School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.youngstowncommunityschool.k12.oh.us/",
+    "https://www.youngstowncommunityschool.k12.oh.us/departments/",
+    "https://www.youngstowncommunityschool.k12.oh.us/special-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900019",
+   "name": "Constellation Schools: Old Brooklyn Community Elementary",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://oldbrooklyncommunityelementary.constellationschools.c/\nCall log:\nnavigat"
+  },
+  {
+   "id": "3900025",
+   "name": "Green Inspiration Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.greeninspirationacademy.com/",
+    "https://www.greeninspirationacademy.com/about-green-inspiration-academy/curriculum/",
+    "https://www.greeninspirationacademy.com/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900027",
+   "name": "Middlebury Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://forsale.godaddy.com/forsale/middleburyacademy.org?traffic_id=GoDaddy_DLS&traffic_type=TDFS&utm_campaign=TDFS_GoDaddy_DLS&utm_medium=sn_affiliate_click&utm_source=TDFS"
+   ],
+   "people": [],
+   "note": "title: 'Access Denied'; text: 'Access Denied You don\\'t have permission to access \"http://forsale.godaddy.com/forsale/middleburyacademy.org?\" on this server. Reference #18.aa37cb17.1797642650.'"
+  },
+  {
+   "id": "3900029",
+   "name": "City Day Community School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cityday.org/",
+    "https://www.cityday.org/leadershipclubs",
+    "https://www.cityday.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900031",
+   "name": "Cincinnati College Preparatory Academy",
+   "status": "found",
+   "pages": [
+    "http://www.ccpalions.org/",
+    "http://www.ccpalions.org/News/From-the-desk-of-Keith-Hickman-Asst-Superintendent-Curriculum-Instruction/166725/Index.html",
+    "http://www.ccpalions.org/page/Leaders/133698/Index.html",
+    "http://www.ccpalions.org/page/Meet-Our-Team/133371/Index.html"
+   ],
+   "people": [
+    {
+     "name": "Ada Pineiro",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "http://www.ccpalions.org/page/Leaders/133698/Index.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Tara Hammonds",
+     "title": "Fine Arts Director",
+     "where": "district",
+     "source": "http://www.ccpalions.org/page/Leaders/133698/Index.html",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900033",
+   "name": "Edge Learning",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://new.edge4kids.org/joomla/index.php\nCall log:\nnavigating to \"http://new.e"
+  },
+  {
+   "id": "3900036",
+   "name": "Ohio Achievement Charter Schools Inc. dba Millennium Commun",
+   "status": "found",
+   "pages": [
+    "https://www.2kschool.com/",
+    "https://www.2kschool.com/leadership",
+    "https://www.2kschool.com/special-education",
+    "https://www.2kschool.com/",
+    "https://www.2kschool.com/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Eubanks",
+     "title": "K-3 Academic Architect",
+     "where": "Millennium Community School",
+     "source": "https://www.2kschool.com/leadership",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Dr. Smith",
+     "title": "4-8 Academic Architect",
+     "where": "Millennium Community School",
+     "source": "https://www.2kschool.com/leadership",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

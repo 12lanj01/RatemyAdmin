@@ -1,0 +1,347 @@
+{
+ "state": "WI",
+ "districts": [
+  {
+   "id": "5504170",
+   "name": "Elcho School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.elcho.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5506090",
+   "name": "Hartford J1 School District",
+   "status": "found",
+   "pages": [
+    "https://www.hjt1.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.hjt1.org/262651_3",
+    "https://www.hjt1.org/departments",
+    "https://www.hjt1.org/pupil-services"
+   ],
+   "people": [
+    {
+     "name": "Katie Malterer",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.hjt1.org/262651_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Eason",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.hjt1.org/pupil-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5506810",
+   "name": "Independence School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.indps.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5507410",
+   "name": "Kewaunee School District",
+   "status": "found",
+   "pages": [
+    "https://www.kewaunee.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.kewaunee.k12.wi.us/page/curriculum",
+    "https://www.kewaunee.k12.wi.us/page/special-education",
+    "https://www.kewaunee.k12.wi.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Sandy Morton",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.kewaunee.k12.wi.us/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5507500",
+   "name": "Kohler School District",
+   "status": "found",
+   "pages": [
+    "https://www.kohlerpublicschools.org//",
+    "https://www.kohlerpublicschools.org/departments/administration/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.kohlerpublicschools.org//",
+    "https://www.kohlerpublicschools.org/departments/"
+   ],
+   "people": [
+    {
+     "name": "Andrea Walter",
+     "title": "Director of Pupil Services & Special Education",
+     "where": "district",
+     "source": "https://www.kohlerpublicschools.org/departments/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Erica Van Asten",
+     "title": "Coordinator of Learning & Development",
+     "where": "district",
+     "source": "https://www.kohlerpublicschools.org/departments/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ken Roeder",
+     "title": "Director of Athletics & Activities",
+     "where": "district",
+     "source": "https://www.kohlerpublicschools.org/departments/administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5507710",
+   "name": "Lake Mills Area School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lakemills.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5509720",
+   "name": "Northwood School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.northwood.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.northwood.k12.wi.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5509960",
+   "name": "Mosinee School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mosineeschools.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5510500",
+   "name": "New Glarus School District",
+   "status": "found",
+   "pages": [
+    "https://www.ngsd.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.ngsd.k12.wi.us/curriculum",
+    "https://www.ngsd.k12.wi.us/district-departments",
+    "https://www.ngsd.k12.wi.us/special-education"
+   ],
+   "people": [
+    {
+     "name": "Jen Talarczyk",
+     "title": "Director of Special Education and At-Risk Coordinator",
+     "where": "district",
+     "source": "https://www.ngsd.k12.wi.us/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5511610",
+   "name": "Peshtigo School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.peshtigo.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5511820",
+   "name": "Tri-County Area School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tricounty.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5512120",
+   "name": "Poynette School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.poynette.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5513100",
+   "name": "Rosendale-Brandon School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rbsd.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5513260",
+   "name": "Saint Francis School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stfrancisschools.org/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5513680",
+   "name": "Sheboygan Falls School District",
+   "status": "found",
+   "pages": [
+    "https://www.sheboyganfalls.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.sheboyganfalls.k12.wi.us/o/crd",
+    "https://www.sheboyganfalls.k12.wi.us/page/curriculum-instruction",
+    "https://www.sheboyganfalls.k12.wi.us/page/special-education-referral-evaluation-procedures"
+   ],
+   "people": [
+    {
+     "name": "Mark Thompson",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.sheboyganfalls.k12.wi.us/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Brooke Kilian",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.sheboyganfalls.k12.wi.us/page/special-education-referral-evaluation-procedures",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5514010",
+   "name": "Somerset School District",
+   "status": "found",
+   "pages": [
+    "https://www.somerset.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.somerset.k12.wi.us/page/curriculum-instruction-and-assessment",
+    "https://www.somerset.k12.wi.us/page/pupil-services",
+    "https://www.somerset.k12.wi.us/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Jessica Bell",
+     "title": "Pupil Services Director",
+     "where": "district",
+     "source": "https://www.somerset.k12.wi.us/page/pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Carly Ohman",
+     "title": "Mental Health Coordinator",
+     "where": "district",
+     "source": "https://www.somerset.k12.wi.us/page/pupil-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "5514940",
+   "name": "Tomahawk School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tomahawk.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5515930",
+   "name": "Wausaukee School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wausaukee.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5516350",
+   "name": "West Salem School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wsalem.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "5516830",
+   "name": "Winneconne Community School District",
+   "status": "found",
+   "pages": [
+    "https://www.winneconne.k12.wi.us/",
+    "https://publicstaffreports.dpi.wi.gov/PubStaffReport/Public/PublicReport/AllStaffReport",
+    "https://www.winneconne.k12.wi.us/district/administration",
+    "https://www.winneconne.k12.wi.us/district/administration/administrative_staff",
+    "https://www.winneconne.k12.wi.us/district/administration/business_office"
+   ],
+   "people": [
+    {
+     "name": "Dodd, Laurin",
+     "title": "Director of Special Education and Pupil Services",
+     "where": "district",
+     "source": "https://www.winneconne.k12.wi.us/district/administration/administrative_staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Dobner, Dan",
+     "title": "Assistant Principal, Alternative Ed. Supervisor and Transportation Coordinator",
+     "where": "district",
+     "source": "https://www.winneconne.k12.wi.us/district/administration/administrative_staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

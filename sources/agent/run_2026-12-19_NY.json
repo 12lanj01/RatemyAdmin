@@ -1,0 +1,245 @@
+{
+ "state": "NY",
+ "districts": [
+  {
+   "id": "3600066",
+   "name": "FAMILY LIFE ACADEMY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.flacsnyc.com/",
+    "https://www.flacsnyc.com/apps/contact/",
+    "https://www.flacsnyc.com/apps/pages/index.jsp?uREC_ID=2001078&type=d&pREC_ID=2093203",
+    "https://www.flacsnyc.com/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3600114",
+   "name": "UNCOMMON EXCELLENCE BOYS CHARTER SCHOOL NYC",
+   "status": "none_listed",
+   "pages": [
+    "http://excellenceboys.uncommonschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600115",
+   "name": "WILLIAMSBURG CHARTER HIGH SCHOOL",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600116",
+   "name": "BROOKLYN EXCELSIOR CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/brooklyn-excelsior-charter-school",
+    "https://www.nhaschools.com/schools/brooklyn-excelsior-charter-school/leadership",
+    "https://www.nhaschools.com/schools/brooklyn-excelsior-charter-school/leadership/principal-video",
+    "https://www.nhaschools.com/schools/brooklyn-excelsior-charter-school/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600118",
+   "name": "PENINSULA PREPARATORY ACADEMY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://peninsulaprep.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600126",
+   "name": "NEW YORK STATE DEPARTMENT OF CORRECTIONS",
+   "status": "none_listed",
+   "pages": [
+    "https://doccs.ny.gov/",
+    "https://doccs.ny.gov/",
+    "https://doccs.ny.gov/lookup-info-instructions"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600128",
+   "name": "KIPP TECH VALLEY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kippcapital.org/",
+    "https://www.kippcapital.org/contact-us/",
+    "https://www.kippcapital.org/join-our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600136",
+   "name": "GIRLS PREPARATORY CHARTER SCHOOL OF NEW YORK",
+   "status": "none_listed",
+   "pages": [
+    "https://girlspreples.org/schools/les_elementary"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600137",
+   "name": "MANHATTAN CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://manhattancharterschool.org/",
+    "https://manhattancharterschool.org/elementary-curriculum/",
+    "https://manhattancharterschool.org/",
+    "https://manhattancharterschool.org/call-or-email-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600139",
+   "name": "FUTURE LEADERS INSTITUTE CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.futureleadersinstitute.org/",
+    "https://www.futureleadersinstitute.org/about",
+    "https://www.futureleadersinstitute.org/academics",
+    "https://www.futureleadersinstitute.org/academics/student-support",
+    "https://www.futureleadersinstitute.org/community"
+   ],
+   "people": [
+    {
+     "name": "Emily McGarry",
+     "title": "IEP COORDINATOR / 8TH GRADE SPECIAL EDUCATION TEACHER",
+     "where": "district",
+     "source": "https://www.futureleadersinstitute.org/academics/student-support",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600140",
+   "name": "HARLEM CHILDREN'S ZONE PROMISE ACADEMY II CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://hczpromise.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600141",
+   "name": "HARLEM VILLAGE ACADEMY EAST CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://harlemvillageacademies.org/",
+    "https://harlemvillageacademies.org/contact/",
+    "https://harlemvillageacademies.org/opportunities/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600142",
+   "name": "NYC AUTISM CHARTER SCHOOL EAST HARLEM",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nycacharterschool.org/lander"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600143",
+   "name": "KIPP INFINITY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://kippnyc.org/schools",
+    "https://kippnyc.org/give/leadership-council",
+    "https://kippnyc.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600144",
+   "name": "SOUTH BRONX CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://sbcsica.org/",
+    "https://sbcsica.org/leadership-team/",
+    "https://sbcsica.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Azizi Madramootoo",
+     "title": "Director of Thinking Pedagogy",
+     "where": "district",
+     "source": "https://sbcsica.org/leadership-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600145",
+   "name": "UNCOMMON WILLIAMSBURG CHARTER SCHOOL NYC",
+   "status": "none_listed",
+   "pages": [
+    "https://nyc.uncommonschools.org/williamsburg-middle/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600146",
+   "name": "HELLENIC CLASSICAL CHARTER SCHOOL PARK SLOPE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hccs-nys.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600147",
+   "name": "ACHIEVEMENT FIRST CROWN HEIGHTS CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.achievementfirst.org/",
+    "https://www.achievementfirst.org/about-us/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600148",
+   "name": "KIPP ALWAYS MENTALLY PREPARED CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://kippnyc.org/schools",
+    "https://kippnyc.org/give/leadership-council",
+    "https://kippnyc.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

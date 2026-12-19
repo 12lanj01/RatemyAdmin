@@ -1,0 +1,346 @@
+{
+ "state": "MN",
+ "districts": [
+  {
+   "id": "2700278",
+   "name": "Southside Family Charter School",
+   "status": "none_listed",
+   "pages": [
+    "https://southsidefamilyschool.org/",
+    "https://southsidefamilyschool.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700281",
+   "name": "YINGHUA ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://www.yinghuaacademy.org/",
+    "https://www.yinghuaacademy.org/academics/our-curriculum/",
+    "https://www.yinghuaacademy.org/academics/special-education/",
+    "https://www.yinghuaacademy.org/ourteamadministration/",
+    "https://www.yinghuaacademy.org/ourteamadministration/board-of-directors/"
+   ],
+   "people": [
+    {
+     "name": "Anna Howell",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.yinghuaacademy.org/academics/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Heieie",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.yinghuaacademy.org/academics/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Heathcote",
+     "title": "Director of Student Development and Family Engagement",
+     "where": "district",
+     "source": "https://www.yinghuaacademy.org/ourteamadministration/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700291",
+   "name": "EAST RANGE ACADEMY OF TECH-SCIENCE",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.mnerats.org/\", waiting until \"domcontentloaded\""
+  },
+  {
+   "id": "2700292",
+   "name": "Laura Jeffrey Academy Charter",
+   "status": "none_listed",
+   "pages": [
+    "https://www.laurajeffreyacademy.org/",
+    "https://www.laurajeffreyacademy.org/student-support-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700293",
+   "name": "GLACIAL HILLS ELEMENTARY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.glacialhills.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700296",
+   "name": "International Spanish Language Acad",
+   "status": "none_listed",
+   "pages": [
+    "https://www.isla.school/",
+    "https://www.isla.school/contact-us",
+    "https://www.isla.school/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700299",
+   "name": "Lincoln International High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lincolnihs.org/",
+    "https://www.lincolnihs.org/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700311",
+   "name": "Aspen Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://aspenacademymn.org/",
+    "https://aspenacademymn.org/future-families/curriculum/",
+    "https://aspenacademymn.org/about/school-directory/",
+    "https://aspenacademymn.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700312",
+   "name": "Infinity: Minnesota Digital Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://mninfinity.org/",
+    "https://mninfinity.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700320",
+   "name": "DAVINCI ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://davincicharterschool.org/",
+    "https://davincicharterschool.org/special-services/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700339",
+   "name": "GREAT EXPECTATIONS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.greatexpectationsschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700349",
+   "name": "PIM Arts High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pimartshs.org/",
+    "https://www.pimartshs.org/?p=30",
+    "https://www.pimartshs.org/guidance-counseling/",
+    "https://www.pimartshs.org/prospective/curriculum/",
+    "https://www.pimartshs.org/prospective/curriculum/academics/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700350",
+   "name": "AUGSBURG FAIRVIEW ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.afa.tc/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700351",
+   "name": "ST PAUL CONSERVATORY PERFORMING ART",
+   "status": "found",
+   "pages": [
+    "https://spcpa.org/",
+    "https://spcpa.org/about/administration/",
+    "https://spcpa.org/academics/special-education/",
+    "https://spcpa.org/prospective-students/",
+    "https://spcpa.org/about/faculty-staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Monica Lonergan",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://spcpa.org/about/administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700354",
+   "name": "NEW CITY SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://newcitycharterschool.org/",
+    "https://newcitycharterschool.org/pages/contact-us",
+    "https://newcitycharterschool.org/pages/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Logan Garner",
+     "title": "Director of Student Culture & Support",
+     "where": "district",
+     "source": "https://newcitycharterschool.org/pages/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Kaylena Greenwell",
+     "title": "Director of Teaching and Learning 4th-8th",
+     "where": "district",
+     "source": "https://newcitycharterschool.org/pages/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Spohr",
+     "title": "Director of Teaching and Learning KG-3rd",
+     "where": "district",
+     "source": "https://newcitycharterschool.org/pages/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Malia Nzara",
+     "title": "Director of Teaching and Learning Special Ed",
+     "where": "district",
+     "source": "https://newcitycharterschool.org/pages/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiana Goudy",
+     "title": "Restorative Practices Coordinator",
+     "where": "district",
+     "source": "https://newcitycharterschool.org/pages/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700355",
+   "name": "Arcadia Charter School",
+   "status": "found",
+   "pages": [
+    "http://www.arcadiacharterschool.org/",
+    "http://www.arcadiacharterschool.org/curriculum-guide",
+    "http://www.arcadiacharterschool.org/student-services",
+    "http://www.arcadiacharterschool.org/drop-us-a-line",
+    "http://www.arcadiacharterschool.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Deana Siekmann",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "http://www.arcadiacharterschool.org/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Roth",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "http://www.arcadiacharterschool.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Nikki McCane",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "http://www.arcadiacharterschool.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tony Newes",
+     "title": "Instructional Leadership Coordinator",
+     "where": "district",
+     "source": "http://www.arcadiacharterschool.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kelly DeShane",
+     "title": "Director of College Counseling and District Assessment Coordinator",
+     "where": "district",
+     "source": "http://www.arcadiacharterschool.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2700361",
+   "name": "ACADEMIC ARTS HIGH SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "http://www.academicarts.org/",
+    "http://www.academicarts.org/curriculumoverview",
+    "http://www.academicarts.org/specialeducation"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700366",
+   "name": "BEACON ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://beaconacademy.com/",
+    "https://beaconacademy.com/academics/curriculum/",
+    "https://beaconacademy.com/academics/special-education/",
+    "https://beaconacademy.com/administration/",
+    "https://beaconacademy.com/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700368",
+   "name": "CORNERSTONE MONTESSORI ELEMENTARY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cornerstone-elementary.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2700369",
+   "name": "Discovery Woods",
+   "status": "none_listed",
+   "pages": [
+    "https://www.discoverywoods.com/",
+    "https://www.discoverywoods.com/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

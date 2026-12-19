@@ -1,0 +1,391 @@
+{
+ "state": "CA",
+ "districts": [
+  {
+   "id": "0600043",
+   "name": "Scotts Valley Unified",
+   "status": "found",
+   "pages": [
+    "https://www.scottsvalleyusd.org/",
+    "https://www.scottsvalleyusd.org/page/departments",
+    "https://www.scottsvalleyusd.org/page/district-office-contact-list",
+    "https://www.scottsvalleyusd.org/page/instructional-programs"
+   ],
+   "people": [
+    {
+     "name": "Kathy Petersen",
+     "title": "Director of Educational Services",
+     "where": "district",
+     "source": "https://www.scottsvalleyusd.org/page/district-office-contact-list",
+     "confidence": "high"
+    },
+    {
+     "name": "Nichole Salles-Cunha",
+     "title": "Interim Director of Special Education",
+     "where": "district",
+     "source": "https://www.scottsvalleyusd.org/page/district-office-contact-list",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0600044",
+   "name": "Healdsburg Unified",
+   "status": "found",
+   "pages": [
+    "https://www.husd.com/",
+    "https://www.husd.com/apps/pages/index.jsp?uREC_ID=3785138&type=d&pREC_ID=2449079",
+    "https://www.husd.com/apps/pages/index.jsp?uREC_ID=3779774&type=d&pREC_ID=2446582",
+    "https://www.husd.com/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Kevin Bean",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.husd.com/apps/pages/index.jsp?uREC_ID=3785138&type=d&pREC_ID=2449079",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiffany Dougherty",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.husd.com/apps/pages/index.jsp?uREC_ID=3779774&type=d&pREC_ID=2446582",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601420",
+   "name": "Fortuna Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.fortunaesd.com/",
+    "https://fortunaesd.com/contactus",
+    "https://www.fortunaesd.com/contactus",
+    "https://www.fortunaesd.com/districtoffice",
+    "https://www.fortunaesd.com/districtstaffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Bertha de la Cruz",
+     "title": "FRC Coordinator",
+     "where": "district",
+     "source": "https://www.fortunaesd.com/districtstaffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tim Grimmett",
+     "title": "Community Schools Coordinator/Assessment Coordinat ...",
+     "where": "district",
+     "source": "https://www.fortunaesd.com/districtstaffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Schuetzle",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.fortunaesd.com/districtstaffdirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601427",
+   "name": "Penn Valley Union Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.pvuesd.org/",
+    "https://www.pvuesd.org/page/leadership-governance",
+    "https://www.pvuesd.org/"
+   ],
+   "people": [
+    {
+     "name": "Michelle Farrer",
+     "title": "Principal, Vantage Point Charter School & Director of Student Support Services",
+     "where": "Vantage Point Charter School",
+     "source": "https://www.pvuesd.org/page/leadership-governance",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602670",
+   "name": "West Sonoma County Union High",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wscuhsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602760",
+   "name": "Antelope Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.antelopeschools.org/",
+    "https://www.antelopeschools.org/Departments/Business-Services/index.html",
+    "https://www.antelopeschools.org/Departments/Employee-Resources/index.html",
+    "https://www.antelopeschools.org/Departments/Food-Services/index.html",
+    "https://www.antelopeschools.org/Departments/Health-Services/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0604080",
+   "name": "Bass Lake Joint Union Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.basslakeschooldistrict.com/",
+    "https://www.basslakeschooldistrict.com/17755_3",
+    "https://www.basslakeschooldistrict.com/24378_2",
+    "https://www.basslakeschooldistrict.com/6402_1",
+    "https://www.basslakeschooldistrict.com/17739_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0604260",
+   "name": "Beardsley Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.beardsleyschool.org/",
+    "https://www.beardsleyschool.org/apps/pages/index.jsp?uREC_ID=3561115&type=d&pREC_ID=2401778",
+    "https://www.beardsleyschool.org/apps/news/article/2216252?categoryId=19549",
+    "https://www.beardsleyschool.org/apps/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0606580",
+   "name": "Butte Valley Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bvalusd.org/",
+    "https://www.bvalusd.org/apps/pages/index.jsp?uREC_ID=3721925&type=d&pREC_ID=2428887"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0606750",
+   "name": "Byron Union Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.byronunionschooldistrict.us/",
+    "https://www.byronunionschooldistrict.us/page/adopted-curriculum-resources",
+    "https://www.byronunionschooldistrict.us/page/student-services",
+    "https://www.byronunionschooldistrict.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Lori Casillas",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.byronunionschooldistrict.us/page/student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Yurkovich",
+     "title": "Coordinator of Educational Services",
+     "where": "district",
+     "source": "https://www.byronunionschooldistrict.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0620370",
+   "name": "Laguna Beach Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.lbusd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.lbusd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0620850",
+   "name": "Lamont Elementary",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://lamontesd.org/\nCall log:\nnavigating to \"http://lamontesd.org/\", waiting "
+  },
+  {
+   "id": "0621150",
+   "name": "Laton Joint Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.latonunified.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.latonunified.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0621450",
+   "name": "Richland Union Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.rsdshafter.org/",
+    "https://www.rsdshafter.org/apps/pages/index.jsp?uREC_ID=2124844&type=d",
+    "http://www.rsdshafter.org/apps/contact/",
+    "https://www.rsdshafter.org/apps/pages/index.jsp?uREC_ID=2124845&type=d&pREC_ID=2155733",
+    "https://www.rsdshafter.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Ivonne Hernandez",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.rsdshafter.org/apps/pages/index.jsp?uREC_ID=2124845&type=d&pREC_ID=2155733",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Lambert",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.rsdshafter.org/apps/pages/index.jsp?uREC_ID=2124845&type=d&pREC_ID=2155733",
+     "confidence": "high"
+    },
+    {
+     "name": "Isabell Gutierrez",
+     "title": "Coordinator of Student and Family Support Services",
+     "where": "district",
+     "source": "https://www.rsdshafter.org/apps/pages/index.jsp?uREC_ID=2124845&type=d&pREC_ID=2155733",
+     "confidence": "high"
+    },
+    {
+     "name": "Jaime Cherry",
+     "title": "Expanded Learning Opportunity Coordinator",
+     "where": "district",
+     "source": "https://www.rsdshafter.org/apps/pages/index.jsp?uREC_ID=2124845&type=d&pREC_ID=2155733",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0622890",
+   "name": "Los Nietos",
+   "status": "none_listed",
+   "pages": [
+    "https://www.losnietos.k12.ca.us/",
+    "https://www.losnietos.k12.ca.us/apps/pages/index.jsp?uREC_ID=39414&type=d",
+    "https://www.losnietos.k12.ca.us/apps/pages/index.jsp?uREC_ID=39414&type=d&pREC_ID=44196",
+    "https://www.losnietos.k12.ca.us/apps/contact/",
+    "https://www.losnietos.k12.ca.us/apps/pages/index.jsp?title=Staff%20Only&userGroupREC_ID=36079&uREC_ID=36079&type=d&un=SEC-staff_only"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0623530",
+   "name": "Mammoth Unified",
+   "status": "found",
+   "pages": [
+    "https://www.mammothusd.org/",
+    "https://www.mammothusd.org/apps/pages/index.jsp?uREC_ID=1624452&type=d",
+    "https://www.mammothusd.org/apps/pages/index.jsp?uREC_ID=1624452&type=d&pREC_ID=2745266",
+    "https://www.mammothusd.org/apps/pages/index.jsp?uREC_ID=4456648&type=d",
+    "https://www.mammothusd.org/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Michelle McMillian",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.mammothusd.org/apps/pages/index.jsp?uREC_ID=4456648&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0624000",
+   "name": "Mark West Union Elementary",
+   "status": "found",
+   "pages": [
+    "https://mwusd.org/",
+    "https://mwusd.org/educational-services/special-education/",
+    "https://mwusd.org/technology/",
+    "https://mwusd.org/",
+    "https://mwusd.org/educational-services/director-of-instructionalservices/"
+   ],
+   "people": [
+    {
+     "name": "Michelle Franci",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://mwusd.org/educational-services/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Westrich",
+     "title": "Director of Instruction and Student Services",
+     "where": "district",
+     "source": "https://mwusd.org/educational-services/director-of-instructionalservices/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0624480",
+   "name": "Mendocino Unified",
+   "status": "found",
+   "pages": [
+    "https://www.mendocinousd.org/",
+    "https://www.mendocinousd.org/District/1537-Untitled.html",
+    "https://www.mendocinousd.org/District/2517-Untitled.html",
+    "https://www.mendocinousd.org/District/2522-TechnologyCurriculum.html",
+    "https://www.mendocinousd.org/District/2920-Untitled.html"
+   ],
+   "people": [
+    {
+     "name": "Blythe Post",
+     "title": "Foster & Homeless Youth Services Coordinator, Youth Integrated Services",
+     "where": "district",
+     "source": "https://www.mendocinousd.org/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0624570",
+   "name": "Menlo Park City Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://district.mpcsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'district.mpcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0625740",
+   "name": "Moraga Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.catapultk12.com/"
+   ],
+   "people": [],
+   "note": "title: 'Catapult K12 | Integrated Communication Solutions for K12 Schools'; text: 'Skip to content WELCOME TO Looking for CatapultCMS, CONNECT or CatapultEMS solutions or support? You\u2019re in the right place. How can we help? CMS, CONNECT OR APP'"
+  }
+ ]
+}

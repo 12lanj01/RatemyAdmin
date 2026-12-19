@@ -1,0 +1,611 @@
+{
+ "state": "PA",
+ "districts": [
+  {
+   "id": "4200060",
+   "name": "Freire CS",
+   "status": "found",
+   "pages": [
+    "https://www.freireschools.org/fchs",
+    "https://www.freireschools.org/contact",
+    "https://www.freireschools.org/fchs-staff"
+   ],
+   "people": [
+    {
+     "name": "Jeremy Ross",
+     "title": "Director of Emotional Supports",
+     "where": "Freire Charter High School",
+     "source": "https://www.freireschools.org/fchs",
+     "confidence": "high"
+    },
+    {
+     "name": "Jon Kandrick",
+     "title": "Head of Student Life / Athletic Director",
+     "where": "Freire Charter High School",
+     "source": "https://www.freireschools.org/fchs",
+     "confidence": "high"
+    },
+    {
+     "name": "Nafisah Innis",
+     "title": "Head of Student Services",
+     "where": "Freire Charter High School",
+     "source": "https://www.freireschools.org/fchs",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Meagan Klinger",
+     "title": "Head of Academic Programming",
+     "where": "Freire Charter High School",
+     "source": "https://www.freireschools.org/fchs",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lisa Dengler",
+     "title": "Director of Special Education",
+     "where": "Freire Charter High School",
+     "source": "https://www.freireschools.org/fchs-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200073",
+   "name": "Global Leadership Academy CS",
+   "status": "none_listed",
+   "pages": [
+    "https://glacharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200075",
+   "name": "New Foundations CS",
+   "status": "found",
+   "pages": [
+    "https://www.newfoundations.org/?start=1&a=2",
+    "https://www.newfoundations.org/k-12-staff-administration",
+    "https://www.newfoundations.org/specialeducation",
+    "https://www.newfoundations.org/career"
+   ],
+   "people": [
+    {
+     "name": "Brian Dever",
+     "title": "Director of Athletics and Activities",
+     "where": "district",
+     "source": "https://www.newfoundations.org/k-12-staff-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Hackett",
+     "title": "Director of Special Education - K-8 Campus",
+     "where": "K-8 Campus",
+     "source": "https://www.newfoundations.org/k-12-staff-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Lauren Bacanskas",
+     "title": "Director of Special Education",
+     "where": "High School Campus",
+     "source": "https://www.newfoundations.org/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200076",
+   "name": "Esperanza Academy CS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.esperanzaacademycs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200085",
+   "name": "People for People CS",
+   "status": "found",
+   "pages": [
+    "https://www.peopleforpeople.org/",
+    "https://www.peopleforpeople.org/leadershipinaction",
+    "https://www.peopleforpeople.org/join-our-team"
+   ],
+   "people": [
+    {
+     "name": "ADAIR HIGHTOWER",
+     "title": "Director of PFP ECDC",
+     "where": "district",
+     "source": "https://www.peopleforpeople.org/leadershipinaction",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200086",
+   "name": "Richard Allen Preparatory CS",
+   "status": "found",
+   "pages": [
+    "https://www.rapcs.org/",
+    "https://www.rapcs.org/apps/pages/index.jsp?uREC_ID=2841948&type=d&pREC_ID=2322745",
+    "https://www.rapcs.org/apps/pages/index.jsp?uREC_ID=2842001&type=d",
+    "https://www.rapcs.org/apps/pages/index.jsp?uREC_ID=4374977&type=d&pREC_ID=2577042",
+    "https://www.rapcs.org/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "M. Johnson",
+     "title": "5th Grade Math Teacher, RtII Coordinator",
+     "where": "district",
+     "source": "https://www.rapcs.org/apps/staff",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200091",
+   "name": "21st Century Cyber CS",
+   "status": "found",
+   "pages": [
+    "https://21cccs.org/?utm_source=21stcenturycyber.org&utm_medium=redirect&utm_campaign=domain-redirect",
+    "https://21cccs.org/academics/student-services/",
+    "https://21cccs.org/get-involved/",
+    "https://21cccs.org/student-services/",
+    "https://21cccs.org/student-support/"
+   ],
+   "people": [
+    {
+     "name": "Jason Palaia",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://21cccs.org/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200092",
+   "name": "Russell Byers CS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.byerschool.org/",
+    "https://byerschool.org/staff",
+    "https://www.byerschool.org/contactus"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200094",
+   "name": "City CHS",
+   "status": "found",
+   "pages": [
+    "https://www.cityhigh.org/",
+    "https://www.cityhigh.org/academic-approach",
+    "https://www.cityhigh.org/curriculum",
+    "https://www.cityhigh.org/forms",
+    "https://www.cityhigh.org/meet-our-staff"
+   ],
+   "people": [
+    {
+     "name": "Josh Hanna",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.cityhigh.org/meet-our-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristine Watson-Smith",
+     "title": "ESL Program Coordinator",
+     "where": "district",
+     "source": "https://www.cityhigh.org/meet-our-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200095",
+   "name": "Central Pennsylvania Digital Learning Foundation CS",
+   "status": "found",
+   "pages": [
+    "https://www.cpdlf.org/",
+    "https://www.cpdlf.org/apps/pages/academics",
+    "https://www.cpdlf.org/apps/pages/index.jsp?uREC_ID=2686821&type=d&pREC_ID=2716891",
+    "https://www.cpdlf.org/apps/pages/index.jsp?uREC_ID=2695626&type=d&pREC_ID=1482484",
+    "https://www.cpdlf.org/apps/pages/index.jsp?uREC_ID=2695626&type=d&pREC_ID=2662629"
+   ],
+   "people": [
+    {
+     "name": "Kimberly Salyards",
+     "title": "Special Programs Director",
+     "where": "district",
+     "source": "https://www.cpdlf.org/apps/pages/index.jsp?uREC_ID=2695626&type=d&pREC_ID=1482484",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Salyards",
+     "title": "Special Programs Director",
+     "where": "district",
+     "source": "https://www.cpdlf.org/apps/pages/index.jsp?uREC_ID=2695626&type=d&pREC_ID=2662629",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelli Mercurio",
+     "title": "Social Emotional Wellness Coordinator",
+     "where": "district",
+     "source": "https://www.cpdlf.org/apps/pages/index.jsp?uREC_ID=2695626&type=d&pREC_ID=2662629",
+     "confidence": "high"
+    },
+    {
+     "name": "Patti Murtha",
+     "title": "Educating English Learners Coordinator",
+     "where": "district",
+     "source": "https://www.cpdlf.org/apps/pages/index.jsp?uREC_ID=2695626&type=d&pREC_ID=2662629",
+     "confidence": "high"
+    },
+    {
+     "name": "Dina Morrissey",
+     "title": "Learning Services Coordinator, ALC Coordinator",
+     "where": "district",
+     "source": "https://www.cpdlf.org/apps/pages/index.jsp?uREC_ID=2695626&type=d&pREC_ID=2662629",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200098",
+   "name": "Lehigh Valley Academy Regional CS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lvacademy.org/",
+    "https://www.lvacademy.org/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200099",
+   "name": "Lehigh Valley Charter High School for the Arts",
+   "status": "found",
+   "pages": [
+    "https://www.charterarts.org/",
+    "https://www.charterarts.org/about/lvpa-administration/",
+    "https://www.charterarts.org/education/",
+    "https://www.charterarts.org/educational-support-services/",
+    "https://www.charterarts.org/english-department/"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Hoffman",
+     "title": "Coordinator of Special Education",
+     "where": "district",
+     "source": "https://www.charterarts.org/educational-support-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Cyndi Evans",
+     "title": "Assistant Principal (Last Names L-Z), Federal Programs Coordinator",
+     "where": "district",
+     "source": "https://www.charterarts.org/about/lvpa-administration/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200104",
+   "name": "Green Woods CS",
+   "status": "found",
+   "pages": [
+    "https://www.greenwoodscharter.org/",
+    "https://www.greenwoodscharter.org/apps/pages/index.jsp?uREC_ID=1077598&type=d&pREC_ID=1350231",
+    "https://www.greenwoodscharter.org/apps/pages/index.jsp?uREC_ID=1079158&type=d&pREC_ID=1341822",
+    "https://www.greenwoodscharter.org/apps/pages/index.jsp?uREC_ID=1079198&type=d&pREC_ID=2284670",
+    "https://www.greenwoodscharter.org/apps/pages/index.jsp?uREC_ID=1079198&type=d&pREC_ID=1341818"
+   ],
+   "people": [
+    {
+     "name": "Ariel Naider",
+     "title": "Director of Specialized Services",
+     "where": "district",
+     "source": "https://www.greenwoodscharter.org/apps/pages/index.jsp?uREC_ID=1077598&type=d&pREC_ID=1350231",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristi Bornstein",
+     "title": "Assistant Director of Specialized Services",
+     "where": "district",
+     "source": "https://www.greenwoodscharter.org/apps/pages/index.jsp?uREC_ID=1077598&type=d&pREC_ID=1350231",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sara Clemmer",
+     "title": "Assistant Director of Instruction",
+     "where": "district",
+     "source": "https://www.greenwoodscharter.org/apps/pages/index.jsp?uREC_ID=1079198&type=d&pREC_ID=2284670",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Emily Groves",
+     "title": "Assistant Director of Instruction",
+     "where": "district",
+     "source": "https://www.greenwoodscharter.org/apps/pages/index.jsp?uREC_ID=1079198&type=d&pREC_ID=2284670",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Erica Po",
+     "title": "Assistant Director of STEM",
+     "where": "district",
+     "source": "https://www.greenwoodscharter.org/apps/pages/index.jsp?uREC_ID=1079198&type=d&pREC_ID=2284670",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sandy Taylor",
+     "title": "Assistant Director of Instruction",
+     "where": "district",
+     "source": "https://www.greenwoodscharter.org/apps/pages/index.jsp?uREC_ID=1079198&type=d&pREC_ID=2284670",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200106",
+   "name": "Wissahickon CS",
+   "status": "found",
+   "pages": [
+    "https://www.wissahickoncharter.org/",
+    "https://www.wissahickoncharter.org/our-approach/core-curriculum",
+    "https://www.wissahickoncharter.org/join-our-team",
+    "https://www.wissahickoncharter.org/who-we-are/full-staff-directory",
+    "https://www.wissahickoncharter.org/who-we-are0/our-team"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Chase",
+     "title": "Director of Learning Supports for Awbury Campus",
+     "where": "Awbury Campus",
+     "source": "https://www.wissahickoncharter.org/who-we-are0/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Michele Ferrante",
+     "title": "Director of Learning Support",
+     "where": "district",
+     "source": "https://www.wissahickoncharter.org/who-we-are0/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Wilson",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.wissahickoncharter.org/who-we-are0/our-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200136",
+   "name": "Tidioute Community CS",
+   "status": "found",
+   "pages": [
+    "http://www.tidioutecharter.com/",
+    "http://www.tidioutecharter.com/contactus.html"
+   ],
+   "people": [
+    {
+     "name": "Mr. Steffan",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "http://www.tidioutecharter.com/contactus.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200139",
+   "name": "Northwood Academy CS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.northwoodcs.org/",
+    "https://www.northwoodcs.org/school-leadership",
+    "https://www.northwoodcs.org/contact-us",
+    "https://www.northwoodcs.org/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4200140",
+   "name": "Agora Cyber CS",
+   "status": "found",
+   "pages": [
+    "https://agora.org/",
+    "https://agora.org/administration/",
+    "https://agora.org/special-education/"
+   ],
+   "people": [
+    {
+     "name": "JENNIFER FISHER-CLARK",
+     "title": "Director of Special Education, K-8",
+     "where": "district",
+     "source": "https://agora.org/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "DR. ERINN SLACKTISH",
+     "title": "Director of High School Special Education",
+     "where": "district",
+     "source": "https://agora.org/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "MARYANN JOHNSON",
+     "title": "Assistant Director of Special Education, K-8",
+     "where": "district",
+     "source": "https://agora.org/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "MICHELLE CUKAUSKAS",
+     "title": "Assistant Director of Elementary Special Education",
+     "where": "district",
+     "source": "https://agora.org/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "DANIELLE SCHALL",
+     "title": "Assistant Director of High School Special Education",
+     "where": "district",
+     "source": "https://agora.org/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "VALERIE NATALE",
+     "title": "Assistant Director of High School Special Education",
+     "where": "district",
+     "source": "https://agora.org/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200141",
+   "name": "Folk Arts-Cultural Treasures CS",
+   "status": "found",
+   "pages": [
+    "https://factschool.org/",
+    "https://factschool.org/about/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Galen Fitzpatrick",
+     "title": "Instructional Data Coordinator",
+     "where": "district",
+     "source": "https://factschool.org/about/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jacqulyn Griffin",
+     "title": "Director of School Culture (Grades 5-8)",
+     "where": "district",
+     "source": "https://factschool.org/about/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jill Lingenfelter",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://factschool.org/about/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jade Zhao",
+     "title": "Director of School Culture (Grades K-4)",
+     "where": "district",
+     "source": "https://factschool.org/about/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200143",
+   "name": "Lincoln Park Performing Arts CS",
+   "status": "found",
+   "pages": [
+    "https://www.lppacs.org/",
+    "https://www.lppacs.org/departments-and-student-life",
+    "https://www.lppacs.org/leadership",
+    "https://www.lppacs.org/special-education",
+    "https://www.lppacs.org/join-our-team"
+   ],
+   "people": [
+    {
+     "name": "Alyssa Mick",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.lppacs.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike Bariski",
+     "title": "Director of Health Science and the Arts, Athletic Director",
+     "where": "district",
+     "source": "https://www.lppacs.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Cvitkovic",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.lppacs.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Cvitkovic",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.lppacs.org/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Brena Price",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.lppacs.org/leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4200144",
+   "name": "Mastery CS-Thomas Campus",
+   "status": "none_listed",
+   "pages": [
+    "https://masterycharter.org/",
+    "https://masterycharter.org/leadership"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

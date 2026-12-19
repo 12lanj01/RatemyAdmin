@@ -1,0 +1,276 @@
+{
+ "state": "IL",
+ "districts": [
+  {
+   "id": "1743800",
+   "name": "Zeigler-Royalton CUSD 188",
+   "status": "none_listed",
+   "pages": [
+    "https://www.zr188.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1743962",
+   "name": "Midwest Central CUSD 191",
+   "status": "found",
+   "pages": [
+    "https://www.midwestcentral.org/",
+    "https://www.midwestcentral.org/article/1810558",
+    "https://www.midwestcentral.org/article/2162166",
+    "https://www.midwestcentral.org/article/2253220"
+   ],
+   "people": [
+    {
+     "name": "Julie Jackson",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.midwestcentral.org/article/1810558",
+     "confidence": "high"
+    },
+    {
+     "name": "Julie Jackson",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.midwestcentral.org/article/2253220",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700002",
+   "name": "Casey-Westfield CUSD 4C",
+   "status": "none_listed",
+   "pages": [
+    "https://www.caseywestfield.org/",
+    "https://www.caseywestfield.org/o/casey-westfield/browse/96616",
+    "https://www.caseywestfield.org/page/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700004",
+   "name": "Norris City-Omaha-Enfield CUSD 3",
+   "status": "none_listed",
+   "pages": [
+    "http://www.ncoehs.white.k12.il.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700007",
+   "name": "Eastland CUSD 308",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eastland308.com/",
+    "https://www.eastland308.com/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700009",
+   "name": "Pinckneyville SD 50",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jrpanther.com/",
+    "https://www.jrpanther.com/elementary-school/directory",
+    "https://www.jrpanther.com/junior-high-school/jh-staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700014",
+   "name": "Goreville CUD 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gorevilleschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700015",
+   "name": "Joppa-Maple Grove UD 38",
+   "status": "none_listed",
+   "pages": [
+    "https://www.joppa38.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700102",
+   "name": "Brussels CUSD 42",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brussels42.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700106",
+   "name": "Heritage CUSD 8",
+   "status": "none_listed",
+   "pages": [
+    "https://www.heritage8.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700122",
+   "name": "Shiloh CUSD 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shiloh1.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700173",
+   "name": "Clay/Cwford/Jsper/Lwrnce/Rhland",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roe12.org/",
+    "https://www.roe12.org/administrator-professional-development/",
+    "https://www.roe12.org/administrators/",
+    "https://www.roe12.org/administrators/compliance/",
+    "https://www.roe12.org/administrators/curriculum-state-standards/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700176",
+   "name": "Cowden-Herrick CUSD 3A",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cowden-herrick.k12.il.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700198",
+   "name": "Madison ROE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roe41.org/",
+    "https://www.roe41.org/o/mcroe41/page/coaching-resources"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700200",
+   "name": "McHenry ROE",
+   "status": "found",
+   "pages": [
+    "https://www.mchenryroe.org/",
+    "https://www.mchenryroe.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Mark Becker",
+     "title": "Regional Compliance & Truancy Coordinator",
+     "where": "district",
+     "source": "https://www.mchenryroe.org/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Steven Richter",
+     "title": "Special Education & Curriculum Lead",
+     "where": "Evergreen Academy",
+     "source": "https://www.mchenryroe.org/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1701382",
+   "name": "Thompsonville CUSD 174",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tvilleschools.org/",
+    "https://www.tvilleschools.org/o/thompsonville-cusd-174/staff?filter=42691",
+    "https://www.tvilleschools.org/o/thompsonville-cusd-174/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1701385",
+   "name": "Carthage ESD 317",
+   "status": "found",
+   "pages": [
+    "https://www.cesd317.org/",
+    "https://www.cesd317.org/documents/district/administrator-and-teacher-salary-%26-benefits/572343",
+    "https://www.cesd317.org/page/curriculums",
+    "https://www.cesd317.org/page/curriculums-middle-school",
+    "https://www.cesd317.org/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Ryanne Jacoby",
+     "title": "Principal/Special Education Director",
+     "where": "Carthage Primary School",
+     "source": "https://www.cesd317.org/page/contact-us",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Megan Harrell",
+     "title": "Athletic Director",
+     "where": "Carthage Middle School",
+     "source": "https://www.cesd317.org/page/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1701390",
+   "name": "Flanagan-Cornell Dist 74",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fc74.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1701404",
+   "name": "Odin PSD 722",
+   "status": "none_listed",
+   "pages": [
+    "https://www.odinpublicschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1701416",
+   "name": "Milford Area Public Schools District 124",
+   "status": "none_listed",
+   "pages": [
+    "https://maps124.org/",
+    "https://maps124.org/82769_3",
+    "https://maps124.org/82772_3",
+    "https://maps124.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  }
+ ]
+}

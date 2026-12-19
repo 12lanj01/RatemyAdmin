@@ -1,0 +1,379 @@
+{
+ "state": "MI",
+ "districts": [
+  {
+   "id": "2623160",
+   "name": "Mason County Eastern Schools",
+   "status": "found",
+   "pages": [
+    "https://www.mceschools.com/",
+    "https://www.mceschools.com/fingerprint-instructions",
+    "https://www.mceschools.com/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Boundy, Austin",
+     "title": "Student Success Coordinator/ Athletic Director",
+     "where": "district",
+     "source": "https://www.mceschools.com/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2623670",
+   "name": "Mesick Consolidated Schools",
+   "status": "found",
+   "pages": [
+    "https://www.mesick.org/",
+    "https://www.mesick.org/page/administration",
+    "https://www.mesick.org/page/technology-department"
+   ],
+   "people": [
+    {
+     "name": "R. Mike Redman",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.mesick.org/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2624570",
+   "name": "Morenci Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.morencibulldogs.org/",
+    "https://morencibulldogs.org/o/mhs/page/business-administration-cte-course",
+    "https://www.morencibulldogs.org/o/mhs/PAGE/curriculum-guides",
+    "https://www.morencibulldogs.org/o/mhs/page/business-administration-cte-course",
+    "https://www.morencibulldogs.org/page/administration-board-policies"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2624810",
+   "name": "Munising Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.munisingschools.com/",
+    "https://www.munisingschools.com/page/contact-us",
+    "https://www.munisingschools.com/staff"
+   ],
+   "people": [
+    {
+     "name": "Nicole Lasak",
+     "title": "Athletic Director",
+     "where": "Munising Middle/High School",
+     "source": "https://www.munisingschools.com/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Anderson",
+     "title": "Athletic Secretary/Online Learning Coordinator",
+     "where": "Munising Middle/High School",
+     "source": "https://www.munisingschools.com/page/contact-us",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2625650",
+   "name": "North Adams-Jerome Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.najps.org/",
+    "https://www.najps.org/o/najps/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2626040",
+   "name": "Norway-Vulcan Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nvknights.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2627690",
+   "name": "Peck Community School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.peck.k12.mi.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2627720",
+   "name": "Pellston Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "http://www.pellstonschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2627960",
+   "name": "Pewamo-Westphalia Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.pwschools.org/",
+    "https://www.pwschools.org/athletics/varsity-coaches/",
+    "https://www.pwschools.org/high-school/student-leadership/",
+    "https://www.pwschools.org/middle-high-school/academic-departments/",
+    "https://www.pwschools.org/our-district/departments/"
+   ],
+   "people": [
+    {
+     "name": "Mr. Brian Beebe",
+     "title": "PW's HS/MS Athletic Director & Assistant Principal",
+     "where": "district",
+     "source": "https://www.pwschools.org/athletics/varsity-coaches/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2628500",
+   "name": "Pittsford Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pittsfordk12.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2629130",
+   "name": "Posen Consolidated School District No. 9",
+   "status": "none_listed",
+   "pages": [
+    "https://www.posen.k12.mi.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2629790",
+   "name": "River Valley School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rivervalleyschools.org/",
+    "https://www.rivervalleyschools.org/events?id=68645248",
+    "https://www.rivervalleyschools.org/events?id=68645249",
+    "https://www.rivervalleyschools.org/page/special-education",
+    "https://www.rivervalleyschools.org/page/student-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2630780",
+   "name": "Sand Creek Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sc-aggies.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2630930",
+   "name": "Saranac Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.saranac.k12.mi.us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2631020",
+   "name": "Schoolcraft Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.schoolcraftschools.org/",
+    "https://www.schoolcraftschools.org/page/meet-district-leadership"
+   ],
+   "people": [
+    {
+     "name": "Abby DeVisser",
+     "title": "Educational Supports and Intervention Director",
+     "where": "district",
+     "source": "https://www.schoolcraftschools.org/page/meet-district-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Tim Rieman",
+     "title": "Interim Athletic Director",
+     "where": "district",
+     "source": "https://www.schoolcraftschools.org/page/meet-district-leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680420",
+   "name": "Gogebic-Ontonagon ISD",
+   "status": "found",
+   "pages": [
+    "https://www.goisd.org/",
+    "https://www.goisd.org/article/2724793",
+    "https://www.goisd.org/article/2724834",
+    "https://www.goisd.org/events?id=58881738",
+    "https://www.goisd.org/o/goisd/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Lauzon, Heidi",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.goisd.org/o/goisd/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Jackson, Jesse",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.goisd.org/o/goisd/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680480",
+   "name": "Hillsdale ISD",
+   "status": "found",
+   "pages": [
+    "https://www.hillsdale-isd.org/",
+    "https://www.hillsdale-isd.org/page/human-resources",
+    "https://www.hillsdale-isd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Betty Everline",
+     "title": "Supervisor - Ancillary Staff",
+     "where": "district",
+     "source": "https://www.hillsdale-isd.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680500",
+   "name": "Huron ISD",
+   "status": "found",
+   "pages": [
+    "https://www.huronisd.org/",
+    "https://www.huronisd.org/o/hisd/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Lane Walker",
+     "title": "Director, Career and Technical Education",
+     "where": "district",
+     "source": "https://www.huronisd.org/o/hisd/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Erica Karg",
+     "title": "Director, Special Student Services",
+     "where": "district",
+     "source": "https://www.huronisd.org/o/hisd/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Steve Carlson",
+     "title": "Director, General Education",
+     "where": "district",
+     "source": "https://www.huronisd.org/o/hisd/page/contact-us",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680505",
+   "name": "Copper Country ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.copperisd.org/",
+    "https://www.copperisd.org/article/3078709"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2680660",
+   "name": "Lapeer ISD",
+   "status": "found",
+   "pages": [
+    "https://www.lapeerisd.org/",
+    "https://www.lapeerisd.org/o/lisd/page/educational-services-department",
+    "https://www.lapeerisd.org/o/lisd/page/special-education",
+    "https://www.lapeerisd.org/page/administration",
+    "https://www.lapeerisd.org/page/administrative-services"
+   ],
+   "people": [
+    {
+     "name": "Theresa Frakes",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.lapeerisd.org/o/lisd/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Shawnna Calopisis",
+     "title": "Coordinator of Special Education",
+     "where": "district",
+     "source": "https://www.lapeerisd.org/o/lisd/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Tindall",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.lapeerisd.org/o/lisd/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Alyssa Welling",
+     "title": "Special Ed Supervisor",
+     "where": "district",
+     "source": "https://www.lapeerisd.org/o/lisd/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Hollie Wagner",
+     "title": "Medicaid/Homebound Coordinator",
+     "where": "district",
+     "source": "https://www.lapeerisd.org/o/lisd/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

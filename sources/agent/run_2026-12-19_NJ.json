@@ -1,0 +1,413 @@
+{
+ "state": "NJ",
+ "districts": [
+  {
+   "id": "3405670",
+   "name": "Frelinghuysen Township School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.frelinghuysenschool.org/\", waiting until \"domco"
+  },
+  {
+   "id": "3407710",
+   "name": "Island Heights School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.islandheights.k12.nj.us/\", waiting until \"domco"
+  },
+  {
+   "id": "3413980",
+   "name": "Riverdale School District",
+   "status": "found",
+   "pages": [
+    "https://www.rpsnj.org/",
+    "https://www.rpsnj.org/administration",
+    "https://www.rpsnj.org/administration/b_o_e",
+    "https://www.rpsnj.org/administration/b_o_e/PoliciesandRegulations"
+   ],
+   "people": [
+    {
+     "name": "Mark Sernatinger",
+     "title": "Anti-Bullying Coordinator",
+     "where": "district",
+     "source": "https://www.rpsnj.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3414070",
+   "name": "Rochelle Park School District",
+   "status": "found",
+   "pages": [
+    "https://www.rochellepark.org/",
+    "https://www.rochellepark.org/apps/pages/index.jsp?uREC_ID=4358347&type=d&pREC_ID=2555919",
+    "https://www.rochellepark.org/apps/pages/index.jsp?uREC_ID=4358357&type=d&pREC_ID=2555924",
+    "https://www.rochellepark.org/apps/pages/index.jsp?uREC_ID=4362778&type=d&pREC_ID=2561140"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Cara L. Hurd",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.rochellepark.org/apps/pages/index.jsp?uREC_ID=4358347&type=d&pREC_ID=2555919",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3414520",
+   "name": "Saddle River School District",
+   "status": "found",
+   "pages": [
+    "https://www.wandellschool.org/",
+    "https://www.wandellschool.org/page/administration",
+    "https://www.wandellschool.org/o/srsd/page/curriculum",
+    "https://www.wandellschool.org/page/special-education-services",
+    "https://www.wandellschool.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Leslie Boel",
+     "title": "Supervisor of Special Services",
+     "where": "district",
+     "source": "https://www.wandellschool.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Leslie Boel",
+     "title": "Supervisor of Special Education/School Psychologist",
+     "where": "district",
+     "source": "https://www.wandellschool.org/page/special-education-services",
+     "confidence": "high"
+    },
+    {
+     "name": "LESLIE BOEL",
+     "title": "Supervisor of Special Education/School Psychologist",
+     "where": "district",
+     "source": "https://www.wandellschool.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Leslie Boel",
+     "title": "District Anti-Bullying/School Climate Coordinator",
+     "where": "district",
+     "source": "https://www.wandellschool.org/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3414610",
+   "name": "Sandyston-Walpack Consolidated School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sandystonwalpack.org/",
+    "https://www.sandystonwalpack.org/board/administrator-contracts",
+    "https://www.sandystonwalpack.org/district/program-of-studies/health-and-pe-curriculum",
+    "https://www.sandystonwalpack.org/district/program-of-studies/music-curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3414730",
+   "name": "Sea Girt Borough School District",
+   "status": "found",
+   "pages": [
+    "https://www.seagirt.k12.nj.us/",
+    "https://www.seagirt.k12.nj.us/staff?page_no=1"
+   ],
+   "people": [
+    {
+     "name": "LAUREN VASILE",
+     "title": "Supervisor of Student Services",
+     "where": "Sea Girt Elementary School",
+     "source": "https://www.seagirt.k12.nj.us/staff?page_no=1",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3414790",
+   "name": "Seaside Heights School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sshschool.org/",
+    "https://www.sshschool.org/apps/pages/index.jsp?uREC_ID=4441357&type=d&pREC_ID=2680790"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3415570",
+   "name": "Spring Lake Borough",
+   "status": "none_listed",
+   "pages": [
+    "https://www.slboe.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3415810",
+   "name": "Stone Harbor School District",
+   "status": "found",
+   "pages": [
+    "https://www.avalonstoneharborschools.org/",
+    "http://www.avalonstoneharborschools.org/administration",
+    "https://www.avalonstoneharborschools.org/208778_3",
+    "https://www.avalonstoneharborschools.org/208779_3",
+    "https://www.avalonstoneharborschools.org/administration"
+   ],
+   "people": [
+    {
+     "name": "Kelly Vandermark",
+     "title": "Supervisor of Student Assessment and Achievement",
+     "where": "district",
+     "source": "http://www.avalonstoneharborschools.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3417970",
+   "name": "Wildwood Crest Borough School District",
+   "status": "found",
+   "pages": [
+    "https://www.crestmem.edu/",
+    "http://WWW.CRESTMEM.EDU/our-school/administration"
+   ],
+   "people": [
+    {
+     "name": "MR. MARIO TRIDENTE",
+     "title": "SUPERVISOR OF STUDENT SERVICES",
+     "where": "Crest Memorial School",
+     "source": "http://WWW.CRESTMEM.EDU/our-school/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3418270",
+   "name": "Woodlynne School District",
+   "status": "found",
+   "pages": [
+    "https://www.woodlynne.k12.nj.us/",
+    "https://www.woodlynne.k12.nj.us/staff",
+    "https://www.woodlynne.k12.nj.us/o/wsd/page/curricula-and-instruction",
+    "https://www.woodlynne.k12.nj.us/page/curricula-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "AMANDA MILEWSKI",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.woodlynne.k12.nj.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "AMY COLLINS",
+     "title": "Child Study Team Supervisor",
+     "where": "district",
+     "source": "https://www.woodlynne.k12.nj.us/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3480260",
+   "name": "Educational Services Commission of Morris County",
+   "status": "none_listed",
+   "pages": [
+    "https://escmorris.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3415150",
+   "name": "Lake Como School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.belmar.k12.nj.us/domain/113",
+    "https://www.belmar.k12.nj.us/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3418040",
+   "name": "Union County Vocational-Technical School District",
+   "status": "found",
+   "pages": [
+    "https://www.ucvts.org/",
+    "https://www.ucvts.org/administration"
+   ],
+   "people": [
+    {
+     "name": "Colleen Gialanella",
+     "title": "Director of Curriculum & Instruction",
+     "where": "Academy for Information Technology",
+     "source": "https://www.ucvts.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Sue Anne Marcello",
+     "title": "Supervisor",
+     "where": "Academy for Information Technology",
+     "source": "https://www.ucvts.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Robert McCurley",
+     "title": "Supervisor",
+     "where": "Union County Vo-Tech High School",
+     "source": "https://www.ucvts.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Anne Marie McNamara",
+     "title": "Supervisor of Career and Technical Education",
+     "where": "Union County Vo-Tech High School",
+     "source": "https://www.ucvts.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenna Mirabella",
+     "title": "Supervisor",
+     "where": "Academy for Allied Health Sciences",
+     "source": "https://www.ucvts.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Reigelsperger",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.ucvts.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Courtney Serpone",
+     "title": "Supervisor",
+     "where": "Academy for Performing Arts",
+     "source": "https://www.ucvts.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Latanya Sharif-Bakari",
+     "title": "Supervisor",
+     "where": "Magnet High School",
+     "source": "https://www.ucvts.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Williams",
+     "title": "Supervisor",
+     "where": "Union County Career and Technical Institute",
+     "source": "https://www.ucvts.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3402580",
+   "name": "Caldwell-West School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cwcboe.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3411640",
+   "name": "North Plainfield School District",
+   "status": "found",
+   "pages": [
+    "https://www.nplainfield.org/",
+    "http://www.nplainfield.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Regina Acevedo",
+     "title": "Supervisor of ESL & World Languages",
+     "where": "district",
+     "source": "http://www.nplainfield.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3404740",
+   "name": "Englewood Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.epsd.org/",
+    "https://www.epsd.org/article/3227027"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3406870",
+   "name": "Harrison Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.harrisonschools.org/",
+    "https://www.harrisonschools.org/resources/Diversity_",
+    "https://www.harrisonschools.org/resources/diversity_",
+    "https://www.harrisonschools.org/resources/kennedycurriculum",
+    "https://www.harrisonschools.org/resources/parent_rights_in_special_education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3408640",
+   "name": "Lindenwold Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.lindenwold.k12.nj.us/",
+    "http://www.lindenwold.k12.nj.us/departments/special-services/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Adrienne McManis",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "http://www.lindenwold.k12.nj.us/departments/special-services/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Dempsey",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "http://www.lindenwold.k12.nj.us/departments/special-services/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Wendy Jackson",
+     "title": "District HIB Coordinator",
+     "where": "district",
+     "source": "http://www.lindenwold.k12.nj.us/departments/special-services/contact-us",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

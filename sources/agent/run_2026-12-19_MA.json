@@ -1,0 +1,1033 @@
+{
+ "state": "MA",
+ "districts": [
+  {
+   "id": "2500554",
+   "name": "Essex North Shore Agricultural and Technical School District",
+   "status": "none_listed",
+   "pages": [
+    "https://essexnorthshore.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2502740",
+   "name": "Blue Hills Regional Vocational Technical",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bluehills.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.bluehills.org/",
+    "https://www.bluehills.org/academics/special-education",
+    "https://www.bluehills.org/administration/accountability-data"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2508960",
+   "name": "Northeast Metropolitan Regional Vocational Technical",
+   "status": "found",
+   "pages": [
+    "https://northeastmetrotech.com/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://northeastmetrotech.com/52555_3"
+   ],
+   "people": [
+    {
+     "name": "Dawon Dicks",
+     "title": "Intervention and Prevention Coordinator",
+     "where": "Northeast Metropolitan Regional Vocational High School",
+     "source": "https://northeastmetrotech.com/52555_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Rose Pisani",
+     "title": "Small Business/Community Co-op Director",
+     "where": "Northeast Metropolitan Regional Vocational High School",
+     "source": "https://northeastmetrotech.com/52555_3",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2510615",
+   "name": "Shawsheen Valley Regional Vocational Technical",
+   "status": "found",
+   "pages": [
+    "https://www.shawsheentech.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.shawsheentech.org/article/3632927",
+    "https://www.shawsheentech.org/page/director-of-curriculum-instruction-assessment",
+    "https://www.shawsheentech.org/page/leadership-team"
+   ],
+   "people": [
+    {
+     "name": "Jeff McGrath",
+     "title": "Director of Curriculum, Instruction and Assessment",
+     "where": "district",
+     "source": "https://www.shawsheentech.org/page/director-of-curriculum-instruction-assessment",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Perreault",
+     "title": "Director of Support Services (Special Education)",
+     "where": "district",
+     "source": "https://www.shawsheentech.org/page/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "James Carlson",
+     "title": "Director of Guidance",
+     "where": "district",
+     "source": "https://www.shawsheentech.org/page/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Hurley",
+     "title": "Director of Vocational & Technical Programs",
+     "where": "district",
+     "source": "https://www.shawsheentech.org/page/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Danica Johnston",
+     "title": "Director of Academic Programs",
+     "where": "district",
+     "source": "https://www.shawsheentech.org/page/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Al Costabile",
+     "title": "Director of Athletic Programs",
+     "where": "district",
+     "source": "https://www.shawsheentech.org/page/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrew Pigeon",
+     "title": "Director of Data, Assessment & Admission",
+     "where": "district",
+     "source": "https://www.shawsheentech.org/page/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Smith",
+     "title": "Cooperative Education Coordinator",
+     "where": "district",
+     "source": "https://www.shawsheentech.org/page/leadership-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2511910",
+   "name": "Wakefield",
+   "status": "found",
+   "pages": [
+    "https://www.wakefieldpublicschools.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.wakefieldpublicschools.org/district/central-office-0",
+    "https://www.wakefieldpublicschools.org/404.html",
+    "https://www.wakefieldpublicschools.org/district/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Thomas Bankert",
+     "title": "Director of Visual & Performing Arts",
+     "where": "district",
+     "source": "https://www.wakefieldpublicschools.org/district/central-office-0",
+     "confidence": "high"
+    },
+    {
+     "name": "Brendan Kent",
+     "title": "Director of Athletics, Health & Wellness",
+     "where": "district",
+     "source": "https://www.wakefieldpublicschools.org/district/central-office-0",
+     "confidence": "high"
+    },
+    {
+     "name": "Glavia Smith",
+     "title": "METCO Director",
+     "where": "district",
+     "source": "https://www.wakefieldpublicschools.org/district/central-office-0",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Rosie Galvin",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.wakefieldpublicschools.org/district/central-office-0",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2507140",
+   "name": "Lynnfield",
+   "status": "found",
+   "pages": [
+    "https://www.lynnfield.k12.ma.us/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.lynnfield.k12.ma.us/about-student-services",
+    "https://www.lynnfield.k12.ma.us/curriculum",
+    "https://www.lynnfield.k12.ma.us/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Jennifer O'Connell",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.lynnfield.k12.ma.us/about-student-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexandra Pierre",
+     "title": "Preschool Director",
+     "where": "district",
+     "source": "https://www.lynnfield.k12.ma.us/about-student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500070",
+   "name": "Codman Academy Charter Public (District)",
+   "status": "none_listed",
+   "pages": [
+    "https://codmanacademy.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://codmanacademy.org/curriculum/",
+    "https://codmanacademy.org/student-services/",
+    "https://codmanacademy.org/faculty-staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500556",
+   "name": "TEC Connections Academy Commonwealth Virtual School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.connectionsacademy.com/massachusetts-virtual-school/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.connectionsacademy.com/massachusetts-virtual-school/academics/",
+    "https://www.connectionsacademy.com/massachusetts-virtual-school/academics/curriculum/",
+    "https://www.connectionsacademy.com/about/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2500559",
+   "name": "New Heights Charter School of Brockton (District)",
+   "status": "found",
+   "pages": [
+    "https://www.newheightscharterschool.com/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.newheightscharterschool.com/our-curriculum/",
+    "https://www.newheightscharterschool.com/student-life/our-curriculum/",
+    "https://www.newheightscharterschool.com/about-us-overview/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Cordeiro, Dawn",
+     "title": "504 COORDINATOR",
+     "where": "district",
+     "source": "https://www.newheightscharterschool.com/about-us-overview/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Edmond-Hines, Linda",
+     "title": "DIRECTOR OF ACADEMIC COUNSELING & POSTSECONDARY PLANNING",
+     "where": "district",
+     "source": "https://www.newheightscharterschool.com/about-us-overview/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Faustin-Frejuste, Ketsia",
+     "title": "DIRECTOR OF EARLY COLLEGE PROGRAMMING",
+     "where": "district",
+     "source": "https://www.newheightscharterschool.com/about-us-overview/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jean, Melissa",
+     "title": "CHIEF OF STAFF TO EXECUTIVE DIRECTOR & STUDENT ASSESSMENT COORDINATOR",
+     "where": "district",
+     "source": "https://www.newheightscharterschool.com/about-us-overview/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kendrick, Kaitlin",
+     "title": "ACCOUNTABILITY & DATA COORDINATOR",
+     "where": "district",
+     "source": "https://www.newheightscharterschool.com/about-us-overview/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lewis, Renee",
+     "title": "CHIEF ACADEMIC OFFICER",
+     "where": "district",
+     "source": "https://www.newheightscharterschool.com/about-us-overview/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Peluso, Bianka",
+     "title": "SCHOOL CULTURE & PBIS COORDINATOR",
+     "where": "district",
+     "source": "https://www.newheightscharterschool.com/about-us-overview/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Robinson, Lauren",
+     "title": "DIRECTOR OF SPECIAL EDUCATION",
+     "where": "district",
+     "source": "https://www.newheightscharterschool.com/about-us-overview/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Walker, Brailee",
+     "title": "EARLY COLLEGE BSU COORDINATOR",
+     "where": "district",
+     "source": "https://www.newheightscharterschool.com/about-us-overview/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Watty, Janelle",
+     "title": "RESTORATIVE PRACTICE COORDINATOR",
+     "where": "district",
+     "source": "https://www.newheightscharterschool.com/about-us-overview/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Wright, Anthony",
+     "title": "ATHLETIC DIRECTOR | DUAL ENROLLMENT COORDINATOR",
+     "where": "district",
+     "source": "https://www.newheightscharterschool.com/about-us-overview/our-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2510930",
+   "name": "South Shore Regional Vocational Technical",
+   "status": "found",
+   "pages": [
+    "https://southshore.tech/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://southshore.tech/student-support/"
+   ],
+   "people": [
+    {
+     "name": "Ms. Dow",
+     "title": "Director of Guidance & Admissions",
+     "where": "district",
+     "source": "https://southshore.tech/student-support/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500583",
+   "name": "Shore Educational Collaborative",
+   "status": "found",
+   "pages": [
+    "https://www.shorecollaborative.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.shorecollaborative.org/about/board-of-directors/",
+    "https://www.shorecollaborative.org/about/team/",
+    "https://www.shorecollaborative.org/district-support-services/special-education-consultation-staff-development-project-management/"
+   ],
+   "people": [
+    {
+     "name": "Alexandre Chery",
+     "title": "Program Director, Student Services",
+     "where": "district",
+     "source": "https://www.shorecollaborative.org/about/team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Brandy Allen",
+     "title": "Program Director, Student Services",
+     "where": "district",
+     "source": "https://www.shorecollaborative.org/about/team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Cathy MacNeil",
+     "title": "Director of Educational Services",
+     "where": "district",
+     "source": "https://www.shorecollaborative.org/about/team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Elle Wilson",
+     "title": "Director of Therapeutic Services",
+     "where": "district",
+     "source": "https://www.shorecollaborative.org/about/team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jen Murphy",
+     "title": "School Program Coordinator",
+     "where": "district",
+     "source": "https://www.shorecollaborative.org/about/team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Pepple",
+     "title": "Director of Staff Development & Training",
+     "where": "district",
+     "source": "https://www.shorecollaborative.org/about/team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Traci Beane",
+     "title": "Director of Transition Services",
+     "where": "district",
+     "source": "https://www.shorecollaborative.org/about/team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500585",
+   "name": "Collaborative for Regional Educational Service and Training",
+   "status": "found",
+   "pages": [
+    "https://crestcollaborative.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://crestcollaborative.org/leadership",
+    "https://crestcollaborative.org/news/celebrating-50-years-of-special-education",
+    "https://crestcollaborative.org/news/moec-celebrates-50-years-of-special-education-part-6-crest-students-experience-the-great-outdoors-at-camp-stepping-stone"
+   ],
+   "people": [
+    {
+     "name": "Bill Bryant",
+     "title": "Program Director",
+     "where": "district",
+     "source": "https://crestcollaborative.org/leadership",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2504890",
+   "name": "Fitchburg",
+   "status": "found",
+   "pages": [
+    "https://sites.google.com/fitchburg.k12.ma.us/fitchburg",
+    "https://sites.google.com/fitchburg.k12.ma.us/fitchburg/administration",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://sites.google.com/fitchburg.k12.ma.us/fitchburg/administration/business-office",
+    "https://sites.google.com/fitchburg.k12.ma.us/fitchburg/administration/superintendent"
+   ],
+   "people": [
+    {
+     "name": "ALICIA BERROSPE",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://sites.google.com/fitchburg.k12.ma.us/fitchburg/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "TAMMI CHANDLER",
+     "title": "Math Curriculum Director",
+     "where": "district",
+     "source": "https://sites.google.com/fitchburg.k12.ma.us/fitchburg/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "JULIE FANEUF",
+     "title": "English Language Arts Curriculum Director",
+     "where": "district",
+     "source": "https://sites.google.com/fitchburg.k12.ma.us/fitchburg/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "EVA KELLY",
+     "title": "Multilingual Learner Director",
+     "where": "district",
+     "source": "https://sites.google.com/fitchburg.k12.ma.us/fitchburg/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "BRENDAN KEENAN",
+     "title": "Social and Emotional Learning Director",
+     "where": "district",
+     "source": "https://sites.google.com/fitchburg.k12.ma.us/fitchburg/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "TODD ROBBINS",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://sites.google.com/fitchburg.k12.ma.us/fitchburg/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "EILEEN SPINNEY",
+     "title": "Director of Technology and Assessment",
+     "where": "district",
+     "source": "https://sites.google.com/fitchburg.k12.ma.us/fitchburg/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "JESSICA STODULSKI",
+     "title": "Science Curriculum Director",
+     "where": "district",
+     "source": "https://sites.google.com/fitchburg.k12.ma.us/fitchburg/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500053",
+   "name": "Boston Collegiate Charter (District)",
+   "status": "found",
+   "pages": [
+    "https://www.bostoncollegiate.org/",
+    "https://www.bostoncollegiate.org/our-team/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.bostoncollegiate.org/student-support/"
+   ],
+   "people": [
+    {
+     "name": "Nicole O\u2019Hern",
+     "title": "Multilingual Learner Coordinator",
+     "where": "district",
+     "source": "https://www.bostoncollegiate.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Leah Charles",
+     "title": "Transition Coordinator",
+     "where": "district",
+     "source": "https://www.bostoncollegiate.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sebastian Gilbert",
+     "title": "Restorative Justice Coordinator, Grades 5-8",
+     "where": "district",
+     "source": "https://www.bostoncollegiate.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sarah Kelly",
+     "title": "High School Restorative Justice Coordinator",
+     "where": "district",
+     "source": "https://www.bostoncollegiate.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nadia Cyprien",
+     "title": "Chief Student Support Officer",
+     "where": "district",
+     "source": "https://www.bostoncollegiate.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sarah Morland",
+     "title": "Chief Academic Officer",
+     "where": "district",
+     "source": "https://www.bostoncollegiate.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500527",
+   "name": "Bridge Boston Charter School (District)",
+   "status": "found",
+   "pages": [
+    "https://www.bridgebostoncs.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.bridgebostoncs.org/team",
+    "https://www.bridgebostoncs.org/special-education-sepac",
+    "https://www.bridgebostoncs.org/student-support"
+   ],
+   "people": [
+    {
+     "name": "Julie Davis",
+     "title": "Director of Music + Department Chair",
+     "where": "district",
+     "source": "https://www.bridgebostoncs.org/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Abbey Schuessler",
+     "title": "Special Education Dean of Coaching & Intervention",
+     "where": "district",
+     "source": "https://www.bridgebostoncs.org/team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Elle Thompson",
+     "title": "English Language Learners Dean of Coaching & Intervention",
+     "where": "district",
+     "source": "https://www.bridgebostoncs.org/team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Candyss Woodberry",
+     "title": "Director of Professional Learning",
+     "where": "district",
+     "source": "https://www.bridgebostoncs.org/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Thayer Lawson",
+     "title": "K1-1st Grade Dean of Coaching & Intervention",
+     "where": "district",
+     "source": "https://www.bridgebostoncs.org/team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Di Cullenmoore",
+     "title": "2nd - 4th Grade Dean of Coaching & Intervention",
+     "where": "district",
+     "source": "https://www.bridgebostoncs.org/team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Megan Hall",
+     "title": "5th-8th Grade Dean of Coaching & Intervention",
+     "where": "district",
+     "source": "https://www.bridgebostoncs.org/team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Aristea Arabie",
+     "title": "Senior Director of Academic Supports",
+     "where": "district",
+     "source": "https://www.bridgebostoncs.org/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike Molyneaux",
+     "title": "Physical Education & Health Lead Teacher, Athletic Director",
+     "where": "district",
+     "source": "https://www.bridgebostoncs.org/team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2501710",
+   "name": "Acton-Boxborough",
+   "status": "found",
+   "pages": [
+    "https://www.abschools.org/",
+    "https://www.abschools.org/mental-behavioral-health-about-us",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.abschools.org/school-resource-officer-program",
+    "https://www.abschools.org/171168_3"
+   ],
+   "people": [
+    {
+     "name": "Heather Stouch",
+     "title": "Coordinator of Social-Emotional Learning and Mental Behavioral Health",
+     "where": "district",
+     "source": "https://www.abschools.org/mental-behavioral-health-about-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Natalia Kierul",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.abschools.org/171168_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Allison Leahy",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.abschools.org/171168_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Carol Huebner",
+     "title": "Early Childhood Program, Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.abschools.org/171168_3",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Christina Christie",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.abschools.org/171168_3",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tara Kirousis",
+     "title": "Special Education Coordinator",
+     "where": "Boardwalk",
+     "source": "https://www.abschools.org/171168_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Jayne",
+     "title": "Special Education Coordinator",
+     "where": "Parker Damon",
+     "source": "https://www.abschools.org/171168_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Maureen Lin",
+     "title": "Special Education Coordinator",
+     "where": "RJ Grey Junior High School",
+     "source": "https://www.abschools.org/171168_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Leander Corman",
+     "title": "Special Education Coordinator",
+     "where": "Acton-Boxborough Regional High School",
+     "source": "https://www.abschools.org/171168_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Matthew Kidder",
+     "title": "Out-Of-District Coordinator",
+     "where": "district",
+     "source": "https://www.abschools.org/171168_3",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Shannon Dandridge",
+     "title": "Section 504 Coordinator",
+     "where": "district",
+     "source": "https://www.abschools.org/171168_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2507440",
+   "name": "Mashpee",
+   "status": "found",
+   "pages": [
+    "https://www.mpspk12.org/",
+    "https://www.mpspk12.org/apps/staff/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.mpspk12.org/apps/pages/index.jsp?uREC_ID=4466436&type=d&pREC_ID=2739939",
+    "https://www.mpspk12.org/apps/pages/index.jsp?uREC_ID=4466441&type=d&pREC_ID=2751605"
+   ],
+   "people": [
+    {
+     "name": "Dr. Amy Benner",
+     "title": "Director of Special Education, ADA Coordinator",
+     "where": "district",
+     "source": "https://www.mpspk12.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jannel Carey",
+     "title": "Grade 3, Indian Ed Coordinator",
+     "where": "district",
+     "source": "https://www.mpspk12.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Suzy Brooks",
+     "title": "Director of Instructional Technology",
+     "where": "district",
+     "source": "https://www.mpspk12.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lindsay Kett",
+     "title": "Director of Guidance & College & Career Readiness",
+     "where": "district",
+     "source": "https://www.mpspk12.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Mailloux",
+     "title": "Director of English Language Development",
+     "where": "district",
+     "source": "https://www.mpspk12.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Stephanie Soares",
+     "title": "Director of Career & Techincal Education",
+     "where": "district",
+     "source": "https://www.mpspk12.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Matthew Triveri",
+     "title": "Atheltic Director",
+     "where": "district",
+     "source": "https://www.mpspk12.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2500051",
+   "name": "Abby Kelley Foster Charter Public (District)",
+   "status": "found",
+   "pages": [
+    "https://www.akfcs.org/",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.akfcs.org/admin-council/",
+    "https://www.akfcs.org/departments/",
+    "https://www.akfcs.org/departments/business-office/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Amelie Cabral",
+     "title": "Director of ESL and Family Engagement Center",
+     "where": "district",
+     "source": "https://www.akfcs.org/admin-council/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Lauren Blumberg",
+     "title": "Director of Curriculum K-7",
+     "where": "district",
+     "source": "https://www.akfcs.org/admin-council/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Yumei Yao",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.akfcs.org/admin-council/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2509900",
+   "name": "Ralph C Mahar",
+   "status": "found",
+   "pages": [
+    "https://www.rcmahar.org/",
+    "https://www.rcmahar.org/staff-directory",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.rcmahar.org/academic-department-contacts",
+    "https://www.rcmahar.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Danielle Boucher-Brunelle",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.rcmahar.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Kyle Magoffin",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.rcmahar.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Phillip Saisa",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.rcmahar.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Helen Miller",
+     "title": "Dept. Coordinator/High School Art Teacher",
+     "where": "district",
+     "source": "https://www.rcmahar.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Christopher Bailey",
+     "title": "Department Coordinator/High School English Teacher",
+     "where": "district",
+     "source": "https://www.rcmahar.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Woodward",
+     "title": "Department Coordinator/Family/Health Teacher",
+     "where": "district",
+     "source": "https://www.rcmahar.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Dan Guertin",
+     "title": "Department Coordinator/High School Science Teacher",
+     "where": "district",
+     "source": "https://www.rcmahar.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Robin Allain-Moody",
+     "title": "Department Coordinator/High School Social Sciences Teacher",
+     "where": "district",
+     "source": "https://www.rcmahar.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Campbell",
+     "title": "Middle School SPED Co-Coordinator/Special Education Teacher",
+     "where": "district",
+     "source": "https://www.rcmahar.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Nate May",
+     "title": "HS/Sped Teacher/Co-Coordinator/Team Chair",
+     "where": "district",
+     "source": "https://www.rcmahar.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Caitlin McKenna",
+     "title": "Department Coordinator/Guidance Counselor, Grades 11 & 12",
+     "where": "district",
+     "source": "https://www.rcmahar.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ian Bashaw",
+     "title": "Department Coordinator/ELA/Journalism Teacher",
+     "where": "district",
+     "source": "https://www.rcmahar.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "James Boulton",
+     "title": "ELL/ESL Coordinator",
+     "where": "district",
+     "source": "https://www.rcmahar.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2504950",
+   "name": "Foxborough",
+   "status": "found",
+   "pages": [
+    "https://www.foxborough.k12.ma.us/",
+    "https://www.foxborough.k12.ma.us/district_information/curriculum___instruction/curriculum_and_instruction_leadership_team",
+    "https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11239",
+    "https://www.foxborough.k12.ma.us/contact_us"
+   ],
+   "people": [
+    {
+     "name": "Lauren Bernstein",
+     "title": "K-8 Math & Science Curriculum Director",
+     "where": "district",
+     "source": "https://www.foxborough.k12.ma.us/district_information/curriculum___instruction/curriculum_and_instruction_leadership_team",
+     "confidence": "high"
+    },
+    {
+     "name": "Karen MacKinnon",
+     "title": "K-8 ELA & Social Studies Curriculum Director Title I Coordinator",
+     "where": "district",
+     "source": "https://www.foxborough.k12.ma.us/district_information/curriculum___instruction/curriculum_and_instruction_leadership_team",
+     "confidence": "high"
+    },
+    {
+     "name": "Cory Mikolazyk",
+     "title": "Office of Student Services Director",
+     "where": "district",
+     "source": "https://www.foxborough.k12.ma.us/contact_us",
+     "confidence": "high"
+    },
+    {
+     "name": "Kathy Joyce",
+     "title": "Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.foxborough.k12.ma.us/contact_us",
+     "confidence": "high"
+    },
+    {
+     "name": "Nancy Martin",
+     "title": "Extended Services (Child Care, Summer School, Adult Ed) Director",
+     "where": "district",
+     "source": "https://www.foxborough.k12.ma.us/contact_us",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Chantel Wyllie",
+     "title": "METCO Program Coordinator",
+     "where": "district",
+     "source": "https://www.foxborough.k12.ma.us/contact_us",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://www.foxborough.k12.ma.us/cms/One.aspx?portalId=1548092&pageId=3731207: Error; "
+  }
+ ]
+}
