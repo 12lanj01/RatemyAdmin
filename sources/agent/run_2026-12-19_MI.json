@@ -4623,6 +4623,412 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "2630480",
+   "name": "North Dickinson County Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.go-nordics.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2632070",
+   "name": "Sodus Township S/D #5",
+   "status": "found",
+   "pages": [
+    "https://riverschoolk8.org/",
+    "https://riverschoolk8.org/directory/"
+   ],
+   "people": [
+    {
+     "name": "Carol French Quattrin",
+     "title": "Pupil & Business Services Coordinator McKinney Vento Homeless Liaison",
+     "where": "district",
+     "source": "https://riverschoolk8.org/directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2633000",
+   "name": "Stephenson Area Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.stephenson.k12.mi.us//",
+    "https://www.stephenson.k12.mi.us/district/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Marcia Cross",
+     "title": "Student Success Coordinator",
+     "where": "district",
+     "source": "https://www.stephenson.k12.mi.us//",
+     "confidence": "high"
+    },
+    {
+     "name": "Benjamin Cummins",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.stephenson.k12.mi.us//",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2633750",
+   "name": "Tekonsha Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tekonshaschools.org/",
+    "https://www.tekonshaschools.org/departments",
+    "https://www.tekonshaschools.org/departments/Athletics",
+    "https://www.tekonshaschools.org/departments/Robotics",
+    "https://www.tekonshaschools.org/departments/curriculum___instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2634620",
+   "name": "Vanderbilt Area Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.vanderbilt.k12.mi.us/\", waiting until \"domconte"
+  },
+  {
+   "id": "2635010",
+   "name": "Wakefield-Marenisco School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wmschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2635040",
+   "name": "Waldron Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.waldronspartans.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2635340",
+   "name": "Watersmeet Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.watersmeetschool.org/",
+    "https://www.watersmeetschool.org/",
+    "https://www.watersmeetschool.org/admin-staff.php"
+   ],
+   "people": [
+    {
+     "name": "George R. Peterson III",
+     "title": "Superintendent/Principal & Athletic Director",
+     "where": "district",
+     "source": "https://www.watersmeetschool.org/admin-staff.php",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2635790",
+   "name": "Wells Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://wellstownshipschool.org/",
+    "https://wellstownshipschool.org/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2636240",
+   "name": "Whitefish Township Schools",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://whitefish.eup.k12.mi.us/\nCall log:\nnavigating to \"http://whitefish.eup.k"
+  },
+  {
+   "id": "2680120",
+   "name": "Alpena-Montmorency-Alcona ESD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.amaesd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2680140",
+   "name": "Barry ISD",
+   "status": "found",
+   "pages": [
+    "https://barryisd.org/",
+    "https://barryisd.org/",
+    "https://barryisd.org/ecse",
+    "https://barryisd.org/sped"
+   ],
+   "people": [
+    {
+     "name": "Kristina Riggs",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://barryisd.org/sped",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680260",
+   "name": "Cheb-Otsego-Presque Isle ESD",
+   "status": "found",
+   "pages": [
+    "https://www.copesd.org//",
+    "https://www.copesd.org/programs-services/special-education/",
+    "https://www.copesd.org/programs-services/special-education/special-education-mileage-renewal-2026/",
+    "https://www.copesd.org/programs-services/special-education/special-education-staff/",
+    "https://www.copesd.org/programs-services/instructional-services/"
+   ],
+   "people": [
+    {
+     "name": "Deborah Putnam",
+     "title": "Instructional Services Director",
+     "where": "district",
+     "source": "https://www.copesd.org/programs-services/instructional-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Helen Craig",
+     "title": "Regional School Health Coordinator",
+     "where": "district",
+     "source": "https://www.copesd.org/programs-services/instructional-services/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680300",
+   "name": "Clare-Gladwin Regional Education Service District",
+   "status": "found",
+   "pages": [
+    "https://www.cgresd.net/",
+    "https://www.cgresd.net/events?id=63221499",
+    "https://www.cgresd.net/staff"
+   ],
+   "people": [
+    {
+     "name": "AMY SALOGAR",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.cgresd.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "BRANDI WARNER",
+     "title": "Early On and Family Services Coordinator",
+     "where": "district",
+     "source": "https://www.cgresd.net/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "BRANDI ROBINSON",
+     "title": "Multi-Site Coordinator Farwell Schools 21CCLC-SPARKS/Ignite",
+     "where": "district",
+     "source": "https://www.cgresd.net/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680320",
+   "name": "Clinton County RESA",
+   "status": "found",
+   "pages": [
+    "https://www.ccresa.org//",
+    "https://www.ccresa.org/departments/",
+    "https://www.ccresa.org/departments/administration/",
+    "https://www.ccresa.org/departments/business-office/",
+    "https://www.ccresa.org/departments/career-education/"
+   ],
+   "people": [
+    {
+     "name": "Emily Palmatier",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.ccresa.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kenneth Lounds",
+     "title": "Early Childhood Director",
+     "where": "district",
+     "source": "https://www.ccresa.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Renee Thelen",
+     "title": "Director of Special Education and Communications",
+     "where": "district",
+     "source": "https://www.ccresa.org/departments/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Smith",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.ccresa.org/departments/career-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Fenning",
+     "title": "Early College/Career Development Coordinator",
+     "where": "district",
+     "source": "https://www.ccresa.org/departments/career-education/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680460",
+   "name": "Gratiot-Isabella RESD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.giresd.net/giresd/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2680740",
+   "name": "Manistee ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.manistee.org/",
+    "https://www.manistee.org/page/about-special-education",
+    "https://www.manistee.org/page/administration",
+    "https://www.manistee.org/page/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2680750",
+   "name": "Marquette-Alger Regional Education Service Agency",
+   "status": "found",
+   "pages": [
+    "https://www.maresa.org/",
+    "https://www.maresa.org/administrative-services",
+    "https://www.maresa.org/general-education",
+    "https://www.maresa.org/special-education",
+    "https://www.maresa.org/about-us"
+   ],
+   "people": [
+    {
+     "name": "Tammy Nyen",
+     "title": "Executive Director of Special Education",
+     "where": "district",
+     "source": "https://www.maresa.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Theresa King",
+     "title": "Director of Special Education Accountability and Compliance",
+     "where": "district",
+     "source": "https://www.maresa.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680790",
+   "name": "Menominee ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mc-isd.org/",
+    "https://www.mc-isd.org/about/administration/",
+    "https://www.mc-isd.org/departments/",
+    "https://www.mc-isd.org/departments/business-office/",
+    "https://www.mc-isd.org/departments/business-office/budget-transparency/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2680800",
+   "name": "Midland County Educational Service Agency",
+   "status": "found",
+   "pages": [
+    "https://www.midlandesa.org/",
+    "https://www.midlandesa.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Greg Crider",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.midlandesa.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Keister",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.midlandesa.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer McCormack",
+     "title": "Superintendent/Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.midlandesa.org/page/special-education",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Kevin Gosson",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.midlandesa.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Anthony Gates",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.midlandesa.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

@@ -4175,6 +4175,325 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3602310",
+   "name": "GLENS FALLS COMMON SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.abewing.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.abewing.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "3602880",
+   "name": "AMAGANSETT UNION FREE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aufsd.org/",
+    "https://www.aufsd.org/curriculum",
+    "https://www.aufsd.org/staff-pages"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3603030",
+   "name": "ANDOVER CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.andovercsd.org/",
+    "https://www.andovercsd.org/special-education",
+    "http://www.andovercsd.org/206410_2",
+    "https://www.andovercsd.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Julia Spencer",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.andovercsd.org/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Jacob Bannerman",
+     "title": "PE Teacher / Athletic Dir / Volleyball",
+     "where": "Andover Central School",
+     "source": "https://www.andovercsd.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3603060",
+   "name": "SCHENEVUS CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.schenevuscsd.org/",
+    "https://www.schenevuscsd.org/o/scsd/page/student-support-services",
+    "https://www.schenevuscsd.org/o/scsd/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Erin Goodlander",
+     "title": "Principal & Director of Student Services",
+     "where": "district",
+     "source": "https://www.schenevuscsd.org/o/scsd/page/student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3603240",
+   "name": "ARKPORT CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.arkportcsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3603630",
+   "name": "AVOCA CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.avocacsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.avocacsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "3603960",
+   "name": "BARKER CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.barkercsd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.barkercsd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "3604350",
+   "name": "BELFAST CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.belfastcsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.belfastcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3604370",
+   "name": "BELLEVILLE-HENDERSON CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bhpanthers.org/",
+    "https://www.bhpanthers.org/art-department",
+    "https://www.bhpanthers.org/departments",
+    "https://www.bhpanthers.org/leadership-team",
+    "https://www.bhpanthers.org/music-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3605010",
+   "name": "BOLTON CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.boltoncsd.org/",
+    "https://www.boltoncsd.org/board_of_education/policies/4000s_-_administration",
+    "https://www.boltoncsd.org/for_parents/student_support_services__special_education",
+    "https://www.boltoncsd.org/board_of_education/policies/5000s_-_non-_instructional__business_operations",
+    "https://www.boltoncsd.org/board_of_education/policies/8000s_-_instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3605220",
+   "name": "BRADFORD CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bradfordcsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3605370",
+   "name": "BRIDGEHAMPTON UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.bridgehampton.k12.ny.us/",
+    "https://www.bridgehampton.k12.ny.us/106433_2",
+    "https://www.bridgehampton.k12.ny.us/24069_4",
+    "https://www.bridgehampton.k12.ny.us/24071_4",
+    "https://www.bridgehampton.k12.ny.us/31463_1"
+   ],
+   "people": [
+    {
+     "name": "Brianna Covais",
+     "title": "Director for Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.bridgehampton.k12.ny.us/24071_4",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3605670",
+   "name": "BROOKFIELD CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.brookfieldcsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.brookfieldcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "3606360",
+   "name": "CANASERAGA CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.ccsdny.org/",
+    "https://www.ccsdny.org/29954_1",
+    "https://www.ccsdny.org/66357_3",
+    "https://www.ccsdny.org/66359_3",
+    "https://www.ccsdny.org/66362_3"
+   ],
+   "people": [
+    {
+     "name": "Dan Bishop",
+     "title": "Dignity Act coordinator",
+     "where": "district",
+     "source": "https://www.ccsdny.org/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3607050",
+   "name": "CHARLOTTE VALLEY CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.charlottevalleycs.org/",
+    "https://www.charlottevalleycs.org/Departments.aspx",
+    "https://www.charlottevalleycs.org/staffdirectory.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3607890",
+   "name": "CLYMER CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.clymercsd.org/",
+    "https://www.clymercsd.org/District/Department/10-Student-Services",
+    "https://www.clymercsd.org/District/Department/11-Board-of-Education",
+    "https://www.clymercsd.org/District/Department/13-Quick-Links/Portal/quick-links",
+    "https://www.clymercsd.org/District/Department/2-Business-Office"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3608100",
+   "name": "COLTON-PIERREPONT CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.cpcs.us/",
+    "https://www.cpcs.us/page/athletics-department",
+    "https://www.cpcs.us/page/director-of-pupil-services",
+    "https://www.cpcs.us/page/instructional-technology-plan",
+    "https://www.cpcs.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Craig Bogart",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.cpcs.us/page/athletics-department",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Rousell",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.cpcs.us/page/director-of-pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Burgess",
+     "title": "FOALS Coordinator",
+     "where": "district",
+     "source": "https://www.cpcs.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3608280",
+   "name": "COPENHAGEN CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.ccsknights.org/",
+    "https://www.ccsknights.org/departments",
+    "https://www.ccsknights.org/special-education",
+    "https://www.ccsknights.org/371421_2",
+    "https://www.ccsknights.org/371458_2"
+   ],
+   "people": [
+    {
+     "name": "Dr. Carolyn Widrick, Ed.D.",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.ccsknights.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3608610",
+   "name": "CROWN POINT CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://cpcsteam.org/",
+    "https://cpcsteam.org/special-education/",
+    "https://cpcsteam.org/district/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "John Swinton",
+     "title": "Athletic Director - Physical Education",
+     "where": "district",
+     "source": "https://cpcsteam.org/district/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

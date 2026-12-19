@@ -3970,6 +3970,340 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "1734110",
+   "name": "Riverview CCSD 2",
+   "status": "found",
+   "pages": [
+    "https://www.rgsting.org/",
+    "https://www.rgsting.org/explore-rgs/employee-directory"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Jamie Le",
+     "title": "Athletic Director",
+     "where": "Riverview Grade School",
+     "source": "https://www.rgsting.org/explore-rgs/employee-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1734170",
+   "name": "Robein SD 85",
+   "status": "found",
+   "pages": [
+    "https://www.robein.org/",
+    "https://www.robein.org/special-education.html"
+   ],
+   "people": [
+    {
+     "name": "Crystal Benes",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.robein.org/special-education.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1734380",
+   "name": "Rock Falls Twp HSD 301",
+   "status": "found",
+   "pages": [
+    "https://rfhs301.org/",
+    "https://rfhs301.org/",
+    "https://rfhs301.org/curriculum-guide/",
+    "https://rfhs301.org/student-services/",
+    "https://rfhs301.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Schreiner",
+     "title": "Special Education Coordinator",
+     "where": "Rock Falls Township High School",
+     "source": "https://rfhs301.org/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1734470",
+   "name": "Rockdale SD 84",
+   "status": "found",
+   "pages": [
+    "https://www.rockdale84.org/",
+    "https://www.rockdale84.org/page/curriculum",
+    "https://www.rockdale84.org/page/special-education",
+    "https://www.rockdale84.org/staff"
+   ],
+   "people": [
+    {
+     "name": "HANNAH KIRK",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.rockdale84.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1734590",
+   "name": "Rome CCSD 2",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rome2.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1734620",
+   "name": "Rondout SD 72",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rondout.org/",
+    "https://www.rondout.org/page/special-education-services-and-supports",
+    "https://www.rondout.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1734650",
+   "name": "Rooks Creek CCSD 425",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rookscreek.k12.il.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rookscreek.k12.il.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "1735190",
+   "name": "Salem CHSD 600",
+   "status": "thin_page",
+   "pages": [
+    "https://www.salemhigh.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.salemhigh.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "1735340",
+   "name": "Sandridge SD 172",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.d172.s-cook.k12.il.us/\", waiting until \"domcont"
+  },
+  {
+   "id": "1735400",
+   "name": "Saratoga CCSD 60C",
+   "status": "found",
+   "pages": [
+    "https://www.sd60c.org/",
+    "https://www.sd60c.org/curriculum",
+    "https://www.sd60c.org/departments",
+    "https://www.sd60c.org/special-services-home",
+    "http://www.sd60c.org/directory"
+   ],
+   "people": [
+    {
+     "name": "Katie Ranallo",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.sd60c.org/special-services-home",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1735770",
+   "name": "Selmaville CCSD 10",
+   "status": "none_listed",
+   "pages": [
+    "https://www.selmaville.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1735850",
+   "name": "Seneca Twp HSD 160",
+   "status": "found",
+   "pages": [
+    "https://www.senecahs.org/",
+    "https://www.senecahs.org/page/administration",
+    "https://www.senecahs.org/page/high-school-administration",
+    "https://www.senecahs.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Mr. Ted O'Boyle",
+     "title": "Athletic Director",
+     "where": "Seneca High School",
+     "source": "https://www.senecahs.org/page/high-school-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Jill Rockrohr",
+     "title": "Director of Special Education",
+     "where": "Seneca High School",
+     "source": "https://www.senecahs.org/page/high-school-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Rockrohr",
+     "title": "School Psychologist/Director of Special Services",
+     "where": "Seneca High School",
+     "source": "https://www.senecahs.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1736240",
+   "name": "Shirland CCSD 134",
+   "status": "none_listed",
+   "pages": [
+    "http://www.shirland134.org/",
+    "http://www.shirland134.org/?page_id=1416"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1736330",
+   "name": "Signal Hill SD 181",
+   "status": "none_listed",
+   "pages": [
+    "https://www.signalhill181.org/",
+    "https://www.signalhill181.org/page/administration",
+    "https://www.signalhill181.org/page/meet-our-administration",
+    "https://www.signalhill181.org/page/special-education",
+    "https://www.signalhill181.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1736510",
+   "name": "Smithton CCSD 130",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sccsd130.com/",
+    "https://www.sccsd130.com/page/administration",
+    "https://www.sccsd130.com/page/curriculum-information",
+    "https://www.sccsd130.com/page/student-services",
+    "https://www.sccsd130.com/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1736780",
+   "name": "South Pekin SD 137",
+   "status": "found",
+   "pages": [
+    "https://www.spgs.net/",
+    "https://www.spgs.net/documents/parents/special-education-rights/654746",
+    "https://www.spgs.net/staff"
+   ],
+   "people": [
+    {
+     "name": "TRACEY CANETE",
+     "title": "Special Ed Coordinator/Speech Teacher",
+     "where": "South Pekin Grade School",
+     "source": "https://www.spgs.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "MATTHEW KOSTER",
+     "title": "Jr. High Social Studies/Athletic Director",
+     "where": "South Pekin Grade School",
+     "source": "https://www.spgs.net/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1736840",
+   "name": "South Wilmington CCSD 74",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://roe.grundy.k12.il.us/\", waiting until \"domcontentlo"
+  },
+  {
+   "id": "1737020",
+   "name": "Spring Lake CCSD 606",
+   "status": "found",
+   "pages": [
+    "https://www.springlake606.org/",
+    "https://www.springlake606.org/page/contact-us",
+    "https://www.springlake606.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Tami Epkins",
+     "title": "Kindergarten/Head Teacher/Literacy Coordinator",
+     "where": "district",
+     "source": "https://www.springlake606.org/page/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1737050",
+   "name": "Spring Valley CCSD 99",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sv99.org/",
+    "https://www.sv99.org/district-office"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1737320",
+   "name": "St George CCSD 258",
+   "status": "found",
+   "pages": [
+    "https://www.sg258.org/",
+    "https://www.sg258.org/page/contact-us-student-parents",
+    "https://www.sg258.org/page/curriculum",
+    "https://www.sg258.org/page/student-support-services",
+    "https://www.sg258.org/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Hillary Hubert",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.sg258.org/page/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Hillary Hubert",
+     "title": "Director of Special Education and School Psychologist",
+     "where": "district",
+     "source": "https://www.sg258.org/page/student-support-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }
