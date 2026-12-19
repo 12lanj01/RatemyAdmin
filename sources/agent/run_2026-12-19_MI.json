@@ -4329,6 +4329,300 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2621390",
+   "name": "Leland Public School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.lelandpublicschool.com/\nCall log:\nnavigating to \"http://www.lelandpu"
+  },
+  {
+   "id": "2621420",
+   "name": "Les Cheneaux Community Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cedarvilletrojans.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2621810",
+   "name": "Alanson Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "http://www.alansonvikings.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2622260",
+   "name": "Mackinaw City Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://mackcity.k12.mi.us/",
+    "https://mackcity.k12.mi.us/our-district/administration/",
+    "https://mackcity.k12.mi.us/our-schools/music/",
+    "https://mackcity.k12.mi.us/our-district/staff-directory/",
+    "https://mackcity.k12.mi.us/our-schools/counselor/collegetechnical-school-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2622830",
+   "name": "Mar Lee School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.marleeschool.org/",
+    "https://www.marleeschool.org/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2623830",
+   "name": "Mid Peninsula School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mpswolverines.com/",
+    "https://www.mpswolverines.com/staff_directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2624540",
+   "name": "Moran Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.morantownshipschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2625350",
+   "name": "Tahquamenon Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.taschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2625780",
+   "name": "North Huron School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhuron.org/",
+    "https://www.nhuron.org/events?id=60254870"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2625920",
+   "name": "Northport Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://northportps.org/",
+    "https://northportps.org/board-of-education/michigan-education-evaluation-postings-and-assurances-teachers-administrators/",
+    "https://northportps.org/programs/curriculum-resources/",
+    "https://northportps.org/programs/curriculum-resources/personal-curriculum/",
+    "https://northportps.org/programs/special-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2626100",
+   "name": "Nottawa Community School",
+   "status": "found",
+   "pages": [
+    "https://www.nottawaschool.org/",
+    "https://www.nottawaschool.org/District/124-Untitled.html"
+   ],
+   "people": [
+    {
+     "name": "Amy Wheaton",
+     "title": "Title I Teacher/Title I Director",
+     "where": "district",
+     "source": "https://www.nottawaschool.org/District/124-Untitled.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Borkholder",
+     "title": "Bilingual Coordinator",
+     "where": "district",
+     "source": "https://www.nottawaschool.org/District/124-Untitled.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Brandye Schmitt",
+     "title": "Student Success Coordinator",
+     "where": "district",
+     "source": "https://www.nottawaschool.org/District/124-Untitled.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2626430",
+   "name": "Oneida Township S/D #3",
+   "status": "found",
+   "pages": [
+    "https://www.eatonresa.org//our-districts/strange-school-elementary/",
+    "https://www.eatonresa.org/how-we-help/curriculum-instructional-support/",
+    "https://www.eatonresa.org/what-we-offer/special-education/",
+    "https://www.eatonresa.org/pub/forms/contact-us",
+    "https://www.eatonresa.org/who-we-are/join-our-team/"
+   ],
+   "people": [
+    {
+     "name": "Harriett Dean",
+     "title": "Truancy Coordinator, Eaton RESA",
+     "where": "district",
+     "source": "https://www.eatonresa.org/who-we-are/join-our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2626490",
+   "name": "Onekama Consolidated Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ocs.manistee.org/",
+    "https://www.ocs.manistee.org/page/pre-k-to-grade-5-literacy-curriculum-and-benchmark-assessments",
+    "https://www.ocs.manistee.org/page/ocs-newsletter-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2626550",
+   "name": "Ontonagon Area School District",
+   "status": "found",
+   "pages": [
+    "https://www.oasd.k12.mi.us/",
+    "https://www.oasd.k12.mi.us/district/administration/",
+    "https://www.oasd.k12.mi.us/contact/",
+    "https://www.oasd.k12.mi.us/district/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Josh Drew",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.oasd.k12.mi.us/district/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2626940",
+   "name": "Dollar Bay-Tamarack City Area Schools",
+   "status": "found",
+   "pages": [
+    "https://www.dbschools.us/",
+    "https://www.dbschools.us/alumni-1",
+    "https://www.dbschools.us/staff-directory",
+    "https://www.dbschools.us/staff-directory-1"
+   ],
+   "people": [
+    {
+     "name": "Moilanen, Sara",
+     "title": "Athletic Director / Science Teacher",
+     "where": "district",
+     "source": "https://www.dbschools.us/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2627840",
+   "name": "Pentwater Public School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pentwaterschools.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2629190",
+   "name": "Powell Township Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://powellschool.com/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2629340",
+   "name": "Rapid River Public Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rapidriver.k12.mi.us/",
+    "https://www.rapidriver.k12.mi.us/for_staff/curriculum_crafter",
+    "https://www.rapidriver.k12.mi.us/staff_directory/administrative_staff",
+    "https://www.rapidriver.k12.mi.us/staff_directory/administrative_staff/dr__jay_kulbertis__superintendent",
+    "https://www.rapidriver.k12.mi.us/staff_directory/administrative_staff/lisa_boudreau__business_manager"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2629580",
+   "name": "Republic-Michigamme Schools",
+   "status": "found",
+   "pages": [
+    "https://sites.google.com/r-mschool.org/r-mschool",
+    "https://sites.google.com/r-mschool.org/r-mschool/staff/administration-office-staff",
+    "https://sites.google.com/r-mschool.org/r-mschool/staff/staff-directory",
+    "https://sites.google.com/r-mschool.org/r-mschool/staff/teacher-directory"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Harmon",
+     "title": "Special Education/Coordinator",
+     "where": "district",
+     "source": "https://sites.google.com/r-mschool.org/r-mschool/staff/teacher-directory",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Mr. Hendrickson",
+     "title": "Janitor/Bus Driver/A.D.",
+     "where": "district",
+     "source": "https://sites.google.com/r-mschool.org/r-mschool/staff/staff-directory",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2630360",
+   "name": "Rudyard Area Schools",
+   "status": "none_listed",
+   "pages": [
+    "https://rudyard.eupschools.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

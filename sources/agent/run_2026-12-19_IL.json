@@ -3675,6 +3675,301 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1731110",
+   "name": "Pekin CSD 303",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pekinhigh.net/",
+    "https://www.pekinhigh.net/page/bussing",
+    "https://www.pekinhigh.net/page/music",
+    "https://www.pekinhigh.net/o/district/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1731140",
+   "name": "Pembroke CCSD 259",
+   "status": "none_listed",
+   "pages": [
+    "https://www.psd259.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1731200",
+   "name": "Pennoyer SD 79",
+   "status": "found",
+   "pages": [
+    "https://www.pennoyerschool.org/",
+    "https://www.pennoyerschool.org/district/administration",
+    "https://www.pennoyerschool.org/district/curriculum/index",
+    "https://www.pennoyerschool.org/school/student-services/student-services",
+    "https://www.pennoyerschool.org/about/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Alicia Norgard",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.pennoyerschool.org/school/student-services/student-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1731560",
+   "name": "CCSD 204",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ccsd204.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1731620",
+   "name": "Pinckneyville CHSD 101",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pchspanthers.com/",
+    "https://www.pchspanthers.com/page/school-counseling-department",
+    "https://www.pchspanthers.com/page/school-social-work-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1731860",
+   "name": "Pleasant Hill SD 69",
+   "status": "none_listed",
+   "pages": [
+    "https://www.phill69.com/",
+    "https://www.phill69.com/page/curriculum-instruction-assessment",
+    "https://www.phill69.com/page/generalschooladministration",
+    "https://www.phill69.com/page/instruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1732090",
+   "name": "Potomac CUSD 10",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pgscardinals.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1732220",
+   "name": "Pontiac Twp HSD 90",
+   "status": "found",
+   "pages": [
+    "https://www.pontiac90.org/",
+    "https://www.pontiac90.org/academic-departments",
+    "https://www.pontiac90.org/administration",
+    "https://www.pontiac90.org/curriculum-guide",
+    "https://www.pontiac90.org/curriculum-guide-3"
+   ],
+   "people": [
+    {
+     "name": "Ms. Tera Graves",
+     "title": "LACC Director",
+     "where": "district",
+     "source": "https://www.pontiac90.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mr. John Neisler",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.pontiac90.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1732700",
+   "name": "Princeton HSD 500",
+   "status": "found",
+   "pages": [
+    "https://phs-il.org/",
+    "https://phs-il.org/15363-2/",
+    "https://phs-il.org/guidance/"
+   ],
+   "people": [
+    {
+     "name": "Sara Scruggs",
+     "title": "Social Emotional Learning Coordinator",
+     "where": "Princeton High School",
+     "source": "https://phs-il.org/guidance/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1733030",
+   "name": "Raccoon Cons SD 1",
+   "status": "none_listed",
+   "pages": [
+    "https://www.raccoonschool.org/",
+    "https://www.raccoonschool.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1733120",
+   "name": "Rankin CSD 98",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://rankin98.org/\nCall log:\nnavigating to \"http://rankin98.org/\", waiting un"
+  },
+  {
+   "id": "1733240",
+   "name": "Rantoul Township HSD 193",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rths193.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rths193.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "1733270",
+   "name": "Reavis Twp HSD 220",
+   "status": "found",
+   "pages": [
+    "https://www.reavisd220.org/",
+    "https://www.reavisd220.org/page/curriculum-assessment",
+    "https://www.reavisd220.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Jacklyn Hanik",
+     "title": "Director of Curriculum & Assessment",
+     "where": "Reavis High School",
+     "source": "https://www.reavisd220.org/page/curriculum-assessment",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1733390",
+   "name": "Rhodes SD 84-5",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rhodes.k12.il.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rhodes.k12.il.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "1733450",
+   "name": "Richland GSD 88A",
+   "status": "thin_page",
+   "pages": [
+    "https://www.d88a.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.d88a.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "1733510",
+   "name": "Richmond-Burton CHSD 157",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rbchs.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1733720",
+   "name": "Ridgewood CHSD 234",
+   "status": "found",
+   "pages": [
+    "https://www.d234.org/",
+    "https://www.d234.org/about-rhs/administration/",
+    "https://www.d234.org/about-rhs/development-and-training/",
+    "https://www.d234.org/directory/",
+    "https://www.d234.org/directory/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Robert St. John",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.d234.org/about-rhs/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Michael Maiorano",
+     "title": "Division Head of Special Education",
+     "where": "district",
+     "source": "https://www.d234.org/directory/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1733750",
+   "name": "Riley CCSD 18",
+   "status": "found",
+   "pages": [
+    "https://www.riley18.org/",
+    "https://www.riley18.org/page/special-education-riley",
+    "https://www.riley18.org/page/school",
+    "https://www.riley18.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Frank Vicari",
+     "title": "Principal/Athletic Director",
+     "where": "district",
+     "source": "https://www.riley18.org/page/school",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1733840",
+   "name": "River Grove SD 85-5",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rivergroveschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rivergroveschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "1734020",
+   "name": "Riverside-Brookfield Twp SD 208",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rbhs208.net/",
+    "https://www.rbhs208.net/academicdepartments",
+    "https://www.rbhs208.net/apps/pages/index.jsp?uREC_ID=247856&type=d",
+    "https://www.rbhs208.net/apps/pages/index.jsp?uREC_ID=247856&type=d&pREC_ID=581668",
+    "https://www.rbhs208.net/apps/pages/index.jsp?uREC_ID=247860&type=d&pREC_ID=572757"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

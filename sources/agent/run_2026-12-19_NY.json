@@ -3899,6 +3899,282 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.newdawnchsqueens.org/\nCall log:\nnavigating to \"http://www.newdawnchs"
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3601212",
+   "name": "VALENCE COLLEGE PREPARATORY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.valencecollegeprep.org/",
+    "https://www.valencecollegeprep.org/contact-us",
+    "https://www.valencecollegeprep.org/team"
+   ],
+   "people": [
+    {
+     "name": "Christina Buckley",
+     "title": "DIRECTOR OF DATA, ASSESSMENT, AND COMPLIANCE",
+     "where": "district",
+     "source": "https://www.valencecollegeprep.org/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Glendalee Diaz",
+     "title": "SPECIAL EDUCATION COORDINATOR",
+     "where": "district",
+     "source": "https://www.valencecollegeprep.org/team",
+     "confidence": "high"
+    },
+    {
+     "name": "Yesenia Reynoso",
+     "title": "ASSOCIATE DEAN OF STUDENTS & HIGH SCHOOL PLACEMENT COORDINATOR",
+     "where": "district",
+     "source": "https://www.valencecollegeprep.org/team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601213",
+   "name": "BRIDGE PREPARATORY CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bridgeprepcharter.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bridgeprepcharter.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3601214",
+   "name": "HELLENIC CLASSICAL CHARTER SCHOOL - STATEN ISLAND",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hccs-nys.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601216",
+   "name": "BUFFALO ACADEMY OF SCIENCE CHARTER SCHOOL II",
+   "status": "none_listed",
+   "pages": [
+    "https://buffsci.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601217",
+   "name": "GIRLS PREPARATORY CHARTER SCHOOL OF THE BRONX II",
+   "status": "thin_page",
+   "pages": [
+    "https://www.excellenceschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.excellenceschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3601218",
+   "name": "ZETA CHARTER SCHOOL - BRONX  MOUNT EDEN",
+   "status": "none_listed",
+   "pages": [
+    "https://zetaschools.org/",
+    "https://zetaschools.org/the-zeta-way/curriculum/",
+    "https://zetaschools.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601219",
+   "name": "ZETA CHARTER SCHOOL -  BRONX TREMONT PARK",
+   "status": "none_listed",
+   "pages": [
+    "https://zetaschools.org/",
+    "https://zetaschools.org/the-zeta-way/curriculum/",
+    "https://zetaschools.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601220",
+   "name": "WILDFLOWER NEW YORK CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wildflowerschools.org/ny/wildflowernewyorkcharterschool"
+   ],
+   "people": [],
+   "note": "title: '404 Error: Page Not Found'; text: 'ERROR: PAGE NOT FOUND 404 This page isn\u2019t available. Go to Homepage'"
+  },
+  {
+   "id": "3601221",
+   "name": "BRILLA CARITAS CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://brillaschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601222",
+   "name": "BRILLA PAX CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://brillaschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601223",
+   "name": "CAPITAL PREPARATORY BRONX CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://www.capitalprepbronx.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.capitalprepbronx.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3601224",
+   "name": "LAMAD ACADEMY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://lamadacademy.org/",
+    "https://lamadacademy.org/team/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Tirone",
+     "title": "Special Education Coordinator/Student Support Services",
+     "where": "district",
+     "source": "https://lamadacademy.org/team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601225",
+   "name": "RENAISSANCE CHARTER SCHOOL 2 (THE)",
+   "status": "found",
+   "pages": [
+    "https://rencharters.org/trcs-elmhurst/",
+    "https://rencharters.org/trcs-elmhurst/curriculum/",
+    "https://rencharters.org/trcs-elmhurst/student-support/",
+    "https://rencharters.org/trcs-elmhurst/contact-us/",
+    "https://rencharters.org/trcs-elmhurst/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Polizzi",
+     "title": "Director of Special Populations",
+     "where": "district",
+     "source": "https://rencharters.org/trcs-elmhurst/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Vreny Novillo",
+     "title": "Assessment Coordinator",
+     "where": "district",
+     "source": "https://rencharters.org/trcs-elmhurst/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Solivan",
+     "title": "Director of College and Career",
+     "where": "district",
+     "source": "https://rencharters.org/trcs-elmhurst/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Vazquez",
+     "title": "Leadership Coordinator",
+     "where": "district",
+     "source": "https://rencharters.org/trcs-elmhurst/staff-directory/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601226",
+   "name": "PRIMARY HALL PREPARATORY CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://www.primaryhall.org/"
+   ],
+   "people": [],
+   "note": "title: 'Website Offline'; text: 'Website Offline Please contact your website provider immediately.'"
+  },
+  {
+   "id": "3601227",
+   "name": "KIPP BEYOND CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://kippnyc.org/",
+    "https://kippnyc.org/give/leadership-council",
+    "https://kippnyc.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601228",
+   "name": "AMBER CHARTER SCHOOL INWOOD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ambercharter.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ambercharter.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3601229",
+   "name": "E MONROE NEW RENAISSANCE BASKETBALL",
+   "status": "thin_page",
+   "pages": [
+    "https://www.earlmonroeschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.earlmonroeschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "3601230",
+   "name": "ACHIEVEMENT FIRST LEGACY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.achievementfirst.org/",
+    "https://www.achievementfirst.org/about-us/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601231",
+   "name": "RICHMOND PREPARATORY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://integrationcharterschools.org/our-schools/richmond-prep/",
+    "https://integrationcharterschools.org/our-schools/richmond-prep/",
+    "https://integrationcharterschools.org/our-schools/richmond-prep/our-staff/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
