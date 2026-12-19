@@ -587,6 +587,231 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "4800263",
+   "name": "DRAW ACADEMY",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://drawacademy.org/\", waiting until \"domcontentloaded\""
+  },
+  {
+   "id": "4800278",
+   "name": "CROSSTIMBERS ACADEMY",
+   "status": "thin_page",
+   "pages": [
+    "https://ctacharter.com/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "4800284",
+   "name": "AMBASSADORS PREPARATORY ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://apagalv.org/",
+    "https://apagalv.org/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Eric Malveaux",
+     "title": "SPED Coordinator",
+     "where": "district",
+     "source": "https://apagalv.org/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800286",
+   "name": "LA FE PREPARATORY SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://lafeprep105644166.wordpress.com/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human\""
+  },
+  {
+   "id": "4800287",
+   "name": "TEXAS SCHOOL OF THE ARTS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.artsacademics.org/academies/tesa/",
+    "https://www.artsacademics.org/2026/08/17/tesa-student-participates-in-lone-star-leadership-academy/",
+    "https://www.artsacademics.org/academies/tesa/tesa-academics/",
+    "https://www.artsacademics.org/administration/",
+    "https://www.artsacademics.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801395",
+   "name": "STEPHEN F AUSTIN STATE UNIVERSITY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sfasu.edu/charter_school",
+    "https://www.sfasu.edu/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801417",
+   "name": "COMPASS ACADEMY CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "http://www.mycompassacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Not Found'; text: 'HTTP Status: 404 (not found)'"
+  },
+  {
+   "id": "4801418",
+   "name": "THE LAWSON ACADEMY",
+   "status": "thin_page",
+   "pages": [
+    "http://www.thelawsonacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "4801422",
+   "name": "MERIDIAN WORLD SCHOOL LLC",
+   "status": "found",
+   "pages": [
+    "https://www.mwschool.org/",
+    "https://www.mwschool.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Paige Bender",
+     "title": "Compliance Coordinator, Testing Coordinator, Title ...",
+     "where": "district",
+     "source": "https://www.mwschool.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4801429",
+   "name": "IMAGINE INTERNATIONAL ACADEMY OF NORTH TEXAS",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801433",
+   "name": "EXCELLENCE IN LEADERSHIP ACADEMY",
+   "status": "thin_page",
+   "pages": [
+    "https://www.elacharterschool.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.elacharterschool.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "4801435",
+   "name": "ELEANOR KOLITZ HEBREW LANGUAGE ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ekhla.org/",
+    "https://www.ekhla.org/apps/pages/index.jsp?uREC_ID=1554643&type=d&pREC_ID=1680358",
+    "https://www.ekhla.org/apps/pages/index.jsp?uREC_ID=1555030&type=d&pREC_ID=1680949"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801442",
+   "name": "MONTESSORI FOR ALL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.magnolia.montessoriforall.org/",
+    "https://www.magnolia.montessoriforall.org/leadership"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801443",
+   "name": "UTPB STEM ACADEMY",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ectorcountyisd.org/Domain/2592"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ectorcountyisd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "4801452",
+   "name": "IMAGINE LONE STAR INTERNATIONAL ACADEMY",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801454",
+   "name": "SAM HOUSTON STATE UNIVERSITY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shsu.edu/academics/colleges/education/charter-school/",
+    "https://www.shsu.edu/academics/colleges/education/charter-school/central-office.php",
+    "https://www.shsu.edu/offices-departments/academic-success/index.php",
+    "https://www.shsu.edu/offices-departments/career-success-center/index.php",
+    "https://www.shsu.edu/offices-departments/counseling-center/index.php"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801458",
+   "name": "GOODWATER MONTESSORI SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://goodwatermontessori.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801462",
+   "name": "BRIDGEWAY PREPARATORY ACADEMY",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_DATE_INVALID at http://www.bridgewaypreparatory.org/\nCall log:\nnavigating to \"http://www.bridge"
+  },
+  {
+   "id": "4801463",
+   "name": "YELLOWSTONE COLLEGE PREPARATORY",
+   "status": "none_listed",
+   "pages": [
+    "http://www.yellowstonecollegeprep.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801464",
+   "name": "LAKE GRANBURY ACADEMY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://lonestarsuccessacademy.com/",
+    "https://lonestarsuccessacademy.com/location/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

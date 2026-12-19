@@ -2400,6 +2400,54 @@
 "hasSup": false
 },
 {
+"st": "AZ",
+"lid": "0401015",
+"name": "Cochise County Accommodation School District (1001687)",
+"web": "http://www.newcrossroadsacademy.org/new-crossroads-academy",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0402190",
+"name": "Concho Elementary District (4160)",
+"web": "http://www.conchoschool.net",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0402460",
+"name": "Crown King Elementary District (4483)",
+"web": "http://crownkingesd.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "AZ",
+"lid": "0402480",
+"name": "Graham County Special Services (4217)",
+"web": "http://www.graham.az.gov/204/Education-Service-Agency",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "BI",
 "lid": "5900027",
 "name": "Flandreau Indian Boarding School",
@@ -4868,6 +4916,90 @@
 "ai"
 ],
 "schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691025",
+"name": "Placer County Office of Education",
+"web": "http://www.placercoe.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691028",
+"name": "San Benito County Office of Education",
+"web": "http://www.sbcoe.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691037",
+"name": "Shasta County Office of Education",
+"web": "http://www.shastacoe.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691041",
+"name": "Stanislaus County Office of Education",
+"web": "http://www.stancoe.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0691048",
+"name": "Yuba County Office of Education",
+"web": "http://www.yubacoe.org",
+"why": [
+"ai"
+],
+"schools": 4,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0600001",
+"name": "Acton-Agua Dulce Unified",
+"web": "http://www.aadusd.k12.ca.us",
+"why": [
+"ai"
+],
+"schools": 3,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0603610",
+"name": "Baker Valley Unified",
+"web": "http://www.baker.k12.ca.us",
+"why": [
+"ai"
+],
+"schools": 3,
 "blockedSchools": 0,
 "hasSup": false
 },
@@ -9076,6 +9208,18 @@
 "lid": "1717160",
 "name": "Gower SD 62",
 "web": "http://www.gower62.com",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1719080",
+"name": "Twp HSD 113",
+"web": "http://www.dist113.org",
 "why": [
 "ai"
 ],
@@ -14832,6 +14976,30 @@
 "hasSup": false
 },
 {
+"st": "MN",
+"lid": "2700079",
+"name": "Region 10-Southeast Service Coop",
+"web": "http://www.ssc.coop",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MN",
+"lid": "2791463",
+"name": "Minnesota Service Cooperatives",
+"web": "http://www.mnservcoop.org/",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "MO",
 "lid": "2929280",
 "name": "ST. LOUIS CITY",
@@ -15856,6 +16024,18 @@
 "lid": "2921030",
 "name": "MIRABILE C-1",
 "web": "http://mirabilec1.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MO",
+"lid": "2932493",
+"name": "UNIVERSITY OF MO - COLUMBIA",
+"web": "http://education.missouri.edu/mizzou-academy/",
 "why": [
 "ai"
 ],
@@ -18985,6 +19165,18 @@
 },
 {
 "st": "NJ",
+"lid": "3401620",
+"name": "Berlin Township School District",
+"web": "http://www.btwpschools.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
 "lid": "3404140",
 "name": "East Greenwich Township School District",
 "web": "http://www.eastgreenwich.k12.nj.us",
@@ -21816,6 +22008,30 @@
 "hasSup": false
 },
 {
+"st": "NY",
+"lid": "3600958",
+"name": "ST. HOPE LEADERSHIP ACADEMY CHARTER SCHOOL",
+"web": "http://www.sthopeleadershipacademy.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3600960",
+"name": "MOTT HAVEN ACADEMY CHARTER SCHOOL",
+"web": "http://www.havenacademy.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OH",
 "lid": "3904380",
 "name": "Columbus City Schools District",
@@ -24004,6 +24220,54 @@
 "lid": "3900097",
 "name": "Summit Academy Community School Alternative Learners -Xenia",
 "web": "http://summitacademies.org/schools/xenia-elementary/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3900113",
+"name": "ReGeneration Schools Avondale Elementary",
+"web": "http://www.regenerationschools.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3900138",
+"name": "Wildwood Environmental Academy",
+"web": "http://www.wildwoodisgreen.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3900145",
+"name": "Tomorrow Center",
+"web": "http://thetomorrowcenter.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3900146",
+"name": "The Unlimited Classroom dba Valley Virtual Remote Learning A",
+"web": "http://valleyvirtual.org",
 "why": [
 "ai"
 ],
@@ -27300,6 +27564,114 @@
 "hasSup": false
 },
 {
+"st": "PA",
+"lid": "4200849",
+"name": "Propel CS-Northside",
+"web": "http://www.propelschools.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200851",
+"name": "Mastery CS-Gratz Campus",
+"web": "http://www.masterycharter.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200855",
+"name": "Universal Vare CS",
+"web": "http://www.universalcompanies.org/E.VARE.html",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200856",
+"name": "Universal Audenried CS",
+"web": "http://universalfamilyofschools.org/our-schools/universal-audenried-charter-high",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200857",
+"name": "Chester Charter Scholars Academy CS",
+"web": "http://www.ccsascholars.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200862",
+"name": "Mastery CS-Cleveland Elementary",
+"web": "http://www.masterycharter.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200863",
+"name": "The Philadelphia CS for Arts and Sciences at HR Edmunds",
+"web": "http://stringtheoryschools.wix.com/arts-and-sciences",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200866",
+"name": "Universal Creighton CS",
+"web": "http://www.universalcompanies.org/CREIGHTON.html",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4200874",
+"name": "Mastery CS-Francis D. Pastorius Elementary",
+"web": "http://www.masterycharter.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "SC",
 "lid": "4501440",
 "name": "Charleston 01",
@@ -30466,6 +30838,78 @@
 "schools": 1,
 "blockedSchools": 0,
 "hasSup": true
+},
+{
+"st": "TX",
+"lid": "4800278",
+"name": "CROSSTIMBERS ACADEMY",
+"web": "http://ctacharter.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "TX",
+"lid": "4800286",
+"name": "LA FE PREPARATORY SCHOOL",
+"web": "http://lafeprep105644166.wordpress.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4801417",
+"name": "COMPASS ACADEMY CHARTER SCHOOL",
+"web": "http://www.mycompassacademy.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4801418",
+"name": "THE LAWSON ACADEMY",
+"web": "http://www.thelawsonacademy.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4801433",
+"name": "EXCELLENCE IN LEADERSHIP ACADEMY",
+"web": "http://www.elacharterschool.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4801443",
+"name": "UTPB STEM ACADEMY",
+"web": "http://www.utpbstemacademy.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
 },
 {
 "st": "UT",

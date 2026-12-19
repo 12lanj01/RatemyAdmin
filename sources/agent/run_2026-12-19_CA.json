@@ -704,6 +704,345 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0691025",
+   "name": "Placer County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "http://www.placercoe.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: ''"
+  },
+  {
+   "id": "0691028",
+   "name": "San Benito County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sbcoe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sbcoe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0691032",
+   "name": "San Luis Obispo County Office of Education",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.slocoe.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "0691035",
+   "name": "Santa Clara County Office of Education",
+   "status": "found",
+   "pages": [
+    "https://www.sccoe.org/Pages/home.aspx",
+    "https://www.sccoe.org/depts/Pages/default.aspx",
+    "https://www.sccoe.org/news/NR/Pages/AASA-Women-in-School-Leadership-Award.aspx",
+    "https://www.sccoe.org/directories/Pages/StaffDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Almazan, Imee",
+     "title": "Coord-Migrant Ed",
+     "where": "district",
+     "source": "https://www.sccoe.org/directories/Pages/StaffDirectory.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0691036",
+   "name": "Santa Cruz County Office of Education",
+   "status": "none_listed",
+   "pages": [
+    "https://santacruzcoe.org/",
+    "https://santacruzcoe.org/business-services/california-school-based-medi-cal-administrative-activities-smaa/",
+    "https://santacruzcoe.org/educational-services/curriculum-instruction/",
+    "https://santacruzcoe.org/educational-services/curriculum-instruction/professional-development/",
+    "https://santacruzcoe.org/student-services/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0691037",
+   "name": "Shasta County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.shastacoe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.shastacoe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0691041",
+   "name": "Stanislaus County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.stancoe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.stancoe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0691046",
+   "name": "Tuolumne County Superintendent of Schools",
+   "status": "found",
+   "pages": [
+    "https://www.tcsos.us/",
+    "https://www.tcsos.us/selpa/",
+    "https://www.tcsos.us/services/student-support/",
+    "https://www.tcsos.us/resources/imc/",
+    "https://www.tcsos.us/schools/county-wide-directory/"
+   ],
+   "people": [
+    {
+     "name": "Stacy Wheat, Ed.D.",
+     "title": "Executive Director",
+     "where": "district",
+     "source": "https://www.tcsos.us/selpa/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0691048",
+   "name": "Yuba County Office of Education",
+   "status": "thin_page",
+   "pages": [
+    "https://www.yubacoe.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.yubacoe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0691111",
+   "name": "San Francisco County Office of Education",
+   "status": "found",
+   "pages": [
+    "https://www.sfusd.edu/",
+    "https://www.sfusd.edu/about-sfusd/our-team",
+    "https://www.sfusd.edu/learning/curriculum",
+    "https://www.sfusd.edu/services/student-services",
+    "https://www.sfusd.edu/services/student-support-programs"
+   ],
+   "people": [
+    {
+     "name": "Michele McAdams",
+     "title": "District Section 504 Coordinator",
+     "where": "district",
+     "source": "https://www.sfusd.edu/about-sfusd/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "WADE KING-GALLMAN",
+     "title": "Wellness Coordinator",
+     "where": "Phillip and Sala Burton High School",
+     "source": "https://www.sfusd.edu/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0600001",
+   "name": "Acton-Agua Dulce Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.aadusd.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.aadusd.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0600018",
+   "name": "Mountain Valley Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mvusd.us/",
+    "https://www.mvusd.us/departments",
+    "https://www.mvusd.us/departments/cafeteria",
+    "https://www.mvusd.us/departments/transportation"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600026",
+   "name": "El Tejon Unified",
+   "status": "found",
+   "pages": [
+    "https://www.el-tejon.k12.ca.us/",
+    "https://www.el-tejon.k12.ca.us/departments",
+    "https://www.el-tejon.k12.ca.us/our-administration",
+    "https://www.el-tejon.k12.ca.us/student-support",
+    "https://www.el-tejon.k12.ca.us/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Lauren Webb",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.el-tejon.k12.ca.us/our-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Pamela Childs",
+     "title": "Program Secretary, CALPADS & MAA Coordinator",
+     "where": "district",
+     "source": "https://www.el-tejon.k12.ca.us/our-administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0600038",
+   "name": "Mattole Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/site/mattoleunified/",
+    "https://sites.google.com/site/mattoleunified/curriculum-maps---scope-and-sequence"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600042",
+   "name": "Warner Unified",
+   "status": "none_listed",
+   "pages": [
+    "https://www.warnerusd.net/",
+    "https://www.warnerusd.net/page/special-education-program"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0600046",
+   "name": "Gonzales Unified",
+   "status": "found",
+   "pages": [
+    "https://www.gonzalesusd.net/",
+    "https://www.gonzalesusd.net/apps/pages/index.jsp?uREC_ID=3605079&type=d&pREC_ID=2407360",
+    "https://www.gonzalesusd.net/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Ivan Alvarez",
+     "title": "Director of Special Ed & Support Services",
+     "where": "district",
+     "source": "https://www.gonzalesusd.net/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Candice Camacho",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.gonzalesusd.net/apps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602070",
+   "name": "Alpine County Unified",
+   "status": "found",
+   "pages": [
+    "https://www.alpinestudents.org/",
+    "https://www.alpinestudents.org/",
+    "https://www.alpinestudents.org/District/1417-Special-Education-Overview.html",
+    "https://www.alpinestudents.org/District/47-Student-Support-Services.html",
+    "https://www.alpinestudents.org/District/49-Untitled.html"
+   ],
+   "people": [
+    {
+     "name": "Bill Roderick",
+     "title": "SELPA Director, Tahoe-Alpine SELPA; ACOE/ACUSD Director of Special Education",
+     "where": "district",
+     "source": "https://www.alpinestudents.org/District/1417-Special-Education-Overview.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Bill Roderick",
+     "title": "Director of Student Support Services and SELPA Director",
+     "where": "district",
+     "source": "https://www.alpinestudents.org/District/47-Student-Support-Services.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Bill Roderick",
+     "title": "Executive Director of Human Resources, Student Services and SELPA",
+     "where": "district",
+     "source": "https://www.alpinestudents.org/District/49-Untitled.html",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Hannah Bonano",
+     "title": "Director of Early Learning",
+     "where": "district",
+     "source": "https://www.alpinestudents.org/District/49-Untitled.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Katia Colorado",
+     "title": "Community/Native Liaison & Foster Youth Services Coordinating Program Coordinator",
+     "where": "district",
+     "source": "https://www.alpinestudents.org/District/49-Untitled.html",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0603180",
+   "name": "Armona Union Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.auesd.com/en-US"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0603480",
+   "name": "Auburn Union Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.auburn.k12.ca.us/",
+    "https://www.auburn.k12.ca.us/Departments/Business-Services/Auburn-Union-School-District-Property-7-11-Committee/index.html",
+    "https://www.auburn.k12.ca.us/Departments/Business-Services/Public-Notices-and-Bids/index.html",
+    "https://www.auburn.k12.ca.us/Departments/Business-Services/index.html",
+    "https://www.auburn.k12.ca.us/Departments/Child-Nutrition-Services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0603610",
+   "name": "Baker Valley Unified",
+   "status": "thin_page",
+   "pages": [
+    "https://www.baker.k12.ca.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.baker.k12.ca.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
   }
  ]
 }

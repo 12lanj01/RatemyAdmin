@@ -887,6 +887,549 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3405670",
+   "name": "Frelinghuysen Township School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.frelinghuysenschool.org/\", waiting until \"domco"
+  },
+  {
+   "id": "3407710",
+   "name": "Island Heights School District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.islandheights.k12.nj.us/\", waiting until \"domco"
+  },
+  {
+   "id": "3480361",
+   "name": "Salem County Special Services School District",
+   "status": "none_listed",
+   "pages": [
+    "http://scsssd.org/",
+    "https://scsssd.org/about-contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3480370",
+   "name": "Henry Hudson Regional School District",
+   "status": "found",
+   "pages": [
+    "http://www.henryhudsonreg.k12.nj.us/",
+    "https://hhrs.tridistrict.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Brian Gates",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "https://hhrs.tridistrict.org/apps/staff/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Justin Grimes",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://hhrs.tridistrict.org/apps/staff/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3400720",
+   "name": "Allamuchy Township School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aes.k12.nj.us/",
+    "http://www.aes.k12.nj.us/our-district/administration-and-leadership-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3401620",
+   "name": "Berlin Township School District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.btwpschools.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'www.btwpschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3402550",
+   "name": "Byram Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.byramschools.org/",
+    "http://www.byramschools.org/our-district/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Ms. Catherine Porter",
+     "title": "Exec. Director of Curriculum, Instruction, & Technology",
+     "where": "district",
+     "source": "http://www.byramschools.org/our-district/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Carrie Gilbert",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "http://www.byramschools.org/our-district/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3402670",
+   "name": "Camden County Technical School District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3402910",
+   "name": "Central Regional School District",
+   "status": "found",
+   "pages": [
+    "https://www.centralreg.k12.nj.us/",
+    "https://www.centralreg.k12.nj.us/page/administration-district",
+    "https://www.centralreg.k12.nj.us/page/curriculum-instruction",
+    "https://www.centralreg.k12.nj.us/page/departments"
+   ],
+   "people": [
+    {
+     "name": "Dr. Laura Venello",
+     "title": "Director of Student Programs",
+     "where": "district",
+     "source": "https://www.centralreg.k12.nj.us/page/administration-district",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Matthew Carey",
+     "title": "Interim Director of Special Education",
+     "where": "district",
+     "source": "https://www.centralreg.k12.nj.us/page/administration-district",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Jillian Hawtin",
+     "title": "Assistant Director of Curriculum for English, Social Studies, World Language, Art, and Music",
+     "where": "district",
+     "source": "https://www.centralreg.k12.nj.us/page/administration-district",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Michele Shedlock",
+     "title": "Assistant Director of Curriculum for Math, Science, Digital Media Arts (DMA), Technology, and Business",
+     "where": "district",
+     "source": "https://www.centralreg.k12.nj.us/page/administration-district",
+     "confidence": "high"
+    },
+    {
+     "name": "Adrienne Cangelosi-Schafer",
+     "title": "Assistant Director of Student Performance",
+     "where": "district",
+     "source": "https://www.centralreg.k12.nj.us/page/administration-district",
+     "confidence": "high"
+    },
+    {
+     "name": "John Scran",
+     "title": "Athletic Director/ Nursing Supervisor",
+     "where": "district",
+     "source": "https://www.centralreg.k12.nj.us/page/administration-district",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Laura Venello",
+     "title": "Director of Special Services and Academic Programs",
+     "where": "district",
+     "source": "https://www.centralreg.k12.nj.us/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Jillian Hawtin",
+     "title": "Asst. Director of ELA, Social Studies, Art, Music, and World Language",
+     "where": "district",
+     "source": "https://www.centralreg.k12.nj.us/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Michele Shedlock",
+     "title": "Asst. Director of Math, Science, DMA, Technology, and Business",
+     "where": "district",
+     "source": "https://www.centralreg.k12.nj.us/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Adrienne Cangelosi",
+     "title": "Supervisor of Student Performance (Guidance)",
+     "where": "district",
+     "source": "https://www.centralreg.k12.nj.us/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. John Scran",
+     "title": "District - Physical Education, Health, Athletic Director, and Nurses",
+     "where": "district",
+     "source": "https://www.centralreg.k12.nj.us/page/curriculum-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3403390",
+   "name": "Closter Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.closterschools.org/",
+    "https://www.closterschools.org/staff-directory",
+    "https://www.closterschools.org/curriculum",
+    "https://www.closterschools.org/departments",
+    "https://www.closterschools.org/our-administration"
+   ],
+   "people": [
+    {
+     "name": "Lori Cohen",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.closterschools.org/our-administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Joanne Iyo",
+     "title": "STEM/Technology Coordinator",
+     "where": "Hillside Elementary School",
+     "source": "https://www.closterschools.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3404770",
+   "name": "Englewood Cliffs School District",
+   "status": "found",
+   "pages": [
+    "https://www.englewoodcliffs.org/",
+    "http://www.englewoodcliffs.org/apps/pages/index.jsp?uREC_ID=1581932&type=d&pREC_ID=1709385",
+    "https://www.englewoodcliffs.org/apps/departments/index.jsp?show=CLU",
+    "https://www.englewoodcliffs.org/apps/departments/index.jsp?show=MDE",
+    "https://www.englewoodcliffs.org/apps/pages/index.jsp?uREC_ID=1580612&type=d"
+   ],
+   "people": [
+    {
+     "name": "Ms. Jaclyn Auriemma",
+     "title": "Supervisor of Curriculum & Instructional Support",
+     "where": "district",
+     "source": "https://www.englewoodcliffs.org/apps/pages/index.jsp?uREC_ID=1580612&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Dawn Smith",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.englewoodcliffs.org/apps/pages/index.jsp?uREC_ID=1580612&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3407770",
+   "name": "Jamesburg Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.jamesburg.org/",
+    "http://www.jamesburg.org/link-one/administration"
+   ],
+   "people": [
+    {
+     "name": "Mike Donnelly",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "http://www.jamesburg.org/link-one/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Dunk",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "http://www.jamesburg.org/link-one/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3407950",
+   "name": "Keyport School District",
+   "status": "found",
+   "pages": [
+    "https://www.kpsdschools.org/",
+    "https://www.kpsdschools.org/staff?page_no=2",
+    "https://www.kpsdschools.org/staff",
+    "https://www.kpsdschools.org/page/curriculum-instruction",
+    "https://www.kpsdschools.org/page/special-education-parent-advisory-group-sepag"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Woit",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.kpsdschools.org/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Gross",
+     "title": "Supervisor of Mathematics / Athletic Director",
+     "where": "district",
+     "source": "https://www.kpsdschools.org/staff?page_no=2",
+     "confidence": "high"
+    },
+    {
+     "name": "Alyssa Buttacavole",
+     "title": "Supervisor of Early Childhood Education",
+     "where": "Central School",
+     "source": "https://www.kpsdschools.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3409420",
+   "name": "Manasquan School District",
+   "status": "found",
+   "pages": [
+    "https://www.manasquanschools.org/",
+    "http://www.manasquanschools.org/contact-us/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Donald Bramley",
+     "title": "Supervisor of Athletics",
+     "where": "Manasquan High School",
+     "source": "http://www.manasquanschools.org/contact-us/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Cindy Cimino",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "http://www.manasquanschools.org/contact-us/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Richard Coppola",
+     "title": "Supervisor of Instruction",
+     "where": "district",
+     "source": "http://www.manasquanschools.org/contact-us/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3412180",
+   "name": "Old Tappan Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.oldtappanschools.org/",
+    "http://www.oldtappanschools.org/dept/special_services/cst_staff",
+    "http://www.oldtappanschools.org/administration/superintendent_s_office/superintendent_s_staff",
+    "https://www.oldtappanschools.org/administration",
+    "https://www.oldtappanschools.org/administration/board_of_education"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Polizotto",
+     "title": "Supervisor Child Study Team/Special Education/Pupil Support",
+     "where": "district",
+     "source": "http://www.oldtappanschools.org/dept/special_services/cst_staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Laura Sullivan",
+     "title": "Supervisor of Instruction for Curriculum and Educational Technology",
+     "where": "district",
+     "source": "http://www.oldtappanschools.org/administration/superintendent_s_office/superintendent_s_staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3413890",
+   "name": "River Edge School District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.riveredgeschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3414880",
+   "name": "Shamong Township School District",
+   "status": "found",
+   "pages": [
+    "https://www.shamongschools.org/",
+    "https://www.shamongschools.org/page/contact-us",
+    "https://www.shamongschools.org/page/curriculum",
+    "https://www.shamongschools.org/page/pupil-services",
+    "https://www.shamongschools.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Laura Hoffman",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.shamongschools.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Laura Hoffman",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.shamongschools.org/page/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Sandra Knowles",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.shamongschools.org/page/pupil-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Sandra Knowles",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.shamongschools.org/page/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3416260",
+   "name": "Totowa Public School District",
+   "status": "found",
+   "pages": [
+    "https://www.totowa.k12.nj.us/",
+    "http://www.totowa.k12.nj.us/contact/",
+    "http://www.totowa.k12.nj.us/Faculty/?location=District",
+    "https://www.totowa.k12.nj.us/Faculty/",
+    "https://www.totowa.k12.nj.us/emergency-virtual-remote-instruction-programs/"
+   ],
+   "people": [
+    {
+     "name": "Lauren Terranova",
+     "title": "Director of Special Education",
+     "where": "Washington Park School",
+     "source": "http://www.totowa.k12.nj.us/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Timothy Tracy",
+     "title": "Supervisor of Curriculum and Instruction",
+     "where": "district",
+     "source": "http://www.totowa.k12.nj.us/contact/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3417010",
+   "name": "Washington Boro School District",
+   "status": "found",
+   "pages": [
+    "https://www.washboroschools.org/",
+    "https://www.washboroschools.org/our-district/staff-directory/index",
+    "http://www.washboroschools.org/departments/communications/index",
+    "https://www.washboroschools.org/departments/business-finance/index",
+    "https://www.washboroschools.org/departments/communications/index"
+   ],
+   "people": [
+    {
+     "name": "Dr. Samantha Bahna",
+     "title": "Supervisor of Instruction & Innovation",
+     "where": "Memorial School",
+     "source": "https://www.washboroschools.org/our-district/staff-directory/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Richard Van Dien",
+     "title": "Coordinator of Social Emotional / Behavioral Programs (SEB)",
+     "where": "Memorial School",
+     "source": "https://www.washboroschools.org/our-district/staff-directory/index",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3400022",
+   "name": "Marion P. Thomas Charter School",
+   "status": "found",
+   "pages": [
+    "https://www.mptcs.org/",
+    "http://www.mptcs.org/our-village/leadership-team"
+   ],
+   "people": [
+    {
+     "name": "Mr. John Gamble",
+     "title": "Director K-8 Math & Testing",
+     "where": "district",
+     "source": "http://www.mptcs.org/our-village/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Melissa McLain",
+     "title": "Supervisor K-12 Science & Innovation",
+     "where": "district",
+     "source": "http://www.mptcs.org/our-village/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Pia Moore",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "http://www.mptcs.org/our-village/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Tiffany Wilson",
+     "title": "Director of K-8 Humanities",
+     "where": "district",
+     "source": "http://www.mptcs.org/our-village/leadership-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Carla Wynter-Darius",
+     "title": "Supervisor of Pre-K",
+     "where": "district",
+     "source": "http://www.mptcs.org/our-village/leadership-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

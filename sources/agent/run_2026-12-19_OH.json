@@ -559,6 +559,291 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3900100",
+   "name": "Cliff Park High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cliffparkhigh.org/",
+    "https://www.cliffparkhigh.org/leadership-2/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900101",
+   "name": "Marshall High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.marshallhs.org/",
+    "https://www.marshallhs.org/leadership-2/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900102",
+   "name": "Constellation Schools: Lorain Community Elementary",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://loraincommunityelementary.constellationschools.com/\nCall log:\nnavigating"
+  },
+  {
+   "id": "3900103",
+   "name": "Constellation Schools: Elyria Community",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://elyriacommunity.constellationschools.com/\nCall log:\nnavigating to \"http:"
+  },
+  {
+   "id": "3900104",
+   "name": "YB Columbus Community School",
+   "status": "none_listed",
+   "pages": [
+    "https://ybccs.org/",
+    "https://ybccs.org/leadership/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900105",
+   "name": "Constellation Schools: Westpark Community Elementary",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://westparkcommunityelementary.constellationschools.com/\nCall log:\nnavigati"
+  },
+  {
+   "id": "3900107",
+   "name": "Washington Park Community School",
+   "status": "none_listed",
+   "pages": [
+    "https://wpcsoh.org/",
+    "https://wpcsoh.org/about/team",
+    "https://wpcsoh.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900109",
+   "name": "Summit Academy Community School Alternative Learners-Lorain",
+   "status": "none_listed",
+   "pages": [
+    "https://summitacademies.org/lorain/",
+    "https://summitacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900113",
+   "name": "ReGeneration Schools Avondale Elementary",
+   "status": "thin_page",
+   "pages": [
+    "http://www.regenerationschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "3900117",
+   "name": "The Autism Academy Of Learning",
+   "status": "none_listed",
+   "pages": [
+    "https://theautismacademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900118",
+   "name": "TRECA Digital Academy",
+   "status": "found",
+   "pages": [
+    "https://treca.org/",
+    "https://treca.org/our-instructional-design",
+    "https://treca.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Kristina McLaughlin",
+     "title": "Assistant Director of Curriculum and CTE",
+     "where": "district",
+     "source": "https://treca.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Simpkins",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://treca.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Day",
+     "title": "Special Needs Coordinator HS",
+     "where": "district",
+     "source": "https://treca.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Taali Monnin",
+     "title": "English Learner Coordinator",
+     "where": "district",
+     "source": "https://treca.org/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mandy Pichiotino",
+     "title": "Student Engagement Coordinator",
+     "where": "district",
+     "source": "https://treca.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ty Hoyles",
+     "title": "SAFE Coordinator",
+     "where": "district",
+     "source": "https://treca.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900119",
+   "name": "Innovation Academy West",
+   "status": "none_listed",
+   "pages": [
+    "https://www.iawedu.org/",
+    "https://www.iawedu.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900121",
+   "name": "Hamilton Cnty Math & Science",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hcmsa.net/",
+    "http://www.hcmsa.net/apps/departments/index.jsp?show=TDE",
+    "https://www.hcmsa.net/apps/departments/index.jsp?show=ATH",
+    "https://www.hcmsa.net/apps/departments/index.jsp?show=CLU",
+    "https://www.hcmsa.net/apps/pages/index.jsp?uREC_ID=190823&type=d&pREC_ID=398586"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900123",
+   "name": "Sciotoville Community School",
+   "status": "found",
+   "pages": [
+    "https://www.easttartans.org/",
+    "https://www.easttartans.org/apps/pages/index.jsp?uREC_ID=4445102&type=d",
+    "https://www.easttartans.org/apps/contact",
+    "https://www.easttartans.org/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Jesse Cook",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.easttartans.org/apps/pages/index.jsp?uREC_ID=4445102&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Adam Bailey",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.easttartans.org/apps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900127",
+   "name": "Glass City Academy",
+   "status": "found",
+   "pages": [
+    "https://www.glasscityacademy.org/",
+    "https://www.glasscityacademy.org/district-office"
+   ],
+   "people": [
+    {
+     "name": "Kerry Sebring",
+     "title": "STUDENT SERVICES COORDINATOR",
+     "where": "district",
+     "source": "https://www.glasscityacademy.org/district-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900129",
+   "name": "Pathway School of Discovery",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/pathway-school-of-discovery",
+    "https://www.nhaschools.com/schools/pathway-school-of-discovery/leadership",
+    "https://www.nhaschools.com/schools/pathway-school-of-discovery/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900130",
+   "name": "Alliance Academy of Cincinnati",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/alliance-academy-of-cincinnati",
+    "https://www.nhaschools.com/schools/alliance-academy-of-cincinnati/leadership",
+    "https://www.nhaschools.com/schools/alliance-academy-of-cincinnati/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900138",
+   "name": "Wildwood Environmental Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wildwoodisgreen.com/"
+   ],
+   "people": [],
+   "note": "title: 'Reconnect Your Domain | Wix.com'; text: \"Create a Website This domain isn't connected to a site If this domain is yours, head to the Domains page in your Wix dashboard. Dreaming of your own domain? Cla\""
+  },
+  {
+   "id": "3900145",
+   "name": "Tomorrow Center",
+   "status": "thin_page",
+   "pages": [
+    "http://thetomorrowcenter.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "3900146",
+   "name": "The Unlimited Classroom dba Valley Virtual Remote Learning A",
+   "status": "thin_page",
+   "pages": [
+    "https://valleyvirtual.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'valleyvirtual.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
   }
  ]
 }
