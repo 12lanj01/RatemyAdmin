@@ -2701,6 +2701,320 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3601125",
+   "name": "FAMILY LIFE ACADEMY CHARTER SCHOOL III",
+   "status": "none_listed",
+   "pages": [
+    "https://www.flacsnyc.com/",
+    "https://www.flacsnyc.com/apps/contact/",
+    "https://www.flacsnyc.com/apps/pages/index.jsp?uREC_ID=2001078&type=d&pREC_ID=2093203",
+    "https://www.flacsnyc.com/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601127",
+   "name": "BRONX CHARTER SCHOOL FOR BETTER LEARNING II",
+   "status": "thin_page",
+   "pages": [
+    "https://www.bronxbetterlearning.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.bronxbetterlearning.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "3601129",
+   "name": "ROSALYN YALOW CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://yalowcharter.org/",
+    "https://yalowcharter.org/about/curriculum/",
+    "https://yalowcharter.org/about/leadership/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601130",
+   "name": "NEW VENTURES CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://integrationcharterschools.org/our-schools/new-ventures/",
+    "https://integrationcharterschools.org/our-schools/new-ventures/",
+    "https://integrationcharterschools.org/our-schools/new-ventures/our-staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601131",
+   "name": "SOUTH BRONX EARLY COLLEGE ACADEMY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sbecacs.org/",
+    "https://www.sbecacs.org/apps/pages/index.jsp?uREC_ID=4397450&type=d&pREC_ID=2617798",
+    "https://www.sbecacs.org/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601132",
+   "name": "SOUTH BRONX CLASSICAL CHARTER SCHOOL III",
+   "status": "none_listed",
+   "pages": [
+    "https://classicalcharterschools.org/",
+    "https://classicalcharterschools.org/about/blog/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601134",
+   "name": "BROOKLYN PROSPECT CHARTER SCHOOL - CSD 13.2",
+   "status": "found",
+   "pages": [
+    "https://www.brooklynprospect.org/",
+    "https://www.brooklynprospect.org/our-leadership/",
+    "https://www.brooklynprospect.org/contact/",
+    "https://www.brooklynprospect.org/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Marchena",
+     "title": "DIRECTOR OF STEAM, CLINTON HILL MIDDLE SCHOOL",
+     "where": "Clinton Hill Middle School",
+     "source": "https://www.brooklynprospect.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mari Watson",
+     "title": "DIRECTOR OF AFTERSCHOOL AND EXTENDED-DAY PROGRAMMING, PROSPECT SCHOOLS NETWORK",
+     "where": "district",
+     "source": "https://www.brooklynprospect.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Thaddeus Evans",
+     "title": "Director of K-1 at our Downtown Elementary School (DTES)",
+     "where": "Downtown Elementary School",
+     "source": "https://www.brooklynprospect.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601135",
+   "name": "CHARTER SCHOOL OF INQUIRY",
+   "status": "thin_page",
+   "pages": [
+    "http://www.charterschoolofinquiry.org/"
+   ],
+   "people": [],
+   "note": "title: '404 Not Found'; text: '404 Not Found openresty/1.27.1.2'"
+  },
+  {
+   "id": "3601136",
+   "name": "UNITED CHARTER HIGH SCHOOL FOR ADVANCED MATH AND SCIENCE IV",
+   "status": "found",
+   "pages": [
+    "https://unitedcharter.org/amsiv-156-10-baisley-boulevard-queens-ny-11434/",
+    "https://unitedcharter.org/hbcutour/legacy/",
+    "https://unitedcharter.org/about-us/uchs-staff/",
+    "https://unitedcharter.org/amsiv-staff/"
+   ],
+   "people": [
+    {
+     "name": "Angie Torres",
+     "title": "Director of Special Populations",
+     "where": "district",
+     "source": "https://unitedcharter.org/about-us/uchs-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601137",
+   "name": "STOREFRONT ACADEMY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.storefrontacademycs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601138",
+   "name": "ATMOSPHERE ACADEMY PUBLIC CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://atmosphere.org/",
+    "https://atmosphere.org/our-team/leadership/",
+    "https://atmosphere.org/special-education-sample/",
+    "https://atmosphere.org/special-education/",
+    "https://atmosphere.org/"
+   ],
+   "people": [
+    {
+     "name": "Christopher Diaz",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://atmosphere.org/our-team/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dorena Johnson",
+     "title": "Social Studies Director",
+     "where": "district",
+     "source": "https://atmosphere.org/our-team/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lena Litvak",
+     "title": "Achievement Director",
+     "where": "district",
+     "source": "https://atmosphere.org/our-team/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lona Nguyen",
+     "title": "Data Director",
+     "where": "district",
+     "source": "https://atmosphere.org/our-team/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ericka Shammgod",
+     "title": "Science Director",
+     "where": "district",
+     "source": "https://atmosphere.org/our-team/leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kevin Salazar",
+     "title": "Physical Education Instructional Leader",
+     "where": "district",
+     "source": "https://atmosphere.org/our-team/leadership/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601139",
+   "name": "SCHOOL IN THE SQUARE PUBLIC CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.schoolinthesquare.org/",
+    "https://www.schoolinthesquare.org/our-team",
+    "https://www.schoolinthesquare.org/contact-us",
+    "https://www.schoolinthesquare.org/joinourteam"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601140",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-BED STUY 3",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601141",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-SOUTH JAMAICA",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601142",
+   "name": "BRONX CHARTER SCHOOL FOR EXCELLENCE 2",
+   "status": "thin_page",
+   "pages": [
+    "https://www.excellencecommunityschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.excellencecommunityschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is display'"
+  },
+  {
+   "id": "3601143",
+   "name": "ACHIEVEMENT FIRST VOYAGER CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.achievementfirst.org/",
+    "https://www.achievementfirst.org/about-us/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601144",
+   "name": "CAPITAL PREPARATORY (CP) HARLEM CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://www.capitalprepharlem.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.capitalprepharlem.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3601146",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-BUSHWICK",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3601147",
+   "name": "SOUTH BRONX COMMUNITY CHARTER HIGH SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://southbronxcommunity.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

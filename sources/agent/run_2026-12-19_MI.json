@@ -2984,6 +2984,361 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2601028",
+   "name": "Charlton Heston Academy",
+   "status": "found",
+   "pages": [
+    "https://charltonhestonacademy.com/",
+    "https://charltonhestonacademy.com/curriculum/",
+    "https://charltonhestonacademy.com/special-education/",
+    "https://charltonhestonacademy.com/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Heather Benson",
+     "title": "Assistant Director of GSRP and Early Childhood",
+     "where": "district",
+     "source": "https://charltonhestonacademy.com/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Courtney Hartranft",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://charltonhestonacademy.com/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Andrew Guzdial",
+     "title": "High School Physical Education/Athletic Director",
+     "where": "district",
+     "source": "https://charltonhestonacademy.com/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rob Shadley",
+     "title": "Director of Career and Technical Education Programs",
+     "where": "district",
+     "source": "https://charltonhestonacademy.com/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2601031",
+   "name": "River City Scholars Charter Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/river-city-scholars-charter-academy",
+    "https://www.nhaschools.com/schools/river-city-scholars-charter-academy/leadership",
+    "https://www.nhaschools.com/schools/river-city-scholars-charter-academy/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601032",
+   "name": "Escuela Avancemos",
+   "status": "none_listed",
+   "pages": [
+    "https://www.theeaacademy.org/",
+    "https://www.theeaacademy.org/departments/",
+    "https://www.theeaacademy.org/departments/curriculum--instruction--assessment/",
+    "https://www.theeaacademy.org/departments/family--community-engagement/",
+    "https://www.theeaacademy.org/departments/human-resources/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601033",
+   "name": "MacDowell Preparatory Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://macdowellprep.com/",
+    "https://macdowellprep.com/about/",
+    "https://macdowellprep.com/clients/",
+    "https://macdowellprep.com/contact-us/",
+    "https://macdowellprep.com/join-our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601034",
+   "name": "Alternative Educational Academy of Iosco County",
+   "status": "found",
+   "pages": [
+    "https://www.ioscoaea.net/",
+    "https://www.ioscoaea.net/o/aeaic/staff"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Davis",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.ioscoaea.net/o/aeaic/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2601035",
+   "name": "Macomb Montessori Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://macombmontessoriacademy.com/",
+    "https://macombmontessoriacademy.com/school-news/michigan-lawmakers-visit-mma-inspiring-scholars-through-reading-and-leadership/",
+    "https://macombmontessoriacademy.com/why-choose-mma/curriculum/",
+    "https://macombmontessoriacademy.com/why-choose-mma/curriculum/kindergarten/",
+    "https://macombmontessoriacademy.com/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601037",
+   "name": "Greater Heights Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://phalenacademies.org/GreaterHeights/",
+    "https://phalenacademies.org/partner-with-phalen-leadership-academies/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601042",
+   "name": "Branch Line School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.branchlineschool.org/\", waiting until \"domconte"
+  },
+  {
+   "id": "2601043",
+   "name": "Oakland FlexTech High School",
+   "status": "found",
+   "pages": [
+    "https://www.flextechschools.org/oakland",
+    "https://www.flextechschools.org/contact",
+    "https://www.flextechschools.org/staff-directory-oakland"
+   ],
+   "people": [
+    {
+     "name": "Karen Smith",
+     "title": "Special Education Coordinator",
+     "where": "Oakland FlexTech High School",
+     "source": "https://www.flextechschools.org/staff-directory-oakland",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan Wheaton",
+     "title": "Math Teacher/MTSS Coordinator",
+     "where": "Oakland FlexTech High School",
+     "source": "https://www.flextechschools.org/staff-directory-oakland",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2601044",
+   "name": "Jackson Preparatory & Early College",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jacksonpec.org/",
+    "https://www.jacksonpec.org/about/faculty-and-staff-directory/",
+    "https://www.jacksonpec.org/contact-us/",
+    "https://www.jacksonpec.org/our-schools/college-prep/college-prep-staff-directory/",
+    "https://www.jacksonpec.org/our-schools/early-college/early-college-staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601045",
+   "name": "Momentum Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.momentumacademy.org/",
+    "https://www.momentumacademy.org/index.php/momentum-academy-school-staff/momentum-academy-administrative-team",
+    "https://www.momentumacademy.org/index.php/contact-momentum-academy"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601046",
+   "name": "Kingsbury Country Day School",
+   "status": "found",
+   "pages": [
+    "https://kingsburyschool.org/",
+    "https://kingsburyschool.org/contact-us/",
+    "https://kingsburyschool.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Mark Fleming",
+     "title": "ESP COORDINATOR",
+     "where": "district",
+     "source": "https://kingsburyschool.org/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Shannon Nevins",
+     "title": "ATHLETIC DIRECTOR",
+     "where": "district",
+     "source": "https://kingsburyschool.org/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2601051",
+   "name": "The James and Grace Lee Boggs School",
+   "status": "none_listed",
+   "pages": [
+    "https://boggsschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601055",
+   "name": "Battle Creek Montessori Academy",
+   "status": "found",
+   "pages": [
+    "https://battlecreekmontessori.com/",
+    "https://battlecreekmontessori.com/parents-students/staff-directory/",
+    "https://battlecreekmontessori.com/why-choose-bcma/curriculum/",
+    "https://battlecreekmontessori.com/why-choose-bcma/curriculum/kindergarten/",
+    "https://battlecreekmontessori.com/contact/"
+   ],
+   "people": [
+    {
+     "name": "Marisa Parker",
+     "title": "Piping Plovers Lead Guide | Pre-Kindergarten Child Care Director",
+     "where": "district",
+     "source": "https://battlecreekmontessori.com/parents-students/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2601056",
+   "name": "WAY Academy - Flint",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wayacademyflint.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wayacademyflint.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while th'"
+  },
+  {
+   "id": "2601058",
+   "name": "LifeTech Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lifetechacademy.org/",
+    "https://lifetechacademy.org/discover/",
+    "https://www.lifetechacademy.org/special-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601061",
+   "name": "Taylor Preparatory High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nhaschools.com/schools/taylor-prep-high-school",
+    "https://www.nhaschools.com/schools/taylor-prep-high-school/leadership",
+    "https://www.nhaschools.com/schools/taylor-prep-high-school/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601062",
+   "name": "Detroit Public Safety Academy",
+   "status": "thin_page",
+   "pages": [
+    "https://www.detroitpsa.com/"
+   ],
+   "people": [],
+   "note": "title: 'Detroit Public Safety Academy | Detroit'; text: 'Skip to Main Content Detroit Public Safety Academy Managed by The Leona Group Detroit Public Safety Academy was permanently closed in June 2026. \\u200b For questions'"
+  },
+  {
+   "id": "2601066",
+   "name": "Covenant High School Grand Rapids",
+   "status": "none_listed",
+   "pages": [
+    "https://www.covenantschoolsmi.org/",
+    "https://www.covenantschoolsmi.org/academics/our-curriculum",
+    "https://www.covenantschoolsmi.org/students-parents/grand-rapids/special-education-and-504-information",
+    "https://www.covenantschoolsmi.org/about-us/staff-directory",
+    "https://www.covenantschoolsmi.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "2601067",
+   "name": "Muskegon Montessori Academy for Environmental Change",
+   "status": "found",
+   "pages": [
+    "https://muskegonmontessoriacademy.com/",
+    "https://muskegonmontessoriacademy.com/curriculum/",
+    "https://muskegonmontessoriacademy.com/parents-students/staff-directory/",
+    "https://muskegonmontessoriacademy.com/contact/"
+   ],
+   "people": [
+    {
+     "name": "Nicole Tuinstra",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://muskegonmontessoriacademy.com/parents-students/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jonathan Wismer",
+     "title": "Physical Therapist Supervisor",
+     "where": "district",
+     "source": "https://muskegonmontessoriacademy.com/parents-students/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Leah McIntire",
+     "title": "Child Care Director",
+     "where": "district",
+     "source": "https://muskegonmontessoriacademy.com/parents-students/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

@@ -2744,6 +2744,297 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3901374",
+   "name": "Dayton Regional STEM Schools",
+   "status": "found",
+   "pages": [
+    "https://www.daytonstemschool.org/",
+    "https://www.daytonstemschool.org/about_us/our_team/staff.php",
+    "https://www.daytonstemschool.org/about_us/our_team/team.php"
+   ],
+   "people": [
+    {
+     "name": "Azure Hickman",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.daytonstemschool.org/about_us/our_team/staff.php",
+     "confidence": "high"
+    },
+    {
+     "name": "Natasha Day",
+     "title": "Health Services Director",
+     "where": "district",
+     "source": "https://www.daytonstemschool.org/about_us/our_team/staff.php",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3901375",
+   "name": "Columbus Bilingual Academy-North",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.cbanorth.org/\", waiting until \"domcontentloaded"
+  },
+  {
+   "id": "3901376",
+   "name": "Northeast Ohio College Preparatory School",
+   "status": "found",
+   "pages": [
+    "https://neocollegeprep.org/",
+    "https://neocollegeprep.org/about/team",
+    "https://neocollegeprep.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Dr. Veda Giles-Weeks",
+     "title": "Director of Pupil Personnel NEO K-12, & CCP",
+     "where": "district",
+     "source": "https://neocollegeprep.org/about/team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3901377",
+   "name": "Imagine Akron Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.imagineakronacademy.org/",
+    "https://www.imagineakronacademy.org/our-curriculum/",
+    "https://www.imagineakronacademy.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901381",
+   "name": "The Richland School of Academic Arts",
+   "status": "found",
+   "pages": [
+    "https://www.therichlandschoolofacademicarts.us/",
+    "https://www.therichlandschoolofacademicarts.us/",
+    "https://www.therichlandschoolofacademicarts.us/MeetOurStaff.aspx",
+    "https://www.therichlandschoolofacademicarts.us/MeettheCandIPM.aspx"
+   ],
+   "people": [
+    {
+     "name": "Jones, Mr. Dan",
+     "title": "Director of Intervention and Engagement",
+     "where": "district",
+     "source": "https://www.therichlandschoolofacademicarts.us/MeetOurStaff.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Logan, Mrs. Shayla",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.therichlandschoolofacademicarts.us/MeetOurStaff.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3901382",
+   "name": "Graham Elementary and Middle School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.thegrahamfamilyofschools.org/gems_home.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901383",
+   "name": "Horizon Science Academy Dayton Downtown",
+   "status": "found",
+   "pages": [
+    "https://dt.horizondayton.org/",
+    "https://dt.horizondayton.org/apps/pages/index.jsp?uREC_ID=2780012&type=d&pREC_ID=2274319",
+    "https://dt.horizondayton.org/apps/contact/",
+    "https://dt.horizondayton.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Ta'Keitha Bumpers",
+     "title": "Physical Education Teacher & Athletic Director",
+     "where": "Horizon Science Academy Dayton Downtown",
+     "source": "https://dt.horizondayton.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3901389",
+   "name": "Horizon Science Academy Youngstown",
+   "status": "found",
+   "pages": [
+    "https://www.horizonyoungstown.org/",
+    "https://www.horizonyoungstown.org/apps/contact/",
+    "https://www.horizonyoungstown.org/apps/pages/index.jsp?uREC_ID=2643445&type=d&pREC_ID=2738970",
+    "https://www.horizonyoungstown.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Erin Broderick",
+     "title": "Music Teacher & Specials Dept. Head",
+     "where": "Horizon Science Academy Youngstown",
+     "source": "https://www.horizonyoungstown.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3901396",
+   "name": "Zenith Academy East",
+   "status": "none_listed",
+   "pages": [
+    "https://www.zenithacademy.org/zae.html",
+    "https://www.zenithacademy.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901397",
+   "name": "Cleveland College Preparatory School",
+   "status": "found",
+   "pages": [
+    "https://clevelandcollegeprep.org/",
+    "https://clevelandcollegeprep.org/about/team",
+    "https://clevelandcollegeprep.org/contact",
+    "https://clevelandcollegeprep.org/schedule-a-tour"
+   ],
+   "people": [
+    {
+     "name": "Aria Ramsey",
+     "title": "Title I Director of Family Engagement & Student Culture",
+     "where": "district",
+     "source": "https://clevelandcollegeprep.org/about/team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3901398",
+   "name": "Columbus Performance Academy",
+   "status": "none_listed",
+   "pages": [
+    "http://performanceacademies.com/schools/",
+    "https://performanceacademies.com/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901403",
+   "name": "Constellation Schools: Stockyard Community Middle",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://stockyardcommunitymiddle.constellationschools.com/\nCall log:\nnavigating "
+  },
+  {
+   "id": "3901405",
+   "name": "Near West Intergenerational School",
+   "status": "none_listed",
+   "pages": [
+    "https://igschools.org/",
+    "https://igschools.org/about/leadership/",
+    "https://igschools.org/family-portal/student-support-services/",
+    "https://igschools.org/meet-our-curriculum-specialists-supporting-teachers-empowering-students/",
+    "https://igschools.org/about/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901407",
+   "name": "Foxfire Intermediate School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.foxfireschools.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901409",
+   "name": "Regent High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.regenthigh.org/",
+    "https://www.regenthigh.org/leadership-2/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901410",
+   "name": "Mason Run High School",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.masonhsedu.org/\nCall log:\nnavigating to \"http://www.masonhsedu.org/\""
+  },
+  {
+   "id": "3901411",
+   "name": "Old Brook High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oldbrookhigh.org/",
+    "https://www.oldbrookhigh.org/leadership-2/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901412",
+   "name": "Road to Success Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roadtosuccessedu.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901413",
+   "name": "Central High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.centralhsedu.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3901414",
+   "name": "Southern Cleveland Drop Back Indba Innovative Career Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://icacad.org/",
+    "https://icacad.org/about/team",
+    "https://icacad.org/contact",
+    "https://icacad.org/schedule-a-tour"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

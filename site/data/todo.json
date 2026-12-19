@@ -5388,6 +5388,30 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0634140",
+"name": "San Benito High",
+"web": "http://www.sbhsd.k12.ca.us",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0636360",
+"name": "Sequoia Union Elementary",
+"web": "http://www.sequoiaunion.org",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
@@ -9840,6 +9864,30 @@
 "hasSup": false
 },
 {
+"st": "IL",
+"lid": "1714410",
+"name": "Eswood CCSD 269",
+"web": "http://www.leeogle.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1715030",
+"name": "Fenton CHSD 100",
+"web": "http://www.fenton100.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "IN",
 "lid": "1803630",
 "name": "Fort Wayne Community Schools",
@@ -13840,6 +13888,30 @@
 "lid": "2600966",
 "name": "Three Lakes Academy",
 "web": "http://www.threelakesacademy.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2601056",
+"name": "WAY Academy - Flint",
+"web": "http://www.wayacademyflint.net",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "MI",
+"lid": "2601062",
+"name": "Detroit Public Safety Academy",
+"web": "http://www.detroitpsa.com",
 "why": [
 "ai"
 ],
@@ -19513,6 +19585,18 @@
 },
 {
 "st": "NJ",
+"lid": "3413530",
+"name": "Rahway Public School District",
+"web": "http://www.rahway.net",
+"why": [
+"ai"
+],
+"schools": 6,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
 "lid": "3416830",
 "name": "Voorhees Township School District",
 "web": "http://www.voorhees.k12.nj.us",
@@ -19712,6 +19796,18 @@
 "ai"
 ],
 "schools": 4,
+"blockedSchools": 0,
+"hasSup": true
+},
+{
+"st": "NJ",
+"lid": "3401770",
+"name": "Black Horse Pike Regional School District",
+"web": "http://www.bhprsd.org",
+"why": [
+"ai"
+],
+"schools": 3,
 "blockedSchools": 0,
 "hasSup": true
 },
@@ -22888,6 +22984,54 @@
 "lid": "3601115",
 "name": "BOYS PREPARATORY CHARTER SCHOOL OF NEW YORK",
 "web": "http://www.excellenceschools.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3601127",
+"name": "BRONX CHARTER SCHOOL FOR BETTER LEARNING II",
+"web": "http://www.bronxbetterlearning.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3601135",
+"name": "CHARTER SCHOOL OF INQUIRY",
+"web": "http://www.charterschoolofinquiry.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3601142",
+"name": "BRONX CHARTER SCHOOL FOR EXCELLENCE 2",
+"web": "http://www.excellencecommunityschools.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3601144",
+"name": "CAPITAL PREPARATORY (CP) HARLEM CHARTER SCHOOL",
+"web": "http://www.capitalprepharlem.org",
 "why": [
 "ai"
 ],
@@ -29124,6 +29268,54 @@
 "hasSup": false
 },
 {
+"st": "PA",
+"lid": "4289310",
+"name": "Carbon-Lehigh IU 21",
+"web": "http://www.cliu.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4289340",
+"name": "Chester County IU 24",
+"web": "http://www.cciu.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4289350",
+"name": "Delaware County IU 25",
+"web": "http://www.dciu.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "PA",
+"lid": "4289390",
+"name": "Schuylkill IU 29",
+"web": "http://www.iu29.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "SC",
 "lid": "4501440",
 "name": "Charleston 01",
@@ -32560,6 +32752,18 @@
 "lid": "4800165",
 "name": "REG 8 EDUCATION SERVICE CENTER",
 "web": "http://www.reg8.net",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "TX",
+"lid": "4800166",
+"name": "REG 15 EDUCATION SERVICE CENTER",
+"web": "http://www.esc15.net",
 "why": [
 "ai"
 ],
