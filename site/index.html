@@ -316,6 +316,7 @@ a.rsum{text-decoration:none}
 .trail .hop{display:flex;flex-direction:column;justify-content:center;gap:1px;min-height:52px;box-sizing:border-box;padding:7px 14px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;max-width:340px}
 .trail a.hop:hover{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 6%,var(--bg))}
 .trail a.hop:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.trail .hop.home .tv{color:var(--blue)}
 .trail .hop.cur{background:var(--soft);border-color:transparent}
 .trail .tl{font-size:11px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
 .trail .tv{font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -2749,7 +2750,9 @@ let SP=null,PP=null;
 // labeled trail: State › District › School › this page; every level but the last is a link
 function crumbs(parts){
   const chev=`<span class="tsep" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>`;
-  return`<nav class="trail" aria-label="Where this is"><ol>${parts.map(([lab,t,h],i)=>{const last=i===parts.length-1;
+  // first stop is always the map and search, where the visitor came from (Back to the map they left, zoom kept)
+  const home=`<li><a class="hop home" href="#"><span class="tl">Home</span><span class="tv"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-right:5px"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Map &amp; search</span></a>${chev}</li>`;
+  return`<nav class="trail" aria-label="Where this is"><ol>${home}${parts.map(([lab,t,h],i)=>{const last=i===parts.length-1;
     const inner=`<span class="tl">${esc(lab)}</span><span class="tv">${esc(t)}</span>`;
     return`<li>${last?`<span class="hop cur" aria-current="page">${inner}</span>`:`<a class="hop" href="${esc(h)}">${inner}</a>${chev}`}</li>`}).join("")}</ol></nav>`;
 }
