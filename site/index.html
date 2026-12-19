@@ -3484,12 +3484,15 @@ async function conHand(){
   const fipsOf=st=>Object.keys(index.states).find(f=>index.states[f].st===st);
   const why={crawler:"turned away our crawler",ai:"turned away the supervisor reader",schools:"its schools' sites turned away our crawler"};
   const sts=[...new Set(HAND.list.map(r=>r.st))].sort();
-  const rows=HAND.list.filter(r=>(!HAND.st||r.st===HAND.st)&&(HAND.show||!HAND.done[r.lid]));
-  const left=HAND.list.filter(r=>!HAND.done[r.lid]).length;
+  // by default only what's worth a person's time: districts of 10+ schools with no supervisors listed yet
+  const worth=r=>HAND.all||(r.schools>=10&&!r.hasSup);
+  const rows=HAND.list.filter(r=>(!HAND.st||r.st===HAND.st)&&(HAND.show||!HAND.done[r.lid])&&worth(r));
+  const left=HAND.list.filter(r=>!HAND.done[r.lid]&&worth(r)).length,total=HAND.list.filter(worth).length;
   el.innerHTML=`<h3 style="margin:0 0 4px">Sites to check by hand</h3>
-  <p class="sub" style="margin:0 0 10px">These districts show automated visitors a "checking your browser" screen, so the crawler and the supervisor reader skip them. You can open the site yourself, find the leadership or staff page, and add people with <b>Add a person</b> (it goes to the review queue like any addition). <b>${left}</b> left of ${HAND.list.length}. Biggest districts first.</p>
+  <p class="sub" style="margin:0 0 10px">These districts show automated visitors a "checking your browser" screen, so the crawler and the supervisor reader skip them. You can open the site yourself, find the leadership or staff page, and add people with <b>Add a person</b> (it goes to the review queue like any addition). This is optional: principals and superintendents here mostly come from state lists, so what's missing is mainly supervisors. ${HAND.all?`Showing every district (${HAND.list.length}).`:`Showing only districts with 10 or more schools and no supervisors yet: <b>${left}</b> left of ${total} (out of ${HAND.list.length} in all).`} Biggest districts first.</p>
   ${HAND.list.length?`<div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:0 0 10px"><label>State <select id="hSt"><option value="">All</option>${sts.map(x=>`<option${x===HAND.st?" selected":""}>${esc(x)}</option>`).join("")}</select></label>
-  <label class="ccok" style="margin:0"><input type="checkbox" id="hShow"${HAND.show?" checked":""}> Show ones I've done</label></div>
+  <label class="ccok" style="margin:0"><input type="checkbox" id="hShow"${HAND.show?" checked":""}> Show ones I've done</label>
+  <label class="ccok" style="margin:0"><input type="checkbox" id="hAll"${HAND.all?" checked":""}> Show small districts and ones with supervisors too</label></div>
   <div style="overflow-x:auto"><table class="dtab"><thead><tr><th>Done</th><th>District</th><th>Website</th><th>Schools</th><th>Why</th><th></th></tr></thead><tbody>
   ${rows.slice(0,200).map(r=>{const f=fipsOf(r.st);return`<tr><td><input type="checkbox" data-hdone="${esc(r.lid)}" aria-label="Done with ${esc(r.name)}"${HAND.done[r.lid]?" checked":""}></td><td>${f?`<a href="#d/${f}/${encodeURIComponent(r.lid)}">${esc(r.name)}</a>`:esc(r.name)}, ${esc(r.st)}${r.hasSup?` <small>(has supervisors)</small>`:""}</td>
     <td><a href="${esc(r.web)}" target="_blank" rel="noopener">${esc(r.web.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a></td><td>${r.schools}${r.blockedSchools?` <small>(${r.blockedSchools} blocked)</small>`:""}</td>
@@ -3498,6 +3501,7 @@ async function conHand(){
   :`<p class="sub">Nothing on the list yet. It fills in after the next data update.</p>`}`;
   $("hSt")&&($("hSt").onchange=()=>{HAND.st=$("hSt").value;conHand()});
   $("hShow")&&($("hShow").onchange=()=>{HAND.show=$("hShow").checked;conHand()});
+  $("hAll")&&($("hAll").onchange=()=>{HAND.all=$("hAll").checked;conHand()});
   el.querySelectorAll("[data-hadd]").forEach(b=>b.onclick=()=>{const f=b.dataset.hf,lid=b.dataset.hadd;if(!f)return;
     loadState(f).then(()=>{const d=districts.find(x=>x.fips===f&&x.id===lid);if(d)openAdd({d,role:4});else toast("Couldn't open that district.")})});
   el.querySelectorAll("[data-hdone]").forEach(c=>c.onchange=async()=>{const lid=c.dataset.hdone;

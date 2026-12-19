@@ -1,0 +1,33 @@
+name: search-reader
+# Supervisors for districts whose websites block automated visitors: Claude searches the district's own site
+# through web search (search_reader.py). Run by hand. "apply" off = a test that changes nothing and uploads
+# out/search_reader_test.csv to look at. Needs the repository secret ANTHROPIC_API_KEY.
+on:
+  workflow_dispatch:
+    inputs:
+      n: {description: "How many districts (biggest first)", default: "20"}
+      min_schools: {description: "Only districts with at least this many schools", default: "20"}
+      apply: {description: "Add the people it keeps to the data", type: boolean, default: false}
+      model: {description: "Claude model", default: "claude-haiku-5-5"}
+concurrency: {group: supervisors-ai, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install -q httpx
+      - name: search
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python search_reader.py --n "${{ inputs.n }}" --min-schools "${{ inputs.min_schools }}" --model "${{ inputs.model }}" ${{ inputs.apply && '--apply' || '' }}
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with: {name: search-reader, path: out/search_reader_test.csv}
+      - name: save
+        if: ${{ inputs.apply }}
+        run: bash save_results.sh "Search reader - supervisors from web search for blocked district sites"
